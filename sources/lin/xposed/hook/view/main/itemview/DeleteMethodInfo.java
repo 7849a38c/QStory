@@ -2,18 +2,18 @@ package lin.xposed.hook.view.main.itemview;
 
 import android.content.Context;
 import android.view.View;
-import androidx.compose.foundation.draganddrop.AbstractC0455;
-import bsh.C2632;
-import com.bumptech.glide.AbstractC3056;
+import bsh.C2633;
+import com.bumptech.glide.AbstractC3055;
+import com.bumptech.glide.AbstractC3065;
 import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
-import p024.AbstractC6290;
-import p035.AbstractC6340;
-import p089.C7179;
-import p175.AbstractC7738;
-import p251.C8182;
-import p391.C9114;
+import p024.AbstractC6308;
+import p036.AbstractC6358;
+import p089.C7180;
+import p251.C8183;
+import p287.AbstractC8405;
+import p391.C9095;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DeleteMethodInfo extends OtherViewItemInfo {
     public DeleteMethodInfo(Context context) {
@@ -22,7 +22,7 @@ public class DeleteMethodInfo extends OtherViewItemInfo {
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
     public String getLeftText() {
-        return AbstractC3056.m6668(-3937664375410918823L);
+        return AbstractC8405.m13972(1029);
     }
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
@@ -30,13 +30,13 @@ public class DeleteMethodInfo extends OtherViewItemInfo {
         return new View.OnClickListener() { // from class: lin.xposed.hook.view.main.itemview.DeleteMethodInfo.1
             @Override // android.view.View.OnClickListener
             public void onClick(View view) {
-                AbstractC6290.f17371.f25485.clear();
-                AbstractC0455.m1152(new C7179(25));
-                if (C9114.f25484.length() == 0) {
-                    C2632.m5294("storePath is empty(请使用KvHelper.initialize(String path)初始化");
+                AbstractC6308.f17420.f25489.clear();
+                AbstractC3065.m6823(new C7180(24));
+                if (C9095.f25488.length() == 0) {
+                    C2633.m5339("storePath is empty(请使用KvHelper.initialize(String path)初始化");
                 } else {
-                    new C8182(C9114.f25484, "DexKitCache").m13649().clear();
-                    AbstractC7738.m13038(AbstractC6340.f17460);
+                    new C8183(C9095.f25488, "DexKitCache").m13673().clear();
+                    AbstractC3055.m6639(AbstractC6358.f17507);
                 }
             }
         };
@@ -44,6 +44,6 @@ public class DeleteMethodInfo extends OtherViewItemInfo {
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
     public String getTips() {
-        return AbstractC3056.m6668(-3937664405475689895L);
+        return AbstractC8405.m13972(1030);
     }
 }

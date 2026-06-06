@@ -6,9 +6,9 @@ import android.media.MediaMetadataRetriever;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.ForkJoinPool;
 import java.util.concurrent.TimeUnit;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
     private static final long serialVersionUID = 1;
@@ -24,26 +24,26 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
 
     private void renderTypeNode() {
         if (jjtGetNumChildren() == 1) {
-            InterfaceC2618 bSHType = new BSHType(11);
-            InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
-            while (interfaceC2618JjtGetChild.jjtGetNumChildren() > 0) {
-                interfaceC2618JjtGetChild = interfaceC2618JjtGetChild.jjtGetChild(0);
-                if (interfaceC2618JjtGetChild instanceof BSHAmbiguousName) {
+            InterfaceC2619 bSHType = new BSHType(11);
+            InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
+            while (interfaceC2619JjtGetChild.jjtGetNumChildren() > 0) {
+                interfaceC2619JjtGetChild = interfaceC2619JjtGetChild.jjtGetChild(0);
+                if (interfaceC2619JjtGetChild instanceof BSHAmbiguousName) {
                     break;
                 }
             }
             BSHAmbiguousName bSHAmbiguousName = new BSHAmbiguousName(14);
             bSHAmbiguousName.jjtSetParent(bSHType);
-            bSHAmbiguousName.text = ((BSHAmbiguousName) interfaceC2618JjtGetChild).text;
+            bSHAmbiguousName.text = ((BSHAmbiguousName) interfaceC2619JjtGetChild).text;
             bSHType.jjtAddChild(bSHAmbiguousName, 0);
             bSHType.jjtSetParent(this);
-            this.children = new InterfaceC2618[]{bSHType, this.children[0]};
+            this.children = new InterfaceC2619[]{bSHType, this.children[0]};
         }
     }
 
     @Override // bsh.SimpleNode
-    public /* bridge */ /* synthetic */ void add(InterfaceC2618 interfaceC2618) {
-        super.add(interfaceC2618);
+    public /* bridge */ /* synthetic */ void add(InterfaceC2619 interfaceC2619) {
+        super.add(interfaceC2619);
     }
 
     public void close() throws Exception {
@@ -70,7 +70,7 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
                     ((MediaDrm) autoCloseable).release();
                     return;
                 } else {
-                    C5919.m11245();
+                    C5925.m11306();
                     return;
                 }
             }
@@ -96,12 +96,12 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
         }
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void dump(String str) {
         super.dump(str);
     }
 
-    @Override // bsh.BSHTypedVariableDeclaration, bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.BSHTypedVariableDeclaration, bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
         renderTypeNode();
         this.type = evalType(callStack, interpreter);
@@ -123,7 +123,7 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
         return super.getId();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ int getLineNumber() {
         return super.getLineNumber();
     }
@@ -132,12 +132,12 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
         return this.name;
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ String getSourceFile() {
         return super.getSourceFile();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ String getText() {
         return super.getText();
     }
@@ -156,48 +156,48 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
         return super.hasPrevious();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ void jjtAddChild(InterfaceC2618 interfaceC2618, int i) {
-        super.jjtAddChild(interfaceC2618, i);
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ void jjtAddChild(InterfaceC2619 interfaceC2619, int i) {
+        super.jjtAddChild(interfaceC2619, i);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void jjtClose() {
         super.jjtClose();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ InterfaceC2618 jjtGetChild(int i) {
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ InterfaceC2619 jjtGetChild(int i) {
         return super.jjtGetChild(i);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ InterfaceC2618[] jjtGetChildren() {
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ InterfaceC2619[] jjtGetChildren() {
         return super.jjtGetChildren();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ int jjtGetNumChildren() {
         return super.jjtGetNumChildren();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ InterfaceC2618 jjtGetParent() {
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ InterfaceC2619 jjtGetParent() {
         return super.jjtGetParent();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void jjtOpen() {
         super.jjtOpen();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ void jjtSetParent(InterfaceC2618 interfaceC2618) {
-        super.jjtSetParent(interfaceC2618);
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ void jjtSetParent(InterfaceC2619 interfaceC2619) {
+        super.jjtSetParent(interfaceC2619);
     }
 
     @Override // bsh.SimpleNode, java.util.ListIterator, java.util.Iterator
-    public /* bridge */ /* synthetic */ InterfaceC2618 next() {
+    public /* bridge */ /* synthetic */ InterfaceC2619 next() {
         return super.next();
     }
 
@@ -207,7 +207,7 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
     }
 
     @Override // bsh.SimpleNode, java.util.ListIterator
-    public /* bridge */ /* synthetic */ InterfaceC2618 previous() {
+    public /* bridge */ /* synthetic */ InterfaceC2619 previous() {
         return super.previous();
     }
 
@@ -222,11 +222,11 @@ public class BSHAutoCloseable extends BSHTypedVariableDeclaration {
     }
 
     @Override // bsh.SimpleNode
-    public /* bridge */ /* synthetic */ void set(InterfaceC2618 interfaceC2618) {
-        super.set(interfaceC2618);
+    public /* bridge */ /* synthetic */ void set(InterfaceC2619 interfaceC2619) {
+        super.set(interfaceC2619);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void setSourceFile(String str) {
         super.setSourceFile(str);
     }

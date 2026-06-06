@@ -1,90 +1,105 @@
 package kotlin.reflect.jvm.internal;
 
-import androidx.compose.foundation.draganddrop.AbstractC0455;
-import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.AbstractC3065;
-import java.util.ArrayList;
-import kotlin.collections.EmptyList;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.impl.km.C4533;
-import kotlin.reflect.jvm.internal.impl.km.C4535;
-import kotlin.reflect.jvm.internal.impl.km.jvm.C4517;
-import lin.xposed.hook.javaplugin.C5553;
-import p033.AbstractC6325;
-import p052.InterfaceC6542;
-import p251.AbstractC8174;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
+import kotlin.LazyThreadSafetyMode;
+import kotlin.reflect.InterfaceC5087;
+import kotlin.reflect.InterfaceC5088;
+import kotlin.reflect.KParameter$Kind;
+import kotlin.reflect.jvm.internal.impl.km.AbstractC4545;
+import kotlin.reflect.jvm.internal.impl.km.C4526;
+import kotlin.text.AbstractC5139;
+import lin.xposed.hook.javaplugin.C5554;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰楪苏哲世, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰楪苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4980 implements InterfaceC6542 {
+public final class C4980 extends AbstractC5060 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final String f14369;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final KParameter$Kind f14370;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final InterfaceC5184 f14371;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AbstractC4981 f14373;
+    public final C4526 f14372;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final int f14373;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f14374;
+    public final AbstractC5007 f14374;
 
-    public /* synthetic */ C4980(AbstractC4981 abstractC4981, int i) {
-        this.f14374 = i;
-        this.f14373 = abstractC4981;
+    public C4980(AbstractC5007 abstractC5007, C4526 c4526, int i, KParameter$Kind kParameter$Kind, C5070 c5070) {
+        abstractC5007.getClass();
+        c4526.getClass();
+        kParameter$Kind.getClass();
+        c5070.getClass();
+        this.f14374 = abstractC5007;
+        this.f14372 = c4526;
+        this.f14373 = i;
+        this.f14370 = kParameter$Kind;
+        String str = c4526.f13187;
+        this.f14369 = AbstractC5139.m10139(str, "<", false) ? null : str;
+        this.f14371 = AbstractC5187.m10215(LazyThreadSafetyMode.PUBLICATION, new C5028(this, 2, c5070));
     }
 
-    @Override // p052.InterfaceC6542
-    public final Object invoke() {
-        int i = this.f14374;
-        AbstractC4981 abstractC4981 = this.f14373;
-        switch (i) {
-            case 0:
-                AbstractC4981 abstractC49812 = this.f14373;
-                C4535 c4535 = abstractC49812.f14376;
-                return AbstractC0455.m1167(abstractC49812, c4535.f13218, c4535.f13209, EmptyList.INSTANCE, (C5069) abstractC49812.f14379.getValue(), true);
-            case 1:
-                AbstractC4981 abstractC49813 = this.f14373;
-                if (!AbstractC5061.m10028(abstractC49813)) {
-                    return abstractC49813.mo9964();
-                }
-                C4535 c45352 = abstractC49813.f14376;
-                return AbstractC0455.m1167(abstractC49813, c45352.f13218, c45352.f13209, EmptyList.INSTANCE, (C5069) abstractC49813.f14379.getValue(), false);
-            case 2:
-                C4533 c4533 = abstractC4981.f14376.f13223;
-                if (c4533 == null) {
-                    AbstractC4394.m8918("returnType");
-                    throw null;
-                }
-                ClassLoader classLoader = abstractC4981.f14382.mo8889().getClassLoader();
-                classLoader.getClass();
-                return AbstractC6325.m11846(c4533, classLoader, (C5069) abstractC4981.f14379.getValue(), AbstractC3056.m6675(abstractC4981) ? null : new C4980(abstractC4981, 5));
-            case 3:
-                AbstractC5002 abstractC5002 = abstractC4981.f14382;
-                C5003 c5003 = abstractC5002 instanceof C5003 ? (C5003) abstractC5002 : null;
-                C5069 c5069M10000 = c5003 != null ? ((C5044) c5003.f14423.getValue()).m10000() : null;
-                C5069 c5069 = C5069.f14610;
-                ArrayList arrayList = abstractC4981.f14376.f13210;
-                ClassLoader classLoader2 = abstractC5002.mo8889().getClassLoader();
-                classLoader2.getClass();
-                return AbstractC3065.m6836(arrayList, c5069M10000, abstractC4981, classLoader2);
-            case 4:
-                if (AbstractC3056.m6675(abstractC4981)) {
-                    return null;
-                }
-                C4535 c45353 = abstractC4981.f14376;
-                c45353.getClass();
-                C4517 c4517 = AbstractC8174.m13610(c45353).f18948;
-                if (c4517 == null) {
-                    return null;
-                }
-                AbstractC5002 abstractC50022 = abstractC4981.f14382;
-                if (abstractC50022 instanceof C4991) {
-                    try {
-                        return ((C4991) abstractC50022).f14402.getDeclaredField(c4517.f13162);
-                    } catch (NoSuchFieldException unused) {
-                        return null;
-                    }
-                }
-                C5553.m10815(abstractC4981, "javaField is only supported for top-level properties for now: ");
-                return null;
-            default:
-                return abstractC4981.mo9944().getReturnType();
+    @Override // kotlin.reflect.InterfaceC5108
+    public final int getIndex() {
+        return this.f14373;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    public final KParameter$Kind getKind() {
+        return this.f14370;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    public final String getName() {
+        return this.f14369;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    public final InterfaceC5087 getType() {
+        return (InterfaceC5087) this.f14371.getValue();
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
+    public final boolean mo9954() {
+        AbstractC5007 abstractC5007 = this.f14374;
+        if (!(abstractC5007 instanceof AbstractC4982) && !(abstractC5007.mo9943() instanceof C4992) && !AbstractC5062.m10040(abstractC5007)) {
+            C5554.m10872(abstractC5007, "Only constructors and top-level callables are supported for now: ");
+            return false;
         }
+        InterfaceC5088[] interfaceC5088Arr = AbstractC4545.f13263;
+        C4526 c4526 = this.f14372;
+        c4526.getClass();
+        return AbstractC4545.f13253.m577(c4526, AbstractC4545.f13263[54]);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.AbstractC5060
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final InterfaceC5064 mo9955() {
+        return this.f14374;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.AbstractC5060
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
+    public final boolean mo9956() {
+        InterfaceC5088[] interfaceC5088Arr = AbstractC4545.f13263;
+        C4526 c4526 = this.f14372;
+        c4526.getClass();
+        return AbstractC4545.f13253.m577(c4526, AbstractC4545.f13263[54]);
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final boolean mo9958() {
+        return this.f14372.f13185 != null;
     }
 }

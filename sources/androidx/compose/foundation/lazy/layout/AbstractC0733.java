@@ -1,12 +1,12 @@
 package androidx.compose.foundation.lazy.layout;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0733 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C0732 f2067;
+    public static final C0732 f2068;
 
     /* JADX WARN: Removed duplicated region for block: B:7:0x001b  */
     static {
@@ -25,7 +25,7 @@ public abstract class AbstractC0733 {
         L1b:
             r0 = 0
         L1c:
-            androidx.compose.foundation.lazy.layout.AbstractC0733.f2067 = r0
+            androidx.compose.foundation.lazy.layout.AbstractC0733.f2068 = r0
             return
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.lazy.layout.AbstractC0733.<clinit>():void");

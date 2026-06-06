@@ -5,24 +5,24 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BaselineLayout extends ViewGroup {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public boolean f10405;
+    public boolean f10410;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int f10406;
+    public int f10411;
 
     public BaselineLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
-        this.f10406 = -1;
+        this.f10411 = -1;
     }
 
     @Override // android.view.View
     public int getBaseline() {
-        return this.f10406;
+        return this.f10411;
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -37,7 +37,7 @@ public class BaselineLayout extends ViewGroup {
                 int measuredWidth = childAt.getMeasuredWidth();
                 int measuredHeight = childAt.getMeasuredHeight();
                 int i6 = ((paddingRight - measuredWidth) / 2) + paddingLeft;
-                int baseline = (this.f10406 == -1 || childAt.getBaseline() == -1) ? paddingTop : (this.f10406 + paddingTop) - childAt.getBaseline();
+                int baseline = (this.f10411 == -1 || childAt.getBaseline() == -1) ? paddingTop : (this.f10411 + paddingTop) - childAt.getBaseline();
                 childAt.layout(i6, baseline, measuredWidth + i6, measuredHeight + baseline);
             }
         }
@@ -68,18 +68,18 @@ public class BaselineLayout extends ViewGroup {
             }
         }
         if (iMax3 != -1) {
-            if (this.f10405) {
+            if (this.f10410) {
                 paddingBottom = Math.max(paddingBottom, Math.max(iMax4, getPaddingBottom()) + iMax3);
             }
-            this.f10406 = iMax3;
+            this.f10411 = iMax3;
         }
-        if (!this.f10405) {
+        if (!this.f10410) {
             paddingBottom = getPaddingBottom() + iMax;
         }
         setMeasuredDimension(View.resolveSizeAndState(Math.max(iMax2, getSuggestedMinimumWidth()), i, iCombineMeasuredStates), View.resolveSizeAndState(Math.max(paddingBottom, getSuggestedMinimumHeight()), i2, iCombineMeasuredStates << 16));
     }
 
     public void setMeasurePaddingFromBaseline(boolean z) {
-        this.f10405 = z;
+        this.f10410 = z;
     }
 }

@@ -1,33 +1,53 @@
 package p112;
 
 import androidx.activity.AbstractC0053;
-import io.ktor.client.plugins.AbstractC3932;
+import p009.AbstractC6183;
+import p034.AbstractC6347;
+import p053.AbstractC6561;
+import p251.AbstractC8175;
 
-/* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7327 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final long f19528;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final C7327 f19541 = new C7327(0.0f, 0.0f, 0.0f, 0.0f);
+    public final long f19529;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final float f19542;
+    public final float f19530;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final float f19543;
+    public final float f19531;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final float f19544;
+    public final float f19532;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float f19545;
+    public final float f19533;
 
-    public C7327(float f, float f2, float f3, float f4) {
-        this.f19545 = f;
-        this.f19544 = f2;
-        this.f19543 = f3;
-        this.f19542 = f4;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final long f19534;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final long f19535;
+
+    static {
+        AbstractC8175.m13632(0.0f, 0.0f, 0.0f, 0.0f, 0L);
+    }
+
+    public C7327(float f, float f2, float f3, float f4, long j, long j2, long j3, long j4) {
+        this.f19533 = f;
+        this.f19532 = f2;
+        this.f19531 = f3;
+        this.f19530 = f4;
+        this.f19529 = j;
+        this.f19528 = j2;
+        this.f19535 = j3;
+        this.f19534 = j4;
     }
 
     public final boolean equals(Object obj) {
@@ -38,69 +58,45 @@ public final class C7327 {
             return false;
         }
         C7327 c7327 = (C7327) obj;
-        return Float.compare(this.f19545, c7327.f19545) == 0 && Float.compare(this.f19544, c7327.f19544) == 0 && Float.compare(this.f19543, c7327.f19543) == 0 && Float.compare(this.f19542, c7327.f19542) == 0;
+        return Float.compare(this.f19533, c7327.f19533) == 0 && Float.compare(this.f19532, c7327.f19532) == 0 && Float.compare(this.f19531, c7327.f19531) == 0 && Float.compare(this.f19530, c7327.f19530) == 0 && AbstractC6347.m11900(this.f19529, c7327.f19529) && AbstractC6347.m11900(this.f19528, c7327.f19528) && AbstractC6347.m11900(this.f19535, c7327.f19535) && AbstractC6347.m11900(this.f19534, c7327.f19534);
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f19542) + AbstractC0053.m144(AbstractC0053.m144(Float.hashCode(this.f19545) * 31, this.f19544, 31), this.f19543, 31);
+        return Long.hashCode(this.f19534) + AbstractC0053.m142(AbstractC0053.m142(AbstractC0053.m142(AbstractC0053.m145(AbstractC0053.m145(AbstractC0053.m145(Float.hashCode(this.f19533) * 31, this.f19532, 31), this.f19531, 31), this.f19530, 31), 31, this.f19529), 31, this.f19528), 31, this.f19535);
     }
 
     public final String toString() {
-        return "Rect.fromLTRB(" + AbstractC3932.m8302(this.f19545) + ", " + AbstractC3932.m8302(this.f19544) + ", " + AbstractC3932.m8302(this.f19543) + ", " + AbstractC3932.m8302(this.f19542) + ')';
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final boolean m12489() {
-        return (this.f19545 >= this.f19543) | (this.f19544 >= this.f19542);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C7327 m12490(C7327 c7327) {
-        return new C7327(Math.max(this.f19545, c7327.f19545), Math.max(this.f19544, c7327.f19544), Math.min(this.f19543, c7327.f19543), Math.min(this.f19542, c7327.f19542));
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final long m12491() {
-        return (((long) Float.floatToRawIntBits(this.f19545)) << 32) | (((long) Float.floatToRawIntBits(this.f19544)) & 4294967295L);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final long m12492() {
-        float f = this.f19543 - this.f19545;
-        return (((long) Float.floatToRawIntBits(this.f19542 - this.f19544)) & 4294967295L) | (Float.floatToRawIntBits(f) << 32);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final long m12493() {
-        float f = this.f19543;
-        float f2 = this.f19545;
-        float f3 = ((f - f2) / 2.0f) + f2;
-        float f4 = this.f19542;
-        float f5 = this.f19544;
-        return (((long) Float.floatToRawIntBits(((f4 - f5) / 2.0f) + f5)) & 4294967295L) | (Float.floatToRawIntBits(f3) << 32);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean m12494(long j) {
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (j >> 32));
-        float fIntBitsToFloat2 = Float.intBitsToFloat((int) (j & 4294967295L));
-        return (fIntBitsToFloat >= this.f19545) & (fIntBitsToFloat < this.f19543) & (fIntBitsToFloat2 >= this.f19544) & (fIntBitsToFloat2 < this.f19542);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final C7327 m12495(float f, float f2) {
-        return new C7327(this.f19545 + f, this.f19544 + f2, this.f19543 + f, this.f19542 + f2);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final boolean m12496(C7327 c7327) {
-        return (this.f19545 < c7327.f19543) & (c7327.f19545 < this.f19543) & (this.f19544 < c7327.f19542) & (c7327.f19544 < this.f19542);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final C7327 m12497(long j) {
+        String str = AbstractC6561.m12064(this.f19533) + ", " + AbstractC6561.m12064(this.f19532) + ", " + AbstractC6561.m12064(this.f19531) + ", " + AbstractC6561.m12064(this.f19530);
+        long j = this.f19529;
+        long j2 = this.f19528;
+        boolean zM11900 = AbstractC6347.m11900(j, j2);
+        long j3 = this.f19535;
+        long j4 = this.f19534;
+        if (!zM11900 || !AbstractC6347.m11900(j2, j3) || !AbstractC6347.m11900(j3, j4)) {
+            StringBuilder sbM11585 = AbstractC6183.m11585("RoundRect(rect=", str, ", topLeft=");
+            sbM11585.append((Object) AbstractC6347.m11902(j));
+            sbM11585.append(", topRight=");
+            sbM11585.append((Object) AbstractC6347.m11902(j2));
+            sbM11585.append(", bottomRight=");
+            sbM11585.append((Object) AbstractC6347.m11902(j3));
+            sbM11585.append(", bottomLeft=");
+            sbM11585.append((Object) AbstractC6347.m11902(j4));
+            sbM11585.append(')');
+            return sbM11585.toString();
+        }
         int i = (int) (j >> 32);
         int i2 = (int) (j & 4294967295L);
-        return new C7327(Float.intBitsToFloat(i) + this.f19545, Float.intBitsToFloat(i2) + this.f19544, Float.intBitsToFloat(i) + this.f19543, Float.intBitsToFloat(i2) + this.f19542);
+        if (Float.intBitsToFloat(i) == Float.intBitsToFloat(i2)) {
+            StringBuilder sbM115852 = AbstractC6183.m11585("RoundRect(rect=", str, ", radius=");
+            sbM115852.append(AbstractC6561.m12064(Float.intBitsToFloat(i)));
+            sbM115852.append(')');
+            return sbM115852.toString();
+        }
+        StringBuilder sbM115853 = AbstractC6183.m11585("RoundRect(rect=", str, ", x=");
+        sbM115853.append(AbstractC6561.m12064(Float.intBitsToFloat(i)));
+        sbM115853.append(", y=");
+        sbM115853.append(AbstractC6561.m12064(Float.intBitsToFloat(i2)));
+        sbM115853.append(')');
+        return sbM115853.toString();
     }
 }

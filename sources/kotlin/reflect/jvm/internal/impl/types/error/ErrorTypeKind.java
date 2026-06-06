@@ -1,15 +1,15 @@
 package kotlin.reflect.jvm.internal.impl.types.error;
 
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
-import kotlin.jvm.internal.AbstractC4384;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
+import kotlin.jvm.internal.AbstractC4385;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ErrorTypeKind {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ ErrorTypeKind[] $VALUES;
     public static final ErrorTypeKind AD_HOC_ERROR_TYPE_FOR_LIGHTER_CLASSES_RESOLVE;
     public static final ErrorTypeKind CANNOT_COMPUTE_ERASED_BOUND;
@@ -102,23 +102,23 @@ public final class ErrorTypeKind {
     }
 
     static {
-        AbstractC4384 abstractC4384 = null;
-        IMPLICIT_RETURN_TYPE_FOR_PROPERTY_ACCESSOR = new ErrorTypeKind("IMPLICIT_RETURN_TYPE_FOR_PROPERTY_ACCESSOR", 13, "Implicit return type for property accessor %s cannot be resolved", false, 2, abstractC4384);
-        UNINFERRED_LAMBDA_PARAMETER_TYPE = new ErrorTypeKind("UNINFERRED_LAMBDA_PARAMETER_TYPE", 21, "Cannot infer a lambda parameter type", false, 2, abstractC4384);
-        STUB_TYPE = new ErrorTypeKind("STUB_TYPE", 29, "Stub type %s", false, 2, abstractC4384);
-        CANNOT_LOAD_DESERIALIZE_TYPE_PARAMETER_BY_NAME = new ErrorTypeKind("CANNOT_LOAD_DESERIALIZE_TYPE_PARAMETER_BY_NAME", 37, "Couldn't deserialize type parameter %s in %s", false, 2, abstractC4384);
-        MISSED_TYPE_ARGUMENT_FOR_TYPE_PARAMETER = new ErrorTypeKind("MISSED_TYPE_ARGUMENT_FOR_TYPE_PARAMETER", 45, "Missed a type argument for a type parameter %s", false, 2, abstractC4384);
-        AbstractC4384 abstractC43842 = null;
-        AD_HOC_ERROR_TYPE_FOR_LIGHTER_CLASSES_RESOLVE = new ErrorTypeKind("AD_HOC_ERROR_TYPE_FOR_LIGHTER_CLASSES_RESOLVE", 55, "Error type in ad hoc resolve for lighter classes", false, 2, abstractC43842);
-        ERROR_TYPE_PARAMETER = new ErrorTypeKind("ERROR_TYPE_PARAMETER", 63, "Error type parameter", false, 2, abstractC43842);
-        CANNOT_COMPUTE_ERASED_BOUND = new ErrorTypeKind("CANNOT_COMPUTE_ERASED_BOUND", 71, "Cannot compute erased upper bound of a type parameter %s", false, 2, abstractC43842);
-        UNKNOWN_ARRAY_ELEMENT_TYPE_OF_ANNOTATION_ARGUMENT = new ErrorTypeKind("UNKNOWN_ARRAY_ELEMENT_TYPE_OF_ANNOTATION_ARGUMENT", 79, "Unknown type for an array element of a java annotation argument", false, 2, abstractC43842);
+        AbstractC4385 abstractC4385 = null;
+        IMPLICIT_RETURN_TYPE_FOR_PROPERTY_ACCESSOR = new ErrorTypeKind("IMPLICIT_RETURN_TYPE_FOR_PROPERTY_ACCESSOR", 13, "Implicit return type for property accessor %s cannot be resolved", false, 2, abstractC4385);
+        UNINFERRED_LAMBDA_PARAMETER_TYPE = new ErrorTypeKind("UNINFERRED_LAMBDA_PARAMETER_TYPE", 21, "Cannot infer a lambda parameter type", false, 2, abstractC4385);
+        STUB_TYPE = new ErrorTypeKind("STUB_TYPE", 29, "Stub type %s", false, 2, abstractC4385);
+        CANNOT_LOAD_DESERIALIZE_TYPE_PARAMETER_BY_NAME = new ErrorTypeKind("CANNOT_LOAD_DESERIALIZE_TYPE_PARAMETER_BY_NAME", 37, "Couldn't deserialize type parameter %s in %s", false, 2, abstractC4385);
+        MISSED_TYPE_ARGUMENT_FOR_TYPE_PARAMETER = new ErrorTypeKind("MISSED_TYPE_ARGUMENT_FOR_TYPE_PARAMETER", 45, "Missed a type argument for a type parameter %s", false, 2, abstractC4385);
+        AbstractC4385 abstractC43852 = null;
+        AD_HOC_ERROR_TYPE_FOR_LIGHTER_CLASSES_RESOLVE = new ErrorTypeKind("AD_HOC_ERROR_TYPE_FOR_LIGHTER_CLASSES_RESOLVE", 55, "Error type in ad hoc resolve for lighter classes", false, 2, abstractC43852);
+        ERROR_TYPE_PARAMETER = new ErrorTypeKind("ERROR_TYPE_PARAMETER", 63, "Error type parameter", false, 2, abstractC43852);
+        CANNOT_COMPUTE_ERASED_BOUND = new ErrorTypeKind("CANNOT_COMPUTE_ERASED_BOUND", 71, "Cannot compute erased upper bound of a type parameter %s", false, 2, abstractC43852);
+        UNKNOWN_ARRAY_ELEMENT_TYPE_OF_ANNOTATION_ARGUMENT = new ErrorTypeKind("UNKNOWN_ARRAY_ELEMENT_TYPE_OF_ANNOTATION_ARGUMENT", 79, "Unknown type for an array element of a java annotation argument", false, 2, abstractC43852);
         ErrorTypeKind[] errorTypeKindArr$values = $values();
         $VALUES = errorTypeKindArr$values;
-        $ENTRIES = AbstractC4363.m8876(errorTypeKindArr$values);
+        $ENTRIES = AbstractC4364.m8866(errorTypeKindArr$values);
     }
 
-    public /* synthetic */ ErrorTypeKind(String str, int i, String str2, boolean z, int i2, AbstractC4384 abstractC4384) {
+    public /* synthetic */ ErrorTypeKind(String str, int i, String str2, boolean z, int i2, AbstractC4385 abstractC4385) {
         this(str, i, str2, (i2 & 2) != 0 ? false : z);
     }
 

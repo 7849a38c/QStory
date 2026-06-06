@@ -6,7 +6,7 @@ import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.annotation.AnnotationDescription;
 import net.bytebuddy.description.method.MethodDescription;
@@ -20,26 +20,26 @@ import net.bytebuddy.implementation.bind.annotation.TargetMethodAnnotationDriven
 import net.bytebuddy.implementation.bytecode.assign.Assigner;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
 @Retention(RetentionPolicy.RUNTIME)
 public @interface Default {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<Default> {
         INSTANCE;
 
         private static final MethodDescription.InDefinedShape PROXY_TYPE;
         private static final MethodDescription.InDefinedShape SERIALIZABLE_PROXY;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface TypeLocator {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ForParameterType implements TypeLocator {
                 INSTANCE;
 
@@ -49,7 +49,7 @@ public @interface Default {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForType implements TypeLocator {
                 private final TypeDescription typeDescription;
@@ -65,7 +65,7 @@ public @interface Default {
                     if (typeDescription.isInterface()) {
                         return new ForType(typeDescription);
                     }
-                    C5919.m11250(AbstractC2442.m4566("Cannot assign proxy to ", typeDescription));
+                    C5925.m11311(AbstractC2442.m4572("Cannot assign proxy to ", typeDescription));
                     return null;
                 }
 
@@ -87,7 +87,7 @@ public @interface Default {
                     if (zIsAssignableTo) {
                         return typeDescription;
                     }
-                    C5553.m10830("Impossible to assign ", typeDescription, " to parameter of type ", generic);
+                    C5554.m10887("Impossible to assign ", typeDescription, " to parameter of type ", generic);
                     return null;
                 }
             }
@@ -107,7 +107,7 @@ public @interface Default {
             if (typeDescriptionResolve.isInterface()) {
                 return (methodDescription.isStatic() || !target.getInstrumentedType().getInterfaces().asErasures().contains(typeDescriptionResolve)) ? MethodDelegationBinder.ParameterBinding.Illegal.INSTANCE : new MethodDelegationBinder.ParameterBinding.Anonymous(new TypeProxy.ForDefaultMethod(typeDescriptionResolve, target, ((Boolean) loadable.getValue(SERIALIZABLE_PROXY).resolve(Boolean.class)).booleanValue()));
             }
-            C5553.m10822(parameterDescription, " uses the @Default annotation on an invalid type");
+            C5554.m10879(parameterDescription, " uses the @Default annotation on an invalid type");
             return null;
         }
 

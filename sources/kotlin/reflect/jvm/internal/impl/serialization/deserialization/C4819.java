@@ -1,54 +1,57 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization;
 
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4461;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Class;
-import kotlin.reflect.jvm.internal.impl.name.C4686;
-import kotlin.reflect.jvm.internal.impl.name.C4687;
-import p015.C6230;
-import p070.AbstractC6898;
-import p070.C6901;
-import p070.InterfaceC6907;
-import p175.AbstractC7738;
+import java.util.List;
+import kotlin.collections.AbstractC4344;
+import kotlin.collections.EmptyList;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701;
+import p052.InterfaceC6543;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4819 extends AbstractC4807 {
+public final class C4819 implements InterfaceC6543 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final C4687 f14038;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final AnnotatedCallableKind f14038;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C4819 f14039;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final C4823 f14039;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final ProtoBuf$Class f14040;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final InterfaceC4701 f14040;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final boolean f14041;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f14041;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final ProtoBuf$Class.Kind f14042;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C4819(ProtoBuf$Class protoBuf$Class, InterfaceC6907 interfaceC6907, C6230 c6230, InterfaceC4461 interfaceC4461, C4819 c4819) {
-        super(interfaceC6907, c6230, interfaceC4461);
-        protoBuf$Class.getClass();
-        interfaceC6907.getClass();
-        this.f14040 = protoBuf$Class;
-        this.f14039 = c4819;
-        this.f14038 = AbstractC7738.m13051(interfaceC6907, protoBuf$Class.getFqName());
-        ProtoBuf$Class.Kind kind = (ProtoBuf$Class.Kind) AbstractC6898.f18384.mo12153(protoBuf$Class.getFlags());
-        this.f14042 = kind == null ? ProtoBuf$Class.Kind.CLASS : kind;
-        this.f14041 = AbstractC6898.f18403.mo12153(protoBuf$Class.getFlags()).booleanValue();
-        C6901 c6901 = AbstractC6898.f18402;
-        protoBuf$Class.getFlags();
-        c6901.getClass();
+    public /* synthetic */ C4819(C4823 c4823, InterfaceC4701 interfaceC4701, AnnotatedCallableKind annotatedCallableKind, int i) {
+        this.f14041 = i;
+        this.f14039 = c4823;
+        this.f14040 = interfaceC4701;
+        this.f14038 = annotatedCallableKind;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.AbstractC4807
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final C4686 mo9553() {
-        return this.f14038.m9337();
+    @Override // p052.InterfaceC6543
+    public final Object invoke() {
+        List listM8797;
+        int i = this.f14041;
+        AnnotatedCallableKind annotatedCallableKind = this.f14038;
+        InterfaceC4701 interfaceC4701 = this.f14040;
+        C4823 c4823 = this.f14039;
+        switch (i) {
+            case 0:
+                C4824 c4824 = c4823.f14056;
+                AbstractC4808 abstractC4808M9560 = c4823.m9560(c4824.f14060);
+                listM8797 = abstractC4808M9560 != null ? AbstractC4344.m8797(c4824.f14062.f14088.mo2424(abstractC4808M9560, interfaceC4701, annotatedCallableKind)) : null;
+                if (listM8797 == null) {
+                }
+                break;
+            default:
+                C4824 c48242 = c4823.f14056;
+                AbstractC4808 abstractC4808M95602 = c4823.m9560(c48242.f14060);
+                listM8797 = abstractC4808M95602 != null ? c48242.f14062.f14088.mo2407(abstractC4808M95602, interfaceC4701, annotatedCallableKind) : null;
+                if (listM8797 == null) {
+                }
+                break;
+        }
+        return EmptyList.INSTANCE;
     }
 }

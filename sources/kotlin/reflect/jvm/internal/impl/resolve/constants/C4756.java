@@ -1,23 +1,29 @@
 package kotlin.reflect.jvm.internal.impl.resolve.constants;
 
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4485;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4877;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p049.AbstractC6529;
-
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4756 extends AbstractC4767 {
-    @Override // kotlin.reflect.jvm.internal.impl.resolve.constants.AbstractC4767
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final AbstractC4881 mo9501(InterfaceC4485 interfaceC4485) {
-        interfaceC4485.getClass();
-        AbstractC4877 abstractC4877Mo9741 = interfaceC4485.mo9071().m11988().mo9741(true);
-        if (abstractC4877Mo9741 != null) {
-            return abstractC4877Mo9741;
+public final class C4756 extends AbstractC4755 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C4749 f13899;
+
+    public C4756(C4749 c4749) {
+        this.f13899 = c4749;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        AbstractC6529.m11977(50);
-        throw null;
+        return (obj instanceof C4756) && this.f13899.equals(((C4756) obj).f13899);
+    }
+
+    public final int hashCode() {
+        return this.f13899.hashCode();
+    }
+
+    public final String toString() {
+        return "NormalClass(value=" + this.f13899 + ')';
     }
 }

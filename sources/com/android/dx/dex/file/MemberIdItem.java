@@ -6,7 +6,7 @@ import com.android.dx.rop.cst.CstNat;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class MemberIdItem extends IdItem {
     private final CstMemberRef cst;
@@ -49,7 +49,7 @@ public abstract class MemberIdItem extends IdItem {
             sb.append(Hex.u2(iIndexOf));
             annotatedOutput.annotate(2, sb.toString());
             annotatedOutput.annotate(2, String.format("  %-10s %s", getTypoidName() + ':', Hex.u2(typoidIdx)));
-            AbstractC2442.m4552(iIndexOf2, new StringBuilder("  name_idx:  "), annotatedOutput, 4);
+            AbstractC2442.m4563(iIndexOf2, new StringBuilder("  name_idx:  "), annotatedOutput, 4);
         }
         annotatedOutput.writeShort(iIndexOf);
         annotatedOutput.writeShort(typoidIdx);

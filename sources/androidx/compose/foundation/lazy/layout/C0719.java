@@ -11,53 +11,53 @@ import androidx.compose.ui.layout.InterfaceC1657;
 import androidx.compose.ui.layout.InterfaceC1702;
 import androidx.compose.ui.node.AbstractC1785;
 import androidx.compose.ui.node.InterfaceC1773;
-import io.ktor.util.C4210;
-import kotlin.collections.AbstractC4338;
-import top.suzhelan.qstory.hook.item.C5919;
+import io.ktor.util.C4211;
+import kotlin.collections.AbstractC4339;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0719 extends AbstractC2128 implements InterfaceC1773, InterfaceC1702 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public static final C0715 f2022 = new C0715();
+    public static final C0715 f2023 = new C0715();
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public C0742 f2023;
+    public C0742 f2024;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public Orientation f2024;
+    public Orientation f2025;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public C0541 f2025;
+    public C0541 f2026;
 
     /* JADX INFO: renamed from: 飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
-    public final boolean m1504(C0724 c0724, int i) {
+    public final boolean m1514(C0724 c0724, int i) {
         if (i == 5 || i == 6) {
-            if (this.f2024 == Orientation.Horizontal) {
+            if (this.f2025 == Orientation.Horizontal) {
                 return false;
             }
         } else if (i == 3 || i == 4) {
-            if (this.f2024 == Orientation.Vertical) {
+            if (this.f2025 == Orientation.Vertical) {
                 return false;
             }
         } else if (i != 1 && i != 2) {
-            C5919.m11250("Lazy list does not support beyond bounds layout for the specified direction");
+            C5925.m11311("Lazy list does not support beyond bounds layout for the specified direction");
             return false;
         }
-        if (m1505(i)) {
-            if (c0724.f2033 >= this.f2023.f2127.m1541().f2205 - 1) {
+        if (m1515(i)) {
+            if (c0724.f2034 >= this.f2024.f2128.m1551().f2206 - 1) {
                 return false;
             }
-        } else if (c0724.f2034 <= 0) {
+        } else if (c0724.f2035 <= 0) {
             return false;
         }
         return true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲兰苏楪世, reason: contains not printable characters */
-    public final boolean m1505(int i) {
+    public final boolean m1515(int i) {
         if (i == 1) {
             return false;
         }
@@ -71,35 +71,35 @@ public final class C0719 extends AbstractC2128 implements InterfaceC1773, Interf
             return true;
         }
         if (i == 3) {
-            int i2 = AbstractC0714.f2017[AbstractC1785.m3336(this).f5099.ordinal()];
+            int i2 = AbstractC0714.f2018[AbstractC1785.m3346(this).f5100.ordinal()];
             if (i2 == 1) {
                 return false;
             }
             if (i2 == 2) {
                 return true;
             }
-            C4210.m8621();
+            C4211.m8611();
             return false;
         }
         if (i != 4) {
-            C5919.m11250("Lazy list does not support beyond bounds layout for the specified direction");
+            C5925.m11311("Lazy list does not support beyond bounds layout for the specified direction");
             return false;
         }
-        int i3 = AbstractC0714.f2017[AbstractC1785.m3336(this).f5099.ordinal()];
+        int i3 = AbstractC0714.f2018[AbstractC1785.m3346(this).f5100.ordinal()];
         if (i3 == 1) {
             return true;
         }
         if (i3 == 2) {
             return false;
         }
-        C4210.m8621();
+        C4211.m8611();
         return false;
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1773
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
-        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(j);
-        return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new C0723(abstractC1724Mo3045, 0));
+    public final InterfaceC1657 mo1102(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
+        AbstractC1724 abstractC1724Mo3055 = interfaceC1655.mo3055(j);
+        return interfaceC1653.mo1495(abstractC1724Mo3055.f4999, abstractC1724Mo3055.f4997, AbstractC4339.m8776(), new C0723(abstractC1724Mo3055, 0));
     }
 }

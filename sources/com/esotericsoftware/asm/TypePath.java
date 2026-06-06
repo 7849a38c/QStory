@@ -1,7 +1,7 @@
 package com.esotericsoftware.asm;
 
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
 /* JADX INFO: loaded from: classes.dex */
 public class TypePath {
@@ -61,11 +61,11 @@ public class TypePath {
     }
 
     public int getStep(int i) {
-        return this.a[AbstractC6136.m11541(i, 2, this.b, 1)];
+        return this.a[AbstractC6183.m11574(i, 2, this.b, 1)];
     }
 
     public int getStepArgument(int i) {
-        return this.a[AbstractC6136.m11541(i, 2, this.b, 2)];
+        return this.a[AbstractC6183.m11574(i, 2, this.b, 2)];
     }
 
     public String toString() {

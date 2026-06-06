@@ -1,114 +1,152 @@
 package com.google.protobuf;
 
-import androidx.activity.AbstractC0053;
 import com.google.protobuf.GeneratedMessage;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.Iterator;
+import java.util.List;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪哲苏兰世子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪哲苏世子兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3645 extends C3634 {
+public final class C3645 implements InterfaceC3649 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final boolean f11315;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final InterfaceC3453 f11318;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final java.lang.reflect.Method f11316;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C3657 f11319;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final java.lang.reflect.Method f11317;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C3665 f11318;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final java.lang.reflect.Method f11319;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final java.lang.reflect.Method f11320;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final java.lang.reflect.Method f11321;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final java.lang.reflect.Method f11322;
-
-    public C3645(C3656 c3656, String str, Class cls, Class cls2) {
-        super(cls, cls2, str);
-        this.f11318 = c3656.m7878();
-        this.f11317 = GeneratedMessage.getMethodOrDie(this.f11290, "valueOf", C3663.class);
-        this.f11316 = GeneratedMessage.getMethodOrDie(this.f11290, "getValueDescriptor", new Class[0]);
-        boolean zM7866 = c3656.m7866();
-        this.f11315 = !zM7866;
-        if (zM7866) {
-            return;
-        }
-        String strM156 = AbstractC0053.m156("get", str, "Value");
-        Class cls3 = Integer.TYPE;
-        this.f11320 = GeneratedMessage.getMethodOrDie(cls, strM156, cls3);
-        this.f11319 = GeneratedMessage.getMethodOrDie(cls2, AbstractC0053.m156("get", str, "Value"), cls3);
-        this.f11321 = GeneratedMessage.getMethodOrDie(cls2, AbstractC0053.m156("set", str, "Value"), cls3, cls3);
-        this.f11322 = GeneratedMessage.getMethodOrDie(cls2, AbstractC0053.m156("add", str, "Value"), cls3);
+    public C3645(C3657 c3657, Class cls) {
+        this.f11319 = c3657;
+        this.f11318 = ((GeneratedMessage) GeneratedMessage.invokeOrDie(GeneratedMessage.getMethodOrDie(cls, "getDefaultInstance", new Class[0]), null, new Object[0])).internalGetMapFieldReflection(c3657.f11355.getNumber()).mo7509();
     }
 
-    @Override // com.google.protobuf.C3634, com.google.protobuf.InterfaceC3648
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final InterfaceC3454 mo7818() {
+        return this.f11318.newBuilderForType();
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final boolean mo7834(GeneratedMessage.AbstractC3305 abstractC3305) {
+        throw new UnsupportedOperationException("hasField() is not supported for repeated fields.");
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final Object mo7845(GeneratedMessage.AbstractC3304 abstractC3304) {
+    public final Object mo7832(GeneratedMessage.AbstractC3305 abstractC3305) {
         ArrayList arrayList = new ArrayList();
-        int iMo7852 = mo7852(abstractC3304);
-        for (int i = 0; i < iMo7852; i++) {
-            arrayList.add(mo7850(abstractC3304, i));
+        for (int i = 0; i < mo7839(abstractC3305); i++) {
+            arrayList.add(mo7837(abstractC3305, i));
         }
         return Collections.unmodifiableList(arrayList);
     }
 
-    @Override // com.google.protobuf.C3634, com.google.protobuf.InterfaceC3648
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final boolean mo7835(GeneratedMessage generatedMessage) {
+        throw new UnsupportedOperationException("hasField() is not supported for repeated fields.");
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7846(GeneratedMessage generatedMessage) {
+    public final Object mo7833(GeneratedMessage generatedMessage) {
         ArrayList arrayList = new ArrayList();
-        int iMo7851 = mo7851(generatedMessage);
-        for (int i = 0; i < iMo7851; i++) {
-            arrayList.add(mo7853(i, generatedMessage));
+        for (int i = 0; i < mo7838(generatedMessage); i++) {
+            arrayList.add(mo7840(i, generatedMessage));
         }
         return Collections.unmodifiableList(arrayList);
     }
 
-    @Override // com.google.protobuf.C3634, com.google.protobuf.InterfaceC3648
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final void mo7836(GeneratedMessage.AbstractC3305 abstractC3305) {
+        abstractC3305.internalGetMutableMapFieldReflection(this.f11319.f11355.getNumber()).mo7508().clear();
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-    public final Object mo7850(GeneratedMessage.AbstractC3304 abstractC3304, int i) {
-        if (!this.f11315) {
-            return GeneratedMessage.invokeOrDie(this.f11316, super.mo7850(abstractC3304, i), new Object[0]);
-        }
-        return this.f11318.m7895(((Integer) GeneratedMessage.invokeOrDie(this.f11319, abstractC3304, Integer.valueOf(i))).intValue());
+    public final Object mo7837(GeneratedMessage.AbstractC3305 abstractC3305, int i) {
+        return abstractC3305.internalGetMapFieldReflection(this.f11319.f11355.getNumber()).mo7510().get(i);
     }
 
-    @Override // com.google.protobuf.C3634, com.google.protobuf.InterfaceC3648
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
+    public final int mo7838(GeneratedMessage generatedMessage) {
+        return generatedMessage.internalGetMapFieldReflection(this.f11319.f11355.getNumber()).mo7510().size();
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo7842(GeneratedMessage.AbstractC3304 abstractC3304, Object obj) {
-        if (this.f11315) {
-            GeneratedMessage.invokeOrDie(this.f11322, abstractC3304, Integer.valueOf(((C3663) obj).f11381.getNumber()));
+    public final void mo7829(GeneratedMessage.AbstractC3305 abstractC3305, Object obj) {
+        List listMo7508 = abstractC3305.internalGetMutableMapFieldReflection(this.f11319.f11355.getNumber()).mo7508();
+        InterfaceC3453 interfaceC3453Build = (InterfaceC3453) obj;
+        if (interfaceC3453Build == null) {
+            interfaceC3453Build = null;
         } else {
-            super.mo7842(abstractC3304, GeneratedMessage.invokeOrDie(this.f11317, null, obj));
+            InterfaceC3453 interfaceC3453 = this.f11318;
+            if (!interfaceC3453.getClass().isInstance(interfaceC3453Build)) {
+                interfaceC3453Build = interfaceC3453.toBuilder().mergeFrom(interfaceC3453Build).build();
+            }
         }
+        listMo7508.add(interfaceC3453Build);
     }
 
-    @Override // com.google.protobuf.C3634, com.google.protobuf.InterfaceC3648
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
+    public final InterfaceC3454 mo7819(GeneratedMessage.AbstractC3305 abstractC3305) {
+        throw new UnsupportedOperationException("Nested builder not supported for map fields.");
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final void mo7843(GeneratedMessage.AbstractC3304 abstractC3304, int i, Object obj) {
-        if (this.f11315) {
-            GeneratedMessage.invokeOrDie(this.f11321, abstractC3304, Integer.valueOf(i), Integer.valueOf(((C3663) obj).f11381.getNumber()));
+    public final void mo7830(GeneratedMessage.AbstractC3305 abstractC3305, int i, Object obj) {
+        List listMo7508 = abstractC3305.internalGetMutableMapFieldReflection(this.f11319.f11355.getNumber()).mo7508();
+        InterfaceC3453 interfaceC3453Build = (InterfaceC3453) obj;
+        if (interfaceC3453Build == null) {
+            interfaceC3453Build = null;
         } else {
-            super.mo7843(abstractC3304, i, GeneratedMessage.invokeOrDie(this.f11317, null, obj));
+            InterfaceC3453 interfaceC3453 = this.f11318;
+            if (!interfaceC3453.getClass().isInstance(interfaceC3453Build)) {
+                interfaceC3453Build = interfaceC3453.toBuilder().mergeFrom(interfaceC3453Build).build();
+            }
+        }
+        listMo7508.set(i, interfaceC3453Build);
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final InterfaceC3454 mo7831(GeneratedMessage.AbstractC3305 abstractC3305, int i) {
+        throw new UnsupportedOperationException("Map fields cannot be repeated");
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final void mo7816(GeneratedMessage.AbstractC3305 abstractC3305, Object obj) {
+        mo7836(abstractC3305);
+        Iterator it = ((List) obj).iterator();
+        while (it.hasNext()) {
+            mo7829(abstractC3305, it.next());
         }
     }
 
-    @Override // com.google.protobuf.C3634, com.google.protobuf.InterfaceC3648
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
+    public final int mo7839(GeneratedMessage.AbstractC3305 abstractC3305) {
+        return abstractC3305.internalGetMapFieldReflection(this.f11319.f11355.getNumber()).mo7510().size();
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final Object mo7853(int i, GeneratedMessage generatedMessage) {
-        if (!this.f11315) {
-            return GeneratedMessage.invokeOrDie(this.f11316, super.mo7853(i, generatedMessage), new Object[0]);
-        }
-        return this.f11318.m7895(((Integer) GeneratedMessage.invokeOrDie(this.f11320, generatedMessage, Integer.valueOf(i))).intValue());
+    public final Object mo7840(int i, GeneratedMessage generatedMessage) {
+        return generatedMessage.internalGetMapFieldReflection(this.f11319.f11355.getNumber()).mo7510().get(i);
+    }
+
+    @Override // com.google.protobuf.InterfaceC3649
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
+    public final Object mo7817(GeneratedMessage generatedMessage) {
+        return mo7833(generatedMessage);
     }
 }

@@ -6,38 +6,38 @@ import androidx.compose.foundation.text.InterfaceC1013;
 import androidx.compose.ui.input.pointer.C1627;
 import androidx.compose.ui.input.pointer.InterfaceC1635;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
-import kotlin.C5175;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.C5176;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0896 implements PointerInputEventHandler {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ Object f2542;
+    public final /* synthetic */ Object f2543;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f2543;
+    public final /* synthetic */ int f2544;
 
     public /* synthetic */ C0896(Object obj, int i) {
-        this.f2543 = i;
-        this.f2542 = obj;
+        this.f2544 = i;
+        this.f2543 = obj;
     }
 
     @Override // androidx.compose.ui.input.pointer.PointerInputEventHandler
-    public final Object invoke(InterfaceC1635 interfaceC1635, InterfaceC4356 interfaceC4356) throws Throwable {
-        int i = this.f2543;
-        C5175 c5175 = C5175.f14739;
-        Object obj = this.f2542;
+    public final Object invoke(InterfaceC1635 interfaceC1635, InterfaceC4357 interfaceC4357) throws Throwable {
+        int i = this.f2544;
+        C5176 c5176 = C5176.f14739;
+        Object obj = this.f2543;
         switch (i) {
             case 0:
-                Object objM2995 = ((C1627) interfaceC1635).m2995(new SelectionGesturesKt$updateSelectionTouchMode$1$1((C0977) obj, null), interfaceC4356);
-                return objM2995 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM2995 : c5175;
+                Object objM3005 = ((C1627) interfaceC1635).m3005(new SelectionGesturesKt$updateSelectionTouchMode$1$1((C0977) obj, null), interfaceC4357);
+                return objM3005 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM3005 : c5176;
             default:
-                Object objM1899 = AbstractC0983.m1899(interfaceC1635, (InterfaceC1013) obj, interfaceC4356);
-                return objM1899 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM1899 : c5175;
+                Object objM1909 = AbstractC0983.m1909(interfaceC1635, (InterfaceC1013) obj, interfaceC4357);
+                return objM1909 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM1909 : c5176;
         }
     }
 }

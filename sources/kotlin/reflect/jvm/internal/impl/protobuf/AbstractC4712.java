@@ -1,44 +1,74 @@
 package kotlin.reflect.jvm.internal.impl.protobuf;
 
-import androidx.collection.C0276;
+import com.google.protobuf.C3531;
 import java.io.IOException;
-import java.io.OutputStream;
+import java.io.InputStream;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC4712 implements InterfaceC4700 {
-    protected int memoizedHashCode = 0;
-
-    public UninitializedMessageException newUninitializedMessageException() {
-        return new UninitializedMessageException(this);
+public abstract class AbstractC4712 implements InterfaceC4699 {
+    static {
+        int i = C4726.f13803;
     }
 
-    public byte[] toByteArray() {
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static void m9406(InterfaceC4701 interfaceC4701) {
+        if (interfaceC4701 == null || interfaceC4701.isInitialized()) {
+        } else {
+            throw (interfaceC4701 instanceof AbstractC4713 ? ((AbstractC4713) interfaceC4701).newUninitializedMessageException() : new UninitializedMessageException(interfaceC4701)).asInvalidProtocolBufferException().setUnfinishedMessage(interfaceC4701);
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final InterfaceC4701 m9407(InputStream inputStream, C4726 c4726) throws InvalidProtocolBufferException {
+        InterfaceC4701 interfaceC4701;
         try {
-            int serializedSize = getSerializedSize();
-            byte[] bArr = new byte[serializedSize];
-            C4707 c4707 = new C4707(bArr, serializedSize);
-            writeTo(c4707);
-            if (serializedSize - c4707.f13758 == 0) {
-                return bArr;
+            int i = inputStream.read();
+            if (i == -1) {
+                interfaceC4701 = null;
+            } else {
+                if ((i & 128) != 0) {
+                    i &= 127;
+                    int i2 = 7;
+                    while (true) {
+                        if (i2 >= 32) {
+                            while (i2 < 64) {
+                                int i3 = inputStream.read();
+                                if (i3 == -1) {
+                                    throw InvalidProtocolBufferException.truncatedMessage();
+                                }
+                                if ((i3 & 128) != 0) {
+                                    i2 += 7;
+                                }
+                            }
+                            throw InvalidProtocolBufferException.malformedVarint();
+                        }
+                        int i4 = inputStream.read();
+                        if (i4 == -1) {
+                            throw InvalidProtocolBufferException.truncatedMessage();
+                        }
+                        i |= (i4 & 127) << i2;
+                        if ((i4 & 128) == 0) {
+                            break;
+                        }
+                        i2 += 7;
+                    }
+                }
+                C4709 c4709 = new C4709(new C3531(inputStream, i, 1));
+                interfaceC4701 = (InterfaceC4701) mo9272(c4709, c4726);
+                try {
+                    if (c4709.f13765 != 0) {
+                        throw InvalidProtocolBufferException.invalidEndTag();
+                    }
+                } catch (InvalidProtocolBufferException e) {
+                    throw e.setUnfinishedMessage(interfaceC4701);
+                }
             }
-            throw new IllegalStateException("Did not write as much data as expected.");
-        } catch (IOException e) {
-            C0276.m847("Serializing to a byte array threw an IOException (should never happen).", e);
-            return null;
+            m9406(interfaceC4701);
+            return interfaceC4701;
+        } catch (IOException e2) {
+            throw new InvalidProtocolBufferException(e2.getMessage());
         }
-    }
-
-    public void writeDelimitedTo(OutputStream outputStream) throws IOException {
-        int serializedSize = getSerializedSize();
-        int iM9369 = C4707.m9369(serializedSize) + serializedSize;
-        if (iM9369 > 4096) {
-            iM9369 = 4096;
-        }
-        C4707 c4707M9375 = C4707.m9375(outputStream, iM9369);
-        c4707M9375.m9376(serializedSize);
-        writeTo(c4707M9375);
-        c4707M9375.m9386();
     }
 }

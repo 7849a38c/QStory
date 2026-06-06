@@ -1,57 +1,56 @@
 package p286;
 
-import android.text.TextUtils;
-import androidx.activity.AbstractC0053;
-import p075.C6957;
-import top.suzhelan.qstory.hook.item.C5919;
+import java.security.MessageDigest;
+import p222.C7983;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子兰哲苏世.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子兰哲苏世.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8397 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final C6957 f23274 = new C6957(21);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public volatile byte[] f23275;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final String f23276;
+public final class C8397 implements InterfaceC8393 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC8390 f23277;
+    public final C7983 f23272 = new C7983(0);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object f23278;
-
-    public C8397(String str, Object obj, InterfaceC8390 interfaceC8390) {
-        if (TextUtils.isEmpty(str)) {
-            C5919.m11249("Must not be null or empty");
-            throw null;
-        }
-        this.f23276 = str;
-        this.f23278 = obj;
-        this.f23277 = interfaceC8390;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C8397 m13948(Object obj, String str) {
-        return new C8397(str, obj, f23274);
-    }
-
+    @Override // p286.InterfaceC8393
     public final boolean equals(Object obj) {
         if (obj instanceof C8397) {
-            return this.f23276.equals(((C8397) obj).f23276);
+            return this.f23272.equals(((C8397) obj).f23272);
         }
         return false;
     }
 
+    @Override // p286.InterfaceC8393
     public final int hashCode() {
-        return this.f23276.hashCode();
+        return this.f23272.hashCode();
     }
 
     public final String toString() {
-        return AbstractC0053.m146(new StringBuilder("Option{key='"), this.f23276, "'}");
+        return "Options{values=" + this.f23272 + '}';
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final Object m13964(C8398 c8398) {
+        C7983 c7983 = this.f23272;
+        return c7983.containsKey(c8398) ? c7983.get(c8398) : c8398.f23277;
+    }
+
+    @Override // p286.InterfaceC8393
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final void mo6468(MessageDigest messageDigest) {
+        int i = 0;
+        while (true) {
+            C7983 c7983 = this.f23272;
+            if (i >= c7983.f994) {
+                return;
+            }
+            C8398 c8398 = (C8398) c7983.m862(i);
+            Object objM871 = this.f23272.m871(i);
+            InterfaceC8391 interfaceC8391 = c8398.f23276;
+            if (c8398.f23274 == null) {
+                c8398.f23274 = c8398.f23275.getBytes(InterfaceC8393.f23270);
+            }
+            interfaceC8391.mo6591(c8398.f23274, objM871, messageDigest);
+            i++;
+        }
     }
 }

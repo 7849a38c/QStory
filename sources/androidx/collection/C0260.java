@@ -6,7 +6,7 @@ import java.util.Iterator;
 import java.util.Set;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0260 implements Set {
 
@@ -39,7 +39,7 @@ public final class C0260 implements Set {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean containsAll(Collection collection) {
-        return this.f940.m819(collection);
+        return this.f940.m820(collection);
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -54,7 +54,7 @@ public final class C0260 implements Set {
         Set set = (Set) obj;
         try {
             if (c0257.f994 == set.size()) {
-                return c0257.m819(set);
+                return c0257.m820(set);
             }
             return false;
         } catch (ClassCastException | NullPointerException unused) {
@@ -67,8 +67,8 @@ public final class C0260 implements Set {
         C0257 c0257 = this.f940;
         int iHashCode = 0;
         for (int i = c0257.f994 - 1; i >= 0; i--) {
-            Object objM861 = c0257.m861(i);
-            iHashCode += objM861 == null ? 0 : objM861.hashCode();
+            Object objM862 = c0257.m862(i);
+            iHashCode += objM862 == null ? 0 : objM862.hashCode();
         }
         return iHashCode;
     }
@@ -86,17 +86,17 @@ public final class C0260 implements Set {
     @Override // java.util.Set, java.util.Collection
     public final boolean remove(Object obj) {
         C0257 c0257 = this.f940;
-        int iM863 = c0257.m863(obj);
-        if (iM863 < 0) {
+        int iM864 = c0257.m864(obj);
+        if (iM864 < 0) {
             return false;
         }
-        c0257.mo867(iM863);
+        c0257.mo868(iM864);
         return true;
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean removeAll(Collection collection) {
-        return this.f940.m820(collection);
+        return this.f940.m821(collection);
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -104,8 +104,8 @@ public final class C0260 implements Set {
         C0257 c0257 = this.f940;
         int i = c0257.f994;
         for (int i2 = i - 1; i2 >= 0; i2--) {
-            if (!collection.contains(c0257.m861(i2))) {
-                c0257.mo867(i2);
+            if (!collection.contains(c0257.m862(i2))) {
+                c0257.mo868(i2);
             }
         }
         return i != c0257.f994;
@@ -124,7 +124,7 @@ public final class C0260 implements Set {
             objArr = (Object[]) Array.newInstance(objArr.getClass().getComponentType(), i);
         }
         for (int i2 = 0; i2 < i; i2++) {
-            objArr[i2] = c0257.m861(i2);
+            objArr[i2] = c0257.m862(i2);
         }
         if (objArr.length > i) {
             objArr[i] = null;
@@ -138,7 +138,7 @@ public final class C0260 implements Set {
         int i = c0257.f994;
         Object[] objArr = new Object[i];
         for (int i2 = 0; i2 < i; i2++) {
-            objArr[i2] = c0257.m861(i2);
+            objArr[i2] = c0257.m862(i2);
         }
         return objArr;
     }

@@ -1,6 +1,6 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.code.BytecodeArray;
 import com.android.dx.dex.DexOptions;
 import com.android.dx.rop.cst.Constant;
@@ -9,9 +9,9 @@ import com.android.dx.rop.cst.CstType;
 import com.android.dx.rop.type.Type;
 import com.android.dx.util.Hex;
 import java.util.ArrayList;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Simulator {
     static final /* synthetic */ boolean $assertionsDisabled = false;
@@ -23,7 +23,7 @@ public class Simulator {
     private ConcreteMethod method;
     private final SimVisitor visitor;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class SimVisitor implements BytecodeArray.Visitor {
         private Frame frame = null;
         private final Machine machine;
@@ -50,7 +50,7 @@ public class Simulator {
             if (frame != null) {
                 this.frame = frame;
             } else {
-                C2632.m5298("frame == null");
+                C2633.m5343("frame == null");
             }
         }
 
@@ -279,15 +279,15 @@ public class Simulator {
 
     public Simulator(Machine machine, ConcreteMethod concreteMethod, DexOptions dexOptions) {
         if (machine == null) {
-            C2632.m5298("machine == null");
+            C2633.m5343("machine == null");
             throw null;
         }
         if (concreteMethod == null) {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
             throw null;
         }
         if (dexOptions == null) {
-            C2632.m5298("dexOptions == null");
+            C2633.m5343("dexOptions == null");
             throw null;
         }
         this.machine = machine;
@@ -353,9 +353,9 @@ public class Simulator {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void fail(String str) {
-        StringBuilder sbM11551 = AbstractC6136.m11551("ERROR in ", this.method.getDefiningClass().toHuman(), ".", this.method.getNat().toHuman(), ": ");
-        sbM11551.append(str);
-        throw new SimException(sbM11551.toString());
+        StringBuilder sbM11582 = AbstractC6183.m11582("ERROR in ", this.method.getDefiningClass().toHuman(), ".", this.method.getNat().toHuman(), ": ");
+        sbM11582.append(str);
+        throw new SimException(sbM11582.toString());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -371,9 +371,9 @@ public class Simulator {
     }
 
     private void warn(String str) {
-        StringBuilder sbM11551 = AbstractC6136.m11551("WARNING in ", this.method.getDefiningClass().toHuman(), ".", this.method.getNat().toHuman(), ": ");
-        sbM11551.append(str);
-        this.dexOptions.err.println(sbM11551.toString());
+        StringBuilder sbM11582 = AbstractC6183.m11582("WARNING in ", this.method.getDefiningClass().toHuman(), ".", this.method.getNat().toHuman(), ": ");
+        sbM11582.append(str);
+        this.dexOptions.err.println(sbM11582.toString());
     }
 
     public void simulate(ByteBlock byteBlock, Frame frame) {

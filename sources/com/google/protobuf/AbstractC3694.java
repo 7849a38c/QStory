@@ -1,87 +1,38 @@
 package com.google.protobuf;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪苏子兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import java.util.Map;
+
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪苏子兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract /* synthetic */ class AbstractC3694 {
+public abstract class AbstractC3694 {
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public abstract void mo7885(Object obj);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f11492;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public abstract boolean mo7886(InterfaceC3441 interfaceC3441);
 
-    static {
-        int[] iArr = new int[WireFormat$FieldType.values().length];
-        f11492 = iArr;
-        try {
-            iArr[WireFormat$FieldType.DOUBLE.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            f11492[WireFormat$FieldType.FLOAT.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            f11492[WireFormat$FieldType.INT64.ordinal()] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            f11492[WireFormat$FieldType.UINT64.ordinal()] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        try {
-            f11492[WireFormat$FieldType.INT32.ordinal()] = 5;
-        } catch (NoSuchFieldError unused5) {
-        }
-        try {
-            f11492[WireFormat$FieldType.FIXED64.ordinal()] = 6;
-        } catch (NoSuchFieldError unused6) {
-        }
-        try {
-            f11492[WireFormat$FieldType.FIXED32.ordinal()] = 7;
-        } catch (NoSuchFieldError unused7) {
-        }
-        try {
-            f11492[WireFormat$FieldType.BOOL.ordinal()] = 8;
-        } catch (NoSuchFieldError unused8) {
-        }
-        try {
-            f11492[WireFormat$FieldType.UINT32.ordinal()] = 9;
-        } catch (NoSuchFieldError unused9) {
-        }
-        try {
-            f11492[WireFormat$FieldType.SFIXED32.ordinal()] = 10;
-        } catch (NoSuchFieldError unused10) {
-        }
-        try {
-            f11492[WireFormat$FieldType.SFIXED64.ordinal()] = 11;
-        } catch (NoSuchFieldError unused11) {
-        }
-        try {
-            f11492[WireFormat$FieldType.SINT32.ordinal()] = 12;
-        } catch (NoSuchFieldError unused12) {
-        }
-        try {
-            f11492[WireFormat$FieldType.SINT64.ordinal()] = 13;
-        } catch (NoSuchFieldError unused13) {
-        }
-        try {
-            f11492[WireFormat$FieldType.ENUM.ordinal()] = 14;
-        } catch (NoSuchFieldError unused14) {
-        }
-        try {
-            f11492[WireFormat$FieldType.BYTES.ordinal()] = 15;
-        } catch (NoSuchFieldError unused15) {
-        }
-        try {
-            f11492[WireFormat$FieldType.STRING.ordinal()] = 16;
-        } catch (NoSuchFieldError unused16) {
-        }
-        try {
-            f11492[WireFormat$FieldType.GROUP.ordinal()] = 17;
-        } catch (NoSuchFieldError unused17) {
-        }
-        try {
-            f11492[WireFormat$FieldType.MESSAGE.ordinal()] = 18;
-        } catch (NoSuchFieldError unused18) {
-        }
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public abstract C3680 mo7887(Object obj);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public abstract C3680 mo7888(Object obj);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public abstract Object mo7889(C3697 c3697, InterfaceC3441 interfaceC3441, int i);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public abstract int mo7890(Map.Entry entry);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public abstract void mo7891(InterfaceC3359 interfaceC3359, Object obj, C3697 c3697, C3680 c3680);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public abstract Object mo7892(Object obj, InterfaceC3359 interfaceC3359, Object obj2, C3697 c3697, C3680 c3680, Object obj3, AbstractC3710 abstractC3710);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public abstract void mo7893(ByteString byteString, Object obj, C3697 c3697, C3680 c3680);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
+    public abstract void mo7894(C3427 c3427, Map.Entry entry);
 }

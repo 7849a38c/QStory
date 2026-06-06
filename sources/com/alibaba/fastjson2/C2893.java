@@ -1,76 +1,56 @@
 package com.alibaba.fastjson2;
 
-import java.util.Objects;
+import com.alibaba.fastjson2.util.AbstractC2854;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子哲世楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子哲世兰苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2893 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C2893 f9142;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public C2893 f9143;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public String f9144;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int f9145;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f9146;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C2893 f9147;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C2893 f9141 = new C2893((C2893) null, "$");
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final C2893 f9140 = new C2893((C2893) null, "#");
-
-    public C2893(C2893 c2893, String str) {
-        this.f9147 = c2893;
-        this.f9146 = str;
-        this.f9145 = -1;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && C2893.class == obj.getClass()) {
-            C2893 c2893 = (C2893) obj;
-            if (this.f9145 == c2893.f9145 && Objects.equals(this.f9147, c2893.f9147) && Objects.equals(this.f9146, c2893.f9146)) {
-                return true;
+public final class C2893 extends C2892 {
+    @Override // com.alibaba.fastjson2.C2892, com.alibaba.fastjson2.AbstractC2897
+    /* JADX INFO: renamed from: 飘花落叶言楪子哲世苏兰 */
+    public final void mo6017(String str) {
+        if (str == null) {
+            if (m6074(JSONWriter$Feature.NullAsDefaultValue.mask | JSONWriter$Feature.WriteNullStringAsEmpty.mask)) {
+                mo6017("");
+                return;
+            } else {
+                mo5967();
+                return;
             }
         }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Objects.hash(this.f9147, this.f9146, Integer.valueOf(this.f9145));
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:139:0x02c9 A[FALL_THROUGH] */
-    /* JADX WARN: Removed duplicated region for block: B:81:0x018e A[FALL_THROUGH] */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final java.lang.String toString() {
-        /*
-            Method dump skipped, instruction units count: 970
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.C2893.toString():java.lang.String");
-    }
-
-    public C2893(C2893 c2893, int i) {
-        this.f9147 = c2893;
-        this.f9146 = null;
-        this.f9145 = i;
+        long j = this.f9178.f9153;
+        boolean z = (JSONWriter$Feature.BrowserSecure.mask & j) != 0;
+        boolean z2 = (j & JSONWriter$Feature.EscapeNoneAscii.mask) != 0;
+        char[] cArrM5770 = AbstractC2854.m5770(str);
+        int length = cArrM5770.length;
+        int i = 0;
+        while (true) {
+            int length2 = cArrM5770.length;
+            char c = this.f9174;
+            if (i >= length2) {
+                int i2 = this.f9169 + length + 2;
+                if (i2 >= this.f9141.length) {
+                    m6000(i2);
+                }
+                char[] cArr = this.f9141;
+                int i3 = this.f9169;
+                int i4 = i3 + 1;
+                this.f9169 = i4;
+                cArr[i3] = c;
+                System.arraycopy(cArrM5770, 0, cArr, i4, cArrM5770.length);
+                int i5 = this.f9169 + length;
+                char[] cArr2 = this.f9141;
+                this.f9169 = i5 + 1;
+                cArr2[i5] = c;
+                return;
+            }
+            char c2 = cArrM5770[i];
+            if (c2 == c || c2 == '\\' || c2 < ' ' || ((z && (c2 == '<' || c2 == '>' || c2 == '(' || c2 == ')')) || (z2 && c2 > 127))) {
+                break;
+            } else {
+                i++;
+            }
+        }
+        m6005(str);
     }
 }

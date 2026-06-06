@@ -1,15 +1,15 @@
 package kotlin.reflect.jvm.internal.impl.renderer;
 
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
-import kotlin.jvm.internal.AbstractC4384;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
+import kotlin.jvm.internal.AbstractC4385;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class AnnotationArgumentsRenderingPolicy {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ AnnotationArgumentsRenderingPolicy[] $VALUES;
     private final boolean includeAnnotationArguments;
     private final boolean includeEmptyAnnotationArguments;
@@ -24,10 +24,10 @@ public final class AnnotationArgumentsRenderingPolicy {
     static {
         AnnotationArgumentsRenderingPolicy[] annotationArgumentsRenderingPolicyArr$values = $values();
         $VALUES = annotationArgumentsRenderingPolicyArr$values;
-        $ENTRIES = AbstractC4363.m8876(annotationArgumentsRenderingPolicyArr$values);
+        $ENTRIES = AbstractC4364.m8866(annotationArgumentsRenderingPolicyArr$values);
     }
 
-    public /* synthetic */ AnnotationArgumentsRenderingPolicy(String str, int i, boolean z, boolean z2, int i2, AbstractC4384 abstractC4384) {
+    public /* synthetic */ AnnotationArgumentsRenderingPolicy(String str, int i, boolean z, boolean z2, int i2, AbstractC4385 abstractC4385) {
         this(str, i, (i2 & 1) != 0 ? false : z, (i2 & 2) != 0 ? false : z2);
     }
 

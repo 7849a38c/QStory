@@ -1,19 +1,19 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.DexIndexOverflowException;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.rop.type.Type;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.TreeMap;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class TypeIdsSection extends UniformItemSection {
     private final TreeMap<Type, TypeIdItem> typeIds;
@@ -26,7 +26,7 @@ public final class TypeIdsSection extends UniformItemSection {
     @Override // com.android.dx.dex.file.UniformItemSection
     public IndexedItem get(Constant constant) {
         if (constant == null) {
-            C2632.m5298("cst == null");
+            C2633.m5343("cst == null");
             return null;
         }
         throwIfNotPrepared();
@@ -34,13 +34,13 @@ public final class TypeIdsSection extends UniformItemSection {
         if (typeIdItem != null) {
             return typeIdItem;
         }
-        C4210.m8614(constant, "not found: ");
+        C4211.m8604(constant, "not found: ");
         return null;
     }
 
     public int indexOf(Type type) {
         if (type == null) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
             return 0;
         }
         throwIfNotPrepared();
@@ -48,7 +48,7 @@ public final class TypeIdsSection extends UniformItemSection {
         if (typeIdItem != null) {
             return typeIdItem.getIndex();
         }
-        C4210.m8614(type, "not found: ");
+        C4211.m8604(type, "not found: ");
         return 0;
     }
 
@@ -90,7 +90,7 @@ public final class TypeIdsSection extends UniformItemSection {
         }
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(4, "type_ids_size:   " + Hex.u4(size));
-            AbstractC2442.m4552(fileOffset, new StringBuilder("type_ids_off:    "), annotatedOutput, 4);
+            AbstractC2442.m4563(fileOffset, new StringBuilder("type_ids_off:    "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(size);
         annotatedOutput.writeInt(fileOffset);
@@ -100,7 +100,7 @@ public final class TypeIdsSection extends UniformItemSection {
         if (cstType != null) {
             return indexOf(cstType.getClassType());
         }
-        C2632.m5298("type == null");
+        C2633.m5343("type == null");
         return 0;
     }
 

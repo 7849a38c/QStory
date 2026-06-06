@@ -9,10 +9,10 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import p286.InterfaceC8392;
-import top.suzhelan.qstory.hook.item.C5919;
+import p286.InterfaceC8393;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class GlideException extends Exception {
     private static final StackTraceElement[] EMPTY_ELEMENTS = new StackTraceElement[0];
@@ -22,7 +22,7 @@ public final class GlideException extends Exception {
     private DataSource dataSource;
     private String detailMessage;
     private Exception exception;
-    private InterfaceC8392 key;
+    private InterfaceC8393 key;
 
     public GlideException(String str, List<Throwable> list) {
         this.detailMessage = str;
@@ -45,7 +45,7 @@ public final class GlideException extends Exception {
         try {
             appendCausesWrapped(list, appendable);
         } catch (IOException e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
         }
     }
 
@@ -69,13 +69,13 @@ public final class GlideException extends Exception {
         try {
             appendable.append(th.getClass().toString()).append(": ").append(th.getMessage()).append('\n');
         } catch (IOException unused) {
-            C5919.m11252(th);
+            C5925.m11313(th);
         }
     }
 
     private void printStackTrace(Appendable appendable) {
         appendExceptionMessage(this, appendable);
-        appendCauses(getCauses(), new C3002(appendable));
+        appendCauses(getCauses(), new C3003(appendable));
     }
 
     public List<Throwable> getCauses() {
@@ -137,8 +137,8 @@ public final class GlideException extends Exception {
         }
     }
 
-    public void setLoggingDetails(InterfaceC8392 interfaceC8392, DataSource dataSource, Class<?> cls) {
-        this.key = interfaceC8392;
+    public void setLoggingDetails(InterfaceC8393 interfaceC8393, DataSource dataSource, Class<?> cls) {
+        this.key = interfaceC8393;
         this.dataSource = dataSource;
         this.dataClass = cls;
     }
@@ -147,8 +147,8 @@ public final class GlideException extends Exception {
         this.exception = exc;
     }
 
-    public void setLoggingDetails(InterfaceC8392 interfaceC8392, DataSource dataSource) {
-        setLoggingDetails(interfaceC8392, dataSource, null);
+    public void setLoggingDetails(InterfaceC8393 interfaceC8393, DataSource dataSource) {
+        setLoggingDetails(interfaceC8393, dataSource, null);
     }
 
     public GlideException(String str, Throwable th) {

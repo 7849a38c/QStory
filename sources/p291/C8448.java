@@ -1,35 +1,38 @@
 package p291;
 
-import com.alibaba.fastjson2.JSONException;
-import java.lang.reflect.InvocationTargetException;
-import p144.C7546;
+import com.alibaba.fastjson2.AbstractC2897;
+import java.lang.reflect.Type;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子兰哲世苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8448 extends AbstractC8441 {
-    @Override // p291.AbstractC8502
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo13976(Object obj) {
-        String str = this.f23627;
-        try {
-            return this.f23612.invoke(obj, null);
-        } catch (IllegalAccessException e) {
-            e = e;
-            C7546.m12746("invoke getter method error, ", str, e);
-            return null;
-        } catch (IllegalArgumentException e2) {
-            e = e2;
-            C7546.m12746("invoke getter method error, ", str, e);
-            return null;
-        } catch (InvocationTargetException e3) {
-            e = e3;
-            Throwable cause = e.getCause();
-            String str2 = "invoke getter method error, " + str;
-            if (cause != null) {
-                e = cause;
-            }
-            throw new JSONException(str2, e);
+public final class C8448 extends AbstractC8451 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final boolean f23387;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C8448 f23386 = new C8448(false);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final C8448 f23385 = new C8448(true);
+
+    public C8448(boolean z) {
+        this.f23387 = z;
+    }
+
+    @Override // p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        if (obj == null) {
+            abstractC2897.mo5967();
+            return;
+        }
+        String string = obj.toString();
+        if (this.f23387) {
+            abstractC2897.mo6009(string);
+        } else {
+            abstractC2897.mo6017(string);
         }
     }
 }

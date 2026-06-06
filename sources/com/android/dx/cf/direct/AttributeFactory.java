@@ -1,6 +1,6 @@
 package com.android.dx.cf.direct;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.attrib.RawAttribute;
 import com.android.dx.cf.iface.Attribute;
 import com.android.dx.cf.iface.ParseException;
@@ -9,9 +9,9 @@ import com.android.dx.rop.cst.ConstantPool;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AttributeFactory {
     public static final int CTX_CLASS = 0;
@@ -24,11 +24,11 @@ public class AttributeFactory {
         String str;
         CstString cstString = null;
         if (directClassFile == null) {
-            C2632.m5298("cf == null");
+            C2633.m5343("cf == null");
             return null;
         }
         if (i < 0 || i >= 4) {
-            C5919.m11249("bad context");
+            C5925.m11310("bad context");
             return null;
         }
         try {

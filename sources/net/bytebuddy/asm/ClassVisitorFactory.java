@@ -39,7 +39,7 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public abstract class ClassVisitorFactory<T> {
@@ -49,7 +49,7 @@ public abstract class ClassVisitorFactory<T> {
     private static final String WRAP = "wrap";
     private final Class<?> type;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class AttributeTranslator implements ByteCodeAppender {
         protected static final String NAME = "attribute";
@@ -104,11 +104,11 @@ public abstract class ClassVisitorFactory<T> {
         }
 
         public int hashCode() {
-            return this.targetWrapper.hashCode() + AbstractC2442.m4574(this.sourceWrapper, AbstractC2442.m4559(AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.sourceAttribute), 31, this.targetAttribute), 31);
+            return this.targetWrapper.hashCode() + AbstractC2442.m4584(this.sourceWrapper, AbstractC2442.m4569(AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.sourceAttribute), 31, this.targetAttribute), 31);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ConstantArrayTranslator implements ByteCodeAppender {
         protected static final String NAME = "constants";
@@ -164,7 +164,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ConstantDynamicTranslator implements ByteCodeAppender {
         protected static final String NAME = "constantDyanmic";
@@ -237,11 +237,11 @@ public abstract class ClassVisitorFactory<T> {
         }
 
         public int hashCode() {
-            return this.targetHandle.hashCode() + AbstractC2442.m4559(AbstractC2442.m4559(AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.sourceConstantDynamic), 31, this.targetConstantDynamic), 31, this.sourceHandle);
+            return this.targetHandle.hashCode() + AbstractC2442.m4569(AbstractC2442.m4569(AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.sourceConstantDynamic), 31, this.targetConstantDynamic), 31, this.sourceHandle);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ConstantTranslator implements ByteCodeAppender {
         protected static final String NAME = "constant";
@@ -477,7 +477,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class CreateClassVisitorFactory<S> implements PrivilegedAction<ClassVisitorFactory<S>> {
         private final ByteBuddy byteBuddy;
@@ -500,7 +500,7 @@ public abstract class ClassVisitorFactory<T> {
         }
 
         public int hashCode() {
-            return this.byteBuddy.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.classVisitor);
+            return this.byteBuddy.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.classVisitor);
         }
 
         /* JADX WARN: Removed duplicated region for block: B:109:0x05ae A[Catch: Exception -> 0x0293, TryCatch #5 {Exception -> 0x0293, blocks: (B:44:0x0254, B:48:0x029b, B:49:0x02a3, B:52:0x02ab, B:54:0x02e5, B:132:0x06d1, B:58:0x0313, B:59:0x0335, B:61:0x0338, B:63:0x033e, B:65:0x0342, B:105:0x05a6, B:122:0x0603, B:124:0x0617, B:127:0x0633, B:129:0x065f, B:131:0x06b4, B:120:0x05f3, B:109:0x05ae, B:111:0x05b4, B:69:0x0392, B:71:0x039c, B:73:0x03a2, B:75:0x03e9, B:77:0x03f1, B:78:0x042f, B:80:0x0439, B:82:0x043d, B:83:0x047b, B:85:0x0485, B:87:0x0489, B:88:0x04bd, B:90:0x04c5, B:93:0x04cb, B:95:0x04db, B:96:0x0513, B:97:0x054d, B:99:0x055b, B:102:0x0567, B:104:0x0590, B:133:0x06f6, B:134:0x075c), top: B:166:0x0254 }] */
@@ -521,7 +521,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class FrameTranslator implements ByteCodeAppender {
         protected static final String NAME = "frames";
@@ -604,11 +604,11 @@ public abstract class ClassVisitorFactory<T> {
         }
 
         public int hashCode() {
-            return this.targetLabel.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.sourceLabel);
+            return this.targetLabel.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.sourceLabel);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class HandleTranslator implements ByteCodeAppender {
         protected static final String NAME = "handle";
@@ -662,11 +662,11 @@ public abstract class ClassVisitorFactory<T> {
         }
 
         public int hashCode() {
-            return this.targetHandle.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.sourceHandle);
+            return this.targetHandle.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.sourceHandle);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class LabelArrayTranslator implements ByteCodeAppender {
         protected static final String NAME = "labels";
@@ -730,11 +730,11 @@ public abstract class ClassVisitorFactory<T> {
         }
 
         public int hashCode() {
-            return this.targetLabel.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.sourceLabel);
+            return this.targetLabel.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.sourceLabel);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class LabelTranslator implements ByteCodeAppender {
         protected static final String NAME = "label";
@@ -791,7 +791,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class NullCheckedConstruction implements ByteCodeAppender {
         private final Class<?> type;
@@ -829,7 +829,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class TypePathTranslator implements ByteCodeAppender {
         protected static final String NAME = "typePath";
@@ -872,7 +872,7 @@ public abstract class ClassVisitorFactory<T> {
         }
 
         public int hashCode() {
-            return this.targetTypePath.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.sourceTypePath);
+            return this.targetTypePath.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.sourceTypePath);
         }
     }
 

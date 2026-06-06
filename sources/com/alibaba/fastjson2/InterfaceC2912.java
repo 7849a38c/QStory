@@ -1,120 +1,177 @@
 package com.alibaba.fastjson2;
 
-import com.alibaba.fastjson2.util.AbstractC2848;
+import androidx.profileinstaller.AbstractC2442;
+import com.alibaba.fastjson2.util.AbstractC2854;
+import java.util.Arrays;
+import java.util.function.Function;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC2912 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    static int m6304(byte[] bArr, int i, byte[] bArr2) {
-        int i2;
-        int i3;
-        int length = bArr2.length;
-        if (length <= 47) {
-            i3 = i + 1;
-            bArr[i] = (byte) (length + 73);
-        } else if (length <= 2047) {
-            bArr[i] = 121;
-            AbstractC2848.m5715(bArr, i + 1, (short) (length + 14336));
-            i3 = i + 3;
-        } else {
-            if (length <= 262143) {
-                AbstractC2848.m5717(i, bArr, 2034499584 + length);
-                i2 = i + 4;
-            } else {
-                AbstractC2848.m5715(bArr, i, (short) 31048);
-                AbstractC2848.m5717(i + 2, bArr, length);
-                i2 = i + 6;
-            }
-            i3 = i2;
-        }
-        System.arraycopy(bArr2, 0, bArr, i3, bArr2.length);
-        return i3 + length;
+    static boolean m6353(int i) {
+        return (i & 248) == 64;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    static int m6305(int i, byte[] bArr, int i2) {
-        boolean z = i2 <= 15;
-        int i3 = i + 1;
-        bArr[i] = z ? (byte) (i2 - 108) : (byte) -92;
-        return !z ? m6308(i3, bArr, i2) : i3;
+    static boolean m6354(int i) {
+        return (i & 248) == 192;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    static int m6306(byte[] bArr, int i, float f) {
-        int i2 = (int) f;
-        if (i2 == f && ((262144 + i2) & (-524288)) == 0) {
-            bArr[i] = -74;
-            return m6308(i + 1, bArr, i2);
+    static byte[] m6355(String str) {
+        byte[] bArr;
+        int length;
+        int i = 0;
+        if (str == null) {
+            return new byte[]{-81};
         }
-        bArr[i] = -73;
-        AbstractC2848.m5717(i + 1, bArr, Float.floatToIntBits(f));
-        return i + 5;
+        if (AbstractC2854.f8918 == 8) {
+            char[] cArrM5770 = AbstractC2854.m5770(str);
+            int length2 = cArrM5770.length;
+            if (length2 <= 47) {
+                for (char c : cArrM5770) {
+                    if (c <= 127) {
+                    }
+                }
+                byte[] bArr2 = new byte[cArrM5770.length + 1];
+                bArr2[0] = (byte) (length2 + 73);
+                while (i < length2) {
+                    int i2 = i + 1;
+                    bArr2[i2] = (byte) cArrM5770[i];
+                    i = i2;
+                }
+                return bArr2;
+            }
+        } else {
+            Function function = AbstractC2854.f8927;
+            if (function != null && AbstractC2854.f8926.applyAsInt(str) == 0 && (length = (bArr = (byte[]) function.apply(str)).length) <= 47) {
+                byte[] bArr3 = new byte[bArr.length + 1];
+                bArr3[0] = (byte) (length + 73);
+                System.arraycopy(bArr, 0, bArr3, 1, bArr.length);
+                return bArr3;
+            }
+        }
+        C2896 c2896 = new C2896(new C2895(AbstractC2933.f9294));
+        try {
+            c2896.mo6017(str);
+            byte[] bArrCopyOf = Arrays.copyOf(c2896.f9159, c2896.f9169);
+            c2896.close();
+            return bArrCopyOf;
+        } catch (Throwable th) {
+            try {
+                c2896.close();
+            } catch (Throwable th2) {
+                th.addSuppressed(th2);
+            }
+            throw th;
+        }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    static int m6307(byte[] bArr, int i, double d) {
-        if (d == 0.0d || d == 1.0d) {
-            bArr[i] = d == 0.0d ? (byte) -78 : (byte) -77;
-            return i + 1;
-        }
-        if (d >= -2.147483648E9d && d <= 2.147483647E9d) {
-            long j = (long) d;
-            if (j == d) {
-                bArr[i] = -76;
-                return m6309(j, bArr, i + 1);
-            }
-        }
-        bArr[i] = -75;
-        AbstractC2848.m5704(Double.doubleToLongBits(d), bArr, i + 1);
-        return i + 9;
+    static boolean m6356(int i) {
+        return (i & 240) == 48;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    static int m6308(int i, byte[] bArr, int i2) {
-        if (((i2 + 16) & (-64)) == 0) {
-            int i3 = i + 1;
-            bArr[i] = (byte) i2;
-            return i3;
+    static String m6357(byte b) {
+        if (b == 72) {
+            return AbstractC2442.m4576(new StringBuilder("INT32 "), b);
         }
-        if (((i2 + 2048) & (-4096)) == 0) {
-            AbstractC2848.m5715(bArr, i, (short) (i2 + 14336));
-            return i + 2;
+        if (b == 127) {
+            return AbstractC2442.m4576(new StringBuilder("SYMBOL "), b);
         }
-        if (((262144 + i2) & (-524288)) == 0) {
-            bArr[i] = (byte) ((i2 >> 16) + 68);
-            AbstractC2848.m5715(bArr, i + 1, (short) i2);
-            return i + 3;
+        switch (b) {
+            case -111:
+                return AbstractC2442.m4576(new StringBuilder("BINARY "), b);
+            case -110:
+                return AbstractC2442.m4576(new StringBuilder("TYPED_ANY "), b);
+            case -109:
+                return AbstractC2442.m4576(new StringBuilder("REFERENCE "), b);
+            default:
+                switch (b) {
+                    case -91:
+                        return AbstractC2442.m4576(new StringBuilder("OBJECT_END "), b);
+                    case -90:
+                        return AbstractC2442.m4576(new StringBuilder("OBJECT "), b);
+                    case -89:
+                        return AbstractC2442.m4576(new StringBuilder("LOCAL_TIME "), b);
+                    case -88:
+                        return AbstractC2442.m4576(new StringBuilder("LOCAL_DATETIME "), b);
+                    case -87:
+                        return AbstractC2442.m4576(new StringBuilder("LOCAL_DATE "), b);
+                    case -86:
+                        return AbstractC2442.m4576(new StringBuilder("TIMESTAMP_WITH_TIMEZONE "), b);
+                    case -85:
+                        return AbstractC2442.m4576(new StringBuilder("TIMESTAMP_MILLIS "), b);
+                    case -84:
+                        return AbstractC2442.m4576(new StringBuilder("TIMESTAMP_SECONDS "), b);
+                    case -83:
+                        return AbstractC2442.m4576(new StringBuilder("TIMESTAMP_MINUTES "), b);
+                    case -82:
+                        return AbstractC2442.m4576(new StringBuilder("TIMESTAMP "), b);
+                    case -81:
+                        return AbstractC2442.m4576(new StringBuilder("NULL "), b);
+                    case -80:
+                        return AbstractC2442.m4576(new StringBuilder("FALSE "), b);
+                    case -79:
+                        return AbstractC2442.m4576(new StringBuilder("TRUE "), b);
+                    case -78:
+                    case -77:
+                    case -76:
+                    case -75:
+                        return AbstractC2442.m4576(new StringBuilder("DOUBLE "), b);
+                    case -74:
+                    case -73:
+                        return AbstractC2442.m4576(new StringBuilder("FLOAT "), b);
+                    case -72:
+                    case -71:
+                        return AbstractC2442.m4576(new StringBuilder("DECIMAL "), b);
+                    case -70:
+                    case -69:
+                        return AbstractC2442.m4576(new StringBuilder("BIGINT "), b);
+                    case -68:
+                        return AbstractC2442.m4576(new StringBuilder("INT16 "), b);
+                    case -67:
+                        return AbstractC2442.m4576(new StringBuilder("INT8 "), b);
+                    case -66:
+                    case -65:
+                        return AbstractC2442.m4576(new StringBuilder("INT64 "), b);
+                    default:
+                        switch (b) {
+                            case 122:
+                                return AbstractC2442.m4576(new StringBuilder("STR_UTF8 "), b);
+                            case 123:
+                                return AbstractC2442.m4576(new StringBuilder("STR_UTF16 "), b);
+                            case 124:
+                                return AbstractC2442.m4576(new StringBuilder("STR_UTF16LE "), b);
+                            case 125:
+                                return AbstractC2442.m4576(new StringBuilder("STR_UTF16BE "), b);
+                            default:
+                                return (b < -108 || b > -92) ? (b < 73 || b > 121) ? (b < -16 || b > 47) ? (b < 48 || b > 63) ? (b < 64 || b > 71) ? (b < -40 || b > -17) ? (b < -56 || b > -41) ? (b < -64 || b > -57) ? Integer.toString(b) : AbstractC2442.m4576(new StringBuilder("INT64 "), b) : AbstractC2442.m4576(new StringBuilder("INT64 "), b) : AbstractC2442.m4576(new StringBuilder("INT64 "), b) : AbstractC2442.m4576(new StringBuilder("INT32 "), b) : AbstractC2442.m4576(new StringBuilder("INT32 "), b) : AbstractC2442.m4576(new StringBuilder("INT32 "), b) : AbstractC2442.m4576(new StringBuilder("STR_ASCII "), b) : AbstractC2442.m4576(new StringBuilder("ARRAY "), b);
+                        }
+                }
         }
-        bArr[i] = 72;
-        AbstractC2848.m5717(i + 1, bArr, i2);
-        return i + 5;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    static int m6309(long j, byte[] bArr, int i) {
-        if (j >= -8 && j <= 15) {
-            int i2 = i + 1;
-            bArr[i] = (byte) (j - 32);
-            return i2;
-        }
-        if (((2048 + j) & (-4096)) == 0) {
-            AbstractC2848.m5715(bArr, i, (short) (j - 12288));
-            return i + 2;
-        }
-        if (((262144 + j) & (-524288)) == 0) {
-            bArr[i] = (byte) ((j >> 16) - 60);
-            AbstractC2848.m5715(bArr, i + 1, (short) j);
-            return i + 3;
-        }
-        if (((2147483648L + j) & (-4294967296L)) == 0) {
-            bArr[i] = -65;
-            AbstractC2848.m5717(i + 1, bArr, (int) j);
-            return i + 5;
-        }
-        bArr[i] = -66;
-        AbstractC2848.m5704(j, bArr, i + 1);
-        return i + 9;
+    static boolean m6358(int i) {
+        return ((i + 56) & 240) == 0;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    static boolean m6359(int i) {
+        return i >= -40 && i <= -17;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    static boolean m6360(int i) {
+        return i >= -16 && i <= 72;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    static boolean m6361(int i) {
+        return i >= -16 && i <= 47;
     }
 }

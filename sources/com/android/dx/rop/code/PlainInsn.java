@@ -1,6 +1,6 @@
 package com.android.dx.rop.code;
 
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstInteger;
@@ -8,22 +8,22 @@ import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import com.android.dx.rop.type.TypeList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PlainInsn extends Insn {
     public PlainInsn(Rop rop, SourcePosition sourcePosition, RegisterSpec registerSpec, RegisterSpecList registerSpecList) {
         super(rop, sourcePosition, registerSpec, registerSpecList);
         int branchingness = rop.getBranchingness();
         if (branchingness == 5 || branchingness == 6) {
-            C2941.m6334(rop.getBranchingness(), "opcode with invalid branchingness: ");
+            C2942.m6392(rop.getBranchingness(), "opcode with invalid branchingness: ");
             throw null;
         }
         if (registerSpec == null || rop.getBranchingness() == 1) {
             return;
         }
-        C5919.m11249("can't mix branchingness with result");
+        C5925.m11310("can't mix branchingness with result");
         throw null;
     }
 

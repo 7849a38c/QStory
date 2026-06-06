@@ -1,260 +1,161 @@
 package p129;
 
-import android.graphics.Matrix;
 import android.graphics.Paint;
-import androidx.collection.C0257;
-import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5919;
+import androidx.appcompat.widget.C0137;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰世哲苏楪.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子兰世哲苏楪.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7500 extends AbstractC7497 {
+public final class C7500 extends AbstractC7499 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public float f20354;
+    public C0137 f20338;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public float f20355;
+    public float f20339;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public float f20356;
+    public C0137 f20340;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public float f20357;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+    public float f20341;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ArrayList f20358;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Matrix f20359;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public Paint.Join f20342;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public float f20360;
+    public float f20343;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public float f20361;
+    public float f20344;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public String f20362;
+    public float f20345;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public Paint.Cap f20346;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public float f20363;
+    public float f20347;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final Matrix f20364;
+    public float f20348;
 
-    public C7500(C7500 c7500, C0257 c0257) {
-        AbstractC7498 c7495;
-        this.f20359 = new Matrix();
-        this.f20358 = new ArrayList();
-        this.f20357 = 0.0f;
-        this.f20356 = 0.0f;
-        this.f20355 = 0.0f;
-        this.f20354 = 1.0f;
-        this.f20361 = 1.0f;
-        this.f20360 = 0.0f;
-        this.f20363 = 0.0f;
-        Matrix matrix = new Matrix();
-        this.f20364 = matrix;
-        this.f20362 = null;
-        this.f20357 = c7500.f20357;
-        this.f20356 = c7500.f20356;
-        this.f20355 = c7500.f20355;
-        this.f20354 = c7500.f20354;
-        this.f20361 = c7500.f20361;
-        this.f20360 = c7500.f20360;
-        this.f20363 = c7500.f20363;
-        String str = c7500.f20362;
-        this.f20362 = str;
-        if (str != null) {
-            c0257.put(str, this);
-        }
-        matrix.set(c7500.f20364);
-        ArrayList arrayList = c7500.f20358;
-        for (int i = 0; i < arrayList.size(); i++) {
-            Object obj = arrayList.get(i);
-            if (obj instanceof C7500) {
-                this.f20358.add(new C7500((C7500) obj, c0257));
-            } else {
-                if (obj instanceof C7499) {
-                    C7499 c7499 = (C7499) obj;
-                    C7499 c74992 = new C7499(c7499);
-                    c74992.f20344 = 0.0f;
-                    c74992.f20349 = 1.0f;
-                    c74992.f20348 = 1.0f;
-                    c74992.f20352 = 0.0f;
-                    c74992.f20353 = 1.0f;
-                    c74992.f20350 = 0.0f;
-                    c74992.f20351 = Paint.Cap.BUTT;
-                    c74992.f20347 = Paint.Join.MITER;
-                    c74992.f20346 = 4.0f;
-                    c74992.f20345 = c7499.f20345;
-                    c74992.f20344 = c7499.f20344;
-                    c74992.f20349 = c7499.f20349;
-                    c74992.f20343 = c7499.f20343;
-                    c74992.f20340 = c7499.f20340;
-                    c74992.f20348 = c7499.f20348;
-                    c74992.f20352 = c7499.f20352;
-                    c74992.f20353 = c7499.f20353;
-                    c74992.f20350 = c7499.f20350;
-                    c74992.f20351 = c7499.f20351;
-                    c74992.f20347 = c7499.f20347;
-                    c74992.f20346 = c7499.f20346;
-                    c7495 = c74992;
-                } else {
-                    if (!(obj instanceof C7495)) {
-                        C5919.m11250("Unknown object in the tree!");
-                        throw null;
-                    }
-                    c7495 = new C7495((C7495) obj);
-                }
-                this.f20358.add(c7495);
-                Object obj2 = c7495.f20341;
-                if (obj2 != null) {
-                    c0257.put(obj2, c7495);
-                }
-            }
-        }
+    public float getFillAlpha() {
+        return this.f20343;
     }
 
-    public String getGroupName() {
-        return this.f20362;
+    public int getFillColor() {
+        return this.f20338.f596;
     }
 
-    public Matrix getLocalMatrix() {
-        return this.f20364;
+    public float getStrokeAlpha() {
+        return this.f20344;
     }
 
-    public float getPivotX() {
-        return this.f20356;
+    public int getStrokeColor() {
+        return this.f20340.f596;
     }
 
-    public float getPivotY() {
-        return this.f20355;
+    public float getStrokeWidth() {
+        return this.f20339;
     }
 
-    public float getRotation() {
-        return this.f20357;
+    public float getTrimPathEnd() {
+        return this.f20348;
     }
 
-    public float getScaleX() {
-        return this.f20354;
+    public float getTrimPathOffset() {
+        return this.f20345;
     }
 
-    public float getScaleY() {
-        return this.f20361;
+    public float getTrimPathStart() {
+        return this.f20347;
     }
 
-    public float getTranslateX() {
-        return this.f20360;
+    public void setFillAlpha(float f) {
+        this.f20343 = f;
     }
 
-    public float getTranslateY() {
-        return this.f20363;
+    public void setFillColor(int i) {
+        this.f20338.f596 = i;
     }
 
-    public void setPivotX(float f) {
-        if (f != this.f20356) {
-            this.f20356 = f;
-            m12693();
-        }
+    public void setStrokeAlpha(float f) {
+        this.f20344 = f;
     }
 
-    public void setPivotY(float f) {
-        if (f != this.f20355) {
-            this.f20355 = f;
-            m12693();
-        }
+    public void setStrokeColor(int i) {
+        this.f20340.f596 = i;
     }
 
-    public void setRotation(float f) {
-        if (f != this.f20357) {
-            this.f20357 = f;
-            m12693();
-        }
+    public void setStrokeWidth(float f) {
+        this.f20339 = f;
     }
 
-    public void setScaleX(float f) {
-        if (f != this.f20354) {
-            this.f20354 = f;
-            m12693();
-        }
+    public void setTrimPathEnd(float f) {
+        this.f20348 = f;
     }
 
-    public void setScaleY(float f) {
-        if (f != this.f20361) {
-            this.f20361 = f;
-            m12693();
-        }
+    public void setTrimPathOffset(float f) {
+        this.f20345 = f;
     }
 
-    public void setTranslateX(float f) {
-        if (f != this.f20360) {
-            this.f20360 = f;
-            m12693();
-        }
+    public void setTrimPathStart(float f) {
+        this.f20347 = f;
     }
 
-    public void setTranslateY(float f) {
-        if (f != this.f20363) {
-            this.f20363 = f;
-            m12693();
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m12693() {
-        Matrix matrix = this.f20364;
-        matrix.reset();
-        matrix.postTranslate(-this.f20356, -this.f20355);
-        matrix.postScale(this.f20354, this.f20361);
-        matrix.postRotate(this.f20357, 0.0f, 0.0f);
-        matrix.postTranslate(this.f20360 + this.f20356, this.f20363 + this.f20355);
-    }
-
-    @Override // p129.AbstractC7497
+    /* JADX WARN: Removed duplicated region for block: B:13:0x003a  */
+    /* JADX WARN: Removed duplicated region for block: B:7:0x001e  */
+    @Override // p129.AbstractC7498
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final boolean mo12691(int[] iArr) {
-        int i = 0;
-        boolean zMo12691 = false;
-        while (true) {
-            ArrayList arrayList = this.f20358;
-            if (i >= arrayList.size()) {
-                return zMo12691;
-            }
-            zMo12691 |= ((AbstractC7497) arrayList.get(i)).mo12691(iArr);
-            i++;
-        }
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final boolean mo12720(int[] r6) {
+        /*
+            r5 = this;
+            androidx.appcompat.widget.飘花落叶言子世苏楪哲兰 r0 = r5.f20338
+            boolean r1 = r0.m580()
+            r2 = 1
+            r3 = 0
+            if (r1 == 0) goto L1e
+            java.lang.Object r1 = r0.f594
+            android.content.res.ColorStateList r1 = (android.content.res.ColorStateList) r1
+            int r4 = r1.getDefaultColor()
+            int r1 = r1.getColorForState(r6, r4)
+            int r4 = r0.f596
+            if (r1 == r4) goto L1e
+            r0.f596 = r1
+            r0 = r2
+            goto L1f
+        L1e:
+            r0 = r3
+        L1f:
+            androidx.appcompat.widget.飘花落叶言子世苏楪哲兰 r5 = r5.f20340
+            boolean r1 = r5.m580()
+            if (r1 == 0) goto L3a
+            java.lang.Object r1 = r5.f594
+            android.content.res.ColorStateList r1 = (android.content.res.ColorStateList) r1
+            int r4 = r1.getDefaultColor()
+            int r6 = r1.getColorForState(r6, r4)
+            int r1 = r5.f596
+            if (r6 == r1) goto L3a
+            r5.f596 = r6
+            goto L3b
+        L3a:
+            r2 = r3
+        L3b:
+            r5 = r0 | r2
+            return r5
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p129.C7500.mo12720(int[]):boolean");
     }
 
-    @Override // p129.AbstractC7497
+    @Override // p129.AbstractC7498
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final boolean mo12692() {
-        int i = 0;
-        while (true) {
-            ArrayList arrayList = this.f20358;
-            if (i >= arrayList.size()) {
-                return false;
-            }
-            if (((AbstractC7497) arrayList.get(i)).mo12692()) {
-                return true;
-            }
-            i++;
-        }
-    }
-
-    public C7500() {
-        this.f20359 = new Matrix();
-        this.f20358 = new ArrayList();
-        this.f20357 = 0.0f;
-        this.f20356 = 0.0f;
-        this.f20355 = 0.0f;
-        this.f20354 = 1.0f;
-        this.f20361 = 1.0f;
-        this.f20360 = 0.0f;
-        this.f20363 = 0.0f;
-        this.f20364 = new Matrix();
-        this.f20362 = null;
+    public final boolean mo12721() {
+        return this.f20338.m580() || this.f20340.m580();
     }
 }

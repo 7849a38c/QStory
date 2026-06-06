@@ -1,33 +1,27 @@
 package p158;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲兰楪世苏.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子哲兰楪世苏.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7626 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int f20668;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int f20669;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f20670;
+    public final long f20661;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f20671;
+    public final long f20662;
 
-    public C7626(String str, int i, int i2) {
-        this.f20670 = str;
-        this.f20671 = i;
-        this.f20669 = i2;
-        this.f20668 = -1;
+    public C7626(long j, long j2) {
+        if (j2 == 0) {
+            this.f20662 = 0L;
+            this.f20661 = 1L;
+        } else {
+            this.f20662 = j;
+            this.f20661 = j2;
+        }
     }
 
-    public C7626(String str, int i, int i2, int i3) {
-        this.f20670 = str;
-        this.f20671 = i;
-        this.f20669 = i2;
-        this.f20668 = i3;
+    public final String toString() {
+        return this.f20662 + "/" + this.f20661;
     }
 }

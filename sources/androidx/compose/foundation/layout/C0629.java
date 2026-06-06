@@ -4,15 +4,15 @@ import androidx.compose.ui.layout.InterfaceC1653;
 import androidx.compose.ui.unit.LayoutDirection;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0629 implements InterfaceC0645 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f1776;
+    public final /* synthetic */ int f1777;
 
     public final String toString() {
-        switch (this.f1776) {
+        switch (this.f1777) {
             case 0:
                 return "AbsoluteArrangement#Left";
             case 1:
@@ -26,9 +26,9 @@ public final class C0629 implements InterfaceC0645 {
 
     @Override // androidx.compose.foundation.layout.InterfaceC0645
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void mo1435(InterfaceC1653 interfaceC1653, int i, int[] iArr, LayoutDirection layoutDirection, int[] iArr2) {
+    public final void mo1445(InterfaceC1653 interfaceC1653, int i, int[] iArr, LayoutDirection layoutDirection, int[] iArr2) {
         int i2 = 0;
-        switch (this.f1776) {
+        switch (this.f1777) {
             case 0:
                 int length = iArr.length;
                 int i3 = 0;

@@ -1,24 +1,104 @@
 package kotlin.reflect.jvm.internal.impl.types;
 
-import java.util.Collection;
 import java.util.List;
-import p098.C7239;
-import p253.AbstractC8189;
+import kotlin.reflect.jvm.internal.impl.types.checker.AbstractC4861;
+import p052.InterfaceC6558;
+import p098.C7232;
+import p098.C7241;
+import p101.InterfaceC7254;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4889 {
+public final class C4889 extends AbstractC4878 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public List f14205;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final InterfaceC7254 f14204;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Collection f14206;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final boolean f14205;
 
-    public C4889(Collection collection) {
-        collection.getClass();
-        this.f14206 = collection;
-        this.f14205 = AbstractC8189.m13660(C7239.f19293);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final InterfaceC6558 f14206;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final InterfaceC4873 f14207;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final List f14208;
+
+    public C4889(InterfaceC4873 interfaceC4873, List list, boolean z, InterfaceC7254 interfaceC7254, InterfaceC6558 interfaceC6558) {
+        interfaceC4873.getClass();
+        list.getClass();
+        interfaceC7254.getClass();
+        this.f14207 = interfaceC4873;
+        this.f14208 = list;
+        this.f14205 = z;
+        this.f14204 = interfaceC7254;
+        this.f14206 = interfaceC6558;
+        if (!(interfaceC7254 instanceof C7232) || (interfaceC7254 instanceof C7241)) {
+            return;
+        }
+        throw new IllegalStateException("SimpleTypeImpl should not be created for error type: " + interfaceC7254 + '\n' + interfaceC4873);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4882
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪 */
+    public final AbstractC4882 mo9721(AbstractC4861 abstractC4861) {
+        abstractC4861.getClass();
+        AbstractC4878 abstractC4878 = (AbstractC4878) this.f14206.invoke(abstractC4861);
+        return abstractC4878 == null ? this : abstractC4878;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4882
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
+    public final InterfaceC4873 mo9722() {
+        return this.f14207;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4882
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
+    public final C4874 mo9723() {
+        C4874.f14175.getClass();
+        return C4874.f14176;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4882
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲 */
+    public final InterfaceC7254 mo9724() {
+        return this.f14204;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4882
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰 */
+    public final boolean mo9725() {
+        return this.f14205;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4882
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
+    public final List mo9726() {
+        return this.f14208;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4878
+    /* JADX INFO: renamed from: 飘花落叶言子苏世兰哲楪 */
+    public final AbstractC4878 mo9770(C4874 c4874) {
+        c4874.getClass();
+        return c4874.isEmpty() ? this : new C4888(this, c4874);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4878
+    /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲 */
+    public final AbstractC4878 mo9731(boolean z) {
+        return z == this.f14205 ? this : z ? new C4879(this, 1) : new C4879(this, 0);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4914
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
+    public final AbstractC4914 mo9721(AbstractC4861 abstractC4861) {
+        abstractC4861.getClass();
+        AbstractC4878 abstractC4878 = (AbstractC4878) this.f14206.invoke(abstractC4861);
+        return abstractC4878 == null ? this : abstractC4878;
     }
 }

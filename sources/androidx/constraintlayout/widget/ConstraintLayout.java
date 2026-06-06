@@ -17,93 +17,93 @@ import androidx.constraintlayout.core.widgets.ConstraintAnchor$Type;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
-import kotlin.reflect.jvm.internal.impl.types.C4870;
+import kotlin.reflect.jvm.internal.impl.types.C4871;
 import net.bytebuddy.jar.asm.Opcodes;
 import org.xmlpull.v1.XmlPullParserException;
-import p199.AbstractC7851;
-import p199.AbstractC7853;
-import p199.AbstractC7861;
-import p199.AbstractC7863;
-import p199.C7850;
-import p199.C7857;
-import p199.C7862;
-import p199.C7864;
+import p199.AbstractC7852;
+import p199.AbstractC7854;
+import p199.AbstractC7862;
+import p199.AbstractC7864;
+import p199.C7851;
+import p199.C7858;
+import p199.C7863;
 import p199.C7865;
-import p203.C7877;
+import p199.C7866;
 import p203.C7878;
-import p203.C7888;
-import p206.C7910;
+import p203.C7879;
+import p203.C7889;
+import p206.C7911;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ConstraintLayout extends ViewGroup {
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public static C7857 f6380;
+    public static C7858 f6381;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public final C7865 f6381;
+    public final C7866 f6382;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public final SparseArray f6382;
+    public final SparseArray f6383;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public HashMap f6383;
+    public HashMap f6384;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public int f6384;
+    public int f6385;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public C4870 f6385;
+    public C4871 f6386;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public C7862 f6386;
+    public C7863 f6387;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public int f6387;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public int f6388;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public int f6389;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public boolean f6389;
+    public boolean f6390;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public int f6390;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public int f6391;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public int f6392;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public int f6393;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final ArrayList f6393;
+    public final ArrayList f6394;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C7877 f6394;
+    public final C7878 f6395;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final SparseArray f6395;
+    public final SparseArray f6396;
 
     public ConstraintLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f6395 = new SparseArray();
-        this.f6393 = new ArrayList(4);
-        this.f6394 = new C7877();
+        this.f6396 = new SparseArray();
+        this.f6394 = new ArrayList(4);
+        this.f6395 = new C7878();
+        this.f6389 = 0;
         this.f6388 = 0;
-        this.f6387 = 0;
-        this.f6391 = Integer.MAX_VALUE;
         this.f6392 = Integer.MAX_VALUE;
-        this.f6389 = true;
-        this.f6390 = 257;
+        this.f6393 = Integer.MAX_VALUE;
+        this.f6390 = true;
+        this.f6391 = 257;
+        this.f6387 = null;
         this.f6386 = null;
-        this.f6385 = null;
-        this.f6384 = -1;
-        this.f6383 = new HashMap();
-        this.f6382 = new SparseArray();
-        this.f6381 = new C7865(this, this);
-        m3917(attributeSet, 0);
+        this.f6385 = -1;
+        this.f6384 = new HashMap();
+        this.f6383 = new SparseArray();
+        this.f6382 = new C7866(this, this);
+        m3927(attributeSet, 0);
     }
 
     private int getPaddingWidth() {
@@ -112,100 +112,100 @@ public class ConstraintLayout extends ViewGroup {
         return iMax2 > 0 ? iMax2 : iMax;
     }
 
-    public static C7857 getSharedValues() {
-        if (f6380 == null) {
-            C7857 c7857 = new C7857();
+    public static C7858 getSharedValues() {
+        if (f6381 == null) {
+            C7858 c7858 = new C7858();
             new SparseIntArray();
             new HashMap();
-            f6380 = c7857;
+            f6381 = c7858;
         }
-        return f6380;
+        return f6381;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C7850 m3913() {
-        C7850 c7850 = new C7850(-2, -2);
-        c7850.f21444 = -1;
-        c7850.f21443 = -1;
-        c7850.f21442 = -1.0f;
-        c7850.f21441 = true;
-        c7850.f21440 = -1;
-        c7850.f21439 = -1;
-        c7850.f21458 = -1;
-        c7850.f21457 = -1;
-        c7850.f21461 = -1;
-        c7850.f21462 = -1;
-        c7850.f21459 = -1;
-        c7850.f21460 = -1;
-        c7850.f21452 = -1;
-        c7850.f21451 = -1;
-        c7850.f21455 = -1;
-        c7850.f21456 = -1;
-        c7850.f21453 = 0;
-        c7850.f21454 = 0.0f;
-        c7850.f21446 = -1;
-        c7850.f21445 = -1;
-        c7850.f21449 = -1;
-        c7850.f21450 = -1;
-        c7850.f21447 = Integer.MIN_VALUE;
-        c7850.f21448 = Integer.MIN_VALUE;
-        c7850.f21432 = Integer.MIN_VALUE;
-        c7850.f21431 = Integer.MIN_VALUE;
-        c7850.f21430 = Integer.MIN_VALUE;
-        c7850.f21429 = Integer.MIN_VALUE;
-        c7850.f21428 = Integer.MIN_VALUE;
-        c7850.f21427 = 0;
-        c7850.f21438 = 0.5f;
-        c7850.f21437 = 0.5f;
-        c7850.f21436 = null;
-        c7850.f21435 = -1.0f;
-        c7850.f21434 = -1.0f;
-        c7850.f21433 = 0;
-        c7850.f21424 = 0;
-        c7850.f21423 = 0;
-        c7850.f21426 = 0;
-        c7850.f21425 = 0;
-        c7850.f21421 = 0;
-        c7850.f21422 = 0;
-        c7850.f21418 = 0;
-        c7850.f21417 = 1.0f;
-        c7850.f21420 = 1.0f;
-        c7850.f21419 = -1;
-        c7850.f21415 = -1;
-        c7850.f21416 = -1;
-        c7850.f21478 = false;
-        c7850.f21477 = false;
-        c7850.f21481 = null;
-        c7850.f21482 = 0;
-        c7850.f21479 = true;
-        c7850.f21480 = true;
-        c7850.f21468 = false;
-        c7850.f21467 = false;
-        c7850.f21466 = false;
-        c7850.f21465 = -1;
-        c7850.f21464 = -1;
-        c7850.f21463 = -1;
-        c7850.f21475 = -1;
-        c7850.f21476 = Integer.MIN_VALUE;
-        c7850.f21472 = Integer.MIN_VALUE;
-        c7850.f21471 = 0.5f;
-        c7850.f21470 = new C7878();
-        return c7850;
+    public static C7851 m3923() {
+        C7851 c7851 = new C7851(-2, -2);
+        c7851.f21441 = -1;
+        c7851.f21440 = -1;
+        c7851.f21439 = -1.0f;
+        c7851.f21438 = true;
+        c7851.f21437 = -1;
+        c7851.f21436 = -1;
+        c7851.f21455 = -1;
+        c7851.f21454 = -1;
+        c7851.f21458 = -1;
+        c7851.f21459 = -1;
+        c7851.f21456 = -1;
+        c7851.f21457 = -1;
+        c7851.f21449 = -1;
+        c7851.f21448 = -1;
+        c7851.f21452 = -1;
+        c7851.f21453 = -1;
+        c7851.f21450 = 0;
+        c7851.f21451 = 0.0f;
+        c7851.f21443 = -1;
+        c7851.f21442 = -1;
+        c7851.f21446 = -1;
+        c7851.f21447 = -1;
+        c7851.f21444 = Integer.MIN_VALUE;
+        c7851.f21445 = Integer.MIN_VALUE;
+        c7851.f21429 = Integer.MIN_VALUE;
+        c7851.f21428 = Integer.MIN_VALUE;
+        c7851.f21427 = Integer.MIN_VALUE;
+        c7851.f21426 = Integer.MIN_VALUE;
+        c7851.f21425 = Integer.MIN_VALUE;
+        c7851.f21424 = 0;
+        c7851.f21435 = 0.5f;
+        c7851.f21434 = 0.5f;
+        c7851.f21433 = null;
+        c7851.f21432 = -1.0f;
+        c7851.f21431 = -1.0f;
+        c7851.f21430 = 0;
+        c7851.f21421 = 0;
+        c7851.f21420 = 0;
+        c7851.f21423 = 0;
+        c7851.f21422 = 0;
+        c7851.f21418 = 0;
+        c7851.f21419 = 0;
+        c7851.f21415 = 0;
+        c7851.f21414 = 1.0f;
+        c7851.f21417 = 1.0f;
+        c7851.f21416 = -1;
+        c7851.f21412 = -1;
+        c7851.f21413 = -1;
+        c7851.f21475 = false;
+        c7851.f21474 = false;
+        c7851.f21478 = null;
+        c7851.f21479 = 0;
+        c7851.f21476 = true;
+        c7851.f21477 = true;
+        c7851.f21465 = false;
+        c7851.f21464 = false;
+        c7851.f21463 = false;
+        c7851.f21462 = -1;
+        c7851.f21461 = -1;
+        c7851.f21460 = -1;
+        c7851.f21472 = -1;
+        c7851.f21473 = Integer.MIN_VALUE;
+        c7851.f21469 = Integer.MIN_VALUE;
+        c7851.f21468 = 0.5f;
+        c7851.f21467 = new C7879();
+        return c7851;
     }
 
     @Override // android.view.ViewGroup
     public final boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return layoutParams instanceof C7850;
+        return layoutParams instanceof C7851;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void dispatchDraw(Canvas canvas) {
         Object tag;
         int size;
-        ArrayList arrayList = this.f6393;
+        ArrayList arrayList = this.f6394;
         if (arrayList != null && (size = arrayList.size()) > 0) {
             for (int i = 0; i < size; i++) {
-                ((AbstractC7853) arrayList.get(i)).getClass();
+                ((AbstractC7854) arrayList.get(i)).getClass();
             }
         }
         super.dispatchDraw(canvas);
@@ -244,357 +244,357 @@ public class ConstraintLayout extends ViewGroup {
 
     @Override // android.view.View
     public final void forceLayout() {
-        this.f6389 = true;
+        this.f6390 = true;
         super.forceLayout();
     }
 
     @Override // android.view.ViewGroup
     public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateDefaultLayoutParams() {
-        return m3913();
+        return m3923();
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
         Context context = getContext();
-        C7850 c7850 = new C7850(context, attributeSet);
-        c7850.f21444 = -1;
-        c7850.f21443 = -1;
-        c7850.f21442 = -1.0f;
-        c7850.f21441 = true;
-        c7850.f21440 = -1;
-        c7850.f21439 = -1;
-        c7850.f21458 = -1;
-        c7850.f21457 = -1;
-        c7850.f21461 = -1;
-        c7850.f21462 = -1;
-        c7850.f21459 = -1;
-        c7850.f21460 = -1;
-        c7850.f21452 = -1;
-        c7850.f21451 = -1;
-        c7850.f21455 = -1;
-        c7850.f21456 = -1;
-        c7850.f21453 = 0;
-        c7850.f21454 = 0.0f;
-        c7850.f21446 = -1;
-        c7850.f21445 = -1;
-        c7850.f21449 = -1;
-        c7850.f21450 = -1;
-        c7850.f21447 = Integer.MIN_VALUE;
-        c7850.f21448 = Integer.MIN_VALUE;
-        c7850.f21432 = Integer.MIN_VALUE;
-        c7850.f21431 = Integer.MIN_VALUE;
-        c7850.f21430 = Integer.MIN_VALUE;
-        c7850.f21429 = Integer.MIN_VALUE;
-        c7850.f21428 = Integer.MIN_VALUE;
-        c7850.f21427 = 0;
-        c7850.f21438 = 0.5f;
-        c7850.f21437 = 0.5f;
-        c7850.f21436 = null;
-        c7850.f21435 = -1.0f;
-        c7850.f21434 = -1.0f;
-        c7850.f21433 = 0;
-        c7850.f21424 = 0;
-        c7850.f21423 = 0;
-        c7850.f21426 = 0;
-        c7850.f21425 = 0;
-        c7850.f21421 = 0;
-        c7850.f21422 = 0;
-        c7850.f21418 = 0;
-        c7850.f21417 = 1.0f;
-        c7850.f21420 = 1.0f;
-        c7850.f21419 = -1;
-        c7850.f21415 = -1;
-        c7850.f21416 = -1;
-        c7850.f21478 = false;
-        c7850.f21477 = false;
-        c7850.f21481 = null;
-        c7850.f21482 = 0;
-        c7850.f21479 = true;
-        c7850.f21480 = true;
-        c7850.f21468 = false;
-        c7850.f21467 = false;
-        c7850.f21466 = false;
-        c7850.f21465 = -1;
-        c7850.f21464 = -1;
-        c7850.f21463 = -1;
-        c7850.f21475 = -1;
-        c7850.f21476 = Integer.MIN_VALUE;
-        c7850.f21472 = Integer.MIN_VALUE;
-        c7850.f21471 = 0.5f;
-        c7850.f21470 = new C7878();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7861.f21526);
+        C7851 c7851 = new C7851(context, attributeSet);
+        c7851.f21441 = -1;
+        c7851.f21440 = -1;
+        c7851.f21439 = -1.0f;
+        c7851.f21438 = true;
+        c7851.f21437 = -1;
+        c7851.f21436 = -1;
+        c7851.f21455 = -1;
+        c7851.f21454 = -1;
+        c7851.f21458 = -1;
+        c7851.f21459 = -1;
+        c7851.f21456 = -1;
+        c7851.f21457 = -1;
+        c7851.f21449 = -1;
+        c7851.f21448 = -1;
+        c7851.f21452 = -1;
+        c7851.f21453 = -1;
+        c7851.f21450 = 0;
+        c7851.f21451 = 0.0f;
+        c7851.f21443 = -1;
+        c7851.f21442 = -1;
+        c7851.f21446 = -1;
+        c7851.f21447 = -1;
+        c7851.f21444 = Integer.MIN_VALUE;
+        c7851.f21445 = Integer.MIN_VALUE;
+        c7851.f21429 = Integer.MIN_VALUE;
+        c7851.f21428 = Integer.MIN_VALUE;
+        c7851.f21427 = Integer.MIN_VALUE;
+        c7851.f21426 = Integer.MIN_VALUE;
+        c7851.f21425 = Integer.MIN_VALUE;
+        c7851.f21424 = 0;
+        c7851.f21435 = 0.5f;
+        c7851.f21434 = 0.5f;
+        c7851.f21433 = null;
+        c7851.f21432 = -1.0f;
+        c7851.f21431 = -1.0f;
+        c7851.f21430 = 0;
+        c7851.f21421 = 0;
+        c7851.f21420 = 0;
+        c7851.f21423 = 0;
+        c7851.f21422 = 0;
+        c7851.f21418 = 0;
+        c7851.f21419 = 0;
+        c7851.f21415 = 0;
+        c7851.f21414 = 1.0f;
+        c7851.f21417 = 1.0f;
+        c7851.f21416 = -1;
+        c7851.f21412 = -1;
+        c7851.f21413 = -1;
+        c7851.f21475 = false;
+        c7851.f21474 = false;
+        c7851.f21478 = null;
+        c7851.f21479 = 0;
+        c7851.f21476 = true;
+        c7851.f21477 = true;
+        c7851.f21465 = false;
+        c7851.f21464 = false;
+        c7851.f21463 = false;
+        c7851.f21462 = -1;
+        c7851.f21461 = -1;
+        c7851.f21460 = -1;
+        c7851.f21472 = -1;
+        c7851.f21473 = Integer.MIN_VALUE;
+        c7851.f21469 = Integer.MIN_VALUE;
+        c7851.f21468 = 0.5f;
+        c7851.f21467 = new C7879();
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7862.f21523);
         int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
         for (int i = 0; i < indexCount; i++) {
             int index = typedArrayObtainStyledAttributes.getIndex(i);
-            int i2 = AbstractC7851.f21483.get(index);
+            int i2 = AbstractC7852.f21480.get(index);
             switch (i2) {
                 case 1:
-                    c7850.f21416 = typedArrayObtainStyledAttributes.getInt(index, c7850.f21416);
+                    c7851.f21413 = typedArrayObtainStyledAttributes.getInt(index, c7851.f21413);
                     break;
                 case 2:
-                    int resourceId = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21456);
-                    c7850.f21456 = resourceId;
+                    int resourceId = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21453);
+                    c7851.f21453 = resourceId;
                     if (resourceId == -1) {
-                        c7850.f21456 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21453 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 3:
-                    c7850.f21453 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21453);
+                    c7851.f21450 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21450);
                     break;
                 case 4:
-                    float f = typedArrayObtainStyledAttributes.getFloat(index, c7850.f21454) % 360.0f;
-                    c7850.f21454 = f;
+                    float f = typedArrayObtainStyledAttributes.getFloat(index, c7851.f21451) % 360.0f;
+                    c7851.f21451 = f;
                     if (f < 0.0f) {
-                        c7850.f21454 = (360.0f - f) % 360.0f;
+                        c7851.f21451 = (360.0f - f) % 360.0f;
                     }
                     break;
                 case 5:
-                    c7850.f21444 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7850.f21444);
+                    c7851.f21441 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7851.f21441);
                     break;
                 case 6:
-                    c7850.f21443 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7850.f21443);
+                    c7851.f21440 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7851.f21440);
                     break;
                 case 7:
-                    c7850.f21442 = typedArrayObtainStyledAttributes.getFloat(index, c7850.f21442);
+                    c7851.f21439 = typedArrayObtainStyledAttributes.getFloat(index, c7851.f21439);
                     break;
                 case 8:
-                    int resourceId2 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21440);
-                    c7850.f21440 = resourceId2;
+                    int resourceId2 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21437);
+                    c7851.f21437 = resourceId2;
                     if (resourceId2 == -1) {
-                        c7850.f21440 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21437 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 9:
-                    int resourceId3 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21439);
-                    c7850.f21439 = resourceId3;
+                    int resourceId3 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21436);
+                    c7851.f21436 = resourceId3;
                     if (resourceId3 == -1) {
-                        c7850.f21439 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21436 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 10:
-                    int resourceId4 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21458);
-                    c7850.f21458 = resourceId4;
+                    int resourceId4 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21455);
+                    c7851.f21455 = resourceId4;
                     if (resourceId4 == -1) {
-                        c7850.f21458 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21455 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 11:
-                    int resourceId5 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21457);
-                    c7850.f21457 = resourceId5;
+                    int resourceId5 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21454);
+                    c7851.f21454 = resourceId5;
                     if (resourceId5 == -1) {
-                        c7850.f21457 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21454 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 12:
-                    int resourceId6 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21461);
-                    c7850.f21461 = resourceId6;
+                    int resourceId6 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21458);
+                    c7851.f21458 = resourceId6;
                     if (resourceId6 == -1) {
-                        c7850.f21461 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21458 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 13:
-                    int resourceId7 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21462);
-                    c7850.f21462 = resourceId7;
+                    int resourceId7 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21459);
+                    c7851.f21459 = resourceId7;
                     if (resourceId7 == -1) {
-                        c7850.f21462 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21459 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 14:
-                    int resourceId8 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21459);
-                    c7850.f21459 = resourceId8;
+                    int resourceId8 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21456);
+                    c7851.f21456 = resourceId8;
                     if (resourceId8 == -1) {
-                        c7850.f21459 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21456 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 15:
-                    int resourceId9 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21460);
-                    c7850.f21460 = resourceId9;
+                    int resourceId9 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21457);
+                    c7851.f21457 = resourceId9;
                     if (resourceId9 == -1) {
-                        c7850.f21460 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21457 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 16:
-                    int resourceId10 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21452);
-                    c7850.f21452 = resourceId10;
+                    int resourceId10 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21449);
+                    c7851.f21449 = resourceId10;
                     if (resourceId10 == -1) {
-                        c7850.f21452 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21449 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 17:
-                    int resourceId11 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21446);
-                    c7850.f21446 = resourceId11;
+                    int resourceId11 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21443);
+                    c7851.f21443 = resourceId11;
                     if (resourceId11 == -1) {
-                        c7850.f21446 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21443 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 18:
-                    int resourceId12 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21445);
-                    c7850.f21445 = resourceId12;
+                    int resourceId12 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21442);
+                    c7851.f21442 = resourceId12;
                     if (resourceId12 == -1) {
-                        c7850.f21445 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21442 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 19:
-                    int resourceId13 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21449);
-                    c7850.f21449 = resourceId13;
+                    int resourceId13 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21446);
+                    c7851.f21446 = resourceId13;
                     if (resourceId13 == -1) {
-                        c7850.f21449 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21446 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 20:
-                    int resourceId14 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21450);
-                    c7850.f21450 = resourceId14;
+                    int resourceId14 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21447);
+                    c7851.f21447 = resourceId14;
                     if (resourceId14 == -1) {
-                        c7850.f21450 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                        c7851.f21447 = typedArrayObtainStyledAttributes.getInt(index, -1);
                     }
                     break;
                 case 21:
-                    c7850.f21447 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21447);
+                    c7851.f21444 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21444);
                     break;
                 case 22:
-                    c7850.f21448 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21448);
+                    c7851.f21445 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21445);
                     break;
                 case 23:
-                    c7850.f21432 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21432);
+                    c7851.f21429 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21429);
                     break;
                 case 24:
-                    c7850.f21431 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21431);
+                    c7851.f21428 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21428);
                     break;
                 case 25:
-                    c7850.f21430 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21430);
+                    c7851.f21427 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21427);
                     break;
                 case 26:
-                    c7850.f21429 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21429);
+                    c7851.f21426 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21426);
                     break;
                 case 27:
-                    c7850.f21478 = typedArrayObtainStyledAttributes.getBoolean(index, c7850.f21478);
+                    c7851.f21475 = typedArrayObtainStyledAttributes.getBoolean(index, c7851.f21475);
                     break;
                 case 28:
-                    c7850.f21477 = typedArrayObtainStyledAttributes.getBoolean(index, c7850.f21477);
+                    c7851.f21474 = typedArrayObtainStyledAttributes.getBoolean(index, c7851.f21474);
                     break;
                 case 29:
-                    c7850.f21438 = typedArrayObtainStyledAttributes.getFloat(index, c7850.f21438);
+                    c7851.f21435 = typedArrayObtainStyledAttributes.getFloat(index, c7851.f21435);
                     break;
                 case 30:
-                    c7850.f21437 = typedArrayObtainStyledAttributes.getFloat(index, c7850.f21437);
+                    c7851.f21434 = typedArrayObtainStyledAttributes.getFloat(index, c7851.f21434);
                     break;
                 case 31:
                     int i3 = typedArrayObtainStyledAttributes.getInt(index, 0);
-                    c7850.f21423 = i3;
+                    c7851.f21420 = i3;
                     if (i3 == 1) {
                         Log.e("ConstraintLayout", "layout_constraintWidth_default=\"wrap\" is deprecated.\nUse layout_width=\"WRAP_CONTENT\" and layout_constrainedWidth=\"true\" instead.");
                     }
                     break;
                 case 32:
                     int i4 = typedArrayObtainStyledAttributes.getInt(index, 0);
-                    c7850.f21426 = i4;
+                    c7851.f21423 = i4;
                     if (i4 == 1) {
                         Log.e("ConstraintLayout", "layout_constraintHeight_default=\"wrap\" is deprecated.\nUse layout_height=\"WRAP_CONTENT\" and layout_constrainedHeight=\"true\" instead.");
                     }
                     break;
                 case 33:
                     try {
-                        c7850.f21425 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21425);
+                        c7851.f21422 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21422);
                     } catch (Exception unused) {
-                        if (typedArrayObtainStyledAttributes.getInt(index, c7850.f21425) == -2) {
-                            c7850.f21425 = -2;
+                        if (typedArrayObtainStyledAttributes.getInt(index, c7851.f21422) == -2) {
+                            c7851.f21422 = -2;
                         }
                     }
                     break;
                 case 34:
                     try {
-                        c7850.f21422 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21422);
+                        c7851.f21419 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21419);
                     } catch (Exception unused2) {
-                        if (typedArrayObtainStyledAttributes.getInt(index, c7850.f21422) == -2) {
-                            c7850.f21422 = -2;
+                        if (typedArrayObtainStyledAttributes.getInt(index, c7851.f21419) == -2) {
+                            c7851.f21419 = -2;
                         }
                     }
                     break;
                 case 35:
-                    c7850.f21417 = Math.max(0.0f, typedArrayObtainStyledAttributes.getFloat(index, c7850.f21417));
-                    c7850.f21423 = 2;
+                    c7851.f21414 = Math.max(0.0f, typedArrayObtainStyledAttributes.getFloat(index, c7851.f21414));
+                    c7851.f21420 = 2;
                     break;
                 case 36:
                     try {
-                        c7850.f21421 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21421);
+                        c7851.f21418 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21418);
                     } catch (Exception unused3) {
-                        if (typedArrayObtainStyledAttributes.getInt(index, c7850.f21421) == -2) {
-                            c7850.f21421 = -2;
+                        if (typedArrayObtainStyledAttributes.getInt(index, c7851.f21418) == -2) {
+                            c7851.f21418 = -2;
                         }
                     }
                     break;
                 case 37:
                     try {
-                        c7850.f21418 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21418);
+                        c7851.f21415 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21415);
                     } catch (Exception unused4) {
-                        if (typedArrayObtainStyledAttributes.getInt(index, c7850.f21418) == -2) {
-                            c7850.f21418 = -2;
+                        if (typedArrayObtainStyledAttributes.getInt(index, c7851.f21415) == -2) {
+                            c7851.f21415 = -2;
                         }
                     }
                     break;
                 case 38:
-                    c7850.f21420 = Math.max(0.0f, typedArrayObtainStyledAttributes.getFloat(index, c7850.f21420));
-                    c7850.f21426 = 2;
+                    c7851.f21417 = Math.max(0.0f, typedArrayObtainStyledAttributes.getFloat(index, c7851.f21417));
+                    c7851.f21423 = 2;
                     break;
                 default:
                     switch (i2) {
                         case 44:
-                            C7862.m13190(c7850, typedArrayObtainStyledAttributes.getString(index));
+                            C7863.m13218(c7851, typedArrayObtainStyledAttributes.getString(index));
                             break;
                         case 45:
-                            c7850.f21435 = typedArrayObtainStyledAttributes.getFloat(index, c7850.f21435);
+                            c7851.f21432 = typedArrayObtainStyledAttributes.getFloat(index, c7851.f21432);
                             break;
                         case 46:
-                            c7850.f21434 = typedArrayObtainStyledAttributes.getFloat(index, c7850.f21434);
+                            c7851.f21431 = typedArrayObtainStyledAttributes.getFloat(index, c7851.f21431);
                             break;
                         case 47:
-                            c7850.f21433 = typedArrayObtainStyledAttributes.getInt(index, 0);
+                            c7851.f21430 = typedArrayObtainStyledAttributes.getInt(index, 0);
                             break;
                         case 48:
-                            c7850.f21424 = typedArrayObtainStyledAttributes.getInt(index, 0);
+                            c7851.f21421 = typedArrayObtainStyledAttributes.getInt(index, 0);
                             break;
                         case 49:
-                            c7850.f21419 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7850.f21419);
+                            c7851.f21416 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7851.f21416);
                             break;
                         case 50:
-                            c7850.f21415 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7850.f21415);
+                            c7851.f21412 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, c7851.f21412);
                             break;
                         case 51:
-                            c7850.f21481 = typedArrayObtainStyledAttributes.getString(index);
+                            c7851.f21478 = typedArrayObtainStyledAttributes.getString(index);
                             break;
                         case 52:
-                            int resourceId15 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21451);
-                            c7850.f21451 = resourceId15;
+                            int resourceId15 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21448);
+                            c7851.f21448 = resourceId15;
                             if (resourceId15 == -1) {
-                                c7850.f21451 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                                c7851.f21448 = typedArrayObtainStyledAttributes.getInt(index, -1);
                             }
                             break;
                         case 53:
-                            int resourceId16 = typedArrayObtainStyledAttributes.getResourceId(index, c7850.f21455);
-                            c7850.f21455 = resourceId16;
+                            int resourceId16 = typedArrayObtainStyledAttributes.getResourceId(index, c7851.f21452);
+                            c7851.f21452 = resourceId16;
                             if (resourceId16 == -1) {
-                                c7850.f21455 = typedArrayObtainStyledAttributes.getInt(index, -1);
+                                c7851.f21452 = typedArrayObtainStyledAttributes.getInt(index, -1);
                             }
                             break;
                         case 54:
-                            c7850.f21427 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21427);
+                            c7851.f21424 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21424);
                             break;
                         case 55:
-                            c7850.f21428 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7850.f21428);
+                            c7851.f21425 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, c7851.f21425);
                             break;
                         default:
                             switch (i2) {
                                 case 64:
-                                    C7862.m13191(c7850, typedArrayObtainStyledAttributes, index, 0);
+                                    C7863.m13219(c7851, typedArrayObtainStyledAttributes, index, 0);
                                     break;
                                 case 65:
-                                    C7862.m13191(c7850, typedArrayObtainStyledAttributes, index, 1);
+                                    C7863.m13219(c7851, typedArrayObtainStyledAttributes, index, 1);
                                     break;
                                 case 66:
-                                    c7850.f21482 = typedArrayObtainStyledAttributes.getInt(index, c7850.f21482);
+                                    c7851.f21479 = typedArrayObtainStyledAttributes.getInt(index, c7851.f21479);
                                     break;
                                 case 67:
-                                    c7850.f21441 = typedArrayObtainStyledAttributes.getBoolean(index, c7850.f21441);
+                                    c7851.f21438 = typedArrayObtainStyledAttributes.getBoolean(index, c7851.f21438);
                                     break;
                             }
                             break;
@@ -603,59 +603,59 @@ public class ConstraintLayout extends ViewGroup {
             }
         }
         typedArrayObtainStyledAttributes.recycle();
-        c7850.m13174();
-        return c7850;
+        c7851.m13202();
+        return c7851;
     }
 
     public int getMaxHeight() {
-        return this.f6392;
+        return this.f6393;
     }
 
     public int getMaxWidth() {
-        return this.f6391;
+        return this.f6392;
     }
 
     public int getMinHeight() {
-        return this.f6387;
-    }
-
-    public int getMinWidth() {
         return this.f6388;
     }
 
+    public int getMinWidth() {
+        return this.f6389;
+    }
+
     public int getOptimizationLevel() {
-        return this.f6394.f21676;
+        return this.f6395.f21673;
     }
 
     public String getSceneString() {
         int id;
         StringBuilder sb = new StringBuilder();
-        C7877 c7877 = this.f6394;
-        if (c7877.f21741 == null) {
+        C7878 c7878 = this.f6395;
+        if (c7878.f21738 == null) {
             int id2 = getId();
             if (id2 != -1) {
-                c7877.f21741 = getContext().getResources().getResourceEntryName(id2);
+                c7878.f21738 = getContext().getResources().getResourceEntryName(id2);
             } else {
-                c7877.f21741 = "parent";
+                c7878.f21738 = "parent";
             }
         }
-        if (c7877.f21754 == null) {
-            c7877.f21754 = c7877.f21741;
-            Log.v("ConstraintLayout", " setDebugName " + c7877.f21754);
+        if (c7878.f21751 == null) {
+            c7878.f21751 = c7878.f21738;
+            Log.v("ConstraintLayout", " setDebugName " + c7878.f21751);
         }
-        for (C7878 c7878 : c7877.f21691) {
-            View view = c7878.f21743;
+        for (C7879 c7879 : c7878.f21688) {
+            View view = c7879.f21740;
             if (view != null) {
-                if (c7878.f21741 == null && (id = view.getId()) != -1) {
-                    c7878.f21741 = getContext().getResources().getResourceEntryName(id);
+                if (c7879.f21738 == null && (id = view.getId()) != -1) {
+                    c7879.f21738 = getContext().getResources().getResourceEntryName(id);
                 }
-                if (c7878.f21754 == null) {
-                    c7878.f21754 = c7878.f21741;
-                    Log.v("ConstraintLayout", " setDebugName " + c7878.f21754);
+                if (c7879.f21751 == null) {
+                    c7879.f21751 = c7879.f21738;
+                    Log.v("ConstraintLayout", " setDebugName " + c7879.f21751);
                 }
             }
         }
-        c7877.mo13214(sb);
+        c7878.mo13242(sb);
         return sb.toString();
     }
 
@@ -665,19 +665,19 @@ public class ConstraintLayout extends ViewGroup {
         boolean zIsInEditMode = isInEditMode();
         for (int i5 = 0; i5 < childCount; i5++) {
             View childAt = getChildAt(i5);
-            C7850 c7850 = (C7850) childAt.getLayoutParams();
-            C7878 c7878 = c7850.f21470;
-            if (childAt.getVisibility() != 8 || c7850.f21467 || c7850.f21466 || zIsInEditMode) {
-                int iM13248 = c7878.m13248();
-                int iM13241 = c7878.m13241();
-                childAt.layout(iM13248, iM13241, c7878.m13247() + iM13248, c7878.m13251() + iM13241);
+            C7851 c7851 = (C7851) childAt.getLayoutParams();
+            C7879 c7879 = c7851.f21467;
+            if (childAt.getVisibility() != 8 || c7851.f21464 || c7851.f21463 || zIsInEditMode) {
+                int iM13276 = c7879.m13276();
+                int iM13269 = c7879.m13269();
+                childAt.layout(iM13276, iM13269, c7879.m13275() + iM13276, c7879.m13279() + iM13269);
             }
         }
-        ArrayList arrayList = this.f6393;
+        ArrayList arrayList = this.f6394;
         int size = arrayList.size();
         if (size > 0) {
             for (int i6 = 0; i6 < size; i6++) {
-                ((AbstractC7853) arrayList.get(i6)).getClass();
+                ((AbstractC7854) arrayList.get(i6)).getClass();
             }
         }
     }
@@ -701,58 +701,66 @@ public class ConstraintLayout extends ViewGroup {
     @Override // android.view.ViewGroup
     public final void onViewAdded(View view) {
         super.onViewAdded(view);
-        C7878 c7878M3914 = m3914(view);
-        if ((view instanceof Guideline) && !(c7878M3914 instanceof C7888)) {
-            C7850 c7850 = (C7850) view.getLayoutParams();
-            C7888 c7888 = new C7888();
-            c7850.f21470 = c7888;
-            c7850.f21467 = true;
-            c7888.m13284(c7850.f21416);
+        C7879 c7879M3924 = m3924(view);
+        if ((view instanceof Guideline) && !(c7879M3924 instanceof C7889)) {
+            C7851 c7851 = (C7851) view.getLayoutParams();
+            C7889 c7889 = new C7889();
+            c7851.f21467 = c7889;
+            c7851.f21464 = true;
+            c7889.m13312(c7851.f21413);
         }
-        if (view instanceof AbstractC7853) {
-            AbstractC7853 abstractC7853 = (AbstractC7853) view;
-            abstractC7853.m13182();
-            ((C7850) view.getLayoutParams()).f21466 = true;
-            ArrayList arrayList = this.f6393;
-            if (!arrayList.contains(abstractC7853)) {
-                arrayList.add(abstractC7853);
+        if (view instanceof AbstractC7854) {
+            AbstractC7854 abstractC7854 = (AbstractC7854) view;
+            abstractC7854.m13210();
+            ((C7851) view.getLayoutParams()).f21463 = true;
+            ArrayList arrayList = this.f6394;
+            if (!arrayList.contains(abstractC7854)) {
+                arrayList.add(abstractC7854);
             }
         }
-        this.f6395.put(view.getId(), view);
-        this.f6389 = true;
+        this.f6396.put(view.getId(), view);
+        this.f6390 = true;
     }
 
     @Override // android.view.ViewGroup
     public void onViewRemoved(View view) {
         super.onViewRemoved(view);
-        this.f6395.remove(view.getId());
-        C7878 c7878M3914 = m3914(view);
-        this.f6394.f21691.remove(c7878M3914);
-        c7878M3914.mo13212();
-        this.f6393.remove(view);
-        this.f6389 = true;
+        this.f6396.remove(view.getId());
+        C7879 c7879M3924 = m3924(view);
+        this.f6395.f21688.remove(c7879M3924);
+        c7879M3924.mo13240();
+        this.f6394.remove(view);
+        this.f6390 = true;
     }
 
     @Override // android.view.View, android.view.ViewParent
     public final void requestLayout() {
-        this.f6389 = true;
+        this.f6390 = true;
         super.requestLayout();
     }
 
-    public void setConstraintSet(C7862 c7862) {
-        this.f6386 = c7862;
+    public void setConstraintSet(C7863 c7863) {
+        this.f6387 = c7863;
     }
 
     @Override // android.view.View
     public void setId(int i) {
         int id = getId();
-        SparseArray sparseArray = this.f6395;
+        SparseArray sparseArray = this.f6396;
         sparseArray.remove(id);
         super.setId(i);
         sparseArray.put(getId(), this);
     }
 
     public void setMaxHeight(int i) {
+        if (i == this.f6393) {
+            return;
+        }
+        this.f6393 = i;
+        requestLayout();
+    }
+
+    public void setMaxWidth(int i) {
         if (i == this.f6392) {
             return;
         }
@@ -760,23 +768,7 @@ public class ConstraintLayout extends ViewGroup {
         requestLayout();
     }
 
-    public void setMaxWidth(int i) {
-        if (i == this.f6391) {
-            return;
-        }
-        this.f6391 = i;
-        requestLayout();
-    }
-
     public void setMinHeight(int i) {
-        if (i == this.f6387) {
-            return;
-        }
-        this.f6387 = i;
-        requestLayout();
-    }
-
-    public void setMinWidth(int i) {
         if (i == this.f6388) {
             return;
         }
@@ -784,18 +776,26 @@ public class ConstraintLayout extends ViewGroup {
         requestLayout();
     }
 
-    public void setOnConstraintsChanged(AbstractC7863 abstractC7863) {
-        C4870 c4870 = this.f6385;
-        if (c4870 != null) {
-            c4870.getClass();
+    public void setMinWidth(int i) {
+        if (i == this.f6389) {
+            return;
+        }
+        this.f6389 = i;
+        requestLayout();
+    }
+
+    public void setOnConstraintsChanged(AbstractC7864 abstractC7864) {
+        C4871 c4871 = this.f6386;
+        if (c4871 != null) {
+            c4871.getClass();
         }
     }
 
     public void setOptimizationLevel(int i) {
-        this.f6390 = i;
-        C7877 c7877 = this.f6394;
-        c7877.f21676 = i;
-        C7910.f21900 = c7877.m13215(512);
+        this.f6391 = i;
+        C7878 c7878 = this.f6395;
+        c7878.f21673 = i;
+        C7911.f21897 = c7878.m13243(512);
     }
 
     @Override // android.view.ViewGroup
@@ -804,19 +804,19 @@ public class ConstraintLayout extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7878 m3914(View view) {
+    public final C7879 m3924(View view) {
         if (view == this) {
-            return this.f6394;
+            return this.f6395;
         }
         if (view == null) {
             return null;
         }
-        if (view.getLayoutParams() instanceof C7850) {
-            return ((C7850) view.getLayoutParams()).f21470;
+        if (view.getLayoutParams() instanceof C7851) {
+            return ((C7851) view.getLayoutParams()).f21467;
         }
         view.setLayoutParams(generateLayoutParams(view.getLayoutParams()));
-        if (view.getLayoutParams() instanceof C7850) {
-            return ((C7850) view.getLayoutParams()).f21470;
+        if (view.getLayoutParams() instanceof C7851) {
+            return ((C7851) view.getLayoutParams()).f21467;
         }
         return null;
     }
@@ -831,92 +831,92 @@ public class ConstraintLayout extends ViewGroup {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m3915(p203.C7877 r26, int r27, int r28, int r29) {
+    public final void m3925(p203.C7878 r26, int r27, int r28, int r29) {
         /*
             Method dump skipped, instruction units count: 1764
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.widget.ConstraintLayout.m3915(飘花落叶言子苏兰楪哲世.飘花落叶言子楪世兰哲苏, int, int, int):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.widget.ConstraintLayout.m3925(飘花落叶言子苏兰楪哲世.飘花落叶言子楪世兰哲苏, int, int, int):void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final void m3916(C7878 c7878, C7850 c7850, SparseArray sparseArray, int i, ConstraintAnchor$Type constraintAnchor$Type) {
-        View view = (View) this.f6395.get(i);
-        C7878 c78782 = (C7878) sparseArray.get(i);
-        if (c78782 == null || view == null || !(view.getLayoutParams() instanceof C7850)) {
+    public final void m3926(C7879 c7879, C7851 c7851, SparseArray sparseArray, int i, ConstraintAnchor$Type constraintAnchor$Type) {
+        View view = (View) this.f6396.get(i);
+        C7879 c78792 = (C7879) sparseArray.get(i);
+        if (c78792 == null || view == null || !(view.getLayoutParams() instanceof C7851)) {
             return;
         }
-        c7850.f21468 = true;
+        c7851.f21465 = true;
         ConstraintAnchor$Type constraintAnchor$Type2 = ConstraintAnchor$Type.BASELINE;
         if (constraintAnchor$Type == constraintAnchor$Type2) {
-            C7850 c78502 = (C7850) view.getLayoutParams();
-            c78502.f21468 = true;
-            c78502.f21470.f21717 = true;
+            C7851 c78512 = (C7851) view.getLayoutParams();
+            c78512.f21465 = true;
+            c78512.f21467.f21714 = true;
         }
-        c7878.mo13253(constraintAnchor$Type2).m13259(c78782.mo13253(constraintAnchor$Type), c7850.f21427, c7850.f21428, true);
-        c7878.f21717 = true;
-        c7878.mo13253(ConstraintAnchor$Type.TOP).m13266();
-        c7878.mo13253(ConstraintAnchor$Type.BOTTOM).m13266();
+        c7879.mo13281(constraintAnchor$Type2).m13287(c78792.mo13281(constraintAnchor$Type), c7851.f21424, c7851.f21425, true);
+        c7879.f21714 = true;
+        c7879.mo13281(ConstraintAnchor$Type.TOP).m13294();
+        c7879.mo13281(ConstraintAnchor$Type.BOTTOM).m13294();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final void m3917(AttributeSet attributeSet, int i) {
-        C7877 c7877 = this.f6394;
-        c7877.f21743 = this;
-        C7865 c7865 = this.f6381;
-        c7877.f21679 = c7865;
-        c7877.f21693.f6332 = c7865;
-        this.f6395.put(getId(), this);
-        this.f6386 = null;
+    public final void m3927(AttributeSet attributeSet, int i) {
+        C7878 c7878 = this.f6395;
+        c7878.f21740 = this;
+        C7866 c7866 = this.f6382;
+        c7878.f21676 = c7866;
+        c7878.f21690.f6333 = c7866;
+        this.f6396.put(getId(), this);
+        this.f6387 = null;
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, AbstractC7861.f21526, i, 0);
+            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, AbstractC7862.f21523, i, 0);
             int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
             for (int i2 = 0; i2 < indexCount; i2++) {
                 int index = typedArrayObtainStyledAttributes.getIndex(i2);
                 if (index == 16) {
-                    this.f6388 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f6388);
+                    this.f6389 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f6389);
                 } else if (index == 17) {
-                    this.f6387 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f6387);
+                    this.f6388 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f6388);
                 } else if (index == 14) {
-                    this.f6391 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f6391);
-                } else if (index == 15) {
                     this.f6392 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f6392);
+                } else if (index == 15) {
+                    this.f6393 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f6393);
                 } else if (index == 113) {
-                    this.f6390 = typedArrayObtainStyledAttributes.getInt(index, this.f6390);
+                    this.f6391 = typedArrayObtainStyledAttributes.getInt(index, this.f6391);
                 } else if (index == 56) {
                     int resourceId = typedArrayObtainStyledAttributes.getResourceId(index, 0);
                     if (resourceId != 0) {
                         try {
-                            m3918(resourceId);
+                            m3928(resourceId);
                         } catch (Resources.NotFoundException unused) {
-                            this.f6385 = null;
+                            this.f6386 = null;
                         }
                     }
                 } else if (index == 34) {
                     int resourceId2 = typedArrayObtainStyledAttributes.getResourceId(index, 0);
                     try {
-                        C7862 c7862 = new C7862();
-                        this.f6386 = c7862;
-                        c7862.m13192(getContext(), resourceId2);
+                        C7863 c7863 = new C7863();
+                        this.f6387 = c7863;
+                        c7863.m13220(getContext(), resourceId2);
                     } catch (Resources.NotFoundException unused2) {
-                        this.f6386 = null;
+                        this.f6387 = null;
                     }
-                    this.f6384 = resourceId2;
+                    this.f6385 = resourceId2;
                 }
             }
             typedArrayObtainStyledAttributes.recycle();
         }
-        c7877.f21676 = this.f6390;
-        C7910.f21900 = c7877.m13215(512);
+        c7878.f21673 = this.f6391;
+        C7911.f21897 = c7878.m13243(512);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final void m3918(int i) {
+    public final void m3928(int i) {
         String str;
         Context context = getContext();
-        C4870 c4870 = new C4870(24);
-        c4870.f14160 = new SparseArray();
-        c4870.f14161 = new SparseArray();
+        C4871 c4871 = new C4871(24);
+        c4871.f14164 = new SparseArray();
+        c4871.f14165 = new SparseArray();
         XmlResourceParser xml = context.getResources().getXml(i);
         try {
             C0318 c0318 = null;
@@ -926,13 +926,13 @@ public class ConstraintLayout extends ViewGroup {
                     switch (name.hashCode()) {
                         case -1349929691:
                             if (name.equals("ConstraintSet")) {
-                                c4870.m9757(context, xml);
+                                c4871.m9749(context, xml);
                             }
                             break;
                         case 80204913:
                             if (name.equals("State")) {
                                 C0318 c03182 = new C0318(context, xml);
-                                ((SparseArray) c4870.f14160).put(c03182.f1072, c03182);
+                                ((SparseArray) c4871.f14164).put(c03182.f1072, c03182);
                                 c0318 = c03182;
                             }
                             break;
@@ -946,9 +946,9 @@ public class ConstraintLayout extends ViewGroup {
                             break;
                         case 1901439077:
                             if (name.equals("Variant")) {
-                                C7864 c7864 = new C7864(context, xml);
+                                C7865 c7865 = new C7865(context, xml);
                                 if (c0318 != null) {
-                                    ((ArrayList) c0318.f1071).add(c7864);
+                                    ((ArrayList) c0318.f1071).add(c7865);
                                 }
                             }
                             break;
@@ -960,174 +960,174 @@ public class ConstraintLayout extends ViewGroup {
         } catch (XmlPullParserException e2) {
             Log.e("ConstraintLayoutStates", "Error parsing resource: " + i, e2);
         }
-        this.f6385 = c4870;
+        this.f6386 = c4871;
     }
 
     public ConstraintLayout(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        this.f6395 = new SparseArray();
-        this.f6393 = new ArrayList(4);
-        this.f6394 = new C7877();
+        this.f6396 = new SparseArray();
+        this.f6394 = new ArrayList(4);
+        this.f6395 = new C7878();
+        this.f6389 = 0;
         this.f6388 = 0;
-        this.f6387 = 0;
-        this.f6391 = Integer.MAX_VALUE;
         this.f6392 = Integer.MAX_VALUE;
-        this.f6389 = true;
-        this.f6390 = 257;
+        this.f6393 = Integer.MAX_VALUE;
+        this.f6390 = true;
+        this.f6391 = 257;
+        this.f6387 = null;
         this.f6386 = null;
-        this.f6385 = null;
-        this.f6384 = -1;
-        this.f6383 = new HashMap();
-        this.f6382 = new SparseArray();
-        this.f6381 = new C7865(this, this);
-        m3917(attributeSet, i);
+        this.f6385 = -1;
+        this.f6384 = new HashMap();
+        this.f6383 = new SparseArray();
+        this.f6382 = new C7866(this, this);
+        m3927(attributeSet, i);
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        C7850 c7850 = new C7850(layoutParams);
-        c7850.f21444 = -1;
-        c7850.f21443 = -1;
-        c7850.f21442 = -1.0f;
-        c7850.f21441 = true;
-        c7850.f21440 = -1;
-        c7850.f21439 = -1;
-        c7850.f21458 = -1;
-        c7850.f21457 = -1;
-        c7850.f21461 = -1;
-        c7850.f21462 = -1;
-        c7850.f21459 = -1;
-        c7850.f21460 = -1;
-        c7850.f21452 = -1;
-        c7850.f21451 = -1;
-        c7850.f21455 = -1;
-        c7850.f21456 = -1;
-        c7850.f21453 = 0;
-        c7850.f21454 = 0.0f;
-        c7850.f21446 = -1;
-        c7850.f21445 = -1;
-        c7850.f21449 = -1;
-        c7850.f21450 = -1;
-        c7850.f21447 = Integer.MIN_VALUE;
-        c7850.f21448 = Integer.MIN_VALUE;
-        c7850.f21432 = Integer.MIN_VALUE;
-        c7850.f21431 = Integer.MIN_VALUE;
-        c7850.f21430 = Integer.MIN_VALUE;
-        c7850.f21429 = Integer.MIN_VALUE;
-        c7850.f21428 = Integer.MIN_VALUE;
-        c7850.f21427 = 0;
-        c7850.f21438 = 0.5f;
-        c7850.f21437 = 0.5f;
-        c7850.f21436 = null;
-        c7850.f21435 = -1.0f;
-        c7850.f21434 = -1.0f;
-        c7850.f21433 = 0;
-        c7850.f21424 = 0;
-        c7850.f21423 = 0;
-        c7850.f21426 = 0;
-        c7850.f21425 = 0;
-        c7850.f21421 = 0;
-        c7850.f21422 = 0;
-        c7850.f21418 = 0;
-        c7850.f21417 = 1.0f;
-        c7850.f21420 = 1.0f;
-        c7850.f21419 = -1;
-        c7850.f21415 = -1;
-        c7850.f21416 = -1;
-        c7850.f21478 = false;
-        c7850.f21477 = false;
-        c7850.f21481 = null;
-        c7850.f21482 = 0;
-        c7850.f21479 = true;
-        c7850.f21480 = true;
-        c7850.f21468 = false;
-        c7850.f21467 = false;
-        c7850.f21466 = false;
-        c7850.f21465 = -1;
-        c7850.f21464 = -1;
-        c7850.f21463 = -1;
-        c7850.f21475 = -1;
-        c7850.f21476 = Integer.MIN_VALUE;
-        c7850.f21472 = Integer.MIN_VALUE;
-        c7850.f21471 = 0.5f;
-        c7850.f21470 = new C7878();
+        C7851 c7851 = new C7851(layoutParams);
+        c7851.f21441 = -1;
+        c7851.f21440 = -1;
+        c7851.f21439 = -1.0f;
+        c7851.f21438 = true;
+        c7851.f21437 = -1;
+        c7851.f21436 = -1;
+        c7851.f21455 = -1;
+        c7851.f21454 = -1;
+        c7851.f21458 = -1;
+        c7851.f21459 = -1;
+        c7851.f21456 = -1;
+        c7851.f21457 = -1;
+        c7851.f21449 = -1;
+        c7851.f21448 = -1;
+        c7851.f21452 = -1;
+        c7851.f21453 = -1;
+        c7851.f21450 = 0;
+        c7851.f21451 = 0.0f;
+        c7851.f21443 = -1;
+        c7851.f21442 = -1;
+        c7851.f21446 = -1;
+        c7851.f21447 = -1;
+        c7851.f21444 = Integer.MIN_VALUE;
+        c7851.f21445 = Integer.MIN_VALUE;
+        c7851.f21429 = Integer.MIN_VALUE;
+        c7851.f21428 = Integer.MIN_VALUE;
+        c7851.f21427 = Integer.MIN_VALUE;
+        c7851.f21426 = Integer.MIN_VALUE;
+        c7851.f21425 = Integer.MIN_VALUE;
+        c7851.f21424 = 0;
+        c7851.f21435 = 0.5f;
+        c7851.f21434 = 0.5f;
+        c7851.f21433 = null;
+        c7851.f21432 = -1.0f;
+        c7851.f21431 = -1.0f;
+        c7851.f21430 = 0;
+        c7851.f21421 = 0;
+        c7851.f21420 = 0;
+        c7851.f21423 = 0;
+        c7851.f21422 = 0;
+        c7851.f21418 = 0;
+        c7851.f21419 = 0;
+        c7851.f21415 = 0;
+        c7851.f21414 = 1.0f;
+        c7851.f21417 = 1.0f;
+        c7851.f21416 = -1;
+        c7851.f21412 = -1;
+        c7851.f21413 = -1;
+        c7851.f21475 = false;
+        c7851.f21474 = false;
+        c7851.f21478 = null;
+        c7851.f21479 = 0;
+        c7851.f21476 = true;
+        c7851.f21477 = true;
+        c7851.f21465 = false;
+        c7851.f21464 = false;
+        c7851.f21463 = false;
+        c7851.f21462 = -1;
+        c7851.f21461 = -1;
+        c7851.f21460 = -1;
+        c7851.f21472 = -1;
+        c7851.f21473 = Integer.MIN_VALUE;
+        c7851.f21469 = Integer.MIN_VALUE;
+        c7851.f21468 = 0.5f;
+        c7851.f21467 = new C7879();
         if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
             ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
-            ((ViewGroup.MarginLayoutParams) c7850).leftMargin = marginLayoutParams.leftMargin;
-            ((ViewGroup.MarginLayoutParams) c7850).rightMargin = marginLayoutParams.rightMargin;
-            ((ViewGroup.MarginLayoutParams) c7850).topMargin = marginLayoutParams.topMargin;
-            ((ViewGroup.MarginLayoutParams) c7850).bottomMargin = marginLayoutParams.bottomMargin;
-            c7850.setMarginStart(marginLayoutParams.getMarginStart());
-            c7850.setMarginEnd(marginLayoutParams.getMarginEnd());
+            ((ViewGroup.MarginLayoutParams) c7851).leftMargin = marginLayoutParams.leftMargin;
+            ((ViewGroup.MarginLayoutParams) c7851).rightMargin = marginLayoutParams.rightMargin;
+            ((ViewGroup.MarginLayoutParams) c7851).topMargin = marginLayoutParams.topMargin;
+            ((ViewGroup.MarginLayoutParams) c7851).bottomMargin = marginLayoutParams.bottomMargin;
+            c7851.setMarginStart(marginLayoutParams.getMarginStart());
+            c7851.setMarginEnd(marginLayoutParams.getMarginEnd());
         }
-        if (!(layoutParams instanceof C7850)) {
-            return c7850;
+        if (!(layoutParams instanceof C7851)) {
+            return c7851;
         }
-        C7850 c78502 = (C7850) layoutParams;
-        c7850.f21444 = c78502.f21444;
-        c7850.f21443 = c78502.f21443;
-        c7850.f21442 = c78502.f21442;
-        c7850.f21441 = c78502.f21441;
-        c7850.f21440 = c78502.f21440;
-        c7850.f21439 = c78502.f21439;
-        c7850.f21458 = c78502.f21458;
-        c7850.f21457 = c78502.f21457;
-        c7850.f21461 = c78502.f21461;
-        c7850.f21462 = c78502.f21462;
-        c7850.f21459 = c78502.f21459;
-        c7850.f21460 = c78502.f21460;
-        c7850.f21452 = c78502.f21452;
-        c7850.f21451 = c78502.f21451;
-        c7850.f21455 = c78502.f21455;
-        c7850.f21456 = c78502.f21456;
-        c7850.f21453 = c78502.f21453;
-        c7850.f21454 = c78502.f21454;
-        c7850.f21446 = c78502.f21446;
-        c7850.f21445 = c78502.f21445;
-        c7850.f21449 = c78502.f21449;
-        c7850.f21450 = c78502.f21450;
-        c7850.f21447 = c78502.f21447;
-        c7850.f21448 = c78502.f21448;
-        c7850.f21432 = c78502.f21432;
-        c7850.f21431 = c78502.f21431;
-        c7850.f21430 = c78502.f21430;
-        c7850.f21429 = c78502.f21429;
-        c7850.f21428 = c78502.f21428;
-        c7850.f21427 = c78502.f21427;
-        c7850.f21438 = c78502.f21438;
-        c7850.f21437 = c78502.f21437;
-        c7850.f21436 = c78502.f21436;
-        c7850.f21435 = c78502.f21435;
-        c7850.f21434 = c78502.f21434;
-        c7850.f21433 = c78502.f21433;
-        c7850.f21424 = c78502.f21424;
-        c7850.f21478 = c78502.f21478;
-        c7850.f21477 = c78502.f21477;
-        c7850.f21423 = c78502.f21423;
-        c7850.f21426 = c78502.f21426;
-        c7850.f21425 = c78502.f21425;
-        c7850.f21422 = c78502.f21422;
-        c7850.f21421 = c78502.f21421;
-        c7850.f21418 = c78502.f21418;
-        c7850.f21417 = c78502.f21417;
-        c7850.f21420 = c78502.f21420;
-        c7850.f21419 = c78502.f21419;
-        c7850.f21415 = c78502.f21415;
-        c7850.f21416 = c78502.f21416;
-        c7850.f21479 = c78502.f21479;
-        c7850.f21480 = c78502.f21480;
-        c7850.f21468 = c78502.f21468;
-        c7850.f21467 = c78502.f21467;
-        c7850.f21465 = c78502.f21465;
-        c7850.f21464 = c78502.f21464;
-        c7850.f21463 = c78502.f21463;
-        c7850.f21475 = c78502.f21475;
-        c7850.f21476 = c78502.f21476;
-        c7850.f21472 = c78502.f21472;
-        c7850.f21471 = c78502.f21471;
-        c7850.f21481 = c78502.f21481;
-        c7850.f21482 = c78502.f21482;
-        c7850.f21470 = c78502.f21470;
-        return c7850;
+        C7851 c78512 = (C7851) layoutParams;
+        c7851.f21441 = c78512.f21441;
+        c7851.f21440 = c78512.f21440;
+        c7851.f21439 = c78512.f21439;
+        c7851.f21438 = c78512.f21438;
+        c7851.f21437 = c78512.f21437;
+        c7851.f21436 = c78512.f21436;
+        c7851.f21455 = c78512.f21455;
+        c7851.f21454 = c78512.f21454;
+        c7851.f21458 = c78512.f21458;
+        c7851.f21459 = c78512.f21459;
+        c7851.f21456 = c78512.f21456;
+        c7851.f21457 = c78512.f21457;
+        c7851.f21449 = c78512.f21449;
+        c7851.f21448 = c78512.f21448;
+        c7851.f21452 = c78512.f21452;
+        c7851.f21453 = c78512.f21453;
+        c7851.f21450 = c78512.f21450;
+        c7851.f21451 = c78512.f21451;
+        c7851.f21443 = c78512.f21443;
+        c7851.f21442 = c78512.f21442;
+        c7851.f21446 = c78512.f21446;
+        c7851.f21447 = c78512.f21447;
+        c7851.f21444 = c78512.f21444;
+        c7851.f21445 = c78512.f21445;
+        c7851.f21429 = c78512.f21429;
+        c7851.f21428 = c78512.f21428;
+        c7851.f21427 = c78512.f21427;
+        c7851.f21426 = c78512.f21426;
+        c7851.f21425 = c78512.f21425;
+        c7851.f21424 = c78512.f21424;
+        c7851.f21435 = c78512.f21435;
+        c7851.f21434 = c78512.f21434;
+        c7851.f21433 = c78512.f21433;
+        c7851.f21432 = c78512.f21432;
+        c7851.f21431 = c78512.f21431;
+        c7851.f21430 = c78512.f21430;
+        c7851.f21421 = c78512.f21421;
+        c7851.f21475 = c78512.f21475;
+        c7851.f21474 = c78512.f21474;
+        c7851.f21420 = c78512.f21420;
+        c7851.f21423 = c78512.f21423;
+        c7851.f21422 = c78512.f21422;
+        c7851.f21419 = c78512.f21419;
+        c7851.f21418 = c78512.f21418;
+        c7851.f21415 = c78512.f21415;
+        c7851.f21414 = c78512.f21414;
+        c7851.f21417 = c78512.f21417;
+        c7851.f21416 = c78512.f21416;
+        c7851.f21412 = c78512.f21412;
+        c7851.f21413 = c78512.f21413;
+        c7851.f21476 = c78512.f21476;
+        c7851.f21477 = c78512.f21477;
+        c7851.f21465 = c78512.f21465;
+        c7851.f21464 = c78512.f21464;
+        c7851.f21462 = c78512.f21462;
+        c7851.f21461 = c78512.f21461;
+        c7851.f21460 = c78512.f21460;
+        c7851.f21472 = c78512.f21472;
+        c7851.f21473 = c78512.f21473;
+        c7851.f21469 = c78512.f21469;
+        c7851.f21468 = c78512.f21468;
+        c7851.f21478 = c78512.f21478;
+        c7851.f21479 = c78512.f21479;
+        c7851.f21467 = c78512.f21467;
+        return c7851;
     }
 }

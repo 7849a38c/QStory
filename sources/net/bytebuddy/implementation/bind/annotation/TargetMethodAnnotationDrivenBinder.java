@@ -47,24 +47,24 @@ import net.bytebuddy.implementation.bytecode.assign.Assigner;
 import net.bytebuddy.implementation.bytecode.constant.DefaultValue;
 import net.bytebuddy.utility.ConstantValue;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinder {
     private final DelegationProcessor delegationProcessor;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class DelegationProcessor {
         private final Map<? extends TypeDescription, ? extends ParameterBinder<?>> parameterBinders;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Handler {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Bound<T extends Annotation> implements Handler {
                 private final AnnotationDescription.Loadable<T> annotation;
@@ -109,13 +109,13 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Unbound implements Handler {
                 private final ParameterDescription target;
                 private final Assigner.Typing typing;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class DefaultArgument implements Argument {
                     private static final String BINDING_MECHANIC = "bindingMechanic";
                     private static final String VALUE = "value";
@@ -208,7 +208,7 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
             HashMap map = new HashMap();
             for (ParameterBinder<?> parameterBinder : list) {
                 if (map.put(TypeDescription.ForLoadedType.of(parameterBinder.getHandledType()), parameterBinder) != null) {
-                    C7546.m12735(parameterBinder.getHandledType(), "Attempt to bind two handlers to ");
+                    C7547.m12764(parameterBinder.getHandledType(), "Attempt to bind two handlers to ");
                     return null;
                 }
             }
@@ -232,7 +232,7 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
             for (AnnotationDescription annotationDescription : parameterDescription.getDeclaredAnnotations()) {
                 ParameterBinder<?> parameterBinder = this.parameterBinders.get(annotationDescription.getAnnotationType());
                 if (parameterBinder != null && unbound.isBound()) {
-                    C5919.m11250("Ambiguous binding for parameter annotated with two handled annotation types");
+                    C5925.m11311("Ambiguous binding for parameter annotated with two handled annotation types");
                     return null;
                 }
                 if (parameterBinder != null) {
@@ -243,11 +243,11 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface ParameterBinder<T extends Annotation> {
         public static final List<ParameterBinder<?>> DEFAULTS = Collections.unmodifiableList(Arrays.asList(Argument.Binder.INSTANCE, AllArguments.Binder.INSTANCE, Origin.Binder.INSTANCE, This.Binder.INSTANCE, Super.Binder.INSTANCE, Default.Binder.INSTANCE, SuperCall.Binder.INSTANCE, SuperCallHandle.Binder.INSTANCE, DefaultCall.Binder.INSTANCE, DefaultCallHandle.Binder.INSTANCE, SuperMethod.Binder.INSTANCE, SuperMethodHandle.Binder.INSTANCE, Handle.Binder.INSTANCE, DynamicConstant.Binder.INSTANCE, DefaultMethod.Binder.INSTANCE, DefaultMethodHandle.Binder.INSTANCE, FieldValue.Binder.INSTANCE, FieldGetterHandle.Binder.INSTANCE, FieldSetterHandle.Binder.INSTANCE, StubValue.Binder.INSTANCE, Empty.Binder.INSTANCE));
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class ForFieldBinding<S extends Annotation> implements ParameterBinder<S> {
             protected static final String BEAN_PROPERTY = "";
 
@@ -257,7 +257,7 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
                 Class cls = Void.TYPE;
                 if (!typeDescriptionDeclaringType.represents(cls)) {
                     if (declaringType(loadable).isPrimitive() || declaringType(loadable).isArray()) {
-                        C5919.m11250(AbstractC2442.m4562("A primitive type or array type cannot declare a field: ", methodDescription));
+                        C5925.m11311(AbstractC2442.m4573("A primitive type or array type cannot declare a field: ", methodDescription));
                         return null;
                     }
                     if (!target.getInstrumentedType().isAssignableTo(declaringType(loadable))) {
@@ -276,10 +276,10 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
             public abstract String fieldName(AnnotationDescription.Loadable<S> loadable);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class ForFixedValue<S extends Annotation> implements ParameterBinder<S> {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfConstant<U extends Annotation> extends ForFixedValue<U> {
                 private final Class<U> type;
@@ -354,9 +354,9 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
                 }
 
                 public int hashCode() {
-                    int iM4559 = AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.type);
+                    int iM4569 = AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.type);
                     Object obj = this.value;
-                    return obj != null ? obj.hashCode() + iM4559 : iM4559;
+                    return obj != null ? obj.hashCode() + iM4569 : iM4569;
                 }
             }
 
@@ -379,7 +379,7 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
         Class<T> getHandledType();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Record implements MethodDelegationBinder.Record {
         private final MethodDescription candidate;
@@ -424,7 +424,7 @@ public class TargetMethodAnnotationDrivenBinder implements MethodDelegationBinde
         }
 
         public int hashCode() {
-            return this.typing.hashCode() + AbstractC0053.m159(this.handlers, AbstractC2442.m4557(this.candidate, getClass().hashCode() * 31, 31), 31);
+            return this.typing.hashCode() + AbstractC0053.m160(this.handlers, AbstractC2442.m4567(this.candidate, getClass().hashCode() * 31, 31), 31);
         }
 
         public String toString() {

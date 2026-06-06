@@ -5,7 +5,7 @@ import com.android.dx.ssa.SetFactory;
 import com.android.dx.util.IntSet;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class InterferenceGraph {
     private final ArrayList<IntSet> interference;
@@ -33,9 +33,9 @@ public class InterferenceGraph {
     public void dumpToStdout() {
         int size = this.interference.size();
         for (int i = 0; i < size; i++) {
-            StringBuilder sbM148 = AbstractC0053.m148(i, "Reg ", ":");
-            sbM148.append(this.interference.get(i).toString());
-            System.out.println(sbM148.toString());
+            StringBuilder sbM150 = AbstractC0053.m150(i, "Reg ", ":");
+            sbM150.append(this.interference.get(i).toString());
+            System.out.println(sbM150.toString());
         }
     }
 

@@ -17,118 +17,118 @@ import com.android.dx.io.Opcodes;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
-import p175.AbstractC7738;
-import p201.AbstractC7875;
-import p201.C7872;
-import p316.AccessibilityManagerTouchExplorationStateChangeListenerC8677;
-import p316.C8675;
-import p316.InterfaceC8674;
-import p317.AbstractC8680;
-import top.suzhelan.qstory.hook.item.C5919;
+import p034.AbstractC6347;
+import p201.AbstractC7876;
+import p201.C7873;
+import p316.AccessibilityManagerTouchExplorationStateChangeListenerC8669;
+import p316.C8667;
+import p316.InterfaceC8666;
+import p317.AbstractC8672;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class HideViewOnScrollBehavior<V extends View> extends AbstractC7875 {
+public class HideViewOnScrollBehavior<V extends View> extends AbstractC7876 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public int f9991;
+    public int f9996;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public int f9992;
+    public int f9997;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public AccessibilityManagerTouchExplorationStateChangeListenerC8677 f9994;
+    public AccessibilityManagerTouchExplorationStateChangeListenerC8669 f9999;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public AccessibilityManager f9995;
+    public AccessibilityManager f10000;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public C8675 f9996;
+    public C8667 f10001;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public TimeInterpolator f9998;
+    public TimeInterpolator f10003;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public TimeInterpolator f9999;
+    public TimeInterpolator f10004;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public ViewPropertyAnimator f10000;
+    public ViewPropertyAnimator f10005;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final LinkedHashSet f9993 = new LinkedHashSet();
+    public final LinkedHashSet f9998 = new LinkedHashSet();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public int f10002 = 0;
+    public int f10007 = 0;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public int f10003 = 2;
+    public int f10008 = 2;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public int f10001 = 0;
+    public int f10006 = 0;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public int f9997 = 0;
+    public int f10002 = 0;
 
     public HideViewOnScrollBehavior() {
     }
 
-    public void addOnScrollStateChangedListener(InterfaceC8674 interfaceC8674) {
-        this.f9993.add(interfaceC8674);
+    public void addOnScrollStateChangedListener(InterfaceC8666 interfaceC8666) {
+        this.f9998.add(interfaceC8666);
     }
 
-    public void removeOnScrollStateChangedListener(InterfaceC8674 interfaceC8674) {
-        this.f9993.remove(interfaceC8674);
+    public void removeOnScrollStateChangedListener(InterfaceC8666 interfaceC8666) {
+        this.f9998.remove(interfaceC8666);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final void m7017(View view, int i) {
-        this.f10003 = i;
+    public final void m7004(View view, int i) {
+        this.f10008 = i;
         if (i == 1) {
             if (view.hasFocus()) {
                 view.clearFocus();
             }
             if (view.getImportantForAccessibility() != 4) {
-                this.f10001 = view.getImportantForAccessibility();
+                this.f10006 = view.getImportantForAccessibility();
             }
             if (view.getVisibility() != 4) {
-                this.f9997 = view.getVisibility();
+                this.f10002 = view.getVisibility();
             }
             view.setImportantForAccessibility(4);
         } else if (i == 2) {
             if (view.getImportantForAccessibility() == 4) {
-                view.setImportantForAccessibility(this.f10001);
+                view.setImportantForAccessibility(this.f10006);
             }
             if (view.getVisibility() == 4) {
-                view.setVisibility(this.f9997);
+                view.setVisibility(this.f10002);
             }
         }
-        Iterator it = this.f9993.iterator();
+        Iterator it = this.f9998.iterator();
         if (it.hasNext()) {
-            throw AbstractC2442.m4568(it);
+            throw AbstractC2442.m4578(it);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final void m7018(View view) {
-        if (this.f10003 == 2) {
+    public final void m7005(View view) {
+        if (this.f10008 == 2) {
             return;
         }
-        m7017(view, 2);
-        ViewPropertyAnimator viewPropertyAnimator = this.f10000;
+        m7004(view, 2);
+        ViewPropertyAnimator viewPropertyAnimator = this.f10005;
         if (viewPropertyAnimator != null) {
             viewPropertyAnimator.cancel();
             view.clearAnimation();
         }
-        this.f9996.getClass();
-        this.f10000 = this.f9996.m14372(view, 0).setInterpolator(this.f9999).setDuration(this.f9992).setListener(new C2281(this, 3, view));
+        this.f10001.getClass();
+        this.f10005 = this.f10001.m14392(view, 0).setInterpolator(this.f10004).setDuration(this.f9997).setListener(new C2281(this, 3, view));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final void m7019(int i) {
+    public final void m7006(int i) {
         int i2;
-        C8675 c8675 = this.f9996;
-        if (c8675 != null) {
-            switch (c8675.f24462) {
+        C8667 c8667 = this.f10001;
+        if (c8667 != null) {
+            switch (c8667.f24454) {
                 case 0:
                     i2 = 1;
                     break;
@@ -144,48 +144,48 @@ public class HideViewOnScrollBehavior<V extends View> extends AbstractC7875 {
             }
         }
         if (i == 0) {
-            this.f9996 = new C8675(2);
+            this.f10001 = new C8667(2);
             return;
         }
         if (i == 1) {
-            this.f9996 = new C8675(0);
+            this.f10001 = new C8667(0);
         } else if (i == 2) {
-            this.f9996 = new C8675(1);
+            this.f10001 = new C8667(1);
         } else {
-            C5919.m11249(AbstractC0053.m161(i, "Invalid view edge position value: ", ". Must be 0, 1 or 2."));
+            C5925.m11310(AbstractC0053.m162(i, "Invalid view edge position value: ", ". Must be 0, 1 or 2."));
         }
     }
 
-    @Override // p201.AbstractC7875
+    @Override // p201.AbstractC7876
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final boolean mo7003(View view, int i, int i2) {
+    public final boolean mo6990(View view, int i, int i2) {
         return i == 2;
     }
 
-    @Override // p201.AbstractC7875
+    @Override // p201.AbstractC7876
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final boolean mo7006(CoordinatorLayout coordinatorLayout, View view, int i) {
+    public final boolean mo6993(CoordinatorLayout coordinatorLayout, View view, int i) {
         int measuredHeight;
         int i2;
-        if (this.f9995 == null) {
-            this.f9995 = (AccessibilityManager) view.getContext().getSystemService(AccessibilityManager.class);
+        if (this.f10000 == null) {
+            this.f10000 = (AccessibilityManager) view.getContext().getSystemService(AccessibilityManager.class);
         }
-        AccessibilityManager accessibilityManager = this.f9995;
-        if (accessibilityManager != null && this.f9994 == null) {
-            AccessibilityManagerTouchExplorationStateChangeListenerC8677 accessibilityManagerTouchExplorationStateChangeListenerC8677 = new AccessibilityManagerTouchExplorationStateChangeListenerC8677(this, view, 1);
-            this.f9994 = accessibilityManagerTouchExplorationStateChangeListenerC8677;
-            accessibilityManager.addTouchExplorationStateChangeListener(accessibilityManagerTouchExplorationStateChangeListenerC8677);
+        AccessibilityManager accessibilityManager = this.f10000;
+        if (accessibilityManager != null && this.f9999 == null) {
+            AccessibilityManagerTouchExplorationStateChangeListenerC8669 accessibilityManagerTouchExplorationStateChangeListenerC8669 = new AccessibilityManagerTouchExplorationStateChangeListenerC8669(this, view, 1);
+            this.f9999 = accessibilityManagerTouchExplorationStateChangeListenerC8669;
+            accessibilityManager.addTouchExplorationStateChangeListener(accessibilityManagerTouchExplorationStateChangeListenerC8669);
             view.addOnAttachStateChangeListener(new ViewOnAttachStateChangeListenerC1592(this, 6));
         }
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
-        int i3 = ((C7872) view.getLayoutParams()).f21658;
+        int i3 = ((C7873) view.getLayoutParams()).f21655;
         if (i3 == 80 || i3 == 81) {
-            m7019(1);
+            m7006(1);
         } else {
             int absoluteGravity = Gravity.getAbsoluteGravity(i3, i);
-            m7019((absoluteGravity == 3 || absoluteGravity == 19) ? 2 : 0);
+            m7006((absoluteGravity == 3 || absoluteGravity == 19) ? 2 : 0);
         }
-        switch (this.f9996.f24462) {
+        switch (this.f10001.f24454) {
             case 0:
                 measuredHeight = view.getMeasuredHeight();
                 i2 = marginLayoutParams.bottomMargin;
@@ -199,36 +199,36 @@ public class HideViewOnScrollBehavior<V extends View> extends AbstractC7875 {
                 i2 = marginLayoutParams.rightMargin;
                 break;
         }
-        this.f10002 = measuredHeight + i2;
-        this.f9992 = AbstractC7738.m13024(view.getContext(), R.attr.motionDurationLong2, Opcodes.SHR_INT_LIT8);
-        this.f9991 = AbstractC7738.m13024(view.getContext(), R.attr.motionDurationMedium4, 175);
-        this.f9999 = AbstractC7738.m13027(view.getContext(), R.attr.motionEasingEmphasizedInterpolator, AbstractC8680.f24473);
-        this.f9998 = AbstractC7738.m13027(view.getContext(), R.attr.motionEasingEmphasizedInterpolator, AbstractC8680.f24474);
+        this.f10007 = measuredHeight + i2;
+        this.f9997 = AbstractC6347.m11922(view.getContext(), R.attr.motionDurationLong2, Opcodes.SHR_INT_LIT8);
+        this.f9996 = AbstractC6347.m11922(view.getContext(), R.attr.motionDurationMedium4, 175);
+        this.f10004 = AbstractC6347.m11923(view.getContext(), R.attr.motionEasingEmphasizedInterpolator, AbstractC8672.f24465);
+        this.f10003 = AbstractC6347.m11923(view.getContext(), R.attr.motionEasingEmphasizedInterpolator, AbstractC8672.f24466);
         return false;
     }
 
-    @Override // p201.AbstractC7875
+    @Override // p201.AbstractC7876
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final void mo7007(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3, int[] iArr) {
+    public final void mo6994(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3, int[] iArr) {
         if (i <= 0) {
             if (i < 0) {
-                m7018(view);
+                m7005(view);
                 return;
             }
             return;
         }
-        if (this.f10003 == 1) {
+        if (this.f10008 == 1) {
             return;
         }
-        AccessibilityManager accessibilityManager = this.f9995;
+        AccessibilityManager accessibilityManager = this.f10000;
         if (accessibilityManager == null || !accessibilityManager.isTouchExplorationEnabled()) {
-            ViewPropertyAnimator viewPropertyAnimator = this.f10000;
+            ViewPropertyAnimator viewPropertyAnimator = this.f10005;
             if (viewPropertyAnimator != null) {
                 viewPropertyAnimator.cancel();
                 view.clearAnimation();
             }
-            m7017(view, 1);
-            this.f10000 = this.f9996.m14372(view, this.f10002).setInterpolator(this.f9998).setDuration(this.f9991).setListener(new C2281(this, 3, view));
+            m7004(view, 1);
+            this.f10005 = this.f10001.m14392(view, this.f10007).setInterpolator(this.f10003).setDuration(this.f9996).setListener(new C2281(this, 3, view));
         }
     }
 

@@ -1,29 +1,29 @@
 package io.ktor.client.plugins.cache;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "io.ktor.client.plugins.cache.HttpCache", f = "HttpCache.kt", l = {330, 335}, m = "findResponse")
+@InterfaceC6862(c = "io.ktor.client.plugins.cache.HttpCache", f = "HttpCache.kt", l = {330, 335}, m = "findResponse")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class HttpCache$findResponse$1 extends ContinuationImpl {
     Object L$0;
     int label;
     /* synthetic */ Object result;
-    final /* synthetic */ AbstractC3892 this$0;
+    final /* synthetic */ AbstractC3893 this$0;
 
-    public HttpCache$findResponse$1(AbstractC3892 abstractC3892, InterfaceC4356<? super HttpCache$findResponse$1> interfaceC4356) {
-        super(interfaceC4356);
+    public HttpCache$findResponse$1(AbstractC3893 abstractC3893, InterfaceC4357<? super HttpCache$findResponse$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
     public final Object invokeSuspend(Object obj) {
         this.result = obj;
         this.label |= Integer.MIN_VALUE;
-        int i = AbstractC3892.f12091;
+        int i = AbstractC3893.f12096;
         throw null;
     }
 }

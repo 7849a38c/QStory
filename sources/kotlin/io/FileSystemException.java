@@ -3,10 +3,10 @@ package kotlin.io;
 import java.io.File;
 import java.io.IOException;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4384;
+import kotlin.jvm.internal.AbstractC4385;
 import net.bytebuddy.description.method.MethodDescription;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\b\b\u0016\u0018\u00002\u00020\u0001B)\bF\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u0006¢\u0006\u0004\b\u0007\u0010\bR\u0015\u0010\u0002\u001a\u00020\u0003X\u0086\u0084\b¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\nR\u0017\u0010\u0004\u001a\u0004\u0018\u00010\u0003X\u0086\u0084\b¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\nR\u0017\u0010\u0005\u001a\u0004\u0018\u00010\u0006X\u0086\u0084\b¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\r¨\u0006\u000e"}, d2 = {"Lkotlin/io/FileSystemException;", "Ljava/io/IOException;", "file", "Ljava/io/File;", "other", "reason", "", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/io/File;Ljava/io/File;Ljava/lang/String;)V", "getFile", "()Ljava/io/File;", "getOther", "getReason", "()Ljava/lang/String;", "kotlin-stdlib"}, k = 1, mv = {2, 3, 0}, xi = 48)
 public class FileSystemException extends IOException {
@@ -41,7 +41,7 @@ public class FileSystemException extends IOException {
         return this.reason;
     }
 
-    public /* synthetic */ FileSystemException(File file, File file2, String str, int i, AbstractC4384 abstractC4384) {
+    public /* synthetic */ FileSystemException(File file, File file2, String str, int i, AbstractC4385 abstractC4385) {
         this(file, (i & 2) != 0 ? null : file2, (i & 4) != 0 ? null : str);
     }
 }

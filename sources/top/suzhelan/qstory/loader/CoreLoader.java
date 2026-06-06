@@ -1,69 +1,69 @@
 package top.suzhelan.qstory.loader;
 
-import com.alibaba.fastjson2.InterfaceC2915;
+import com.alibaba.fastjson2.InterfaceC2916;
 import com.alibaba.fastjson2.JSONObject;
-import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.C3069;
+import com.bumptech.glide.C3070;
 import java.util.Collection;
-import lin.xposed.hook.loader.config.AbstractC5554;
-import p009.InterfaceC6152;
-import p024.AbstractC6290;
-import p024.AbstractC6291;
-import p026.AbstractC6293;
-import p026.AbstractC6296;
+import lin.xposed.hook.loader.config.AbstractC5555;
+import p024.AbstractC6308;
+import p024.AbstractC6309;
+import p026.AbstractC6311;
+import p026.AbstractC6314;
+import p027.InterfaceC6317;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class CoreLoader {
     public static void collectHookItemException(Object obj, Throwable th) {
-        ((AbstractC6296) obj).getExceptionCollectionToolInstance().m11804(th);
+        ((AbstractC6314) obj).getExceptionCollectionToolInstance().m11832(th);
     }
 
-    public static Collection<AbstractC6296> getHookItems() {
-        return AbstractC6291.f17375.values();
+    public static Collection<AbstractC6314> getHookItems() {
+        return AbstractC6309.f17424.values();
     }
 
     public static boolean isEnabled(Object obj) {
-        return ((AbstractC6293) obj).f17376.booleanValue();
+        return ((AbstractC6311) obj).f17425.booleanValue();
     }
 
     public static boolean isLoadedByDefault(Object obj) {
-        return ((AbstractC6296) obj).isLoadedByDefault();
+        return ((AbstractC6314) obj).isLoadedByDefault();
     }
 
     public static boolean isMethodCacheReady() {
-        return AbstractC6291.m11801();
+        return AbstractC6309.m11829();
     }
 
     public static boolean isSwitchHookItem(Object obj) {
-        return obj instanceof AbstractC6293;
+        return obj instanceof AbstractC6311;
     }
 
     public static void loadHookItemConfig() {
-        AbstractC5554.m10834();
+        AbstractC5555.m10891();
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public static void scanMethodCache() {
-        JSONObject jSONObjectM6316 = InterfaceC2915.m6316(AbstractC6290.f17371.m14641(AbstractC3056.m6668(-3937638231944988071L), AbstractC3056.m6668(-3937603683228059047L)));
-        for (AbstractC6296 abstractC6296 : AbstractC6291.f17375.values()) {
-            if (abstractC6296 instanceof InterfaceC6152) {
-                InterfaceC6152 interfaceC6152 = (InterfaceC6152) abstractC6296;
+        JSONObject jSONObjectM6374 = InterfaceC2916.m6374(AbstractC6308.f17420.m14678(AbstractC8405.m13972(769), AbstractC8405.m13973("喵喵喵喵呜喵喵喵~喵喵喵喵呜喵喵喵")));
+        for (AbstractC6314 abstractC6314 : AbstractC6309.f17424.values()) {
+            if (abstractC6314 instanceof InterfaceC6317) {
+                InterfaceC6317 interfaceC6317 = (InterfaceC6317) abstractC6314;
                 try {
-                    if (jSONObjectM6316.containsKey(abstractC6296.getItemPath())) {
-                        JSONObject jSONObject = jSONObjectM6316.getJSONObject(abstractC6296.getItemPath());
-                        C3069 c3069 = new C3069(2);
-                        c3069.m6901(jSONObject);
-                        interfaceC6152.mo11179(c3069);
+                    if (jSONObjectM6374.containsKey(abstractC6314.getItemPath())) {
+                        JSONObject jSONObject = jSONObjectM6374.getJSONObject(abstractC6314.getItemPath());
+                        C3070 c3070 = new C3070(2);
+                        c3070.m6888(jSONObject);
+                        interfaceC6317.mo11236(c3070);
                     }
                 } catch (Exception e) {
-                    abstractC6296.getExceptionCollectionToolInstance().m11804(e);
+                    abstractC6314.getExceptionCollectionToolInstance().m11832(e);
                 }
             }
         }
     }
 
     public static void startLoadHook(Object obj) {
-        ((AbstractC6296) obj).startLoadHook();
+        ((AbstractC6314) obj).startLoadHook();
     }
 }

@@ -3,78 +3,78 @@ package top.suzhelan.sticker.sdk.entity;
 import androidx.activity.AbstractC0053;
 import java.util.List;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.jar.asm.Opcodes;
-import p007.AbstractC6136;
-import p267.InterfaceC8264;
+import p009.AbstractC6183;
+import p267.InterfaceC8265;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\b\n\u0002\u0010\b\n\u0002\b\t\n\u0002\u0010 \n\u0002\b7\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0086\b\u0018\u00002\u00020\u0001BÇ\u0001\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\b\u0010\u0005\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0007\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\b\u001a\u0004\u0018\u00010\u0003\u0012\u0006\u0010\t\u001a\u00020\u0003\u0012\u0006\u0010\n\u001a\u00020\u0003\u0012\u0006\u0010\u000b\u001a\u00020\f\u0012\u0006\u0010\r\u001a\u00020\f\u0012\u0006\u0010\u000e\u001a\u00020\u0003\u0012\u0006\u0010\u000f\u001a\u00020\u0003\u0012\u0006\u0010\u0010\u001a\u00020\f\u0012\b\u0010\u0011\u001a\u0004\u0018\u00010\f\u0012\b\u0010\u0012\u001a\u0004\u0018\u00010\f\u0012\u0006\u0010\u0013\u001a\u00020\u0003\u0012\u0006\u0010\u0014\u001a\u00020\u0003\u0012\f\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00030\u0016\u0012\f\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00030\u0016\u0012\u0006\u0010\u0018\u001a\u00020\f\u0012\u0006\u0010\u0019\u001a\u00020\u0003¢\u0006\u0004\b\u001a\u0010\u001bJ\t\u00106\u001a\u00020\u0003HÆ\u0003J\t\u00107\u001a\u00020\u0003HÆ\u0003J\u000b\u00108\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u00109\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010:\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u000b\u0010;\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\t\u0010<\u001a\u00020\u0003HÆ\u0003J\t\u0010=\u001a\u00020\u0003HÆ\u0003J\t\u0010>\u001a\u00020\fHÆ\u0003J\t\u0010?\u001a\u00020\fHÆ\u0003J\t\u0010@\u001a\u00020\u0003HÆ\u0003J\t\u0010A\u001a\u00020\u0003HÆ\u0003J\t\u0010B\u001a\u00020\fHÆ\u0003J\u0010\u0010C\u001a\u0004\u0018\u00010\fHÆ\u0003¢\u0006\u0002\u0010,J\u0010\u0010D\u001a\u0004\u0018\u00010\fHÆ\u0003¢\u0006\u0002\u0010,J\t\u0010E\u001a\u00020\u0003HÆ\u0003J\t\u0010F\u001a\u00020\u0003HÆ\u0003J\u000f\u0010G\u001a\b\u0012\u0004\u0012\u00020\u00030\u0016HÆ\u0003J\u000f\u0010H\u001a\b\u0012\u0004\u0012\u00020\u00030\u0016HÆ\u0003J\t\u0010I\u001a\u00020\fHÆ\u0003J\t\u0010J\u001a\u00020\u0003HÆ\u0003Jø\u0001\u0010K\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0006\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0007\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\u00032\b\b\u0002\u0010\t\u001a\u00020\u00032\b\b\u0002\u0010\n\u001a\u00020\u00032\b\b\u0002\u0010\u000b\u001a\u00020\f2\b\b\u0002\u0010\r\u001a\u00020\f2\b\b\u0002\u0010\u000e\u001a\u00020\u00032\b\b\u0002\u0010\u000f\u001a\u00020\u00032\b\b\u0002\u0010\u0010\u001a\u00020\f2\n\b\u0002\u0010\u0011\u001a\u0004\u0018\u00010\f2\n\b\u0002\u0010\u0012\u001a\u0004\u0018\u00010\f2\b\b\u0002\u0010\u0013\u001a\u00020\u00032\b\b\u0002\u0010\u0014\u001a\u00020\u00032\u000e\b\u0002\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00030\u00162\u000e\b\u0002\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00030\u00162\b\b\u0002\u0010\u0018\u001a\u00020\f2\b\b\u0002\u0010\u0019\u001a\u00020\u0003HÆ\u0001¢\u0006\u0002\u0010LJ\u0014\u0010M\u001a\u00020N2\b\u0010O\u001a\u0004\u0018\u00010\u0001HÖ\u0083\u0004J\n\u0010P\u001a\u00020\fHÖ\u0081\u0004J\n\u0010Q\u001a\u00020\u0003HÖ\u0081\u0004R\u0016\u0010\u0002\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001c\u0010\u001dR\u0016\u0010\u0004\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001e\u0010\u001dR\u0018\u0010\u0005\u001a\u0004\u0018\u00010\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u001f\u0010\u001dR\u0018\u0010\u0006\u001a\u0004\u0018\u00010\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b \u0010\u001dR\u0018\u0010\u0007\u001a\u0004\u0018\u00010\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b!\u0010\u001dR\u0018\u0010\b\u001a\u0004\u0018\u00010\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b\"\u0010\u001dR\u0016\u0010\t\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b#\u0010\u001dR\u0016\u0010\n\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b$\u0010\u001dR\u0016\u0010\u000b\u001a\u00020\f8\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b%\u0010&R\u0016\u0010\r\u001a\u00020\f8\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b'\u0010&R\u0016\u0010\u000e\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b(\u0010\u001dR\u0016\u0010\u000f\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b)\u0010\u001dR\u0016\u0010\u0010\u001a\u00020\f8\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b*\u0010&R\u001a\u0010\u0011\u001a\u0004\u0018\u00010\f8\u0006X\u0087\u0004¢\u0006\n\n\u0002\u0010-\u001a\u0004\b+\u0010,R\u001a\u0010\u0012\u001a\u0004\u0018\u00010\f8\u0006X\u0087\u0004¢\u0006\n\n\u0002\u0010-\u001a\u0004\b.\u0010,R\u0016\u0010\u0013\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b/\u0010\u001dR\u0016\u0010\u0014\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b0\u0010\u001dR\u001c\u0010\u0015\u001a\b\u0012\u0004\u0012\u00020\u00030\u00168\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b1\u00102R\u001c\u0010\u0017\u001a\b\u0012\u0004\u0012\u00020\u00030\u00168\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b3\u00102R\u0016\u0010\u0018\u001a\u00020\f8\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b4\u0010&R\u0016\u0010\u0019\u001a\u00020\u00038\u0006X\u0087\u0004¢\u0006\b\n\u0000\u001a\u0004\b5\u0010\u001d¨\u0006R"}, d2 = {"Ltop/suzhelan/sticker/sdk/entity/OnlineStickerInfo;", "", "id", "", "title", "description", "uin", "nickname", "author", "archiveFileName", "archiveFileFormat", "archiveFileSize", "", "stickerCount", "coverFileName", "coverFileFormat", "coverFileSize", "coverWidth", "coverHeight", "archiveUrl", "coverUrl", "thumbnails", "", "tags", "downloadCount", "createdAt", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;ILjava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;ILjava/lang/String;)V", "getId", "()Ljava/lang/String;", "getTitle", "getDescription", "getUin", "getNickname", "getAuthor", "getArchiveFileName", "getArchiveFileFormat", "getArchiveFileSize", "()I", "getStickerCount", "getCoverFileName", "getCoverFileFormat", "getCoverFileSize", "getCoverWidth", "()Ljava/lang/Integer;", "Ljava/lang/Integer;", "getCoverHeight", "getArchiveUrl", "getCoverUrl", "getThumbnails", "()Ljava/util/List;", "getTags", "getDownloadCount", "getCreatedAt", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "component8", "component9", "component10", "component11", "component12", "component13", "component14", "component15", "component16", "component17", "component18", "component19", "component20", "component21", "copy", "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;ILjava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;ILjava/lang/String;)Ltop/suzhelan/sticker/sdk/entity/OnlineStickerInfo;", "equals", "", "other", "hashCode", "toString", "online-sticker-sdk_release"}, k = 1, mv = {2, 3, 0}, xi = 48)
 public final /* data */ class OnlineStickerInfo {
 
-    @InterfaceC8264("archiveFileFormat")
+    @InterfaceC8265("archiveFileFormat")
     private final String archiveFileFormat;
 
-    @InterfaceC8264("archiveFileName")
+    @InterfaceC8265("archiveFileName")
     private final String archiveFileName;
 
-    @InterfaceC8264("archiveFileSize")
+    @InterfaceC8265("archiveFileSize")
     private final int archiveFileSize;
 
-    @InterfaceC8264("archiveUrl")
+    @InterfaceC8265("archiveUrl")
     private final String archiveUrl;
 
-    @InterfaceC8264("author")
+    @InterfaceC8265("author")
     private final String author;
 
-    @InterfaceC8264("coverFileFormat")
+    @InterfaceC8265("coverFileFormat")
     private final String coverFileFormat;
 
-    @InterfaceC8264("coverFileName")
+    @InterfaceC8265("coverFileName")
     private final String coverFileName;
 
-    @InterfaceC8264("coverFileSize")
+    @InterfaceC8265("coverFileSize")
     private final int coverFileSize;
 
-    @InterfaceC8264("coverHeight")
+    @InterfaceC8265("coverHeight")
     private final Integer coverHeight;
 
-    @InterfaceC8264("coverUrl")
+    @InterfaceC8265("coverUrl")
     private final String coverUrl;
 
-    @InterfaceC8264("coverWidth")
+    @InterfaceC8265("coverWidth")
     private final Integer coverWidth;
 
-    @InterfaceC8264("createdAt")
+    @InterfaceC8265("createdAt")
     private final String createdAt;
 
-    @InterfaceC8264("description")
+    @InterfaceC8265("description")
     private final String description;
 
-    @InterfaceC8264("downloadCount")
+    @InterfaceC8265("downloadCount")
     private final int downloadCount;
 
-    @InterfaceC8264("id")
+    @InterfaceC8265("id")
     private final String id;
 
-    @InterfaceC8264("nickname")
+    @InterfaceC8265("nickname")
     private final String nickname;
 
-    @InterfaceC8264("stickerCount")
+    @InterfaceC8265("stickerCount")
     private final int stickerCount;
 
-    @InterfaceC8264("tags")
+    @InterfaceC8265("tags")
     private final List<String> tags;
 
-    @InterfaceC8264("thumbnails")
+    @InterfaceC8265("thumbnails")
     private final List<String> thumbnails;
 
-    @InterfaceC8264("title")
+    @InterfaceC8265("title")
     private final String title;
 
-    @InterfaceC8264("uin")
+    @InterfaceC8265("uin")
     private final String uin;
 
     public OnlineStickerInfo(String str, String str2, String str3, String str4, String str5, String str6, String str7, String str8, int i, int i2, String str9, String str10, int i3, Integer num, Integer num2, String str11, String str12, List<String> list, List<String> list2, int i4, String str13) {
@@ -273,7 +273,7 @@ public final /* data */ class OnlineStickerInfo {
             return false;
         }
         OnlineStickerInfo onlineStickerInfo = (OnlineStickerInfo) other;
-        return AbstractC4394.m8917(this.id, onlineStickerInfo.id) && AbstractC4394.m8917(this.title, onlineStickerInfo.title) && AbstractC4394.m8917(this.description, onlineStickerInfo.description) && AbstractC4394.m8917(this.uin, onlineStickerInfo.uin) && AbstractC4394.m8917(this.nickname, onlineStickerInfo.nickname) && AbstractC4394.m8917(this.author, onlineStickerInfo.author) && AbstractC4394.m8917(this.archiveFileName, onlineStickerInfo.archiveFileName) && AbstractC4394.m8917(this.archiveFileFormat, onlineStickerInfo.archiveFileFormat) && this.archiveFileSize == onlineStickerInfo.archiveFileSize && this.stickerCount == onlineStickerInfo.stickerCount && AbstractC4394.m8917(this.coverFileName, onlineStickerInfo.coverFileName) && AbstractC4394.m8917(this.coverFileFormat, onlineStickerInfo.coverFileFormat) && this.coverFileSize == onlineStickerInfo.coverFileSize && AbstractC4394.m8917(this.coverWidth, onlineStickerInfo.coverWidth) && AbstractC4394.m8917(this.coverHeight, onlineStickerInfo.coverHeight) && AbstractC4394.m8917(this.archiveUrl, onlineStickerInfo.archiveUrl) && AbstractC4394.m8917(this.coverUrl, onlineStickerInfo.coverUrl) && AbstractC4394.m8917(this.thumbnails, onlineStickerInfo.thumbnails) && AbstractC4394.m8917(this.tags, onlineStickerInfo.tags) && this.downloadCount == onlineStickerInfo.downloadCount && AbstractC4394.m8917(this.createdAt, onlineStickerInfo.createdAt);
+        return AbstractC4395.m8907(this.id, onlineStickerInfo.id) && AbstractC4395.m8907(this.title, onlineStickerInfo.title) && AbstractC4395.m8907(this.description, onlineStickerInfo.description) && AbstractC4395.m8907(this.uin, onlineStickerInfo.uin) && AbstractC4395.m8907(this.nickname, onlineStickerInfo.nickname) && AbstractC4395.m8907(this.author, onlineStickerInfo.author) && AbstractC4395.m8907(this.archiveFileName, onlineStickerInfo.archiveFileName) && AbstractC4395.m8907(this.archiveFileFormat, onlineStickerInfo.archiveFileFormat) && this.archiveFileSize == onlineStickerInfo.archiveFileSize && this.stickerCount == onlineStickerInfo.stickerCount && AbstractC4395.m8907(this.coverFileName, onlineStickerInfo.coverFileName) && AbstractC4395.m8907(this.coverFileFormat, onlineStickerInfo.coverFileFormat) && this.coverFileSize == onlineStickerInfo.coverFileSize && AbstractC4395.m8907(this.coverWidth, onlineStickerInfo.coverWidth) && AbstractC4395.m8907(this.coverHeight, onlineStickerInfo.coverHeight) && AbstractC4395.m8907(this.archiveUrl, onlineStickerInfo.archiveUrl) && AbstractC4395.m8907(this.coverUrl, onlineStickerInfo.coverUrl) && AbstractC4395.m8907(this.thumbnails, onlineStickerInfo.thumbnails) && AbstractC4395.m8907(this.tags, onlineStickerInfo.tags) && this.downloadCount == onlineStickerInfo.downloadCount && AbstractC4395.m8907(this.createdAt, onlineStickerInfo.createdAt);
     }
 
     public final String getArchiveFileFormat() {
@@ -361,19 +361,19 @@ public final /* data */ class OnlineStickerInfo {
     }
 
     public int hashCode() {
-        int iM11539 = AbstractC6136.m11539(this.id.hashCode() * 31, 31, this.title);
+        int iM11572 = AbstractC6183.m11572(this.id.hashCode() * 31, 31, this.title);
         String str = this.description;
-        int iHashCode = (iM11539 + (str == null ? 0 : str.hashCode())) * 31;
+        int iHashCode = (iM11572 + (str == null ? 0 : str.hashCode())) * 31;
         String str2 = this.uin;
         int iHashCode2 = (iHashCode + (str2 == null ? 0 : str2.hashCode())) * 31;
         String str3 = this.nickname;
         int iHashCode3 = (iHashCode2 + (str3 == null ? 0 : str3.hashCode())) * 31;
         String str4 = this.author;
-        int iM143 = AbstractC0053.m143(this.coverFileSize, AbstractC6136.m11539(AbstractC6136.m11539(AbstractC0053.m143(this.stickerCount, AbstractC0053.m143(this.archiveFileSize, AbstractC6136.m11539(AbstractC6136.m11539((iHashCode3 + (str4 == null ? 0 : str4.hashCode())) * 31, 31, this.archiveFileName), 31, this.archiveFileFormat), 31), 31), 31, this.coverFileName), 31, this.coverFileFormat), 31);
+        int iM144 = AbstractC0053.m144(this.coverFileSize, AbstractC6183.m11572(AbstractC6183.m11572(AbstractC0053.m144(this.stickerCount, AbstractC0053.m144(this.archiveFileSize, AbstractC6183.m11572(AbstractC6183.m11572((iHashCode3 + (str4 == null ? 0 : str4.hashCode())) * 31, 31, this.archiveFileName), 31, this.archiveFileFormat), 31), 31), 31, this.coverFileName), 31, this.coverFileFormat), 31);
         Integer num = this.coverWidth;
-        int iHashCode4 = (iM143 + (num == null ? 0 : num.hashCode())) * 31;
+        int iHashCode4 = (iM144 + (num == null ? 0 : num.hashCode())) * 31;
         Integer num2 = this.coverHeight;
-        return this.createdAt.hashCode() + AbstractC0053.m143(this.downloadCount, AbstractC0053.m159(this.tags, AbstractC0053.m159(this.thumbnails, AbstractC6136.m11539(AbstractC6136.m11539((iHashCode4 + (num2 != null ? num2.hashCode() : 0)) * 31, 31, this.archiveUrl), 31, this.coverUrl), 31), 31), 31);
+        return this.createdAt.hashCode() + AbstractC0053.m144(this.downloadCount, AbstractC0053.m160(this.tags, AbstractC0053.m160(this.thumbnails, AbstractC6183.m11572(AbstractC6183.m11572((iHashCode4 + (num2 != null ? num2.hashCode() : 0)) * 31, 31, this.archiveUrl), 31, this.coverUrl), 31), 31), 31);
     }
 
     public String toString() {
@@ -398,31 +398,31 @@ public final /* data */ class OnlineStickerInfo {
         List<String> list2 = this.tags;
         int i4 = this.downloadCount;
         String str13 = this.createdAt;
-        StringBuilder sbM11551 = AbstractC6136.m11551("OnlineStickerInfo(id=", str, ", title=", str2, ", description=");
-        AbstractC6136.m11530(sbM11551, str3, ", uin=", str4, ", nickname=");
-        AbstractC6136.m11530(sbM11551, str5, ", author=", str6, ", archiveFileName=");
-        AbstractC6136.m11530(sbM11551, str7, ", archiveFileFormat=", str8, ", archiveFileSize=");
-        sbM11551.append(i);
-        sbM11551.append(", stickerCount=");
-        sbM11551.append(i2);
-        sbM11551.append(", coverFileName=");
-        AbstractC6136.m11530(sbM11551, str9, ", coverFileFormat=", str10, ", coverFileSize=");
-        sbM11551.append(i3);
-        sbM11551.append(", coverWidth=");
-        sbM11551.append(num);
-        sbM11551.append(", coverHeight=");
-        sbM11551.append(num2);
-        sbM11551.append(", archiveUrl=");
-        sbM11551.append(str11);
-        sbM11551.append(", coverUrl=");
-        sbM11551.append(str12);
-        sbM11551.append(", thumbnails=");
-        sbM11551.append(list);
-        sbM11551.append(", tags=");
-        sbM11551.append(list2);
-        sbM11551.append(", downloadCount=");
-        sbM11551.append(i4);
-        sbM11551.append(", createdAt=");
-        return AbstractC0053.m146(sbM11551, str13, ")");
+        StringBuilder sbM11582 = AbstractC6183.m11582("OnlineStickerInfo(id=", str, ", title=", str2, ", description=");
+        AbstractC6183.m11577(sbM11582, str3, ", uin=", str4, ", nickname=");
+        AbstractC6183.m11577(sbM11582, str5, ", author=", str6, ", archiveFileName=");
+        AbstractC6183.m11577(sbM11582, str7, ", archiveFileFormat=", str8, ", archiveFileSize=");
+        sbM11582.append(i);
+        sbM11582.append(", stickerCount=");
+        sbM11582.append(i2);
+        sbM11582.append(", coverFileName=");
+        AbstractC6183.m11577(sbM11582, str9, ", coverFileFormat=", str10, ", coverFileSize=");
+        sbM11582.append(i3);
+        sbM11582.append(", coverWidth=");
+        sbM11582.append(num);
+        sbM11582.append(", coverHeight=");
+        sbM11582.append(num2);
+        sbM11582.append(", archiveUrl=");
+        sbM11582.append(str11);
+        sbM11582.append(", coverUrl=");
+        sbM11582.append(str12);
+        sbM11582.append(", thumbnails=");
+        sbM11582.append(list);
+        sbM11582.append(", tags=");
+        sbM11582.append(list2);
+        sbM11582.append(", downloadCount=");
+        sbM11582.append(i4);
+        sbM11582.append(", createdAt=");
+        return AbstractC0053.m151(sbM11582, str13, ")");
     }
 }

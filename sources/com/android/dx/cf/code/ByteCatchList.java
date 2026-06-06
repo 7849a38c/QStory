@@ -1,19 +1,19 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.FixedSizeList;
 import com.android.dx.util.IntList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ByteCatchList extends FixedSizeList {
     public static final ByteCatchList EMPTY = new ByteCatchList(0);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Item {
         private final int endPc;
         private final CstType exceptionClass;
@@ -22,15 +22,15 @@ public final class ByteCatchList extends FixedSizeList {
 
         public Item(int i, int i2, int i3, CstType cstType) {
             if (i < 0) {
-                C5919.m11249("startPc < 0");
+                C5925.m11310("startPc < 0");
                 throw null;
             }
             if (i2 < i) {
-                C5919.m11249("endPc < startPc");
+                C5925.m11310("endPc < startPc");
                 throw null;
             }
             if (i3 < 0) {
-                C5919.m11249("handlerPc < 0");
+                C5925.m11310("handlerPc < 0");
                 throw null;
             }
             this.startPc = i;
@@ -110,7 +110,7 @@ public final class ByteCatchList extends FixedSizeList {
         if (item != null) {
             set0(i, item);
         } else {
-            C2632.m5298("item == null");
+            C2633.m5343("item == null");
         }
     }
 
@@ -129,7 +129,7 @@ public final class ByteCatchList extends FixedSizeList {
 
     public IntList toTargetList(int i) {
         if (i < -1) {
-            C5919.m11249("noException < -1");
+            C5925.m11310("noException < -1");
             return null;
         }
         int i2 = i >= 0 ? 1 : 0;

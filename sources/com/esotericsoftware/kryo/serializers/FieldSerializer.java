@@ -1,5 +1,6 @@
 package com.esotericsoftware.kryo.serializers;
 
+import androidx.activity.AbstractC0053;
 import com.esotericsoftware.kryo.Kryo;
 import com.esotericsoftware.kryo.KryoException;
 import com.esotericsoftware.kryo.Serializer;
@@ -15,11 +16,10 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 import java.lang.reflect.Field;
-import p007.AbstractC6136;
-import p383.AbstractC9032;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class FieldSerializer<T> extends Serializer<T> {
     final CachedFields cachedFields;
@@ -28,7 +28,7 @@ public class FieldSerializer<T> extends Serializer<T> {
     final Kryo kryo;
     final Class type;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Bind {
@@ -45,7 +45,7 @@ public class FieldSerializer<T> extends Serializer<T> {
         boolean variableLengthEncoding() default true;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class FieldSerializerConfig implements Cloneable {
         boolean extendedFieldNames;
         boolean fixedFieldTypes;
@@ -58,7 +58,7 @@ public class FieldSerializer<T> extends Serializer<T> {
 
         @Override // 
         /* JADX INFO: renamed from: clone */
-        public FieldSerializerConfig mo6906clone() {
+        public FieldSerializerConfig mo6893clone() {
             try {
                 return (FieldSerializerConfig) super.clone();
             } catch (CloneNotSupportedException e) {
@@ -155,13 +155,13 @@ public class FieldSerializer<T> extends Serializer<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface NotNull {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Optional {
@@ -170,15 +170,15 @@ public class FieldSerializer<T> extends Serializer<T> {
 
     public FieldSerializer(Kryo kryo, Class cls, FieldSerializerConfig fieldSerializerConfig) {
         if (cls == null) {
-            C5919.m11249("type cannot be null.");
+            C5925.m11310("type cannot be null.");
             throw null;
         }
         if (cls.isPrimitive()) {
-            C5919.m11249(AbstractC9032.m14590(cls, "type cannot be a primitive class: "));
+            C5925.m11310(AbstractC0053.m154(cls, "type cannot be a primitive class: "));
             throw null;
         }
         if (fieldSerializerConfig == null) {
-            C5919.m11249("config cannot be null.");
+            C5925.m11310("config cannot be null.");
             throw null;
         }
         this.kryo = kryo;
@@ -219,7 +219,7 @@ public class FieldSerializer<T> extends Serializer<T> {
                 return cachedField;
             }
         }
-        C5919.m11249(AbstractC6136.m11549(this.type, AbstractC6136.m11550("Field \"", str, "\" not found on class: ")));
+        C5925.m11310(AbstractC6183.m11589(this.type, AbstractC6183.m11585("Field \"", str, "\" not found on class: ")));
         return null;
     }
 
@@ -357,7 +357,7 @@ public class FieldSerializer<T> extends Serializer<T> {
         popTypeVariables(iPushTypeVariables);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class CachedField {
         FieldAccess access;
         boolean canBeNull;

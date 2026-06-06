@@ -1,131 +1,98 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors;
 
+import kotlin.reflect.jvm.internal.impl.descriptors.C4490;
 import kotlin.reflect.jvm.internal.impl.descriptors.CallableMemberDescriptor$Kind;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4461;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4470;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4483;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Function;
-import kotlin.reflect.jvm.internal.impl.name.C4690;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
-import p015.C6230;
-import p046.InterfaceC6480;
-import p070.C6905;
-import p070.InterfaceC6907;
-import p079.AbstractC7001;
-import p079.C6980;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4462;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4473;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4499;
+import kotlin.reflect.jvm.internal.impl.descriptors.Modality;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701;
+import p007.C6157;
+import p046.InterfaceC6481;
+import p070.AbstractC6899;
+import p070.C6906;
+import p070.InterfaceC6908;
+import p079.C6992;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4793 extends C6980 implements InterfaceC4784 {
+public final class C4793 extends C6992 implements InterfaceC4785 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-    public final C6230 f13964;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
+    public final C6157 f13963;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-    public final C6905 f13965;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
+    public final InterfaceC6908 f13964;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-    public final InterfaceC6907 f13966;
+    public final InterfaceC4802 f13965;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public final ProtoBuf$Function f13967;
+    public final C6906 f13966;
 
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-    public final InterfaceC4801 f13968;
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
+    public final ProtoBuf$Property f13967;
 
-    /*  JADX ERROR: NullPointerException in pass: InitCodeVariables
-        java.lang.NullPointerException: Cannot invoke "jadx.core.dex.instructions.args.SSAVar.getPhiList()" because "resultVar" is null
-        	at jadx.core.dex.visitors.InitCodeVariables.collectConnectedVars(InitCodeVariables.java:119)
-        	at jadx.core.dex.visitors.InitCodeVariables.setCodeVar(InitCodeVariables.java:82)
-        	at jadx.core.dex.visitors.InitCodeVariables.initCodeVar(InitCodeVariables.java:74)
-        	at jadx.core.dex.visitors.InitCodeVariables.initCodeVars(InitCodeVariables.java:48)
-        	at jadx.core.dex.visitors.InitCodeVariables.visit(InitCodeVariables.java:29)
-        */
-    public C4793(kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498 r8, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4470 r9, p046.InterfaceC6480 r10, kotlin.reflect.jvm.internal.impl.name.C4690 r11, kotlin.reflect.jvm.internal.impl.descriptors.CallableMemberDescriptor$Kind r12, kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Function r13, p070.InterfaceC6907 r14, p015.C6230 r15, p070.C6905 r16, kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4801 r17, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4461 r18) {
-        /*
-            r7 = this;
-            r8.getClass()
-            r10.getClass()
-            r12.getClass()
-            r13.getClass()
-            r14.getClass()
-            r15.getClass()
-            r16.getClass()
-            if (r18 != 0) goto L21
-            kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子世哲楪兰苏 r0 = kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4461.f13087
-            r6 = r0
-            r1 = r8
-            r2 = r9
-            r3 = r10
-            r4 = r11
-            r5 = r12
-            r0 = r7
-            goto L29
-        L21:
-            r6 = r18
-            r0 = r7
-            r1 = r8
-            r2 = r9
-            r3 = r10
-            r4 = r11
-            r5 = r12
-        L29:
-            r0.<init>(r1, r2, r3, r4, r5, r6)
-            r7.f13967 = r13
-            r7.f13966 = r14
-            r7.f13964 = r15
-            r1 = r16
-            r7.f13965 = r1
-            r1 = r17
-            r7.f13968 = r1
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.C4793.<init>(kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子楪苏哲世兰, kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子世苏兰哲楪, 飘花落叶言世子兰哲苏楪.飘花落叶言子楪苏世兰哲, kotlin.reflect.jvm.internal.impl.name.飘花落叶言子楪苏世哲兰, kotlin.reflect.jvm.internal.impl.descriptors.CallableMemberDescriptor$Kind, kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Function, 飘花落叶言世楪哲兰子苏.飘花落叶言子楪苏世哲兰, 飘花落叶言世兰楪子苏哲.飘花落叶言子楪苏哲兰世, 飘花落叶言世楪哲兰子苏.飘花落叶言子楪哲苏世兰, kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪苏哲兰世, kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子世哲楪苏兰):void");
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C4793(InterfaceC4499 interfaceC4499, InterfaceC4473 interfaceC4473, InterfaceC6481 interfaceC6481, Modality modality, C4490 c4490, boolean z, C4691 c4691, CallableMemberDescriptor$Kind callableMemberDescriptor$Kind, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, ProtoBuf$Property protoBuf$Property, InterfaceC6908 interfaceC6908, C6157 c6157, C6906 c6906, InterfaceC4802 interfaceC4802) {
+        super(interfaceC4499, interfaceC4473, interfaceC6481, modality, c4490, z, c4691, callableMemberDescriptor$Kind, InterfaceC4462.f13091, z2, z3, z6, z4, z5);
+        interfaceC4499.getClass();
+        interfaceC6481.getClass();
+        modality.getClass();
+        c4490.getClass();
+        c4691.getClass();
+        callableMemberDescriptor$Kind.getClass();
+        protoBuf$Property.getClass();
+        interfaceC6908.getClass();
+        c6157.getClass();
+        c6906.getClass();
+        this.f13967 = protoBuf$Property;
+        this.f13964 = interfaceC6908;
+        this.f13963 = c6157;
+        this.f13966 = c6906;
+        this.f13965 = interfaceC4802;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4798
+    @Override // p079.C6992, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4487
+    public final boolean isExternal() {
+        return AbstractC6899.f18376.mo12181(this.f13967.getFlags()).booleanValue();
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4799
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏 */
-    public final C6230 mo9522() {
+    public final C6157 mo9512() {
+        return this.f13963;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4799
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲 */
+    public final InterfaceC4802 mo9513() {
+        return this.f13965;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4799
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪 */
+    public final InterfaceC6908 mo9514() {
         return this.f13964;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4798
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲 */
-    public final InterfaceC4801 mo9523() {
-        return this.f13968;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4798
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪 */
-    public final InterfaceC6907 mo9524() {
-        return this.f13966;
-    }
-
-    @Override // p079.C6980, p079.AbstractC7001
+    @Override // p079.C6992
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪兰世 */
-    public final AbstractC7001 mo9154(CallableMemberDescriptor$Kind callableMemberDescriptor$Kind, InterfaceC4498 interfaceC4498, InterfaceC4483 interfaceC4483, InterfaceC4461 interfaceC4461, C4690 c4690, InterfaceC6480 interfaceC6480) {
-        C4690 c46902;
-        interfaceC4498.getClass();
+    public final C6992 mo9139(InterfaceC4499 interfaceC4499, Modality modality, C4490 c4490, InterfaceC4473 interfaceC4473, CallableMemberDescriptor$Kind callableMemberDescriptor$Kind, C4691 c4691) {
+        interfaceC4499.getClass();
+        modality.getClass();
+        c4490.getClass();
         callableMemberDescriptor$Kind.getClass();
-        interfaceC6480.getClass();
-        InterfaceC4470 interfaceC4470 = (InterfaceC4470) interfaceC4483;
-        if (c4690 == null) {
-            C4690 name = getName();
-            name.getClass();
-            c46902 = name;
-        } else {
-            c46902 = c4690;
-        }
-        C4793 c4793 = new C4793(interfaceC4498, interfaceC4470, interfaceC6480, c46902, callableMemberDescriptor$Kind, this.f13967, this.f13966, this.f13964, this.f13965, this.f13968, interfaceC4461);
-        c4793.f18771 = this.f18771;
-        return c4793;
+        c4691.getClass();
+        return new C4793(interfaceC4499, interfaceC4473, getAnnotations(), modality, c4490, this.f18728, c4691, callableMemberDescriptor$Kind, this.f18715, this.f18714, isExternal(), this.f18723, this.f18725, this.f13967, this.f13964, this.f13963, this.f13966, this.f13965);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4798
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4799
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
-    public final InterfaceC4700 mo9526() {
+    public final InterfaceC4701 mo9516() {
         return this.f13967;
     }
 }

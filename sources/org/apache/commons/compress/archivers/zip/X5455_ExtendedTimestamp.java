@@ -10,12 +10,12 @@ import java.util.Date;
 import java.util.Objects;
 import java.util.concurrent.TimeUnit;
 import java.util.zip.ZipException;
-import p360.AbstractC8929;
-import top.suzhelan.qstory.hook.item.C5919;
+import p360.AbstractC8919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Serializable {
+public class X5455_ExtendedTimestamp implements InterfaceC5589, Cloneable, Serializable {
     public static final byte ACCESS_TIME_BIT = 2;
     public static final byte CREATE_TIME_BIT = 4;
     public static final ZipShort HEADER_ID = new ZipShort(21589);
@@ -40,7 +40,7 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
         if (fileTime == null) {
             return null;
         }
-        MathContext mathContext = AbstractC8929.f25128;
+        MathContext mathContext = AbstractC8919.f25117;
         return unixTimeToZipLong(fileTime.to(TimeUnit.SECONDS));
     }
 
@@ -56,16 +56,16 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
             return null;
         }
         long intValue = zipLong.getIntValue();
-        MathContext mathContext = AbstractC8929.f25128;
+        MathContext mathContext = AbstractC8919.f25117;
         return FileTime.from(intValue, TimeUnit.SECONDS);
     }
 
     private static ZipLong unixTimeToZipLong(long j) {
-        MathContext mathContext = AbstractC8929.f25128;
+        MathContext mathContext = AbstractC8919.f25117;
         if (-2147483648L <= j && j <= 2147483647L) {
             return new ZipLong(j);
         }
-        C5919.m11249(AbstractC2442.m4572(j, "X5455 timestamps must fit in a signed 32 bit integer: "));
+        C5925.m11310(AbstractC2442.m4583(j, "X5455 timestamps must fit in a signed 32 bit integer: "));
         return null;
     }
 
@@ -102,12 +102,12 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
         return this.accessTime;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public byte[] getCentralDirectoryData() {
         return Arrays.copyOf(getLocalFileDataData(), getCentralDirectoryLength().getValue());
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public ZipShort getCentralDirectoryLength() {
         return new ZipShort((this.bit0_modifyTimePresent ? 4 : 0) + 1);
     }
@@ -128,12 +128,12 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
         return this.flags;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public ZipShort getHeaderId() {
         return HEADER_ID;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public byte[] getLocalFileDataData() {
         ZipLong zipLong;
         ZipLong zipLong2;
@@ -157,7 +157,7 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
         return bArr;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public ZipShort getLocalFileDataLength() {
         int i = 0;
         int i2 = (this.bit0_modifyTimePresent ? 4 : 0) + 1 + ((!this.bit1_accessTimePresent || this.accessTime == null) ? 0 : 4);
@@ -205,19 +205,19 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
         return this.bit2_createTimePresent;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public void parseFromCentralDirectoryData(byte[] bArr, int i, int i2) throws ZipException {
         reset();
         parseFromLocalFileData(bArr, i, i2);
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public void parseFromLocalFileData(byte[] bArr, int i, int i2) throws ZipException {
         int i3;
         int i4;
         reset();
         if (i2 < 1) {
-            throw new ZipException(AbstractC0053.m161(i2, "X5455_ExtendedTimestamp too short, only ", " bytes"));
+            throw new ZipException(AbstractC0053.m162(i2, "X5455_ExtendedTimestamp too short, only ", " bytes"));
         }
         int i5 = i2 + i;
         int i6 = i + 1;
@@ -295,7 +295,7 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
 
     public String toString() {
         StringBuilder sb = new StringBuilder("0x5455 Zip Extra Field: Flags=");
-        sb.append(Integer.toBinaryString(AbstractC5580.m10884(this.flags)));
+        sb.append(Integer.toBinaryString(AbstractC5581.m10941(this.flags)));
         sb.append(" ");
         if (this.bit0_modifyTimePresent && this.modifyTime != null) {
             Date modifyJavaTime = getModifyJavaTime();

@@ -1,48 +1,26 @@
 package bsh;
 
-import java.util.NoSuchElementException;
+import java.util.function.Supplier;
 
-/* JADX INFO: renamed from: bsh.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: bsh.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C2632 {
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static /* synthetic */ void m5291() {
-        throw new NoSuchElementException();
+public final /* synthetic */ class C2632 implements Supplier {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f7894;
+
+    public /* synthetic */ C2632(int i) {
+        this.f7894 = i;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static /* synthetic */ void m5292(Throwable th) {
-        throw new IllegalStateException(th);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static /* synthetic */ void m5293(String str, Throwable th) {
-        throw new InterpreterError(str + th, th);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static /* synthetic */ void m5294(String str) {
-        throw new RuntimeException(str);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static /* synthetic */ void m5295(Object obj, String str, Object obj2) {
-        throw new IllegalArgumentException(str + obj + obj2);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static /* synthetic */ void m5296() {
-        throw new IllegalStateException();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static /* synthetic */ void m5297(String str) {
-        throw new InterpreterError(str);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static /* synthetic */ void m5298(String str) {
-        throw new NullPointerException(str);
+    @Override // java.util.function.Supplier
+    public final Object get() {
+        switch (this.f7894) {
+            case 0:
+                return Boolean.FALSE;
+            default:
+                return This.lambda$static$1();
+        }
     }
 }

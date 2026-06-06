@@ -1,64 +1,68 @@
 package io.ktor.server.engine;
 
-import androidx.appcompat.app.C0109;
-import io.ktor.server.application.AbstractC4053;
-import io.ktor.server.application.AbstractC4059;
-import io.ktor.server.application.DuplicatePluginException;
-import io.ktor.server.response.C4134;
-import io.ktor.util.C4208;
-import io.ktor.util.pipeline.InvalidPhaseException;
-import java.util.Map;
-import java.util.TimeZone;
-import kotlinx.coroutines.AbstractC5398;
-import kotlinx.coroutines.C5437;
-import p230.C8048;
-import p230.C8052;
-import p243.AbstractC8149;
-import p252.C8187;
+import androidx.compose.foundation.C1030;
+import io.ktor.server.application.InterfaceC4057;
+import io.ktor.server.cio.C4079;
+import io.ktor.server.cio.C4083;
+import io.ktor.server.request.C4130;
+import io.ktor.server.request.InterfaceC4127;
+import io.ktor.utils.io.InterfaceC4252;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
+import p236.InterfaceC8112;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: io.ktor.server.engine.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.server.engine.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC4089 implements InterfaceC4093 {
+public abstract class AbstractC4089 implements InterfaceC4127 {
+    private volatile /* synthetic */ Object receiveChannel = null;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C5437 f12424;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final InterfaceC5184 f12425 = AbstractC5187.m10214(new C1030(this, 9));
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C4102 f12425;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final C4130 f12426;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8048 f12426;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final C4083 f12427;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C4091 f12427;
-
-    public AbstractC4089(C4091 c4091, C8048 c8048, boolean z) throws InvalidPhaseException, DuplicatePluginException {
-        C8052 c8052 = c4091.f12432;
-        c8052.getClass();
-        C4102 c4102 = new C4102(z);
-        C8052 c8052M13513 = c8052.m13513("ktor.deployment.shutdown.url");
-        int i = 0;
-        if (c8052M13513 != null) {
-            Object obj = ((Map) c8052M13513.f22227).get((String) c8052M13513.f22226);
-            obj.getClass();
-            AbstractC4053.m8466(c4102, C4099.f12444, new C8187((String) obj, i));
+    public AbstractC4089(C4083 c4083) {
+        this.f12427 = c4083;
+        C4130 c4130 = new C4130(c4083.f12404.f12340);
+        C4130 c41302 = c4083.f12404.f12338;
+        c41302.getClass();
+        c4130.f12667.clear();
+        if (c4130.f12668 != 0) {
+            C5925.m11311("Check failed.");
+            throw null;
         }
-        c4102.m8589(C4102.f12463, new DefaultEnginePipelineKt$defaultEnginePipeline$1(null));
-        c8048.getClass();
-        this.f12427 = c4091;
-        this.f12426 = c8048;
-        this.f12425 = c4102;
-        this.f12424 = AbstractC5398.m10486();
-        C0109 c0109 = new C0109();
-        c0109.f323 = true;
-        TimeZone timeZone = AbstractC8149.f22476;
-        c0109.f322 = System.currentTimeMillis();
-        C4208 c4208 = AbstractC4107.f12474;
-        C4134 c4134 = c4102.f12465;
-        c4134.getClass();
-        c4134.m8589(C4134.f12525, new BaseApplicationResponse$Companion$setupSendPipeline$1(null));
-        c8048.m13504(AbstractC4059.f12354, new C4090(c0109, i, c4102));
-        c8048.m13504(AbstractC4059.f12353, new C4090(c0109, 1, c4091));
+        c4130.m8573(c41302);
+        this.f12426 = c4130;
+    }
+
+    @Override // io.ktor.server.request.InterfaceC4127
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final C4130 mo379() {
+        return this.f12426;
+    }
+
+    @Override // io.ktor.server.request.InterfaceC4129, io.ktor.server.response.InterfaceC4136
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final /* bridge */ /* synthetic */ InterfaceC4057 mo381() {
+        return this.f12427;
+    }
+
+    @Override // io.ktor.server.request.InterfaceC4129
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final InterfaceC8112 mo384() {
+        return (InterfaceC8112) this.f12425.getValue();
+    }
+
+    @Override // io.ktor.server.request.InterfaceC4129
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final InterfaceC4252 mo396() {
+        InterfaceC4252 interfaceC4252 = (InterfaceC4252) this.receiveChannel;
+        return interfaceC4252 == null ? ((C4079) this).f12387 : interfaceC4252;
     }
 }

@@ -1,110 +1,75 @@
 package com.bumptech.glide.load.data;
 
-import android.content.UriMatcher;
+import android.content.ContentResolver;
+import android.content.res.AssetFileDescriptor;
+import android.net.Uri;
+import android.os.Build;
+import android.os.ParcelFileDescriptor;
+import android.os.ext.SdkExtensions;
+import android.provider.MediaStore;
+import com.alibaba.fastjson2.C2942;
+import java.io.FileNotFoundException;
 import java.io.IOException;
-import java.io.InputStream;
+import kotlin.reflect.jvm.internal.AbstractC5062;
 
-/* JADX INFO: renamed from: com.bumptech.glide.load.data.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.bumptech.glide.load.data.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2965 extends AbstractC2966 {
+public final class C2965 extends AbstractC2967 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public static final UriMatcher f9377;
+    public final /* synthetic */ int f9378;
 
-    static {
-        UriMatcher uriMatcher = new UriMatcher(-1);
-        f9377 = uriMatcher;
-        uriMatcher.addURI("com.android.contacts", "contacts/lookup/*/#", 1);
-        uriMatcher.addURI("com.android.contacts", "contacts/lookup/*", 1);
-        uriMatcher.addURI("com.android.contacts", "contacts/#/photo", 2);
-        uriMatcher.addURI("com.android.contacts", "contacts/#", 3);
-        uriMatcher.addURI("com.android.contacts", "contacts/#/display_photo", 4);
-        uriMatcher.addURI("com.android.contacts", "phone_lookup/*", 5);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ C2965(ContentResolver contentResolver, Uri uri, boolean z, int i) {
+        super(contentResolver, uri, z);
+        this.f9378 = i;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:28:0x0055  */
-    @Override // com.bumptech.glide.load.data.AbstractC2966
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final java.lang.Object mo6378(android.content.ContentResolver r5, android.net.Uri r6) throws java.io.FileNotFoundException {
-        /*
-            r4 = this;
-            android.content.UriMatcher r0 = com.bumptech.glide.load.data.C2965.f9377
-            int r0 = r0.match(r6)
-            r1 = 0
-            r2 = 1
-            if (r0 == r2) goto L55
-            r3 = 3
-            if (r0 == r3) goto L50
-            r3 = 5
-            if (r0 == r3) goto L55
-            boolean r4 = r4.f9381
-            if (r4 == 0) goto L4b
-            boolean r4 = com.bumptech.glide.AbstractC3064.m6779(r6)
-            if (r4 == 0) goto L4b
-            int r4 = android.os.Build.VERSION.SDK_INT
-            r0 = 30
-            if (r4 < r0) goto L4b
-            int r4 = androidx.core.view.AbstractC2226.m4060()
-            r0 = 17
-            if (r4 < r0) goto L4b
-            android.content.res.AssetFileDescriptor r4 = androidx.core.os.AbstractC2174.m3950(r5, r6)
-            if (r4 == 0) goto L45
-            java.io.FileInputStream r4 = r4.createInputStream()     // Catch: java.io.IOException -> L33
-            goto L5f
-        L33:
-            r5 = move-exception
-            r4.close()     // Catch: java.lang.Exception -> L37
-        L37:
-            java.io.FileNotFoundException r4 = new java.io.FileNotFoundException
-            java.lang.String r6 = "Unable to create stream"
-            r4.<init>(r6)
-            java.lang.Throwable r4 = r4.initCause(r5)
-            java.io.FileNotFoundException r4 = (java.io.FileNotFoundException) r4
-            throw r4
-        L45:
-            java.lang.String r4 = "FileDescriptor is null for: "
-            com.alibaba.fastjson2.C2941.m6342(r6, r4)
-            return r1
-        L4b:
-            java.io.InputStream r4 = r5.openInputStream(r6)
-            goto L5f
-        L50:
-            java.io.InputStream r4 = android.provider.ContactsContract.Contacts.openContactPhotoInputStream(r5, r6, r2)
-            goto L5f
-        L55:
-            android.net.Uri r4 = android.provider.ContactsContract.Contacts.lookupContact(r5, r6)
-            if (r4 == 0) goto L68
-            java.io.InputStream r4 = android.provider.ContactsContract.Contacts.openContactPhotoInputStream(r5, r4, r2)
-        L5f:
-            if (r4 == 0) goto L62
-            return r4
-        L62:
-            java.lang.String r4 = "InputStream is null for "
-            com.alibaba.fastjson2.C2941.m6342(r6, r4)
-            return r1
-        L68:
-            java.io.FileNotFoundException r4 = new java.io.FileNotFoundException
-            java.lang.String r5 = "Contact cannot be found"
-            r4.<init>(r5)
-            throw r4
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.bumptech.glide.load.data.C2965.mo6378(android.content.ContentResolver, android.net.Uri):java.lang.Object");
+    @Override // com.bumptech.glide.load.data.AbstractC2967
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final Object mo6436(ContentResolver contentResolver, Uri uri) throws FileNotFoundException {
+        int i = this.f9378;
+        boolean z = this.f9383;
+        ContentResolver contentResolver2 = this.f9382;
+        switch (i) {
+            case 0:
+                AssetFileDescriptor assetFileDescriptorOpenAssetFileDescriptor = (!z || !AbstractC5062.m10041(uri) || Build.VERSION.SDK_INT < 30 || SdkExtensions.getExtensionVersion(30) < 17) ? contentResolver2.openAssetFileDescriptor(uri, "r") : MediaStore.openAssetFileDescriptor(contentResolver2, uri, "r", null);
+                if (assetFileDescriptorOpenAssetFileDescriptor == null) {
+                    C2942.m6400(uri, "FileDescriptor is null for: ");
+                }
+                break;
+            default:
+                AssetFileDescriptor assetFileDescriptorOpenAssetFileDescriptor2 = (!z || !AbstractC5062.m10041(uri) || Build.VERSION.SDK_INT < 30 || SdkExtensions.getExtensionVersion(30) < 17) ? contentResolver2.openAssetFileDescriptor(uri, "r") : MediaStore.openAssetFileDescriptor(contentResolver2, uri, "r", null);
+                if (assetFileDescriptorOpenAssetFileDescriptor2 == null) {
+                    C2942.m6400(uri, "FileDescriptor is null for: ");
+                }
+                break;
+        }
+        return null;
     }
 
-    @Override // com.bumptech.glide.load.data.AbstractC2966
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo6379(Object obj) throws IOException {
-        ((InputStream) obj).close();
+    @Override // com.bumptech.glide.load.data.AbstractC2967
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final void mo6437(Object obj) throws IOException {
+        switch (this.f9378) {
+            case 0:
+                ((AssetFileDescriptor) obj).close();
+                break;
+            default:
+                ((ParcelFileDescriptor) obj).close();
+                break;
+        }
     }
 
-    @Override // com.bumptech.glide.load.data.InterfaceC2961
+    @Override // com.bumptech.glide.load.data.InterfaceC2962
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Class mo6375() {
-        return InputStream.class;
+    public final Class mo6433() {
+        switch (this.f9378) {
+            case 0:
+                return AssetFileDescriptor.class;
+            default:
+                return ParcelFileDescriptor.class;
+        }
     }
 }

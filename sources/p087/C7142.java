@@ -1,35 +1,58 @@
 package p087;
 
-import kotlinx.serialization.SerializationException;
-import p089.InterfaceC7183;
-import p090.InterfaceC7185;
+import kotlin.jvm.internal.AbstractC4395;
+import p089.InterfaceC7184;
 import p090.InterfaceC7186;
-import p091.InterfaceC7190;
+import p090.InterfaceC7187;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7142 implements InterfaceC7183 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7142 f19106 = new C7142();
+public final class C7142 implements InterfaceC7184 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7065 f19105 = C7065.f18970;
+    public final C7141 f19098;
 
-    @Override // p089.InterfaceC7183
-    public final Object deserialize(InterfaceC7186 interfaceC7186) {
-        throw new SerializationException("'kotlin.Nothing' does not have instances");
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final InterfaceC7184 f19099;
+
+    public C7142(InterfaceC7184 interfaceC7184) {
+        interfaceC7184.getClass();
+        this.f19099 = interfaceC7184;
+        this.f19098 = new C7141(interfaceC7184.getDescriptor());
     }
 
-    @Override // p089.InterfaceC7183
-    public final InterfaceC7190 getDescriptor() {
-        return f19105;
+    @Override // p089.InterfaceC7184
+    public final Object deserialize(InterfaceC7187 interfaceC7187) {
+        if (interfaceC7187.mo10658()) {
+            return interfaceC7187.mo10657(this.f19099);
+        }
+        return null;
     }
 
-    @Override // p089.InterfaceC7183
-    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
-        ((Void) obj).getClass();
-        throw new SerializationException("'kotlin.Nothing' cannot be serialized");
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return obj != null && C7142.class == obj.getClass() && AbstractC4395.m8907(this.f19099, ((C7142) obj).f19099);
+    }
+
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        return this.f19098;
+    }
+
+    public final int hashCode() {
+        return this.f19099.hashCode();
+    }
+
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 interfaceC7186, Object obj) {
+        if (obj != null) {
+            interfaceC7186.mo10705(this.f19099, obj);
+        } else {
+            interfaceC7186.mo10709();
+        }
     }
 }

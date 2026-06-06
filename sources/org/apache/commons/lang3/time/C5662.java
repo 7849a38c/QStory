@@ -1,35 +1,28 @@
 package org.apache.commons.lang3.time;
 
-import androidx.compose.foundation.layout.C0640;
-import java.util.function.BiConsumer;
+import java.util.Calendar;
+import java.util.Locale;
+import java.util.Objects;
 
-/* JADX INFO: renamed from: org.apache.commons.lang3.time.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: org.apache.commons.lang3.time.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C5662 implements BiConsumer {
+public final class C5662 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ Object f15570;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Locale f15568;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f15571;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Calendar f15569;
 
-    public /* synthetic */ C5662(Object obj, int i) {
-        this.f15571 = i;
-        this.f15570 = obj;
+    static {
+        new C5662(Calendar.getInstance(), Locale.getDefault());
     }
 
-    @Override // java.util.function.BiConsumer
-    public final void accept(Object obj, Object obj2) {
-        int i = this.f15571;
-        Object obj3 = this.f15570;
-        switch (i) {
-            case 0:
-                ((String[]) obj3)[((Integer) obj2).intValue()] = (String) obj;
-                break;
-            default:
-                ((C0640) obj3).invoke(obj, obj2);
-                break;
-        }
+    public C5662(Calendar calendar, Locale locale) {
+        Objects.requireNonNull(calendar, "calendar");
+        this.f15569 = calendar;
+        Objects.requireNonNull(locale, "locale");
+        this.f15568 = locale;
     }
 }

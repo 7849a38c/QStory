@@ -1,40 +1,74 @@
 package p087;
 
-import java.util.Arrays;
+import com.bumptech.glide.AbstractC3057;
+import java.util.List;
+import kotlin.jvm.internal.AbstractC4395;
+import kotlin.reflect.InterfaceC5087;
+import kotlin.reflect.InterfaceC5092;
+import kotlin.reflect.InterfaceC5093;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7074 extends AbstractC7127 {
+public final class C7074 implements InterfaceC5087 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f18986;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final InterfaceC5087 f18980;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public long[] f18987;
-
-    @Override // p087.AbstractC7127
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int mo12367() {
-        return this.f18986;
+    public C7074(InterfaceC5087 interfaceC5087) {
+        interfaceC5087.getClass();
+        this.f18980 = interfaceC5087;
     }
 
-    @Override // p087.AbstractC7127
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo12368(int i) {
-        long[] jArr = this.f18987;
-        if (jArr.length < i) {
-            int length = jArr.length * 2;
-            if (i < length) {
-                i = length;
-            }
-            this.f18987 = Arrays.copyOf(jArr, i);
+    public final boolean equals(Object obj) {
+        if (obj == null) {
+            return false;
         }
+        C7074 c7074 = obj instanceof C7074 ? (C7074) obj : null;
+        InterfaceC5087 interfaceC5087 = c7074 != null ? c7074.f18980 : null;
+        InterfaceC5087 interfaceC50872 = this.f18980;
+        if (!AbstractC4395.m8907(interfaceC50872, interfaceC5087)) {
+            return false;
+        }
+        InterfaceC5092 interfaceC5092Mo8899 = interfaceC50872.mo8899();
+        if (interfaceC5092Mo8899 instanceof InterfaceC5093) {
+            InterfaceC5087 interfaceC50873 = obj instanceof InterfaceC5087 ? (InterfaceC5087) obj : null;
+            InterfaceC5092 interfaceC5092Mo88992 = interfaceC50873 != null ? interfaceC50873.mo8899() : null;
+            if (interfaceC5092Mo88992 != null && (interfaceC5092Mo88992 instanceof InterfaceC5093)) {
+                return AbstractC3057.m6756((InterfaceC5093) interfaceC5092Mo8899).equals(AbstractC3057.m6756((InterfaceC5093) interfaceC5092Mo88992));
+            }
+        }
+        return false;
     }
 
-    @Override // p087.AbstractC7127
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object mo12369() {
-        return Arrays.copyOf(this.f18987, this.f18986);
+    @Override // kotlin.reflect.InterfaceC5095
+    public final List getAnnotations() {
+        return this.f18980.getAnnotations();
+    }
+
+    public final int hashCode() {
+        return this.f18980.hashCode();
+    }
+
+    public final String toString() {
+        return "KTypeWrapper: " + this.f18980;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5087
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final boolean mo8896() {
+        return this.f18980.mo8896();
+    }
+
+    @Override // kotlin.reflect.InterfaceC5087
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    public final List mo8898() {
+        return this.f18980.mo8898();
+    }
+
+    @Override // kotlin.reflect.InterfaceC5087
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    public final InterfaceC5092 mo8899() {
+        return this.f18980.mo8899();
     }
 }

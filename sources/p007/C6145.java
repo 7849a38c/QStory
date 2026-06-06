@@ -1,20 +1,18 @@
 package p007;
 
-import com.bumptech.glide.AbstractC3056;
-import p315.C8671;
-
-/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世兰子哲苏楪.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6145 extends C8671 {
+public final class C6145 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6144 f16757;
+    public final AbstractC6133 f16863;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C6145(C6144 c6144) {
-        super(c6144.f16749);
-        AbstractC3056.m6668(-3937690467337242023L);
-        this.f16757 = c6144;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C6151 f16864;
+
+    public C6145(C6151 c6151, AbstractC6133 abstractC6133) {
+        this.f16864 = c6151;
+        this.f16863 = abstractC6133;
     }
 }

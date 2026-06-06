@@ -1,9 +1,9 @@
 package androidx.collection;
 
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0286 {
 
@@ -74,7 +74,7 @@ public abstract class AbstractC0286 {
             int r10 = r4 << 3
             int r10 = r10 + r9
             r10 = r1[r10]
-            boolean r10 = r15.m873(r10)
+            boolean r10 = r15.m874(r10)
             if (r10 != 0) goto L4e
             return r2
         L4e:
@@ -107,7 +107,7 @@ public abstract class AbstractC0286 {
                     for (int i3 = 0; i3 < i2; i3++) {
                         if ((255 & j) < 128) {
                             Object obj = objArr[(i << 3) + i3];
-                            if (!AbstractC4394.m8917(obj, this)) {
+                            if (!AbstractC4395.m8907(obj, this)) {
                                 iHashCode += obj != null ? obj.hashCode() : 0;
                             }
                         }
@@ -211,12 +211,12 @@ public abstract class AbstractC0286 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean m871() {
+    public final boolean m872() {
         return this.f998 != 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m872() {
+    public final boolean m873() {
         return this.f998 == 0;
     }
 
@@ -233,7 +233,7 @@ public abstract class AbstractC0286 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m873(java.lang.Object r18) {
+    public final boolean m874(java.lang.Object r18) {
         /*
             r17 = this;
             r0 = r17
@@ -291,7 +291,7 @@ public abstract class AbstractC0286 {
             r11 = r11 & r5
             java.lang.Object[] r15 = r0.f1000
             r15 = r15[r11]
-            boolean r15 = kotlin.jvm.internal.AbstractC4394.m8917(r15, r1)
+            boolean r15 = kotlin.jvm.internal.AbstractC4395.m8907(r15, r1)
             if (r15 == 0) goto L61
             goto L71
         L61:
@@ -319,6 +319,6 @@ public abstract class AbstractC0286 {
             r3 = r3 & r5
             goto L1c
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0286.m873(java.lang.Object):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0286.m874(java.lang.Object):boolean");
     }
 }

@@ -1,53 +1,54 @@
 package kotlin.reflect.jvm.internal.impl.resolve.constants;
 
-import java.util.Arrays;
-import kotlin.reflect.jvm.internal.impl.builtins.PrimitiveType;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4485;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import net.bytebuddy.description.type.TypeDescription;
-import p049.AbstractC6529;
+import kotlin.reflect.jvm.internal.impl.name.C4688;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4749 extends AbstractC4762 {
-    @Override // kotlin.reflect.jvm.internal.impl.resolve.constants.AbstractC4767
-    public final String toString() {
-        String strValueOf;
-        Object obj = this.f13901;
-        Integer numValueOf = Integer.valueOf(((Character) obj).charValue());
-        char cCharValue = ((Character) obj).charValue();
-        switch (cCharValue) {
-            case '\b':
-                strValueOf = "\\b";
-                break;
-            case '\t':
-                strValueOf = "\\t";
-                break;
-            case '\n':
-                strValueOf = "\\n";
-                break;
-            case 11:
-            default:
-                byte type = (byte) Character.getType(cCharValue);
-                strValueOf = (type != 0 && type != 13 && type != 14 && type != 15 && type != 16 && type != 18 && type != 19) ? String.valueOf(cCharValue) : TypeDescription.Generic.OfWildcardType.SYMBOL;
-                break;
-            case '\f':
-                strValueOf = "\\f";
-                break;
-            case '\r':
-                strValueOf = "\\r";
-                break;
-        }
-        return String.format("\\u%04X ('%s')", Arrays.copyOf(new Object[]{numValueOf, strValueOf}, 2));
+public final class C4749 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int f13895;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C4688 f13896;
+
+    public C4749(C4688 c4688, int i) {
+        this.f13896 = c4688;
+        this.f13895 = i;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.resolve.constants.AbstractC4767
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final AbstractC4881 mo9501(InterfaceC4485 interfaceC4485) {
-        interfaceC4485.getClass();
-        AbstractC6529 abstractC6529Mo9071 = interfaceC4485.mo9071();
-        abstractC6529Mo9071.getClass();
-        return abstractC6529Mo9071.m11984(PrimitiveType.CHAR);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C4749)) {
+            return false;
+        }
+        C4749 c4749 = (C4749) obj;
+        return this.f13896.equals(c4749.f13896) && this.f13895 == c4749.f13895;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.f13895) + (this.f13896.hashCode() * 31);
+    }
+
+    public final String toString() {
+        int i;
+        StringBuilder sb = new StringBuilder();
+        int i2 = 0;
+        while (true) {
+            i = this.f13895;
+            if (i2 >= i) {
+                break;
+            }
+            sb.append("kotlin/Array<");
+            i2++;
+        }
+        sb.append(this.f13896);
+        for (int i3 = 0; i3 < i; i3++) {
+            sb.append(">");
+        }
+        return sb.toString();
     }
 }

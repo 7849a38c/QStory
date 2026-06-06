@@ -1,29 +1,28 @@
 package kotlin.sequences;
 
-import androidx.core.view.C2207;
 import java.util.Iterator;
-import p052.InterfaceC6557;
+import java.util.concurrent.atomic.AtomicReference;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: kotlin.sequences.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.sequences.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5120 implements InterfaceC5126 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC6557 f14656;
+public final class C5120 implements InterfaceC5127 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC5126 f14657;
+    public final AtomicReference f14655;
 
-    public C5120(InterfaceC5126 interfaceC5126, InterfaceC6557 interfaceC6557) {
-        interfaceC5126.getClass();
-        interfaceC6557.getClass();
-        this.f14657 = interfaceC5126;
-        this.f14656 = interfaceC6557;
+    public C5120(InterfaceC5127 interfaceC5127) {
+        this.f14655 = new AtomicReference(interfaceC5127);
     }
 
-    @Override // kotlin.sequences.InterfaceC5126
+    @Override // kotlin.sequences.InterfaceC5127
     public final Iterator iterator() {
-        return new C2207(this);
+        InterfaceC5127 interfaceC5127 = (InterfaceC5127) this.f14655.getAndSet(null);
+        if (interfaceC5127 != null) {
+            return interfaceC5127.iterator();
+        }
+        C5925.m11311("This sequence can be consumed only once.");
+        return null;
     }
 }

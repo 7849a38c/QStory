@@ -1,10 +1,10 @@
 package com.android.dx.util;
 
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Hex {
     private Hex() {
@@ -13,11 +13,11 @@ public final class Hex {
     public static String dump(byte[] bArr, int i, int i2, int i3, int i4, int i5) {
         int i6 = i + i2;
         if ((i | i2 | i6) < 0 || i6 > bArr.length) {
-            C2941.m6348("arr.length ", bArr.length, "; ", i, "..!", i6);
+            C2942.m6406("arr.length ", bArr.length, "; ", i, "..!", i6);
             return null;
         }
         if (i3 < 0) {
-            C5919.m11249("outOffset < 0");
+            C5925.m11310("outOffset < 0");
             return null;
         }
         if (i2 == 0) {

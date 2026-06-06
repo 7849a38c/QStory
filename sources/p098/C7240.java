@@ -1,83 +1,83 @@
 package p098;
 
-import androidx.activity.AbstractC0053;
-import java.util.Collection;
+import java.util.Arrays;
+import java.util.List;
 import java.util.Set;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4476;
-import kotlin.reflect.jvm.internal.impl.incremental.components.NoLookupLocation;
-import kotlin.reflect.jvm.internal.impl.name.C4690;
-import p052.InterfaceC6557;
-import p101.C7247;
+import kotlin.collections.EmptyList;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4499;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
+import kotlin.reflect.jvm.internal.impl.types.InterfaceC4873;
+import kotlin.reflect.jvm.internal.impl.types.error.ErrorEntity;
+import kotlin.reflect.jvm.internal.impl.types.error.ErrorScopeKind;
+import kotlin.reflect.jvm.internal.impl.types.error.ErrorTypeKind;
+import p175.AbstractC7739;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏子哲兰楪.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏子哲兰楪.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7240 extends C7231 {
-    @Override // p098.C7231
-    public final String toString() {
-        return AbstractC0053.m155(new StringBuilder("ThrowingScope{"), this.f19274, '}');
+public final class C7240 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final C7240 f19291 = new C7240();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C7234 f19290 = C7234.f19274;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C7237 f19289 = new C7237(C4691.m9333(String.format(ErrorEntity.ERROR_CLASS.getDebugText(), Arrays.copyOf(new Object[]{"unknown class"}, 1))));
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final C7239 f19288 = m12470(ErrorTypeKind.CYCLIC_SUPERTYPES, new String[0]);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final C7239 f19287 = m12470(ErrorTypeKind.ERROR_PROPERTY_TYPE, new String[0]);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final Set f19286 = AbstractC7739.m13055(new C7233());
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final boolean m12467(InterfaceC4499 interfaceC4499) {
+        if (interfaceC4499 != null) {
+            return (interfaceC4499 instanceof C7237) || (interfaceC4499.mo9028() instanceof C7237) || interfaceC4499 == f19290;
+        }
+        return false;
     }
 
-    @Override // p098.C7231, p101.InterfaceC7253
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final /* bridge */ /* synthetic */ Collection mo9175(C4690 c4690, NoLookupLocation noLookupLocation) {
-        mo9175(c4690, noLookupLocation);
-        throw null;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static C7239 m12468(ErrorTypeKind errorTypeKind, List list, InterfaceC4873 interfaceC4873, String... strArr) {
+        errorTypeKind.getClass();
+        list.getClass();
+        return new C7239(interfaceC4873, m12471(ErrorScopeKind.ERROR_TYPE_SCOPE, interfaceC4873.toString()), errorTypeKind, list, false, (String[]) Arrays.copyOf(strArr, strArr.length));
     }
 
-    @Override // p098.C7231, p101.InterfaceC7253
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Set mo9176() {
-        throw new IllegalStateException();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static C7238 m12469(ErrorTypeKind errorTypeKind, String... strArr) {
+        errorTypeKind.getClass();
+        return new C7238(errorTypeKind, (String[]) Arrays.copyOf(strArr, strArr.length));
     }
 
-    @Override // p098.C7231, p101.InterfaceC7253
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final /* bridge */ /* synthetic */ Collection mo9177(C4690 c4690, NoLookupLocation noLookupLocation) {
-        mo9177(c4690, noLookupLocation);
-        throw null;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C7239 m12470(ErrorTypeKind errorTypeKind, String... strArr) {
+        errorTypeKind.getClass();
+        EmptyList emptyList = EmptyList.INSTANCE;
+        String[] strArr2 = (String[]) Arrays.copyOf(strArr, strArr.length);
+        emptyList.getClass();
+        return m12468(errorTypeKind, emptyList, m12469(errorTypeKind, (String[]) Arrays.copyOf(strArr2, strArr2.length)), (String[]) Arrays.copyOf(strArr2, strArr2.length));
     }
 
-    @Override // p098.C7231, p101.InterfaceC7253
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final InterfaceC4476 mo9165(C4690 c4690, NoLookupLocation noLookupLocation) {
-        c4690.getClass();
-        noLookupLocation.getClass();
-        throw new IllegalStateException(this.f19274 + ", required name: " + c4690);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C7232 m12471(ErrorScopeKind errorScopeKind, String... strArr) {
+        errorScopeKind.getClass();
+        return m12472(errorScopeKind, false, (String[]) Arrays.copyOf(strArr, strArr.length));
     }
 
-    @Override // p098.C7231, p101.InterfaceC7253
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Set mo9178() {
-        throw new IllegalStateException();
-    }
-
-    @Override // p098.C7231, p101.InterfaceC7253
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Collection mo9179(C7247 c7247, InterfaceC6557 interfaceC6557) {
-        c7247.getClass();
-        throw new IllegalStateException(this.f19274);
-    }
-
-    @Override // p098.C7231
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final Set mo9175(C4690 c4690, NoLookupLocation noLookupLocation) {
-        c4690.getClass();
-        noLookupLocation.getClass();
-        throw new IllegalStateException(this.f19274 + ", required name: " + c4690);
-    }
-
-    @Override // p098.C7231, p101.InterfaceC7253
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final Set mo9182() {
-        throw new IllegalStateException();
-    }
-
-    @Override // p098.C7231
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final Set mo9177(C4690 c4690, NoLookupLocation noLookupLocation) {
-        c4690.getClass();
-        noLookupLocation.getClass();
-        throw new IllegalStateException(this.f19274 + ", required name: " + c4690);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final C7232 m12472(ErrorScopeKind errorScopeKind, boolean z, String... strArr) {
+        errorScopeKind.getClass();
+        if (!z) {
+            return new C7232(errorScopeKind, (String[]) Arrays.copyOf(strArr, strArr.length));
+        }
+        String[] strArr2 = (String[]) Arrays.copyOf(strArr, strArr.length);
+        return new C7241(errorScopeKind, (String[]) Arrays.copyOf(strArr2, strArr2.length));
     }
 }

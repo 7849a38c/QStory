@@ -1,129 +1,77 @@
 package com.alibaba.fastjson2.reader;
 
-import androidx.collection.C0276;
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.C2941;
-import com.alibaba.fastjson2.C2942;
-import com.alibaba.fastjson2.JSONArray;
-import com.alibaba.fastjson2.util.AbstractC2859;
-import com.alibaba.fastjson2.util.AbstractC2866;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.C2943;
 import java.lang.reflect.Type;
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.LinkedHashSet;
-import java.util.LinkedList;
-import java.util.function.Function;
+import java.time.Instant;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
+import p278.AbstractC8364;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰世楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰世哲苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2696 implements InterfaceC2787 {
+public final class C2696 extends AbstractC8364 implements InterfaceC2788 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final long f8170;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public static final C2696 f8171 = new C2696(null, null);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Class f8171;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Class f8172;
-
-    public C2696(Class cls, Class cls2) {
-        this.f8172 = cls;
-        this.f8171 = cls2;
-        this.f8170 = AbstractC2859.m5729(AbstractC2866.m5898(cls2));
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public final Object mo5454(long j) {
-        Class cls = this.f8171;
-        if (cls == ArrayList.class) {
-            return new ArrayList();
-        }
-        if (cls == LinkedList.class) {
-            return new LinkedList();
-        }
-        try {
-            return cls.newInstance();
-        } catch (IllegalAccessException | InstantiationException unused) {
-            C2941.m6346(cls, "create list error, type ");
-            return null;
-        }
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        boolean z = abstractC2898.f9197;
-        C2942 c2942 = abstractC2898.f9199;
-        if (z) {
-            return mo5422(abstractC2898, type, obj, 0L);
+    public final Object mo5463(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        DateTimeFormatter dateTimeFormatterM13869;
+        if (abstractC2899.f9199) {
+            return abstractC2899.mo6221();
         }
-        if (abstractC2898.mo6073()) {
+        C2943 c2943 = abstractC2899.f9201;
+        boolean zMo6181 = abstractC2899.mo6181();
+        boolean z = this.f23067;
+        boolean z2 = this.f23068;
+        boolean z3 = this.f23080;
+        boolean z4 = this.f23069;
+        if (zMo6181) {
+            if (!z3 && !z2 && !z && !z4 && (dateTimeFormatterM13869 = m13869()) != null) {
+                return LocalDateTime.parse(abstractC2899.mo6184(), dateTimeFormatterM13869);
+            }
+            long jMo6209 = abstractC2899.mo6209();
+            if (z4) {
+                jMo6209 *= 1000;
+            }
+            return LocalDateTime.ofInstant(Instant.ofEpochMilli(jMo6209), c2943.m6409());
+        }
+        if (abstractC2899.mo6119()) {
             return null;
         }
-        if (abstractC2898.mo6133()) {
-            Collection collection = (Collection) mo5454(c2942.f9318 | j);
-            String strMo6139 = abstractC2898.mo6139();
-            if (strMo6139.indexOf(44) != -1) {
-                for (String str : strMo6139.split(",")) {
-                    collection.add(Long.valueOf(Long.parseLong(str)));
-                }
-            } else {
-                collection.add(Long.valueOf(Long.parseLong(strMo6139)));
-            }
-            abstractC2898.mo6099();
-            return collection;
+        if (this.f23070 == null || this.f23071 || this.f23072 || z3 || z) {
+            return abstractC2899.mo6221();
         }
-        boolean zMo6101 = abstractC2898.mo6101();
-        if (abstractC2898.f9191 != '[') {
-            C0276.m849(abstractC2898.mo6124("format error"));
+        String strMo6184 = abstractC2899.mo6184();
+        if (strMo6184.isEmpty()) {
             return null;
         }
-        abstractC2898.mo6127();
-        Collection linkedHashSet = (zMo6101 && this.f8171 == Collection.class) ? new LinkedHashSet() : (Collection) mo5454(j | c2942.f9318);
-        while (!abstractC2898.mo6119()) {
-            if (abstractC2898.mo6096()) {
-                abstractC2898.mo6099();
-                return linkedHashSet;
-            }
-            linkedHashSet.add(abstractC2898.mo6165());
+        if (!z2 && !z4) {
+            c2943.getClass();
+            DateTimeFormatter dateTimeFormatterM13868 = m13868();
+            return !this.f23076 ? LocalDateTime.of(LocalDate.parse(strMo6184, dateTimeFormatterM13868), LocalTime.MIN) : !this.f23066 ? LocalDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6184, dateTimeFormatterM13868)) : LocalDateTime.parse(strMo6184, dateTimeFormatterM13868);
         }
-        C0276.m849(abstractC2898.mo6124("illegal input error"));
-        return null;
+        long j2 = Long.parseLong(strMo6184);
+        if (z4) {
+            j2 *= 1000;
+        }
+        return LocalDateTime.ofInstant(Instant.ofEpochMilli(j2), c2943.m6409());
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final Object mo5424(Collection collection, long j) {
-        Collection collection2 = (Collection) mo5454(j);
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            collection2.add(AbstractC2866.m5859(it.next()));
-        }
-        return collection2;
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Class mo5498() {
+        return LocalDateTime.class;
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        Function functionMo5458;
-        if (abstractC2898.mo6087()) {
-            return null;
-        }
-        long j2 = this.f8170;
-        Class clsMo5453 = this.f8172;
-        InterfaceC2787 interfaceC2787Mo6118 = abstractC2898.mo6118(j2, j, clsMo5453);
-        if (interfaceC2787Mo6118 != null) {
-            clsMo5453 = interfaceC2787Mo6118.mo5453();
-        }
-        Collection arrayList = clsMo5453 == ArrayList.class ? new ArrayList() : clsMo5453 == JSONArray.class ? new JSONArray() : (clsMo5453 == null || clsMo5453 == this.f8172) ? (Collection) mo5454(abstractC2898.f9199.f9318 | j) : (Collection) interfaceC2787Mo6118.mo5454(j);
-        int iMo6187 = abstractC2898.mo6187();
-        for (int i = 0; i < iMo6187; i++) {
-            arrayList.add(abstractC2898.mo6165());
-        }
-        return (interfaceC2787Mo6118 == null || (functionMo5458 = interfaceC2787Mo6118.mo5458()) == null) ? arrayList : (Collection) functionMo5458.apply(arrayList);
+    public final Object mo5467(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        return abstractC2899.mo6221();
     }
 }

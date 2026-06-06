@@ -33,14 +33,14 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface InstrumentedType extends TypeDescription {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Factory {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Default implements Factory {
             MODIFIABLE { // from class: net.bytebuddy.dynamic.scaffold.InstrumentedType.Factory.Default.1
                 /*  JADX ERROR: NullPointerException in pass: ConstructorVisitor
@@ -151,7 +151,7 @@ public interface InstrumentedType extends TypeDescription {
         WithFlexibleName subclass(String str, int i, @MaybeNull TypeDescription.Generic generic);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface WithFlexibleName extends InstrumentedType {
         @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType
         WithFlexibleName withAnnotations(List<? extends AnnotationDescription> list);
@@ -269,7 +269,7 @@ public interface InstrumentedType extends TypeDescription {
 
     InstrumentedType withTypeVariable(TypeVariableToken typeVariableToken);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Default extends TypeDescription.AbstractBase.OfSimpleType implements WithFlexibleName {
         private static final Set<String> KEYWORDS = new HashSet(Arrays.asList("abstract", "continue", "for", "new", "switch", "assert", "default", "goto", "package", "synchronized", "boolean", "do", "if", "private", "this", "break", "double", "implements", "protected", "throw", "byte", "else", "import", "public", "throws", "case", "enum", "instanceof", "return", "transient", "catch", "extends", "int", "short", "try", "char", "final", "interface", "static", "void", "class", "finally", "long", "strictfp", "volatile", "const", "float", "native", "super", "while"));
         private final List<? extends AnnotationDescription> annotationDescriptions;
@@ -504,7 +504,7 @@ public interface InstrumentedType extends TypeDescription {
 
         /* JADX WARN: Code restructure failed: missing block: B:208:0x037a, code lost:
         
-            lin.xposed.hook.javaplugin.C5553.m10830("Cannot add ", r6, " on ", r5);
+            lin.xposed.hook.javaplugin.C5554.m10887("Cannot add ", r6, " on ", r5);
          */
         /* JADX WARN: Code restructure failed: missing block: B:209:0x037d, code lost:
         
@@ -512,7 +512,7 @@ public interface InstrumentedType extends TypeDescription {
          */
         /* JADX WARN: Code restructure failed: missing block: B:86:0x01a6, code lost:
         
-            lin.xposed.hook.javaplugin.C5553.m10831(r3, r1, " of ", r17, " for ", r5);
+            lin.xposed.hook.javaplugin.C5554.m10888(r3, r1, " of ", r17, " for ", r5);
          */
         /* JADX WARN: Code restructure failed: missing block: B:87:0x01ac, code lost:
         
@@ -714,7 +714,7 @@ public interface InstrumentedType extends TypeDescription {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Frozen extends TypeDescription.AbstractBase.OfSimpleType implements WithFlexibleName {
         private final LoadedTypeInitializer loadedTypeInitializer;
         private final TypeDescription typeDescription;
@@ -993,11 +993,11 @@ public interface InstrumentedType extends TypeDescription {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Prepareable {
         InstrumentedType prepare(InstrumentedType instrumentedType);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements Prepareable {
             INSTANCE;
 

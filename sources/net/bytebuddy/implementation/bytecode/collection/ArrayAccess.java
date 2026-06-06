@@ -1,6 +1,6 @@
 package net.bytebuddy.implementation.bytecode.collection;
 
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -24,7 +24,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'BYTE' uses 
 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
  */
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ArrayAccess {
     private static final /* synthetic */ ArrayAccess[] $VALUES;
@@ -40,7 +40,7 @@ public final class ArrayAccess {
     private final StackSize stackSize;
     private final int storeOpcode;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class Loader extends StackManipulation.AbstractBase {
         public Loader() {
@@ -64,7 +64,7 @@ public final class ArrayAccess {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class Putter extends StackManipulation.AbstractBase {
         public Putter() {
@@ -141,7 +141,7 @@ public final class ArrayAccess {
         if (typeDefinition.represents(Double.TYPE)) {
             return DOUBLE;
         }
-        C4210.m8614(typeDefinition, "Not a legal array type: ");
+        C4211.m8604(typeDefinition, "Not a legal array type: ");
         return null;
     }
 

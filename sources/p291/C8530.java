@@ -1,122 +1,107 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.JSONWriter$Feature;
 import java.lang.reflect.Type;
+import java.util.List;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏兰哲楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8530 implements InterfaceC8531 {
+public final class C8530 extends C8524 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ int f23719;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final AbstractC8494 f23763;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C8530 f23718 = new C8530(0);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final AbstractC8494 f23764;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C8530 f23717 = new C8530(1);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final AbstractC8494 f23765;
 
-    public /* synthetic */ C8530(int i) {
-        this.f23719 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final AbstractC8494 f23766;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final AbstractC8494 f23767;
+
+    public C8530(Class cls, String str, String str2, long j, List list) {
+        super(cls, str, str2, j, list);
+        this.f23763 = (AbstractC8494) list.get(0);
+        this.f23766 = (AbstractC8494) list.get(1);
+        this.f23767 = (AbstractC8494) list.get(2);
+        this.f23764 = (AbstractC8494) list.get(3);
+        this.f23765 = (AbstractC8494) list.get(4);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:27:0x009a  */
-    @Override // p291.InterfaceC8531
+    @Override // p291.C8524, p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    public final AbstractC8494 mo14091(long j) {
+        AbstractC8494 abstractC8494 = this.f23763;
+        if (j == abstractC8494.f23600) {
+            return abstractC8494;
+        }
+        AbstractC8494 abstractC84942 = this.f23766;
+        if (j == abstractC84942.f23600) {
+            return abstractC84942;
+        }
+        AbstractC8494 abstractC84943 = this.f23767;
+        if (j == abstractC84943.f23600) {
+            return abstractC84943;
+        }
+        AbstractC8494 abstractC84944 = this.f23764;
+        if (j == abstractC84944.f23600) {
+            return abstractC84944;
+        }
+        AbstractC8494 abstractC84945 = this.f23765;
+        if (j == abstractC84945.f23600) {
+            return abstractC84945;
+        }
+        return null;
+    }
+
+    @Override // p291.C8524, p291.InterfaceC8523
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final void mo5634(com.alibaba.fastjson2.AbstractC2896 r1, java.lang.Object r2, java.lang.Object r3, java.lang.reflect.Type r4, long r5) {
-        /*
-            r0 = this;
-            int r0 = r0.f23719
-            switch(r0) {
-                case 0: goto Lae;
-                default: goto L5;
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        long j2 = j | this.f23718;
+        long j3 = j2 | abstractC2897.f9178.f9153;
+        boolean z = (JSONWriter$Feature.BeanToArray.mask & j3) != 0;
+        if (abstractC2897.f9171) {
+            if (z) {
+                mo14018(abstractC2897, obj, type, j);
+                return;
+            } else {
+                mo5678(abstractC2897, obj, obj2, type, j);
+                return;
             }
-        L5:
-            if (r2 != 0) goto Lc
-            r1.mo5922()
-            goto Lae
-        Lc:
-            java.lang.Class r0 = r2.getClass()
-            java.lang.String r0 = r0.getName()
-            java.lang.String r3 = "java.util.regex.Pattern"
-            boolean r3 = r0.equals(r3)
-            if (r3 != 0) goto La5
-            java.lang.String r3 = "net.sf.json.JSONNull"
-            boolean r3 = r0.equals(r3)
-            if (r3 != 0) goto La1
-            java.lang.String r3 = "java.net.Inet6Address"
-            boolean r3 = r0.equals(r3)
-            if (r3 != 0) goto L9a
-            java.lang.String r3 = "com.fasterxml.jackson.databind.node.ArrayNode"
-            boolean r3 = r0.equals(r3)
-            if (r3 != 0) goto L84
-            java.lang.String r3 = "java.net.Inet4Address"
-            boolean r3 = r0.equals(r3)
-            if (r3 != 0) goto L9a
-            java.lang.String r3 = "java.text.SimpleDateFormat"
-            boolean r3 = r0.equals(r3)
-            if (r3 != 0) goto L7d
-            java.lang.String r3 = "java.net.InetSocketAddress"
-            boolean r3 = r0.equals(r3)
-            if (r3 == 0) goto L73
-            java.net.InetSocketAddress r2 = (java.net.InetSocketAddress) r2
-            r1.mo5952()
-            java.lang.String r0 = "address"
-            r1.mo5986(r0)
-            r1.mo5934()
-            java.net.InetAddress r0 = r2.getAddress()
-            r1.mo5992(r0)
-            java.lang.String r0 = "port"
-            r1.mo5986(r0)
-            r1.mo5934()
-            int r0 = r2.getPort()
-            r1.mo5928(r0)
-            r1.mo5949()
-            goto Lae
-        L73:
-            java.lang.String r1 = "not support class : "
-            java.lang.String r0 = r1.concat(r0)
-            androidx.collection.C0276.m849(r0)
-            goto Lae
-        L7d:
-            java.text.SimpleDateFormat r2 = (java.text.SimpleDateFormat) r2
-            java.lang.String r0 = r2.toPattern()
-            goto Lab
-        L84:
-            java.lang.String r0 = r2.toString()
-            boolean r2 = r1.f9174
-            if (r2 == 0) goto L96
-            java.nio.charset.Charset r2 = java.nio.charset.StandardCharsets.UTF_8
-            byte[] r0 = r0.getBytes(r2)
-            r1.mo5963(r0)
-            goto Lae
-        L96:
-            r1.mo5964(r0)
-            goto Lae
-        L9a:
-            java.net.InetAddress r2 = (java.net.InetAddress) r2
-            java.lang.String r0 = r2.getHostName()
-            goto Lab
-        La1:
-            r1.mo5922()
-            goto Lae
-        La5:
-            java.util.regex.Pattern r2 = (java.util.regex.Pattern) r2
-            java.lang.String r0 = r2.pattern()
-        Lab:
-            r1.mo5972(r0)
-        Lae:
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: p291.C8530.mo5634(com.alibaba.fastjson2.飘花落叶言子哲世苏楪兰, java.lang.Object, java.lang.Object, java.lang.reflect.Type, long):void");
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    private final void m14076(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
+        }
+        if (z) {
+            mo14019(abstractC2897, obj, obj2, type, j2);
+            return;
+        }
+        if (!this.f23719) {
+            if ((JSONWriter$Feature.ErrorOnNoneSerializable.mask & j3) != 0) {
+                m14101();
+                throw null;
+            }
+            if ((JSONWriter$Feature.IgnoreNoneSerializable.mask & j3) != 0) {
+                abstractC2897.mo5967();
+                return;
+            }
+        }
+        if (mo14097(abstractC2897)) {
+            m14099(abstractC2897, obj, obj2, type, 0L);
+            return;
+        }
+        abstractC2897.mo5997();
+        if ((JSONWriter$Feature.WriteClassName.mask & j2) != 0 || abstractC2897.m6060(obj, j)) {
+            m14100(abstractC2897);
+        }
+        this.f23763.mo13999(abstractC2897, obj);
+        this.f23766.mo13999(abstractC2897, obj);
+        this.f23767.mo13999(abstractC2897, obj);
+        this.f23764.mo13999(abstractC2897, obj);
+        this.f23765.mo13999(abstractC2897, obj);
+        abstractC2897.mo5994();
     }
 }

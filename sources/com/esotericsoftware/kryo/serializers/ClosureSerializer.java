@@ -13,13 +13,13 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import net.bytebuddy.pool.TypePool;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ClosureSerializer extends Serializer {
     private static Field capturingClass;
     private static Method readResolve;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Closure {
     }
 
@@ -75,7 +75,7 @@ public class ClosureSerializer extends Serializer {
             try {
                 return (SerializedLambda) objInvoke;
             } catch (Exception e) {
-                C3073.m6909("writeReplace must return a SerializedLambda: ", Util.className(objInvoke.getClass()), e);
+                C3074.m6896("writeReplace must return a SerializedLambda: ", Util.className(objInvoke.getClass()), e);
                 return null;
             }
         } catch (Exception e2) {

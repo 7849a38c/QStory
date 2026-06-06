@@ -1,61 +1,75 @@
 package p087;
 
-import java.util.Map;
-import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6566;
+import java.util.List;
+import p091.C7198;
+import p091.InterfaceC7191;
+import p253.AbstractC8190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7066 implements Map.Entry, InterfaceC6566 {
+public final class C7066 implements InterfaceC7191 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Object f18971;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final C7066 f18965 = new C7066();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final Object f18972;
-
-    public C7066(Object obj, Object obj2) {
-        this.f18972 = obj;
-        this.f18971 = obj2;
-    }
-
-    @Override // java.util.Map.Entry
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C7066)) {
-            return false;
-        }
-        C7066 c7066 = (C7066) obj;
-        return AbstractC4394.m8917(this.f18972, c7066.f18972) && AbstractC4394.m8917(this.f18971, c7066.f18971);
+        return this == obj;
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        return this.f18972;
+    @Override // p091.InterfaceC7191
+    public final AbstractC8190 getKind() {
+        return C7198.f19207;
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        return this.f18971;
-    }
-
-    @Override // java.util.Map.Entry
     public final int hashCode() {
-        Object obj = this.f18972;
-        int iHashCode = (obj == null ? 0 : obj.hashCode()) * 31;
-        Object obj2 = this.f18971;
-        return iHashCode + (obj2 != null ? obj2.hashCode() : 0);
-    }
-
-    @Override // java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        return (C7198.f19207.hashCode() * 31) - 1818355776;
     }
 
     public final String toString() {
-        return "MapEntry(key=" + this.f18972 + ", value=" + this.f18971 + ')';
+        return "NothingSerialDescriptor";
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final String mo12379(int i) {
+        throw new IllegalStateException("Descriptor for type `kotlin.Nothing` does not have elements");
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final int mo12380() {
+        return 0;
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final int mo12381(String str) {
+        str.getClass();
+        throw new IllegalStateException("Descriptor for type `kotlin.Nothing` does not have elements");
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String mo12382() {
+        return "kotlin.Nothing";
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final InterfaceC7191 mo12383(int i) {
+        throw new IllegalStateException("Descriptor for type `kotlin.Nothing` does not have elements");
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final List mo12384(int i) {
+        throw new IllegalStateException("Descriptor for type `kotlin.Nothing` does not have elements");
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final boolean mo12385(int i) {
+        throw new IllegalStateException("Descriptor for type `kotlin.Nothing` does not have elements");
     }
 }

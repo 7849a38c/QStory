@@ -1,6 +1,6 @@
 package com.android.dx.rop.code;
 
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstCallSiteRef;
 import com.android.dx.rop.cst.CstMethodRef;
@@ -9,9 +9,9 @@ import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import com.android.dx.rop.type.TypeList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Rops {
     public static final Rop ADD_CONST_DOUBLE;
@@ -637,7 +637,7 @@ public final class Rops {
             return throwBadType(typeBearer);
         }
         if (i < 0) {
-            C5919.m11249("count < 0");
+            C5925.m11310("count < 0");
             return null;
         }
         StdTypeList stdTypeList = new StdTypeList(i);
@@ -1060,7 +1060,7 @@ public final class Rops {
             case 56:
             case 57:
             default:
-                C2941.m6344(RegOps.opName(i), "unknown opcode ");
+                C2942.m6402(RegOps.opName(i), "unknown opcode ");
                 return null;
             case 43:
                 return CHECK_CAST;

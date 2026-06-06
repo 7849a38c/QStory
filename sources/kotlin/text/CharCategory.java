@@ -1,19 +1,19 @@
 package kotlin.text;
 
 import kotlin.Metadata;
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
 import net.bytebuddy.description.method.MethodDescription;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\f\n\u0000\n\u0002\u0010\u000b\n\u0002\b)\b\u0086\u0081\u0002\u0018\u0000 \u00132\b\u0012\u0004\u0012\u00020\u00000\u0001:\u0001\u0014B\u0019\b\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010\u0005\u001a\u00020\u0004¢\u0006\u0004\b\u0006\u0010\u0007J\u0018\u0010\u000b\u001a\u00020\n2\u0006\u0010\t\u001a\u00020\bH\u0086\u0002¢\u0006\u0004\b\u000b\u0010\fR\u0017\u0010\u0003\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\u0003\u0010\r\u001a\u0004\b\u000e\u0010\u000fR\u0017\u0010\u0005\u001a\u00020\u00048\u0006¢\u0006\f\n\u0004\b\u0005\u0010\u0010\u001a\u0004\b\u0011\u0010\u0012j\u0002\b\u0015j\u0002\b\u0016j\u0002\b\u0017j\u0002\b\u0018j\u0002\b\u0019j\u0002\b\u001aj\u0002\b\u001bj\u0002\b\u001cj\u0002\b\u001dj\u0002\b\u001ej\u0002\b\u001fj\u0002\b j\u0002\b!j\u0002\b\"j\u0002\b#j\u0002\b$j\u0002\b%j\u0002\b&j\u0002\b'j\u0002\b(j\u0002\b)j\u0002\b*j\u0002\b+j\u0002\b,j\u0002\b-j\u0002\b.j\u0002\b/j\u0002\b0j\u0002\b1j\u0002\b2¨\u00063"}, d2 = {"Lkotlin/text/CharCategory;", "", "", "value", "", "code", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;IILjava/lang/String;)V", "", "char", "", "contains", "(C)Z", "I", "getValue", "()I", "Ljava/lang/String;", "getCode", "()Ljava/lang/String;", "Companion", "kotlin/text/飘花落叶言子楪世苏哲兰", "UNASSIGNED", "UPPERCASE_LETTER", "LOWERCASE_LETTER", "TITLECASE_LETTER", "MODIFIER_LETTER", "OTHER_LETTER", "NON_SPACING_MARK", "ENCLOSING_MARK", "COMBINING_SPACING_MARK", "DECIMAL_DIGIT_NUMBER", "LETTER_NUMBER", "OTHER_NUMBER", "SPACE_SEPARATOR", "LINE_SEPARATOR", "PARAGRAPH_SEPARATOR", "CONTROL", "FORMAT", "PRIVATE_USE", "SURROGATE", "DASH_PUNCTUATION", "START_PUNCTUATION", "END_PUNCTUATION", "CONNECTOR_PUNCTUATION", "OTHER_PUNCTUATION", "MATH_SYMBOL", "CURRENCY_SYMBOL", "MODIFIER_SYMBOL", "OTHER_SYMBOL", "INITIAL_QUOTE_PUNCTUATION", "FINAL_QUOTE_PUNCTUATION", "kotlin-stdlib"}, k = 1, mv = {2, 3, 0}, xi = 48)
 public final class CharCategory {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ CharCategory[] $VALUES;
-    public static final C5133 Companion;
+    public static final C5134 Companion;
     private final String code;
     private final int value;
     public static final CharCategory UNASSIGNED = new CharCategory("UNASSIGNED", 0, 0, "Cn");
@@ -54,8 +54,8 @@ public final class CharCategory {
     static {
         CharCategory[] charCategoryArr$values = $values();
         $VALUES = charCategoryArr$values;
-        $ENTRIES = AbstractC4363.m8876(charCategoryArr$values);
-        Companion = new C5133();
+        $ENTRIES = AbstractC4364.m8866(charCategoryArr$values);
+        Companion = new C5134();
     }
 
     private CharCategory(String str, int i, int i2, String str2) {
@@ -63,7 +63,7 @@ public final class CharCategory {
         this.code = str2;
     }
 
-    public static InterfaceC4364 getEntries() {
+    public static InterfaceC4365 getEntries() {
         return $ENTRIES;
     }
 

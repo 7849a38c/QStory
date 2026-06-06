@@ -1,7 +1,7 @@
 package androidx.compose.animation.core;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0296 {
 
@@ -15,7 +15,7 @@ public final class C0296 {
     public float f1027;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final long m925(float f, float f2, long j) {
+    public final long m926(float f, float f2, long j) {
         double dSin;
         double dCos;
         double dExp;

@@ -5,7 +5,7 @@ import java.util.Iterator;
 import java.util.Objects;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class CharRange implements Iterable<Character>, Serializable {
     static final CharRange[] EMPTY_ARRAY = new CharRange[0];
@@ -81,7 +81,7 @@ final class CharRange implements Iterable<Character>, Serializable {
 
     @Override // java.lang.Iterable
     public Iterator<Character> iterator() {
-        return new C5698(this);
+        return new C5699(this);
     }
 
     public String toString() {

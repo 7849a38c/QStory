@@ -1,96 +1,91 @@
 package p007;
 
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.TextView;
-import androidx.activity.compose.C0002;
-import androidx.recyclerview.widget.AbstractC2450;
-import androidx.recyclerview.widget.AbstractC2484;
-import com.bumptech.glide.AbstractC3056;
-import com.davemorrissey.labs.subscaleview.R;
-import io.ktor.util.C4210;
+import androidx.compose.foundation.draganddrop.AbstractC0455;
+import androidx.profileinstaller.AbstractC2442;
+import com.alibaba.fastjson2.C2942;
+import java.security.cert.X509Certificate;
+import java.util.ArrayList;
+import java.util.Iterator;
 import java.util.List;
-import lin.xposed.hook.view.main.SearchHelper$MatchType;
-import lin.xposed.hook.view.main.itemview.ViewOnClickListenerC5561;
+import java.util.Set;
+import javax.net.ssl.SSLPeerUnverifiedException;
+import kotlin.collections.AbstractC4344;
+import kotlin.collections.EmptyList;
+import kotlin.jvm.internal.AbstractC4395;
+import p052.InterfaceC6543;
+import p053.AbstractC6561;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世兰子哲苏楪.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6135 extends AbstractC2450 {
+public final class C6135 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C0002 f16724;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C6135 f16790 = new C6135(AbstractC4344.m8788(new ArrayList()), null);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final List f16725;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final AbstractC6561 f16791;
 
-    public C6135(List list, C0002 c0002) {
-        AbstractC3056.m6668(-3937687679903466919L);
-        AbstractC3056.m6668(-3937687714263205287L);
-        this.f16725 = list;
-        this.f16724 = c0002;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Set f16792;
+
+    public C6135(Set set, AbstractC6561 abstractC6561) {
+        set.getClass();
+        this.f16792 = set;
+        this.f16791 = abstractC6561;
     }
 
-    @Override // androidx.recyclerview.widget.AbstractC2450
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final int mo4784() {
-        return this.f16725.size();
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof C6135)) {
+            return false;
+        }
+        C6135 c6135 = (C6135) obj;
+        return AbstractC4395.m8907(c6135.f16792, this.f16792) && AbstractC4395.m8907(c6135.f16791, this.f16791);
     }
 
-    @Override // androidx.recyclerview.widget.AbstractC2450
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public final AbstractC2484 mo4788(int i, ViewGroup viewGroup) {
-        AbstractC3056.m6668(-3937690699265476007L);
-        View viewInflate = LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.item_search_result, viewGroup, false);
-        viewInflate.getClass();
-        return new C6137(viewInflate);
+    public final int hashCode() {
+        int iHashCode = (this.f16792.hashCode() + 1517) * 41;
+        AbstractC6561 abstractC6561 = this.f16791;
+        return iHashCode + (abstractC6561 != null ? abstractC6561.hashCode() : 0);
     }
 
-    @Override // androidx.recyclerview.widget.AbstractC2450
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final void mo4795(AbstractC2484 abstractC2484, int i) {
-        String strM6668;
-        int i2;
-        C6137 c6137 = (C6137) abstractC2484;
-        AbstractC3056.m6668(-3937690694970508711L);
-        TextView textView = c6137.f16726;
-        C6143 c6143 = (C6143) this.f16725.get(i);
-        TextView textView2 = c6137.f16728;
-        String str = c6143.f16743;
-        SearchHelper$MatchType searchHelper$MatchType = c6143.f16739;
-        textView2.setText(str);
-        TextView textView3 = c6137.f16727;
-        String str2 = c6143.f16742;
-        textView3.setText(str2);
-        textView3.setVisibility(str2 != null ? 0 : 8);
-        int[] iArr = AbstractC6134.f16723;
-        int i3 = iArr[searchHelper$MatchType.ordinal()];
-        if (i3 == 1) {
-            strM6668 = AbstractC3056.m6668(-3937687594004120999L);
-        } else if (i3 == 2) {
-            strM6668 = AbstractC3056.m6668(-3937688044975687079L);
-        } else {
-            if (i3 != 3) {
-                C4210.m8621();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void m11524(String str, InterfaceC6543 interfaceC6543) {
+        str.getClass();
+        Set set = this.f16792;
+        EmptyList emptyList = EmptyList.INSTANCE;
+        Iterator it = set.iterator();
+        if (it.hasNext()) {
+            throw AbstractC2442.m4578(it);
+        }
+        if (emptyList.isEmpty()) {
+            return;
+        }
+        List<X509Certificate> list = (List) interfaceC6543.invoke();
+        for (X509Certificate x509Certificate : list) {
+            Iterator it2 = emptyList.iterator();
+            if (it2.hasNext()) {
+                throw AbstractC2442.m4578(it2);
+            }
+        }
+        StringBuilder sb = new StringBuilder("Certificate pinning failure!\n  Peer certificate chain:");
+        for (X509Certificate x509Certificate2 : list) {
+            sb.append("\n    ");
+            sb.append(AbstractC0455.m1155(x509Certificate2));
+            sb.append(": ");
+            sb.append(x509Certificate2.getSubjectDN().getName());
+        }
+        sb.append("\n  Pinned certificates for ");
+        sb.append(str);
+        sb.append(":");
+        Iterator it3 = emptyList.iterator();
+        while (it3.hasNext()) {
+            if (it3.next() != null) {
+                C2942.m6394();
                 return;
             }
-            strM6668 = AbstractC3056.m6668(-3937687641248761255L);
+            sb.append("\n    null");
         }
-        textView.setText(strM6668);
-        int i4 = iArr[searchHelper$MatchType.ordinal()];
-        if (i4 == 1) {
-            i2 = R.drawable.bg_tag_function;
-        } else if (i4 == 2) {
-            i2 = R.drawable.bg_tag_directory;
-        } else {
-            if (i4 != 3) {
-                C4210.m8621();
-                return;
-            }
-            i2 = R.drawable.bg_tag_group;
-        }
-        textView.setBackgroundResource(i2);
-        c6137.itemView.setOnClickListener(new ViewOnClickListenerC5561(this, 1, c6143));
+        throw new SSLPeerUnverifiedException(sb.toString());
     }
 }

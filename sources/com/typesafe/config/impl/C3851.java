@@ -1,22 +1,27 @@
 package com.typesafe.config.impl;
 
-/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import androidx.compose.ui.graphics.C1609;
+
+/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3851 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final AbstractC3842 f12073;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C3846 f12074;
+    public final C3842 f12077;
 
-    public C3851(C3846 c3846, AbstractC3842 abstractC3842) {
-        this.f12074 = c3846;
-        this.f12073 = abstractC3842;
+    public C3851(C3842 c3842) {
+        this.f12077 = c3842;
     }
 
-    public final String toString() {
-        return "ResolveResult(" + this.f12073 + ")";
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final AbstractC3843 m8229(C3853 c3853) {
+        C1609 c1609;
+        C1609[] c1609Arr = this.f12077.f12066;
+        Object objM2964 = null;
+        if (c1609Arr.length != 0 && (c1609 = c1609Arr[Math.abs(c3853.hashCode()) % c1609Arr.length]) != null) {
+            objM2964 = c1609.m2964(c3853);
+        }
+        return (AbstractC3843) objM2964;
     }
 }

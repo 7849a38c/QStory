@@ -1,6 +1,6 @@
 package net.bytebuddy.dynamic.loading;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.lang.reflect.Method;
 import java.net.URL;
 import java.util.ArrayList;
@@ -19,12 +19,12 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.nullability.UnknownNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class MultipleParentClassLoader extends InjectionClassLoader {
     private final List<? extends ClassLoader> parents;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CompoundEnumeration implements Enumeration<URL> {
         private static final int FIRST = 0;
 
@@ -54,7 +54,7 @@ public class MultipleParentClassLoader extends InjectionClassLoader {
             if (hasMoreElements()) {
                 return this.current.nextElement();
             }
-            C2632.m5291();
+            C2633.m5336();
             return null;
         }
     }
@@ -128,7 +128,7 @@ public class MultipleParentClassLoader extends InjectionClassLoader {
         this(classLoader, list, true);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Builder {
         private final List<? extends ClassLoader> classLoaders;

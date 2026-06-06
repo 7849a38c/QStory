@@ -11,11 +11,11 @@ import net.bytebuddy.implementation.bytecode.StackManipulation;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ByteCodeAppender {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Size {
         public static final Size ZERO = new Size(0, 0);
@@ -57,7 +57,7 @@ public interface ByteCodeAppender {
 
     Size apply(MethodVisitor methodVisitor, Implementation.Context context, MethodDescription methodDescription);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Simple implements ByteCodeAppender {
         private final StackManipulation stackManipulation;
@@ -87,7 +87,7 @@ public interface ByteCodeAppender {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Compound implements ByteCodeAppender {
         private final List<ByteCodeAppender> byteCodeAppenders;

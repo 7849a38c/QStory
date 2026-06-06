@@ -1,14 +1,14 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import com.android.dx.util.ToHuman;
 import java.util.concurrent.ConcurrentHashMap;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RegisterSpec implements TypeBearer, ToHuman, Comparable<RegisterSpec> {
     public static final String PREFIX = "v";
@@ -24,7 +24,7 @@ public final class RegisterSpec implements TypeBearer, ToHuman, Comparable<Regis
         }
     };
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForComparison {
         private LocalItem local;
         private int reg;
@@ -57,11 +57,11 @@ public final class RegisterSpec implements TypeBearer, ToHuman, Comparable<Regis
 
     private RegisterSpec(int i, TypeBearer typeBearer, LocalItem localItem) {
         if (i < 0) {
-            C5919.m11249("reg < 0");
+            C5925.m11310("reg < 0");
             throw null;
         }
         if (typeBearer == null) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
             throw null;
         }
         this.reg = i;
@@ -91,7 +91,7 @@ public final class RegisterSpec implements TypeBearer, ToHuman, Comparable<Regis
         if (localItem != null) {
             return intern(i, typeBearer, localItem);
         }
-        C2632.m5298("local  == null");
+        C2633.m5343("local  == null");
         return null;
     }
 
@@ -100,7 +100,7 @@ public final class RegisterSpec implements TypeBearer, ToHuman, Comparable<Regis
     }
 
     public static String regString(int i) {
-        return AbstractC6136.m11556(i, PREFIX);
+        return AbstractC6183.m11588(i, PREFIX);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:12:0x0042  */

@@ -1,88 +1,76 @@
 package p271;
 
-import com.google.gson.AbstractC3250;
-import com.google.gson.JsonSyntaxException;
-import com.google.gson.internal.InterfaceC3237;
-import com.google.gson.stream.JsonToken;
-import java.io.IOException;
+import com.google.gson.AbstractC3251;
+import com.google.gson.C3253;
+import com.google.gson.InterfaceC3249;
+import com.google.gson.internal.AbstractC3221;
+import java.lang.reflect.ParameterizedType;
+import java.lang.reflect.Type;
+import java.lang.reflect.WildcardType;
 import java.util.Collection;
-import java.util.Iterator;
-import p259.C8243;
-import p259.C8244;
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Properties;
+import p232.C8065;
+import p260.C8246;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8305 extends AbstractC3250 {
+public final class C8305 implements InterfaceC3249 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Object f22917;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final C8065 f22914;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object f22918;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f22915;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f22919 = 1;
-
-    public C8305(C8318 c8318, InterfaceC3237 interfaceC3237) {
-        this.f22918 = c8318;
-        this.f22917 = interfaceC3237;
+    public /* synthetic */ C8305(C8065 c8065, int i) {
+        this.f22915 = i;
+        this.f22914 = c8065;
     }
 
-    @Override // com.google.gson.AbstractC3250
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7335(C8243 c8243, Object obj) throws IOException {
-        switch (this.f22919) {
-            case 0:
-                Collection collection = (Collection) obj;
-                if (collection != null) {
-                    c8243.m13756();
-                    Iterator it = collection.iterator();
-                    while (it.hasNext()) {
-                        ((C8318) this.f22918).mo7335(c8243, it.next());
-                    }
-                    c8243.m13764();
-                } else {
-                    c8243.m13762();
-                }
-                break;
-            default:
-                ((C8278) this.f22917).f22904.mo7335(c8243, obj);
-                break;
-        }
-    }
-
-    @Override // com.google.gson.AbstractC3250
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7336(C8244 c8244) throws IOException {
-        int i = this.f22919;
-        Object obj = this.f22917;
-        Object obj2 = this.f22918;
+    @Override // com.google.gson.InterfaceC3249
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final AbstractC3251 mo7321(C3253 c3253, C8246 c8246) {
+        Class cls;
+        Type[] actualTypeArguments;
+        int i = this.f22915;
+        C8065 c8065 = this.f22914;
+        cls = Object.class;
         switch (i) {
             case 0:
-                if (c8244.m13770() == JsonToken.NULL) {
-                    c8244.m13775();
+                Type type = c8246.f22814;
+                Class cls2 = c8246.f22815;
+                if (!Collection.class.isAssignableFrom(cls2)) {
                     return null;
                 }
-                Collection collection = (Collection) ((InterfaceC3237) obj).mo4472();
-                c8244.m13779();
-                while (c8244.m13784()) {
-                    collection.add(((C8318) obj2).f22947.mo7336(c8244));
+                if (type instanceof WildcardType) {
+                    type = ((WildcardType) type).getUpperBounds()[0];
                 }
-                c8244.m13786();
-                return collection;
+                AbstractC3221.m7312(Collection.class.isAssignableFrom(cls2));
+                Type typeM7319 = AbstractC3221.m7319(type, cls2, AbstractC3221.m7315(cls2, Collection.class, type), new HashMap());
+                cls = typeM7319 instanceof ParameterizedType ? ((ParameterizedType) typeM7319).getActualTypeArguments()[0] : Object.class;
+                return new C8306(new C8319(c3253, c3253.m7340(new C8246(cls)), cls), c8065.m13549(c8246, false));
             default:
-                Class cls = (Class) obj2;
-                Object objMo7336 = ((C8278) obj).f22904.mo7336(c8244);
-                if (objMo7336 == null || cls.isInstance(objMo7336)) {
-                    return objMo7336;
+                Type type2 = c8246.f22814;
+                Class cls3 = c8246.f22815;
+                if (!Map.class.isAssignableFrom(cls3)) {
+                    return null;
                 }
-                throw new JsonSyntaxException("Expected a " + cls.getName() + " but was " + objMo7336.getClass().getName() + "; at path " + c8244.m13789(true));
+                if (Properties.class.isAssignableFrom(cls3)) {
+                    actualTypeArguments = new Type[]{String.class, String.class};
+                } else {
+                    if (type2 instanceof WildcardType) {
+                        type2 = ((WildcardType) type2).getUpperBounds()[0];
+                    }
+                    AbstractC3221.m7312(Map.class.isAssignableFrom(cls3));
+                    Type typeM73192 = AbstractC3221.m7319(type2, cls3, AbstractC3221.m7315(cls3, Map.class, type2), new HashMap());
+                    actualTypeArguments = typeM73192 instanceof ParameterizedType ? ((ParameterizedType) typeM73192).getActualTypeArguments() : new Type[]{cls, cls};
+                }
+                Type type3 = actualTypeArguments[0];
+                Type type4 = actualTypeArguments[1];
+                return new C8319(this, new C8319(c3253, (type3 == Boolean.TYPE || type3 == Boolean.class) ? AbstractC8327.f22970 : c3253.m7340(new C8246(type3)), type3), new C8319(c3253, c3253.m7340(new C8246(type4)), type4), c8065.m13549(c8246, false));
         }
-    }
-
-    public C8305(C8278 c8278, Class cls) {
-        this.f22917 = c8278;
-        this.f22918 = cls;
     }
 }

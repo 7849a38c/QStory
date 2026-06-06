@@ -2,9 +2,9 @@ package net.bytebuddy.utility;
 
 import java.util.Random;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class RandomString {
     public static final int DEFAULT_LENGTH = 8;
@@ -32,7 +32,7 @@ public class RandomString {
 
     public RandomString(int i, Random random) {
         if (i <= 0) {
-            C5919.m11249("A random string's length cannot be zero or negative");
+            C5925.m11310("A random string's length cannot be zero or negative");
             throw null;
         }
         this.length = i;

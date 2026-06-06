@@ -33,11 +33,11 @@ import net.bytebuddy.matcher.LatentMatcher;
 import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface MethodRegistry {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Compiled extends TypeWriter.MethodPool {
         MethodList<?> getInstrumentedMethods();
 
@@ -50,7 +50,7 @@ public interface MethodRegistry {
         TypeInitializer getTypeInitializer();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Prepared {
         Compiled compile(Implementation.Target.Factory factory, ClassFileVersion classFileVersion);
 
@@ -71,12 +71,12 @@ public interface MethodRegistry {
 
     MethodRegistry prepend(LatentMatcher<? super MethodDescription> latentMatcher, Handler handler, MethodAttributeAppender.Factory factory, Transformer<MethodDescription> transformer);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Default implements MethodRegistry {
         private final List<Entry> entries;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compiled implements Compiled {
             private final LinkedHashMap<MethodDescription, Entry> implementations;
@@ -86,7 +86,7 @@ public interface MethodRegistry {
             private final boolean supportsBridges;
             private final TypeInitializer typeInitializer;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Entry {
                 private final MethodAttributeAppender attributeAppender;
@@ -125,7 +125,7 @@ public interface MethodRegistry {
                 }
 
                 public int hashCode() {
-                    return ((this.visibility.hashCode() + ((this.bridgeTypes.hashCode() + AbstractC2442.m4557(this.methodDescription, (this.attributeAppender.hashCode() + ((this.handler.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31, 31)) * 31)) * 31) + (this.bridgeMethod ? 1 : 0);
+                    return ((this.visibility.hashCode() + ((this.bridgeTypes.hashCode() + AbstractC2442.m4567(this.methodDescription, (this.attributeAppender.hashCode() + ((this.handler.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31, 31)) * 31)) * 31) + (this.bridgeMethod ? 1 : 0);
                 }
             }
 
@@ -175,7 +175,7 @@ public interface MethodRegistry {
             }
 
             public int hashCode() {
-                return ((this.implementations.hashCode() + ((this.methods.hashCode() + ((this.typeInitializer.hashCode() + ((this.loadedTypeInitializer.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31)) * 31)) * 31)) * 31)) * 31) + (this.supportsBridges ? 1 : 0);
+                return ((this.implementations.hashCode() + ((this.methods.hashCode() + ((this.typeInitializer.hashCode() + ((this.loadedTypeInitializer.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31)) * 31)) * 31)) * 31)) * 31) + (this.supportsBridges ? 1 : 0);
             }
 
             @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.MethodPool
@@ -185,7 +185,7 @@ public interface MethodRegistry {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Prepared implements Prepared {
             private final LinkedHashMap<MethodDescription, Entry> implementations;
@@ -195,7 +195,7 @@ public interface MethodRegistry {
             private final MethodList<?> methods;
             private final TypeInitializer typeInitializer;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Entry {
                 private final MethodAttributeAppender.Factory attributeAppenderFactory;
@@ -246,7 +246,7 @@ public interface MethodRegistry {
                 }
 
                 public int hashCode() {
-                    return ((this.visibility.hashCode() + ((this.typeTokens.hashCode() + AbstractC2442.m4557(this.methodDescription, (this.attributeAppenderFactory.hashCode() + ((this.handler.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31, 31)) * 31)) * 31) + (this.bridgeMethod ? 1 : 0);
+                    return ((this.visibility.hashCode() + ((this.typeTokens.hashCode() + AbstractC2442.m4567(this.methodDescription, (this.attributeAppenderFactory.hashCode() + ((this.handler.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31, 31)) * 31)) * 31) + (this.bridgeMethod ? 1 : 0);
                 }
 
                 public boolean isBridgeMethod() {
@@ -329,7 +329,7 @@ public interface MethodRegistry {
             }
 
             public int hashCode() {
-                return this.methods.hashCode() + ((this.methodGraph.hashCode() + AbstractC2442.m4574(this.instrumentedType, (this.typeInitializer.hashCode() + ((this.loadedTypeInitializer.hashCode() + ((this.implementations.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31)) * 31, 31)) * 31);
+                return this.methods.hashCode() + ((this.methodGraph.hashCode() + AbstractC2442.m4584(this.instrumentedType, (this.typeInitializer.hashCode() + ((this.loadedTypeInitializer.hashCode() + ((this.implementations.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31)) * 31, 31)) * 31);
             }
         }
 
@@ -424,7 +424,7 @@ public interface MethodRegistry {
             this.entries = list;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Entry implements LatentMatcher<MethodDescription> {
             private final MethodAttributeAppender.Factory attributeAppenderFactory;
@@ -477,20 +477,20 @@ public interface MethodRegistry {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Handler extends InstrumentedType.Prepareable {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Compiled {
             TypeWriter.MethodPool.Record assemble(MethodDescription methodDescription, MethodAttributeAppender methodAttributeAppender, Visibility visibility);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForImplementation implements Handler {
             private final Implementation implementation;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Compiled implements Compiled {
                 private final ByteCodeAppender byteCodeAppender;
@@ -542,11 +542,11 @@ public interface MethodRegistry {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForVisibilityBridge implements Handler {
             INSTANCE;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Compiled implements Compiled {
                 private final TypeDescription instrumentedType;
@@ -585,7 +585,7 @@ public interface MethodRegistry {
 
         Compiled compile(Implementation.Target target);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForAbstractMethod implements Handler, Compiled {
             INSTANCE;
 
@@ -605,7 +605,7 @@ public interface MethodRegistry {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForAnnotationValue implements Handler, Compiled {
             private final AnnotationValue<?, ?> annotationValue;

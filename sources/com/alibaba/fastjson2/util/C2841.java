@@ -1,52 +1,84 @@
 package com.alibaba.fastjson2.util;
 
 import androidx.collection.C0276;
-import com.alibaba.fastjson2.AbstractC2896;
-import java.lang.reflect.Method;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.reader.InterfaceC2788;
 import java.lang.reflect.Type;
-import java.util.function.Function;
-import p291.InterfaceC8531;
-import p293.AbstractC8575;
+import java.time.Instant;
+import java.util.Map;
+import java.util.function.LongFunction;
+import p293.AbstractC8567;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2841 implements InterfaceC8531 {
+public final class C2841 implements InterfaceC2788 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Function f8851;
+    public final LongFunction f8851;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Function f8852;
+    public final Class f8852;
 
     public C2841(Class cls) {
+        this.f8852 = cls;
         try {
-            Method method = cls.getMethod("getZone", null);
-            this.f8852 = AbstractC8575.m14120(method);
-            this.f8851 = AbstractC8575.m14120(method.getReturnType().getMethod("getID", null));
+            this.f8851 = AbstractC8567.m14138(cls.getConstructor(Long.TYPE));
         } catch (NoSuchMethodException e) {
-            C0276.m842("getMethod error", e);
+            C0276.m843("create joda instant reader error", e);
             throw null;
         }
     }
 
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo5633(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        String str = (String) this.f8851.apply(this.f8852.apply(obj));
-        abstractC2896.mo5952();
-        abstractC2896.mo5986("zoneId");
-        abstractC2896.mo5972(str);
-        abstractC2896.mo5949();
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final Object mo5463(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        if (!abstractC2899.mo6133()) {
+            boolean zMo6181 = abstractC2899.mo6181();
+            LongFunction longFunction = this.f8851;
+            if (zMo6181) {
+                return longFunction.apply(abstractC2899.mo6209());
+            }
+            if (!abstractC2899.mo6179()) {
+                if (abstractC2899.mo6177()) {
+                    return mo5507(abstractC2899.mo6194(), j);
+                }
+                C0276.m850(abstractC2899.mo6170("not support"));
+                return null;
+            }
+            Instant instantMo6118 = abstractC2899.mo6118();
+            if (instantMo6118 != null) {
+                return longFunction.apply(instantMo6118.toEpochMilli());
+            }
+        }
+        return null;
     }
 
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        String str = (String) this.f8851.apply(this.f8852.apply(obj));
-        abstractC2896.mo5952();
-        abstractC2896.mo5986("zoneId");
-        abstractC2896.mo5972(str);
-        abstractC2896.mo5949();
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Class mo5498() {
+        return this.f8852;
+    }
+
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final Object mo5467(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        return mo5463(abstractC2899, type, obj, j);
+    }
+
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
+    public final Object mo5507(Map map, long j) {
+        Long l = (Long) map.get("millis");
+        LongFunction longFunction = this.f8851;
+        if (l != null) {
+            return longFunction.apply(l.longValue());
+        }
+        Number number = (Number) map.get("epochSecond");
+        if (number != null) {
+            return longFunction.apply(number.longValue() * 1000);
+        }
+        C0276.m850("create joda instant error");
+        return null;
     }
 }

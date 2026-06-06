@@ -1,25 +1,25 @@
 package com.google.protobuf;
 
-import com.google.protobuf.DescriptorProtos$ExtensionRangeOptions;
+import com.google.protobuf.DescriptorProtos$FeatureSet;
 import java.io.IOException;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3568 extends AbstractC3527 {
-    @Override // com.google.protobuf.InterfaceC3374
+public final class C3568 extends AbstractC3528 {
+    @Override // com.google.protobuf.InterfaceC3375
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo7358(AbstractC3473 abstractC3473, C3696 c3696) throws InvalidProtocolBufferException {
-        DescriptorProtos$ExtensionRangeOptions.Declaration.C3269 c3269NewBuilder = DescriptorProtos$ExtensionRangeOptions.Declaration.newBuilder();
+    public final Object mo7345(AbstractC3474 abstractC3474, C3697 c3697) throws InvalidProtocolBufferException {
+        DescriptorProtos$FeatureSet.C3273 c3273NewBuilder = DescriptorProtos$FeatureSet.newBuilder();
         try {
-            c3269NewBuilder.mergeFrom(abstractC3473, c3696);
-            return c3269NewBuilder.buildPartial();
+            c3273NewBuilder.mergeFrom(abstractC3474, c3697);
+            return c3273NewBuilder.buildPartial();
         } catch (InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(c3269NewBuilder.buildPartial());
+            throw e.setUnfinishedMessage(c3273NewBuilder.buildPartial());
         } catch (UninitializedMessageException e2) {
-            throw e2.asInvalidProtocolBufferException().setUnfinishedMessage(c3269NewBuilder.buildPartial());
+            throw e2.asInvalidProtocolBufferException().setUnfinishedMessage(c3273NewBuilder.buildPartial());
         } catch (IOException e3) {
-            throw new InvalidProtocolBufferException(e3).setUnfinishedMessage(c3269NewBuilder.buildPartial());
+            throw new InvalidProtocolBufferException(e3).setUnfinishedMessage(c3273NewBuilder.buildPartial());
         }
     }
 }

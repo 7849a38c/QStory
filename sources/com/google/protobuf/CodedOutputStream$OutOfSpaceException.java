@@ -4,7 +4,7 @@ import androidx.activity.AbstractC0053;
 import java.io.IOException;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CodedOutputStream$OutOfSpaceException extends IOException {
     private static final String MESSAGE = "CodedOutputStream was writing to a flat byte array and ran out of space.";
@@ -17,7 +17,7 @@ public class CodedOutputStream$OutOfSpaceException extends IOException {
     }
 
     public CodedOutputStream$OutOfSpaceException(String str) {
-        super(AbstractC0053.m152("CodedOutputStream was writing to a flat byte array and ran out of space.: ", str));
+        super(AbstractC0053.m157("CodedOutputStream was writing to a flat byte array and ran out of space.: ", str));
     }
 
     public CodedOutputStream$OutOfSpaceException(Throwable th) {
@@ -25,7 +25,7 @@ public class CodedOutputStream$OutOfSpaceException extends IOException {
     }
 
     public CodedOutputStream$OutOfSpaceException(String str, Throwable th) {
-        super(AbstractC0053.m152("CodedOutputStream was writing to a flat byte array and ran out of space.: ", str), th);
+        super(AbstractC0053.m157("CodedOutputStream was writing to a flat byte array and ran out of space.: ", str), th);
     }
 
     public CodedOutputStream$OutOfSpaceException(int i, int i2, int i3) {

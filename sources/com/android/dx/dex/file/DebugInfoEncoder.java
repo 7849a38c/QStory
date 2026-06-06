@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.dex.code.LocalList;
 import com.android.dx.dex.code.PositionList;
@@ -21,9 +21,9 @@ import java.util.BitSet;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.Iterator;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DebugInfoEncoder {
     private static final boolean DEBUG = false;
@@ -56,7 +56,7 @@ public final class DebugInfoEncoder {
 
     private void annotate(int i, String str) {
         if (this.prefix != null) {
-            str = AbstractC0053.m146(new StringBuilder(), this.prefix, str);
+            str = AbstractC0053.m151(new StringBuilder(), this.prefix, str);
         }
         AnnotatedOutput annotatedOutput = this.annotateTo;
         if (annotatedOutput != null) {
@@ -94,9 +94,9 @@ public final class DebugInfoEncoder {
 
     private static int computeOpcode(int i, int i2) {
         if (i >= -4 && i <= 10) {
-            return AbstractC6136.m11541(i2, 15, i - (-4), 10);
+            return AbstractC6183.m11574(i2, 15, i - (-4), 10);
         }
-        C2632.m5294("Parameter out of range");
+        C2633.m5339("Parameter out of range");
         return 0;
     }
 
@@ -292,7 +292,7 @@ public final class DebugInfoEncoder {
                         emitLocalStart(entry);
                     } else {
                         if (entry2.isStart()) {
-                            C2632.m5294("shouldn't happen");
+                            C2633.m5339("shouldn't happen");
                             return 0;
                         }
                         emitLocalRestart(entry);
@@ -312,7 +312,7 @@ public final class DebugInfoEncoder {
         int i = line - this.line;
         int i2 = address - this.address;
         if (i2 < 0) {
-            C2632.m5294("Position entries must be in ascending address order");
+            C2633.m5339("Position entries must be in ascending address order");
             return;
         }
         int i3 = 0;
@@ -376,7 +376,7 @@ public final class DebugInfoEncoder {
         if (i >= 0) {
             this.output.writeUleb128(i);
         } else {
-            C2632.m5294(AbstractC6136.m11556(i, "Signed value where unsigned required: "));
+            C2633.m5339(AbstractC6183.m11588(i, "Signed value where unsigned required: "));
         }
     }
 

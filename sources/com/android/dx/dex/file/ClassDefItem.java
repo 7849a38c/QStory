@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.annotation.Annotations;
 import com.android.dx.rop.annotation.AnnotationsList;
 import com.android.dx.rop.code.AccessFlags;
@@ -20,7 +20,7 @@ import java.io.PrintWriter;
 import java.io.Writer;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ClassDefItem extends IndexedItem {
     private final int accessFlags;
@@ -34,11 +34,11 @@ public final class ClassDefItem extends IndexedItem {
 
     public ClassDefItem(CstType cstType, int i, CstType cstType2, TypeList typeList, CstString cstString) {
         if (cstType == null) {
-            C2632.m5298("thisClass == null");
+            C2633.m5343("thisClass == null");
             throw null;
         }
         if (typeList == null) {
-            C2632.m5298("interfaces == null");
+            C2633.m5343("interfaces == null");
             throw null;
         }
         this.thisClass = cstType;
@@ -210,7 +210,7 @@ public final class ClassDefItem extends IndexedItem {
             CstType cstType2 = this.superclass;
             sb2.append(cstType2 == null ? "<none>" : cstType2.toHuman());
             annotatedOutput.annotate(4, sb2.toString());
-            AbstractC2442.m4552(absoluteOffsetOr0, new StringBuilder("  interfaces_off:      "), annotatedOutput, 4);
+            AbstractC2442.m4563(absoluteOffsetOr0, new StringBuilder("  interfaces_off:      "), annotatedOutput, 4);
             if (absoluteOffsetOr0 != 0) {
                 TypeList list = this.interfaces.getList();
                 int size = list.size();
@@ -226,7 +226,7 @@ public final class ClassDefItem extends IndexedItem {
             annotatedOutput.annotate(4, sb3.toString());
             annotatedOutput.annotate(4, "  annotations_off:     " + Hex.u4(absoluteOffset));
             annotatedOutput.annotate(4, "  class_data_off:      " + Hex.u4(absoluteOffset2));
-            AbstractC2442.m4552(absoluteOffsetOr02, new StringBuilder("  static_values_off:   "), annotatedOutput, 4);
+            AbstractC2442.m4563(absoluteOffsetOr02, new StringBuilder("  static_values_off:   "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(iIndexOf);
         annotatedOutput.writeInt(this.accessFlags);

@@ -1,16 +1,16 @@
 package p287;
 
 import kotlin.Metadata;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: 飘花落叶言楪子兰苏世哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0003\bÆ\u0002\u0018\u00002\u00020\u0001J\u0019\u0010\u0005\u001a\u00020\u00042\b\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0007¢\u0006\u0004\b\u0005\u0010\u0006¨\u0006\u0007"}, d2 = {"L飘花落叶言楪子兰苏世哲/飘花落叶言子楪世苏哲兰;", "", "", "input", "", "飘花落叶言子楪世苏哲兰", "(Ljava/lang/String;)[B", "core"}, k = 1, mv = {2, 3, 0}, xi = 48)
 public final class C8406 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final byte[] f23284;
+    public static final byte[] f23281;
 
     static {
         byte[] bArr = new byte[128];
@@ -26,11 +26,11 @@ public final class C8406 {
         }
         bArr[43] = 62;
         bArr[47] = 63;
-        f23284 = bArr;
+        f23281 = bArr;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final byte[] m13949(String input) {
+    public static final byte[] m13974(String input) {
         int i;
         char cCharAt;
         int i2;
@@ -77,10 +77,10 @@ public final class C8406 {
                 i3 = i9;
             }
             if (cCharAt4 >= 128 || cCharAt >= 128 || cCharAt2 >= 128 || cCharAt3 >= 128) {
-                C5919.m11249("Invalid Base64 character");
+                C5925.m11310("Invalid Base64 character");
                 return null;
             }
-            byte[] bArr2 = f23284;
+            byte[] bArr2 = f23281;
             byte b = bArr2[cCharAt4];
             int i10 = ((cCharAt2 == '=' ? (byte) 0 : bArr2[cCharAt2]) << 6) | (bArr2[cCharAt] << 12) | (b << 18) | (cCharAt3 == '=' ? (byte) 0 : bArr2[cCharAt3]);
             if (i6 < i5) {

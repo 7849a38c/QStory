@@ -4,89 +4,89 @@ import android.media.MediaMetadataRetriever;
 import android.os.Environment;
 import android.util.Log;
 import androidx.activity.AbstractC0053;
-import androidx.compose.foundation.draganddrop.AbstractC0455;
-import com.bumptech.glide.AbstractC3056;
+import com.alibaba.fastjson2.AbstractC2905;
 import de.robv.android.xposed.XposedHelpers;
-import io.ktor.client.plugins.AbstractC3932;
+import io.ktor.client.plugins.AbstractC3933;
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
+import kotlin.reflect.jvm.internal.AbstractC5062;
 import org.json.JSONArray;
 import org.json.JSONObject;
-import p000.AbstractC6087;
-import p007.AbstractC6136;
-import p010.AbstractC6154;
-import p032.AbstractC6317;
-import p032.AbstractC6318;
-import p035.AbstractC6340;
-import p036.AbstractC6353;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p010.AbstractC6185;
+import p033.AbstractC6336;
+import p033.AbstractC6337;
+import p036.AbstractC6358;
+import p037.AbstractC6370;
+import p287.AbstractC8405;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class CreateElement {
     public static String cachePicPath(String str) {
         String lowerCase = str.toLowerCase();
-        if (!lowerCase.startsWith(AbstractC3056.m6668(-3937643781042734503L)) && !lowerCase.startsWith(AbstractC3056.m6668(-3937643703733323175L))) {
+        if (!lowerCase.startsWith(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵呜喵呜呜呜呜呜")) && !lowerCase.startsWith(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵喵喵呜喵呜呜喵~喵呜喵呜喵呜呜喵"))) {
             return str;
         }
         String strSubstring = String.valueOf(Math.random()).substring(2);
-        String str2 = AbstractC3932.m8321(AbstractC3056.m6668(-3937590274340160935L)) + AbstractC3056.m6668(-3937561854541563303L);
-        AbstractC6353.m11903(str, str2.concat(strSubstring));
+        String str2 = AbstractC3933.m8311(AbstractC8405.m13973("喵喵喵呜呜喵呜喵~喵喵喵呜呜喵喵喵~喵喵喵呜呜呜喵呜")) + AbstractC8405.m13973("喵呜喵呜呜呜喵喵");
+        AbstractC6370.m11951(str, str2.concat(strSubstring));
         return str2.concat(strSubstring);
     }
 
     public static String cachePttPath(String str) {
-        String str2 = Environment.getExternalStorageDirectory() + AbstractC3056.m6668(-3937618457915557287L) + QQEnvTool.getCurrentUin() + AbstractC3056.m6668(-3937618307591701927L);
-        if (!str.toLowerCase().startsWith(AbstractC3056.m6668(-3937643781042734503L)) && !str.toLowerCase().startsWith(AbstractC3056.m6668(-3937643703733323175L))) {
-            StringBuilder sbM149 = AbstractC0053.m149(str2);
-            sbM149.append(new File(str).getName());
-            String string = sbM149.toString();
+        String str2 = Environment.getExternalStorageDirectory() + AbstractC8405.m13972(597) + QQEnvTool.getCurrentUin() + AbstractC8405.m13973("喵呜喵呜呜呜喵喵~喵喵喵喵喵呜喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜呜喵喵~喵呜喵喵呜喵呜喵");
+        if (!str.toLowerCase().startsWith(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵呜喵呜呜呜呜呜")) && !str.toLowerCase().startsWith(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵喵喵呜喵呜呜喵~喵呜喵呜喵呜呜喵"))) {
+            StringBuilder sbM140 = AbstractC0053.m140(str2);
+            sbM140.append(new File(str).getName());
+            String string = sbM140.toString();
             try {
-                AbstractC0455.m1170(str, string);
+                AbstractC5062.m10050(str, string);
                 return string;
             } catch (IOException e) {
-                C5919.m11252(e);
+                C5925.m11313(e);
                 return null;
             }
         }
         String strSubstring = String.valueOf(Math.random()).substring(2);
-        StringBuilder sbM11553 = AbstractC6136.m11553(str2, strSubstring);
-        sbM11553.append(AbstractC3056.m6668(-3937643733798094247L));
-        AbstractC6353.m11903(str, sbM11553.toString());
-        return str2 + strSubstring + AbstractC3056.m6668(-3937643733798094247L);
+        StringBuilder sbM11584 = AbstractC6183.m11584(str2, strSubstring);
+        sbM11584.append(AbstractC8405.m13973("喵呜喵呜呜呜喵呜~喵喵喵呜喵呜喵喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜喵呜呜"));
+        AbstractC6370.m11951(str, sbM11584.toString());
+        return str2 + strSubstring + AbstractC8405.m13973("喵呜喵呜呜呜喵呜~喵喵喵呜喵呜喵喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜喵呜呜");
     }
 
     public static String cacheVideoPath(String str) {
-        String str2 = AbstractC3932.m8321(AbstractC3056.m6668(-3937643755272930727L)) + AbstractC3056.m6668(-3937561854541563303L);
-        if (!str.toLowerCase().startsWith(AbstractC3056.m6668(-3937643781042734503L)) && !str.toLowerCase().startsWith(AbstractC3056.m6668(-3937643703733323175L))) {
-            StringBuilder sbM149 = AbstractC0053.m149(str2);
-            sbM149.append(new File(str).getName());
-            String string = sbM149.toString();
+        String str2 = AbstractC3933.m8311(AbstractC8405.m13973("喵喵喵喵喵呜喵呜~喵喵喵呜呜呜喵喵~喵喵喵呜呜呜呜喵~喵喵喵喵呜呜喵呜~喵喵喵喵呜喵呜喵")) + AbstractC8405.m13973("喵呜喵呜呜呜喵喵");
+        if (!str.toLowerCase().startsWith(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵呜喵呜呜呜呜呜")) && !str.toLowerCase().startsWith(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵喵喵呜喵呜呜喵~喵呜喵呜喵呜呜喵"))) {
+            StringBuilder sbM140 = AbstractC0053.m140(str2);
+            sbM140.append(new File(str).getName());
+            String string = sbM140.toString();
             try {
-                AbstractC0455.m1170(str, string);
+                AbstractC5062.m10050(str, string);
                 return string;
             } catch (IOException e) {
-                C5919.m11252(e);
+                C5925.m11313(e);
                 return null;
             }
         }
         String strSubstring = String.valueOf(Math.random()).substring(2);
-        StringBuilder sbM11553 = AbstractC6136.m11553(str2, strSubstring);
-        sbM11553.append(AbstractC3056.m6668(-3937641341501310375L));
-        AbstractC6353.m11903(str, sbM11553.toString());
-        return str2 + strSubstring + AbstractC3056.m6668(-3937641341501310375L);
+        StringBuilder sbM11584 = AbstractC6183.m11584(str2, strSubstring);
+        sbM11584.append(AbstractC8405.m13973("喵呜喵呜呜呜喵呜~喵喵喵呜呜喵喵喵~喵喵喵喵呜喵呜喵~喵呜喵呜呜呜喵喵"));
+        AbstractC6370.m11951(str, sbM11584.toString());
+        return str2 + strSubstring + AbstractC8405.m13973("喵呜喵呜呜呜喵呜~喵喵喵呜呜喵喵喵~喵喵喵喵呜喵呜喵~喵呜喵呜呜呜喵喵");
     }
 
     public static Object createArkElement(String str) {
-        Class clsM11838 = AbstractC6340.f17461 >= 7518 ? AbstractC6318.m11838(AbstractC3056.m6668(-3937644116050183591L)) : AbstractC6318.m11838(AbstractC3056.m6668(-3937644064510576039L));
+        Class clsM11866 = AbstractC6358.f17508 >= 7518 ? AbstractC6337.m11866(AbstractC8405.m13972(893)) : AbstractC6337.m11866(AbstractC8405.m13972(894));
         try {
-            Object objNewInstance = clsM11838.newInstance();
-            if (((Boolean) XposedHelpers.callMethod(objNewInstance, AbstractC3056.m6668(-3937643944251491751L), new Class[]{String.class}, new Object[]{str})).booleanValue()) {
-                return XposedHelpers.callMethod(QQEnvTool.getQRouteApi(AbstractC6318.m11838(AbstractC3056.m6668(-3937646491167098279L))), AbstractC3056.m6668(-3937643819697440167L), new Class[]{clsM11838}, new Object[]{objNewInstance});
+            Object objNewInstance = clsM11866.newInstance();
+            if (((Boolean) XposedHelpers.callMethod(objNewInstance, AbstractC8405.m13973("喵喵喵呜呜呜喵喵"), new Class[]{String.class}, new Object[]{str})).booleanValue()) {
+                return XposedHelpers.callMethod(QQEnvTool.getQRouteApi(AbstractC6337.m11866(AbstractC8405.m13972(874))), AbstractC8405.m13972(896), new Class[]{clsM11866}, new Object[]{objNewInstance});
             }
-            AbstractC6154.m11561(AbstractC3056.m6668(-3937643918481687975L) + str);
+            AbstractC6185.m11592(AbstractC8405.m13972(895) + str);
             return null;
         } catch (IllegalAccessException | InstantiationException unused) {
             return null;
@@ -96,73 +96,73 @@ public class CreateElement {
     public static Object createAtTextElement(String str, String str2) {
         String string;
         int i;
-        String strM6668 = AbstractC3056.m6668(-3937646027310630311L);
-        if (str2.equals(AbstractC3056.m6668(-3937561652678100391L))) {
-            string = strM6668.concat(AbstractC3056.m6668(-3937646070260303271L));
+        String strM13973 = AbstractC8405.m13973("喵喵呜呜喵喵呜呜");
+        if (str2.equals(AbstractC8405.m13973("喵呜喵喵喵喵呜呜"))) {
+            string = strM13973.concat(AbstractC8405.m13972(878));
             i = 1;
         } else {
-            StringBuilder sbM149 = AbstractC0053.m149(strM6668);
-            sbM149.append(QQNTTroopTool.getMemberName(str, str2));
-            string = sbM149.toString();
+            StringBuilder sbM140 = AbstractC0053.m140(strM13973);
+            sbM140.append(QQNTTroopTool.getMemberName(str, str2));
+            string = sbM140.toString();
             i = 2;
         }
         return createAtTextElement(string, str2, i);
     }
 
     public static Object createEmojiElement(String str) {
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937646177634485671L), new Class[]{String.class, Boolean.TYPE, Integer.TYPE}, new Object[]{cachePicPath(str), Boolean.TRUE, 1});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(876), new Class[]{String.class, Boolean.TYPE, Integer.TYPE}, new Object[]{cachePicPath(str), Boolean.TRUE, 1});
     }
 
     public static Object createFileElement(String str) {
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937645898461611431L), new Class[]{String.class}, new Object[]{str});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(880), new Class[]{String.class}, new Object[]{str});
     }
 
     public static Object createJsonGrayTipElement(String str, String str2) {
         JSONObject jSONObject = new JSONObject();
-        boolean z = (str2.contains(AbstractC3056.m6668(-3937645683713246631L)) || str2.contains(AbstractC3056.m6668(-3937645718072984999L))) ? false : true;
+        boolean z = (str2.contains(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵呜喵呜呜呜呜呜~喵呜喵喵喵喵呜呜~喵呜喵喵呜呜呜喵")) || str2.contains(AbstractC8405.m13972(883))) ? false : true;
         try {
-            jSONObject.put(AbstractC3056.m6668(-3937645653648475559L), AbstractC3056.m6668(-3937645645058540967L));
+            jSONObject.put(AbstractC8405.m13973("喵喵喵呜喵喵呜喵~喵喵喵呜呜喵喵呜~喵喵喵呜喵喵呜呜~喵喵喵喵呜呜呜呜~喵喵喵喵呜喵呜呜"), AbstractC8405.m13973("喵喵喵呜喵喵喵喵~喵喵喵呜喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵呜呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵呜呜呜呜喵"));
             JSONObject jSONObject2 = new JSONObject();
-            jSONObject2.put(AbstractC3056.m6668(-3937645537684358567L), 3);
-            jSONObject2.put(AbstractC3056.m6668(-3937645589223966119L), str2);
-            jSONObject2.put(AbstractC3056.m6668(-3937645567749129639L), str);
-            jSONObject2.put(AbstractC3056.m6668(-3937627417217336743L), z ? AbstractC3056.m6668(-3937645481849783719L) : AbstractC3056.m6668(-3937610245938087335L));
+            jSONObject2.put(AbstractC8405.m13973("喵喵喵呜喵喵喵喵~喵喵喵呜呜喵呜喵~喵喵喵呜喵呜呜喵"), 3);
+            jSONObject2.put(AbstractC8405.m13973("喵喵喵呜呜喵喵呜~喵喵喵喵喵呜喵呜"), str2);
+            jSONObject2.put(AbstractC8405.m13973("喵喵喵喵喵呜呜呜~喵喵喵喵呜呜喵呜~喵喵喵喵呜呜呜喵"), str);
+            jSONObject2.put(AbstractC8405.m13973("喵喵喵喵喵呜呜呜~喵喵喵喵呜呜喵喵~喵喵喵喵呜喵呜喵~喵喵喵喵呜呜喵呜"), AbstractC8405.m13973(z ? "喵喵喵呜呜呜喵呜~喵喵喵呜呜喵呜喵~喵喵喵喵呜喵喵喵" : "喵喵喵喵喵呜呜喵~喵喵喵喵喵呜呜呜~喵喵喵呜喵呜呜喵"));
             JSONArray jSONArray = new JSONArray();
             jSONArray.put(jSONObject2);
-            jSONObject.put(AbstractC3056.m6668(-3937645464669914535L), jSONArray);
-            Object objM11389 = AbstractC6087.m11389(new Object[]{Integer.valueOf(z ? 1014 : 1015), jSONObject.toString(), AbstractC3056.m6668(-3937561979095614887L), Boolean.FALSE, null}, new Class[]{Long.TYPE, String.class, String.class, Boolean.TYPE, AbstractC6318.m11838(AbstractC3056.m6668(-3937645215561811367L))}, AbstractC6318.m11838(AbstractC3056.m6668(-3937645524799456679L)));
-            Object objM11392 = AbstractC6087.m11392(AbstractC6318.m11838(AbstractC3056.m6668(-3937645039468152231L)), new Object[0]);
-            AbstractC6317.m11835(objM11392, AbstractC3056.m6668(-3937644725935539623L), null, 17);
-            AbstractC6317.m11835(objM11392, AbstractC3056.m6668(-3937644756000310695L), null, objM11389);
-            Object objM113922 = AbstractC6087.m11392(AbstractC6318.m11838(AbstractC3056.m6668(-3937644597086520743L)), new Object[0]);
-            XposedHelpers.callMethod(objM113922, AbstractC3056.m6668(-3937644369453254055L), new Class[]{Integer.TYPE}, new Object[]{8});
-            XposedHelpers.callMethod(objM113922, AbstractC3056.m6668(-3937644296438810023L), new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937645039468152231L))}, new Object[]{objM11392});
-            return objM113922;
+            jSONObject.put(AbstractC8405.m13973("喵喵喵呜呜喵呜喵~喵喵喵喵喵喵喵呜~喵喵喵呜呜呜呜呜~喵喵喵喵喵呜喵呜~喵喵喵呜喵呜呜喵"), jSONArray);
+            Object objM6285 = AbstractC2905.m6285(new Object[]{Integer.valueOf(z ? 1014 : 1015), jSONObject.toString(), "", Boolean.FALSE, null}, new Class[]{Long.TYPE, String.class, String.class, Boolean.TYPE, AbstractC6337.m11866(AbstractC8405.m13972(885))}, AbstractC6337.m11866(AbstractC8405.m13972(884)));
+            Object objM6286 = AbstractC2905.m6286(AbstractC6337.m11866(AbstractC8405.m13972(886)), new Object[0]);
+            AbstractC6336.m11863(objM6286, AbstractC8405.m13972(887), null, 17);
+            AbstractC6336.m11863(objM6286, AbstractC8405.m13972(888), null, objM6285);
+            Object objM62862 = AbstractC2905.m6286(AbstractC6337.m11866(AbstractC8405.m13972(889)), new Object[0]);
+            XposedHelpers.callMethod(objM62862, AbstractC8405.m13972(890), new Class[]{Integer.TYPE}, new Object[]{8});
+            XposedHelpers.callMethod(objM62862, AbstractC8405.m13972(891), new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(886))}, new Object[]{objM6286});
+            return objM62862;
         } catch (Exception e) {
-            Log.d(AbstractC3056.m6668(-3937644236309267879L), String.valueOf(e));
+            Log.d(AbstractC8405.m13972(892), String.valueOf(e));
             return null;
         }
     }
 
     public static Object createPicElement(String str) {
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937646177634485671L), new Class[]{String.class, Boolean.TYPE, Integer.TYPE}, new Object[]{cachePicPath(str), Boolean.TRUE, 0});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(876), new Class[]{String.class, Boolean.TYPE, Integer.TYPE}, new Object[]{cachePicPath(str), Boolean.TRUE, 0});
     }
 
     public static Object createPttElement(String str) {
         String strCachePttPath = cachePttPath(str);
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937645838332069287L), new Class[]{String.class, Integer.TYPE, ArrayList.class}, new Object[]{strCachePttPath, Integer.valueOf((int) getDuration(strCachePttPath)), new ArrayList(Arrays.asList((byte) 28, (byte) 26, (byte) 43, (byte) 29, (byte) 31, (byte) 61, (byte) 34, (byte) 49, (byte) 51, (byte) 56, (byte) 52, (byte) 74, (byte) 41, (byte) 62, (byte) 66, (byte) 46, (byte) 25, (byte) 57, (byte) 51, (byte) 70, (byte) 33, (byte) 45, (byte) 39, (byte) 27, (byte) 68, (byte) 58, (byte) 46, (byte) 59, (byte) 59, (byte) 63))});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(881), new Class[]{String.class, Integer.TYPE, ArrayList.class}, new Object[]{strCachePttPath, Integer.valueOf((int) getDuration(strCachePttPath)), new ArrayList(Arrays.asList((byte) 28, (byte) 26, (byte) 43, (byte) 29, (byte) 31, (byte) 61, (byte) 34, (byte) 49, (byte) 51, (byte) 56, (byte) 52, (byte) 74, (byte) 41, (byte) 62, (byte) 66, (byte) 46, (byte) 25, (byte) 57, (byte) 51, (byte) 70, (byte) 33, (byte) 45, (byte) 39, (byte) 27, (byte) 68, (byte) 58, (byte) 46, (byte) 59, (byte) 59, (byte) 63))});
     }
 
     public static Object createReplyElement(long j) {
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937646057375401383L), new Class[]{Long.TYPE}, new Object[]{Long.valueOf(j)});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(879), new Class[]{Long.TYPE}, new Object[]{Long.valueOf(j)});
     }
 
     public static Object createTextElement(String str) {
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937646237764027815L), new Class[]{String.class}, new Object[]{str});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(875), new Class[]{String.class}, new Object[]{str});
     }
 
     public static Object createVideoElement(String str) {
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937645739547821479L), new Class[]{String.class}, new Object[]{cacheVideoPath(str)});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(882), new Class[]{String.class}, new Object[]{cacheVideoPath(str)});
     }
 
     public static long getDuration(String str) {
@@ -195,6 +195,6 @@ public class CreateElement {
     }
 
     public static Object createAtTextElement(String str, String str2, int i) {
-        return XposedHelpers.callMethod(AbstractC6136.m11554(-3937646491167098279L), AbstractC3056.m6668(-3937646113209976231L), new Class[]{String.class, String.class, Integer.TYPE}, new Object[]{str, str2, Integer.valueOf(i)});
+        return XposedHelpers.callMethod(AbstractC6183.m11587(874), AbstractC8405.m13972(877), new Class[]{String.class, String.class, Integer.TYPE}, new Object[]{str, str2, Integer.valueOf(i)});
     }
 }

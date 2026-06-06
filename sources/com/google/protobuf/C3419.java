@@ -1,25 +1,36 @@
 package com.google.protobuf;
 
-import com.google.protobuf.ListValue;
-import java.io.IOException;
-
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世楪子兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世楪哲苏子兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3419 extends AbstractC3527 {
-    @Override // com.google.protobuf.InterfaceC3374
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo7358(AbstractC3473 abstractC3473, C3696 c3696) throws InvalidProtocolBufferException {
-        ListValue.C3312 c3312NewBuilder = ListValue.newBuilder();
-        try {
-            c3312NewBuilder.mergeFrom(abstractC3473, c3696);
-            return c3312NewBuilder.buildPartial();
-        } catch (InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(c3312NewBuilder.buildPartial());
-        } catch (UninitializedMessageException e2) {
-            throw e2.asInvalidProtocolBufferException().setUnfinishedMessage(c3312NewBuilder.buildPartial());
-        } catch (IOException e3) {
-            throw new InvalidProtocolBufferException(e3).setUnfinishedMessage(c3312NewBuilder.buildPartial());
-        }
+public final class C3419 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final C3415 f11079;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final C3663 f11080;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final Object f11081;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final WireFormat$FieldType f11082;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Object f11083;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final WireFormat$FieldType f11084;
+
+    public C3419(C3663 c3663, C3416 c3416, WireFormat$FieldType wireFormat$FieldType, WireFormat$FieldType wireFormat$FieldType2) {
+        Object obj = c3416.key;
+        Object obj2 = c3416.value;
+        this.f11084 = wireFormat$FieldType;
+        this.f11083 = obj;
+        this.f11082 = wireFormat$FieldType2;
+        this.f11081 = obj2;
+        this.f11080 = c3663;
+        this.f11079 = new C3415(this);
     }
 }

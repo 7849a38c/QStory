@@ -1,6 +1,6 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.dex.code.CatchTable;
 import com.android.dx.rop.code.BasicBlock;
 import com.android.dx.rop.code.BasicBlockList;
@@ -12,7 +12,7 @@ import com.android.dx.util.IntList;
 import java.util.ArrayList;
 import java.util.HashSet;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class StdCatchBuilder implements CatchBuilder {
     private static final int MAX_CATCH_RANGE = 65535;
@@ -22,15 +22,15 @@ public final class StdCatchBuilder implements CatchBuilder {
 
     public StdCatchBuilder(RopMethod ropMethod, int[] iArr, BlockAddresses blockAddresses) {
         if (ropMethod == null) {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
             throw null;
         }
         if (iArr == null) {
-            C2632.m5298("order == null");
+            C2633.m5343("order == null");
             throw null;
         }
         if (blockAddresses == null) {
-            C2632.m5298("addresses == null");
+            C2633.m5343("addresses == null");
             throw null;
         }
         this.method = ropMethod;
@@ -90,7 +90,7 @@ public final class StdCatchBuilder implements CatchBuilder {
             return CatchHandlerList.EMPTY;
         }
         if ((primarySuccessor == -1 && size != size2) || (primarySuccessor != -1 && (size != size2 + 1 || primarySuccessor != successors.get(size2)))) {
-            C2632.m5294("shouldn't happen: weird successors list");
+            C2633.m5339("shouldn't happen: weird successors list");
             return null;
         }
         int i = 0;
@@ -118,13 +118,13 @@ public final class StdCatchBuilder implements CatchBuilder {
 
     private static boolean rangeIsValid(BasicBlock basicBlock, BasicBlock basicBlock2, BlockAddresses blockAddresses) {
         if (basicBlock == null) {
-            C2632.m5298("start == null");
+            C2633.m5343("start == null");
             return false;
         }
         if (basicBlock2 != null) {
             return blockAddresses.getEnd(basicBlock2).getAddress() - blockAddresses.getLast(basicBlock).getAddress() <= 65535;
         }
-        C2632.m5298("end == null");
+        C2633.m5343("end == null");
         return false;
     }
 

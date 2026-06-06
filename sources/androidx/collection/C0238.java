@@ -1,17 +1,17 @@
 package androidx.collection;
 
-import com.alibaba.fastjson2.AbstractC2904;
 import java.util.Iterator;
-import kotlin.sequences.C5127;
-import p054.InterfaceC6566;
+import kotlin.sequences.C5128;
+import p053.AbstractC6561;
+import p054.InterfaceC6567;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0238 implements Iterator, InterfaceC6566 {
+public final class C0238 implements Iterator, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C5127 f883;
+    public final C5128 f883;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final /* synthetic */ C0237 f884;
@@ -21,7 +21,7 @@ public final class C0238 implements Iterator, InterfaceC6566 {
 
     public C0238(C0237 c0237) {
         this.f884 = c0237;
-        this.f883 = AbstractC2904.m6249(new MutableSetWrapper$iterator$1$iterator$1(c0237, this, null));
+        this.f883 = AbstractC6561.m12045(new MutableSetWrapper$iterator$1$iterator$1(c0237, this, null));
     }
 
     @Override // java.util.Iterator
@@ -38,7 +38,7 @@ public final class C0238 implements Iterator, InterfaceC6566 {
     public final void remove() {
         int i = this.f885;
         if (i != -1) {
-            this.f884.f882.m741(i);
+            this.f884.f882.m742(i);
             this.f885 = -1;
         }
     }

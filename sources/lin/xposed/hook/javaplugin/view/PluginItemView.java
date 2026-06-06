@@ -20,29 +20,29 @@ import android.widget.ProgressBar;
 import android.widget.RelativeLayout;
 import android.widget.Switch;
 import android.widget.TextView;
-import androidx.compose.foundation.draganddrop.AbstractC0455;
 import androidx.fragment.app.C2358;
-import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.C3061;
-import com.bumptech.glide.ComponentCallbacks2C3057;
-import com.bumptech.glide.load.engine.C3012;
+import com.bumptech.glide.C3062;
+import com.bumptech.glide.ComponentCallbacks2C3058;
+import com.bumptech.glide.load.engine.C3013;
 import com.davemorrissey.labs.subscaleview.R;
 import java.io.File;
 import java.util.Iterator;
+import kotlin.reflect.jvm.internal.AbstractC5062;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.javaplugin.controller.AutoLoadPlugin;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
 import lin.xposed.hook.javaplugin.dialog.PluginDialog;
-import lin.xposed.hook.javaplugin.dialog.ViewOnClickListenerC5532;
+import lin.xposed.hook.javaplugin.dialog.ViewOnClickListenerC5533;
 import lin.xposed.hook.javaplugin.online.upload.UploadPlugin;
-import p010.AbstractC6154;
-import p010.AbstractC6157;
-import p221.C7975;
-import p257.C8204;
-import p257.C8207;
-import p319.C8696;
+import p010.AbstractC6185;
+import p010.AbstractC6188;
+import p221.C7976;
+import p257.C8205;
+import p257.C8208;
+import p287.AbstractC8405;
+import p323.C8719;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginItemView extends LinearLayout implements View.OnClickListener, Runnable, View.OnLongClickListener {
     private boolean animating;
@@ -74,22 +74,22 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
 
     private void copyTextToClipboard(String str) {
         try {
-            ((ClipboardManager) getContext().getSystemService(AbstractC3056.m6668(-3937556494422377895L))).setPrimaryClip(ClipData.newPlainText(AbstractC3056.m6668(-3937638927729690023L), str));
+            ((ClipboardManager) getContext().getSystemService(AbstractC8405.m13972(46))).setPrimaryClip(ClipData.newPlainText(AbstractC8405.m13972(755), str));
         } catch (Exception e) {
-            String strM6668 = AbstractC3056.m6668(-3937638837535376807L);
-            String str2 = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM6668, e.toString(), e, true);
-            AbstractC6154.m11561(AbstractC3056.m6668(-3937569057201718695L));
+            String strM13972 = AbstractC8405.m13972(756);
+            String str2 = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM13972, e.toString(), e, true);
+            AbstractC6185.m11592(AbstractC8405.m13972(103));
         }
     }
 
     private String getUploadInfo() {
-        return AbstractC3056.m6668(-3937639906982233511L) + this.pluginInfo.getPluginName() + AbstractC3056.m6668(-3937639864032560551L) + this.pluginInfo.getPluginVersion() + AbstractC3056.m6668(-3937639786723149223L) + this.pluginInfo.getPluginAuthor() + AbstractC3056.m6668(-3937639812492952999L);
+        return AbstractC8405.m13972(750) + this.pluginInfo.getPluginName() + AbstractC8405.m13972(751) + this.pluginInfo.getPluginVersion() + AbstractC8405.m13972(752) + this.pluginInfo.getPluginAuthor() + AbstractC8405.m13972(753);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ void lambda$bindPluginInfoData$1(View view) {
-        AbstractC6154.m11561(AbstractC3056.m6668(-3937638528297731495L));
+        AbstractC6185.m11592(AbstractC8405.m13972(763));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -121,18 +121,18 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
                 stopRunPlugin();
                 notificationLoad(false);
             } else if (this.isCooldown) {
-                AbstractC6154.m11561(AbstractC3056.m6668(-3937638609902110119L));
-                new Handler(Looper.getMainLooper()).post(new RunnableC5538(this, i));
+                AbstractC6185.m11592(AbstractC8405.m13972(761));
+                new Handler(Looper.getMainLooper()).post(new RunnableC5539(this, i));
             } else {
                 this.isCooldown = true;
                 new Thread(this).start();
-                new Handler(Looper.getMainLooper()).postDelayed(new RunnableC5538(this, i2), 3000L);
+                new Handler(Looper.getMainLooper()).postDelayed(new RunnableC5539(this, i2), 3000L);
             }
         } catch (Exception e) {
-            AbstractC6154.m11561(Log.getStackTraceString(e));
-            String strM6668 = AbstractC3056.m6668(-3937638648556815783L);
-            String str = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            AbstractC6185.m11592(Log.getStackTraceString(e));
+            String strM13972 = AbstractC8405.m13972(762);
+            String str = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM13972, e.toString(), e, true);
         }
     }
 
@@ -146,17 +146,17 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
     public void lambda$bindPluginInfoData$7(PluginInfo pluginInfo, File file, View view) {
         Context context = getContext();
         context.getClass();
-        String strM6668 = AbstractC3056.m6668(-3937638712981325223L);
-        String str = AbstractC3056.m6668(-3937638695801456039L) + pluginInfo.getPluginName();
+        String strM13972 = AbstractC8405.m13972(759);
+        String str = AbstractC8405.m13972(760) + pluginInfo.getPluginName();
         file.getClass();
         ImageView imageView = new ImageView(context);
         int i = (int) ((10.0f * context.getResources().getDisplayMetrics().density) + 0.5f);
         imageView.setPadding(i, 0, i, 0);
-        ((C3061) ComponentCallbacks2C3057.m6719(imageView).m6754(file).m6554()).m6744(imageView);
-        C8207 c8207M13712 = C8207.m13712(str, strM6668);
-        c8207M13712.f22617 = new C8696(imageView, 3);
-        c8207M13712.mo13704();
-        c8207M13712.mo13702("确定", new C5548(5));
+        ((C3062) ComponentCallbacks2C3058.m6764(imageView).m6799(file).m6614()).m6789(imageView);
+        C8208 c8208M13729 = C8208.m13729(str, strM13972);
+        c8208M13729.f22616 = new C8719(imageView, 3);
+        c8208M13729.mo13721();
+        c8208M13729.mo13719("确定", new C5549(5));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -193,7 +193,7 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ boolean lambda$onLongClick$11(C8204 c8204, CharSequence charSequence, int i) {
+    public /* synthetic */ boolean lambda$onLongClick$11(C8205 c8205, CharSequence charSequence, int i) {
         if (i == 0) {
             showUploadDialog();
             return false;
@@ -206,9 +206,9 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ boolean lambda$showCopyDialog$16(String str, C8207 c8207, View view) {
+    public /* synthetic */ boolean lambda$showCopyDialog$16(String str, C8208 c8208, View view) {
         copyTextToClipboard(str);
-        AbstractC6154.m11561(AbstractC3056.m6668(-3937638730161194407L));
+        AbstractC6185.m11592(AbstractC8405.m13972(757));
         return false;
     }
 
@@ -221,63 +221,63 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ boolean lambda$showDeleteDialog$14(C8207 c8207, View view) {
+    public /* synthetic */ boolean lambda$showDeleteDialog$14(C8208 c8208, View view) {
         PluginManager.stopPlugin(this.pluginInfo);
-        AbstractC0455.m1161(new File(this.pluginInfo.getPluginLocalPath()));
-        new Handler(Looper.getMainLooper()).postDelayed(new RunnableC5538(this, 2), 300L);
+        AbstractC5062.m10052(new File(this.pluginInfo.getPluginLocalPath()));
+        new Handler(Looper.getMainLooper()).postDelayed(new RunnableC5539(this, 2), 300L);
         return false;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static /* synthetic */ boolean lambda$showDeleteDialog$15(C8207 c8207, View view) {
-        AbstractC6154.m11561(AbstractC3056.m6668(-3937638764520932775L));
+    public static /* synthetic */ boolean lambda$showDeleteDialog$15(C8208 c8208, View view) {
+        AbstractC6185.m11592(AbstractC8405.m13972(758));
         return false;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ boolean lambda$showUploadDialog$12(C8207 c8207, View view) {
+    public /* synthetic */ boolean lambda$showUploadDialog$12(C8208 c8208, View view) {
         new UploadPlugin().upload(this.pluginInfo);
         return false;
     }
 
     private void showCopyDialog(String str) {
-        C8207 c8207 = new C8207();
-        c8207.f22615 = AbstractC3056.m6668(-3937638893369951655L);
-        c8207.mo13704();
-        c8207.f22627 = str;
-        c8207.mo13704();
-        c8207.mo13702(AbstractC3056.m6668(-3937638880485049767L), new C5546(this, 0, str));
-        c8207.f22630 = AbstractC3056.m6668(-3937581662930732455L);
-        c8207.mo13704();
-        c8207.m13714();
+        C8208 c8208 = new C8208();
+        c8208.f22614 = AbstractC8405.m13972(754);
+        c8208.mo13721();
+        c8208.f22626 = str;
+        c8208.mo13721();
+        c8208.mo13719(AbstractC8405.m13973("呜喵喵呜喵呜呜喵~呜呜喵呜喵喵喵呜~呜呜呜呜喵呜呜呜~呜喵喵喵呜呜喵呜~呜呜呜喵呜呜喵呜~呜呜喵呜呜喵呜喵"), new C5547(this, 0, str));
+        c8208.f22629 = AbstractC8405.m13973("呜喵喵呜喵呜呜喵~呜呜呜呜喵喵喵喵~呜呜喵喵呜喵喵呜~呜喵喵喵喵喵喵呜~呜呜呜呜喵喵呜喵~呜呜喵喵喵喵喵呜");
+        c8208.mo13721();
+        c8208.m13731();
     }
 
     private void showDeleteDialog() {
-        C8207 c8207 = new C8207();
-        c8207.f22615 = AbstractC3056.m6668(-3937639984291644839L);
-        c8207.mo13704();
-        c8207.f22627 = AbstractC3056.m6668(-3937639971406742951L) + this.pluginInfo.getPluginName() + AbstractC3056.m6668(-3937640005766481319L);
-        c8207.mo13704();
+        C8208 c8208 = new C8208();
+        c8208.f22614 = AbstractC8405.m13972(747);
+        c8208.mo13721();
+        c8208.f22626 = AbstractC8405.m13972(748) + this.pluginInfo.getPluginName() + AbstractC8405.m13972(749);
+        c8208.mo13721();
         int i = 0;
-        c8207.mo13702(AbstractC3056.m6668(-3937640074485958055L), new C5547(this, i));
-        String strM6668 = AbstractC3056.m6668(-3937640040126219687L);
-        C5548 c5548 = new C5548(i);
-        c8207.f22630 = strM6668;
-        c8207.f22623 = c5548;
-        c8207.mo13704();
-        c8207.m13714();
+        c8208.mo13719(AbstractC8405.m13973("呜喵喵呜喵呜喵喵~呜呜喵呜喵呜喵喵~呜呜喵呜喵呜喵喵~呜喵喵喵呜呜喵呜~呜呜喵喵呜喵呜呜~呜呜呜呜喵呜呜喵"), new C5548(this, i));
+        String strM13973 = AbstractC8405.m13973("呜喵喵呜喵呜呜喵~呜呜呜呜呜喵呜喵~呜呜呜喵呜呜喵喵~呜喵喵喵呜呜呜喵~呜呜喵呜喵喵呜呜~呜呜呜喵喵呜喵喵");
+        C5549 c5549 = new C5549(i);
+        c8208.f22629 = strM13973;
+        c8208.f22622 = c5549;
+        c8208.mo13721();
+        c8208.m13731();
     }
 
     private void showUploadDialog() {
-        C8207 c8207 = new C8207();
-        c8207.f22615 = AbstractC3056.m6668(-3937640087370859943L);
-        c8207.mo13704();
-        c8207.f22627 = getUploadInfo();
-        c8207.mo13704();
-        c8207.mo13702(AbstractC3056.m6668(-3937640074485958055L), new C5547(this, 1));
-        c8207.f22630 = AbstractC3056.m6668(-3937640040126219687L);
-        c8207.mo13704();
-        c8207.m13714();
+        C8208 c8208 = new C8208();
+        c8208.f22614 = AbstractC8405.m13972(746);
+        c8208.mo13721();
+        c8208.f22626 = getUploadInfo();
+        c8208.mo13721();
+        c8208.mo13719(AbstractC8405.m13973("呜喵喵呜喵呜喵喵~呜呜喵呜喵呜喵喵~呜呜喵呜喵呜喵喵~呜喵喵喵呜呜喵呜~呜呜喵喵呜喵呜呜~呜呜呜呜喵呜呜喵"), new C5548(this, 1));
+        c8208.f22629 = AbstractC8405.m13973("呜喵喵呜喵呜呜喵~呜呜呜呜呜喵呜喵~呜呜呜喵呜呜喵喵~呜喵喵喵呜呜呜喵~呜呜喵呜喵喵呜呜~呜呜呜喵喵呜喵喵");
+        c8208.mo13721();
+        c8208.m13731();
     }
 
     private void startRunPlugin() {
@@ -291,30 +291,30 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
     public void bindPluginInfoData(PluginInfo pluginInfo) {
         this.pluginInfo = pluginInfo;
         setPluginNameText(pluginInfo.getPluginName());
-        setPluginVersionText(AbstractC3056.m6668(-3937640611356870055L) + pluginInfo.getPluginVersion());
-        setAuthorText(AbstractC3056.m6668(-3937640714436085159L) + pluginInfo.getPluginAuthor() + AbstractC3056.m6668(-3937640134615500199L) + pluginInfo.getDate());
+        setPluginVersionText(AbstractC8405.m13973("呜喵喵呜喵呜喵喵~呜呜呜呜呜呜喵喵~呜呜呜呜喵喵呜喵~呜喵喵喵呜呜呜喵~呜呜呜呜呜喵喵呜~呜呜喵喵喵喵喵喵~喵呜喵呜呜喵呜呜") + pluginInfo.getPluginVersion());
+        setAuthorText(AbstractC8405.m13973("呜喵喵呜喵呜呜呜~呜呜喵喵呜喵喵喵~呜呜呜喵喵呜呜喵~呜喵喵喵喵喵喵喵~呜呜呜喵喵呜喵呜~呜呜呜喵呜喵喵呜~喵呜喵呜呜喵呜呜") + pluginInfo.getPluginAuthor() + AbstractC8405.m13972(744) + pluginInfo.getDate());
         StringBuilder sb = new StringBuilder();
-        sb.append(AbstractC3056.m6668(-3937640156090336679L));
+        sb.append(AbstractC8405.m13973("呜喵喵呜喵呜喵呜~呜呜喵呜喵呜喵呜~呜呜呜呜呜呜喵呜~呜喵喵喵呜呜呜呜~呜呜喵喵呜喵喵喵~呜呜喵呜喵喵呜喵~喵呜喵呜呜喵呜呜"));
         sb.append(pluginInfo.getTags());
         setTagsText(sb.toString());
         setDescText(pluginInfo.getPluginDesc());
-        setPluginIdText(AbstractC3056.m6668(-3937640594177000871L) + pluginInfo.getPluginID());
-        this.progressBar.setOnClickListener(new ViewOnClickListenerC5532(2));
+        setPluginIdText(AbstractC8405.m13973("喵喵呜呜呜喵呜喵~喵喵呜呜喵喵喵呜~喵呜喵喵喵喵喵喵") + pluginInfo.getPluginID());
+        this.progressBar.setOnClickListener(new ViewOnClickListenerC5533(2));
         this.autoLoadCheckbox.setChecked(AutoLoadPlugin.isAutoLoading(pluginInfo));
         int i = 0;
-        this.autoLoadCheckbox.setOnCheckedChangeListener(new C5537(pluginInfo, i));
+        this.autoLoadCheckbox.setOnCheckedChangeListener(new C5538(pluginInfo, i));
         this.pluginSwitch.setChecked(PluginManager.isRunning(pluginInfo.getPluginID()));
-        this.pluginSwitch.setOnCheckedChangeListener(new C5537(this, 1));
+        this.pluginSwitch.setOnCheckedChangeListener(new C5538(this, 1));
         this.infoView.setVisibility(8);
         setOnLongClickListener(this);
         setOnClickListener(this);
         TextView textView = (TextView) this.infoView.findViewById(R.id.plugin_desc);
         textView.setOnClickListener(this);
-        textView.setOnLongClickListener(new ViewOnLongClickListenerC5544(this, i, pluginInfo));
+        textView.setOnLongClickListener(new ViewOnLongClickListenerC5545(this, i, pluginInfo));
         String iconPath = pluginInfo.getIconPath();
-        C3012 c3012 = C3012.f9580;
+        C3013 c3013 = C3013.f9582;
         if (iconPath != null) {
-            ((C3061) ((C3061) ((C3061) ComponentCallbacks2C3057.m6719(this).m6754(new File(pluginInfo.getIconPath())).m6560(new C7975(Long.valueOf(System.currentTimeMillis())))).m6556(c3012)).m6560(new C7975(pluginInfo.getIconPath()))).m6744(this.iconView);
+            ((C3062) ((C3062) ((C3062) ComponentCallbacks2C3058.m6764(this).m6799(new File(pluginInfo.getIconPath())).m6620(new C7976(Long.valueOf(System.currentTimeMillis())))).m6616(c3013)).m6620(new C7976(pluginInfo.getIconPath()))).m6789(this.iconView);
         }
         if (pluginInfo.getPreviewPaths() == null || pluginInfo.getPreviewPaths().isEmpty()) {
             this.previewLayout.setVisibility(8);
@@ -328,8 +328,8 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
             ImageView imageView = new ImageView(getContext());
             imageView.setImageResource(R.drawable.ic_plugin_icon);
             imageView.setScaleType(ImageView.ScaleType.CENTER_CROP);
-            ((C3061) ((C3061) ((C3061) ((C3061) ((C3061) ComponentCallbacks2C3057.m6719(imageView).m6754(file).m6565(R.drawable.ic_downloading)).m6555(R.drawable.ic_error)).m6560(new C7975(Long.valueOf(System.currentTimeMillis())))).m6556(c3012)).m6564()).m6744(imageView);
-            imageView.setOnClickListener(new ViewOnClickListenerC5543(this, pluginInfo, file, i));
+            ((C3062) ((C3062) ((C3062) ((C3062) ((C3062) ComponentCallbacks2C3058.m6764(imageView).m6799(file).m6625(R.drawable.ic_downloading)).m6615(R.drawable.ic_error)).m6620(new C7976(Long.valueOf(System.currentTimeMillis())))).m6616(c3013)).m6624()).m6789(imageView);
+            imageView.setOnClickListener(new ViewOnClickListenerC5544(this, pluginInfo, file, i));
             this.previewLayout.addView(imageView, layoutParams);
         }
         this.previewLayout.setVisibility(0);
@@ -340,7 +340,7 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
         if (pluginLoadCallback != null) {
             pluginLoadCallback.notificationError();
         }
-        new Handler(Looper.getMainLooper()).post(new RunnableC5538(this, 3));
+        new Handler(Looper.getMainLooper()).post(new RunnableC5539(this, 3));
     }
 
     public void notificationLoad(final boolean z) {
@@ -445,12 +445,12 @@ public class PluginItemView extends LinearLayout implements View.OnClickListener
 
     @Override // android.view.View.OnLongClickListener
     public boolean onLongClick(View view) {
-        C8204 c8204M13701 = C8204.m13701();
-        c8204M13701.f22615 = AbstractC3056.m6668(-3937640138910467495L) + this.pluginInfo.getPluginName();
-        c8204M13701.m13710();
-        c8204M13701.m13711(new String[]{AbstractC3056.m6668(-3937640061601056167L), AbstractC3056.m6668(-3937567120171468199L), AbstractC3056.m6668(-3937640040126219687L)});
-        c8204M13701.f22609 = new C2358(this, 6);
-        c8204M13701.m13714();
+        C8205 c8205M13718 = C8205.m13718();
+        c8205M13718.f22614 = AbstractC8405.m13972(745) + this.pluginInfo.getPluginName();
+        c8205M13718.m13727();
+        c8205M13718.m13728(new String[]{AbstractC8405.m13973("呜喵喵呜喵呜呜呜~呜呜喵喵呜呜喵呜~呜呜呜呜喵喵喵喵~呜喵喵喵呜呜喵喵~呜呜喵呜呜喵喵呜~呜呜喵喵呜呜喵喵"), AbstractC8405.m13973("呜喵喵呜喵呜呜喵~呜呜呜呜呜呜喵呜~呜呜喵呜呜喵呜喵~呜喵喵喵喵喵喵呜~呜呜呜呜呜呜喵喵~呜呜喵喵呜喵喵喵"), AbstractC8405.m13973("呜喵喵呜喵呜呜喵~呜呜呜呜呜喵呜喵~呜呜呜喵呜呜喵喵~呜喵喵喵呜呜呜喵~呜呜喵呜喵喵呜呜~呜呜呜喵喵呜喵喵")});
+        c8205M13718.f22608 = new C2358(this, 6);
+        c8205M13718.m13731();
         return true;
     }
 

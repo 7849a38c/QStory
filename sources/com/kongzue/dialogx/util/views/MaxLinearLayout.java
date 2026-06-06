@@ -5,42 +5,42 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.LinearLayout;
-import p261.AbstractC8246;
+import p261.AbstractC8247;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaxLinearLayout extends LinearLayout {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public int f11636;
+    public int f11641;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public int f11637;
+    public int f11642;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final int f11638;
+    public final int f11643;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public int f11639;
+    public int f11644;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final int f11640;
+    public final int f11645;
 
     public MaxLinearLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f11636 = -1;
+        this.f11641 = -1;
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8246.f22817);
-            this.f11640 = typedArrayObtainStyledAttributes.getDimensionPixelSize(4, 0);
-            this.f11638 = typedArrayObtainStyledAttributes.getDimensionPixelSize(3, 0);
-            this.f11639 = typedArrayObtainStyledAttributes.getDimensionPixelSize(6, 0);
-            this.f11637 = typedArrayObtainStyledAttributes.getDimensionPixelSize(5, 0);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8247.f22816);
+            this.f11645 = typedArrayObtainStyledAttributes.getDimensionPixelSize(4, 0);
+            this.f11643 = typedArrayObtainStyledAttributes.getDimensionPixelSize(3, 0);
+            this.f11644 = typedArrayObtainStyledAttributes.getDimensionPixelSize(6, 0);
+            this.f11642 = typedArrayObtainStyledAttributes.getDimensionPixelSize(5, 0);
             typedArrayObtainStyledAttributes.recycle();
         }
-        int i = this.f11639;
-        this.f11639 = i == 0 ? getMinimumWidth() : i;
-        int i2 = this.f11637;
-        this.f11637 = i2 == 0 ? getMinimumHeight() : i2;
+        int i = this.f11644;
+        this.f11644 = i == 0 ? getMinimumWidth() : i;
+        int i2 = this.f11642;
+        this.f11642 = i2 == 0 ? getMinimumHeight() : i2;
     }
 
     @Override // android.widget.LinearLayout, android.view.View
@@ -49,14 +49,14 @@ public class MaxLinearLayout extends LinearLayout {
         int mode2 = View.MeasureSpec.getMode(i);
         int size = View.MeasureSpec.getSize(i2);
         int size2 = View.MeasureSpec.getSize(i);
-        if (this.f11636 == -1 && size2 != 0) {
-            this.f11636 = size2;
+        if (this.f11641 == -1 && size2 != 0) {
+            this.f11641 = size2;
         }
-        int i3 = this.f11638;
+        int i3 = this.f11643;
         if (size > i3 && i3 != 0) {
             size = i3;
         }
-        int i4 = this.f11640;
+        int i4 = this.f11645;
         if (size2 > i4 && i4 != 0) {
             size2 = i4;
         }
@@ -65,13 +65,13 @@ public class MaxLinearLayout extends LinearLayout {
 
     @Override // android.view.View
     public void setMinimumHeight(int i) {
-        this.f11637 = i;
+        this.f11642 = i;
         super.setMinimumHeight(i);
     }
 
     @Override // android.view.View
     public void setMinimumWidth(int i) {
-        this.f11639 = i;
+        this.f11644 = i;
         super.setMinimumWidth(i);
     }
 }

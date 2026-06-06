@@ -1,11 +1,11 @@
 package androidx.collection;
 
 import java.util.Arrays;
-import kotlin.collections.AbstractC4346;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.collections.AbstractC4347;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0248 {
 
@@ -33,9 +33,9 @@ public final class C0248 {
         this.f908 = iArr;
         this.f907 = iArr;
         if (i >= 0) {
-            m796(AbstractC0290.m882(i));
+            m797(AbstractC0290.m883(i));
         } else {
-            C5919.m11249("Capacity must be a positive value.");
+            C5925.m11310("Capacity must be a positive value.");
             throw null;
         }
     }
@@ -103,7 +103,7 @@ public final class C0248 {
             int r13 = r13 + r12
             r14 = r3[r13]
             r13 = r5[r13]
-            int r14 = r1.m798(r14)
+            int r14 = r1.m799(r14)
             if (r14 < 0) goto L5b
             int[] r15 = r1.f907
             r14 = r15[r14]
@@ -251,7 +251,7 @@ public final class C0248 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:12:0x007c, code lost:
     
-        r2 = m799(r4);
+        r2 = m800(r4);
         r11 = 255;
      */
     /* JADX WARN: Code restructure failed: missing block: B:13:0x0084, code lost:
@@ -312,7 +312,7 @@ public final class C0248 {
         r27 = r9;
         r25 = r11;
         r12 = 7;
-        r7 = kotlin.collections.AbstractC4346.m8847(r2);
+        r7 = kotlin.collections.AbstractC4347.m8827(r2);
         r8 = r7 - 1;
         r2[r8] = (r2[r8] & 72057594037927935L) | (-72057594037927936L);
         r2[r7] = r2[0];
@@ -345,7 +345,7 @@ public final class C0248 {
         r9 = java.lang.Integer.hashCode(r5[r7]) * r21;
         r9 = r9 ^ (r9 << 16);
         r10 = r9 >>> 7;
-        r13 = m799(r10);
+        r13 = m800(r10);
         r10 = r10 & r3;
         r29 = r12;
      */
@@ -413,7 +413,7 @@ public final class C0248 {
     
         r18 = r14;
         r32 = r15;
-        r37.f904 = androidx.collection.AbstractC0290.m885(r37.f906) - r37.f905;
+        r37.f904 = androidx.collection.AbstractC0290.m886(r37.f906) - r37.f905;
      */
     /* JADX WARN: Code restructure failed: missing block: B:41:0x01f8, code lost:
     
@@ -428,12 +428,12 @@ public final class C0248 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:43:0x0206, code lost:
     
-        r2 = androidx.collection.AbstractC0290.m884(r37.f906);
+        r2 = androidx.collection.AbstractC0290.m885(r37.f906);
         r3 = r37.f909;
         r5 = r37.f908;
         r6 = r37.f907;
         r7 = r37.f906;
-        m796(r2);
+        m797(r2);
         r2 = r37.f909;
         r8 = r37.f908;
         r9 = r37.f907;
@@ -453,7 +453,7 @@ public final class C0248 {
         r12 = r5[r11];
         r13 = java.lang.Integer.hashCode(r12) * r21;
         r13 = r13 ^ (r13 << 16);
-        r14 = m799(r13 >>> 7);
+        r14 = m800(r13 >>> 7);
         r15 = r2;
         r1 = r13 & 127;
         r13 = r14 >> 3;
@@ -475,7 +475,7 @@ public final class C0248 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:50:0x0275, code lost:
     
-        r2 = m799(r4);
+        r2 = m800(r4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:51:0x0279, code lost:
     
@@ -508,18 +508,18 @@ public final class C0248 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m795(int r38, int r39) {
+    public final void m796(int r38, int r39) {
         /*
             Method dump skipped, instruction units count: 713
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0248.m795(int, int):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0248.m796(int, int):void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m796(int i) {
+    public final void m797(int i) {
         long[] jArr;
-        int iMax = i > 0 ? Math.max(7, AbstractC0290.m883(i)) : 0;
+        int iMax = i > 0 ? Math.max(7, AbstractC0290.m884(i)) : 0;
         this.f906 = iMax;
         if (iMax == 0) {
             jArr = AbstractC0290.f1007;
@@ -533,22 +533,22 @@ public final class C0248 {
         int i3 = iMax >> 3;
         long j = 255 << ((iMax & 7) << 3);
         jArr[i3] = (jArr[i3] & (~j)) | j;
-        this.f904 = AbstractC0290.m885(this.f906) - this.f905;
+        this.f904 = AbstractC0290.m886(this.f906) - this.f905;
         this.f908 = new int[iMax];
         this.f907 = new int[iMax];
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int m797(int i) {
-        int iM798 = m798(i);
-        if (iM798 >= 0) {
-            return this.f907[iM798];
+    public final int m798(int i) {
+        int iM799 = m799(i);
+        if (iM799 >= 0) {
+            return this.f907[iM799];
         }
         return -1;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int m798(int i) {
+    public final int m799(int i) {
         int iHashCode = Integer.hashCode(i) * (-862048943);
         int i2 = iHashCode ^ (iHashCode << 16);
         int i3 = i2 & 127;
@@ -576,7 +576,7 @@ public final class C0248 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m799(int i) {
+    public final int m800(int i) {
         int i2 = this.f906;
         int i3 = i & i2;
         int i4 = 0;
@@ -595,18 +595,18 @@ public final class C0248 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m800() {
+    public final void m801() {
         this.f905 = 0;
         long[] jArr = this.f909;
         if (jArr != AbstractC0290.f1007) {
-            AbstractC4346.m8865(-9187201950435737472L, jArr);
+            AbstractC4347.m8833(-9187201950435737472L, jArr);
             long[] jArr2 = this.f909;
             int i = this.f906;
             int i2 = i >> 3;
             long j = 255 << ((i & 7) << 3);
             jArr2[i2] = (jArr2[i2] & (~j)) | j;
         }
-        this.f904 = AbstractC0290.m885(this.f906) - this.f905;
+        this.f904 = AbstractC0290.m886(this.f906) - this.f905;
     }
 
     public /* synthetic */ C0248() {

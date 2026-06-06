@@ -1,12 +1,12 @@
 package androidx.compose.foundation.text;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class AbstractC0994 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f2913;
+    public static final /* synthetic */ int[] f2914;
 
     static {
         int[] iArr = new int[KeyCommand.values().length];
@@ -206,6 +206,6 @@ public abstract /* synthetic */ class AbstractC0994 {
             iArr[KeyCommand.CENTER.ordinal()] = 49;
         } catch (NoSuchFieldError unused49) {
         }
-        f2913 = iArr;
+        f2914 = iArr;
     }
 }

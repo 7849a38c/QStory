@@ -1,28 +1,40 @@
 package kotlin.sequences;
 
+import io.ktor.util.C4211;
 import java.util.Iterator;
-import java.util.concurrent.atomic.AtomicReference;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.collections.C4338;
 
-/* JADX INFO: renamed from: kotlin.sequences.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.sequences.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5119 implements InterfaceC5126 {
+public final class C5119 implements InterfaceC5127, InterfaceC5118 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int f14653;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final AtomicReference f14655;
+    public final InterfaceC5127 f14654;
 
-    public C5119(InterfaceC5126 interfaceC5126) {
-        this.f14655 = new AtomicReference(interfaceC5126);
+    public C5119(InterfaceC5127 interfaceC5127, int i) {
+        interfaceC5127.getClass();
+        this.f14654 = interfaceC5127;
+        this.f14653 = i;
+        if (i >= 0) {
+            return;
+        }
+        C4211.m8601(i, 46, "count must be non-negative, but was ");
+        throw null;
     }
 
-    @Override // kotlin.sequences.InterfaceC5126
+    @Override // kotlin.sequences.InterfaceC5127
     public final Iterator iterator() {
-        InterfaceC5126 interfaceC5126 = (InterfaceC5126) this.f14655.getAndSet(null);
-        if (interfaceC5126 != null) {
-            return interfaceC5126.iterator();
-        }
-        C5919.m11250("This sequence can be consumed only once.");
-        return null;
+        return new C4338(this);
+    }
+
+    @Override // kotlin.sequences.InterfaceC5118
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final InterfaceC5127 mo10107(int i) {
+        int i2 = this.f14653 + i;
+        return i2 < 0 ? new C5119(this, i) : new C5119(this.f14654, i2);
     }
 }

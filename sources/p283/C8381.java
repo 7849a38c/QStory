@@ -1,264 +1,102 @@
 package p283;
 
-import p284.InterfaceC8385;
+import androidx.collection.C0268;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子世苏哲兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子世苏哲兰.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8381 implements InterfaceC8385 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f23200;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public byte[] f23201;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f23202;
-
-    public C8381() {
-        this.f23202 = 0;
-        this.f23201 = new byte[64];
-    }
-
-    @Override // p284.InterfaceC8385
-    public byte readByte() {
-        byte[] bArr = this.f23201;
-        int i = this.f23200;
-        this.f23200 = i + 1;
-        return bArr[i];
-    }
+public final class C8381 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public void m13916(byte[] bArr, int i) {
-        switch (this.f23202) {
-            case 0:
-                if (this.f23200 + i > this.f23201.length) {
-                    m13921(i);
-                }
-                if (bArr != null) {
-                    System.arraycopy(bArr, 0, this.f23201, this.f23200, i);
-                }
-                this.f23200 += i;
-                break;
-            default:
-                if (this.f23200 + i > this.f23201.length) {
-                    m13921(i);
-                }
-                if (bArr != null) {
-                    System.arraycopy(bArr, 0, this.f23201, this.f23200, i);
-                }
-                this.f23200 += i;
-                break;
-        }
-    }
+    public int f23186;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public void m13917(int i) {
-        switch (this.f23202) {
-            case 0:
-                int i2 = this.f23200;
-                int i3 = i2 + 1;
-                if (i3 > this.f23201.length) {
-                    m13921(1);
-                }
-                this.f23201[i2] = (byte) i;
-                this.f23200 = i3;
-                break;
-            default:
-                int i4 = this.f23200;
-                int i5 = i4 + 1;
-                if (i5 > this.f23201.length) {
-                    m13921(1);
-                }
-                this.f23201[i4] = (byte) i;
-                this.f23200 = i5;
-                break;
-        }
-    }
+    public int f23187;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public void m13918(int i, int i2, int i3) {
-        switch (this.f23202) {
-            case 0:
-                int i4 = this.f23200;
-                int i5 = i4 + 5;
-                if (i5 > this.f23201.length) {
-                    m13921(5);
-                }
-                byte[] bArr = this.f23201;
-                bArr[i4] = (byte) i;
-                bArr[i4 + 1] = (byte) (i2 >>> 8);
-                bArr[i4 + 2] = (byte) i2;
-                bArr[i4 + 3] = (byte) (i3 >>> 8);
-                bArr[i4 + 4] = (byte) i3;
-                this.f23200 = i5;
-                break;
-            default:
-                int i6 = this.f23200;
-                int i7 = i6 + 5;
-                if (i7 > this.f23201.length) {
-                    m13921(5);
-                }
-                byte[] bArr2 = this.f23201;
-                bArr2[i6] = (byte) i;
-                bArr2[i6 + 1] = (byte) (i2 >>> 8);
-                bArr2[i6 + 2] = (byte) i2;
-                bArr2[i6 + 3] = (byte) (i3 >>> 8);
-                bArr2[i6 + 4] = (byte) i3;
-                this.f23200 = i7;
-                break;
-        }
-    }
+    public int f23188;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public void m13919(int i, int i2) {
-        switch (this.f23202) {
-            case 0:
-                int i3 = this.f23200;
-                int i4 = i3 + 3;
-                if (i4 > this.f23201.length) {
-                    m13921(3);
-                }
-                byte[] bArr = this.f23201;
-                bArr[i3] = (byte) i;
-                bArr[i3 + 1] = (byte) (i2 >>> 8);
-                bArr[i3 + 2] = (byte) i2;
-                this.f23200 = i4;
-                break;
-            default:
-                int i5 = this.f23200;
-                int i6 = i5 + 3;
-                if (i6 > this.f23201.length) {
-                    m13921(3);
-                }
-                byte[] bArr2 = this.f23201;
-                bArr2[i5] = (byte) i;
-                bArr2[i5 + 1] = (byte) (i2 >>> 8);
-                bArr2[i5 + 2] = (byte) i2;
-                this.f23200 = i6;
-                break;
+    public int f23189;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public int f23191;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public C0268 f23193;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public int[] f23194;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public C8378 f23195;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public int f23196;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public C0268 f23197;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public C8378 f23198;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C8384 f23190 = new C8384(this);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public int f23192 = 4;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C8378 m13930(int i, String str, String str2) {
+        C8378 c8378 = new C8378(this.f23190, i, str, str2, this.f23192);
+        if (this.f23198 == null) {
+            this.f23198 = c8378;
+        } else {
+            this.f23195.f23145 = c8378;
         }
+        this.f23195 = c8378;
+        return c8378;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public void m13920(int i, int i2) {
-        switch (this.f23202) {
-            case 0:
-                int i3 = this.f23200;
-                int i4 = i3 + 2;
-                if (i4 > this.f23201.length) {
-                    m13921(2);
-                }
-                byte[] bArr = this.f23201;
-                bArr[i3] = (byte) i;
-                bArr[i3 + 1] = (byte) i2;
-                this.f23200 = i4;
-                break;
-            default:
-                int i5 = this.f23200;
-                int i6 = i5 + 2;
-                if (i6 > this.f23201.length) {
-                    m13921(2);
-                }
-                byte[] bArr2 = this.f23201;
-                bArr2[i5] = (byte) i;
-                bArr2[i5 + 1] = (byte) i2;
-                this.f23200 = i6;
-                break;
+    public final void m13931(int i, String str, String str2, String str3, String[] strArr) {
+        this.f23191 = 52;
+        this.f23189 = i;
+        C8384 c8384 = this.f23190;
+        c8384.f23220 = 52;
+        c8384.f23219 = str;
+        this.f23188 = c8384.m13944(7, str).f23133;
+        if (str2 != null) {
+            this.f23196 = c8384.m13945(str2);
+        }
+        this.f23187 = str3 == null ? 0 : c8384.m13944(7, str3).f23133;
+        if (strArr != null && strArr.length > 0) {
+            int length = strArr.length;
+            this.f23186 = length;
+            this.f23194 = new int[length];
+            for (int i2 = 0; i2 < this.f23186; i2++) {
+                this.f23194[i2] = c8384.m13944(7, strArr[i2]).f23133;
+            }
+        }
+        if (this.f23192 == 1) {
+            this.f23192 = 2;
         }
     }
 
+    /* JADX WARN: Removed duplicated region for block: B:160:0x0319  */
+    /* JADX WARN: Removed duplicated region for block: B:167:0x034b  */
+    /* JADX WARN: Removed duplicated region for block: B:169:0x035b  */
+    /* JADX WARN: Removed duplicated region for block: B:215:0x0366 A[SYNTHETIC] */
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public void m13921(int i) {
-        switch (this.f23202) {
-            case 0:
-                byte[] bArr = this.f23201;
-                int length = bArr.length * 2;
-                int i2 = this.f23200;
-                int i3 = i + i2;
-                if (length <= i3) {
-                    length = i3;
-                }
-                byte[] bArr2 = new byte[length];
-                System.arraycopy(bArr, 0, bArr2, 0, i2);
-                this.f23201 = bArr2;
-                break;
-            default:
-                byte[] bArr3 = new byte[Math.max(this.f23201.length * 2, this.f23200 + i)];
-                System.arraycopy(this.f23201, 0, bArr3, 0, this.f23200);
-                this.f23201 = bArr3;
-                break;
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public void m13922(int i) {
-        switch (this.f23202) {
-            case 0:
-                int i2 = this.f23200;
-                int i3 = i2 + 2;
-                if (i3 > this.f23201.length) {
-                    m13921(2);
-                }
-                byte[] bArr = this.f23201;
-                bArr[i2] = (byte) (i >>> 8);
-                bArr[i2 + 1] = (byte) i;
-                this.f23200 = i3;
-                break;
-            default:
-                int i4 = this.f23200;
-                int i5 = i4 + 2;
-                if (i5 > this.f23201.length) {
-                    m13921(2);
-                }
-                byte[] bArr2 = this.f23201;
-                bArr2[i4] = (byte) (i >>> 8);
-                bArr2[i4 + 1] = (byte) i;
-                this.f23200 = i5;
-                break;
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public void m13923(int i) {
-        switch (this.f23202) {
-            case 0:
-                int i2 = this.f23200;
-                int i3 = i2 + 4;
-                if (i3 > this.f23201.length) {
-                    m13921(4);
-                }
-                byte[] bArr = this.f23201;
-                bArr[i2] = (byte) (i >>> 24);
-                bArr[i2 + 1] = (byte) (i >>> 16);
-                bArr[i2 + 2] = (byte) (i >>> 8);
-                bArr[i2 + 3] = (byte) i;
-                this.f23200 = i3;
-                break;
-            default:
-                int i4 = this.f23200;
-                int i5 = i4 + 4;
-                if (i5 > this.f23201.length) {
-                    m13921(4);
-                }
-                byte[] bArr2 = this.f23201;
-                bArr2[i4] = (byte) (i >>> 24);
-                bArr2[i4 + 1] = (byte) (i >>> 16);
-                bArr2[i4 + 2] = (byte) (i >>> 8);
-                bArr2[i4 + 3] = (byte) i;
-                this.f23200 = i5;
-                break;
-        }
-    }
-
-    public C8381(byte[] bArr) {
-        this.f23202 = 1;
-        this.f23201 = bArr;
-    }
-
-    public C8381(int i) {
-        this.f23202 = 2;
-        this.f23201 = new byte[i];
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final byte[] m13932() {
+        /*
+            Method dump skipped, instruction units count: 1015
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p283.C8381.m13932():byte[]");
     }
 }

@@ -5,16 +5,16 @@ import android.os.Parcelable;
 import com.google.android.material.datepicker.CalendarConstraints;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DateValidatorPointForward implements CalendarConstraints.DateValidator {
-    public static final Parcelable.Creator<DateValidatorPointForward> CREATOR = new C3133(2);
+    public static final Parcelable.Creator<DateValidatorPointForward> CREATOR = new C3134(2);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final long f10241;
+    public final long f10246;
 
     public DateValidatorPointForward(long j) {
-        this.f10241 = j;
+        this.f10246 = j;
     }
 
     @Override // android.os.Parcelable
@@ -26,21 +26,21 @@ public class DateValidatorPointForward implements CalendarConstraints.DateValida
         if (this == obj) {
             return true;
         }
-        return (obj instanceof DateValidatorPointForward) && this.f10241 == ((DateValidatorPointForward) obj).f10241;
+        return (obj instanceof DateValidatorPointForward) && this.f10246 == ((DateValidatorPointForward) obj).f10246;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Long.valueOf(this.f10241)});
+        return Arrays.hashCode(new Object[]{Long.valueOf(this.f10246)});
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeLong(this.f10241);
+        parcel.writeLong(this.f10246);
     }
 
     @Override // com.google.android.material.datepicker.CalendarConstraints.DateValidator
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏 */
-    public final boolean mo7104(long j) {
-        return j >= this.f10241;
+    public final boolean mo7091(long j) {
+        return j >= this.f10246;
     }
 }

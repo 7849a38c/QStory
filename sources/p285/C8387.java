@@ -1,243 +1,213 @@
 package p285;
 
+import android.graphics.Bitmap;
 import android.util.Log;
-import androidx.activity.AbstractC0053;
-import com.esotericsoftware.kryo.util.DefaultClassResolver;
-import java.nio.BufferUnderflowException;
+import com.android.dx.io.Opcodes;
+import com.bumptech.glide.load.engine.bitmap_recycle.C2974;
+import com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2979;
 import java.nio.ByteBuffer;
-import top.suzhelan.qstory.hook.item.C5919;
+import java.nio.ByteOrder;
+import java.util.Iterator;
+import p230.C8053;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子兰哲世苏.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子兰哲世苏.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C8387 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public C8388 f23245;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public ByteBuffer f23246;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final byte[] f23247 = new byte[256];
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public int f23244 = 0;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m13941() {
-        int iM13944;
-        do {
-            iM13944 = m13944();
-            this.f23246.position(Math.min(this.f23246.position() + iM13944, this.f23246.limit()));
-        } while (iM13944 > 0);
-    }
+    public short[] f23223;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final int[] m13942(int i) {
-        byte[] bArr = new byte[i * 3];
-        int[] iArr = null;
-        try {
-            this.f23246.get(bArr);
-            iArr = new int[256];
-            int i2 = 0;
-            int i3 = 0;
-            while (i2 < i) {
-                int i4 = bArr[i3] & DefaultClassResolver.NAME;
-                int i5 = i3 + 2;
-                int i6 = bArr[i3 + 1] & DefaultClassResolver.NAME;
-                i3 += 3;
-                int i7 = i2 + 1;
-                iArr[i2] = (i6 << 8) | (i4 << 16) | (-16777216) | (bArr[i5] & DefaultClassResolver.NAME);
-                i2 = i7;
+    public byte[] f23224;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public ByteBuffer f23225;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C8053 f23226;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public int[] f23228;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public Boolean f23230;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+    public final boolean f23231;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public Bitmap f23232;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final int f23233;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final int f23234;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+    public int f23235;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final int f23236;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public byte[] f23237;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public byte[] f23238;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public int f23239;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public C8389 f23240;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public byte[] f23241;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public final int[] f23242;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int[] f23227 = new int[256];
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public Bitmap.Config f23229 = Bitmap.Config.ARGB_8888;
+
+    public C8387(C8053 c8053, C8389 c8389, ByteBuffer byteBuffer, int i) {
+        this.f23226 = c8053;
+        this.f23240 = new C8389();
+        synchronized (this) {
+            try {
+                if (i <= 0) {
+                    throw new IllegalArgumentException("Sample size must be >=0, not: " + i);
+                }
+                int iHighestOneBit = Integer.highestOneBit(i);
+                this.f23235 = 0;
+                this.f23240 = c8389;
+                this.f23239 = -1;
+                ByteBuffer byteBufferAsReadOnlyBuffer = byteBuffer.asReadOnlyBuffer();
+                this.f23225 = byteBufferAsReadOnlyBuffer;
+                byteBufferAsReadOnlyBuffer.position(0);
+                this.f23225.order(ByteOrder.LITTLE_ENDIAN);
+                this.f23231 = false;
+                Iterator it = c8389.f23248.iterator();
+                while (true) {
+                    if (!it.hasNext()) {
+                        break;
+                    } else if (((C8390) it.next()).f23265 == 3) {
+                        this.f23231 = true;
+                        break;
+                    }
+                }
+                this.f23236 = iHighestOneBit;
+                int i2 = c8389.f23247;
+                this.f23234 = i2 / iHighestOneBit;
+                int i3 = c8389.f23254;
+                this.f23233 = i3 / iHighestOneBit;
+                int i4 = i2 * i3;
+                C2974 c2974 = (C2974) this.f23226.f22224;
+                this.f23241 = c2974 == null ? new byte[i4] : (byte[]) c2974.m6446(i4, byte[].class);
+                C8053 c80532 = this.f23226;
+                int i5 = this.f23234 * this.f23233;
+                C2974 c29742 = (C2974) c80532.f22224;
+                this.f23242 = c29742 == null ? new int[i5] : (int[]) c29742.m6446(i5, int[].class);
+            } catch (Throwable th) {
+                throw th;
             }
-            return iArr;
-        } catch (BufferUnderflowException e) {
-            if (Log.isLoggable("GifHeaderParser", 3)) {
-                Log.d("GifHeaderParser", "Format Error Reading Color Table", e);
-            }
-            this.f23245.f23252 = 1;
-            return iArr;
         }
     }
 
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:100:0x01e7 A[PHI: r7
+      0x01e7: PHI (r7v18 int) = (r7v12 int), (r7v20 int), (r7v20 int) binds: [B:95:0x01d3, B:97:0x01de, B:98:0x01e0] A[DONT_GENERATE, DONT_INLINE]] */
+    /* JADX WARN: Removed duplicated region for block: B:26:0x004b  */
+    /* JADX WARN: Type inference failed for: r8v21 */
+    /* JADX WARN: Type inference failed for: r8v22 */
+    /* JADX WARN: Type inference failed for: r8v23 */
+    /* JADX WARN: Type inference failed for: r8v29, types: [short] */
+    /* JADX WARN: Type inference failed for: r8v31 */
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m13943() {
-        int iM13944 = m13944();
-        this.f23244 = iM13944;
-        if (iM13944 <= 0) {
-            return;
-        }
-        int i = 0;
-        int i2 = 0;
-        while (true) {
-            try {
-                i2 = this.f23244;
-                if (i >= i2) {
-                    return;
-                }
-                i2 -= i;
-                this.f23246.get(this.f23247, i, i2);
-                i += i2;
-            } catch (Exception e) {
-                if (Log.isLoggable("GifHeaderParser", 3)) {
-                    StringBuilder sbM151 = AbstractC0053.m151(i, i2, "Error Reading Block n: ", " count: ", " blockSize: ");
-                    sbM151.append(this.f23244);
-                    Log.d("GifHeaderParser", sbM151.toString(), e);
-                }
-                this.f23245.f23252 = 1;
-                return;
-            }
-        }
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final android.graphics.Bitmap m13954(p285.C8390 r37, p285.C8390 r38) {
+        /*
+            Method dump skipped, instruction units count: 1043
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p285.C8387.m13954(飘花落叶言楪子兰哲世苏.飘花落叶言子楪世苏哲兰, 飘花落叶言楪子兰哲世苏.飘花落叶言子楪世苏哲兰):android.graphics.Bitmap");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int m13944() {
-        try {
-            return this.f23246.get() & DefaultClassResolver.NAME;
-        } catch (Exception unused) {
-            this.f23245.f23252 = 1;
-            return 0;
+    public final void m13955(Bitmap.Config config) {
+        Bitmap.Config config2;
+        Bitmap.Config config3 = Bitmap.Config.ARGB_8888;
+        if (config == config3 || config == (config2 = Bitmap.Config.RGB_565)) {
+            this.f23229 = config;
+            return;
         }
+        throw new IllegalArgumentException("Unsupported format: " + config + ", must be one of " + config3 + " or " + config2);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8388 m13945() {
-        byte[] bArr;
-        if (this.f23246 == null) {
-            C5919.m11250("You must call setData() before parseHeader()");
-            return null;
-        }
-        if (m13946()) {
-            return this.f23245;
-        }
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0; i < 6; i++) {
-            sb.append((char) m13944());
-        }
-        boolean zStartsWith = sb.toString().startsWith("GIF");
-        C8388 c8388 = this.f23245;
-        if (zStartsWith) {
-            c8388.f23248 = this.f23246.getShort();
-            this.f23245.f23255 = this.f23246.getShort();
-            int iM13944 = m13944();
-            C8388 c83882 = this.f23245;
-            c83882.f23254 = (iM13944 & 128) != 0;
-            c83882.f23257 = (int) Math.pow(2.0d, (iM13944 & 7) + 1);
-            this.f23245.f23258 = m13944();
-            C8388 c83883 = this.f23245;
-            m13944();
-            c83883.getClass();
-            if (this.f23245.f23254 && !m13946()) {
-                C8388 c83884 = this.f23245;
-                c83884.f23253 = m13942(c83884.f23257);
-                C8388 c83885 = this.f23245;
-                c83885.f23256 = c83885.f23253[c83885.f23258];
-            }
-        } else {
-            c8388.f23252 = 1;
-        }
-        if (!m13946()) {
-            boolean z = false;
-            while (!z && !m13946() && this.f23245.f23251 <= Integer.MAX_VALUE) {
-                int iM139442 = m13944();
-                if (iM139442 == 33) {
-                    int iM139443 = m13944();
-                    if (iM139443 == 1) {
-                        m13941();
-                    } else if (iM139443 == 249) {
-                        this.f23245.f23250 = new C8389();
-                        m13944();
-                        int iM139444 = m13944();
-                        C8389 c8389 = this.f23245.f23250;
-                        int i2 = (iM139444 & 28) >> 2;
-                        c8389.f23266 = i2;
-                        if (i2 == 0) {
-                            c8389.f23266 = 1;
-                        }
-                        c8389.f23259 = (iM139444 & 1) != 0;
-                        short s = this.f23246.getShort();
-                        if (s < 2) {
-                            s = 10;
-                        }
-                        C8389 c83892 = this.f23245.f23250;
-                        c83892.f23268 = s * 10;
-                        c83892.f23265 = m13944();
-                        m13944();
-                    } else if (iM139443 == 254) {
-                        m13941();
-                    } else if (iM139443 != 255) {
-                        m13941();
-                    } else {
-                        m13943();
-                        StringBuilder sb2 = new StringBuilder();
-                        int i3 = 0;
-                        while (true) {
-                            bArr = this.f23247;
-                            if (i3 >= 11) {
-                                break;
-                            }
-                            sb2.append((char) bArr[i3]);
-                            i3++;
-                        }
-                        if (sb2.toString().equals("NETSCAPE2.0")) {
-                            do {
-                                m13943();
-                                if (bArr[0] == 1) {
-                                    byte b = bArr[1];
-                                    byte b2 = bArr[2];
-                                    this.f23245.getClass();
-                                }
-                                if (this.f23244 > 0) {
-                                }
-                            } while (!m13946());
-                        } else {
-                            m13941();
-                        }
-                    }
-                } else if (iM139442 == 44) {
-                    C8388 c83886 = this.f23245;
-                    if (c83886.f23250 == null) {
-                        c83886.f23250 = new C8389();
-                    }
-                    c83886.f23250.f23264 = this.f23246.getShort();
-                    this.f23245.f23250.f23263 = this.f23246.getShort();
-                    this.f23245.f23250.f23262 = this.f23246.getShort();
-                    this.f23245.f23250.f23261 = this.f23246.getShort();
-                    int iM139445 = m13944();
-                    boolean z2 = (iM139445 & 128) != 0;
-                    int iPow = (int) Math.pow(2.0d, (iM139445 & 7) + 1);
-                    C8389 c83893 = this.f23245.f23250;
-                    c83893.f23260 = (iM139445 & 64) != 0;
-                    if (z2) {
-                        c83893.f23267 = m13942(iPow);
-                    } else {
-                        c83893.f23267 = null;
-                    }
-                    this.f23245.f23250.f23269 = this.f23246.position();
-                    m13944();
-                    m13941();
-                    if (!m13946()) {
-                        C8388 c83887 = this.f23245;
-                        c83887.f23251++;
-                        c83887.f23249.add(c83887.f23250);
-                    }
-                } else if (iM139442 != 59) {
-                    this.f23245.f23252 = 1;
-                } else {
-                    z = true;
+    public final synchronized Bitmap m13956() {
+        try {
+            if (this.f23240.f23250 <= 0 || this.f23239 < 0) {
+                if (Log.isLoggable("飘花落叶言子楪世哲兰苏", 3)) {
+                    Log.d("飘花落叶言子楪世哲兰苏", "Unable to decode frame, frameCount=" + this.f23240.f23250 + ", framePointer=" + this.f23239);
                 }
+                this.f23235 = 1;
             }
-            C8388 c83888 = this.f23245;
-            if (c83888.f23251 < 0) {
-                c83888.f23252 = 1;
+            int i = this.f23235;
+            if (i != 1 && i != 2) {
+                this.f23235 = 0;
+                if (this.f23224 == null) {
+                    C2974 c2974 = (C2974) this.f23226.f22224;
+                    this.f23224 = c2974 == null ? new byte[Opcodes.CONST_METHOD_TYPE] : (byte[]) c2974.m6446(Opcodes.CONST_METHOD_TYPE, byte[].class);
+                }
+                C8390 c8390 = (C8390) this.f23240.f23248.get(this.f23239);
+                int i2 = this.f23239 - 1;
+                C8390 c83902 = i2 >= 0 ? (C8390) this.f23240.f23248.get(i2) : null;
+                int[] iArr = c8390.f23266;
+                if (iArr == null) {
+                    iArr = this.f23240.f23252;
+                }
+                this.f23228 = iArr;
+                if (iArr == null) {
+                    if (Log.isLoggable("飘花落叶言子楪世哲兰苏", 3)) {
+                        Log.d("飘花落叶言子楪世哲兰苏", "No valid color table found for frame #" + this.f23239);
+                    }
+                    this.f23235 = 1;
+                    return null;
+                }
+                if (c8390.f23258) {
+                    System.arraycopy(iArr, 0, this.f23227, 0, iArr.length);
+                    int[] iArr2 = this.f23227;
+                    this.f23228 = iArr2;
+                    iArr2[c8390.f23264] = 0;
+                    if (c8390.f23265 == 2 && this.f23239 == 0) {
+                        this.f23230 = Boolean.TRUE;
+                    }
+                }
+                return m13954(c8390, c83902);
             }
+            if (Log.isLoggable("飘花落叶言子楪世哲兰苏", 3)) {
+                Log.d("飘花落叶言子楪世哲兰苏", "Unable to decode frame, status=" + this.f23235);
+            }
+            return null;
+        } catch (Throwable th) {
+            throw th;
         }
-        return this.f23245;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean m13946() {
-        return this.f23245.f23252 != 0;
+    public final Bitmap m13957() {
+        Boolean bool = this.f23230;
+        Bitmap bitmapMo6456 = ((InterfaceC2979) this.f23226.f22225).mo6456(this.f23234, this.f23233, (bool == null || bool.booleanValue()) ? Bitmap.Config.ARGB_8888 : this.f23229);
+        bitmapMo6456.setHasAlpha(true);
+        return bitmapMo6456;
     }
 }

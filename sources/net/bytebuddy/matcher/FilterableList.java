@@ -1,21 +1,21 @@
 package net.bytebuddy.matcher;
 
 import android.R;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.AbstractList;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import net.bytebuddy.matcher.FilterableList;
-import p007.AbstractC6136;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface FilterableList<T, S extends FilterableList<T, S>> extends List<T> {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase<T, S extends FilterableList<T, S>> extends AbstractList<T> implements FilterableList<T, S> {
         private static final int ONLY = 0;
 
@@ -37,7 +37,7 @@ public interface FilterableList<T, S extends FilterableList<T, S>> extends List<
             if (size() == 1) {
                 return get(0);
             }
-            C5919.m11244(size(), "size = ");
+            C5925.m11305(size(), "size = ");
             return null;
         }
 
@@ -56,11 +56,11 @@ public interface FilterableList<T, S extends FilterableList<T, S>> extends List<
     @Override // java.util.List
     S subList(int i, int i2);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Empty<T, S extends FilterableList<T, S>> extends AbstractList<T> implements FilterableList<T, S> {
         @Override // java.util.AbstractList, java.util.List
         public T get(int i) {
-            throw new IndexOutOfBoundsException(AbstractC6136.m11556(i, "index = "));
+            throw new IndexOutOfBoundsException(AbstractC6183.m11588(i, "index = "));
         }
 
         @Override // net.bytebuddy.matcher.FilterableList
@@ -79,10 +79,10 @@ public interface FilterableList<T, S extends FilterableList<T, S>> extends List<
                 return this;
             }
             if (i > i2) {
-                C4210.m8620("fromIndex(", i, ") > toIndex(", i2, ")");
+                C4211.m8610("fromIndex(", i, ") > toIndex(", i2, ")");
                 return null;
             }
-            C7546.m12743(AbstractC6136.m11556(i, "fromIndex = "));
+            C7547.m12772(AbstractC6183.m11588(i, "fromIndex = "));
             return null;
         }
 

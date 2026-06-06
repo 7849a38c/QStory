@@ -1,25 +1,28 @@
 package kotlin.reflect.jvm.internal.impl.load.kotlin;
 
-import kotlin.reflect.jvm.internal.impl.name.C4687;
-import kotlin.reflect.jvm.internal.impl.name.C4690;
-import kotlin.reflect.jvm.internal.impl.resolve.constants.C4748;
+import kotlin.reflect.jvm.internal.impl.name.C4688;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
+import kotlin.reflect.jvm.internal.impl.resolve.constants.C4749;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface InterfaceC4643 {
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    void mo981(C4691 c4691, C4749 c4749);
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    void mo980();
+    void mo982();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
-    void mo981(C4748 c4748);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
+    InterfaceC4644 mo984(C4691 c4691);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    void mo984(Object obj);
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    void mo988(C4691 c4691, Object obj);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    void mo985(C4687 c4687, C4690 c4690);
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    void mo989(C4691 c4691, C4688 c4688, C4691 c46912);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    InterfaceC4642 mo986(C4687 c4687);
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    InterfaceC4643 mo991(C4688 c4688, C4691 c4691);
 }

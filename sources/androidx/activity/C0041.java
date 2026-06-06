@@ -1,9 +1,9 @@
 package androidx.activity;
 
-import p144.C7550;
+import p144.C7551;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0041 {
 
@@ -22,13 +22,13 @@ public final class C0041 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final float f83;
 
-    public C0041(C7550 c7550) {
-        c7550.getClass();
-        float f = c7550.f20446;
-        float f2 = c7550.f20445;
-        float f3 = c7550.f20447;
-        int i = c7550.f20448;
-        long j = c7550.f20444;
+    public C0041(C7551 c7551) {
+        c7551.getClass();
+        float f = c7551.f20441;
+        float f2 = c7551.f20440;
+        float f3 = c7551.f20442;
+        int i = c7551.f20443;
+        long j = c7551.f20439;
         this.f83 = f;
         this.f82 = f2;
         this.f81 = f3;

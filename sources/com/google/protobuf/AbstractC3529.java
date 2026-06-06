@@ -1,128 +1,129 @@
 package com.google.protobuf;
 
-import android.R;
-import bsh.C2632;
+import androidx.collection.C0276;
+import com.google.protobuf.ByteString;
 import java.io.IOException;
-import java.io.InputStream;
-import java.nio.charset.Charset;
-import java.util.ArrayList;
-import java.util.Collection;
+import java.io.OutputStream;
 import java.util.List;
-import java.util.RandomAccess;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3529 implements InterfaceC3449 {
+public abstract class AbstractC3529 implements InterfaceC3441 {
+    protected int memoizedHashCode = 0;
+
     public static <T> void addAll(Iterable<T> iterable, List<? super T> list) {
-        Charset charset = AbstractC3401.f11054;
-        iterable.getClass();
-        if (iterable instanceof InterfaceC3424) {
-            List listMo7507 = ((InterfaceC3424) iterable).mo7507();
-            InterfaceC3424 interfaceC3424 = (InterfaceC3424) list;
-            int size = list.size();
-            for (Object obj : listMo7507) {
-                if (obj == null) {
-                    String str = "Element at index " + (interfaceC3424.size() - size) + " is null.";
-                    for (int size2 = interfaceC3424.size() - 1; size2 >= size; size2--) {
-                        interfaceC3424.remove(size2);
-                    }
-                    C2632.m5298(str);
-                    return;
-                }
-                if (obj instanceof ByteString) {
-                    interfaceC3424.mo7508((ByteString) obj);
-                } else if (obj instanceof byte[]) {
-                    interfaceC3424.mo7508(ByteString.copyFrom((byte[]) obj));
-                } else {
-                    interfaceC3424.add((String) obj);
-                }
-            }
+        AbstractC3530.addAll((Iterable) iterable, (List) list);
+    }
+
+    public static void checkByteStringIsUtf8(ByteString byteString) {
+        if (byteString.isValidUtf8()) {
             return;
         }
-        if (iterable instanceof InterfaceC3370) {
-            list.addAll((Collection) iterable);
-            return;
+        C5925.m11310("Byte string is not UTF-8.");
+    }
+
+    private String getSerializingExceptionMessage(String str) {
+        return "Serializing " + getClass().getName() + " to a " + str + " threw an IOException (should never happen).";
+    }
+
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    public abstract /* synthetic */ InterfaceC3441 getDefaultInstanceForType();
+
+    public int getMemoizedSerializedSize() {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public abstract /* synthetic */ InterfaceC3375 getParserForType();
+
+    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public abstract /* synthetic */ int getSerializedSize();
+
+    public int getSerializedSize(InterfaceC3345 interfaceC3345) {
+        int memoizedSerializedSize = getMemoizedSerializedSize();
+        if (memoizedSerializedSize != -1) {
+            return memoizedSerializedSize;
         }
-        if (iterable instanceof Collection) {
-            int size3 = ((Collection) iterable).size();
-            if (list instanceof ArrayList) {
-                ((ArrayList) list).ensureCapacity(list.size() + size3);
-            } else if (list instanceof C3379) {
-                C3379 c3379 = (C3379) list;
-                c3379.m7497(c3379.f11025 + size3);
-            }
-        }
-        int size4 = list.size();
-        if (!(iterable instanceof List) || !(iterable instanceof RandomAccess)) {
-            for (Object obj2 : iterable) {
-                if (obj2 == null) {
-                    m7769(size4, list);
-                    throw null;
-                }
-                list.add(obj2);
-            }
-            return;
-        }
-        List list2 = (List) iterable;
-        int size5 = list2.size();
-        for (int i = 0; i < size5; i++) {
-            R.bool boolVar = (Object) list2.get(i);
-            if (boolVar == null) {
-                m7769(size4, list);
-                throw null;
-            }
-            list.add(boolVar);
+        int iMo7399 = interfaceC3345.mo7399(this);
+        setMemoizedSerializedSize(iMo7399);
+        return iMo7399;
+    }
+
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
+    public abstract /* synthetic */ boolean isInitialized();
+
+    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public abstract /* synthetic */ InterfaceC3450 newBuilderForType();
+
+    public UninitializedMessageException newUninitializedMessageException() {
+        return new UninitializedMessageException(this);
+    }
+
+    public void setMemoizedSerializedSize(int i) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public abstract /* synthetic */ InterfaceC3450 toBuilder();
+
+    @Override // com.google.protobuf.InterfaceC3441
+    public byte[] toByteArray() {
+        try {
+            int serializedSize = getSerializedSize();
+            byte[] bArr = new byte[serializedSize];
+            boolean z = AbstractC3462.f11129;
+            C3467 c3467 = new C3467(bArr, serializedSize);
+            writeTo(c3467);
+            c3467.m7661();
+            return bArr;
+        } catch (IOException e) {
+            C0276.m848(getSerializingExceptionMessage("byte array"), e);
+            return null;
         }
     }
 
-    public static UninitializedMessageException newUninitializedMessageException(InterfaceC3440 interfaceC3440) {
-        return new UninitializedMessageException(interfaceC3440);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m7769(int i, List list) {
-        String str = "Element at index " + (list.size() - i) + " is null.";
-        for (int size = list.size() - 1; size >= i; size--) {
-            list.remove(size);
+    @Override // com.google.protobuf.InterfaceC3441
+    public ByteString toByteString() {
+        try {
+            C3470 c3470NewCodedBuilder = ByteString.newCodedBuilder(getSerializedSize());
+            writeTo(c3470NewCodedBuilder.f11150);
+            c3470NewCodedBuilder.f11150.m7661();
+            return new ByteString.LiteralByteString(c3470NewCodedBuilder.f11149);
+        } catch (IOException e) {
+            C0276.m848(getSerializingExceptionMessage("ByteString"), e);
+            return null;
         }
-        throw new NullPointerException(str);
     }
 
-    public abstract AbstractC3529 internalMergeFrom(AbstractC3528 abstractC3528);
-
-    public boolean mergeDelimitedFrom(InputStream inputStream, C3696 c3696) throws IOException {
-        int i = inputStream.read();
-        if (i == -1) {
-            return false;
+    public void writeDelimitedTo(OutputStream outputStream) {
+        int serializedSize = getSerializedSize();
+        int iM7635 = AbstractC3462.m7635(serializedSize) + serializedSize;
+        if (iM7635 > 4096) {
+            iM7635 = 4096;
         }
-        mergeFrom(new C3530(inputStream, AbstractC3473.m7703(inputStream, i), 0), c3696);
-        return true;
-    }
-
-    @Override // com.google.protobuf.InterfaceC3449
-    public AbstractC3529 mergeFrom(InterfaceC3440 interfaceC3440) {
-        if (getDefaultInstanceForType().getClass().isInstance(interfaceC3440)) {
-            return internalMergeFrom((AbstractC3528) interfaceC3440);
+        C3466 c3466 = new C3466(outputStream, iM7635);
+        c3466.mo7645(serializedSize);
+        writeTo(c3466);
+        if (c3466.f11138 > 0) {
+            c3466.m7682();
         }
-        C5919.m11249("mergeFrom(MessageLite) can only merge messages of the same type.");
-        return null;
     }
 
-    public abstract AbstractC3529 mergeFrom(InputStream inputStream, C3696 c3696);
+    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public abstract /* synthetic */ void writeTo(AbstractC3462 abstractC3462);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String m7770(String str) {
-        return "Reading " + getClass().getName() + " from a " + str + " threw an IOException (should never happen).";
-    }
-
-    public boolean mergeDelimitedFrom(InputStream inputStream) {
-        return mergeDelimitedFrom(inputStream, C3696.m7960());
-    }
-
-    @Deprecated
-    public static <T> void addAll(Iterable<T> iterable, Collection<? super T> collection) {
-        addAll((Iterable) iterable, (List) collection);
+    public void writeTo(OutputStream outputStream) {
+        int serializedSize = getSerializedSize();
+        boolean z = AbstractC3462.f11129;
+        if (serializedSize > 4096) {
+            serializedSize = 4096;
+        }
+        C3466 c3466 = new C3466(outputStream, serializedSize);
+        writeTo(c3466);
+        if (c3466.f11138 > 0) {
+            c3466.m7682();
+        }
     }
 }

@@ -15,60 +15,60 @@ import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputContentInfo;
 import androidx.appcompat.app.C0113;
 import androidx.compose.ui.text.C2035;
-import com.bumptech.glide.AbstractC3054;
-import io.ktor.client.plugins.AbstractC3932;
+import com.bumptech.glide.AbstractC3056;
+import com.bumptech.glide.AbstractC3065;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.input.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class InputConnectionC2012 implements InputConnection {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public boolean f5936;
+    public boolean f5937;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public int f5937;
+    public int f5938;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public C2013 f5938;
+    public C2013 f5939;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f5939;
+    public int f5940;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean f5940;
+    public final boolean f5941;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C0113 f5941;
+    public final C0113 f5942;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final ArrayList f5943 = new ArrayList();
+    public final ArrayList f5944 = new ArrayList();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public boolean f5942 = true;
+    public boolean f5943 = true;
 
     public InputConnectionC2012(C2013 c2013, C0113 c0113, boolean z) {
-        this.f5941 = c0113;
-        this.f5940 = z;
-        this.f5938 = c2013;
+        this.f5942 = c0113;
+        this.f5941 = z;
+        this.f5939 = c2013;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean beginBatchEdit() {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (!z) {
             return z;
         }
-        this.f5939++;
+        this.f5940++;
         return true;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean clearMetaKeyStates(int i) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
             return false;
         }
@@ -77,13 +77,13 @@ public final class InputConnectionC2012 implements InputConnection {
 
     @Override // android.view.inputmethod.InputConnection
     public final void closeConnection() {
-        this.f5943.clear();
-        this.f5939 = 0;
-        this.f5942 = false;
-        ArrayList arrayList = ((C2000) this.f5941.f357).f5903;
+        this.f5944.clear();
+        this.f5940 = 0;
+        this.f5943 = false;
+        ArrayList arrayList = ((C2000) this.f5942.f357).f5904;
         int size = arrayList.size();
         for (int i = 0; i < size; i++) {
-            if (AbstractC4394.m8917(((WeakReference) arrayList.get(i)).get(), this)) {
+            if (AbstractC4395.m8907(((WeakReference) arrayList.get(i)).get(), this)) {
                 arrayList.remove(i);
                 return;
             }
@@ -92,7 +92,7 @@ public final class InputConnectionC2012 implements InputConnection {
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean commitCompletion(CompletionInfo completionInfo) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
             return false;
         }
@@ -101,7 +101,7 @@ public final class InputConnectionC2012 implements InputConnection {
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean commitContent(InputContentInfo inputContentInfo, int i, Bundle bundle) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
             return false;
         }
@@ -110,68 +110,68 @@ public final class InputConnectionC2012 implements InputConnection {
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean commitCorrection(CorrectionInfo correctionInfo) {
-        boolean z = this.f5942;
-        return z ? this.f5940 : z;
+        boolean z = this.f5943;
+        return z ? this.f5941 : z;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean commitText(CharSequence charSequence, int i) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
-            m3704(new C2010(String.valueOf(charSequence), i));
+            m3714(new C2010(String.valueOf(charSequence), i));
         }
         return z;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean deleteSurroundingText(int i, int i2) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (!z) {
             return z;
         }
-        m3704(new C2007(i, i2));
+        m3714(new C2007(i, i2));
         return true;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean deleteSurroundingTextInCodePoints(int i, int i2) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (!z) {
             return z;
         }
-        m3704(new C2006(i, i2));
+        m3714(new C2006(i, i2));
         return true;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean endBatchEdit() {
-        return m3703();
+        return m3713();
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean finishComposingText() {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (!z) {
             return z;
         }
-        m3704(new C2027());
+        m3714(new C2027());
         return true;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final int getCursorCapsMode(int i) {
-        C2013 c2013 = this.f5938;
-        return TextUtils.getCapsMode(c2013.f5946.f6128, C2035.m3747(c2013.f5945), i);
+        C2013 c2013 = this.f5939;
+        return TextUtils.getCapsMode(c2013.f5947.f6129, C2035.m3757(c2013.f5946), i);
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final ExtractedText getExtractedText(ExtractedTextRequest extractedTextRequest, int i) {
         boolean z = (i & 1) != 0;
-        this.f5936 = z;
+        this.f5937 = z;
         if (z) {
-            this.f5937 = extractedTextRequest != null ? extractedTextRequest.token : 0;
+            this.f5938 = extractedTextRequest != null ? extractedTextRequest.token : 0;
         }
-        return AbstractC3054.m6579(this.f5938);
+        return AbstractC3056.m6730(this.f5939);
     }
 
     @Override // android.view.inputmethod.InputConnection
@@ -181,39 +181,39 @@ public final class InputConnectionC2012 implements InputConnection {
 
     @Override // android.view.inputmethod.InputConnection
     public final CharSequence getSelectedText(int i) {
-        if (C2035.m3742(this.f5938.f5945)) {
+        if (C2035.m3752(this.f5939.f5946)) {
             return null;
         }
-        return AbstractC3932.m8312(this.f5938).f6128;
+        return AbstractC3065.m6829(this.f5939).f6129;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final CharSequence getTextAfterCursor(int i, int i2) {
-        return AbstractC3932.m8316(this.f5938, i).f6128;
+        return AbstractC3065.m6826(this.f5939, i).f6129;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final CharSequence getTextBeforeCursor(int i, int i2) {
-        return AbstractC3932.m8317(this.f5938, i).f6128;
+        return AbstractC3065.m6827(this.f5939, i).f6129;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean performContextMenuAction(int i) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
             z = false;
             switch (i) {
                 case R.id.selectAll:
-                    m3704(new C2016(0, this.f5938.f5946.f6128.length()));
+                    m3714(new C2016(0, this.f5939.f5947.f6129.length()));
                     break;
                 case R.id.cut:
-                    m3702(277);
+                    m3712(277);
                     return false;
                 case R.id.copy:
-                    m3702(278);
+                    m3712(278);
                     return false;
                 case R.id.paste:
-                    m3702(279);
+                    m3712(279);
                     return false;
                 default:
                     return false;
@@ -225,7 +225,7 @@ public final class InputConnectionC2012 implements InputConnection {
     @Override // android.view.inputmethod.InputConnection
     public final boolean performEditorAction(int i) {
         int i2;
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
             z = true;
             if (i != 0) {
@@ -253,10 +253,10 @@ public final class InputConnectionC2012 implements InputConnection {
                         i2 = 1;
                         break;
                 }
-                ((C2000) this.f5941.f357).f5891.invoke(new C2028(i2));
+                ((C2000) this.f5942.f357).f5892.invoke(new C2028(i2));
             } else {
                 i2 = 1;
-                ((C2000) this.f5941.f357).f5891.invoke(new C2028(i2));
+                ((C2000) this.f5942.f357).f5892.invoke(new C2028(i2));
             }
         }
         return z;
@@ -264,7 +264,7 @@ public final class InputConnectionC2012 implements InputConnection {
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean performPrivateCommand(String str, Bundle bundle) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
             return true;
         }
@@ -285,7 +285,7 @@ public final class InputConnectionC2012 implements InputConnection {
     public final boolean requestCursorUpdates(int r10) {
         /*
             r9 = this;
-            boolean r0 = r9.f5942
+            boolean r0 = r9.f5943
             if (r0 == 0) goto L77
             r0 = r10 & 1
             r1 = 0
@@ -358,27 +358,27 @@ public final class InputConnectionC2012 implements InputConnection {
             r5 = r2
             goto L45
         L50:
-            androidx.appcompat.app.飘花落叶言子苏楪哲兰世 r9 = r9.f5941
+            androidx.appcompat.app.飘花落叶言子苏楪哲兰世 r9 = r9.f5942
             java.lang.Object r9 = r9.f357
             androidx.compose.ui.text.input.飘花落叶言子世楪哲苏兰 r9 = (androidx.compose.ui.text.input.C2000) r9
-            androidx.compose.ui.text.input.飘花落叶言子楪世苏兰哲 r9 = r9.f5902
-            java.lang.Object r4 = r9.f5917
+            androidx.compose.ui.text.input.飘花落叶言子楪世苏兰哲 r9 = r9.f5903
+            java.lang.Object r4 = r9.f5918
             monitor-enter(r4)
-            r9.f5914 = r5     // Catch: java.lang.Throwable -> L6f
-            r9.f5927 = r6     // Catch: java.lang.Throwable -> L6f
-            r9.f5926 = r1     // Catch: java.lang.Throwable -> L6f
-            r9.f5930 = r10     // Catch: java.lang.Throwable -> L6f
+            r9.f5915 = r5     // Catch: java.lang.Throwable -> L6f
+            r9.f5928 = r6     // Catch: java.lang.Throwable -> L6f
+            r9.f5927 = r1     // Catch: java.lang.Throwable -> L6f
+            r9.f5931 = r10     // Catch: java.lang.Throwable -> L6f
             if (r0 == 0) goto L71
-            r9.f5915 = r2     // Catch: java.lang.Throwable -> L6f
-            androidx.compose.ui.text.input.飘花落叶言子楪兰哲世苏 r10 = r9.f5931     // Catch: java.lang.Throwable -> L6f
+            r9.f5916 = r2     // Catch: java.lang.Throwable -> L6f
+            androidx.compose.ui.text.input.飘花落叶言子楪兰哲世苏 r10 = r9.f5932     // Catch: java.lang.Throwable -> L6f
             if (r10 == 0) goto L71
-            r9.m3701()     // Catch: java.lang.Throwable -> L6f
+            r9.m3711()     // Catch: java.lang.Throwable -> L6f
             goto L71
         L6f:
             r9 = move-exception
             goto L75
         L71:
-            r9.f5916 = r3     // Catch: java.lang.Throwable -> L6f
+            r9.f5917 = r3     // Catch: java.lang.Throwable -> L6f
             monitor-exit(r4)
             return r2
         L75:
@@ -392,69 +392,69 @@ public final class InputConnectionC2012 implements InputConnection {
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean sendKeyEvent(KeyEvent keyEvent) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (!z) {
             return z;
         }
-        ((BaseInputConnection) ((C2000) this.f5941.f357).f5904.getValue()).sendKeyEvent(keyEvent);
+        ((BaseInputConnection) ((C2000) this.f5942.f357).f5905.getValue()).sendKeyEvent(keyEvent);
         return true;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean setComposingRegion(int i, int i2) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
-            m3704(new C2011(i, i2));
+            m3714(new C2011(i, i2));
         }
         return z;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean setComposingText(CharSequence charSequence, int i) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (z) {
-            m3704(new C2015(String.valueOf(charSequence), i));
+            m3714(new C2015(String.valueOf(charSequence), i));
         }
         return z;
     }
 
     @Override // android.view.inputmethod.InputConnection
     public final boolean setSelection(int i, int i2) {
-        boolean z = this.f5942;
+        boolean z = this.f5943;
         if (!z) {
             return z;
         }
-        m3704(new C2016(i, i2));
+        m3714(new C2016(i, i2));
         return true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m3702(int i) {
+    public final void m3712(int i) {
         sendKeyEvent(new KeyEvent(0, i));
         sendKeyEvent(new KeyEvent(1, i));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m3703() {
-        int i = this.f5939 - 1;
-        this.f5939 = i;
+    public final boolean m3713() {
+        int i = this.f5940 - 1;
+        this.f5940 = i;
         if (i == 0) {
-            ArrayList arrayList = this.f5943;
+            ArrayList arrayList = this.f5944;
             if (!arrayList.isEmpty()) {
-                ((C2000) this.f5941.f357).f5892.invoke(new ArrayList(arrayList));
+                ((C2000) this.f5942.f357).f5893.invoke(new ArrayList(arrayList));
                 arrayList.clear();
             }
         }
-        return this.f5939 > 0;
+        return this.f5940 > 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m3704(InterfaceC2005 interfaceC2005) {
-        this.f5939++;
+    public final void m3714(InterfaceC2005 interfaceC2005) {
+        this.f5940++;
         try {
-            this.f5943.add(interfaceC2005);
+            this.f5944.add(interfaceC2005);
         } finally {
-            m3703();
+            m3713();
         }
     }
 }

@@ -1,7 +1,7 @@
 package com.esotericsoftware.asm;
 
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: loaded from: classes.dex */
 public class Label {
@@ -127,7 +127,7 @@ public class Label {
         if ((this.a & 2) != 0) {
             return this.c;
         }
-        C5919.m11250("Label offset position has not been resolved yet");
+        C5925.m11311("Label offset position has not been resolved yet");
         return 0;
     }
 

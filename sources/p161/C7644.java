@@ -1,28 +1,26 @@
 package p161;
 
-import java.util.ArrayList;
+import android.content.res.ColorStateList;
+import android.content.res.Configuration;
+import android.content.res.Resources;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲楪世兰苏.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子哲楪世兰苏.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7644 implements InterfaceC7639 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final String f20755;
+public final class C7644 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int f20756;
+    public final int f20747;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int f20757;
+    public final Configuration f20748;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final ArrayList f20758;
+    public final ColorStateList f20749;
 
-    public C7644(ArrayList arrayList, int i, int i2, String str) {
-        this.f20758 = arrayList;
-        this.f20756 = i;
-        this.f20757 = i2;
-        this.f20755 = str;
+    public C7644(ColorStateList colorStateList, Configuration configuration, Resources.Theme theme) {
+        this.f20749 = colorStateList;
+        this.f20748 = configuration;
+        this.f20747 = theme == null ? 0 : theme.hashCode();
     }
 }

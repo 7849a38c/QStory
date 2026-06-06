@@ -1,7 +1,7 @@
 package com.typesafe.config.impl;
 
 import androidx.activity.AbstractC0053;
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import com.typesafe.config.ConfigException;
 import com.typesafe.config.ConfigValueType;
 import com.typesafe.config.impl.ConfigString;
@@ -21,23 +21,23 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import p007.AbstractC6136;
-import p144.C7546;
-import p250.InterfaceC8160;
+import p009.AbstractC6183;
+import p144.C7547;
 import p250.InterfaceC8161;
-import p250.InterfaceC8164;
+import p250.InterfaceC8162;
 import p250.InterfaceC8165;
 import p250.InterfaceC8166;
-import top.suzhelan.qstory.hook.item.C5919;
+import p250.InterfaceC8167;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class SerializedConfigValue extends AbstractC3842 implements Externalizable {
+class SerializedConfigValue extends AbstractC3843 implements Externalizable {
     private static final long serialVersionUID = 1;
-    private InterfaceC8166 value;
+    private InterfaceC8167 value;
     private boolean wasConfig;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum SerializedField {
         UNKNOWN,
         END_MARKER,
@@ -71,7 +71,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
     	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
      */
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class SerializedValueType {
         private static final /* synthetic */ SerializedValueType[] $VALUES;
         public static final SerializedValueType BOOLEAN;
@@ -116,8 +116,8 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
             return null;
         }
 
-        public static SerializedValueType forValue(InterfaceC8166 interfaceC8166) {
-            ConfigValueType configValueTypeValueType = interfaceC8166.valueType();
+        public static SerializedValueType forValue(InterfaceC8167 interfaceC8167) {
+            ConfigValueType configValueTypeValueType = interfaceC8167.valueType();
             if (configValueTypeValueType != ConfigValueType.NUMBER) {
                 for (SerializedValueType serializedValueType : values()) {
                     if (serializedValueType.configType == configValueTypeValueType) {
@@ -125,17 +125,17 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                     }
                 }
             } else {
-                if (interfaceC8166 instanceof ConfigInt) {
+                if (interfaceC8167 instanceof ConfigInt) {
                     return INT;
                 }
-                if (interfaceC8166 instanceof ConfigLong) {
+                if (interfaceC8167 instanceof ConfigLong) {
                     return LONG;
                 }
-                if (interfaceC8166 instanceof ConfigDouble) {
+                if (interfaceC8167 instanceof ConfigDouble) {
                     return DOUBLE;
                 }
             }
-            C2941.m6337(interfaceC8166, "don't know how to serialize ");
+            C2942.m6395(interfaceC8167, "don't know how to serialize ");
             return null;
         }
 
@@ -148,8 +148,8 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
         }
     }
 
-    public SerializedConfigValue(InterfaceC8165 interfaceC8165) {
-        this(interfaceC8165.root());
+    public SerializedConfigValue(InterfaceC8166 interfaceC8166) {
+        this(interfaceC8166.root());
         this.wasConfig = true;
     }
 
@@ -164,7 +164,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
         if (unsignedByte != SerializedField.UNKNOWN.ordinal()) {
             return SerializedField.forInt(unsignedByte);
         }
-        C5919.m11246(AbstractC0053.m161(unsignedByte, "field code ", " is not supposed to be on the wire"));
+        C5925.m11307(AbstractC0053.m162(unsignedByte, "field code ", " is not supposed to be on the wire"));
         return null;
     }
 
@@ -180,13 +180,13 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
     /* JADX WARN: Type inference failed for: r3v7, types: [java.lang.Integer] */
     /* JADX WARN: Type inference failed for: r3v8, types: [java.lang.Integer] */
     /* JADX WARN: Type inference failed for: r3v9, types: [java.lang.String] */
-    public static C3837 readOrigin(DataInput dataInput, C3837 c3837) throws IOException {
+    public static C3838 readOrigin(DataInput dataInput, C3838 c3838) throws IOException {
         EnumMap enumMap = new EnumMap(SerializedField.class);
         while (true) {
             SerializedField code = readCode(dataInput);
             ?? utf = 0;
             utf = 0;
-            switch (AbstractC3849.f12071[code.ordinal()]) {
+            switch (AbstractC3850.f12076[code.ordinal()]) {
                 case 1:
                     dataInput.readInt();
                     utf = dataInput.readUTF();
@@ -226,27 +226,27 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                     utf = "";
                     break;
                 case 11:
-                    Map mapM8222 = c3837 != null ? c3837.m8222() : Collections.EMPTY_MAP;
+                    Map mapM8209 = c3838 != null ? c3838.m8209() : Collections.EMPTY_MAP;
                     EnumMap enumMap2 = new EnumMap((Map) enumMap);
-                    Iterator it = mapM8222.entrySet().iterator();
+                    Iterator it = mapM8209.entrySet().iterator();
                     while (it.hasNext()) {
                         SerializedField serializedField = (SerializedField) ((Map.Entry) it.next()).getKey();
                         if (!enumMap.containsKey(serializedField)) {
-                            switch (AbstractC3838.f12056[serializedField.ordinal()]) {
+                            switch (AbstractC3839.f12061[serializedField.ordinal()]) {
                                 case 1:
-                                    enumMap2.put(serializedField, mapM8222.get(serializedField));
+                                    enumMap2.put(serializedField, mapM8209.get(serializedField));
                                     break;
                                 case 2:
                                 case 3:
                                 case 4:
-                                    enumMap2.put(serializedField, mapM8222.get(serializedField));
+                                    enumMap2.put(serializedField, mapM8209.get(serializedField));
                                     break;
                                 case 5:
                                     SerializedField serializedField2 = SerializedField.ORIGIN_NULL_URL;
                                     if (enumMap.containsKey(serializedField2)) {
                                         enumMap2.remove(serializedField2);
                                     } else {
-                                        enumMap2.put(serializedField, mapM8222.get(serializedField));
+                                        enumMap2.put(serializedField, mapM8209.get(serializedField));
                                     }
                                     break;
                                 case 6:
@@ -254,7 +254,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                                     if (enumMap.containsKey(serializedField3)) {
                                         enumMap2.remove(serializedField3);
                                     } else {
-                                        enumMap2.put(serializedField, mapM8222.get(serializedField));
+                                        enumMap2.put(serializedField, mapM8209.get(serializedField));
                                     }
                                     break;
                                 case 7:
@@ -262,13 +262,13 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                                     if (enumMap.containsKey(serializedField4)) {
                                         enumMap2.remove(serializedField4);
                                     } else {
-                                        enumMap2.put(serializedField, mapM8222.get(serializedField));
+                                        enumMap2.put(serializedField, mapM8209.get(serializedField));
                                     }
                                     break;
                                 case 8:
                                 case 9:
                                 case 10:
-                                    C2941.m6341("applying fields, base object should not contain ", serializedField, " ", mapM8222);
+                                    C2942.m6399("applying fields, base object should not contain ", serializedField, " ", mapM8209);
                                     return null;
                                 case 11:
                                 case 12:
@@ -276,7 +276,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                                 case 14:
                                 case 15:
                                 case 16:
-                                    C2941.m6337(serializedField, "should not appear here: ");
+                                    C2942.m6395(serializedField, "should not appear here: ");
                                     return null;
                             }
                         }
@@ -289,19 +289,19 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                     Integer num2 = (Integer) enumMap2.get(SerializedField.ORIGIN_END_LINE_NUMBER);
                     Number number = (Number) enumMap2.get(SerializedField.ORIGIN_TYPE);
                     if (number == null) {
-                        C5919.m11246("Missing ORIGIN_TYPE field");
+                        C5925.m11307("Missing ORIGIN_TYPE field");
                         return null;
                     }
                     OriginType originType = number.byteValue() < OriginType.values().length ? OriginType.values()[number.byteValue()] : OriginType.GENERIC;
                     String str2 = (String) enumMap2.get(SerializedField.ORIGIN_URL);
                     String str3 = (String) enumMap2.get(SerializedField.ORIGIN_RESOURCE);
                     List list = (List) enumMap2.get(SerializedField.ORIGIN_COMMENTS);
-                    return new C3837(str, num != null ? num.intValue() : -1, num2 != null ? num2.intValue() : -1, originType, str2, (originType == OriginType.RESOURCE && str3 == null) ? str : str3, list);
+                    return new C3838(str, num != null ? num.intValue() : -1, num2 != null ? num2.intValue() : -1, originType, str2, (originType == OriginType.RESOURCE && str3 == null) ? str : str3, list);
                 case 12:
                 case 13:
                 case 14:
                 case 15:
-                    C7546.m12740(code, "Not expecting this field here: ");
+                    C7547.m12769(code, "Not expecting this field here: ");
                     return null;
                 case 16:
                     skipField(dataInput);
@@ -315,77 +315,77 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
 
     private Object readResolve() {
         boolean z = this.wasConfig;
-        InterfaceC8166 interfaceC8166 = this.value;
-        return z ? ((InterfaceC8161) interfaceC8166).toConfig() : interfaceC8166;
+        InterfaceC8167 interfaceC8167 = this.value;
+        return z ? ((InterfaceC8162) interfaceC8167).toConfig() : interfaceC8167;
     }
 
-    private static AbstractC3842 readValue(DataInput dataInput, C3837 c3837) throws IOException {
-        AbstractC3842 valueData = null;
-        C3837 origin = null;
+    private static AbstractC3843 readValue(DataInput dataInput, C3838 c3838) throws IOException {
+        AbstractC3843 valueData = null;
+        C3838 origin = null;
         while (true) {
             SerializedField code = readCode(dataInput);
             if (code == SerializedField.END_MARKER) {
                 if (valueData != null) {
                     return valueData;
                 }
-                C5919.m11246("No value data found in serialization of value");
+                C5925.m11307("No value data found in serialization of value");
                 return null;
             }
             if (code == SerializedField.VALUE_DATA) {
                 if (origin == null) {
-                    C5919.m11246("Origin must be stored before value data");
+                    C5925.m11307("Origin must be stored before value data");
                     return null;
                 }
                 dataInput.readInt();
                 valueData = readValueData(dataInput, origin);
             } else if (code == SerializedField.VALUE_ORIGIN) {
                 dataInput.readInt();
-                origin = readOrigin(dataInput, c3837);
+                origin = readOrigin(dataInput, c3838);
             } else {
                 skipField(dataInput);
             }
         }
     }
 
-    private static AbstractC3842 readValueData(DataInput dataInput, C3837 c3837) throws IOException {
+    private static AbstractC3843 readValueData(DataInput dataInput, C3838 c3838) throws IOException {
         int unsignedByte = dataInput.readUnsignedByte();
         SerializedValueType serializedValueTypeForInt = SerializedValueType.forInt(unsignedByte);
         if (serializedValueTypeForInt == null) {
-            C5919.m11246(AbstractC6136.m11556(unsignedByte, "Unknown serialized value type: "));
+            C5925.m11307(AbstractC6183.m11588(unsignedByte, "Unknown serialized value type: "));
             return null;
         }
         int i = 0;
-        switch (AbstractC3849.f12070[serializedValueTypeForInt.ordinal()]) {
+        switch (AbstractC3850.f12075[serializedValueTypeForInt.ordinal()]) {
             case 1:
-                return new ConfigBoolean(c3837, dataInput.readBoolean());
+                return new ConfigBoolean(c3838, dataInput.readBoolean());
             case 2:
-                return new ConfigNull(c3837);
+                return new ConfigNull(c3838);
             case 3:
-                return new ConfigInt(c3837, dataInput.readInt(), dataInput.readUTF());
+                return new ConfigInt(c3838, dataInput.readInt(), dataInput.readUTF());
             case 4:
-                return new ConfigLong(c3837, dataInput.readLong(), dataInput.readUTF());
+                return new ConfigLong(c3838, dataInput.readLong(), dataInput.readUTF());
             case 5:
-                return new ConfigDouble(c3837, dataInput.readDouble(), dataInput.readUTF());
+                return new ConfigDouble(c3838, dataInput.readDouble(), dataInput.readUTF());
             case 6:
-                return new ConfigString.Quoted(c3837, dataInput.readUTF());
+                return new ConfigString.Quoted(c3838, dataInput.readUTF());
             case 7:
                 int i2 = dataInput.readInt();
                 ArrayList arrayList = new ArrayList(i2);
                 while (i < i2) {
-                    arrayList.add(readValue(dataInput, c3837));
+                    arrayList.add(readValue(dataInput, c3838));
                     i++;
                 }
-                return new SimpleConfigList(c3837, arrayList);
+                return new SimpleConfigList(c3838, arrayList);
             case 8:
                 int i3 = dataInput.readInt();
                 HashMap map = new HashMap(i3);
                 while (i < i3) {
-                    map.put(dataInput.readUTF(), readValue(dataInput, c3837));
+                    map.put(dataInput.readUTF(), readValue(dataInput, c3838));
                     i++;
                 }
-                return new SimpleConfigObject(c3837, map);
+                return new SimpleConfigObject(c3838, map);
             default:
-                C7546.m12740(serializedValueTypeForInt, "Unhandled serialized value type: ");
+                C7547.m12769(serializedValueTypeForInt, "Unhandled serialized value type: ");
                 return null;
         }
     }
@@ -406,9 +406,9 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
         dataOutput.writeByte(SerializedField.END_MARKER.ordinal());
     }
 
-    private static void writeField(DataOutput dataOutput, C3833 c3833) throws IOException {
-        byte[] byteArray = c3833.f12035.toByteArray();
-        dataOutput.writeByte(c3833.f12036.ordinal());
+    private static void writeField(DataOutput dataOutput, C3834 c3834) throws IOException {
+        byte[] byteArray = c3834.f12040.toByteArray();
+        dataOutput.writeByte(c3834.f12041.ordinal());
         dataOutput.writeInt(byteArray.length);
         dataOutput.write(byteArray);
     }
@@ -417,22 +417,22 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
     /* JADX WARN: Type inference failed for: r1v0, types: [java.util.Map] */
     /* JADX WARN: Type inference failed for: r1v1, types: [java.util.Map] */
     /* JADX WARN: Type inference failed for: r1v4, types: [java.util.EnumMap] */
-    public static void writeOrigin(DataOutput dataOutput, C3837 c3837, C3837 c38372) throws IOException {
+    public static void writeOrigin(DataOutput dataOutput, C3838 c3838, C3838 c38382) throws IOException {
         ?? enumMap;
-        if (c3837 != null) {
-            Map mapM8222 = c38372 != null ? c38372.m8222() : Collections.EMPTY_MAP;
-            EnumMap enumMapM8222 = c3837.m8222();
-            enumMap = new EnumMap((Map) enumMapM8222);
-            for (Map.Entry entry : mapM8222.entrySet()) {
+        if (c3838 != null) {
+            Map mapM8209 = c38382 != null ? c38382.m8209() : Collections.EMPTY_MAP;
+            EnumMap enumMapM8209 = c3838.m8209();
+            enumMap = new EnumMap((Map) enumMapM8209);
+            for (Map.Entry entry : mapM8209.entrySet()) {
                 SerializedField serializedField = (SerializedField) entry.getKey();
-                if (enumMap.containsKey(serializedField) && AbstractC3863.m8262(entry.getValue(), enumMap.get(serializedField))) {
+                if (enumMap.containsKey(serializedField) && AbstractC3864.m8249(entry.getValue(), enumMap.get(serializedField))) {
                     enumMap.remove(serializedField);
                 } else if (enumMap.containsKey(serializedField)) {
                     continue;
                 } else {
-                    switch (AbstractC3838.f12056[serializedField.ordinal()]) {
+                    switch (AbstractC3839.f12061[serializedField.ordinal()]) {
                         case 1:
-                            C2941.m6337(enumMapM8222, "origin missing description field? ");
+                            C2942.m6395(enumMapM8209, "origin missing description field? ");
                             return;
                         case 2:
                             enumMap.put(SerializedField.ORIGIN_LINE_NUMBER, -1);
@@ -441,7 +441,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                             enumMap.put(SerializedField.ORIGIN_END_LINE_NUMBER, -1);
                             break;
                         case 4:
-                            C2941.m6350("should always be an ORIGIN_TYPE field");
+                            C2942.m6408("should always be an ORIGIN_TYPE field");
                             return;
                         case 5:
                             enumMap.put(SerializedField.ORIGIN_NULL_URL, "");
@@ -455,7 +455,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                         case 8:
                         case 9:
                         case 10:
-                            C2941.m6341("computing delta, base object should not contain ", serializedField, " ", mapM8222);
+                            C2942.m6399("computing delta, base object should not contain ", serializedField, " ", mapM8209);
                             return;
                         case 11:
                         case 12:
@@ -463,7 +463,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
                         case 14:
                         case 15:
                         case 16:
-                            C2941.m6337(serializedField, "should not appear here: ");
+                            C2942.m6395(serializedField, "should not appear here: ");
                             return;
                     }
                 }
@@ -473,15 +473,15 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
         }
         for (Map.Entry entry2 : enumMap.entrySet()) {
             SerializedField serializedField2 = (SerializedField) entry2.getKey();
-            C3833 c3833 = new C3833(serializedField2);
-            writeOriginField(c3833.f12034, serializedField2, entry2.getValue());
-            writeField(dataOutput, c3833);
+            C3834 c3834 = new C3834(serializedField2);
+            writeOriginField(c3834.f12039, serializedField2, entry2.getValue());
+            writeField(dataOutput, c3834);
         }
         writeEndMarker(dataOutput);
     }
 
     private static void writeOriginField(DataOutput dataOutput, SerializedField serializedField, Object obj) throws IOException {
-        switch (AbstractC3849.f12071[serializedField.ordinal()]) {
+        switch (AbstractC3850.f12076[serializedField.ordinal()]) {
             case 1:
                 dataOutput.writeUTF((String) obj);
                 break;
@@ -513,63 +513,63 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
             case 10:
                 break;
             default:
-                C7546.m12740(serializedField, "Unhandled field from origin: ");
+                C7547.m12769(serializedField, "Unhandled field from origin: ");
                 break;
         }
     }
 
-    private static void writeValue(DataOutput dataOutput, InterfaceC8166 interfaceC8166, C3837 c3837) throws IOException {
-        C3833 c3833 = new C3833(SerializedField.VALUE_ORIGIN);
-        writeOrigin(c3833.f12034, (C3837) interfaceC8166.origin(), c3837);
-        writeField(dataOutput, c3833);
-        C3833 c38332 = new C3833(SerializedField.VALUE_DATA);
-        writeValueData(c38332.f12034, interfaceC8166);
-        writeField(dataOutput, c38332);
+    private static void writeValue(DataOutput dataOutput, InterfaceC8167 interfaceC8167, C3838 c3838) throws IOException {
+        C3834 c3834 = new C3834(SerializedField.VALUE_ORIGIN);
+        writeOrigin(c3834.f12039, (C3838) interfaceC8167.origin(), c3838);
+        writeField(dataOutput, c3834);
+        C3834 c38342 = new C3834(SerializedField.VALUE_DATA);
+        writeValueData(c38342.f12039, interfaceC8167);
+        writeField(dataOutput, c38342);
         writeEndMarker(dataOutput);
     }
 
-    private static void writeValueData(DataOutput dataOutput, InterfaceC8166 interfaceC8166) throws IOException {
-        SerializedValueType serializedValueTypeForValue = SerializedValueType.forValue(interfaceC8166);
+    private static void writeValueData(DataOutput dataOutput, InterfaceC8167 interfaceC8167) throws IOException {
+        SerializedValueType serializedValueTypeForValue = SerializedValueType.forValue(interfaceC8167);
         dataOutput.writeByte(serializedValueTypeForValue.ordinal());
-        switch (AbstractC3849.f12070[serializedValueTypeForValue.ordinal()]) {
+        switch (AbstractC3850.f12075[serializedValueTypeForValue.ordinal()]) {
             case 1:
-                dataOutput.writeBoolean(((ConfigBoolean) interfaceC8166).unwrapped().booleanValue());
+                dataOutput.writeBoolean(((ConfigBoolean) interfaceC8167).unwrapped().booleanValue());
                 break;
             case 3:
-                dataOutput.writeInt(((ConfigInt) interfaceC8166).unwrapped().intValue());
-                dataOutput.writeUTF(((ConfigNumber) interfaceC8166).transformToString());
+                dataOutput.writeInt(((ConfigInt) interfaceC8167).unwrapped().intValue());
+                dataOutput.writeUTF(((ConfigNumber) interfaceC8167).transformToString());
                 break;
             case 4:
-                dataOutput.writeLong(((ConfigLong) interfaceC8166).unwrapped().longValue());
-                dataOutput.writeUTF(((ConfigNumber) interfaceC8166).transformToString());
+                dataOutput.writeLong(((ConfigLong) interfaceC8167).unwrapped().longValue());
+                dataOutput.writeUTF(((ConfigNumber) interfaceC8167).transformToString());
                 break;
             case 5:
-                dataOutput.writeDouble(((ConfigDouble) interfaceC8166).unwrapped().doubleValue());
-                dataOutput.writeUTF(((ConfigNumber) interfaceC8166).transformToString());
+                dataOutput.writeDouble(((ConfigDouble) interfaceC8167).unwrapped().doubleValue());
+                dataOutput.writeUTF(((ConfigNumber) interfaceC8167).transformToString());
                 break;
             case 6:
-                dataOutput.writeUTF(((ConfigString) interfaceC8166).unwrapped());
+                dataOutput.writeUTF(((ConfigString) interfaceC8167).unwrapped());
                 break;
             case 7:
-                InterfaceC8164 interfaceC8164 = (InterfaceC8164) interfaceC8166;
-                dataOutput.writeInt(interfaceC8164.size());
-                Iterator it = interfaceC8164.iterator();
+                InterfaceC8165 interfaceC8165 = (InterfaceC8165) interfaceC8167;
+                dataOutput.writeInt(interfaceC8165.size());
+                Iterator it = interfaceC8165.iterator();
                 while (it.hasNext()) {
-                    writeValue(dataOutput, (InterfaceC8166) it.next(), (C3837) interfaceC8164.origin());
+                    writeValue(dataOutput, (InterfaceC8167) it.next(), (C3838) interfaceC8165.origin());
                 }
                 break;
             case 8:
-                InterfaceC8161 interfaceC8161 = (InterfaceC8161) interfaceC8166;
-                dataOutput.writeInt(interfaceC8161.size());
-                for (Map.Entry entry : interfaceC8161.entrySet()) {
+                InterfaceC8162 interfaceC8162 = (InterfaceC8162) interfaceC8167;
+                dataOutput.writeInt(interfaceC8162.size());
+                for (Map.Entry entry : interfaceC8162.entrySet()) {
                     dataOutput.writeUTF((String) entry.getKey());
-                    writeValue(dataOutput, (InterfaceC8166) entry.getValue(), (C3837) interfaceC8161.origin());
+                    writeValue(dataOutput, (InterfaceC8167) entry.getValue(), (C3838) interfaceC8162.origin());
                 }
                 break;
         }
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public boolean equals(Object obj) {
         if ((obj instanceof SerializedConfigValue) && canEqual(obj)) {
             SerializedConfigValue serializedConfigValue = (SerializedConfigValue) obj;
@@ -580,7 +580,7 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
         return false;
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public int hashCode() {
         return (((this.value.hashCode() + 41) * 41) + (this.wasConfig ? 1 : 0)) * 41;
     }
@@ -601,43 +601,43 @@ class SerializedConfigValue extends AbstractC3842 implements Externalizable {
         }
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public final String toString() {
         return getClass().getSimpleName() + "(value=" + this.value + ",wasConfig=" + this.wasConfig + ")";
     }
 
-    @Override // p250.InterfaceC8166
+    @Override // p250.InterfaceC8167
     public Object unwrapped() {
         throw shouldNotBeUsed();
     }
 
-    @Override // p250.InterfaceC8166
+    @Override // p250.InterfaceC8167
     public ConfigValueType valueType() {
         throw shouldNotBeUsed();
     }
 
     @Override // java.io.Externalizable
     public void writeExternal(ObjectOutput objectOutput) throws IOException {
-        if (((AbstractC3842) this.value).resolveStatus() != ResolveStatus.RESOLVED) {
+        if (((AbstractC3843) this.value).resolveStatus() != ResolveStatus.RESOLVED) {
             throw new NotSerializableException("tried to serialize a value with unresolved substitutions, need to Config#resolve() first, see API docs");
         }
-        C3833 c3833 = new C3833(SerializedField.ROOT_VALUE);
-        writeValue(c3833.f12034, this.value, null);
-        writeField(objectOutput, c3833);
-        C3833 c38332 = new C3833(SerializedField.ROOT_WAS_CONFIG);
-        c38332.f12034.writeBoolean(this.wasConfig);
-        writeField(objectOutput, c38332);
+        C3834 c3834 = new C3834(SerializedField.ROOT_VALUE);
+        writeValue(c3834.f12039, this.value, null);
+        writeField(objectOutput, c3834);
+        C3834 c38342 = new C3834(SerializedField.ROOT_WAS_CONFIG);
+        c38342.f12039.writeBoolean(this.wasConfig);
+        writeField(objectOutput, c38342);
         writeEndMarker(objectOutput);
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
-    public SerializedConfigValue newCopy(InterfaceC8160 interfaceC8160) {
+    @Override // com.typesafe.config.impl.AbstractC3843
+    public SerializedConfigValue newCopy(InterfaceC8161 interfaceC8161) {
         throw shouldNotBeUsed();
     }
 
-    public SerializedConfigValue(InterfaceC8166 interfaceC8166) {
+    public SerializedConfigValue(InterfaceC8167 interfaceC8167) {
         this();
-        this.value = interfaceC8166;
+        this.value = interfaceC8167;
         this.wasConfig = false;
     }
 

@@ -9,7 +9,7 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.field.FieldDescription;
 import net.bytebuddy.description.method.MethodDescription;
@@ -34,12 +34,12 @@ import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import p144.C7546;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public abstract class FieldAccessor implements Implementation {
@@ -47,15 +47,15 @@ public abstract class FieldAccessor implements Implementation {
     protected final FieldLocation fieldLocation;
     protected final Assigner.Typing typing;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface AssignerConfigurable extends PropertyConfigurable {
         PropertyConfigurable withAssigner(Assigner assigner, Assigner.Typing typing);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface FieldNameExtractor {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForBeanProperty implements FieldNameExtractor {
             INSTANCE { // from class: net.bytebuddy.implementation.FieldAccessor.FieldNameExtractor.ForBeanProperty.1
                 @Override // net.bytebuddy.implementation.FieldAccessor.FieldNameExtractor.ForBeanProperty
@@ -80,21 +80,21 @@ public abstract class FieldAccessor implements Implementation {
                     i = 3;
                 } else {
                     if (!internalName.startsWith("is")) {
-                        C0276.m837(methodDescription, " does not follow Java bean naming conventions");
+                        C0276.m838(methodDescription, " does not follow Java bean naming conventions");
                         return null;
                     }
                     i = 2;
                 }
                 String strSubstring = internalName.substring(i);
                 if (strSubstring.length() == 0) {
-                    C0276.m837(methodDescription, " does not specify a bean name");
+                    C0276.m838(methodDescription, " does not specify a bean name");
                     return null;
                 }
                 return resolve(strSubstring.charAt(0)) + strSubstring.substring(1);
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForFixedValue implements FieldNameExtractor {
             private final String name;
@@ -123,7 +123,7 @@ public abstract class FieldAccessor implements Implementation {
         String resolve(MethodDescription methodDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface OwnerTypeLocatable extends AssignerConfigurable {
         AssignerConfigurable in(Class<?> cls);
 
@@ -132,7 +132,7 @@ public abstract class FieldAccessor implements Implementation {
         AssignerConfigurable in(FieldLocator.Factory factory);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface PropertyConfigurable extends Implementation {
         Implementation.Composable setsArgumentAt(int i);
 
@@ -193,15 +193,15 @@ public abstract class FieldAccessor implements Implementation {
     }
 
     public int hashCode() {
-        return this.typing.hashCode() + AbstractC2442.m4579(this.assigner, (this.fieldLocation.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
+        return this.typing.hashCode() + AbstractC2442.m4589(this.assigner, (this.fieldLocation.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class ForSetter<T> extends FieldAccessor implements Implementation.Composable {
         private final TerminationHandler terminationHandler;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Appender implements ByteCodeAppender {
             private final FieldLocation.Prepared fieldLocation;
@@ -221,18 +221,18 @@ public abstract class FieldAccessor implements Implementation {
             public ByteCodeAppender.Size apply(MethodVisitor methodVisitor, Implementation.Context context, MethodDescription methodDescription) {
                 FieldDescription fieldDescriptionResolve = this.fieldLocation.resolve(methodDescription);
                 if (!fieldDescriptionResolve.isStatic() && methodDescription.isStatic()) {
-                    C5553.m10830("Cannot set instance field ", fieldDescriptionResolve, " from ", methodDescription);
+                    C5554.m10887("Cannot set instance field ", fieldDescriptionResolve, " from ", methodDescription);
                     return null;
                 }
                 if (fieldDescriptionResolve.isFinal() && methodDescription.isMethod()) {
-                    C5553.m10830("Cannot set final field ", fieldDescriptionResolve, " from ", methodDescription);
+                    C5554.m10887("Cannot set final field ", fieldDescriptionResolve, " from ", methodDescription);
                     return null;
                 }
                 StackManipulation stackManipulationResolve = ForSetter.this.resolve(this.initialized, fieldDescriptionResolve, this.instrumentedType, methodDescription);
                 if (stackManipulationResolve.isValid()) {
                     return new ByteCodeAppender.Size(new StackManipulation.Compound(methodDescription.isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis(), stackManipulationResolve, FieldAccess.forField(fieldDescriptionResolve).write(), ForSetter.this.terminationHandler.resolve(methodDescription)).apply(methodVisitor, context).getMaximalSize(), methodDescription.getStackSize());
                 }
-                C7546.m12745(fieldDescriptionResolve, "Set value cannot be assigned to ");
+                C7547.m12774(fieldDescriptionResolve, "Set value cannot be assigned to ");
                 return null;
             }
 
@@ -297,17 +297,17 @@ public abstract class FieldAccessor implements Implementation {
             }
 
             public int hashCode() {
-                int iM4574 = AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                int iM4584 = AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
                 T t = this.initialized;
                 if (t != null) {
-                    iM4574 += t.hashCode();
+                    iM4584 += t.hashCode();
                 }
                 int iHashCode = this.fieldLocation.hashCode();
-                return ForSetter.this.hashCode() + ((iHashCode + (iM4574 * 31)) * 31);
+                return ForSetter.this.hashCode() + ((iHashCode + (iM4584 * 31)) * 31);
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum TerminationHandler {
             RETURNING { // from class: net.bytebuddy.implementation.FieldAccessor.ForSetter.TerminationHandler.1
                 @Override // net.bytebuddy.implementation.FieldAccessor.ForSetter.TerminationHandler
@@ -315,7 +315,7 @@ public abstract class FieldAccessor implements Implementation {
                     if (methodDescription.getReturnType().represents(Void.TYPE)) {
                         return MethodReturn.VOID;
                     }
-                    C5919.m11250(AbstractC2442.m4562("Cannot implement setter with return value for ", methodDescription));
+                    C5925.m11311(AbstractC2442.m4573("Cannot implement setter with return value for ", methodDescription));
                     return null;
                 }
             },
@@ -360,7 +360,7 @@ public abstract class FieldAccessor implements Implementation {
 
         public abstract StackManipulation resolve(@MaybeNull T t, FieldDescription fieldDescription, TypeDescription typeDescription, MethodDescription methodDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class OfConstantValue extends ForSetter<Void> {
             private final StackManipulation stackManipulation;
@@ -394,7 +394,7 @@ public abstract class FieldAccessor implements Implementation {
 
             @Override // net.bytebuddy.implementation.FieldAccessor.ForSetter, net.bytebuddy.implementation.FieldAccessor
             public int hashCode() {
-                return this.stackManipulation.hashCode() + AbstractC2442.m4575(this.typeDescription, super.hashCode() * 31, 31);
+                return this.stackManipulation.hashCode() + AbstractC2442.m4585(this.typeDescription, super.hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.implementation.FieldAccessor.ForSetter
@@ -419,7 +419,7 @@ public abstract class FieldAccessor implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfDefaultValue extends ForSetter<Void> {
             public OfDefaultValue(FieldLocation fieldLocation, Assigner assigner, Assigner.Typing typing, TerminationHandler terminationHandler) {
                 super(fieldLocation, assigner, typing, terminationHandler);
@@ -452,7 +452,7 @@ public abstract class FieldAccessor implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class OfParameterValue extends ForSetter<Void> {
             private final int index;
@@ -490,7 +490,7 @@ public abstract class FieldAccessor implements Implementation {
                 }
                 StringBuilder sb = new StringBuilder();
                 sb.append(methodDescription);
-                C5553.m10829(sb, " does not define a parameter with index ", this.index);
+                C5554.m10886(sb, " does not define a parameter with index ", this.index);
                 return null;
             }
 
@@ -511,7 +511,7 @@ public abstract class FieldAccessor implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class OfFieldValue extends ForSetter<FieldLocation.Prepared> {
             private final FieldLocation target;
@@ -553,7 +553,7 @@ public abstract class FieldAccessor implements Implementation {
                 if (fieldDescriptionResolve.isStatic() || !methodDescription.isStatic()) {
                     return new StackManipulation.Compound(fieldDescriptionResolve.isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis(), FieldAccess.forField(fieldDescriptionResolve).read(), this.assigner.assign(fieldDescriptionResolve.getType(), fieldDescription.getType(), this.typing));
                 }
-                C5553.m10830("Cannot set instance field ", fieldDescription, " from ", methodDescription);
+                C5554.m10887("Cannot set instance field ", fieldDescription, " from ", methodDescription);
                 return null;
             }
 
@@ -568,7 +568,7 @@ public abstract class FieldAccessor implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class OfReferenceValue extends ForSetter<FieldDescription.InDefinedShape> {
             protected static final String PREFIX = "fixedFieldValue";
@@ -621,7 +621,7 @@ public abstract class FieldAccessor implements Implementation {
                 if (!fieldDescription.isFinal() || !methodDescription.isMethod()) {
                     return new StackManipulation.Compound(FieldAccess.forField(inDefinedShape).read(), this.assigner.assign(TypeDescription.ForLoadedType.of(this.value.getClass()).asGenericType(), fieldDescription.getType(), this.typing));
                 }
-                C5553.m10817("Cannot set final field ", fieldDescription, " from ", methodDescription);
+                C5554.m10874("Cannot set final field ", fieldDescription, " from ", methodDescription);
                 return null;
             }
 
@@ -632,10 +632,10 @@ public abstract class FieldAccessor implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface FieldLocation {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Absolute implements FieldLocation, Prepared {
             private final FieldDescription fieldDescription;
@@ -658,13 +658,13 @@ public abstract class FieldAccessor implements Implementation {
             @Override // net.bytebuddy.implementation.FieldAccessor.FieldLocation
             public Prepared prepare(TypeDescription typeDescription) {
                 if (!this.fieldDescription.isStatic() && !typeDescription.isAssignableTo(this.fieldDescription.getDeclaringType().asErasure())) {
-                    C5553.m10809(this.fieldDescription, " is not declared by ", typeDescription);
+                    C5554.m10866(this.fieldDescription, " is not declared by ", typeDescription);
                     return null;
                 }
                 if (this.fieldDescription.isAccessibleTo(typeDescription)) {
                     return this;
                 }
-                C0276.m846("Cannot access ", this.fieldDescription, " from ", typeDescription);
+                C0276.m847("Cannot access ", this.fieldDescription, " from ", typeDescription);
                 return null;
             }
 
@@ -679,7 +679,7 @@ public abstract class FieldAccessor implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Prepared {
             FieldDescription resolve(MethodDescription methodDescription);
         }
@@ -688,13 +688,13 @@ public abstract class FieldAccessor implements Implementation {
 
         FieldLocation with(FieldLocator.Factory factory);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Relative implements FieldLocation {
             private final FieldLocator.Factory fieldLocatorFactory;
             private final List<? extends FieldNameExtractor> fieldNameExtractors;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Prepared implements Prepared {
                 private final FieldLocator fieldLocator;
@@ -717,7 +717,7 @@ public abstract class FieldAccessor implements Implementation {
                 }
 
                 public int hashCode() {
-                    return this.fieldLocator.hashCode() + AbstractC0053.m159(this.fieldNameExtractors, getClass().hashCode() * 31, 31);
+                    return this.fieldLocator.hashCode() + AbstractC0053.m160(this.fieldNameExtractors, getClass().hashCode() * 31, 31);
                 }
 
                 @Override // net.bytebuddy.implementation.FieldAccessor.FieldLocation.Prepared
@@ -732,7 +732,7 @@ public abstract class FieldAccessor implements Implementation {
                     }
                     StringBuilder sb = new StringBuilder("Cannot resolve field for ");
                     sb.append(methodDescription);
-                    C5553.m10824(sb, " using ", this.fieldLocator);
+                    C5554.m10881(sb, " using ", this.fieldLocator);
                     return null;
                 }
             }
@@ -754,7 +754,7 @@ public abstract class FieldAccessor implements Implementation {
             }
 
             public int hashCode() {
-                return this.fieldLocatorFactory.hashCode() + AbstractC0053.m159(this.fieldNameExtractors, getClass().hashCode() * 31, 31);
+                return this.fieldLocatorFactory.hashCode() + AbstractC0053.m160(this.fieldNameExtractors, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.implementation.FieldAccessor.FieldLocation
@@ -773,10 +773,10 @@ public abstract class FieldAccessor implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForImplicitProperty extends FieldAccessor implements OwnerTypeLocatable {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Appender implements ByteCodeAppender {
             private final FieldLocation.Prepared fieldLocation;
@@ -789,12 +789,12 @@ public abstract class FieldAccessor implements Implementation {
             public ByteCodeAppender.Size apply(MethodVisitor methodVisitor, Implementation.Context context, MethodDescription methodDescription) {
                 StackManipulation.Compound compound;
                 if (!methodDescription.isMethod()) {
-                    C0276.m837(methodDescription, " does not describe a field getter or setter");
+                    C0276.m838(methodDescription, " does not describe a field getter or setter");
                     return null;
                 }
                 FieldDescription fieldDescriptionResolve = this.fieldLocation.resolve(methodDescription);
                 if (!fieldDescriptionResolve.isStatic() && methodDescription.isStatic()) {
-                    C5553.m10830("Cannot set instance field ", fieldDescriptionResolve, " from ", methodDescription);
+                    C5554.m10887("Cannot set instance field ", fieldDescriptionResolve, " from ", methodDescription);
                     return null;
                 }
                 StackManipulation stackManipulationLoadThis = fieldDescriptionResolve.isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis();
@@ -804,11 +804,11 @@ public abstract class FieldAccessor implements Implementation {
                     compound = new StackManipulation.Compound(stackManipulationLoadThis, FieldAccess.forField(fieldDescriptionResolve).read(), ForImplicitProperty.this.assigner.assign(fieldDescriptionResolve.getType(), methodDescription.getReturnType(), ForImplicitProperty.this.typing), MethodReturn.of(methodDescription.getReturnType()));
                 } else {
                     if (!methodDescription.getReturnType().represents(cls) || methodDescription.getParameters().size() != 1) {
-                        C8796.m14448(methodDescription, "Method ", " is no bean accessor");
+                        C8791.m14472(methodDescription, "Method ", " is no bean accessor");
                         return null;
                     }
                     if (fieldDescriptionResolve.isFinal() && methodDescription.isMethod()) {
-                        C5553.m10830("Cannot set final field ", fieldDescriptionResolve, " from ", methodDescription);
+                        C5554.m10887("Cannot set final field ", fieldDescriptionResolve, " from ", methodDescription);
                         return null;
                     }
                     compound = new StackManipulation.Compound(stackManipulationLoadThis, MethodVariableAccess.load((ParameterDescription) methodDescription.getParameters().get(0)), ForImplicitProperty.this.assigner.assign(((ParameterDescription) methodDescription.getParameters().get(0)).getType(), fieldDescriptionResolve.getType(), ForImplicitProperty.this.typing), FieldAccess.forField(fieldDescriptionResolve).write(), MethodReturn.VOID);
@@ -816,7 +816,7 @@ public abstract class FieldAccessor implements Implementation {
                 if (compound.isValid()) {
                     return new ByteCodeAppender.Size(compound.apply(methodVisitor, context).getMaximalSize(), methodDescription.getStackSize());
                 }
-                C5553.m10830("Cannot set or get value of ", methodDescription, " using ", fieldDescriptionResolve);
+                C5554.m10887("Cannot set or get value of ", methodDescription, " using ", fieldDescriptionResolve);
                 return null;
             }
 
@@ -855,7 +855,7 @@ public abstract class FieldAccessor implements Implementation {
             if (i >= 0) {
                 return new ForSetter.OfParameterValue(this.fieldLocation, this.assigner, this.typing, ForSetter.TerminationHandler.RETURNING, i);
             }
-            C5919.m11249(AbstractC6136.m11556(i, "A parameter index cannot be negative: "));
+            C5925.m11310(AbstractC6183.m11588(i, "A parameter index cannot be negative: "));
             return null;
         }
 

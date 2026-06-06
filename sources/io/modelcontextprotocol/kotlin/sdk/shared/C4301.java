@@ -1,45 +1,59 @@
 package io.modelcontextprotocol.kotlin.sdk.shared;
 
-import androidx.compose.ui.graphics.AbstractC1574;
-import androidx.compose.ui.graphics.AbstractC1598;
-import kotlin.time.C5156;
-import p052.InterfaceC6542;
-import p056.InterfaceC6839;
+import kotlin.C5176;
+import p052.InterfaceC6558;
+import p056.C6745;
+import p056.C6754;
+import p088.AbstractC7159;
+import p249.InterfaceC8160;
 
-/* JADX INFO: renamed from: io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C4301 implements InterfaceC6542 {
+/* JADX INFO: renamed from: io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes2.dex */
+public final /* synthetic */ class C4301 implements InterfaceC6558 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ long f12862;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ Object f12863;
+    public final /* synthetic */ Object f12864;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f12864 = 0;
+    public final /* synthetic */ int f12865;
 
-    public /* synthetic */ C4301(long j, InterfaceC6839 interfaceC6839) {
-        this.f12862 = j;
-        this.f12863 = interfaceC6839;
+    public /* synthetic */ C4301(Object obj, int i) {
+        this.f12865 = i;
+        this.f12864 = obj;
     }
 
-    @Override // p052.InterfaceC6542
-    public final Object invoke() {
-        int i = this.f12864;
-        long j = this.f12862;
-        Object obj = this.f12863;
+    @Override // p052.InterfaceC6558
+    public final Object invoke(Object obj) {
+        int i = this.f12865;
+        Object obj2 = this.f12864;
         switch (i) {
             case 0:
-                return "Request timed out after " + C5156.m10185(j) + "ms: " + ((InterfaceC6839) obj).getMethod();
+                C6754 c6754 = (C6754) obj;
+                c6754.getClass();
+                InterfaceC8160 interfaceC8160 = AbstractC4311.f12891;
+                interfaceC8160.mo9047(new C4308(c6754, 1));
+                int i2 = c6754.f18188;
+                Double d = c6754.f18185;
+                String str = c6754.f18184;
+                InterfaceC6558 interfaceC6558 = (InterfaceC6558) ((AbstractC4307) obj2).f12878.get(c6754.f18187);
+                if (interfaceC6558 == null) {
+                    AbstractC7159 abstractC7159M8743 = AbstractC4311.m8743();
+                    abstractC7159M8743.getClass();
+                    interfaceC8160.mo9058(new C4308(new Error("Received a progress notification for an unknown token: ".concat(abstractC7159M8743.m12424(C6754.Companion.serializer(), c6754))), 2));
+                } else {
+                    interfaceC6558.invoke(new C6745(i2, d, str));
+                }
+                return AbstractC4311.f12888;
             default:
-                return ((AbstractC1574) ((AbstractC1598) obj)).mo2858(j);
+                AbstractC4310 abstractC4310 = (AbstractC4310) obj2;
+                Throwable th = (Throwable) obj;
+                if (th != null) {
+                    abstractC4310.f12876.invoke(th);
+                } else {
+                    abstractC4310.f12877.invoke();
+                }
+                return C5176.f14739;
         }
-    }
-
-    public /* synthetic */ C4301(AbstractC1598 abstractC1598, long j) {
-        this.f12863 = abstractC1598;
-        this.f12862 = j;
     }
 }

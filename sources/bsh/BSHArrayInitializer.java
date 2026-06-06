@@ -6,9 +6,9 @@ import java.util.Collection;
 import java.util.Deque;
 import java.util.Iterator;
 import java.util.Map;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHArrayInitializer extends SimpleNode {
     private static final long serialVersionUID = 1;
@@ -28,20 +28,20 @@ class BSHArrayInitializer extends SimpleNode {
         Object objNewInstance = Array.newInstance(cls, iArr);
         Class<?> componentType = objNewInstance.getClass().getComponentType();
         for (int i2 = 0; i2 < jjtGetNumChildren(); i2++) {
-            InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(i2);
-            if (!(interfaceC2618JjtGetChild instanceof BSHArrayInitializer)) {
-                objEval = interfaceC2618JjtGetChild.eval(callStack, interpreter);
+            InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(i2);
+            if (!(interfaceC2619JjtGetChild instanceof BSHArrayInitializer)) {
+                objEval = interfaceC2619JjtGetChild.eval(callStack, interpreter);
             } else if (i < 2) {
-                BSHArrayInitializer bSHArrayInitializer = (BSHArrayInitializer) interfaceC2618JjtGetChild;
+                BSHArrayInitializer bSHArrayInitializer = (BSHArrayInitializer) interfaceC2619JjtGetChild;
                 if (!isMapInArray(bSHArrayInitializer)) {
                     throw new EvalException("Invalid Intializer for " + cls + ", at position: " + i2, this, callStack);
                 }
                 objEval = bSHArrayInitializer.eval(Types$MapEntry.class, 1, callStack, interpreter);
             } else {
-                objEval = ((BSHArrayInitializer) interfaceC2618JjtGetChild).eval(cls, i - 1, callStack, interpreter);
+                objEval = ((BSHArrayInitializer) interfaceC2619JjtGetChild).eval(cls, i - 1, callStack, interpreter);
             }
             if (objEval == Primitive.VOID) {
-                throw new EvalException(AbstractC6136.m11556(i2, "Void in array initializer, position "), this, callStack);
+                throw new EvalException(AbstractC6183.m11588(i2, "Void in array initializer, position "), this, callStack);
             }
             try {
                 Array.set(objNewInstance, i2, normalizeEntry(objEval, componentType, i, callStack));
@@ -79,39 +79,39 @@ class BSHArrayInitializer extends SimpleNode {
         }
     }
 
-    private Class<?> inferCommonType(Class<?> cls, InterfaceC2618 interfaceC2618, CallStack callStack, Interpreter interpreter) {
+    private Class<?> inferCommonType(Class<?> cls, InterfaceC2619 interfaceC2619, CallStack callStack, Interpreter interpreter) {
         if (Object.class != cls && Types$MapEntry.class != cls) {
-            if (interfaceC2618 instanceof BSHAssignment) {
-                return AbstractC2661.m5346(cls, AbstractC2661.m5331(AbstractC2661.m5350(interfaceC2618.eval(callStack, interpreter), Primitive.isWrapperType(cls))));
+            if (interfaceC2619 instanceof BSHAssignment) {
+                return AbstractC2662.m5391(cls, AbstractC2662.m5376(AbstractC2662.m5395(interfaceC2619.eval(callStack, interpreter), Primitive.isWrapperType(cls))));
             }
-            if ((interfaceC2618 instanceof BSHArrayInitializer) && isMapInArray((BSHArrayInitializer) interfaceC2618)) {
-                return AbstractC2661.m5346(cls, Map.class);
+            if ((interfaceC2619 instanceof BSHArrayInitializer) && isMapInArray((BSHArrayInitializer) interfaceC2619)) {
+                return AbstractC2662.m5391(cls, Map.class);
             }
-            for (InterfaceC2618 interfaceC26182 : interfaceC2618.jjtGetChildren()) {
-                cls = inferCommonType(cls, interfaceC26182, callStack, interpreter);
+            for (InterfaceC2619 interfaceC26192 : interfaceC2619.jjtGetChildren()) {
+                cls = inferCommonType(cls, interfaceC26192, callStack, interpreter);
             }
         }
         return cls;
     }
 
-    private int inferDimensions(int i, int i2, InterfaceC2618 interfaceC2618, CallStack callStack, Interpreter interpreter) {
-        while (interfaceC2618.jjtGetNumChildren() > i2) {
-            interfaceC2618 = interfaceC2618.jjtGetChild(i2);
-            if (!(interfaceC2618 instanceof BSHArrayInitializer) || isMapInArray((BSHArrayInitializer) interfaceC2618) || interfaceC2618.jjtGetNumChildren() <= 0) {
+    private int inferDimensions(int i, int i2, InterfaceC2619 interfaceC2619, CallStack callStack, Interpreter interpreter) {
+        while (interfaceC2619.jjtGetNumChildren() > i2) {
+            interfaceC2619 = interfaceC2619.jjtGetChild(i2);
+            if (!(interfaceC2619 instanceof BSHArrayInitializer) || isMapInArray((BSHArrayInitializer) interfaceC2619) || interfaceC2619.jjtGetNumChildren() <= 0) {
                 break;
             }
             i++;
             i2 = 0;
         }
-        if (interfaceC2618 instanceof BSHArrayInitializer) {
-            return interfaceC2618.jjtGetNumChildren() == 0 ? inferDimensions(i, i2 + 1, interfaceC2618.jjtGetParent(), callStack, interpreter) : i;
+        if (interfaceC2619 instanceof BSHArrayInitializer) {
+            return interfaceC2619.jjtGetNumChildren() == 0 ? inferDimensions(i, i2 + 1, interfaceC2619.jjtGetParent(), callStack, interpreter) : i;
         }
-        Object objEval = interfaceC2618.eval(callStack, interpreter);
-        return objEval == Primitive.NULL ? inferDimensions(i, i2 + 1, interfaceC2618.jjtGetParent(), callStack, interpreter) : AbstractC2661.m5332(AbstractC2661.m5350(objEval, false)) + i;
+        Object objEval = interfaceC2619.eval(callStack, interpreter);
+        return objEval == Primitive.NULL ? inferDimensions(i, i2 + 1, interfaceC2619.jjtGetParent(), callStack, interpreter) : AbstractC2662.m5377(AbstractC2662.m5395(objEval, false)) + i;
     }
 
     private boolean isBeanType(Class<?> cls) {
-        return Void.TYPE != cls && !AbstractC2661.m5344(cls) && (jjtGetChild(0) instanceof BSHAssignment) && (jjtGetChild(0).jjtGetChild(0) instanceof BSHPrimaryExpression) && ((BSHPrimaryExpression) jjtGetChild(0).jjtGetChild(0)).isMapExpression && (jjtGetChild(0).jjtGetChild(0).jjtGetChild(0) instanceof BSHAmbiguousName);
+        return Void.TYPE != cls && !AbstractC2662.m5389(cls) && (jjtGetChild(0) instanceof BSHAssignment) && (jjtGetChild(0).jjtGetChild(0) instanceof BSHPrimaryExpression) && ((BSHPrimaryExpression) jjtGetChild(0).jjtGetChild(0)).isMapExpression && (jjtGetChild(0).jjtGetChild(0).jjtGetChild(0) instanceof BSHAmbiguousName);
     }
 
     private boolean isMapInArray(BSHArrayInitializer bSHArrayInitializer) {
@@ -123,26 +123,26 @@ class BSHArrayInitializer extends SimpleNode {
             return Primitive.unwrap(obj);
         }
         try {
-            return Primitive.unwrap(AbstractC2661.m5328(obj, cls, 0));
+            return Primitive.unwrap(AbstractC2662.m5373(obj, cls, 0));
         } catch (UtilEvalError e) {
             throw e.toEvalException("Error in array initializer", this, callStack);
         }
     }
 
     private void throwTypeError(Class<?> cls, Object obj, int i, CallStack callStack) throws EvalException {
-        StringBuilder sbM11550 = AbstractC6136.m11550("Incompatible type: ", AbstractC2628.m5283(obj), " in initializer of array type: ");
-        sbM11550.append(cls.getSimpleName());
-        sbM11550.append(" at position: ");
-        sbM11550.append(i);
-        throw new EvalException(sbM11550.toString(), this, callStack);
+        StringBuilder sbM11585 = AbstractC6183.m11585("Incompatible type: ", AbstractC2629.m5328(obj), " in initializer of array type: ");
+        sbM11585.append(cls.getSimpleName());
+        sbM11585.append(" at position: ");
+        sbM11585.append(i);
+        throw new EvalException(sbM11585.toString(), this, callStack);
     }
 
     private Object toCollection(Object obj, Class<?> cls, CallStack callStack) {
         Class<?> cls2 = obj.getClass();
-        Class clsM5331 = AbstractC2661.m5331(cls2);
-        if (AbstractC2661.m5344(cls) && (!cls2.isArray() || (!Map.class.isAssignableFrom(clsM5331) && !Collection.class.isAssignableFrom(clsM5331)))) {
+        Class clsM5376 = AbstractC2662.m5376(cls2);
+        if (AbstractC2662.m5389(cls) && (!cls2.isArray() || (!Map.class.isAssignableFrom(clsM5376) && !Collection.class.isAssignableFrom(clsM5376)))) {
             try {
-                return AbstractC2661.m5328(obj, cls, 0);
+                return AbstractC2662.m5373(obj, cls, 0);
             } catch (UtilEvalError e) {
                 e.toEvalError(this, callStack);
             }
@@ -169,7 +169,7 @@ class BSHArrayInitializer extends SimpleNode {
             java.lang.Class r2 = java.lang.Void.TYPE
             if (r11 != 0) goto L21
             if (r10 == r2) goto L18
-            boolean r11 = bsh.AbstractC2661.m5344(r10)
+            boolean r11 = bsh.AbstractC2662.m5389(r10)
             if (r11 == 0) goto L17
             goto L18
         L17:
@@ -195,7 +195,7 @@ class BSHArrayInitializer extends SimpleNode {
             r7 = r12
             r8 = r13
             int r11 = r3.inferDimensions(r4, r5, r6, r7, r8)
-            boolean r9 = bsh.AbstractC2661.m5344(r10)
+            boolean r9 = bsh.AbstractC2662.m5389(r10)
             if (r9 == 0) goto L47
             r9 = r2
             goto L57
@@ -243,14 +243,14 @@ class BSHArrayInitializer extends SimpleNode {
         throw new UnsupportedOperationException("Method not decompiled: bsh.BSHArrayInitializer.eval(java.lang.Class, int, bsh.CallStack, bsh.Interpreter):java.lang.Object");
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public void jjtSetParent(InterfaceC2618 interfaceC2618) {
-        this.parent = interfaceC2618;
-        InterfaceC2618[] interfaceC2618Arr = this.children;
-        if (interfaceC2618Arr != null) {
-            for (InterfaceC2618 interfaceC26182 : interfaceC2618Arr) {
-                if (interfaceC26182.jjtGetNumChildren() > 0 && (interfaceC26182.jjtGetChild(0) instanceof BSHPrimaryExpression)) {
-                    this.expressionQueue.push((BSHPrimaryExpression) interfaceC26182.jjtGetChild(0));
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public void jjtSetParent(InterfaceC2619 interfaceC2619) {
+        this.parent = interfaceC2619;
+        InterfaceC2619[] interfaceC2619Arr = this.children;
+        if (interfaceC2619Arr != null) {
+            for (InterfaceC2619 interfaceC26192 : interfaceC2619Arr) {
+                if (interfaceC26192.jjtGetNumChildren() > 0 && (interfaceC26192.jjtGetChild(0) instanceof BSHPrimaryExpression)) {
+                    this.expressionQueue.push((BSHPrimaryExpression) interfaceC26192.jjtGetChild(0));
                     this.expressionQueue.peek().setArrayExpression(this);
                 }
             }
@@ -266,7 +266,7 @@ class BSHArrayInitializer extends SimpleNode {
         return super.toString() + ": " + this.isMapInArray;
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
         throw new EvalError("Array initializer has no base type.", this, callStack);
     }

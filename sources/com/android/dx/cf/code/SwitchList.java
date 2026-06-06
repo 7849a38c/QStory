@@ -1,11 +1,11 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.IntList;
 import com.android.dx.util.MutabilityControl;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SwitchList extends MutabilityControl {
     private int size;
@@ -22,7 +22,7 @@ public final class SwitchList extends MutabilityControl {
     public void add(int i, int i2) {
         throwIfImmutable();
         if (i2 < 0) {
-            C5919.m11249("target < 0");
+            C5925.m11310("target < 0");
         } else {
             this.values.add(i);
             this.targets.add(i2);
@@ -53,7 +53,7 @@ public final class SwitchList extends MutabilityControl {
         throwIfImmutable();
         int i = this.size;
         if (i != this.targets.size() - 1) {
-            C5919.m11249("incomplete instance");
+            C5925.m11310("incomplete instance");
             return;
         }
         int i2 = this.targets.get(i);
@@ -80,11 +80,11 @@ public final class SwitchList extends MutabilityControl {
     public void setDefaultTarget(int i) {
         throwIfImmutable();
         if (i < 0) {
-            C5919.m11249("target < 0");
+            C5925.m11310("target < 0");
         } else if (this.targets.size() == this.size) {
             this.targets.add(i);
         } else {
-            C2632.m5294("non-default elements not all set");
+            C2633.m5339("non-default elements not all set");
         }
     }
 

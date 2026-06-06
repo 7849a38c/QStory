@@ -1,83 +1,25 @@
 package top.suzhelan.qstory.hook.item.chat;
 
-import android.widget.EditText;
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XC_MethodHook;
-import java.lang.reflect.Field;
-import kotlin.jvm.internal.AbstractC4394;
+import androidx.compose.runtime.internal.C1245;
+import kotlin.Metadata;
+import net.bytebuddy.description.method.MethodDescription;
+import p026.AbstractC6311;
+import p033.C6335;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5855 extends XC_MethodHook {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ C5854 f16012;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f16013;
-
-    public /* synthetic */ C5855(C5854 c5854, int i) {
-        this.f16013 = i;
-        this.f16012 = c5854;
-    }
-
-    public final void afterHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
-        Field field;
-        int i = this.f16013;
-        C5854 c5854 = this.f16012;
-        AbstractC3056.m6668(-3937697365054719399L);
-        methodHookParam.getClass();
-        switch (i) {
-            case 0:
-                if (c5854.f17376.booleanValue()) {
-                    try {
-                        Field[] declaredFields = methodHookParam.thisObject.getClass().getDeclaredFields();
-                        AbstractC3056.m6668(-3937756103027459495L);
-                        declaredFields.getClass();
-                        int length = declaredFields.length;
-                        int i2 = 0;
-                        while (true) {
-                            if (i2 < length) {
-                                field = declaredFields[i2];
-                                if (!AbstractC4394.m8917(field.getType(), EditText.class)) {
-                                    i2++;
-                                }
-                            } else {
-                                field = null;
-                            }
-                        }
-                        if (field != null) {
-                            field.setAccessible(true);
-                            Object obj = field.get(methodHookParam.thisObject);
-                            EditText editText = obj instanceof EditText ? (EditText) obj : null;
-                            if (editText != null) {
-                                int i3 = C5854.f16010;
-                                editText.setHint(c5854.m11202());
-                            }
-                        }
-                    } catch (Exception unused) {
-                        return;
-                    }
-                    break;
-                }
-                break;
-            default:
-                if (c5854.f17376.booleanValue()) {
-                    try {
-                        Object obj2 = methodHookParam.thisObject;
-                        AbstractC3056.m6668(-3937749621921809831L);
-                        obj2.getClass();
-                        EditText editTextM11201 = C5854.m11201(obj2);
-                        if (editTextM11201 != null) {
-                            editTextM11201.setHint(c5854.m11202());
-                        }
-                    } catch (Exception unused2) {
-                        return;
-                    }
-                    break;
-                }
-                break;
-        }
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/chat/飘花落叶言子楪兰哲世苏;", "L飘花落叶言世哲兰苏子楪/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5855 extends AbstractC6311 {
+    @Override // p026.AbstractC6314
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC8405.m13972(1257);
+        classLoader.getClass();
+        C6335 c6335M11853 = C6335.m11853(AbstractC8405.m13972(2180));
+        C1245 c1245 = c6335M11853.f17458;
+        c1245.f3617 = Boolean.TYPE;
+        c1245.f3619 = new Class[]{String.class};
+        m11831(c6335M11853.m11855(), new C5869(3));
     }
 }

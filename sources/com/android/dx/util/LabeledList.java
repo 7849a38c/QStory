@@ -1,10 +1,10 @@
 package com.android.dx.util;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.util.Arrays;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LabeledList extends FixedSizeList {
     private final IntList labelToIndex;
@@ -57,7 +57,7 @@ public class LabeledList extends FixedSizeList {
         for (int i = 0; i < size; i++) {
             LabeledItem labeledItem = (LabeledItem) get0(i);
             if (labeledItem == null) {
-                C2632.m5298(AbstractC6136.m11556(i, "null at index "));
+                C2633.m5343(AbstractC6183.m11588(i, "null at index "));
                 return null;
             }
             iArr[i] = labeledItem.getLabel();

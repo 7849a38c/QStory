@@ -2,9 +2,9 @@ package bsh;
 
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHEnhancedForStatement extends SimpleNode implements InterfaceC2614 {
+class BSHEnhancedForStatement extends SimpleNode implements InterfaceC2615 {
     final int blockId;
     boolean isFinal;
     String label;
@@ -16,9 +16,9 @@ class BSHEnhancedForStatement extends SimpleNode implements InterfaceC2614 {
         this.blockId = BlockNameSpace.blockCount.incrementAndGet();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
-        InterfaceC2618 interfaceC2618JjtGetChild;
+        InterfaceC2619 interfaceC2619JjtGetChild;
         Class<?> cls;
         String str;
         Modifiers modifiers = new Modifiers(4);
@@ -26,44 +26,44 @@ class BSHEnhancedForStatement extends SimpleNode implements InterfaceC2614 {
             modifiers.addModifier("final");
         }
         NameSpace pVar = callStack.top();
-        InterfaceC2618 interfaceC2618JjtGetChild2 = jjtGetChild(0);
+        InterfaceC2619 interfaceC2619JjtGetChild2 = jjtGetChild(0);
         int iJjtGetNumChildren = jjtGetNumChildren();
-        if (interfaceC2618JjtGetChild2 instanceof BSHType) {
-            Class<?> type = ((BSHType) interfaceC2618JjtGetChild2).getType(callStack, interpreter);
-            InterfaceC2618 interfaceC2618JjtGetChild3 = jjtGetChild(1);
-            InterfaceC2618 interfaceC2618JjtGetChild4 = iJjtGetNumChildren > 2 ? jjtGetChild(2) : null;
+        if (interfaceC2619JjtGetChild2 instanceof BSHType) {
+            Class<?> type = ((BSHType) interfaceC2619JjtGetChild2).getType(callStack, interpreter);
+            InterfaceC2619 interfaceC2619JjtGetChild3 = jjtGetChild(1);
+            InterfaceC2619 interfaceC2619JjtGetChild4 = iJjtGetNumChildren > 2 ? jjtGetChild(2) : null;
             cls = type;
-            interfaceC2618JjtGetChild2 = interfaceC2618JjtGetChild3;
-            interfaceC2618JjtGetChild = interfaceC2618JjtGetChild4;
+            interfaceC2619JjtGetChild2 = interfaceC2619JjtGetChild3;
+            interfaceC2619JjtGetChild = interfaceC2619JjtGetChild4;
         } else {
-            interfaceC2618JjtGetChild = iJjtGetNumChildren > 1 ? jjtGetChild(1) : null;
+            interfaceC2619JjtGetChild = iJjtGetNumChildren > 1 ? jjtGetChild(1) : null;
             cls = null;
         }
-        Object objEval = interfaceC2618JjtGetChild2.eval(callStack, interpreter);
-        synchronized (AbstractC2628.class) {
+        Object objEval = interfaceC2619JjtGetChild2.eval(callStack, interpreter);
+        synchronized (AbstractC2629.class) {
         }
-        Iterator itM5276 = AbstractC2628.m5276(objEval);
+        Iterator itM5321 = AbstractC2629.m5321(objEval);
         try {
             NameSpace blockNameSpace = BlockNameSpace.getInstance(pVar, this.blockId);
             callStack.swap(blockNameSpace);
-            while (!Thread.interrupted() && itM5276.hasNext()) {
+            while (!Thread.interrupted() && itM5321.hasNext()) {
                 try {
-                    Object next = itM5276.next();
+                    Object next = itM5321.next();
                     if (next == null) {
                         next = Primitive.NULL;
                     }
                     blockNameSpace.clear();
                     blockNameSpace.setTypedVariable(this.varName, cls, next, modifiers);
-                    if (interfaceC2618JjtGetChild != null) {
-                        Object objEval2 = interfaceC2618JjtGetChild instanceof BSHBlock ? ((BSHBlock) interfaceC2618JjtGetChild).eval(callStack, interpreter, null) : interfaceC2618JjtGetChild.eval(callStack, interpreter);
-                        if (objEval2 instanceof C2667) {
-                            C2667 c2667 = (C2667) objEval2;
-                            String str2 = c2667.f8002;
+                    if (interfaceC2619JjtGetChild != null) {
+                        Object objEval2 = interfaceC2619JjtGetChild instanceof BSHBlock ? ((BSHBlock) interfaceC2619JjtGetChild).eval(callStack, interpreter, null) : interfaceC2619JjtGetChild.eval(callStack, interpreter);
+                        if (objEval2 instanceof C2668) {
+                            C2668 c2668 = (C2668) objEval2;
+                            String str2 = c2668.f8004;
                             if (str2 != null && ((str = this.label) == null || !str.equals(str2))) {
                                 callStack.swap(pVar);
                                 return objEval2;
                             }
-                            int i = c2667.f8004;
+                            int i = c2668.f8006;
                             if (i == 47) {
                                 callStack.swap(pVar);
                                 return objEval2;

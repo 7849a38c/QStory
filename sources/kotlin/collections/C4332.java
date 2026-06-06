@@ -1,66 +1,61 @@
 package kotlin.collections;
 
-import androidx.activity.AbstractC0053;
-import com.esotericsoftware.kryo.util.Util;
-import io.ktor.util.C4210;
-import p007.AbstractC6136;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import androidx.core.view.C2268;
+import bsh.C2633;
+import java.util.ListIterator;
 
-/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4332 {
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static int m8771(int i, int i2) {
-        int i3 = i + (i >> 1);
-        if (i3 - i2 < 0) {
-            i3 = i2;
-        }
-        if (i3 - Util.maxArraySize <= 0) {
-            return i3;
-        }
-        if (i2 > 2147483639) {
-            return Integer.MAX_VALUE;
-        }
-        return Util.maxArraySize;
+public final class C4332 extends C2268 implements ListIterator {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final /* synthetic */ AbstractC4330 f12916;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C4332(AbstractC4330 abstractC4330, int i) {
+        super(abstractC4330, 5);
+        this.f12916 = abstractC4330;
+        C4333 c4333 = AbstractC4330.Companion;
+        int size = abstractC4330.size();
+        c4333.getClass();
+        C4333.m8763(i, size);
+        this.f6585 = i;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static void m8772(int i, int i2, int i3) {
-        if (i < 0 || i2 > i3) {
-            C4210.m8624(AbstractC0053.m151(i, i2, "fromIndex: ", ", toIndex: ", ", size: "), i3);
-        } else {
-            if (i <= i2) {
-                return;
-            }
-            C5919.m11249(AbstractC6136.m11559(i, i2, "fromIndex: ", " > toIndex: "));
-        }
+    @Override // java.util.ListIterator
+    public final void add(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static void m8773(int i, int i2) {
-        if (i < 0 || i > i2) {
-            C7546.m12743(AbstractC6136.m11559(i, i2, "index: ", ", size: "));
-        }
+    @Override // java.util.ListIterator
+    public final boolean hasPrevious() {
+        return this.f6585 > 0;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m8774(int i, int i2) {
-        if (i < 0 || i >= i2) {
-            C7546.m12743(AbstractC6136.m11559(i, i2, "index: ", ", size: "));
-        }
+    @Override // java.util.ListIterator
+    public final int nextIndex() {
+        return this.f6585;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m8775(int i, int i2, int i3) {
-        if (i < 0 || i2 > i3) {
-            C4210.m8624(AbstractC0053.m151(i, i2, "startIndex: ", ", endIndex: ", ", size: "), i3);
-        } else {
-            if (i <= i2) {
-                return;
-            }
-            C5919.m11249(AbstractC6136.m11559(i, i2, "startIndex: ", " > endIndex: "));
+    @Override // java.util.ListIterator
+    public final Object previous() {
+        if (!hasPrevious()) {
+            C2633.m5336();
+            return null;
         }
+        int i = this.f6585 - 1;
+        this.f6585 = i;
+        return this.f12916.get(i);
+    }
+
+    @Override // java.util.ListIterator
+    public final int previousIndex() {
+        return this.f6585 - 1;
+    }
+
+    @Override // java.util.ListIterator
+    public final void set(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

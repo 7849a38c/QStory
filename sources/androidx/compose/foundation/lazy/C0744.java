@@ -1,36 +1,36 @@
 package androidx.compose.foundation.lazy;
 
-import p052.InterfaceC6542;
+import p052.InterfaceC6543;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0744 implements InterfaceC6542 {
+public final /* synthetic */ class C0744 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ C0741 f2130;
+    public final /* synthetic */ C0741 f2131;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f2131;
+    public final /* synthetic */ int f2132;
 
     public /* synthetic */ C0744(C0741 c0741, int i) {
-        this.f2131 = i;
-        this.f2130 = c0741;
+        this.f2132 = i;
+        this.f2131 = c0741;
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public final Object invoke() {
-        int iM1550;
-        int i = this.f2131;
-        C0741 c0741 = this.f2130;
+        int iM1560;
+        int i = this.f2132;
+        C0741 c0741 = this.f2131;
         switch (i) {
             case 0:
-                iM1550 = c0741.m1541().f2205;
+                iM1560 = c0741.m1551().f2206;
                 break;
             default:
-                iM1550 = c0741.f2104.m1550();
+                iM1560 = c0741.f2105.m1560();
                 break;
         }
-        return Integer.valueOf(iM1550);
+        return Integer.valueOf(iM1560);
     }
 }

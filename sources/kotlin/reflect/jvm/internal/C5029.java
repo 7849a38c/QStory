@@ -1,50 +1,49 @@
 package kotlin.reflect.jvm.internal;
 
-import kotlin.jvm.internal.Ref$ObjectRef;
-import kotlin.reflect.C5084;
-import kotlin.reflect.KVariance;
-import kotlin.reflect.jvm.internal.impl.km.C4526;
-import kotlin.reflect.jvm.internal.impl.km.C4533;
-import kotlin.reflect.jvm.internal.impl.km.KmVariance;
-import p033.AbstractC6325;
-import p052.InterfaceC6542;
-import p052.InterfaceC6553;
+import p052.InterfaceC6543;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5029 implements InterfaceC6553 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final Ref$ObjectRef f14504;
+public final class C5029 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C5069 f14505;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final InterfaceC6542 f14506;
+    public final C5026 f14504;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final ClassLoader f14507;
+    public final /* synthetic */ int f14505;
 
-    public C5029(ClassLoader classLoader, C5069 c5069, InterfaceC6542 interfaceC6542, Ref$ObjectRef ref$ObjectRef) {
-        this.f14507 = classLoader;
-        this.f14505 = c5069;
-        this.f14506 = interfaceC6542;
-        this.f14504 = ref$ObjectRef;
+    public /* synthetic */ C5029(C5026 c5026, int i) {
+        this.f14505 = i;
+        this.f14504 = c5026;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(Object obj, Object obj2) {
-        int iIntValue = ((Number) obj).intValue();
-        C4526 c4526 = (C4526) obj2;
-        c4526.getClass();
-        C5033 c5033 = this.f14506 == null ? null : new C5033(new C5011(this.f14504, 1), iIntValue, 0);
-        if (c4526.equals(C4526.f13185)) {
-            return C5084.f14636;
-        }
-        KmVariance kmVariance = c4526.f13187;
-        KVariance kVarianceM11842 = kmVariance != null ? AbstractC6325.m11842(kmVariance) : null;
-        C4533 c4533 = c4526.f13186;
-        return new C5084(c4533 != null ? AbstractC6325.m11846(c4533, this.f14507, this.f14505, c5033) : null, kVarianceM11842);
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:104:0x02a4  */
+    /* JADX WARN: Removed duplicated region for block: B:26:0x0062  */
+    /* JADX WARN: Removed duplicated region for block: B:27:0x0066  */
+    /* JADX WARN: Removed duplicated region for block: B:59:0x0112  */
+    /* JADX WARN: Removed duplicated region for block: B:61:0x0115  */
+    /* JADX WARN: Removed duplicated region for block: B:66:0x014f  */
+    /* JADX WARN: Type inference fix 'apply assigned field type' failed
+    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
+    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:593)
+    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+     */
+    @Override // p052.InterfaceC6543
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final java.lang.Object invoke() throws java.io.IOException {
+        /*
+            Method dump skipped, instruction units count: 1068
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.C5029.invoke():java.lang.Object");
     }
 }

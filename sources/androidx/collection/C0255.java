@@ -1,11 +1,11 @@
 package androidx.collection;
 
+import androidx.window.area.AbstractC2567;
 import java.util.Arrays;
-import p000.AbstractC6087;
-import p048.C6518;
+import p048.C6519;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0255 {
 
@@ -27,9 +27,9 @@ public final class C0255 {
             if (i == i2) {
                 long[] jArr = this.f931;
                 long[] jArr2 = c0255.f931;
-                C6518 c6518M11422 = AbstractC6087.m11422(0, i2);
-                int i3 = c6518M11422.f17822;
-                int i4 = c6518M11422.f17820;
+                C6519 c6519M5067 = AbstractC2567.m5067(0, i2);
+                int i3 = c6519M5067.f17818;
+                int i4 = c6519M5067.f17816;
                 if (i3 > i4) {
                     return true;
                 }
@@ -81,7 +81,7 @@ public final class C0255 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m818(long j) {
+    public final void m819(long j) {
         int i = this.f930 + 1;
         long[] jArr = this.f931;
         if (jArr.length < i) {

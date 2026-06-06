@@ -4,7 +4,7 @@ import androidx.activity.AbstractC0053;
 import androidx.compose.ui.graphics.C1599;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0382 {
 
@@ -39,13 +39,13 @@ public final class C0382 {
             return false;
         }
         C0382 c0382 = (C0382) obj;
-        return this.f1291 == c0382.f1291 && C1599.m2939(this.f1290, c0382.f1290) && C1599.m2939(this.f1289, c0382.f1289) && C1599.m2939(this.f1288, c0382.f1288) && this.f1287 == c0382.f1287;
+        return this.f1291 == c0382.f1291 && C1599.m2949(this.f1290, c0382.f1290) && C1599.m2949(this.f1289, c0382.f1289) && C1599.m2949(this.f1288, c0382.f1288) && this.f1287 == c0382.f1287;
     }
 
     public final int hashCode() {
         int iHashCode = Boolean.hashCode(this.f1291) * 31;
-        int i = C1599.f4698;
-        return Boolean.hashCode(this.f1287) + AbstractC0053.m141(AbstractC0053.m141(AbstractC0053.m141(iHashCode, 31, this.f1290), 31, this.f1289), 31, this.f1288);
+        int i = C1599.f4699;
+        return Boolean.hashCode(this.f1287) + AbstractC0053.m142(AbstractC0053.m142(AbstractC0053.m142(iHashCode, 31, this.f1290), 31, this.f1289), 31, this.f1288);
     }
 
     public final String toString() {
@@ -55,6 +55,6 @@ public final class C0382 {
         AbstractC0053.m138(this.f1290, sb, ", multipleMatchesColor=");
         AbstractC0053.m138(this.f1289, sb, ", unmatchedElementColor=");
         AbstractC0053.m138(this.f1288, sb, ", isShowKeyLabelEnabled=");
-        return AbstractC0053.m150(sb, this.f1287, ')');
+        return AbstractC0053.m152(sb, this.f1287, ')');
     }
 }

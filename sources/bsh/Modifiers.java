@@ -5,9 +5,9 @@ import java.io.Serializable;
 import java.lang.reflect.Modifier;
 import java.util.HashMap;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Modifiers implements Serializable, Cloneable {
     private static final int ACCESS_MODIFIERS = 7;
@@ -96,13 +96,13 @@ public class Modifiers implements Serializable, Cloneable {
             StringBuilder sb = new StringBuilder();
             sb.append(this.type);
             sb.append(" cannot be declared '");
-            C5919.m11250(AbstractC0053.m146(sb, toModifier(i), "'"));
+            C5925.m11311(AbstractC0053.m151(sb, toModifier(i), "'"));
             return;
         }
         if (i < 7) {
             int i2 = this.modifiers;
             if ((i2 & 7) > 0 && (i2 | i) != i2) {
-                C5919.m11250("public/private/protected cannot be used in combination.");
+                C5925.m11311("public/private/protected cannot be used in combination.");
                 return;
             }
         }
@@ -125,7 +125,7 @@ public class Modifiers implements Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public Modifiers m5077clone() {
+    public Modifiers m5122clone() {
         return (Modifiers) super.clone();
     }
 
@@ -163,7 +163,7 @@ public class Modifiers implements Serializable, Cloneable {
         if (num != null) {
             return num.intValue();
         }
-        C5919.m11250(AbstractC0053.m156("Unknown modifier: '", str, "'"));
+        C5925.m11311(AbstractC0053.m158("Unknown modifier: '", str, "'"));
         return 0;
     }
 

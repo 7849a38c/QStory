@@ -1,6 +1,6 @@
 package com.android.dx.dex.file;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.dex.DexOptions;
 import com.android.dx.dex.file.MixedItemSection;
 import com.android.dx.rop.cst.Constant;
@@ -23,9 +23,9 @@ import java.security.NoSuchAlgorithmException;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import java.util.zip.Adler32;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DexFile {
     private final MixedItemSection byteData;
@@ -48,7 +48,7 @@ public final class DexFile {
     private final MixedItemSection typeLists;
     private final MixedItemSection wordData;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class Storage {
         byte[] storage;
 
@@ -131,10 +131,10 @@ public final class DexFile {
                 }
                 throw new RuntimeException("unexpected digest write: " + iDigest + " bytes");
             } catch (DigestException e) {
-                C5919.m11252(e);
+                C5925.m11313(e);
             }
         } catch (NoSuchAlgorithmException e2) {
-            C5919.m11252(e2);
+            C5925.m11313(e2);
         }
     }
 
@@ -220,7 +220,7 @@ public final class DexFile {
         if (i >= 0) {
             return i;
         }
-        C2632.m5294("file size not yet known");
+        C2633.m5339("file size not yet known");
         return 0;
     }
 
@@ -278,7 +278,7 @@ public final class DexFile {
 
     public void internIfAppropriate(Constant constant) {
         if (constant == null) {
-            C2632.m5298("cst == null");
+            C2633.m5343("cst == null");
             return;
         }
         if (constant instanceof CstString) {
@@ -314,7 +314,7 @@ public final class DexFile {
         if (i >= 40) {
             this.dumpWidth = i;
         } else {
-            C5919.m11249("dumpWidth < 40");
+            C5925.m11310("dumpWidth < 40");
         }
     }
 

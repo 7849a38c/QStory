@@ -1,29 +1,29 @@
 package org.luckypray.dexkit;
 
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
 import kotlin.jvm.internal.FunctionReferenceImpl;
-import p052.InterfaceC6542;
-import top.suzhelan.qstory.hook.item.C5919;
+import p052.InterfaceC6543;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(k = 3, mv = {1, 5, 1}, xi = 48)
-public final /* synthetic */ class DexKitCacheBridge$RecyclableBridge$getInternalSingle$1 extends FunctionReferenceImpl implements InterfaceC6542 {
+public final /* synthetic */ class DexKitCacheBridge$RecyclableBridge$getInternalSingle$1 extends FunctionReferenceImpl implements InterfaceC6543 {
     public DexKitCacheBridge$RecyclableBridge$getInternalSingle$1(Object obj) {
-        super(0, obj, C5742.class, "ensureUsable", "ensureUsable()V", 0);
+        super(0, obj, C5743.class, "ensureUsable", "ensureUsable()V", 0);
     }
 
     /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
-    public final void m11057invoke() {
-        if (((C5742) this.receiver).m11078().f25169.get()) {
-            C5919.m11250("RecyclableBridge is destroyed");
+    public final void m11114invoke() {
+        if (((C5743) this.receiver).m11135().f25170.get()) {
+            C5925.m11311("RecyclableBridge is destroyed");
         }
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public /* bridge */ /* synthetic */ Object invoke() {
-        m11057invoke();
-        return C5175.f14739;
+        m11114invoke();
+        return C5176.f14739;
     }
 }

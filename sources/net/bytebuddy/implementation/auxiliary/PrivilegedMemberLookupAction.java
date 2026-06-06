@@ -24,10 +24,10 @@ import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.RandomString;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum PrivilegedMemberLookupAction implements AuxiliaryType {
     FOR_PUBLIC_METHOD("getMethod", "name", String.class, "parameters", Class[].class),
@@ -48,7 +48,7 @@ public enum PrivilegedMemberLookupAction implements AuxiliaryType {
             linkedHashMap.put(str2, cls);
             linkedHashMap.put(str3, cls2);
         } catch (NoSuchMethodException e) {
-            C8796.m14449(AbstractC0053.m152("Could not locate method: ", str), e);
+            C8791.m14473(AbstractC0053.m157("Could not locate method: ", str), e);
             throw null;
         }
     }
@@ -60,7 +60,7 @@ public enum PrivilegedMemberLookupAction implements AuxiliaryType {
         if (methodDescription.isMethod()) {
             return methodDescription.isPublic() ? FOR_PUBLIC_METHOD : FOR_DECLARED_METHOD;
         }
-        C5919.m11250(AbstractC2442.m4562("Cannot load constant for type initializer: ", methodDescription));
+        C5925.m11311(AbstractC2442.m4573("Cannot load constant for type initializer: ", methodDescription));
         return null;
     }
 
@@ -90,7 +90,7 @@ public enum PrivilegedMemberLookupAction implements AuxiliaryType {
             this.methodDescription = new MethodDescription.ForLoadedMethod(Class.class.getMethod(str, cls));
             this.fields = Collections.singletonMap(str2, cls);
         } catch (NoSuchMethodException e) {
-            C8796.m14449(AbstractC0053.m152("Could not locate method: ", str), e);
+            C8791.m14473(AbstractC0053.m157("Could not locate method: ", str), e);
             throw null;
         }
     }

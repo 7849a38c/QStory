@@ -1,12 +1,12 @@
 package net.bytebuddy.jar.asm;
 
 import androidx.activity.AbstractC0053;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class Frame {
     static final int APPEND_FRAME = 252;
@@ -109,7 +109,7 @@ class Frame {
             return FLOAT;
         }
         if (cCharAt == 'L') {
-            return symbolTable.addType(AbstractC0053.m160(1, i + 1, str)) | REFERENCE_KIND;
+            return symbolTable.addType(AbstractC0053.m161(1, i + 1, str)) | REFERENCE_KIND;
         }
         if (cCharAt != 'S') {
             if (cCharAt == 'V') {
@@ -129,7 +129,7 @@ class Frame {
                         if (cCharAt2 == 'F') {
                             iAddType = FLOAT;
                         } else if (cCharAt2 == 'L') {
-                            iAddType = symbolTable.addType(AbstractC0053.m160(1, i2 + 1, str)) | REFERENCE_KIND;
+                            iAddType = symbolTable.addType(AbstractC0053.m161(1, i2 + 1, str)) | REFERENCE_KIND;
                         } else if (cCharAt2 == 'S') {
                             iAddType = SHORT;
                         } else if (cCharAt2 == 'Z') {
@@ -148,7 +148,7 @@ class Frame {
                                     iAddType = DOUBLE;
                                     break;
                                 default:
-                                    C5919.m11249(stringConcat$0(str.substring(i2)));
+                                    C5925.m11310(stringConcat$0(str.substring(i2)));
                                     return 0;
                             }
                         } else {
@@ -163,7 +163,7 @@ class Frame {
                         case 'D':
                             return DOUBLE;
                         default:
-                            C5919.m11249(stringConcat$1(str.substring(i)));
+                            C5925.m11310(stringConcat$1(str.substring(i)));
                             return 0;
                     }
                 }
@@ -330,7 +330,7 @@ class Frame {
                 byteVector.putByte(8).putShort((int) symbolTable.getType(i3).data);
                 return;
             } else if (i4 != FORWARD_UNINITIALIZED_KIND) {
-                C5553.m10813();
+                C5554.m10870();
                 return;
             } else {
                 byteVector.putByte(8);
@@ -374,7 +374,7 @@ class Frame {
                         sb.append('S');
                         break;
                     default:
-                        C5553.m10813();
+                        C5554.m10870();
                         return;
                 }
             } else {
@@ -398,15 +398,15 @@ class Frame {
     }
 
     private static /* synthetic */ String stringConcat$0(String str) {
-        return AbstractC0053.m152("Invalid descriptor fragment: ", str);
+        return AbstractC0053.m157("Invalid descriptor fragment: ", str);
     }
 
     private static /* synthetic */ String stringConcat$1(String str) {
-        return AbstractC0053.m152("Invalid descriptor: ", str);
+        return AbstractC0053.m157("Invalid descriptor: ", str);
     }
 
     private static /* synthetic */ String stringConcat$2(String str) {
-        return AbstractC0053.m152("[", str);
+        return AbstractC0053.m157("[", str);
     }
 
     public final void accept(MethodWriter methodWriter) {

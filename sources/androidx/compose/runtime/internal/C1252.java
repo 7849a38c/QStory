@@ -1,30 +1,30 @@
 package androidx.compose.runtime.internal;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.internal.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes.dex */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes2.dex */
 public final class C1252 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Object[] f3637;
+    public final Object[] f3638;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final long[] f3638;
+    public final long[] f3639;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f3639;
+    public final int f3640;
 
     public C1252(int i, long[] jArr, Object[] objArr) {
-        this.f3639 = i;
-        this.f3638 = jArr;
-        this.f3637 = objArr;
+        this.f3640 = i;
+        this.f3639 = jArr;
+        this.f3638 = objArr;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C1252 m2174(Object obj, long j) {
+    public final C1252 m2184(Object obj, long j) {
         long[] jArr;
         int i;
-        Object[] objArr = this.f3637;
+        Object[] objArr = this.f3638;
         int i2 = 0;
         int i3 = 0;
         for (Object obj2 : objArr) {
@@ -38,8 +38,8 @@ public final class C1252 {
         if (i4 > 1) {
             int i5 = 0;
             while (true) {
-                jArr = this.f3638;
-                i = this.f3639;
+                jArr = this.f3639;
+                i = this.f3640;
                 if (i2 >= i4 || i5 >= i) {
                     break;
                 }
@@ -81,10 +81,10 @@ public final class C1252 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int m2175(long j) {
-        int i = this.f3639 - 1;
+    public final int m2185(long j) {
+        int i = this.f3640 - 1;
         if (i != -1) {
-            long[] jArr = this.f3638;
+            long[] jArr = this.f3639;
             int i2 = 0;
             if (i != 0) {
                 while (i2 <= i) {

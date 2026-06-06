@@ -1,11 +1,11 @@
 package com.android.dx.ssa;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.util.IntList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BasicRegisterMapper extends RegisterMapper {
     private final IntList oldToNew;
@@ -47,7 +47,7 @@ public class BasicRegisterMapper extends RegisterMapper {
         if (i >= 0) {
             return registerSpec.withReg(i);
         }
-        C2632.m5294("no mapping specified for register");
+        C2633.m5339("no mapping specified for register");
         return null;
     }
 
@@ -68,6 +68,6 @@ public class BasicRegisterMapper extends RegisterMapper {
             sb.append('\n');
         }
         sb.append("new reg count:");
-        return AbstractC0053.m154(sb, this.runningCountNewRegisters, '\n');
+        return AbstractC0053.m156(sb, this.runningCountNewRegisters, '\n');
     }
 }

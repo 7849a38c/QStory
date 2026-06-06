@@ -1,89 +1,124 @@
 package p067;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Set;
-import kotlin.collections.AbstractC4338;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.AbstractC4344;
-import kotlin.collections.C4337;
-import kotlin.collections.C4340;
-import kotlin.collections.C4341;
-import net.bytebuddy.asm.Advice;
-import p070.InterfaceC6907;
-import p253.AbstractC8189;
+import com.esotericsoftware.kryo.util.DefaultClassResolver;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪兰子苏哲.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世楪兰子苏哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC6890 implements InterfaceC6907 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final List f18347;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final ArrayList f18348;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Set f18349;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String[] f18350;
-
+public abstract class AbstractC6890 {
     static {
-        String strM8813 = AbstractC4343.m8813(AbstractC8189.m13659('k', 'o', Character.valueOf(Advice.OffsetMapping.ForOrigin.Renderer.ForTypeName.SYMBOL), 'l', 'i', 'n'), "", null, null, null, 62);
-        List listM13659 = AbstractC8189.m13659(strM8813.concat("/Any"), strM8813.concat("/Nothing"), strM8813.concat("/Unit"), strM8813.concat("/Throwable"), strM8813.concat("/Number"), strM8813.concat("/Byte"), strM8813.concat("/Double"), strM8813.concat("/Float"), strM8813.concat("/Int"), strM8813.concat("/Long"), strM8813.concat("/Short"), strM8813.concat("/Boolean"), strM8813.concat("/Char"), strM8813.concat("/CharSequence"), strM8813.concat("/String"), strM8813.concat("/Comparable"), strM8813.concat("/Enum"), strM8813.concat("/Array"), strM8813.concat("/ByteArray"), strM8813.concat("/DoubleArray"), strM8813.concat("/FloatArray"), strM8813.concat("/IntArray"), strM8813.concat("/LongArray"), strM8813.concat("/ShortArray"), strM8813.concat("/BooleanArray"), strM8813.concat("/CharArray"), strM8813.concat("/Cloneable"), strM8813.concat("/Annotation"), strM8813.concat("/collections/Iterable"), strM8813.concat("/collections/MutableIterable"), strM8813.concat("/collections/Collection"), strM8813.concat("/collections/MutableCollection"), strM8813.concat("/collections/List"), strM8813.concat("/collections/MutableList"), strM8813.concat("/collections/Set"), strM8813.concat("/collections/MutableSet"), strM8813.concat("/collections/Map"), strM8813.concat("/collections/MutableMap"), strM8813.concat("/collections/Map.Entry"), strM8813.concat("/collections/MutableMap.MutableEntry"), strM8813.concat("/collections/Iterator"), strM8813.concat("/collections/MutableIterator"), strM8813.concat("/collections/ListIterator"), strM8813.concat("/collections/MutableListIterator"));
-        f18347 = listM13659;
-        C4341 c4341M8796 = AbstractC4343.m8796(listM13659);
-        int iM8779 = AbstractC4338.m8779(AbstractC4344.m8832(c4341M8796, 10));
-        if (iM8779 < 16) {
-            iM8779 = 16;
+        String property;
+        try {
+            property = System.getProperty("kotlin.jvm.serialization.use8to7");
+        } catch (SecurityException unused) {
+            property = null;
         }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(iM8779);
-        Iterator it = c4341M8796.iterator();
-        while (true) {
-            C4337 c4337 = (C4337) it;
-            if (!c4337.f12915.hasNext()) {
-                return;
-            }
-            C4340 c4340 = (C4340) c4337.next();
-            linkedHashMap.put((String) c4340.f12919, Integer.valueOf(c4340.f12920));
-        }
+        "true".equals(property);
     }
 
-    public AbstractC6890(String[] strArr, Set set, ArrayList arrayList) {
-        strArr.getClass();
-        set.getClass();
-        this.f18350 = strArr;
-        this.f18349 = set;
-        this.f18348 = arrayList;
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:11:0x0032  */
-    @Override // p070.InterfaceC6907
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final java.lang.String getString(int r8) {
-        /*
-            Method dump skipped, instruction units count: 229
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: p067.AbstractC6890.getString(int):java.lang.String");
-    }
-
-    @Override // p070.InterfaceC6907
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean mo12136(int i) {
-        return this.f18349.contains(Integer.valueOf(i));
-    }
-
-    @Override // p070.InterfaceC6907
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String mo12137(int i) {
-        return getString(i);
+    public static byte[] m12163(String[] strArr) {
+        if (strArr == null) {
+            Object[] objArr = new Object[3];
+            objArr[0] = "data";
+            objArr[1] = "kotlin/reflect/jvm/internal/impl/metadata/jvm/deserialization/BitEncoding";
+            switch (7) {
+                case 1:
+                case 3:
+                case 6:
+                case 8:
+                case 10:
+                case 12:
+                case 14:
+                    break;
+                case 2:
+                    objArr[2] = "encode8to7";
+                    break;
+                case 4:
+                    objArr[2] = "addModuloByte";
+                    break;
+                case 5:
+                    objArr[2] = "splitBytesToStringArray";
+                    break;
+                case 7:
+                    objArr[2] = "decodeBytes";
+                    break;
+                case 9:
+                    objArr[2] = "dropMarker";
+                    break;
+                case 11:
+                    objArr[2] = "combineStringArrayIntoBytes";
+                    break;
+                case 13:
+                    objArr[2] = "decode7to8";
+                    break;
+                default:
+                    objArr[2] = "encodeBytes";
+                    break;
+            }
+            throw new IllegalArgumentException(String.format("Argument for @NotNull parameter '%s' of %s.%s must not be null", objArr));
+        }
+        if (strArr.length > 0 && !strArr[0].isEmpty()) {
+            char cCharAt = strArr[0].charAt(0);
+            if (cCharAt == 0) {
+                String[] strArr2 = (String[]) strArr.clone();
+                strArr2[0] = strArr2[0].substring(1);
+                int length = 0;
+                for (String str : strArr2) {
+                    length += str.length();
+                }
+                byte[] bArr = new byte[length];
+                int i = 0;
+                for (String str2 : strArr2) {
+                    int length2 = str2.length();
+                    int i2 = 0;
+                    while (i2 < length2) {
+                        bArr[i] = (byte) str2.charAt(i2);
+                        i2++;
+                        i++;
+                    }
+                }
+                return bArr;
+            }
+            if (cCharAt == 65535) {
+                strArr = (String[]) strArr.clone();
+                strArr[0] = strArr[0].substring(1);
+            }
+        }
+        int length3 = 0;
+        for (String str3 : strArr) {
+            length3 += str3.length();
+        }
+        byte[] bArr2 = new byte[length3];
+        int i3 = 0;
+        for (String str4 : strArr) {
+            int length4 = str4.length();
+            int i4 = 0;
+            while (i4 < length4) {
+                bArr2[i3] = (byte) str4.charAt(i4);
+                i4++;
+                i3++;
+            }
+        }
+        for (int i5 = 0; i5 < length3; i5++) {
+            bArr2[i5] = (byte) ((bArr2[i5] + 127) & 127);
+        }
+        int i6 = (length3 * 7) / 8;
+        byte[] bArr3 = new byte[i6];
+        int i7 = 0;
+        int i8 = 0;
+        for (int i9 = 0; i9 < i6; i9++) {
+            int i10 = i7 + 1;
+            int i11 = i8 + 1;
+            bArr3[i9] = (byte) (((bArr2[i7] & DefaultClassResolver.NAME) >>> i8) + ((bArr2[i10] & ((1 << i11) - 1)) << (7 - i8)));
+            if (i8 == 6) {
+                i7 += 2;
+                i8 = 0;
+            } else {
+                i7 = i10;
+                i8 = i11;
+            }
+        }
+        return bArr3;
     }
 }

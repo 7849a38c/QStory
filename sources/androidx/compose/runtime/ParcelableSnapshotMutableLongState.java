@@ -7,7 +7,7 @@ import androidx.compose.runtime.snapshots.AbstractC1286;
 import androidx.compose.runtime.snapshots.C1272;
 import kotlin.Metadata;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0003\u0018\u00002\u00020\u00012\u00020\u0002¨\u0006\u0003"}, d2 = {"Landroidx/compose/runtime/ParcelableSnapshotMutableLongState;", "Landroidx/compose/runtime/飘花落叶言子哲世兰楪苏;", "Landroid/os/Parcelable;", "runtime"}, k = 1, mv = {2, 1, 0}, xi = 48)
 final class ParcelableSnapshotMutableLongState extends AbstractC1327 implements Parcelable {
@@ -15,12 +15,12 @@ final class ParcelableSnapshotMutableLongState extends AbstractC1327 implements 
 
     public ParcelableSnapshotMutableLongState(long j) {
         super(1);
-        AbstractC1286 abstractC1286M2270 = AbstractC1280.m2270();
-        C1345 c1345 = new C1345(abstractC1286M2270.mo2200(), j);
-        if (!(abstractC1286M2270 instanceof C1272)) {
-            c1345.f3645 = new C1345(1L, j);
+        AbstractC1286 abstractC1286M2280 = AbstractC1280.m2280();
+        C1345 c1345 = new C1345(abstractC1286M2280.mo2210(), j);
+        if (!(abstractC1286M2280 instanceof C1272)) {
+            c1345.f3646 = new C1345(1L, j);
         }
-        this.f3883 = c1345;
+        this.f3884 = c1345;
     }
 
     @Override // android.os.Parcelable
@@ -30,6 +30,6 @@ final class ParcelableSnapshotMutableLongState extends AbstractC1327 implements 
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeLong(m2387());
+        parcel.writeLong(m2397());
     }
 }

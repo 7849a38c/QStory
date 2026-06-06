@@ -1,6 +1,6 @@
 package net.bytebuddy.description.type;
 
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.lang.reflect.AnnotatedElement;
 import java.lang.reflect.GenericArrayType;
 import java.lang.reflect.ParameterizedType;
@@ -22,12 +22,12 @@ import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.nullability.UnknownNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface TypeDefinition extends NamedElement, ModifierReviewable.ForTypeDefinition, Iterable<TypeDefinition> {
     public static final String RAW_TYPES_PROPERTY = "net.bytebuddy.raw";
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SuperClassIterator implements Iterator<TypeDefinition> {
 
         @UnknownNull
@@ -45,7 +45,7 @@ public interface TypeDefinition extends NamedElement, ModifierReviewable.ForType
         @Override // java.util.Iterator
         public TypeDefinition next() {
             if (!hasNext()) {
-                C4210.m8627("End of type hierarchy");
+                C4211.m8617("End of type hierarchy");
                 return null;
             }
             try {
@@ -98,7 +98,7 @@ public interface TypeDefinition extends NamedElement, ModifierReviewable.ForType
 
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
     /* JADX WARN: Unexpected branching in enum static init block */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class Sort {
         private static final /* synthetic */ Sort[] $VALUES;
         private static final boolean ACCESS_CONTROLLER;
@@ -110,7 +110,7 @@ public interface TypeDefinition extends NamedElement, ModifierReviewable.ForType
         public static final Sort VARIABLE_SYMBOLIC;
         public static final Sort WILDCARD;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.reflect.AnnotatedType")
         public interface AnnotatedType {
             @JavaDispatcher.Proxied("getType")
@@ -165,7 +165,7 @@ public interface TypeDefinition extends NamedElement, ModifierReviewable.ForType
             if (type instanceof WildcardType) {
                 return new TypeDescription.Generic.OfWildcardType.ForLoadedType((WildcardType) type, annotationReader);
             }
-            C4210.m8614(type, "Unknown type: ");
+            C4211.m8604(type, "Unknown type: ");
             return null;
         }
 
@@ -174,7 +174,7 @@ public interface TypeDefinition extends NamedElement, ModifierReviewable.ForType
             if (annotatedType.isInstance(annotatedElement)) {
                 return describe(annotatedType.getType(annotatedElement), new TypeDescription.Generic.AnnotationReader.Delegator.Simple(annotatedElement));
             }
-            C4210.m8614(annotatedElement, "Not an instance of AnnotatedType: ");
+            C4211.m8604(annotatedElement, "Not an instance of AnnotatedType: ");
             return null;
         }
 

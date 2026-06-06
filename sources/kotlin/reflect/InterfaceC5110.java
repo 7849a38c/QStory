@@ -1,9 +1,19 @@
 package kotlin.reflect;
 
-import p052.InterfaceC6553;
+import kotlin.InterfaceC5168;
 
-/* JADX INFO: renamed from: kotlin.reflect.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public interface InterfaceC5110 extends InterfaceC5108, InterfaceC6553 {
+public interface InterfaceC5110 extends InterfaceC5094, InterfaceC5168 {
+    boolean isExternal();
+
+    boolean isInfix();
+
+    boolean isInline();
+
+    boolean isOperator();
+
+    @Override // kotlin.reflect.InterfaceC5094
+    boolean isSuspend();
 }

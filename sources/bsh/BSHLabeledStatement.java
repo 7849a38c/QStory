@@ -2,9 +2,9 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
+public class BSHLabeledStatement extends SimpleNode implements InterfaceC2615 {
     String label;
 
     public BSHLabeledStatement(int i) {
@@ -12,11 +12,11 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
     }
 
     @Override // bsh.SimpleNode
-    public /* bridge */ /* synthetic */ void add(InterfaceC2618 interfaceC2618) {
-        super.add(interfaceC2618);
+    public /* bridge */ /* synthetic */ void add(InterfaceC2619 interfaceC2619) {
+        super.add(interfaceC2619);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void dump(String str) {
         super.dump(str);
     }
@@ -25,7 +25,7 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
     
         if (r3.label.equals(r1) == false) goto L27;
      */
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -64,12 +64,12 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
         L3f:
             bsh.飘花落叶言子世兰苏楪哲 r0 = r3.jjtGetChild(r0)
             java.lang.Object r5 = r0.eval(r4, r5)
-            boolean r0 = r5 instanceof bsh.C2667
+            boolean r0 = r5 instanceof bsh.C2668
             if (r0 == 0) goto L75
             r0 = r5
-            bsh.飘花落叶言子苏楪兰哲世 r0 = (bsh.C2667) r0
-            java.lang.String r1 = r0.f8002
-            int r0 = r0.f8004
+            bsh.飘花落叶言子苏楪兰哲世 r0 = (bsh.C2668) r0
+            java.lang.String r1 = r0.f8004
+            int r0 = r0.f8006
             r2 = 13
             if (r0 == r2) goto L6c
             r2 = 20
@@ -103,17 +103,17 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
         return super.getId();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ int getLineNumber() {
         return super.getLineNumber();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ String getSourceFile() {
         return super.getSourceFile();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ String getText() {
         return super.getText();
     }
@@ -128,48 +128,48 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
         return super.hasPrevious();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ void jjtAddChild(InterfaceC2618 interfaceC2618, int i) {
-        super.jjtAddChild(interfaceC2618, i);
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ void jjtAddChild(InterfaceC2619 interfaceC2619, int i) {
+        super.jjtAddChild(interfaceC2619, i);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void jjtClose() {
         super.jjtClose();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ InterfaceC2618 jjtGetChild(int i) {
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ InterfaceC2619 jjtGetChild(int i) {
         return super.jjtGetChild(i);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ InterfaceC2618[] jjtGetChildren() {
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ InterfaceC2619[] jjtGetChildren() {
         return super.jjtGetChildren();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ int jjtGetNumChildren() {
         return super.jjtGetNumChildren();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ InterfaceC2618 jjtGetParent() {
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ InterfaceC2619 jjtGetParent() {
         return super.jjtGetParent();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void jjtOpen() {
         super.jjtOpen();
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
-    public /* bridge */ /* synthetic */ void jjtSetParent(InterfaceC2618 interfaceC2618) {
-        super.jjtSetParent(interfaceC2618);
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
+    public /* bridge */ /* synthetic */ void jjtSetParent(InterfaceC2619 interfaceC2619) {
+        super.jjtSetParent(interfaceC2619);
     }
 
     @Override // bsh.SimpleNode, java.util.ListIterator, java.util.Iterator
-    public /* bridge */ /* synthetic */ InterfaceC2618 next() {
+    public /* bridge */ /* synthetic */ InterfaceC2619 next() {
         return super.next();
     }
 
@@ -179,7 +179,7 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
     }
 
     @Override // bsh.SimpleNode, java.util.ListIterator
-    public /* bridge */ /* synthetic */ InterfaceC2618 previous() {
+    public /* bridge */ /* synthetic */ InterfaceC2619 previous() {
         return super.previous();
     }
 
@@ -194,11 +194,11 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
     }
 
     @Override // bsh.SimpleNode
-    public /* bridge */ /* synthetic */ void set(InterfaceC2618 interfaceC2618) {
-        super.set(interfaceC2618);
+    public /* bridge */ /* synthetic */ void set(InterfaceC2619 interfaceC2619) {
+        super.set(interfaceC2619);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public /* bridge */ /* synthetic */ void setSourceFile(String str) {
         super.setSourceFile(str);
     }
@@ -208,7 +208,7 @@ public class BSHLabeledStatement extends SimpleNode implements InterfaceC2614 {
         StringBuilder sb = new StringBuilder();
         sb.append(super.toString());
         sb.append(": ");
-        return AbstractC0053.m146(sb, this.label, ":");
+        return AbstractC0053.m151(sb, this.label, ":");
     }
 
     @Override // bsh.SimpleNode

@@ -1,10 +1,10 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.MutabilityControl;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RegisterSpecSet extends MutabilityControl {
     public static final RegisterSpecSet EMPTY = new RegisterSpecSet(0);
@@ -52,7 +52,7 @@ public final class RegisterSpecSet extends MutabilityControl {
         try {
             return this.specs[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("bogus reg");
+            C5925.m11310("bogus reg");
             return null;
         }
     }
@@ -119,7 +119,7 @@ public final class RegisterSpecSet extends MutabilityControl {
         RegisterSpec registerSpec2;
         throwIfImmutable();
         if (registerSpec == null) {
-            C2632.m5298("spec == null");
+            C2633.m5343("spec == null");
             return;
         }
         this.size = -1;
@@ -134,7 +134,7 @@ public final class RegisterSpecSet extends MutabilityControl {
                 this.specs[reg + 1] = null;
             }
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("spec.getReg() out of range");
+            C5925.m11310("spec.getReg() out of range");
         }
     }
 
@@ -153,7 +153,7 @@ public final class RegisterSpecSet extends MutabilityControl {
             this.specs[registerSpec.getReg()] = null;
             this.size = -1;
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("bogus reg");
+            C5925.m11310("bogus reg");
         }
     }
 

@@ -1,53 +1,55 @@
 package p088;
 
-import java.util.Iterator;
-import java.util.List;
-import p087.C7102;
-import p087.C7103;
-import p089.InterfaceC7183;
-import p090.InterfaceC7185;
+import androidx.profileinstaller.AbstractC2442;
+import com.bumptech.glide.AbstractC3066;
+import kotlin.jvm.internal.AbstractC4396;
+import kotlinx.serialization.json.JsonDecodingException;
+import kotlinx.serialization.json.internal.AbstractC5507;
+import p089.InterfaceC7184;
 import p090.InterfaceC7186;
 import p090.InterfaceC7187;
-import p091.InterfaceC7190;
-import p392.AbstractC9124;
+import p091.C7190;
+import p091.C7192;
+import p091.InterfaceC7191;
+import p251.AbstractC8175;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7154 implements InterfaceC7183 {
+public final class C7154 implements InterfaceC7184 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7154 f19125 = new C7154();
+    public static final C7154 f19118 = new C7154();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7155 f19124 = C7155.f19127;
+    public static final C7190 f19117 = AbstractC8175.m13649("kotlinx.serialization.json.JsonPrimitive", C7192.f19184, new InterfaceC7191[0]);
 
-    @Override // p089.InterfaceC7183
-    public final Object deserialize(InterfaceC7186 interfaceC7186) {
-        AbstractC9124.m14661(interfaceC7186);
-        return new C7156((List) new C7102(C7170.f19144, 0).m12375(interfaceC7186, null));
-    }
-
-    @Override // p089.InterfaceC7183
-    public final InterfaceC7190 getDescriptor() {
-        return f19124;
-    }
-
-    @Override // p089.InterfaceC7183
-    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
-        C7156 c7156 = (C7156) obj;
-        c7156.getClass();
-        AbstractC9124.m14663(interfaceC7185);
-        C7170 c7170 = C7170.f19144;
-        InterfaceC7190 descriptor = c7170.getDescriptor();
-        descriptor.getClass();
-        C7103 c7103 = new C7103(descriptor, 1);
-        int size = c7156.size();
-        InterfaceC7187 interfaceC7187Mo10712 = interfaceC7185.mo10712(c7103, size);
-        Iterator<AbstractC7175> it = c7156.iterator();
-        for (int i = 0; i < size; i++) {
-            interfaceC7187Mo10712.mo6791(c7103, i, c7170, it.next());
+    @Override // p089.InterfaceC7184
+    public final Object deserialize(InterfaceC7187 interfaceC7187) {
+        InterfaceC7178 interfaceC7178M6850 = AbstractC3066.m6850(interfaceC7187);
+        AbstractC7176 abstractC7176Mo10681 = interfaceC7178M6850.mo10681();
+        if (abstractC7176Mo10681 instanceof AbstractC7148) {
+            return (AbstractC7148) abstractC7176Mo10681;
         }
-        interfaceC7187Mo10712.mo6801(c7103);
+        String strM4575 = AbstractC2442.m4575(AbstractC4396.f12975, abstractC7176Mo10681.getClass(), new StringBuilder("Unexpected JSON element, expected JsonPrimitive, had "));
+        String string = interfaceC7178M6850.mo10656().f19128.f19161 ? AbstractC5507.m10751(-1, abstractC7176Mo10681.toString()).toString() : null;
+        throw new JsonDecodingException(AbstractC5507.m10758(strM4575, null, null, -1, string), strM4575, -1, null, string, null);
+    }
+
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        return f19117;
+    }
+
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 interfaceC7186, Object obj) {
+        AbstractC7148 abstractC7148 = (AbstractC7148) obj;
+        abstractC7148.getClass();
+        AbstractC3066.m6852(interfaceC7186);
+        if (abstractC7148 instanceof C7163) {
+            interfaceC7186.mo10705(C7164.f19133, C7163.INSTANCE);
+        } else {
+            interfaceC7186.mo10705(C7165.f19135, (C7161) abstractC7148);
+        }
     }
 }

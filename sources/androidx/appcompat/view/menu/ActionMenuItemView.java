@@ -15,16 +15,16 @@ import androidx.appcompat.widget.AbstractC0147;
 import androidx.appcompat.widget.C0205;
 import androidx.appcompat.widget.C0225;
 import androidx.appcompat.widget.InterfaceC0201;
-import p188.AbstractC7772;
-import p190.AbstractC7782;
-import p190.C7799;
-import p190.InterfaceC7786;
-import p190.InterfaceC7800;
-import p190.MenuC7801;
+import p188.AbstractC7773;
+import p190.AbstractC7783;
+import p190.C7800;
+import p190.InterfaceC7787;
+import p190.InterfaceC7801;
+import p190.MenuC7802;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.OnClickListener, InterfaceC0201 {
+public class ActionMenuItemView extends C0225 implements InterfaceC7787, View.OnClickListener, InterfaceC0201 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
     public boolean f359;
@@ -33,13 +33,13 @@ public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.On
     public boolean f360;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public AbstractC7782 f361;
+    public AbstractC7783 f361;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
     public C0205 f362;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public InterfaceC7800 f363;
+    public InterfaceC7801 f363;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
     public Drawable f364;
@@ -54,7 +54,7 @@ public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.On
     public final int f367;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public C7799 f368;
+    public C7800 f368;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
     public CharSequence f369;
@@ -62,8 +62,8 @@ public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.On
     public ActionMenuItemView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         Resources resources = context.getResources();
-        this.f360 = m457();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7772.f21090, 0, 0);
+        this.f360 = m458();
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7773.f21087, 0, 0);
         this.f367 = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, 0);
         typedArrayObtainStyledAttributes.recycle();
         this.f365 = (int) ((resources.getDisplayMetrics().density * 32.0f) + 0.5f);
@@ -77,24 +77,24 @@ public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.On
         return Button.class.getName();
     }
 
-    @Override // p190.InterfaceC7786
-    public C7799 getItemData() {
+    @Override // p190.InterfaceC7787
+    public C7800 getItemData() {
         return this.f368;
     }
 
     @Override // android.view.View.OnClickListener
     public final void onClick(View view) {
-        InterfaceC7800 interfaceC7800 = this.f363;
-        if (interfaceC7800 != null) {
-            interfaceC7800.mo458(this.f368);
+        InterfaceC7801 interfaceC7801 = this.f363;
+        if (interfaceC7801 != null) {
+            interfaceC7801.mo459(this.f368);
         }
     }
 
     @Override // android.widget.TextView, android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        this.f360 = m457();
-        m456();
+        this.f360 = m458();
+        m457();
     }
 
     @Override // androidx.appcompat.widget.C0225, android.widget.TextView, android.view.View
@@ -136,11 +136,11 @@ public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.On
     public void setExpandedFormat(boolean z) {
         if (this.f359 != z) {
             this.f359 = z;
-            C7799 c7799 = this.f368;
-            if (c7799 != null) {
-                MenuC7801 menuC7801 = c7799.f21228;
-                menuC7801.f21256 = true;
-                menuC7801.m13136(true);
+            C7800 c7800 = this.f368;
+            if (c7800 != null) {
+                MenuC7802 menuC7802 = c7800.f21225;
+                menuC7802.f21253 = true;
+                menuC7802.m13164(true);
             }
         }
     }
@@ -163,11 +163,11 @@ public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.On
             drawable.setBounds(0, 0, intrinsicWidth, i);
         }
         setCompoundDrawables(drawable, null, null, null);
-        m456();
+        m457();
     }
 
-    public void setItemInvoker(InterfaceC7800 interfaceC7800) {
-        this.f363 = interfaceC7800;
+    public void setItemInvoker(InterfaceC7801 interfaceC7801) {
+        this.f363 = interfaceC7801;
     }
 
     @Override // android.widget.TextView, android.view.View
@@ -176,66 +176,66 @@ public class ActionMenuItemView extends C0225 implements InterfaceC7786, View.On
         super.setPadding(i, i2, i3, i4);
     }
 
-    public void setPopupCallback(AbstractC7782 abstractC7782) {
-        this.f361 = abstractC7782;
+    public void setPopupCallback(AbstractC7783 abstractC7783) {
+        this.f361 = abstractC7783;
     }
 
     public void setTitle(CharSequence charSequence) {
         this.f369 = charSequence;
-        m456();
+        m457();
     }
 
-    @Override // p190.InterfaceC7786
+    @Override // p190.InterfaceC7787
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void mo453(C7799 c7799) {
-        this.f368 = c7799;
-        setIcon(c7799.getIcon());
-        setTitle(c7799.getTitleCondensed());
-        setId(c7799.f21247);
-        setVisibility(c7799.isVisible() ? 0 : 8);
-        setEnabled(c7799.isEnabled());
-        if (c7799.hasSubMenu() && this.f362 == null) {
+    public final void mo454(C7800 c7800) {
+        this.f368 = c7800;
+        setIcon(c7800.getIcon());
+        setTitle(c7800.getTitleCondensed());
+        setId(c7800.f21244);
+        setVisibility(c7800.isVisible() ? 0 : 8);
+        setEnabled(c7800.isEnabled());
+        if (c7800.hasSubMenu() && this.f362 == null) {
             this.f362 = new C0205(this);
         }
     }
 
     @Override // androidx.appcompat.widget.InterfaceC0201
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean mo454() {
+    public final boolean mo455() {
         return !TextUtils.isEmpty(getText()) && this.f368.getIcon() == null;
     }
 
     @Override // androidx.appcompat.widget.InterfaceC0201
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean mo455() {
+    public final boolean mo456() {
         return !TextUtils.isEmpty(getText());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void m456() {
+    public final void m457() {
         boolean z = true;
         boolean z2 = !TextUtils.isEmpty(this.f369);
-        if (this.f364 != null && ((this.f368.f21225 & 4) != 4 || (!this.f360 && !this.f359))) {
+        if (this.f364 != null && ((this.f368.f21222 & 4) != 4 || (!this.f360 && !this.f359))) {
             z = false;
         }
         boolean z3 = z2 & z;
         setText(z3 ? this.f369 : null);
-        CharSequence charSequence = this.f368.f21237;
+        CharSequence charSequence = this.f368.f21234;
         if (TextUtils.isEmpty(charSequence)) {
-            setContentDescription(z3 ? null : this.f368.f21239);
+            setContentDescription(z3 ? null : this.f368.f21236);
         } else {
             setContentDescription(charSequence);
         }
-        CharSequence charSequence2 = this.f368.f21236;
+        CharSequence charSequence2 = this.f368.f21233;
         if (TextUtils.isEmpty(charSequence2)) {
-            AbstractC0147.m600(this, z3 ? null : this.f368.f21239);
+            AbstractC0147.m601(this, z3 ? null : this.f368.f21236);
         } else {
-            AbstractC0147.m600(this, charSequence2);
+            AbstractC0147.m601(this, charSequence2);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final boolean m457() {
+    public final boolean m458() {
         Configuration configuration = getContext().getResources().getConfiguration();
         int i = configuration.screenWidthDp;
         int i2 = configuration.screenHeightDp;

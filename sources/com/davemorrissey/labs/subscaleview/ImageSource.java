@@ -3,12 +3,12 @@ package com.davemorrissey.labs.subscaleview;
 import android.graphics.Bitmap;
 import android.graphics.Rect;
 import android.net.Uri;
-import bsh.C2632;
+import bsh.C2633;
 import java.io.File;
 import java.io.UnsupportedEncodingException;
 import java.net.URLDecoder;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ImageSource {
     static final String ASSET_SCHEME = "file:///android_asset/";
@@ -40,7 +40,7 @@ public final class ImageSource {
         if (str != null) {
             return uri(ASSET_SCHEME.concat(str));
         }
-        C2632.m5298("Asset name must not be null");
+        C2633.m5343("Asset name must not be null");
         return null;
     }
 
@@ -48,7 +48,7 @@ public final class ImageSource {
         if (bitmap != null) {
             return new ImageSource(bitmap, false);
         }
-        C2632.m5298("Bitmap must not be null");
+        C2633.m5343("Bitmap must not be null");
         return null;
     }
 
@@ -56,7 +56,7 @@ public final class ImageSource {
         if (bitmap != null) {
             return new ImageSource(bitmap, true);
         }
-        C2632.m5298("Bitmap must not be null");
+        C2633.m5343("Bitmap must not be null");
         return null;
     }
 
@@ -75,7 +75,7 @@ public final class ImageSource {
 
     public static ImageSource uri(String str) {
         if (str == null) {
-            C2632.m5298("Uri must not be null");
+            C2633.m5343("Uri must not be null");
             return null;
         }
         if (!str.contains("://")) {
@@ -151,7 +151,7 @@ public final class ImageSource {
         if (uri != null) {
             return new ImageSource(uri);
         }
-        C2632.m5298("Uri must not be null");
+        C2633.m5343("Uri must not be null");
         return null;
     }
 

@@ -3,8 +3,8 @@ package net.bytebuddy.agent.builder;
 import androidx.activity.AbstractC0053;
 import androidx.fragment.app.C2308;
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
-import io.ktor.util.C4210;
+import bsh.C2633;
+import io.ktor.util.C4211;
 import java.io.File;
 import java.io.IOException;
 import java.io.NotSerializableException;
@@ -51,7 +51,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ByteBuddy;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.agent.builder.ResettableClassFileTransformer;
@@ -122,20 +122,19 @@ import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import p144.C7546;
-import p330.C8796;
-import p383.AbstractC9032;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface AgentBuilder {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface ClassFileBufferStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Default implements ClassFileBufferStrategy {
             RETAINING { // from class: net.bytebuddy.agent.builder.AgentBuilder.ClassFileBufferStrategy.Default.1
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.ClassFileBufferStrategy
@@ -166,29 +165,29 @@ public interface AgentBuilder {
         TypePool typePool(PoolStrategy poolStrategy, ClassFileLocator classFileLocator, @MaybeNull ClassLoader classLoader, String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Identified {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Extendable extends AgentBuilder, Identified {
             AgentBuilder asTerminalTransformation();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Narrowable extends Matchable<Narrowable>, Identified {
         }
 
         Extendable transform(Transformer transformer);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Ignored extends Matchable<Ignored>, AgentBuilder {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InjectionStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Disabled implements InjectionStrategy {
             INSTANCE;
 
@@ -198,7 +197,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class UsingInstrumentation implements InjectionStrategy {
             private final File folder;
@@ -230,7 +229,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum UsingJna implements InjectionStrategy {
             INSTANCE;
 
@@ -239,34 +238,34 @@ public interface AgentBuilder {
                 if (ClassInjector.UsingJna.isAvailable()) {
                     return new ClassInjector.UsingJna(classLoader, protectionDomain);
                 }
-                C5919.m11250("JNA-based injection is not available on the current VM");
+                C5925.m11311("JNA-based injection is not available on the current VM");
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum UsingReflection implements InjectionStrategy {
             INSTANCE;
 
             @Override // net.bytebuddy.agent.builder.AgentBuilder.InjectionStrategy
             public ClassInjector resolve(@MaybeNull ClassLoader classLoader, @MaybeNull ProtectionDomain protectionDomain) {
                 if (classLoader == null) {
-                    C5919.m11250("Cannot inject auxiliary class into bootstrap loader using reflection");
+                    C5925.m11311("Cannot inject auxiliary class into bootstrap loader using reflection");
                     return null;
                 }
                 if (ClassInjector.UsingReflection.isAvailable()) {
                     return new ClassInjector.UsingReflection(classLoader, protectionDomain);
                 }
-                C5919.m11250("Reflection-based injection is not available on the current VM");
+                C5925.m11311("Reflection-based injection is not available on the current VM");
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum UsingUnsafe implements InjectionStrategy {
             INSTANCE;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfFactory implements InjectionStrategy {
                 private final ClassInjector.UsingUnsafe.Factory factory;
@@ -297,7 +296,7 @@ public interface AgentBuilder {
                 if (ClassInjector.UsingUnsafe.isAvailable()) {
                     return new ClassInjector.UsingUnsafe(classLoader, protectionDomain);
                 }
-                C5919.m11250("Unsafe-based injection is not available on the current VM");
+                C5925.m11311("Unsafe-based injection is not available on the current VM");
                 return null;
             }
         }
@@ -305,7 +304,7 @@ public interface AgentBuilder {
         ClassInjector resolve(@MaybeNull ClassLoader classLoader, @MaybeNull ProtectionDomain protectionDomain);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Matchable<T extends Matchable<T>> {
         T and(RawMatcher rawMatcher);
 
@@ -324,10 +323,10 @@ public interface AgentBuilder {
         T or(ElementMatcher<? super TypeDescription> elementMatcher, ElementMatcher<? super ClassLoader> elementMatcher2, ElementMatcher<? super JavaModule> elementMatcher3);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface TypeStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Default implements TypeStrategy {
             REBASE { // from class: net.bytebuddy.agent.builder.AgentBuilder.TypeStrategy.Default.1
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.TypeStrategy
@@ -355,7 +354,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForBuildEntryPoint implements TypeStrategy {
             private final EntryPoint entryPoint;
@@ -472,13 +471,13 @@ public interface AgentBuilder {
 
     AgentBuilder with(ClassFileLocator classFileLocator);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface PoolStrategy {
         TypePool typePool(ClassFileLocator classFileLocator, @MaybeNull ClassLoader classLoader);
 
         TypePool typePool(ClassFileLocator classFileLocator, @MaybeNull ClassLoader classLoader, String str);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class WithTypePoolCache implements PoolStrategy {
             protected final TypePool.Default.WithLazyResolution.LazinessMode lazinessMode;
@@ -511,14 +510,14 @@ public interface AgentBuilder {
                 return new TypePool.LazyFacade(new TypePool.Default.WithLazyResolution(new TypePool.CacheProvider.Discriminating(ElementMatchers.is(str), new TypePool.CacheProvider.Simple(), locate(classLoader)), classFileLocator, this.readerMode, this.lazinessMode));
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Simple extends WithTypePoolCache {
                 private static final boolean ACCESS_CONTROLLER;
                 private static final ClassLoader BOOTSTRAP_MARKER;
                 private final ConcurrentMap<? super ClassLoader, TypePool.CacheProvider> cacheProviders;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum BootstrapMarkerAction implements PrivilegedAction<ClassLoader> {
                     INSTANCE;
 
@@ -609,7 +608,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Eager implements PoolStrategy {
             EXTENDED(TypePool.Default.ReaderMode.EXTENDED),
             FAST(TypePool.Default.ReaderMode.FAST);
@@ -631,7 +630,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ClassLoading implements PoolStrategy {
             EXTENDED(TypePool.Default.ReaderMode.EXTENDED),
             FAST(TypePool.Default.ReaderMode.FAST);
@@ -653,7 +652,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Default implements PoolStrategy {
             EXTENDED(TypePool.Default.ReaderMode.EXTENDED),
             FAST(TypePool.Default.ReaderMode.FAST);
@@ -675,7 +674,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ExtraLazy implements PoolStrategy {
             EXTENDED(TypePool.Default.ReaderMode.EXTENDED),
             FAST(TypePool.Default.ReaderMode.FAST);
@@ -698,26 +697,26 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface DescriptionStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class SuperTypeLoading implements DescriptionStrategy {
             private final DescriptionStrategy delegate;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Asynchronous implements DescriptionStrategy {
                 private final DescriptionStrategy delegate;
                 private final ExecutorService executorService;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ThreadSwitchingClassLoadingDelegate implements TypeDescription.SuperTypeLoading.ClassLoadingDelegate {
                     private final ExecutorService executorService;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class NotifyingClassLoadingAction implements Callable<Class<?>> {
                         private final ClassLoader classLoader;
@@ -761,11 +760,11 @@ public interface AgentBuilder {
                         }
 
                         public int hashCode() {
-                            return this.signal.hashCode() + ((this.classLoader.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name)) * 31);
+                            return this.signal.hashCode() + ((this.classLoader.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name)) * 31);
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class SimpleClassLoadingAction implements Callable<Class<?>> {
 
@@ -831,9 +830,9 @@ public interface AgentBuilder {
                         }
 
                         public int hashCode() {
-                            int iM11539 = AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
+                            int iM11572 = AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name);
                             ClassLoader classLoader = this.classLoader;
-                            return classLoader != null ? classLoader.hashCode() + iM11539 : iM11539;
+                            return classLoader != null ? classLoader.hashCode() + iM11572 : iM11572;
                         }
                     }
 
@@ -864,10 +863,10 @@ public interface AgentBuilder {
                                 }
                                 classLoader.wait();
                             } catch (ExecutionException e) {
-                                C8796.m14449(AbstractC0053.m156("Could not load ", str, " asynchronously"), e.getCause());
+                                C8791.m14473(AbstractC0053.m158("Could not load ", str, " asynchronously"), e.getCause());
                                 return null;
                             } catch (Exception e2) {
-                                C8796.m14449(AbstractC0053.m156("Could not load ", str, " asynchronously"), e2);
+                                C8791.m14473(AbstractC0053.m158("Could not load ", str, " asynchronously"), e2);
                                 return null;
                             }
                         }
@@ -907,7 +906,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class UnlockingClassLoadingDelegate implements TypeDescription.SuperTypeLoading.ClassLoadingDelegate {
                 private final CircularityLock circularityLock;
@@ -969,7 +968,7 @@ public interface AgentBuilder {
 
         boolean isLoadedFirst();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Default implements DescriptionStrategy {
             HYBRID(true) { // from class: net.bytebuddy.agent.builder.AgentBuilder.DescriptionStrategy.Default.1
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.DescriptionStrategy
@@ -1012,10 +1011,10 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InitializationStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Dispatcher {
             DynamicType.Builder<?> apply(DynamicType.Builder<?> builder);
 
@@ -1024,18 +1023,18 @@ public interface AgentBuilder {
 
         Dispatcher dispatcher();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class SelfInjection implements InitializationStrategy {
             protected final NexusAccessor nexusAccessor;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Dispatcher implements Dispatcher {
                 protected final int identification;
                 protected final NexusAccessor nexusAccessor;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class InjectingInitializer implements LoadedTypeInitializer {
                     private final Set<TypeDescription> auxiliaryTypes;
@@ -1064,7 +1063,7 @@ public interface AgentBuilder {
                     }
 
                     public int hashCode() {
-                        return this.classInjector.hashCode() + AbstractC6136.m11538(this.loadedTypeInitializers, (this.classFileLocator.hashCode() + ((this.auxiliaryTypes.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31)) * 31)) * 31, 31);
+                        return this.classInjector.hashCode() + AbstractC6183.m11571(this.loadedTypeInitializers, (this.classFileLocator.hashCode() + ((this.auxiliaryTypes.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31)) * 31)) * 31, 31);
                     }
 
                     @Override // net.bytebuddy.implementation.LoadedTypeInitializer
@@ -1129,10 +1128,10 @@ public interface AgentBuilder {
                 return this.nexusAccessor.hashCode() + (getClass().hashCode() * 31);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class Eager extends SelfInjection {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Dispatcher extends Dispatcher {
                     public Dispatcher(NexusAccessor nexusAccessor, int i) {
                         super(nexusAccessor, i);
@@ -1165,10 +1164,10 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class Lazy extends SelfInjection {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Dispatcher extends Dispatcher {
                     public Dispatcher(NexusAccessor nexusAccessor, int i) {
                         super(nexusAccessor, i);
@@ -1204,10 +1203,10 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class Split extends SelfInjection {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Dispatcher extends Dispatcher {
                     public Dispatcher(NexusAccessor nexusAccessor, int i) {
                         super(nexusAccessor, i);
@@ -1264,7 +1263,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Minimal implements InitializationStrategy, Dispatcher {
             INSTANCE;
 
@@ -1298,7 +1297,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements InitializationStrategy, Dispatcher {
             INSTANCE;
 
@@ -1318,7 +1317,7 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Default implements AgentBuilder {
         private static final boolean ACCESS_CONTROLLER;
@@ -1357,7 +1356,7 @@ public interface AgentBuilder {
         protected final TypeStrategy typeStrategy;
         protected final WarmupStrategy warmupStrategy;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.instrument.Instrumentation")
         public interface Dispatcher {
             @JavaDispatcher.Proxied("addTransformer")
@@ -1371,7 +1370,7 @@ public interface AgentBuilder {
             void setNativeMethodPrefix(Instrumentation instrumentation, ClassFileTransformer classFileTransformer, String str);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Ignoring extends Delegator.Matchable<Ignored> implements Ignored {
             private final RawMatcher rawMatcher;
@@ -1412,7 +1411,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Transformation {
 
@@ -1422,7 +1421,7 @@ public interface AgentBuilder {
             private final boolean terminal;
             private final List<Transformer> transformers;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class DifferentialMatcher implements RawMatcher {
                 private final ResettableClassFileTransformer classFileTransformer;
@@ -1447,7 +1446,7 @@ public interface AgentBuilder {
                 }
 
                 public int hashCode() {
-                    return this.classFileTransformer.hashCode() + AbstractC0053.m159(this.transformations, (this.ignoreMatcher.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
+                    return this.classFileTransformer.hashCode() + AbstractC0053.m160(this.transformations, (this.ignoreMatcher.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
                 }
 
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.RawMatcher
@@ -1469,7 +1468,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class SimpleMatcher implements RawMatcher {
                 private final RawMatcher ignoreMatcher;
@@ -1510,7 +1509,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class TransformerIterator implements Iterator<Transformer> {
 
                 @MaybeNull
@@ -1616,7 +1615,7 @@ public interface AgentBuilder {
             }
 
             public int hashCode() {
-                return AbstractC0053.m159(this.transformers, (this.matcher.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.terminal ? 1 : 0);
+                return AbstractC0053.m160(this.transformers, (this.matcher.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.terminal ? 1 : 0);
             }
 
             public boolean isTerminal() {
@@ -1624,7 +1623,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Transforming extends Delegator.Matchable<Identified.Narrowable> implements Identified.Extendable, Identified.Narrowable {
             private final RawMatcher rawMatcher;
@@ -1659,7 +1658,7 @@ public interface AgentBuilder {
             }
 
             public int hashCode() {
-                return Default.this.hashCode() + ((AbstractC0053.m159(this.transformers, (this.rawMatcher.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.terminal ? 1 : 0)) * 31);
+                return Default.this.hashCode() + ((AbstractC0053.m160(this.transformers, (this.rawMatcher.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.terminal ? 1 : 0)) * 31);
             }
 
             @Override // net.bytebuddy.agent.builder.AgentBuilder.Default.Delegator
@@ -1704,7 +1703,7 @@ public interface AgentBuilder {
             RedefinitionStrategy.ResubmissionStrategy.Installation installation;
             ResettableClassFileTransformer resettableClassFileTransformer;
             if (!this.circularityLock.acquire()) {
-                C5919.m11250("Could not acquire the circularity lock upon installation.");
+                C5925.m11311("Could not acquire the circularity lock upon installation.");
                 return null;
             }
             try {
@@ -1830,7 +1829,7 @@ public interface AgentBuilder {
             } catch (RuntimeException e) {
                 throw e;
             } catch (Exception e2) {
-                C8796.m14449("The Byte Buddy agent is not installed or not accessible", e2);
+                C8791.m14473("The Byte Buddy agent is not installed or not accessible", e2);
                 return null;
             }
         }
@@ -1921,7 +1920,7 @@ public interface AgentBuilder {
             }
             for (Class<?> cls : collection) {
                 if (cls.isPrimitive() || cls.isArray()) {
-                    C5919.m11249(AbstractC9032.m14590(cls, "Cannot warm up primitive or array type: "));
+                    C5925.m11310(AbstractC0053.m154(cls, "Cannot warm up primitive or array type: "));
                     return null;
                 }
             }
@@ -1933,7 +1932,7 @@ public interface AgentBuilder {
             return new Default(this.byteBuddy, this.listener, this.circularityLock, this.poolStrategy, this.typeStrategy, this.locationStrategy, this.classFileLocator, this.nativeMethodStrategy, this.warmupStrategy, this.transformerDecorator, this.initializationStrategy, this.redefinitionStrategy, this.redefinitionDiscoveryStrategy, this.redefinitionBatchAllocator, this.redefinitionListener, this.redefinitionResubmissionStrategy, this.injectionStrategy, this.lambdaInstrumentationStrategy, this.descriptionStrategy, this.fallbackStrategy, this.classFileBufferStrategy, new InstallationListener.Compound(this.installationListener, installationListener), this.ignoreMatcher, this.transformations);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class Delegator implements AgentBuilder {
             @Override // net.bytebuddy.agent.builder.AgentBuilder
             public AgentBuilder assureReadEdgeFromAndTo(Instrumentation instrumentation, Class<?>... clsArr) {
@@ -2007,7 +2006,7 @@ public interface AgentBuilder {
                 return materialize().with(byteBuddy);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class Matchable<S extends Matchable<S>> extends Delegator implements Matchable<S> {
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.Matchable
                 public S and(ElementMatcher<? super TypeDescription> elementMatcher, ElementMatcher<? super ClassLoader> elementMatcher2, ElementMatcher<? super JavaModule> elementMatcher3) {
@@ -2246,7 +2245,7 @@ public interface AgentBuilder {
             return new Transforming(rawMatcher, Collections.EMPTY_LIST, false);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Redefining extends Default implements RedefinitionListenable.WithoutBatchStrategy {
             public Redefining(ByteBuddy byteBuddy, Listener listener, CircularityLock circularityLock, PoolStrategy poolStrategy, TypeStrategy typeStrategy, LocationStrategy locationStrategy, ClassFileLocator classFileLocator, NativeMethodStrategy nativeMethodStrategy, WarmupStrategy warmupStrategy, TransformerDecorator transformerDecorator, InitializationStrategy initializationStrategy, RedefinitionStrategy redefinitionStrategy, RedefinitionStrategy.DiscoveryStrategy discoveryStrategy, RedefinitionStrategy.BatchAllocator batchAllocator, RedefinitionStrategy.Listener listener2, RedefinitionStrategy.ResubmissionStrategy resubmissionStrategy, InjectionStrategy injectionStrategy, LambdaInstrumentationStrategy lambdaInstrumentationStrategy, DescriptionStrategy descriptionStrategy, FallbackStrategy fallbackStrategy, ClassFileBufferStrategy classFileBufferStrategy, InstallationListener installationListener, RawMatcher rawMatcher, List<Transformation> list) {
                 super(byteBuddy, listener, circularityLock, poolStrategy, typeStrategy, locationStrategy, classFileLocator, nativeMethodStrategy, warmupStrategy, transformerDecorator, initializationStrategy, redefinitionStrategy, discoveryStrategy, batchAllocator, listener2, resubmissionStrategy, injectionStrategy, lambdaInstrumentationStrategy, descriptionStrategy, fallbackStrategy, classFileBufferStrategy, installationListener, rawMatcher, list);
@@ -2267,7 +2266,7 @@ public interface AgentBuilder {
                 if (this.redefinitionStrategy.isEnabled()) {
                     return new Redefining(this.byteBuddy, this.listener, this.circularityLock, this.poolStrategy, this.typeStrategy, this.locationStrategy, this.classFileLocator, this.nativeMethodStrategy, this.warmupStrategy, this.transformerDecorator, this.initializationStrategy, this.redefinitionStrategy, this.redefinitionDiscoveryStrategy, this.redefinitionBatchAllocator, new RedefinitionStrategy.Listener.Compound(this.redefinitionListener, listener), this.redefinitionResubmissionStrategy, this.injectionStrategy, this.lambdaInstrumentationStrategy, this.descriptionStrategy, this.fallbackStrategy, this.classFileBufferStrategy, this.installationListener, this.ignoreMatcher, this.transformations);
                 }
-                C5919.m11250("Cannot set redefinition listener when redefinition is disabled");
+                C5925.m11311("Cannot set redefinition listener when redefinition is disabled");
                 return null;
             }
 
@@ -2276,11 +2275,11 @@ public interface AgentBuilder {
                 if (this.redefinitionStrategy.isEnabled()) {
                     return new WithResubmission(resubmissionScheduler, RedefinitionListenable.ResubmissionOnErrorMatcher.Trivial.NON_MATCHING, RedefinitionListenable.ResubmissionImmediateMatcher.Trivial.NON_MATCHING);
                 }
-                C5919.m11250("Cannot enable resubmission when redefinition is disabled");
+                C5925.m11311("Cannot enable resubmission when redefinition is disabled");
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class WithResubmission extends Delegator implements RedefinitionListenable.WithResubmissionSpecification {
                 private final RedefinitionListenable.ResubmissionImmediateMatcher resubmissionImmediateMatcher;
                 private final RedefinitionListenable.ResubmissionOnErrorMatcher resubmissionOnErrorMatcher;
@@ -2376,7 +2375,7 @@ public interface AgentBuilder {
                 if (this.redefinitionStrategy.isEnabled()) {
                     return new Redefining(this.byteBuddy, this.listener, this.circularityLock, this.poolStrategy, this.typeStrategy, this.locationStrategy, this.classFileLocator, this.nativeMethodStrategy, this.warmupStrategy, this.transformerDecorator, this.initializationStrategy, this.redefinitionStrategy, discoveryStrategy, this.redefinitionBatchAllocator, this.redefinitionListener, this.redefinitionResubmissionStrategy, this.injectionStrategy, this.lambdaInstrumentationStrategy, this.descriptionStrategy, this.fallbackStrategy, this.classFileBufferStrategy, this.installationListener, this.ignoreMatcher, this.transformations);
                 }
-                C5919.m11250("Cannot set redefinition discovery strategy when redefinition is disabled");
+                C5925.m11311("Cannot set redefinition discovery strategy when redefinition is disabled");
                 return null;
             }
 
@@ -2385,7 +2384,7 @@ public interface AgentBuilder {
                 if (this.redefinitionStrategy.isEnabled()) {
                     return new Redefining(this.byteBuddy, this.listener, this.circularityLock, this.poolStrategy, this.typeStrategy, this.locationStrategy, this.classFileLocator, this.nativeMethodStrategy, this.warmupStrategy, this.transformerDecorator, this.initializationStrategy, this.redefinitionStrategy, this.redefinitionDiscoveryStrategy, batchAllocator, this.redefinitionListener, this.redefinitionResubmissionStrategy, this.injectionStrategy, this.lambdaInstrumentationStrategy, this.descriptionStrategy, this.fallbackStrategy, this.classFileBufferStrategy, this.installationListener, this.ignoreMatcher, this.transformations);
                 }
-                C5919.m11250("Cannot set redefinition batch allocator when redefinition is disabled");
+                C5925.m11311("Cannot set redefinition batch allocator when redefinition is disabled");
                 return null;
             }
         }
@@ -2405,10 +2404,10 @@ public interface AgentBuilder {
             return doInstall(instrumentation, rawMatcher, patchMode.toHandler(resettableClassFileTransformer));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface NativeMethodStrategy {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForPrefix implements NativeMethodStrategy {
                 private final String prefix;
@@ -2421,7 +2420,7 @@ public interface AgentBuilder {
                     if (str.length() != 0) {
                         return new ForPrefix(str);
                     }
-                    C5919.m11249("A method name prefix must not be the empty string");
+                    C5925.m11310("A method name prefix must not be the empty string");
                     return null;
                 }
 
@@ -2430,7 +2429,7 @@ public interface AgentBuilder {
                     if (Default.DISPATCHER.isNativeMethodPrefixSupported(instrumentation)) {
                         Default.DISPATCHER.setNativeMethodPrefix(instrumentation, classFileTransformer, this.prefix);
                     } else {
-                        C4210.m8614(instrumentation, "A prefix for native methods is not supported: ");
+                        C4211.m8604(instrumentation, "A prefix for native methods is not supported: ");
                     }
                 }
 
@@ -2455,7 +2454,7 @@ public interface AgentBuilder {
 
             MethodNameTransformer resolve();
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Disabled implements NativeMethodStrategy {
                 INSTANCE;
 
@@ -2614,7 +2613,7 @@ public interface AgentBuilder {
             this.transformations = list;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ExecutingTransformer extends ResettableClassFileTransformer.AbstractBase {
             private static final boolean ACCESS_CONTROLLER;
             protected static final Factory FACTORY;
@@ -2640,10 +2639,10 @@ public interface AgentBuilder {
             private final List<Transformation> transformations;
             private final TypeStrategy typeStrategy;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Factory {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum CreationAction implements PrivilegedAction<Factory> {
                     INSTANCE;
 
@@ -2657,7 +2656,7 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForJava9CapableVm implements Factory {
                     private final Constructor<? extends ResettableClassFileTransformer> executingTransformer;
@@ -2682,19 +2681,19 @@ public interface AgentBuilder {
                         try {
                             return this.executingTransformer.newInstance(byteBuddy, listener, poolStrategy, typeStrategy, locationStrategy, classFileLocator, nativeMethodStrategy, initializationStrategy, injectionStrategy, lambdaInstrumentationStrategy, descriptionStrategy, fallbackStrategy, classFileBufferStrategy, installationListener, rawMatcher, resubmissionEnforcer, list, circularityLock);
                         } catch (IllegalAccessException e) {
-                            C5553.m10828("Cannot access ", this.executingTransformer, e);
+                            C5554.m10885("Cannot access ", this.executingTransformer, e);
                             return null;
                         } catch (InstantiationException e2) {
-                            C5553.m10828("Cannot instantiate ", this.executingTransformer.getDeclaringClass(), e2);
+                            C5554.m10885("Cannot instantiate ", this.executingTransformer.getDeclaringClass(), e2);
                             return null;
                         } catch (InvocationTargetException e3) {
-                            C8796.m14449("Cannot invoke " + this.executingTransformer, e3.getTargetException());
+                            C8791.m14473("Cannot invoke " + this.executingTransformer, e3.getTargetException());
                             return null;
                         }
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum ForLegacyVm implements Factory {
                     INSTANCE;
 
@@ -2707,7 +2706,7 @@ public interface AgentBuilder {
                 ResettableClassFileTransformer make(ByteBuddy byteBuddy, Listener listener, PoolStrategy poolStrategy, TypeStrategy typeStrategy, LocationStrategy locationStrategy, ClassFileLocator classFileLocator, NativeMethodStrategy nativeMethodStrategy, InitializationStrategy initializationStrategy, InjectionStrategy injectionStrategy, LambdaInstrumentationStrategy lambdaInstrumentationStrategy, DescriptionStrategy descriptionStrategy, FallbackStrategy fallbackStrategy, ClassFileBufferStrategy classFileBufferStrategy, InstallationListener installationListener, RawMatcher rawMatcher, RedefinitionStrategy.ResubmissionEnforcer resubmissionEnforcer, List<Transformation> list, CircularityLock circularityLock);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class Java9CapableVmDispatcher implements PrivilegedAction<byte[]> {
                 private final byte[] binaryRepresentation;
@@ -2878,7 +2877,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class LegacyVmDispatcher implements PrivilegedAction<byte[]> {
                 private final byte[] binaryRepresentation;
@@ -3202,16 +3201,16 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface WarmupStrategy {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Enabled implements WarmupStrategy {
                 private static final Dispatcher DISPATCHER = (Dispatcher) Default.doPrivileged(JavaDispatcher.of(Dispatcher.class));
                 private final Set<Class<?>> types;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @JavaDispatcher.Proxied("java.lang.instrument.ClassFileTransformer")
                 public interface Dispatcher {
                     @MaybeNull
@@ -3354,7 +3353,7 @@ public interface AgentBuilder {
 
             WarmupStrategy with(Collection<Class<?>> collection);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum NoOp implements WarmupStrategy {
                 INSTANCE;
 
@@ -3370,10 +3369,10 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface RawMatcher {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForLoadState implements RawMatcher {
             LOADED(false),
             UNLOADED(true);
@@ -3390,7 +3389,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForResolvableTypes implements RawMatcher {
             INSTANCE;
 
@@ -3407,7 +3406,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Inversion implements RawMatcher {
             private final RawMatcher matcher;
@@ -3433,7 +3432,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Trivial implements RawMatcher {
             MATCHING(true),
             NON_MATCHING(false);
@@ -3452,7 +3451,7 @@ public interface AgentBuilder {
 
         boolean matches(TypeDescription typeDescription, @MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule, @MaybeNull Class<?> cls, @MaybeNull ProtectionDomain protectionDomain);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForElementMatchers implements RawMatcher {
             private final ElementMatcher<? super ClassLoader> classLoaderMatcher;
@@ -3477,7 +3476,7 @@ public interface AgentBuilder {
             }
 
             public int hashCode() {
-                return this.moduleMatcher.hashCode() + AbstractC2442.m4576(this.classLoaderMatcher, AbstractC2442.m4576(this.typeMatcher, getClass().hashCode() * 31, 31), 31);
+                return this.moduleMatcher.hashCode() + AbstractC2442.m4586(this.classLoaderMatcher, AbstractC2442.m4586(this.typeMatcher, getClass().hashCode() * 31, 31), 31);
             }
 
             @Override // net.bytebuddy.agent.builder.AgentBuilder.RawMatcher
@@ -3494,7 +3493,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Conjunction implements RawMatcher {
             private final List<RawMatcher> matchers;
@@ -3547,7 +3546,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Disjunction implements RawMatcher {
             private final List<RawMatcher> matchers;
@@ -3601,7 +3600,7 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum RedefinitionStrategy {
         DISABLED(0 == true ? 1 : 0, 0 == true ? 1 : 0) { // from class: net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy.1
             @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy
@@ -3624,7 +3623,7 @@ public interface AgentBuilder {
                 if (instrumentation.isRedefineClassesSupported()) {
                     return;
                 }
-                C7546.m12745(instrumentation, "Cannot apply redefinition on ");
+                C7547.m12774(instrumentation, "Cannot apply redefinition on ");
             }
 
             @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy
@@ -3638,7 +3637,7 @@ public interface AgentBuilder {
                 if (RedefinitionStrategy.DISPATCHER.isRetransformClassesSupported(instrumentation)) {
                     return;
                 }
-                C7546.m12745(instrumentation, "Cannot apply retransformation on ");
+                C7547.m12774(instrumentation, "Cannot apply retransformation on ");
             }
 
             @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy
@@ -3651,7 +3650,7 @@ public interface AgentBuilder {
         private final boolean enabled;
         private final boolean retransforming;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class Collector {
             protected final CircularityLock circularityLock;
             private final DescriptionStrategy descriptionStrategy;
@@ -3662,7 +3661,7 @@ public interface AgentBuilder {
             private final PoolStrategy poolStrategy;
             protected final List<Class<?>> types = new ArrayList();
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForRedefinition extends Collector {
                 public ForRedefinition(RawMatcher rawMatcher, PoolStrategy poolStrategy, LocationStrategy locationStrategy, DescriptionStrategy descriptionStrategy, Listener listener, FallbackStrategy fallbackStrategy, CircularityLock circularityLock) {
                     super(rawMatcher, poolStrategy, locationStrategy, descriptionStrategy, listener, fallbackStrategy, circularityLock);
@@ -3710,7 +3709,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForRetransformation extends Collector {
                 public ForRetransformation(RawMatcher rawMatcher, PoolStrategy poolStrategy, LocationStrategy locationStrategy, DescriptionStrategy descriptionStrategy, Listener listener, FallbackStrategy fallbackStrategy, CircularityLock circularityLock) {
                     super(rawMatcher, poolStrategy, locationStrategy, descriptionStrategy, listener, fallbackStrategy, circularityLock);
@@ -3730,7 +3729,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class PrependableIterator implements Iterator<List<Class<?>>> {
                 private final List<Iterator<? extends List<Class<?>>>> backlog = new ArrayList();
                 private Iterator<? extends List<Class<?>>> current;
@@ -3850,7 +3849,7 @@ public interface AgentBuilder {
             public abstract void doApply(Instrumentation instrumentation, List<Class<?>> list);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.instrument.Instrumentation")
         public interface Dispatcher {
             @JavaDispatcher.Proxied("isModifiableClass")
@@ -3864,10 +3863,10 @@ public interface AgentBuilder {
             void retransformClasses(Instrumentation instrumentation, Class<?>[] clsArr);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ResubmissionEnforcer {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Disabled implements ResubmissionEnforcer {
                 INSTANCE;
 
@@ -3880,10 +3879,10 @@ public interface AgentBuilder {
             boolean isEnforced(String str, @MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule, @MaybeNull Class<?> cls);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ResubmissionStrategy {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Disabled implements ResubmissionStrategy {
                 INSTANCE;
 
@@ -3893,14 +3892,14 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Enabled implements ResubmissionStrategy {
                 private final RedefinitionListenable.ResubmissionImmediateMatcher resubmissionImmediateMatcher;
                 private final RedefinitionListenable.ResubmissionOnErrorMatcher resubmissionOnErrorMatcher;
                 private final ResubmissionScheduler resubmissionScheduler;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class LookupKey {
 
                     @MaybeNull
@@ -3933,7 +3932,7 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ResubmissionInstallationListener extends InstallationListener.Adapter implements Runnable {
 
                     @MaybeNull
@@ -4111,13 +4110,13 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Resubmitter extends Listener.Adapter implements ResubmissionEnforcer {
                     private final RedefinitionListenable.ResubmissionImmediateMatcher resubmissionImmediateMatcher;
                     private final RedefinitionListenable.ResubmissionOnErrorMatcher resubmissionOnErrorMatcher;
                     private final ConcurrentMap<StorageKey, Set<String>> types;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class ConcurrentHashSet<T> extends AbstractSet<T> {
                         private final ConcurrentMap<T, Boolean> delegate = new ConcurrentHashMap();
 
@@ -4176,7 +4175,7 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class StorageKey extends WeakReference<ClassLoader> {
                     private final int hashCode;
 
@@ -4220,7 +4219,7 @@ public interface AgentBuilder {
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy.ResubmissionStrategy
                 public Installation apply(Instrumentation instrumentation, PoolStrategy poolStrategy, LocationStrategy locationStrategy, DescriptionStrategy descriptionStrategy, FallbackStrategy fallbackStrategy, Listener listener, InstallationListener installationListener, CircularityLock circularityLock, RawMatcher rawMatcher, RedefinitionStrategy redefinitionStrategy, BatchAllocator batchAllocator, Listener listener2) {
                     if (!this.resubmissionScheduler.isAlive()) {
-                        C2308.m4344(this.resubmissionScheduler, "Resubmission scheduler ", " is not alive");
+                        C2308.m4354(this.resubmissionScheduler, "Resubmission scheduler ", " is not alive");
                         return null;
                     }
                     ConcurrentHashMap concurrentHashMap = new ConcurrentHashMap();
@@ -4244,7 +4243,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Installation {
                 private final InstallationListener installationListener;
@@ -4380,11 +4379,11 @@ public interface AgentBuilder {
 
         public abstract Collector make(PoolStrategy poolStrategy, LocationStrategy locationStrategy, DescriptionStrategy descriptionStrategy, FallbackStrategy fallbackStrategy, Listener listener, RawMatcher rawMatcher, CircularityLock circularityLock);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface BatchAllocator {
             public static final int FIRST_BATCH = 0;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForFixedSize implements BatchAllocator {
                 private final int size;
@@ -4400,7 +4399,7 @@ public interface AgentBuilder {
                     if (i == 0) {
                         return ForTotal.INSTANCE;
                     }
-                    C5919.m11249(AbstractC6136.m11556(i, "Cannot define a batch with a negative size: "));
+                    C5925.m11310(AbstractC6183.m11588(i, "Cannot define a batch with a negative size: "));
                     return null;
                 }
 
@@ -4427,7 +4426,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ForTotal implements BatchAllocator {
                 INSTANCE;
 
@@ -4437,7 +4436,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Partitioning implements BatchAllocator {
                 private final int parts;
@@ -4450,7 +4449,7 @@ public interface AgentBuilder {
                     if (i >= 1) {
                         return new Partitioning(i);
                     }
-                    C5919.m11249(AbstractC6136.m11556(i, "A batch size must be positive: "));
+                    C5925.m11310(AbstractC6183.m11588(i, "A batch size must be positive: "));
                     return null;
                 }
 
@@ -4487,20 +4486,20 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Slicing implements BatchAllocator {
                 private final BatchAllocator batchAllocator;
                 private final int maximum;
                 private final int minimum;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class SlicingIterable implements Iterable<List<Class<?>>> {
                     private final Iterable<? extends List<Class<?>>> iterable;
                     private final int maximum;
                     private final int minimum;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class SlicingIterator implements Iterator<List<Class<?>>> {
                         private List<Class<?>> buffer = new ArrayList();
                         private final Iterator<? extends List<Class<?>>> iterator;
@@ -4575,13 +4574,13 @@ public interface AgentBuilder {
 
                 public static BatchAllocator withinRange(int i, int i2, BatchAllocator batchAllocator) {
                     if (i <= 0) {
-                        C5919.m11249(AbstractC6136.m11556(i, "Minimum must be a positive number: "));
+                        C5925.m11310(AbstractC6183.m11588(i, "Minimum must be a positive number: "));
                         return null;
                     }
                     if (i <= i2) {
                         return new Slicing(i, i2, batchAllocator);
                     }
-                    C5919.m11249(AbstractC6136.m11559(i, i2, "Minimum must not be bigger than maximum: ", " >"));
+                    C5925.m11310(AbstractC6183.m11591(i, i2, "Minimum must not be bigger than maximum: ", " >"));
                     return null;
                 }
 
@@ -4608,7 +4607,7 @@ public interface AgentBuilder {
 
             Iterable<? extends List<Class<?>>> batch(List<Class<?>> list);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForMatchedGrouping implements BatchAllocator {
                 private final Collection<? extends ElementMatcher<? super TypeDescription>> matchers;
@@ -4682,14 +4681,14 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface DiscoveryStrategy {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Reiterating implements DiscoveryStrategy {
                 INSTANCE;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ReiteratingIterable implements Iterable<Iterable<Class<?>>> {
                     private final Instrumentation instrumentation;
@@ -4715,7 +4714,7 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ReiteratingIterator implements Iterator<Iterable<Class<?>>> {
                     private final Instrumentation instrumentation;
                     private final Set<Class<?>> processed = new HashSet();
@@ -4744,7 +4743,7 @@ public interface AgentBuilder {
                     @Override // java.util.Iterator
                     public Iterable<Class<?>> next() {
                         if (!hasNext()) {
-                            C2632.m5291();
+                            C2633.m5336();
                             return null;
                         }
                         try {
@@ -4760,11 +4759,11 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum WithSortOrderAssumption implements DiscoveryStrategy {
                     INSTANCE;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class OrderedReiteratingIterable implements Iterable<Iterable<Class<?>>> {
                         private final Instrumentation instrumentation;
@@ -4790,7 +4789,7 @@ public interface AgentBuilder {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class OrderedReiteratingIterator implements Iterator<Iterable<Class<?>>> {
                         private int index = 0;
                         private final Instrumentation instrumentation;
@@ -4816,7 +4815,7 @@ public interface AgentBuilder {
                         @Override // java.util.Iterator
                         public Iterable<Class<?>> next() {
                             if (!hasNext()) {
-                                C2632.m5291();
+                                C2633.m5336();
                                 return null;
                             }
                             try {
@@ -4844,7 +4843,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum SinglePass implements DiscoveryStrategy {
                 INSTANCE;
 
@@ -4856,7 +4855,7 @@ public interface AgentBuilder {
 
             Iterable<Iterable<Class<?>>> resolve(Instrumentation instrumentation);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Explicit implements DiscoveryStrategy {
                 private final Set<Class<?>> types;
@@ -4887,10 +4886,10 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ResubmissionScheduler {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class AtFixedRate implements ResubmissionScheduler {
                 private final ScheduledExecutorService scheduledExecutorService;
@@ -4933,7 +4932,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum NoOp implements ResubmissionScheduler {
                 INSTANCE;
 
@@ -4948,7 +4947,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class WithFixedDelay implements ResubmissionScheduler {
                 private final ScheduledExecutorService scheduledExecutorService;
@@ -4995,10 +4994,10 @@ public interface AgentBuilder {
 
             Cancelable schedule(Runnable runnable);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Cancelable {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForFuture implements Cancelable {
                     private final Future<?> future;
@@ -5026,7 +5025,7 @@ public interface AgentBuilder {
 
                 void cancel();
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum NoOp implements Cancelable {
                     INSTANCE;
 
@@ -5037,10 +5036,10 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Listener {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class BatchReallocator extends Adapter {
                 private final BatchAllocator batchAllocator;
@@ -5075,7 +5074,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Pausing extends Adapter {
                 private final long value;
@@ -5091,7 +5090,7 @@ public interface AgentBuilder {
                     if (j == 0) {
                         return NoOp.INSTANCE;
                     }
-                    C5919.m11249(AbstractC2442.m4572(j, "Cannot sleep for a non-positive amount of time: "));
+                    C5925.m11310(AbstractC2442.m4583(j, "Cannot sleep for a non-positive amount of time: "));
                     return null;
                 }
 
@@ -5120,13 +5119,13 @@ public interface AgentBuilder {
                             Thread.sleep(this.value);
                         } catch (InterruptedException e) {
                             Thread.currentThread().interrupt();
-                            C2632.m5292(e);
+                            C2633.m5337(e);
                         }
                     }
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class StreamWriting implements Listener {
                 private final PrintStream printStream;
@@ -5180,17 +5179,17 @@ public interface AgentBuilder {
 
             Iterable<? extends List<Class<?>>> onError(int i, List<Class<?>> list, Throwable th, List<Class<?>> list2);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Compound implements Listener {
                 private final List<Listener> listeners;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class CompoundIterable implements Iterable<List<Class<?>>> {
                     private final List<Iterable<? extends List<Class<?>>>> iterables;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class CompoundIterator implements Iterator<List<Class<?>>> {
                         private final List<Iterable<? extends List<Class<?>>>> backlog;
 
@@ -5312,7 +5311,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Adapter implements Listener {
                 public boolean equals(@MaybeNull Object obj) {
@@ -5340,7 +5339,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ErrorEscalating implements Listener {
                 FAIL_FAST { // from class: net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy.Listener.ErrorEscalating.1
                     @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy.Listener
@@ -5358,7 +5357,7 @@ public interface AgentBuilder {
                         if (map.isEmpty()) {
                             return;
                         }
-                        C7546.m12745(map, "Could not transform any of ");
+                        C7547.m12774(map, "Could not transform any of ");
                     }
 
                     @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionStrategy.Listener
@@ -5372,7 +5371,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum NoOp implements Listener {
                 INSTANCE;
 
@@ -5390,7 +5389,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Yielding implements Listener {
                 INSTANCE;
 
@@ -5413,15 +5412,15 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface CircularityLock {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class WithInnerClassLoadingLock implements CircularityLock {
             protected static final int DEFAULT_SIZE = 100;
             private final TrivialLock[] lock;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class TrivialLock {
                 protected boolean locked;
             }
@@ -5470,7 +5469,7 @@ public interface AgentBuilder {
 
         void release();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Default extends WithInnerClassLoadingLock {
             private final ConcurrentMap<Thread, Boolean> threads;
 
@@ -5499,7 +5498,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Global extends WithInnerClassLoadingLock {
             private final Lock lock;
@@ -5559,7 +5558,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Inactive implements CircularityLock {
             INSTANCE;
 
@@ -5574,10 +5573,10 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface FallbackStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Simple implements FallbackStrategy {
             ENABLED(true),
             DISABLED(false);
@@ -5596,7 +5595,7 @@ public interface AgentBuilder {
 
         boolean isFallback(Class<?> cls, Throwable th);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ByThrowableType implements FallbackStrategy {
             private final Set<? extends Class<? extends Throwable>> types;
@@ -5639,7 +5638,7 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum LambdaInstrumentationStrategy {
         ENABLED { // from class: net.bytebuddy.agent.builder.AgentBuilder.LambdaInstrumentationStrategy.1
             @Override // net.bytebuddy.agent.builder.AgentBuilder.LambdaInstrumentationStrategy
@@ -5679,7 +5678,7 @@ public interface AgentBuilder {
         	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
          */
         /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class LambdaMetafactoryFactory implements ByteCodeAppender {
             private static final /* synthetic */ LambdaMetafactoryFactory[] $VALUES;
             public static final LambdaMetafactoryFactory ALTERNATIVE;
@@ -5688,10 +5687,10 @@ public interface AgentBuilder {
             private final int localVariableLength;
             private final int stackSize;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Loader {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum Unavailable implements Loader {
                     INSTANCE;
 
@@ -5711,7 +5710,7 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum UsingMethodHandleLookup implements Loader {
                     INSTANCE;
 
@@ -5810,7 +5809,7 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum UsingUnsafe implements Loader {
                     JDK_INTERNAL_MISC_UNSAFE("jdk/internal/misc/Unsafe"),
                     SUN_MISC_UNSAFE("sun/misc/Unsafe");
@@ -5823,7 +5822,7 @@ public interface AgentBuilder {
 
                     @Override // net.bytebuddy.agent.builder.AgentBuilder.LambdaInstrumentationStrategy.LambdaMetafactoryFactory.Loader
                     public void apply(MethodVisitor methodVisitor) {
-                        methodVisitor.visitMethodInsn(184, this.type, "getUnsafe", AbstractC0053.m146(new StringBuilder("()L"), this.type, ";"), false);
+                        methodVisitor.visitMethodInsn(184, this.type, "getUnsafe", AbstractC0053.m151(new StringBuilder("()L"), this.type, ";"), false);
                         methodVisitor.visitVarInsn(58, 11);
                         methodVisitor.visitVarInsn(25, 11);
                         methodVisitor.visitVarInsn(25, 0);
@@ -6175,7 +6174,7 @@ public interface AgentBuilder {
                 try {
                     ClassReloadingStrategy.of(instrumentation).reset(Class.forName("java.lang.invoke.LambdaMetafactory"));
                 } catch (Exception e) {
-                    C8796.m14449("Could not release lambda transformer", e);
+                    C8791.m14473("Could not release lambda transformer", e);
                 }
             }
         }
@@ -6188,7 +6187,7 @@ public interface AgentBuilder {
 
         public abstract boolean isInstrumented(@MaybeNull Class<?> cls);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class LambdaInstanceFactory {
             private static final String FIELD_PREFIX = "arg$";
@@ -6277,7 +6276,7 @@ public interface AgentBuilder {
                 return bytes;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class LambdaMethodImplementation implements Implementation {
                 private final JavaConstant.MethodType specializedLambdaMethod;
@@ -6307,10 +6306,10 @@ public interface AgentBuilder {
                 }
 
                 public int hashCode() {
-                    return this.specializedLambdaMethod.hashCode() + ((this.targetMethod.hashCode() + AbstractC2442.m4574(this.targetType, getClass().hashCode() * 31, 31)) * 31);
+                    return this.specializedLambdaMethod.hashCode() + ((this.targetMethod.hashCode() + AbstractC2442.m4584(this.targetType, getClass().hashCode() * 31, 31)) * 31);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Appender implements ByteCodeAppender {
                     private static final Dispatcher LOOKUP_DATA_DISPATCHER = dispatcher();
@@ -6377,13 +6376,13 @@ public interface AgentBuilder {
                     }
 
                     public int hashCode() {
-                        return this.dispatcher.hashCode() + AbstractC0053.m159(this.declaredFields, (this.specializedLambdaMethod.hashCode() + AbstractC2442.m4557(this.targetMethod, getClass().hashCode() * 31, 31)) * 31, 31);
+                        return this.dispatcher.hashCode() + AbstractC0053.m160(this.declaredFields, (this.specializedLambdaMethod.hashCode() + AbstractC2442.m4567(this.targetMethod, getClass().hashCode() * 31, 31)) * 31, 31);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface Dispatcher {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public enum UsingDirectInvocation implements Dispatcher {
                             INSTANCE;
 
@@ -6402,7 +6401,7 @@ public interface AgentBuilder {
 
                         StackManipulation invoke(MethodDescription methodDescription);
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class UsingMethodHandle extends StackManipulation.AbstractBase implements Dispatcher {
                             private final MethodDescription.InDefinedShape invokeExact;
@@ -6447,13 +6446,13 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class BridgeMethodImplementation implements Implementation {
                 private final JavaConstant.MethodType lambdaMethod;
                 private final String lambdaMethodName;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Appender implements ByteCodeAppender {
                     private final Implementation.SpecialMethodInvocation bridgeTargetInvocation;
@@ -6503,7 +6502,7 @@ public interface AgentBuilder {
                 }
 
                 public int hashCode() {
-                    return this.lambdaMethod.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.lambdaMethodName);
+                    return this.lambdaMethod.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.lambdaMethodName);
                 }
 
                 @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -6512,13 +6511,13 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ConstructorImplementation implements Implementation {
                 INSTANCE;
 
                 private final transient MethodDescription.InDefinedShape objectConstructor = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Object.class).getDeclaredMethods().filter(ElementMatchers.isConstructor()).getOnly();
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Appender implements ByteCodeAppender {
                     private final List<FieldDescription.InDefinedShape> declaredFields;
@@ -6566,11 +6565,11 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum FactoryImplementation implements Implementation {
                 INSTANCE;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Appender implements ByteCodeAppender {
                     private final TypeDescription instrumentedType;
@@ -6607,7 +6606,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class SerializationImplementation implements Implementation {
                 private final JavaConstant.MethodType lambdaMethod;
@@ -6636,7 +6635,7 @@ public interface AgentBuilder {
                         }
                         return new ByteCodeAppender.Simple(new StackManipulation.Compound(TypeCreation.of(typeDescriptionOf), Duplication.SINGLE, ClassConstant.of(this.targetType), new TextConstant(this.lambdaType.getInternalName()), new TextConstant(this.lambdaMethodName), new TextConstant(this.lambdaMethod.getDescriptor()), IntegerConstant.forValue(this.targetMethod.getHandleType().getIdentifier()), new TextConstant(this.targetMethod.getOwnerType().getInternalName()), new TextConstant(this.targetMethod.getName()), new TextConstant(this.targetMethod.getDescriptor()), new TextConstant(this.specializedMethod.getDescriptor()), ArrayFactory.forType(TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Object.class)).withValues(arrayList), MethodInvocation.invoke((MethodDescription.InDefinedShape) typeDescriptionOf.getDeclaredMethods().filter(ElementMatchers.isConstructor()).getOnly()), MethodReturn.REFERENCE));
                     } catch (ClassNotFoundException e) {
-                        C8796.m14449("Cannot find class for lambda serialization", e);
+                        C8791.m14473("Cannot find class for lambda serialization", e);
                         return null;
                     }
                 }
@@ -6653,7 +6652,7 @@ public interface AgentBuilder {
                 }
 
                 public int hashCode() {
-                    return this.specializedMethod.hashCode() + ((this.targetMethod.hashCode() + ((this.lambdaMethod.hashCode() + AbstractC6136.m11539(AbstractC2442.m4574(this.lambdaType, AbstractC2442.m4574(this.targetType, getClass().hashCode() * 31, 31), 31), 31, this.lambdaMethodName)) * 31)) * 31);
+                    return this.specializedMethod.hashCode() + ((this.targetMethod.hashCode() + ((this.lambdaMethod.hashCode() + AbstractC6183.m11572(AbstractC2442.m4584(this.lambdaType, AbstractC2442.m4584(this.targetType, getClass().hashCode() * 31, 31), 31), 31, this.lambdaMethodName)) * 31)) * 31);
                 }
 
                 @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -6664,10 +6663,10 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Transformer {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForBuildPlugin implements Transformer {
             private final Plugin plugin;
@@ -6695,7 +6694,7 @@ public interface AgentBuilder {
 
         DynamicType.Builder<?> transform(DynamicType.Builder<?> builder, TypeDescription typeDescription, @MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule, @MaybeNull ProtectionDomain protectionDomain);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForAdvice implements Transformer {
             private final Advice.WithCustomMapping advice;
@@ -6707,12 +6706,12 @@ public interface AgentBuilder {
             private final LocationStrategy locationStrategy;
             private final PoolStrategy poolStrategy;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Entry {
                 private final LatentMatcher<? super MethodDescription> matcher;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForSplitAdvice extends Entry {
                     private final String enter;
@@ -6741,7 +6740,7 @@ public interface AgentBuilder {
 
                     @Override // net.bytebuddy.agent.builder.AgentBuilder.Transformer.ForAdvice.Entry
                     public int hashCode() {
-                        return this.exit.hashCode() + AbstractC6136.m11539(super.hashCode() * 31, 31, this.enter);
+                        return this.exit.hashCode() + AbstractC6183.m11572(super.hashCode() * 31, 31, this.enter);
                     }
 
                     @Override // net.bytebuddy.agent.builder.AgentBuilder.Transformer.ForAdvice.Entry
@@ -6750,7 +6749,7 @@ public interface AgentBuilder {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForUnifiedAdvice extends Entry {
                     protected final String name;
@@ -6804,7 +6803,7 @@ public interface AgentBuilder {
                 public abstract Advice resolve(Advice.WithCustomMapping withCustomMapping, TypePool typePool, ClassFileLocator classFileLocator);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class LazyDynamicType extends DynamicType.AbstractBase {
                 private final ClassFileLocator classFileLocator;
@@ -6840,7 +6839,7 @@ public interface AgentBuilder {
                     try {
                         return this.classFileLocator.locate(this.typeDescription.getName()).resolve();
                     } catch (IOException e) {
-                        C5553.m10828("Failed to resolve class file for ", this.typeDescription, e);
+                        C5554.m10885("Failed to resolve class file for ", this.typeDescription, e);
                         return null;
                     }
                 }
@@ -6857,7 +6856,7 @@ public interface AgentBuilder {
 
                 @Override // net.bytebuddy.dynamic.DynamicType.AbstractBase
                 public int hashCode() {
-                    return this.classFileLocator.hashCode() + AbstractC2442.m4574(this.typeDescription, super.hashCode() * 31, 31);
+                    return this.classFileLocator.hashCode() + AbstractC2442.m4584(this.typeDescription, super.hashCode() * 31, 31);
                 }
             }
 
@@ -6892,7 +6891,7 @@ public interface AgentBuilder {
             }
 
             public int hashCode() {
-                return this.auxiliaries.hashCode() + AbstractC0053.m159(this.entries, (this.locationStrategy.hashCode() + ((this.poolStrategy.hashCode() + ((this.classFileLocator.hashCode() + AbstractC2442.m4579(this.assigner, (this.exceptionHandler.hashCode() + ((this.advice.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31, 31)) * 31)) * 31)) * 31, 31);
+                return this.auxiliaries.hashCode() + AbstractC0053.m160(this.entries, (this.locationStrategy.hashCode() + ((this.poolStrategy.hashCode() + ((this.classFileLocator.hashCode() + AbstractC2442.m4589(this.assigner, (this.exceptionHandler.hashCode() + ((this.advice.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31, 31)) * 31)) * 31)) * 31, 31);
             }
 
             public ForAdvice include(ClassLoader... classLoaderArr) {
@@ -6988,7 +6987,7 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum PatchMode {
         GAP { // from class: net.bytebuddy.agent.builder.AgentBuilder.PatchMode.1
             @Override // net.bytebuddy.agent.builder.AgentBuilder.PatchMode
@@ -7008,7 +7007,7 @@ public interface AgentBuilder {
                 if (resettableClassFileTransformer instanceof ResettableClassFileTransformer.Substitutable) {
                     return new Handler.ForPatchWithSubstitution((ResettableClassFileTransformer.Substitutable) resettableClassFileTransformer);
                 }
-                C4210.m8614(resettableClassFileTransformer, "Original class file transformer is not substitutable: ");
+                C4211.m8604(resettableClassFileTransformer, "Original class file transformer is not substitutable: ");
                 return null;
             }
         };
@@ -7019,7 +7018,7 @@ public interface AgentBuilder {
 
         public abstract Handler toHandler(ResettableClassFileTransformer resettableClassFileTransformer);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Handler {
             void onAfterRegistration(Instrumentation instrumentation);
 
@@ -7027,7 +7026,7 @@ public interface AgentBuilder {
 
             boolean onRegistration(ResettableClassFileTransformer resettableClassFileTransformer);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForPatchWithGap implements Handler {
                 private final ResettableClassFileTransformer classFileTransformer;
@@ -7052,7 +7051,7 @@ public interface AgentBuilder {
                     if (this.classFileTransformer.reset(instrumentation, RedefinitionStrategy.DISABLED)) {
                         return;
                     }
-                    C7546.m12735(this.classFileTransformer, "Failed to deregister patched class file transformer: ");
+                    C7547.m12764(this.classFileTransformer, "Failed to deregister patched class file transformer: ");
                 }
 
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.PatchMode.Handler
@@ -7065,7 +7064,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForPatchWithOverlap implements Handler {
                 private final ResettableClassFileTransformer classFileTransformer;
@@ -7090,7 +7089,7 @@ public interface AgentBuilder {
                     if (this.classFileTransformer.reset(instrumentation, RedefinitionStrategy.DISABLED)) {
                         return;
                     }
-                    C7546.m12735(this.classFileTransformer, "Failed to deregister patched class file transformer: ");
+                    C7547.m12764(this.classFileTransformer, "Failed to deregister patched class file transformer: ");
                 }
 
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.PatchMode.Handler
@@ -7103,7 +7102,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForPatchWithSubstitution implements Handler {
                 private final ResettableClassFileTransformer.Substitutable classFileTransformer;
@@ -7138,7 +7137,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum NoOp implements Handler {
                 INSTANCE;
 
@@ -7158,10 +7157,10 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface TransformerDecorator {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForSubstitution implements TransformerDecorator {
             INSTANCE;
 
@@ -7173,7 +7172,7 @@ public interface AgentBuilder {
 
         ResettableClassFileTransformer decorate(ResettableClassFileTransformer resettableClassFileTransformer);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements TransformerDecorator {
             INSTANCE;
 
@@ -7183,7 +7182,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compound implements TransformerDecorator {
             private final List<TransformerDecorator> transformerDecorators;
@@ -7225,10 +7224,10 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface LocationStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements LocationStrategy {
             INSTANCE;
 
@@ -7238,7 +7237,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Simple implements LocationStrategy {
             private final ClassFileLocator classFileLocator;
@@ -7266,7 +7265,7 @@ public interface AgentBuilder {
 
         ClassFileLocator classFileLocator(@MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForClassLoader implements LocationStrategy {
             STRONG { // from class: net.bytebuddy.agent.builder.AgentBuilder.LocationStrategy.ForClassLoader.1
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.LocationStrategy
@@ -7306,7 +7305,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compound implements LocationStrategy {
             private final List<LocationStrategy> locationStrategies;
@@ -7349,13 +7348,13 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InstallationListener {
 
         @AlwaysNull
         public static final Throwable SUPPRESS_ERROR = null;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class StreamWriting implements InstallationListener {
             protected static final String PREFIX = "[Byte Buddy]";
@@ -7442,7 +7441,7 @@ public interface AgentBuilder {
 
         void onWarmUpError(Class<?> cls, ResettableClassFileTransformer resettableClassFileTransformer, Throwable th);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class Adapter implements InstallationListener {
             @Override // net.bytebuddy.agent.builder.AgentBuilder.InstallationListener
             public void onBeforeInstall(Instrumentation instrumentation, ResettableClassFileTransformer resettableClassFileTransformer) {
@@ -7474,7 +7473,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ErrorSuppressing implements InstallationListener {
             INSTANCE;
 
@@ -7509,7 +7508,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements InstallationListener {
             INSTANCE;
 
@@ -7543,7 +7542,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compound implements InstallationListener {
             private final List<InstallationListener> installationListeners;
@@ -7637,11 +7636,11 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Listener {
         public static final boolean LOADED = true;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Filtering implements Listener {
             private final Listener delegate;
@@ -7664,7 +7663,7 @@ public interface AgentBuilder {
             }
 
             public int hashCode() {
-                return this.delegate.hashCode() + AbstractC2442.m4576(this.matcher, getClass().hashCode() * 31, 31);
+                return this.delegate.hashCode() + AbstractC2442.m4586(this.matcher, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.agent.builder.AgentBuilder.Listener
@@ -7703,7 +7702,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ModuleReadEdgeCompleting extends Adapter {
             private final boolean addTargetEdge;
@@ -7762,7 +7761,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class StreamWriting implements Listener {
             protected static final String PREFIX = "[Byte Buddy]";
@@ -7828,7 +7827,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class WithErrorsOnly extends Adapter {
             private final Listener delegate;
@@ -7854,7 +7853,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class WithTransformationsOnly extends Adapter {
             private final Listener delegate;
@@ -7895,7 +7894,7 @@ public interface AgentBuilder {
 
         void onTransformation(TypeDescription typeDescription, @MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule, boolean z, DynamicType dynamicType);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compound implements Listener {
             private final List<Listener> listeners;
@@ -7967,7 +7966,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class Adapter implements Listener {
             @Override // net.bytebuddy.agent.builder.AgentBuilder.Listener
             public void onComplete(String str, @MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule, boolean z) {
@@ -7990,7 +7989,7 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements Listener {
             INSTANCE;
 
@@ -8016,26 +8015,26 @@ public interface AgentBuilder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface RedefinitionListenable extends AgentBuilder {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface WithImplicitDiscoveryStrategy extends RedefinitionListenable {
             RedefinitionListenable redefineOnly(Class<?>... clsArr);
 
             RedefinitionListenable with(RedefinitionStrategy.DiscoveryStrategy discoveryStrategy);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface WithResubmissionSpecification extends WithoutResubmissionSpecification, AgentBuilder {
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface WithoutBatchStrategy extends WithImplicitDiscoveryStrategy {
             WithImplicitDiscoveryStrategy with(RedefinitionStrategy.BatchAllocator batchAllocator);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface WithoutResubmissionSpecification {
             WithResubmissionSpecification resubmitImmediate();
 
@@ -8064,10 +8063,10 @@ public interface AgentBuilder {
 
         WithoutResubmissionSpecification withResubmission(RedefinitionStrategy.ResubmissionScheduler resubmissionScheduler);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ResubmissionImmediateMatcher {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForElementMatchers implements ResubmissionImmediateMatcher {
                 private final ElementMatcher<? super ClassLoader> classLoaderMatcher;
@@ -8092,7 +8091,7 @@ public interface AgentBuilder {
                 }
 
                 public int hashCode() {
-                    return this.moduleMatcher.hashCode() + AbstractC2442.m4576(this.classLoaderMatcher, AbstractC2442.m4576(this.typeNameMatcher, getClass().hashCode() * 31, 31), 31);
+                    return this.moduleMatcher.hashCode() + AbstractC2442.m4586(this.classLoaderMatcher, AbstractC2442.m4586(this.typeNameMatcher, getClass().hashCode() * 31, 31), 31);
                 }
 
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionListenable.ResubmissionImmediateMatcher
@@ -8101,7 +8100,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Trivial implements ResubmissionImmediateMatcher {
                 MATCHING(true),
                 NON_MATCHING(false);
@@ -8120,7 +8119,7 @@ public interface AgentBuilder {
 
             boolean matches(String str, @MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Conjunction implements ResubmissionImmediateMatcher {
                 private final List<ResubmissionImmediateMatcher> matchers;
@@ -8163,7 +8162,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Disjunction implements ResubmissionImmediateMatcher {
                 private final List<ResubmissionImmediateMatcher> matchers;
@@ -8207,10 +8206,10 @@ public interface AgentBuilder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ResubmissionOnErrorMatcher {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForElementMatchers implements ResubmissionOnErrorMatcher {
                 private final ElementMatcher<? super ClassLoader> classLoaderMatcher;
@@ -8237,7 +8236,7 @@ public interface AgentBuilder {
                 }
 
                 public int hashCode() {
-                    return this.moduleMatcher.hashCode() + AbstractC2442.m4576(this.classLoaderMatcher, AbstractC2442.m4576(this.typeNameMatcher, AbstractC2442.m4576(this.exceptionMatcher, getClass().hashCode() * 31, 31), 31), 31);
+                    return this.moduleMatcher.hashCode() + AbstractC2442.m4586(this.classLoaderMatcher, AbstractC2442.m4586(this.typeNameMatcher, AbstractC2442.m4586(this.exceptionMatcher, getClass().hashCode() * 31, 31), 31), 31);
                 }
 
                 @Override // net.bytebuddy.agent.builder.AgentBuilder.RedefinitionListenable.ResubmissionOnErrorMatcher
@@ -8246,7 +8245,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Trivial implements ResubmissionOnErrorMatcher {
                 MATCHING(true),
                 NON_MATCHING(false);
@@ -8265,7 +8264,7 @@ public interface AgentBuilder {
 
             boolean matches(Throwable th, String str, @MaybeNull ClassLoader classLoader, @MaybeNull JavaModule javaModule);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Conjunction implements ResubmissionOnErrorMatcher {
                 private final List<ResubmissionOnErrorMatcher> matchers;
@@ -8308,7 +8307,7 @@ public interface AgentBuilder {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Disjunction implements ResubmissionOnErrorMatcher {
                 private final List<ResubmissionOnErrorMatcher> matchers;

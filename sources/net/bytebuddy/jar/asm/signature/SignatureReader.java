@@ -1,8 +1,8 @@
 package net.bytebuddy.jar.asm.signature;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SignatureReader {
     private final String signatureValue;
@@ -80,7 +80,7 @@ public class SignatureReader {
                         case 'D':
                             break;
                         default:
-                            C5919.m11245();
+                            C5925.m11306();
                             return 0;
                     }
                 }

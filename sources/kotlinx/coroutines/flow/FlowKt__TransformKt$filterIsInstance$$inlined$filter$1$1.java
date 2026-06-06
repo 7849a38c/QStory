@@ -1,7 +1,7 @@
 package kotlinx.coroutines.flow;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -9,10 +9,10 @@ import kotlin.coroutines.jvm.internal.ContinuationImpl;
 public final class FlowKt__TransformKt$filterIsInstance$$inlined$filter$1$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
-    final /* synthetic */ AbstractC5329 this$0;
+    final /* synthetic */ AbstractC5330 this$0;
 
-    public FlowKt__TransformKt$filterIsInstance$$inlined$filter$1$1(AbstractC5329 abstractC5329, InterfaceC4356 interfaceC4356) {
-        super(interfaceC4356);
+    public FlowKt__TransformKt$filterIsInstance$$inlined$filter$1$1(AbstractC5330 abstractC5330, InterfaceC4357 interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl

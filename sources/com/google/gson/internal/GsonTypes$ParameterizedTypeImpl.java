@@ -1,15 +1,15 @@
 package com.google.gson.internal;
 
+import androidx.activity.AbstractC0053;
 import java.io.Serializable;
 import java.lang.reflect.Modifier;
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.Arrays;
 import java.util.Objects;
-import p383.AbstractC9032;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class GsonTypes$ParameterizedTypeImpl implements ParameterizedType, Serializable {
     private static final long serialVersionUID = 0;
@@ -20,19 +20,19 @@ final class GsonTypes$ParameterizedTypeImpl implements ParameterizedType, Serial
     public GsonTypes$ParameterizedTypeImpl(Type type, Class<?> cls, Type... typeArr) {
         Objects.requireNonNull(cls);
         if (type == null && !Modifier.isStatic(cls.getModifiers()) && cls.getDeclaringClass() != null) {
-            C5919.m11249(AbstractC9032.m14590(cls, "Must specify owner type for "));
+            C5925.m11310(AbstractC0053.m154(cls, "Must specify owner type for "));
             throw null;
         }
-        this.ownerType = type != null ? AbstractC3220.m7326(type) : null;
-        this.rawType = AbstractC3220.m7326(cls);
+        this.ownerType = type != null ? AbstractC3221.m7313(type) : null;
+        this.rawType = AbstractC3221.m7313(cls);
         Type[] typeArr2 = (Type[]) typeArr.clone();
         this.typeArguments = typeArr2;
         int length = typeArr2.length;
         for (int i = 0; i < length; i++) {
             Objects.requireNonNull(this.typeArguments[i]);
-            AbstractC3220.m7324(this.typeArguments[i]);
+            AbstractC3221.m7311(this.typeArguments[i]);
             Type[] typeArr3 = this.typeArguments;
-            typeArr3[i] = AbstractC3220.m7326(typeArr3[i]);
+            typeArr3[i] = AbstractC3221.m7313(typeArr3[i]);
         }
     }
 
@@ -44,7 +44,7 @@ final class GsonTypes$ParameterizedTypeImpl implements ParameterizedType, Serial
     }
 
     public boolean equals(Object obj) {
-        return (obj instanceof ParameterizedType) && AbstractC3220.m7322(this, (ParameterizedType) obj);
+        return (obj instanceof ParameterizedType) && AbstractC3221.m7309(this, (ParameterizedType) obj);
     }
 
     @Override // java.lang.reflect.ParameterizedType
@@ -69,15 +69,15 @@ final class GsonTypes$ParameterizedTypeImpl implements ParameterizedType, Serial
     public String toString() {
         int length = this.typeArguments.length;
         if (length == 0) {
-            return AbstractC3220.m7329(this.rawType);
+            return AbstractC3221.m7316(this.rawType);
         }
         StringBuilder sb = new StringBuilder((length + 1) * 30);
-        sb.append(AbstractC3220.m7329(this.rawType));
+        sb.append(AbstractC3221.m7316(this.rawType));
         sb.append("<");
-        sb.append(AbstractC3220.m7329(this.typeArguments[0]));
+        sb.append(AbstractC3221.m7316(this.typeArguments[0]));
         for (int i = 1; i < length; i++) {
             sb.append(", ");
-            sb.append(AbstractC3220.m7329(this.typeArguments[i]));
+            sb.append(AbstractC3221.m7316(this.typeArguments[i]));
         }
         sb.append(">");
         return sb.toString();

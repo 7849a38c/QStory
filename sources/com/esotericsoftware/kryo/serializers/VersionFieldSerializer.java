@@ -12,28 +12,28 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class VersionFieldSerializer<T> extends FieldSerializer<T> {
     private final VersionFieldSerializerConfig config;
     private int[] fieldVersion;
     private int typeVersion;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Since {
         int value() default 0;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class VersionFieldSerializerConfig extends FieldSerializer.FieldSerializerConfig {
         boolean compatible = true;
 
         @Override // com.esotericsoftware.kryo.serializers.FieldSerializer.FieldSerializerConfig
         /* JADX INFO: renamed from: clone */
-        public VersionFieldSerializerConfig mo6906clone() {
-            return (VersionFieldSerializerConfig) super.mo6906clone();
+        public VersionFieldSerializerConfig mo6893clone() {
+            return (VersionFieldSerializerConfig) super.mo6893clone();
         }
 
         public boolean getCompatible() {
@@ -87,9 +87,9 @@ public class VersionFieldSerializer<T> extends FieldSerializer<T> {
         }
         int i = varInt - 1;
         if (!this.config.compatible && i != this.typeVersion) {
-            StringBuilder sbM148 = AbstractC0053.m148(i, "Version is not compatible: ", " != ");
-            sbM148.append(this.typeVersion);
-            throw new KryoException(sbM148.toString());
+            StringBuilder sbM150 = AbstractC0053.m150(i, "Version is not compatible: ", " != ");
+            sbM150.append(this.typeVersion);
+            throw new KryoException(sbM150.toString());
         }
         int iPushTypeVariables = pushTypeVariables();
         T tCreate = create(kryo, input, cls);

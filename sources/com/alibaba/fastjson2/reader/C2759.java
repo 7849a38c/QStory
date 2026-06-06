@@ -3,75 +3,775 @@ package com.alibaba.fastjson2.reader;
 import androidx.activity.AbstractC0053;
 import androidx.collection.C0276;
 import androidx.profileinstaller.AbstractC2442;
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.AbstractC2933;
+import com.alibaba.fastjson2.C2943;
 import com.alibaba.fastjson2.JSONReader$Feature;
 import com.alibaba.fastjson2.schema.JSONSchema;
-import com.alibaba.fastjson2.util.AbstractC2853;
-import com.alibaba.fastjson2.util.AbstractC2866;
+import com.alibaba.fastjson2.util.AbstractC2867;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.lang.reflect.Type;
+import java.math.BigDecimal;
+import java.math.BigInteger;
+import java.time.LocalDate;
+import java.time.OffsetDateTime;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.Iterator;
+import java.util.Locale;
+import java.util.Map;
+import java.util.function.BiConsumer;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2759 extends C2690 {
-    @Override // com.alibaba.fastjson2.reader.C2690
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰 */
-    public final void mo5445(Object obj, boolean z) {
-        JSONSchema jSONSchema = this.f8411;
-        if (jSONSchema != null) {
-            jSONSchema.m5611(Boolean.valueOf(z));
-        }
-        long j = this.f8423;
-        if (j != -1) {
-            AbstractC2853.f8919.putBoolean(obj, j, z);
-            return;
-        }
-        try {
-            this.f8422.setBoolean(obj, z);
-        } catch (Exception e) {
-            C0276.m842(AbstractC0053.m146(new StringBuilder("set "), this.f8426, " error"), e);
-        }
+public final class C2759 extends C2692 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
+    public final /* synthetic */ int f8409;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C2759(String str, Type type, Class cls, int i, long j, String str2, Locale locale, Object obj, JSONSchema jSONSchema, Method method, Field field) {
+        super(i, j, jSONSchema, cls, obj, str, str2, field, method, type, locale, null);
+        this.f8409 = 21;
+        this.f8164 = C2796.f8649;
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2690
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰 */
-    public final void mo5447(Object obj, int i) {
-        mo5445(obj, AbstractC2866.m5865(Integer.valueOf(i)));
-    }
-
-    @Override // com.alibaba.fastjson2.reader.C2690, com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
+    @Override // com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo5426(Object obj, Object obj2) {
-        if (obj2 == null) {
-            if ((JSONReader$Feature.IgnoreSetNullValue.mask & this.f8420) != 0) {
-                return;
-            }
-            mo5445(obj, false);
-        } else if (obj2 instanceof Boolean) {
-            mo5445(obj, ((Boolean) obj2).booleanValue());
-        } else {
-            C2941.m6339("set ", this.f8426, " error, type not support ", obj2.getClass());
+    public void mo5471(Object obj, Object obj2) {
+        switch (this.f8409) {
+            case 0:
+                BigDecimal bigDecimalM5914 = AbstractC2867.m5914(obj2);
+                JSONSchema jSONSchema = this.f8413;
+                if (jSONSchema != null) {
+                    jSONSchema.m5656(bigDecimalM5914);
+                }
+                try {
+                    this.f8427.invoke(obj, bigDecimalM5914);
+                } catch (Exception e) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e);
+                    return;
+                }
+                break;
+            case 1:
+                BigInteger bigIntegerM5912 = AbstractC2867.m5912(obj2);
+                JSONSchema jSONSchema2 = this.f8413;
+                if (jSONSchema2 != null) {
+                    jSONSchema2.m5656(bigIntegerM5912);
+                }
+                try {
+                    this.f8427.invoke(obj, bigIntegerM5912);
+                } catch (Exception e2) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e2);
+                    return;
+                }
+                break;
+            case 2:
+                try {
+                    this.f8427.invoke(obj, AbstractC2867.m5911(obj2));
+                } catch (Exception e3) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e3);
+                    return;
+                }
+                break;
+            case 3:
+                try {
+                    this.f8427.invoke(obj, Boolean.valueOf(AbstractC2867.m5910(obj2)));
+                } catch (Exception e4) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e4);
+                    return;
+                }
+                break;
+            case 4:
+                if (obj2 != null) {
+                    try {
+                        Collection collection = (Collection) this.f8427.invoke(obj, null);
+                        if (collection == Collections.EMPTY_LIST || collection == Collections.EMPTY_SET || collection == null || collection.equals(obj2)) {
+                            JSONSchema jSONSchema3 = this.f8413;
+                            if (jSONSchema3 != null) {
+                                jSONSchema3.m5656(collection);
+                            }
+                            break;
+                        } else {
+                            String name = collection.getClass().getName();
+                            if (!"java.util.Collections$UnmodifiableRandomAccessList".equals(name) && !"java.util.Arrays$ArrayList".equals(name) && !"java.util.Collections$SingletonList".equals(name) && !name.startsWith("java.util.ImmutableCollections$") && !name.startsWith("java.util.Collections$Unmodifiable")) {
+                                for (Object objMo5507 : (Collection) obj2) {
+                                    if (objMo5507 == null) {
+                                        collection.add(null);
+                                    } else {
+                                        if (objMo5507 instanceof Map) {
+                                            Type type = this.f8417;
+                                            if ((type instanceof Class) && !((Class) type).isAssignableFrom(objMo5507.getClass())) {
+                                                if (this.f8416 == null) {
+                                                    this.f8416 = AbstractC2933.m6387().m5633(this.f8417, false);
+                                                }
+                                                objMo5507 = this.f8416.mo5507((Map) objMo5507, 0L);
+                                            }
+                                        }
+                                        collection.add(objMo5507);
+                                    }
+                                }
+                                JSONSchema jSONSchema4 = this.f8413;
+                                if (jSONSchema4 != null) {
+                                    jSONSchema4.m5656(collection);
+                                }
+                                break;
+                            }
+                        }
+                    } catch (Exception e5) {
+                        C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e5);
+                        return;
+                    }
+                }
+                break;
+            case 5:
+                Double dM5918 = AbstractC2867.m5918(obj2);
+                JSONSchema jSONSchema5 = this.f8413;
+                if (jSONSchema5 != null) {
+                    jSONSchema5.m5642(dM5918);
+                }
+                try {
+                    this.f8427.invoke(obj, dM5918);
+                } catch (Exception e6) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e6);
+                    return;
+                }
+                break;
+            case 6:
+                double dM5917 = AbstractC2867.m5917(obj2);
+                JSONSchema jSONSchema6 = this.f8413;
+                if (jSONSchema6 != null) {
+                    jSONSchema6.m5644(dM5917);
+                }
+                try {
+                    this.f8427.invoke(obj, Double.valueOf(dM5917));
+                } catch (Exception e7) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e7);
+                    return;
+                }
+                break;
+            case 7:
+                Float fM5916 = AbstractC2867.m5916(obj2);
+                JSONSchema jSONSchema7 = this.f8413;
+                if (jSONSchema7 != null) {
+                    jSONSchema7.m5641(fM5916);
+                }
+                try {
+                    this.f8427.invoke(obj, fM5916);
+                } catch (Exception e8) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e8);
+                    return;
+                }
+                break;
+            case 8:
+                float fM5907 = AbstractC2867.m5907(obj2);
+                JSONSchema jSONSchema8 = this.f8413;
+                if (jSONSchema8 != null) {
+                    jSONSchema8.m5644(fM5907);
+                }
+                try {
+                    this.f8427.invoke(obj, Float.valueOf(fM5907));
+                } catch (Exception e9) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e9);
+                    return;
+                }
+                break;
+            case 9:
+                Short shM5901 = AbstractC2867.m5901(obj2);
+                JSONSchema jSONSchema9 = this.f8413;
+                if (jSONSchema9 != null) {
+                    jSONSchema9.m5656(shM5901);
+                }
+                try {
+                    this.f8427.invoke(obj, shM5901);
+                } catch (Exception e10) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e10);
+                    return;
+                }
+                break;
+            case 10:
+                short sM5900 = AbstractC2867.m5900(obj2);
+                JSONSchema jSONSchema10 = this.f8413;
+                if (jSONSchema10 != null) {
+                    jSONSchema10.m5643(sM5900);
+                }
+                try {
+                    this.f8427.invoke(obj, Short.valueOf(sM5900));
+                } catch (Exception e11) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e11);
+                    return;
+                }
+                break;
+            case 11:
+                Integer numM5908 = AbstractC2867.m5908(obj2);
+                JSONSchema jSONSchema11 = this.f8413;
+                if (jSONSchema11 != null) {
+                    jSONSchema11.m5655(numM5908);
+                }
+                try {
+                    this.f8427.invoke(obj, numM5908);
+                } catch (Exception e12) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e12);
+                    return;
+                }
+                break;
+            case 12:
+                int iM5909 = AbstractC2867.m5909(obj2);
+                JSONSchema jSONSchema12 = this.f8413;
+                if (jSONSchema12 != null) {
+                    jSONSchema12.m5643(iM5909);
+                }
+                try {
+                    this.f8427.invoke(obj, Integer.valueOf(iM5909));
+                } catch (Exception e13) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e13);
+                    return;
+                }
+                break;
+            case 13:
+                Long lM5904 = AbstractC2867.m5904(obj2);
+                JSONSchema jSONSchema13 = this.f8413;
+                if (jSONSchema13 != null) {
+                    jSONSchema13.m5654(lM5904);
+                }
+                try {
+                    this.f8427.invoke(obj, lM5904);
+                } catch (Exception e14) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e14);
+                    return;
+                }
+                break;
+            case 14:
+                long jM5905 = AbstractC2867.m5905(obj2);
+                JSONSchema jSONSchema14 = this.f8413;
+                if (jSONSchema14 != null) {
+                    jSONSchema14.m5643(jM5905);
+                }
+                try {
+                    this.f8427.invoke(obj, Long.valueOf(jM5905));
+                } catch (Exception e15) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e15);
+                    return;
+                }
+                break;
+            case 15:
+                Byte bM5921 = AbstractC2867.m5921(obj2);
+                JSONSchema jSONSchema15 = this.f8413;
+                if (jSONSchema15 != null) {
+                    jSONSchema15.m5656(bM5921);
+                }
+                try {
+                    this.f8427.invoke(obj, bM5921);
+                } catch (Exception e16) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e16);
+                    return;
+                }
+                break;
+            case 16:
+                byte bM5920 = AbstractC2867.m5920(obj2);
+                JSONSchema jSONSchema16 = this.f8413;
+                if (jSONSchema16 != null) {
+                    jSONSchema16.m5643(bM5920);
+                }
+                try {
+                    this.f8427.invoke(obj, Byte.valueOf(bM5920));
+                } catch (Exception e17) {
+                    C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e17);
+                    return;
+                }
+                break;
+            case 17:
+            case 19:
+            default:
+                super.mo5471(obj, obj2);
+                break;
+            case 18:
+                Type type2 = this.f8423;
+                if (type2 == Float.class) {
+                    obj2 = AbstractC2867.m5916(obj2);
+                } else if (type2 == Double.class) {
+                    obj2 = AbstractC2867.m5918(obj2);
+                }
+                if (obj2 != null || this.f8429 != StackTraceElement[].class) {
+                    JSONSchema jSONSchema17 = this.f8413;
+                    if (jSONSchema17 != null) {
+                        jSONSchema17.m5656(obj2);
+                    }
+                    this.f8163.accept(obj, obj2);
+                }
+                break;
+            case 20:
+                JSONSchema jSONSchema18 = this.f8413;
+                if (jSONSchema18 != null) {
+                    jSONSchema18.m5656(obj2);
+                }
+                if (obj2 != null || (this.f8422 & JSONReader$Feature.IgnoreSetNullValue.mask) == 0) {
+                    if (obj2 instanceof Collection) {
+                        Collection collection2 = (Collection) obj2;
+                        Iterator it = collection2.iterator();
+                        int i = 0;
+                        while (it.hasNext()) {
+                            if (it.next() == null) {
+                                i++;
+                            }
+                        }
+                        if (i == collection2.size()) {
+                            obj2 = new StackTraceElement[0];
+                        } else {
+                            StackTraceElement[] stackTraceElementArr = new StackTraceElement[collection2.size()];
+                            collection2.toArray(stackTraceElementArr);
+                            obj2 = stackTraceElementArr;
+                        }
+                    }
+                    this.f8163.accept(obj, obj2);
+                }
+                break;
         }
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
+    public boolean mo5485() {
+        switch (this.f8409) {
+            case 4:
+                return true;
+            default:
+                return super.mo5485();
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public final void mo5427(AbstractC2898 abstractC2898, Object obj) {
-        boolean zMo6062 = abstractC2898.mo6062();
-        JSONSchema jSONSchema = this.f8411;
-        if (jSONSchema != null) {
-            jSONSchema.m5611(Boolean.valueOf(zMo6062));
-        }
-        try {
-            this.f8422.setBoolean(obj, zMo6062);
-        } catch (Exception e) {
-            C0276.m842(AbstractC2442.m4564(new StringBuilder("set "), this.f8426, " error", abstractC2898), e);
+    public void mo5472(AbstractC2899 abstractC2899, Object obj) {
+        int i = this.f8409;
+        Object objValueOf = null;
+        String str = this.f8426;
+        JSONSchema jSONSchema = this.f8413;
+        String str2 = this.f8428;
+        Method method = this.f8427;
+        switch (i) {
+            case 0:
+                BigDecimal bigDecimalMo6111 = abstractC2899.mo6111();
+                if (jSONSchema != null) {
+                    jSONSchema.m5656(bigDecimalMo6111);
+                }
+                try {
+                    method.invoke(obj, bigDecimalMo6111);
+                } catch (Exception e) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e);
+                    return;
+                }
+                break;
+            case 1:
+                BigInteger bigIntegerMo6110 = abstractC2899.mo6110();
+                if (jSONSchema != null) {
+                    jSONSchema.m5656(bigIntegerMo6110);
+                }
+                try {
+                    method.invoke(obj, bigIntegerMo6110);
+                } catch (Exception e2) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e2);
+                    return;
+                }
+                break;
+            case 2:
+                Boolean boolMo6112 = abstractC2899.mo6112();
+                if (jSONSchema != null) {
+                    jSONSchema.m5656(boolMo6112);
+                }
+                try {
+                    method.invoke(obj, boolMo6112);
+                } catch (Exception e3) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e3);
+                    return;
+                }
+                break;
+            case 3:
+                try {
+                    method.invoke(obj, Boolean.valueOf(abstractC2899.mo6108()));
+                } catch (Exception e4) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e4);
+                    return;
+                }
+                break;
+            case 4:
+                if (this.f8164 == null) {
+                    this.f8164 = abstractC2899.f9201.m6411(this.f8423);
+                }
+                boolean z = abstractC2899.f9199;
+                InterfaceC2788 interfaceC2788 = this.f8164;
+                Type type = this.f8423;
+                mo5471(obj, z ? interfaceC2788.mo5467(abstractC2899, type, this.f8428, 0L) : interfaceC2788.mo5463(abstractC2899, type, this.f8428, 0L));
+                break;
+            case 5:
+                Double dM6131 = abstractC2899.m6131();
+                if (jSONSchema != null) {
+                    jSONSchema.m5642(dM6131);
+                }
+                if (dM6131 != null || this.f8415 == null) {
+                    try {
+                        method.invoke(obj, dM6131);
+                    } catch (Exception e5) {
+                        C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e5);
+                        return;
+                    }
+                }
+                break;
+            case 6:
+                double dMo6127 = abstractC2899.mo6127();
+                if (jSONSchema != null) {
+                    jSONSchema.m5644(dMo6127);
+                }
+                try {
+                    method.invoke(obj, Double.valueOf(dMo6127));
+                } catch (Exception e6) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e6);
+                    return;
+                }
+                break;
+            case 7:
+                Float fMo6117 = abstractC2899.mo6117();
+                if (jSONSchema != null) {
+                    jSONSchema.m5641(fMo6117);
+                }
+                try {
+                    method.invoke(obj, fMo6117);
+                } catch (Exception e7) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e7);
+                    return;
+                }
+                break;
+            case 8:
+                float fMo6114 = abstractC2899.mo6114();
+                if (jSONSchema != null) {
+                    jSONSchema.m5644(fMo6114);
+                }
+                try {
+                    method.invoke(obj, Float.valueOf(fMo6114));
+                } catch (Exception e8) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e8);
+                    return;
+                }
+                break;
+            case 9:
+                Integer numMo6213 = abstractC2899.mo6213();
+                if (jSONSchema != null) {
+                    jSONSchema.m5655(numMo6213);
+                }
+                if (numMo6213 != null) {
+                    try {
+                        objValueOf = Short.valueOf(numMo6213.shortValue());
+                    } catch (Exception e9) {
+                        C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e9);
+                        return;
+                    }
+                }
+                method.invoke(obj, objValueOf);
+                break;
+            case 10:
+                int iMo6212 = abstractC2899.mo6212();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iMo6212);
+                }
+                try {
+                    method.invoke(obj, Short.valueOf((short) iMo6212));
+                } catch (Exception e10) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e10);
+                    return;
+                }
+                break;
+            case 11:
+                Integer numMo62132 = abstractC2899.mo6213();
+                if (jSONSchema != null) {
+                    jSONSchema.m5655(numMo62132);
+                }
+                try {
+                    method.invoke(obj, numMo62132);
+                } catch (Exception e11) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e11);
+                    return;
+                }
+                break;
+            case 12:
+                int iMo62122 = abstractC2899.mo6212();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iMo62122);
+                }
+                try {
+                    method.invoke(obj, Integer.valueOf(iMo62122));
+                } catch (Exception e12) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e12);
+                    return;
+                }
+                break;
+            case 13:
+                Long lMo6210 = abstractC2899.mo6210();
+                if (jSONSchema != null) {
+                    jSONSchema.m5654(lMo6210);
+                }
+                try {
+                    method.invoke(obj, lMo6210);
+                } catch (Exception e13) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e13);
+                    return;
+                }
+                break;
+            case 14:
+                long jMo6209 = abstractC2899.mo6209();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(jMo6209);
+                }
+                try {
+                    method.invoke(obj, Long.valueOf(jMo6209));
+                } catch (Exception e14) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e14);
+                    return;
+                }
+                break;
+            case 15:
+                Integer numMo62133 = abstractC2899.mo6213();
+                if (jSONSchema != null) {
+                    jSONSchema.m5655(numMo62133);
+                }
+                if (numMo62133 != null) {
+                    try {
+                        objValueOf = Byte.valueOf(numMo62133.byteValue());
+                    } catch (Exception e15) {
+                        C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e15);
+                        return;
+                    }
+                }
+                method.invoke(obj, objValueOf);
+                break;
+            case 16:
+                int iMo62123 = abstractC2899.mo6212();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iMo62123);
+                }
+                try {
+                    method.invoke(obj, Byte.valueOf((byte) iMo62123));
+                } catch (Exception e16) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str2, " error", abstractC2899), e16);
+                    return;
+                }
+                break;
+            case 17:
+                mo5471(obj, abstractC2899.f9199 ? (LocalDate) this.f8164.mo5467(abstractC2899, this.f8423, this.f8428, this.f8422) : str != null ? (LocalDate) this.f8164.mo5463(abstractC2899, this.f8423, this.f8428, this.f8422) : abstractC2899.mo6226());
+                break;
+            case 18:
+            case 20:
+            default:
+                super.mo5472(abstractC2899, obj);
+                break;
+            case 19:
+                mo5471(obj, str != null ? (OffsetDateTime) this.f8164.mo5468(abstractC2899) : abstractC2899.mo6191());
+                break;
+            case 21:
+                mo5471(obj, abstractC2899.mo6185());
+                break;
+            case 22:
+                mo5471(obj, abstractC2899.mo6243());
+                break;
         }
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
+    @Override // com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
+    public void mo5481(AbstractC2899 abstractC2899, Object obj) {
+        int i = this.f8409;
+        JSONSchema jSONSchema = this.f8413;
+        String str = this.f8428;
+        Method method = this.f8427;
+        switch (i) {
+            case 3:
+                try {
+                    method.invoke(obj, Boolean.valueOf(abstractC2899.mo6108()));
+                } catch (Exception e) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e);
+                    return;
+                }
+                break;
+            case 4:
+            case 5:
+            case 7:
+            case 9:
+            case 15:
+            default:
+                super.mo5481(abstractC2899, obj);
+                break;
+            case 6:
+                double dMo6127 = abstractC2899.mo6127();
+                if (jSONSchema != null) {
+                    jSONSchema.m5644(dMo6127);
+                }
+                try {
+                    method.invoke(obj, Double.valueOf(dMo6127));
+                } catch (Exception e2) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e2);
+                    return;
+                }
+                break;
+            case 8:
+                float fMo6114 = abstractC2899.mo6114();
+                if (jSONSchema != null) {
+                    jSONSchema.m5644(fMo6114);
+                }
+                try {
+                    method.invoke(obj, Float.valueOf(fMo6114));
+                } catch (Exception e3) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e3);
+                    return;
+                }
+                break;
+            case 10:
+                int iMo6212 = abstractC2899.mo6212();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iMo6212);
+                }
+                try {
+                    method.invoke(obj, Short.valueOf((short) iMo6212));
+                } catch (Exception e4) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e4);
+                    return;
+                }
+                break;
+            case 11:
+                Integer numMo6213 = abstractC2899.mo6213();
+                if (jSONSchema != null) {
+                    jSONSchema.m5655(numMo6213);
+                }
+                try {
+                    method.invoke(obj, numMo6213);
+                } catch (Exception e5) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e5);
+                    return;
+                }
+                break;
+            case 12:
+                int iMo62122 = abstractC2899.mo6212();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iMo62122);
+                }
+                try {
+                    method.invoke(obj, Integer.valueOf(iMo62122));
+                } catch (Exception e6) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e6);
+                    return;
+                }
+                break;
+            case 13:
+                Long lMo6210 = abstractC2899.mo6210();
+                if (jSONSchema != null) {
+                    jSONSchema.m5654(lMo6210);
+                }
+                try {
+                    method.invoke(obj, lMo6210);
+                } catch (Exception e7) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e7);
+                    return;
+                }
+                break;
+            case 14:
+                long jMo6209 = abstractC2899.mo6209();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(jMo6209);
+                }
+                try {
+                    method.invoke(obj, Long.valueOf(jMo6209));
+                } catch (Exception e8) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e8);
+                    return;
+                }
+                break;
+            case 16:
+                int iMo62123 = abstractC2899.mo6212();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iMo62123);
+                }
+                try {
+                    method.invoke(obj, Byte.valueOf((byte) iMo62123));
+                } catch (Exception e9) {
+                    C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), str, " error", abstractC2899), e9);
+                    return;
+                }
+                break;
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-    public final Object mo5428(AbstractC2898 abstractC2898) {
-        return abstractC2898.mo6066();
+    public Object mo5473(AbstractC2899 abstractC2899) {
+        switch (this.f8409) {
+            case 3:
+                return abstractC2899.mo6112();
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+            case 8:
+            case 13:
+            default:
+                return super.mo5473(abstractC2899);
+            case 9:
+                return abstractC2899.mo6213();
+            case 10:
+                return Integer.valueOf(abstractC2899.mo6212());
+            case 11:
+                return abstractC2899.mo6213();
+            case 12:
+                return Integer.valueOf(abstractC2899.mo6212());
+            case 14:
+                return Long.valueOf(abstractC2899.mo6209());
+            case 15:
+                return abstractC2899.mo6213();
+            case 16:
+                return Byte.valueOf((byte) abstractC2899.mo6212());
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
+    public InterfaceC2788 mo5495(AbstractC2899 abstractC2899) {
+        switch (this.f8409) {
+            case 17:
+                return this.f8164;
+            case 18:
+            case 20:
+            default:
+                return super.mo5495(abstractC2899);
+            case 19:
+                return this.f8164;
+            case 21:
+                return this.f8164;
+            case 22:
+                return this.f8164;
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
+    public InterfaceC2788 mo5496(C2943 c2943) {
+        switch (this.f8409) {
+            case 17:
+                return this.f8164;
+            case 18:
+            case 20:
+            default:
+                return super.mo5496(c2943);
+            case 19:
+                return this.f8164;
+            case 21:
+                return this.f8164;
+            case 22:
+                return this.f8164;
+        }
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ C2759(String str, Type type, Class cls, int i, long j, String str2, Locale locale, Object obj, JSONSchema jSONSchema, Method method, Field field, BiConsumer biConsumer, int i2) {
+        super(i, j, jSONSchema, cls, obj, str, str2, field, method, type, locale, biConsumer);
+        this.f8409 = i2;
     }
 }

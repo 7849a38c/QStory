@@ -1,90 +1,102 @@
 package io.ktor.network.selector;
 
-import io.ktor.util.C4210;
-import java.util.ArrayList;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-import kotlin.jvm.internal.MutablePropertyReference1Impl;
-import kotlin.reflect.InterfaceC5093;
-import kotlinx.coroutines.InterfaceC5446;
+import p291.AbstractC8493;
+import sun.misc.Unsafe;
 
-/* JADX INFO: renamed from: io.ktor.network.selector.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.network.selector.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C3999 {
+    private volatile /* synthetic */ Object _cur = new C4005(8);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final AtomicReferenceFieldUpdater[] f12247;
-    private volatile InterfaceC5446 acceptHandlerReference;
-    private volatile InterfaceC5446 connectHandlerReference;
-    private volatile InterfaceC5446 readHandlerReference;
-    private volatile InterfaceC5446 writeHandlerReference;
+    public static final /* synthetic */ AtomicReferenceFieldUpdater f12250 = AtomicReferenceFieldUpdater.newUpdater(C3999.class, Object.class, "_cur");
 
-    static {
-        InterfaceC5093 interfaceC5093;
-        SelectInterest.Companion.getClass();
-        SelectInterest[] selectInterestArr = SelectInterest.AllInterests;
-        ArrayList arrayList = new ArrayList(selectInterestArr.length);
-        for (SelectInterest selectInterest : selectInterestArr) {
-            int i = AbstractC4000.f12248[selectInterest.ordinal()];
-            if (i == 1) {
-                interfaceC5093 = new MutablePropertyReference1Impl() { // from class: io.ktor.network.selector.InterestSuspensionsMap$Companion$updaters$1$property$1
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5101
-                    public Object get(Object obj) {
-                        return ((C3999) obj).readHandlerReference;
-                    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final /* synthetic */ long f12249 = AbstractC8493.f23591.objectFieldOffset(C3999.class.getDeclaredField("_cur"));
 
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5111
-                    public void set(Object obj, Object obj2) {
-                        ((C3999) obj).readHandlerReference = (InterfaceC5446) obj2;
-                    }
-                };
-            } else if (i == 2) {
-                interfaceC5093 = new MutablePropertyReference1Impl() { // from class: io.ktor.network.selector.InterestSuspensionsMap$Companion$updaters$1$property$2
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5101
-                    public Object get(Object obj) {
-                        return ((C3999) obj).writeHandlerReference;
-                    }
-
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5111
-                    public void set(Object obj, Object obj2) {
-                        ((C3999) obj).writeHandlerReference = (InterfaceC5446) obj2;
-                    }
-                };
-            } else if (i == 3) {
-                interfaceC5093 = new MutablePropertyReference1Impl() { // from class: io.ktor.network.selector.InterestSuspensionsMap$Companion$updaters$1$property$3
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5101
-                    public Object get(Object obj) {
-                        return ((C3999) obj).acceptHandlerReference;
-                    }
-
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5111
-                    public void set(Object obj, Object obj2) {
-                        ((C3999) obj).acceptHandlerReference = (InterfaceC5446) obj2;
-                    }
-                };
-            } else {
-                if (i != 4) {
-                    C4210.m8621();
-                    return;
-                }
-                interfaceC5093 = new MutablePropertyReference1Impl() { // from class: io.ktor.network.selector.InterestSuspensionsMap$Companion$updaters$1$property$4
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5101
-                    public Object get(Object obj) {
-                        return ((C3999) obj).connectHandlerReference;
-                    }
-
-                    @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5111
-                    public void set(Object obj, Object obj2) {
-                        ((C3999) obj).connectHandlerReference = (InterfaceC5446) obj2;
-                    }
-                };
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final Object m8384() {
+        C3999 c3999;
+        while (true) {
+            C4005 c4005 = (C4005) this._cur;
+            Object objM8408 = c4005.m8408();
+            if (objM8408 != C4005.f12261) {
+                return objM8408;
             }
-            arrayList.add(AtomicReferenceFieldUpdater.newUpdater(C3999.class, InterfaceC5446.class, interfaceC5093.getName()));
+            AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12250;
+            C4005 c4005M8409 = c4005.m8409();
+            while (true) {
+                atomicReferenceFieldUpdater.getClass();
+                Unsafe unsafe = AbstractC8493.f23591;
+                long j = f12249;
+                c3999 = this;
+                if (!unsafe.compareAndSwapObject(c3999, j, c4005, c4005M8409) && unsafe.getObjectVolatile(c3999, j) == c4005) {
+                    this = c3999;
+                }
+            }
+            this = c3999;
         }
-        f12247 = (AtomicReferenceFieldUpdater[]) arrayList.toArray(new AtomicReferenceFieldUpdater[0]);
     }
 
-    public final String toString() {
-        return "R " + this.readHandlerReference + " W " + this.writeHandlerReference + " C " + this.connectHandlerReference + " A " + this.acceptHandlerReference;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final boolean m8385() {
+        return ((C4005) this._cur).m8410();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m8386() {
+        C3999 c3999;
+        while (true) {
+            C4005 c4005 = (C4005) this._cur;
+            if (c4005.m8411()) {
+                return;
+            }
+            AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12250;
+            C4005 c4005M8409 = c4005.m8409();
+            while (true) {
+                atomicReferenceFieldUpdater.getClass();
+                Unsafe unsafe = AbstractC8493.f23591;
+                long j = f12249;
+                c3999 = this;
+                if (!unsafe.compareAndSwapObject(c3999, j, c4005, c4005M8409) && unsafe.getObjectVolatile(c3999, j) == c4005) {
+                    this = c3999;
+                }
+            }
+            this = c3999;
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final boolean m8387(InterfaceC4008 interfaceC4008) {
+        C3999 c3999;
+        interfaceC4008.getClass();
+        while (true) {
+            C4005 c4005 = (C4005) this._cur;
+            int iM8413 = c4005.m8413(interfaceC4008);
+            if (iM8413 == 0) {
+                return true;
+            }
+            if (iM8413 == 1) {
+                AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12250;
+                C4005 c4005M8409 = c4005.m8409();
+                while (true) {
+                    atomicReferenceFieldUpdater.getClass();
+                    Unsafe unsafe = AbstractC8493.f23591;
+                    long j = f12249;
+                    c3999 = this;
+                    if (!unsafe.compareAndSwapObject(c3999, j, c4005, c4005M8409) && unsafe.getObjectVolatile(c3999, j) == c4005) {
+                        this = c3999;
+                    }
+                }
+            } else {
+                if (iM8413 == 2) {
+                    return false;
+                }
+                c3999 = this;
+            }
+            this = c3999;
+        }
     }
 }

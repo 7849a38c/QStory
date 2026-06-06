@@ -1,16 +1,16 @@
 package androidx.collection;
 
-import com.alibaba.fastjson2.AbstractC2904;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.function.Predicate;
-import kotlin.jvm.internal.AbstractC4381;
-import p054.InterfaceC6566;
+import kotlin.jvm.internal.AbstractC4382;
+import p053.AbstractC6561;
+import p054.InterfaceC6567;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0281 implements Collection, InterfaceC6566 {
+public final class C0281 implements Collection, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final C0236 f989;
@@ -37,7 +37,7 @@ public final class C0281 implements Collection, InterfaceC6566 {
 
     @Override // java.util.Collection
     public final boolean contains(Object obj) {
-        return this.f989.m750(obj);
+        return this.f989.m751(obj);
     }
 
     @Override // java.util.Collection
@@ -49,7 +49,7 @@ public final class C0281 implements Collection, InterfaceC6566 {
         }
         Iterator it = collection2.iterator();
         while (it.hasNext()) {
-            if (!this.f989.m750(it.next())) {
+            if (!this.f989.m751(it.next())) {
                 return false;
             }
         }
@@ -58,12 +58,12 @@ public final class C0281 implements Collection, InterfaceC6566 {
 
     @Override // java.util.Collection
     public final boolean isEmpty() {
-        return this.f989.m759();
+        return this.f989.m760();
     }
 
     @Override // java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        return AbstractC2904.m6249(new Values$iterator$1(this, null));
+        return AbstractC6561.m12045(new Values$iterator$1(this, null));
     }
 
     @Override // java.util.Collection
@@ -94,11 +94,11 @@ public final class C0281 implements Collection, InterfaceC6566 {
     @Override // java.util.Collection
     public final Object[] toArray(Object[] objArr) {
         objArr.getClass();
-        return AbstractC4381.m8884(this, objArr);
+        return AbstractC4382.m8874(this, objArr);
     }
 
     @Override // java.util.Collection
     public final Object[] toArray() {
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 }

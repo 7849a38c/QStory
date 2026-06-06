@@ -1,32 +1,62 @@
 package com.typesafe.config.impl;
 
-import java.util.Iterator;
-import p250.InterfaceC8166;
+import java.util.ListIterator;
+import p250.InterfaceC8167;
 
-/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3829 implements Iterator {
+public final class C3829 implements ListIterator {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ Iterator f12028;
+    public final /* synthetic */ ListIterator f12032;
 
-    public C3829(Iterator it) {
-        this.f12028 = it;
+    public C3829(ListIterator listIterator) {
+        this.f12032 = listIterator;
     }
 
-    @Override // java.util.Iterator
+    @Override // java.util.ListIterator
+    public final void add(Object obj) {
+        throw SimpleConfigList.weAreImmutable("listIterator().add");
+    }
+
+    @Override // java.util.ListIterator, java.util.Iterator
     public final boolean hasNext() {
-        return this.f12028.hasNext();
+        return this.f12032.hasNext();
     }
 
-    @Override // java.util.Iterator
+    @Override // java.util.ListIterator
+    public final boolean hasPrevious() {
+        return this.f12032.hasPrevious();
+    }
+
+    @Override // java.util.ListIterator, java.util.Iterator
     public final Object next() {
-        return (InterfaceC8166) this.f12028.next();
+        return (InterfaceC8167) this.f12032.next();
     }
 
-    @Override // java.util.Iterator
+    @Override // java.util.ListIterator
+    public final int nextIndex() {
+        return this.f12032.nextIndex();
+    }
+
+    @Override // java.util.ListIterator
+    public final Object previous() {
+        return (InterfaceC8167) this.f12032.previous();
+    }
+
+    @Override // java.util.ListIterator
+    public final int previousIndex() {
+        return this.f12032.previousIndex();
+    }
+
+    @Override // java.util.ListIterator, java.util.Iterator
     public final void remove() {
-        throw SimpleConfigList.weAreImmutable("iterator().remove");
+        throw SimpleConfigList.weAreImmutable("listIterator().remove");
+    }
+
+    @Override // java.util.ListIterator
+    public final void set(Object obj) {
+        throw SimpleConfigList.weAreImmutable("listIterator().set");
     }
 }

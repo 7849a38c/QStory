@@ -1,9 +1,9 @@
 package net.bytebuddy.jar.asm;
 
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class MethodVisitor {
     private static final String REQUIRES_ASM5 = "This feature requires ASM5";
@@ -12,7 +12,7 @@ public abstract class MethodVisitor {
 
     public MethodVisitor(int i, MethodVisitor methodVisitor) {
         if (i != 589824 && i != 524288 && i != 458752 && i != 393216 && i != 327680 && i != 262144 && i != 17432576) {
-            C5919.m11249(stringConcat$0(i));
+            C5925.m11310(stringConcat$0(i));
             throw null;
         }
         if (i == 17432576) {
@@ -23,7 +23,7 @@ public abstract class MethodVisitor {
     }
 
     private static /* synthetic */ String stringConcat$0(int i) {
-        return AbstractC6136.m11556(i, "Unsupported api ");
+        return AbstractC6183.m11588(i, "Unsupported api ");
     }
 
     public MethodVisitor getDelegate() {
@@ -104,7 +104,7 @@ public abstract class MethodVisitor {
 
     public AnnotationVisitor visitInsnAnnotation(int i, TypePath typePath, String str, boolean z) {
         if (this.api < 327680) {
-            C5919.m11247(REQUIRES_ASM5);
+            C5925.m11308(REQUIRES_ASM5);
             return null;
         }
         MethodVisitor methodVisitor = this.mv;
@@ -123,7 +123,7 @@ public abstract class MethodVisitor {
 
     public void visitInvokeDynamicInsn(String str, String str2, Handle handle, Object... objArr) {
         if (this.api < 327680) {
-            C5919.m11247(REQUIRES_ASM5);
+            C5925.m11308(REQUIRES_ASM5);
             return;
         }
         MethodVisitor methodVisitor = this.mv;
@@ -148,11 +148,11 @@ public abstract class MethodVisitor {
 
     public void visitLdcInsn(Object obj) {
         if (this.api < 327680 && ((obj instanceof Handle) || ((obj instanceof Type) && ((Type) obj).getSort() == 11))) {
-            C5919.m11247(REQUIRES_ASM5);
+            C5925.m11308(REQUIRES_ASM5);
             return;
         }
         if (this.api < 458752 && (obj instanceof ConstantDynamic)) {
-            C5919.m11247("This feature requires ASM7");
+            C5925.m11308("This feature requires ASM7");
             return;
         }
         MethodVisitor methodVisitor = this.mv;
@@ -177,7 +177,7 @@ public abstract class MethodVisitor {
 
     public AnnotationVisitor visitLocalVariableAnnotation(int i, TypePath typePath, Label[] labelArr, Label[] labelArr2, int[] iArr, String str, boolean z) {
         if (this.api < 327680) {
-            C5919.m11247(REQUIRES_ASM5);
+            C5925.m11308(REQUIRES_ASM5);
             return null;
         }
         MethodVisitor methodVisitor = this.mv;
@@ -213,7 +213,7 @@ public abstract class MethodVisitor {
         if (z == (i == 185)) {
             visitMethodInsn(i, str, str2, str3);
         } else {
-            C5919.m11247("INVOKESPECIAL/STATIC on interfaces requires ASM5");
+            C5925.m11308("INVOKESPECIAL/STATIC on interfaces requires ASM5");
         }
     }
 
@@ -226,7 +226,7 @@ public abstract class MethodVisitor {
 
     public void visitParameter(String str, int i) {
         if (this.api < 327680) {
-            C5919.m11247(REQUIRES_ASM5);
+            C5925.m11308(REQUIRES_ASM5);
             return;
         }
         MethodVisitor methodVisitor = this.mv;
@@ -252,7 +252,7 @@ public abstract class MethodVisitor {
 
     public AnnotationVisitor visitTryCatchAnnotation(int i, TypePath typePath, String str, boolean z) {
         if (this.api < 327680) {
-            C5919.m11247(REQUIRES_ASM5);
+            C5925.m11308(REQUIRES_ASM5);
             return null;
         }
         MethodVisitor methodVisitor = this.mv;
@@ -271,7 +271,7 @@ public abstract class MethodVisitor {
 
     public AnnotationVisitor visitTypeAnnotation(int i, TypePath typePath, String str, boolean z) {
         if (this.api < 327680) {
-            C5919.m11247(REQUIRES_ASM5);
+            C5925.m11308(REQUIRES_ASM5);
             return null;
         }
         MethodVisitor methodVisitor = this.mv;

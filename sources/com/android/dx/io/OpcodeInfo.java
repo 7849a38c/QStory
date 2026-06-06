@@ -2,9 +2,9 @@ package com.android.dx.io;
 
 import com.android.dx.io.instructions.InstructionCodec;
 import com.android.dx.util.Hex;
-import p144.C7546;
+import p144.C7547;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class OpcodeInfo {
     public static final Info ADD_DOUBLE;
@@ -237,7 +237,7 @@ public final class OpcodeInfo {
     public static final Info XOR_LONG;
     public static final Info XOR_LONG_2ADDR;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Info {
         private final InstructionCodec format;
         private final IndexType indexType;
@@ -994,7 +994,7 @@ public final class OpcodeInfo {
             }
         } catch (ArrayIndexOutOfBoundsException unused) {
         }
-        C7546.m12735(Hex.u2or4(i), "bogus opcode: ");
+        C7547.m12764(Hex.u2or4(i), "bogus opcode: ");
         return null;
     }
 

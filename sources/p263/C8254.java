@@ -1,116 +1,92 @@
 package p263;
 
-import androidx.activity.AbstractC0053;
-import com.android.dx.io.Opcodes;
-import p247.AbstractC8156;
+import androidx.window.area.AbstractC2567;
+import p247.AbstractC8157;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲兰世苏子.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲兰世苏子.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C8254 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public static final C8254 f22843;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final double f22844;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final double f22845;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final double f22855;
+    public final double f22846;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final double f22856;
+    public final double f22847;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final double f22857;
+    public final double f22848;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f22858;
+    public final double f22849;
 
-    public C8254(int i) {
-        double d;
-        int i2;
-        this.f22858 = i;
-        C8253 c8253 = C8253.f22844;
-        c8253.getClass();
-        int i3 = i & Opcodes.CONST_METHOD_TYPE;
-        double dM13578 = AbstractC8156.m13578((16711680 & i) >> 16);
-        double dM135782 = AbstractC8156.m13578((65280 & i) >> 8);
-        double dM135783 = AbstractC8156.m13578(i3);
-        double d2 = (0.18051042d * dM135783) + (0.35762064d * dM135782) + (0.41233895d * dM13578);
-        double d3 = (0.0722d * dM135783) + (0.7152d * dM135782) + (0.2126d * dM13578);
-        double d4 = (dM135783 * 0.95034478d) + (dM135782 * 0.11916382d) + (dM13578 * 0.01932141d);
-        double d5 = c8253.f22853;
-        double d6 = c8253.f22846;
-        double d7 = c8253.f22849;
-        double[][] dArr = AbstractC8255.f22863;
-        double[] dArr2 = dArr[0];
-        double d8 = (dArr2[2] * d4) + (dArr2[1] * d3) + (dArr2[0] * d2);
-        double[] dArr3 = dArr[1];
-        double d9 = (dArr3[2] * d4) + (dArr3[1] * d3) + (dArr3[0] * d2);
-        double[] dArr4 = dArr[2];
-        double d10 = (d4 * dArr4[2]) + (d3 * dArr4[1]) + (d2 * dArr4[0]);
-        double[] dArr5 = c8253.f22852;
-        double d11 = dArr5[0] * d8;
-        double d12 = dArr5[1] * d9;
-        double d13 = dArr5[2] * d10;
-        double d14 = c8253.f22851;
-        double dPow = Math.pow((Math.abs(d11) * d14) / 100.0d, 0.42d);
-        double dPow2 = Math.pow((Math.abs(d12) * d14) / 100.0d, 0.42d);
-        double dPow3 = Math.pow((Math.abs(d13) * d14) / 100.0d, 0.42d);
-        double d15 = ((((double) (d11 < 0.0d ? -1 : d11 == 0.0d ? 0 : 1)) * 400.0d) * dPow) / (dPow + 27.13d);
-        if (d12 < 0.0d) {
-            d = 0.0d;
-            i2 = -1;
-        } else if (d12 == 0.0d) {
-            d = 0.0d;
-            i2 = 0;
-        } else {
-            d = 0.0d;
-            i2 = 1;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final double f22850;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final double[] f22851;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final double f22852;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public final double f22853;
+
+    static {
+        double dMax = Math.max(0.1d, 50.0d);
+        double[][] dArr = AbstractC8256.f22862;
+        double[] dArr2 = AbstractC8157.f22491;
+        double d = dArr2[0];
+        double[] dArr3 = dArr[0];
+        double d2 = dArr3[0] * d;
+        double d3 = dArr2[1];
+        double d4 = (dArr3[1] * d3) + d2;
+        double d5 = dArr2[2];
+        double d6 = (dArr3[2] * d5) + d4;
+        double[] dArr4 = dArr[1];
+        double d7 = (dArr4[2] * d5) + (dArr4[1] * d3) + (dArr4[0] * d);
+        double[] dArr5 = dArr[2];
+        double d8 = (d5 * dArr5[2]) + (d3 * dArr5[1]) + (d * dArr5[0]);
+        double dM5072 = AbstractC2567.m5072((1.0d - (Math.exp(-0.5839747603136626d) * 0.2777777777777778d)) * 1.0d, 0.0d, 1.0d);
+        double[] dArr6 = {(((100.0d / d6) * dM5072) + 1.0d) - dM5072, (((100.0d / d7) * dM5072) + 1.0d) - dM5072, (((100.0d / d8) * dM5072) + 1.0d) - dM5072};
+        double dCbrt = (Math.cbrt(58.62838974428476d) * 0.09999998417959298d) + 9.275250255162799E-7d;
+        double d9 = (dMax + 16.0d) / 116.0d;
+        double d10 = d9 * d9 * d9;
+        if (d10 <= 0.008856451679035631d) {
+            d10 = ((116.0d * d9) - 16.0d) / 903.2962962962963d;
         }
-        double d16 = ((((double) i2) * 400.0d) * dPow2) / (dPow2 + 27.13d);
-        double d17 = ((((double) (d13 >= d ? d13 == d ? 0 : 1 : -1)) * 400.0d) * dPow3) / (dPow3 + 27.13d);
-        double d18 = ((((-12.0d) * d16) + (d15 * 11.0d)) + d17) / 11.0d;
-        double d19 = ((d15 + d16) - (d17 * 2.0d)) / 9.0d;
-        double d20 = d16 * 20.0d;
-        double d21 = ((21.0d * d17) + ((d15 * 20.0d) + d20)) / 20.0d;
-        double d22 = (((d15 * 40.0d) + d20) + d17) / 20.0d;
-        double dAtan2 = (Math.atan2(d19, d18) * 57.29577951308232d) % 360.0d;
-        dAtan2 = dAtan2 < d ? dAtan2 + 360.0d : dAtan2;
-        double d23 = dAtan2 * 0.017453292519943295d;
-        double dPow4 = (Math.pow((d22 * c8253.f22848) / d7, c8253.f22854 * d6) * 100.0d) / 100.0d;
-        Math.sqrt(dPow4);
-        double d24 = d7 + 4.0d;
-        double dPow5 = Math.pow((Math.hypot(d18, d19) * (((((Math.cos(((dAtan2 < 20.14d ? dAtan2 + 360.0d : dAtan2) * 0.017453292519943295d) + 2.0d) + 3.8d) * 0.25d) * 3846.153846153846d) * c8253.f22845) * c8253.f22847)) / (d21 + 0.305d), 0.9d) * Math.pow(1.64d - Math.pow(0.29d, c8253.f22850), 0.73d);
-        double dSqrt = Math.sqrt(dPow4) * dPow5;
-        Math.sqrt((dPow5 * d6) / d24);
-        Math.log1p(dSqrt * d5 * 0.0228d);
-        Math.cos(d23);
-        Math.sin(d23);
-        this.f22857 = dAtan2;
-        this.f22856 = dSqrt;
-        this.f22855 = (AbstractC8156.m13579(AbstractC8156.m13577(new double[]{AbstractC8156.m13578((i >> 16) & Opcodes.CONST_METHOD_TYPE), AbstractC8156.m13578((i >> 8) & Opcodes.CONST_METHOD_TYPE), AbstractC8156.m13578(i3)}, AbstractC8156.f22494)[1] / 100.0d) * 116.0d) - 16.0d;
+        double d11 = (d10 * 100.0d) / dArr2[1];
+        double dSqrt = Math.sqrt(d11) + 1.48d;
+        double dPow = 0.725d / Math.pow(d11, 0.2d);
+        double[] dArr7 = {Math.pow(((dArr6[0] * dCbrt) * d6) / 100.0d, 0.42d), Math.pow(((dArr6[1] * dCbrt) * d7) / 100.0d, 0.42d), Math.pow(((dArr6[2] * dCbrt) * d8) / 100.0d, 0.42d)};
+        double d12 = dArr7[0];
+        double d13 = (d12 * 400.0d) / (d12 + 27.13d);
+        double d14 = dArr7[1];
+        double d15 = (d14 * 400.0d) / (d14 + 27.13d);
+        double d16 = dArr7[2];
+        double[] dArr8 = {d13, d15, (400.0d * d16) / (d16 + 27.13d)};
+        f22843 = new C8254(d11, ((dArr8[2] * 0.05d) + (dArr8[0] * 2.0d) + dArr8[1]) * dPow, dPow, dPow, 0.69d, 1.0d, dArr6, dCbrt, Math.pow(dCbrt, 0.25d), dSqrt);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        return (obj instanceof C8254) && this.f22858 == ((C8254) obj).f22858;
-    }
-
-    public final int hashCode() {
-        return this.f22858;
-    }
-
-    public final String toString() {
-        return AbstractC0053.m161(this.f22858, "Hct(argb=", ")");
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m13801() {
-        double d = this.f22857;
-        return d >= 105.0d && d < 125.0d;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean m13802() {
-        double d = this.f22857;
-        return d >= 170.0d && d < 207.0d;
+    public C8254(double d, double d2, double d3, double d4, double d5, double d6, double[] dArr, double d7, double d8, double d9) {
+        this.f22849 = d;
+        this.f22848 = d2;
+        this.f22847 = d3;
+        this.f22846 = d4;
+        this.f22845 = d5;
+        this.f22844 = d6;
+        this.f22851 = dArr;
+        this.f22850 = d7;
+        this.f22852 = d8;
+        this.f22853 = d9;
     }
 }

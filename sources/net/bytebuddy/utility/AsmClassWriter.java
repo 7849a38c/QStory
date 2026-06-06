@@ -1,6 +1,6 @@
 package net.bytebuddy.utility;
 
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.lang.reflect.Method;
 import java.security.AccessController;
 import java.security.PrivilegedAction;
@@ -18,13 +18,13 @@ import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.GetSystemPropertyAction;
-import p330.C8796;
+import p336.C8791;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface AsmClassWriter {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForAsm implements AsmClassWriter {
         private final ClassWriter classWriter;
 
@@ -43,13 +43,13 @@ public interface AsmClassWriter {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForClassFileApi implements AsmClassWriter {
         private static final boolean ACCESS_CONTROLLER;
         private static final JdkClassWriter DISPATCHER;
         private final ClassVisitor classWriter;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("net.bytebuddy.jar.asmjdkbridge.JdkClassWriter")
         public interface JdkClassWriter {
             @JavaDispatcher.Instance
@@ -86,7 +86,7 @@ public interface AsmClassWriter {
             if (DISPATCHER.isInstance(classVisitor)) {
                 this.classWriter = classVisitor;
             } else {
-                C4210.m8614(classVisitor, "Not a JDK class writer: ");
+                C4211.m8604(classVisitor, "Not a JDK class writer: ");
                 throw null;
             }
         }
@@ -107,7 +107,7 @@ public interface AsmClassWriter {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SuperClassResolvingJdkClassWriter {
         protected static final Method GET_SUPER_CLASS;
         private final TypePool typePool;
@@ -116,7 +116,7 @@ public interface AsmClassWriter {
             try {
                 GET_SUPER_CLASS = SuperClassResolvingJdkClassWriter.class.getMethod("getSuperClass", String.class);
             } catch (NoSuchMethodException e) {
-                C8796.m14449("Failed to resolve own method", e);
+                C8791.m14473("Failed to resolve own method", e);
             }
         }
 
@@ -138,7 +138,7 @@ public interface AsmClassWriter {
 
     ClassVisitor getVisitor();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Factory {
         AsmClassWriter make(int i);
 
@@ -149,7 +149,7 @@ public interface AsmClassWriter {
         AsmClassWriter make(int i, AsmClassReader asmClassReader, TypePool typePool);
 
         /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class Default implements Factory {
             private static final /* synthetic */ Default[] $VALUES;
             private static final boolean ACCESS_CONTROLLER;
@@ -163,7 +163,7 @@ public interface AsmClassWriter {
             @MaybeNull
             private static final Class<?> JDK_CLASS_READER;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum EmptyAsmClassReader implements AsmClassReader {
                 INSTANCE;
 
@@ -204,7 +204,7 @@ public interface AsmClassWriter {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class NonRetainingAsmClassReader implements AsmClassReader {
                 private final AsmClassReader delegate;
 
@@ -349,7 +349,7 @@ public interface AsmClassWriter {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Suppressing implements Factory {
             private final Factory delegate;
@@ -391,7 +391,7 @@ public interface AsmClassWriter {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class FrameComputingClassWriter extends ClassWriter {
         private final TypePool typePool;
 

@@ -13,11 +13,11 @@ import java.util.TimeZone;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 import java.util.function.Function;
-import org.apache.commons.lang3.AbstractC5692;
-import org.apache.commons.lang3.AbstractC5700;
-import org.apache.commons.lang3.AbstractC5702;
+import org.apache.commons.lang3.AbstractC5693;
+import org.apache.commons.lang3.AbstractC5701;
+import org.apache.commons.lang3.AbstractC5703;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FastDatePrinter implements Serializable {
     public static final int FULL = 0;
@@ -29,15 +29,15 @@ public class FastDatePrinter implements Serializable {
     private final Locale locale;
     private transient int maxLengthEstimate;
     private final String pattern;
-    private transient InterfaceC5652[] rules;
+    private transient InterfaceC5653[] rules;
     private final TimeZone timeZone;
-    private static final InterfaceC5652[] EMPTY_RULE_ARRAY = new InterfaceC5652[0];
-    private static final ConcurrentMap<C5649, String> timeZoneDisplayCache = new ConcurrentHashMap(7);
+    private static final InterfaceC5653[] EMPTY_RULE_ARRAY = new InterfaceC5653[0];
+    private static final ConcurrentMap<C5650, String> timeZoneDisplayCache = new ConcurrentHashMap(7);
 
     public FastDatePrinter(String str, TimeZone timeZone, Locale locale) {
         this.pattern = str;
         this.timeZone = timeZone;
-        int i = AbstractC5692.f15626;
+        int i = AbstractC5693.f15626;
         this.locale = locale == null ? Locale.getDefault() : locale;
         init();
     }
@@ -103,8 +103,8 @@ public class FastDatePrinter implements Serializable {
     }
 
     private <B extends Appendable> B applyRules(Calendar calendar, B b) {
-        for (InterfaceC5652 interfaceC5652 : this.rules) {
-            interfaceC5652.mo10985(calendar, b);
+        for (InterfaceC5653 interfaceC5653 : this.rules) {
+            interfaceC5653.mo11042(calendar, b);
         }
         return b;
     }
@@ -118,31 +118,31 @@ public class FastDatePrinter implements Serializable {
     }
 
     public static String getTimeZoneDisplay(final TimeZone timeZone, final boolean z, final int i, final Locale locale) {
-        return timeZoneDisplayCache.computeIfAbsent(new C5649(timeZone, z, i, locale), new Function() { // from class: org.apache.commons.lang3.time.飘花落叶言子楪兰世哲苏
+        return timeZoneDisplayCache.computeIfAbsent(new C5650(timeZone, z, i, locale), new Function() { // from class: org.apache.commons.lang3.time.飘花落叶言子楪兰世哲苏
             @Override // java.util.function.Function
             public final Object apply(Object obj) {
-                return FastDatePrinter.lambda$getTimeZoneDisplay$0(timeZone, z, i, locale, (C5649) obj);
+                return FastDatePrinter.lambda$getTimeZoneDisplay$0(timeZone, z, i, locale, (C5650) obj);
             }
         });
     }
 
     private void init() {
-        InterfaceC5652[] interfaceC5652Arr = (InterfaceC5652[]) parsePattern().toArray(EMPTY_RULE_ARRAY);
-        this.rules = interfaceC5652Arr;
-        int length = interfaceC5652Arr.length;
-        int iMo10986 = 0;
+        InterfaceC5653[] interfaceC5653Arr = (InterfaceC5653[]) parsePattern().toArray(EMPTY_RULE_ARRAY);
+        this.rules = interfaceC5653Arr;
+        int length = interfaceC5653Arr.length;
+        int iMo11043 = 0;
         while (true) {
             length--;
             if (length < 0) {
-                this.maxLengthEstimate = iMo10986;
+                this.maxLengthEstimate = iMo11043;
                 return;
             }
-            iMo10986 += this.rules[length].mo10986();
+            iMo11043 += this.rules[length].mo11043();
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static /* synthetic */ String lambda$getTimeZoneDisplay$0(TimeZone timeZone, boolean z, int i, Locale locale, C5649 c5649) {
+    public static /* synthetic */ String lambda$getTimeZoneDisplay$0(TimeZone timeZone, boolean z, int i, Locale locale, C5650 c5650) {
         return timeZone.getDisplayName(z, i, locale);
     }
 
@@ -173,7 +173,7 @@ public class FastDatePrinter implements Serializable {
         if (obj instanceof Long) {
             return format(((Long) obj).longValue());
         }
-        HashMap map = AbstractC5700.f15639;
+        HashMap map = AbstractC5701.f15639;
         throw new IllegalArgumentException("Unknown class: ".concat(obj == null ? "<null>" : obj.getClass().getName()));
     }
 
@@ -204,7 +204,7 @@ public class FastDatePrinter implements Serializable {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public java.util.List<org.apache.commons.lang3.time.InterfaceC5652> parsePattern() {
+    public java.util.List<org.apache.commons.lang3.time.InterfaceC5653> parsePattern() {
         /*
             Method dump skipped, instruction units count: 604
             To view this dump add '--comments-level debug' option
@@ -217,7 +217,7 @@ public class FastDatePrinter implements Serializable {
         int i = iArr[0];
         int length = str.length();
         char cCharAt = str.charAt(i);
-        if (AbstractC5702.m11005(cCharAt)) {
+        if (AbstractC5703.m11062(cCharAt)) {
             sb.append(cCharAt);
             while (true) {
                 int i2 = i + 1;
@@ -236,7 +236,7 @@ public class FastDatePrinter implements Serializable {
                 }
                 char cCharAt2 = str.charAt(i);
                 if (cCharAt2 != '\'') {
-                    if (!z && AbstractC5702.m11005(cCharAt2)) {
+                    if (!z && AbstractC5703.m11062(cCharAt2)) {
                         i--;
                         break;
                     }
@@ -257,8 +257,8 @@ public class FastDatePrinter implements Serializable {
         return sb.toString();
     }
 
-    public InterfaceC5669 selectNumberRule(int i, int i2) {
-        return i2 != 1 ? i2 != 2 ? new C5653(i, i2) : new C5657(i, 0) : new C5657(i, 1);
+    public InterfaceC5670 selectNumberRule(int i, int i2) {
+        return i2 != 1 ? i2 != 2 ? new C5654(i, i2) : new C5658(i, 0) : new C5658(i, 1);
     }
 
     public String toString() {
@@ -333,7 +333,7 @@ public class FastDatePrinter implements Serializable {
         if (obj instanceof Long) {
             return format(((Long) obj).longValue(), stringBuffer);
         }
-        HashMap map = AbstractC5700.f15639;
+        HashMap map = AbstractC5701.f15639;
         throw new IllegalArgumentException("Unknown class: ".concat(obj == null ? "<null>" : obj.getClass().getName()));
     }
 }

@@ -1,7 +1,7 @@
 package com.android.dx.cf.direct;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.code.ByteOps;
 import com.android.dx.cf.code.BytecodeArray;
 import com.android.dx.cf.code.SwitchList;
@@ -17,9 +17,9 @@ import com.android.dx.rop.type.Type;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import java.util.ArrayList;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CodeObserver implements BytecodeArray.Visitor {
     private final ByteArray bytes;
@@ -27,11 +27,11 @@ public class CodeObserver implements BytecodeArray.Visitor {
 
     public CodeObserver(ByteArray byteArray, ParseObserver parseObserver) {
         if (byteArray == null) {
-            C2632.m5298("bytes == null");
+            C2633.m5343("bytes == null");
             throw null;
         }
         if (parseObserver == null) {
-            C2632.m5298("observer == null");
+            C2633.m5343("observer == null");
             throw null;
         }
         this.bytes = byteArray;
@@ -43,9 +43,9 @@ public class CodeObserver implements BytecodeArray.Visitor {
         String strOpName = ByteOps.opName(unsignedByte);
         if (unsignedByte == 196) {
             int unsignedByte2 = this.bytes.getUnsignedByte(i + 1);
-            StringBuilder sbM11553 = AbstractC6136.m11553(strOpName, " ");
-            sbM11553.append(ByteOps.opName(unsignedByte2));
-            strOpName = sbM11553.toString();
+            StringBuilder sbM11584 = AbstractC6183.m11584(strOpName, " ");
+            sbM11584.append(ByteOps.opName(unsignedByte2));
+            strOpName = sbM11584.toString();
         }
         return Hex.u2(i) + ": " + strOpName;
     }
@@ -103,7 +103,7 @@ public class CodeObserver implements BytecodeArray.Visitor {
 
     @Override // com.android.dx.cf.code.BytecodeArray.Visitor
     public void visitConstant(int i, int i2, int i3, Constant constant, int i4) {
-        String strM4550;
+        String strM4560;
         if (constant instanceof CstKnownNull) {
             visitNoArgs(i, i2, i3, null);
             return;
@@ -125,13 +125,13 @@ public class CodeObserver implements BytecodeArray.Visitor {
             return;
         }
         if (i4 == 0) {
-            strM4550 = "";
+            strM4560 = "";
         } else if (i == 197) {
-            strM4550 = ", " + Hex.u1(i4);
+            strM4560 = ", " + Hex.u1(i4);
         } else {
-            strM4550 = AbstractC2442.m4550(new StringBuilder(", "), i4);
+            strM4560 = AbstractC2442.m4560(new StringBuilder(", "), i4);
         }
-        this.observer.parsed(this.bytes, i2, i3, header(i2) + " " + constant + strM4550);
+        this.observer.parsed(this.bytes, i2, i3, header(i2) + " " + constant + strM4560);
     }
 
     @Override // com.android.dx.cf.code.BytecodeArray.Visitor

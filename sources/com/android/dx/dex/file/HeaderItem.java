@@ -5,7 +5,7 @@ import com.android.dx.rop.cst.CstString;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class HeaderItem extends IndexedItem {
     @Override // com.android.dx.dex.file.Item
@@ -32,10 +32,10 @@ public final class HeaderItem extends IndexedItem {
             annotatedOutput.annotate(20, "signature");
             annotatedOutput.annotate(4, "file_size:       " + Hex.u4(dexFile.getFileSize()));
             annotatedOutput.annotate(4, "header_size:     " + Hex.u4(112));
-            AbstractC2442.m4552(305419896, new StringBuilder("endian_tag:      "), annotatedOutput, 4);
+            AbstractC2442.m4563(305419896, new StringBuilder("endian_tag:      "), annotatedOutput, 4);
             annotatedOutput.annotate(4, "link_size:       0");
             annotatedOutput.annotate(4, "link_off:        0");
-            AbstractC2442.m4552(fileOffset, new StringBuilder("map_off:         "), annotatedOutput, 4);
+            AbstractC2442.m4563(fileOffset, new StringBuilder("map_off:         "), annotatedOutput, 4);
         }
         for (int i = 0; i < 8; i++) {
             annotatedOutput.writeByte(magic.charAt(i));
@@ -54,7 +54,7 @@ public final class HeaderItem extends IndexedItem {
         dexFile.getClassDefs().writeHeaderPart(annotatedOutput);
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(4, "data_size:       " + Hex.u4(iWriteSize));
-            AbstractC2442.m4552(fileOffset2, new StringBuilder("data_off:        "), annotatedOutput, 4);
+            AbstractC2442.m4563(fileOffset2, new StringBuilder("data_off:        "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(iWriteSize);
         annotatedOutput.writeInt(fileOffset2);

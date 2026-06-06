@@ -1,47 +1,42 @@
 package p246;
 
-import io.ktor.util.debug.plugins.PluginTraceElement$PluginEvent;
-import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6136;
+import androidx.activity.AbstractC0053;
+import java.util.ArrayList;
+import java.util.List;
+import kotlin.collections.AbstractC4344;
+import kotlin.coroutines.AbstractC4359;
+import kotlin.jvm.internal.AbstractC4395;
+import p075.C6958;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰哲苏子世.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪兰哲苏子世.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C8154 {
+public final class C8154 extends AbstractC4359 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final PluginTraceElement$PluginEvent f22488;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public static final C6958 f22484 = new C6958(19);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f22489;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final List f22485;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f22490;
-
-    public C8154(String str, String str2, PluginTraceElement$PluginEvent pluginTraceElement$PluginEvent) {
-        str2.getClass();
-        pluginTraceElement$PluginEvent.getClass();
-        this.f22490 = str;
-        this.f22489 = str2;
-        this.f22488 = pluginTraceElement$PluginEvent;
+    public C8154() {
+        ArrayList arrayList = new ArrayList();
+        super(f22484);
+        this.f22485 = arrayList;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (!(obj instanceof C8154)) {
-            return false;
-        }
-        C8154 c8154 = (C8154) obj;
-        return this.f22490.equals(c8154.f22490) && AbstractC4394.m8917(this.f22489, c8154.f22489) && this.f22488 == c8154.f22488;
+        return (obj instanceof C8154) && AbstractC4395.m8907(this.f22485, ((C8154) obj).f22485);
     }
 
     public final int hashCode() {
-        return this.f22488.hashCode() + AbstractC6136.m11539(this.f22490.hashCode() * 31, 31, this.f22489);
+        return this.f22485.hashCode();
     }
 
     public final String toString() {
-        return "PluginTraceElement(pluginName=" + this.f22490 + ", handler=" + this.f22489 + ", event=" + this.f22488 + ')';
+        return AbstractC0053.m148(new StringBuilder("PluginsTrace("), AbstractC4344.m8810(this.f22485, null, null, null, null, 63), ')');
     }
 }

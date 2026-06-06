@@ -1,8 +1,8 @@
 package androidx.profileinstaller;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 enum FileSectionType {
     DEX_FILES(0),
@@ -24,7 +24,7 @@ enum FileSectionType {
                 return fileSectionTypeArrValues[i];
             }
         }
-        C5919.m11249(AbstractC2442.m4572(j, "Unsupported FileSection Type "));
+        C5925.m11310(AbstractC2442.m4583(j, "Unsupported FileSection Type "));
         return null;
     }
 

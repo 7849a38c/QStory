@@ -13,13 +13,13 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Objects;
 import java.util.concurrent.CopyOnWriteArrayList;
-import org.apache.commons.lang3.AbstractC5685;
-import org.apache.commons.lang3.AbstractC5691;
-import org.apache.commons.lang3.AbstractC5700;
+import org.apache.commons.lang3.AbstractC5686;
+import org.apache.commons.lang3.AbstractC5692;
+import org.apache.commons.lang3.AbstractC5701;
 import org.apache.commons.lang3.ObjectUtils$Null;
-import p373.C8973;
+import p356.C8899;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class EventListenerSupport<L> implements Serializable {
     private static final long serialVersionUID = 3593265990380473632L;
@@ -34,7 +34,7 @@ public class EventListenerSupport<L> implements Serializable {
         boolean zIsInterface = cls.isInterface();
         Object[] objArr = {cls.getName()};
         if (!zIsInterface) {
-            throw new IllegalArgumentException(AbstractC5685.m10995(objArr) ? "Class %s is not an interface" : String.format("Class %s is not an interface", objArr));
+            throw new IllegalArgumentException(AbstractC5686.m11052(objArr) ? "Class %s is not an interface" : String.format("Class %s is not an interface", objArr));
         }
         initializeTransientFields(cls, classLoader);
     }
@@ -55,9 +55,9 @@ public class EventListenerSupport<L> implements Serializable {
     private void readObject(ObjectInputStream objectInputStream) {
         Object[] objArr = (Object[]) objectInputStream.readObject();
         this.listeners = new CopyOnWriteArrayList(objArr);
-        ObjectUtils$Null objectUtils$Null = AbstractC5691.f15625;
+        ObjectUtils$Null objectUtils$Null = AbstractC5692.f15625;
         Class<?> cls = objArr == null ? null : objArr.getClass();
-        HashMap map = AbstractC5700.f15639;
+        HashMap map = AbstractC5701.f15639;
         initializeTransientFields(cls != null ? cls.getComponentType() : null, Thread.currentThread().getContextClassLoader());
     }
 
@@ -83,7 +83,7 @@ public class EventListenerSupport<L> implements Serializable {
     }
 
     public InvocationHandler createInvocationHandler() {
-        return new C8973(this, 0);
+        return new C8899(this, 0);
     }
 
     public L fire() {

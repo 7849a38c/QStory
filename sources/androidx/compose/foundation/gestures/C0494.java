@@ -3,32 +3,32 @@ package androidx.compose.foundation.gestures;
 import androidx.compose.ui.input.nestedscroll.InterfaceC1620;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子哲世兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0494 implements InterfaceC1620 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public boolean f1472;
+    public boolean f1473;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C0502 f1473;
+    public final C0502 f1474;
 
     public C0494(C0502 c0502, boolean z) {
-        this.f1473 = c0502;
-        this.f1472 = z;
+        this.f1474 = c0502;
+        this.f1473 = z;
     }
 
     @Override // androidx.compose.ui.input.nestedscroll.InterfaceC1620
     /* JADX INFO: renamed from: 飘花落叶言子哲楪苏世兰, reason: contains not printable characters */
-    public final long mo1244(long j, long j2, int i) {
-        if (!this.f1472) {
+    public final long mo1254(long j, long j2, int i) {
+        if (!this.f1473) {
             return 0L;
         }
-        C0502 c0502 = this.f1473;
-        if (c0502.f1491.mo1240()) {
+        C0502 c0502 = this.f1474;
+        if (c0502.f1492.mo1250()) {
             return 0L;
         }
-        return c0502.m1258(c0502.m1254(c0502.f1491.mo1238(c0502.m1254(c0502.m1259(j2)))));
+        return c0502.m1268(c0502.m1264(c0502.f1492.mo1248(c0502.m1264(c0502.m1269(j2)))));
     }
 
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -38,7 +38,7 @@ public final class C0494 implements InterfaceC1620 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object mo1245(long r5, long r7, kotlin.coroutines.jvm.internal.ContinuationImpl r9) throws java.lang.Throwable {
+    public final java.lang.Object mo1255(long r5, long r7, kotlin.coroutines.jvm.internal.ContinuationImpl r9) throws java.lang.Throwable {
         /*
             r4 = this;
             boolean r5 = r9 instanceof androidx.compose.foundation.gestures.ScrollableNestedScrollConnection$onPostFling$1
@@ -63,38 +63,38 @@ public final class C0494 implements InterfaceC1620 {
             if (r0 == 0) goto L30
             if (r0 != r1) goto L29
             long r7 = r5.J$0
-            kotlin.AbstractC5184.m10206(r6)
+            kotlin.AbstractC5185.m10210(r6)
             goto L4b
         L29:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r4)
             r4 = 0
             return r4
         L30:
-            kotlin.AbstractC5184.m10206(r6)
-            boolean r6 = r4.f1472
+            kotlin.AbstractC5185.m10210(r6)
+            boolean r6 = r4.f1473
             r2 = 0
             if (r6 == 0) goto L53
-            androidx.compose.foundation.gestures.飘花落叶言子哲兰楪世苏 r4 = r4.f1473
-            boolean r6 = r4.f1497
+            androidx.compose.foundation.gestures.飘花落叶言子哲兰楪世苏 r4 = r4.f1474
+            boolean r6 = r4.f1498
             if (r6 == 0) goto L40
             goto L4f
         L40:
             r5.J$0 = r7
             r5.label = r1
-            java.lang.Object r6 = r4.m1257(r7, r5)
+            java.lang.Object r6 = r4.m1267(r7, r5)
             if (r6 != r9) goto L4b
             return r9
         L4b:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r6 = (p205.C7901) r6
-            long r2 = r6.f21874
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r6 = (p205.C7902) r6
+            long r2 = r6.f21871
         L4f:
-            long r2 = p205.C7901.m13321(r7, r2)
+            long r2 = p205.C7902.m13349(r7, r2)
         L53:
             飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r4 = new 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世
             r4.<init>(r2)
             return r4
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.C0494.mo1245(long, long, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.C0494.mo1255(long, long, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
     }
 }

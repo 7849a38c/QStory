@@ -1,8 +1,8 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHBinaryExpression extends SimpleNode implements InterfaceC2614 {
+class BSHBinaryExpression extends SimpleNode implements InterfaceC2615 {
     public int kind;
 
     public BSHBinaryExpression(int i) {
@@ -33,7 +33,7 @@ class BSHBinaryExpression extends SimpleNode implements InterfaceC2614 {
                         return "null";
                     }
                     boolean zIsWrapper = isWrapper(variableAtNode2.getType());
-                    String[] strArr = InterfaceC2614.f7846;
+                    String[] strArr = InterfaceC2615.f7848;
                     if (zIsWrapper) {
                         throw new NullPointerException("null value with binary operator " + strArr[this.kind]);
                     }
@@ -53,9 +53,9 @@ class BSHBinaryExpression extends SimpleNode implements InterfaceC2614 {
         if (jjtGetChild(i).jjtGetNumChildren() <= 0) {
             return null;
         }
-        InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(i).jjtGetChild(0);
-        if (interfaceC2618JjtGetChild instanceof BSHAmbiguousName) {
-            return callStack.top().getVariableImpl(((BSHAmbiguousName) interfaceC2618JjtGetChild).text, true);
+        InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(i).jjtGetChild(0);
+        if (interfaceC2619JjtGetChild instanceof BSHAmbiguousName) {
+            return callStack.top().getVariableImpl(((BSHAmbiguousName) interfaceC2619JjtGetChild).text, true);
         }
         return null;
     }
@@ -64,7 +64,7 @@ class BSHBinaryExpression extends SimpleNode implements InterfaceC2614 {
         if (cls2 == cls || isSimilarTypes(cls, cls2)) {
             return true;
         }
-        throw new EvalException("incomparable types: " + AbstractC2628.m5280(cls) + " and " + AbstractC2628.m5280(cls2), this, callStack);
+        throw new EvalException("incomparable types: " + AbstractC2629.m5325(cls) + " and " + AbstractC2629.m5325(cls2), this, callStack);
     }
 
     private boolean isPrimitiveValue(Object obj) {
@@ -199,7 +199,7 @@ class BSHBinaryExpression extends SimpleNode implements InterfaceC2614 {
     /* JADX WARN: Removed duplicated region for block: B:65:0x00d1  */
     /* JADX WARN: Removed duplicated region for block: B:67:0x00d5  */
     /* JADX WARN: Removed duplicated region for block: B:82:0x0100  */
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -214,7 +214,7 @@ class BSHBinaryExpression extends SimpleNode implements InterfaceC2614 {
 
     @Override // bsh.SimpleNode
     public String toString() {
-        return super.toString() + ": " + InterfaceC2614.f7846[this.kind];
+        return super.toString() + ": " + InterfaceC2615.f7848[this.kind];
     }
 
     private boolean isWrapper(Object obj) {

@@ -7,7 +7,7 @@ import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class TypeListItem extends OffsettedItem {
     private static final int ALIGNMENT = 4;
@@ -58,7 +58,7 @@ public final class TypeListItem extends OffsettedItem {
         int size = this.list.size();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(0, offsetString() + " type_list");
-            AbstractC2442.m4552(size, new StringBuilder("  size: "), annotatedOutput, 4);
+            AbstractC2442.m4563(size, new StringBuilder("  size: "), annotatedOutput, 4);
             for (int i = 0; i < size; i++) {
                 Type type = this.list.getType(i);
                 annotatedOutput.annotate(2, "  " + Hex.u2(typeIds.indexOf(type)) + " // " + type.toHuman());

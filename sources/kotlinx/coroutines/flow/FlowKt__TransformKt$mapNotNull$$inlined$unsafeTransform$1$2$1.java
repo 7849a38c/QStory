@@ -2,12 +2,12 @@ package kotlinx.coroutines.flow;
 
 import com.android.dx.io.Opcodes;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "kotlinx.coroutines.flow.FlowKt__TransformKt$mapNotNull$$inlined$unsafeTransform$1$2", f = "Transform.kt", l = {Opcodes.RSUB_INT_LIT8, Opcodes.MUL_INT_LIT8}, m = "emit", v = 1)
+@InterfaceC6862(c = "kotlinx.coroutines.flow.FlowKt__TransformKt$mapNotNull$$inlined$unsafeTransform$1$2", f = "Transform.kt", l = {Opcodes.RSUB_INT_LIT8, Opcodes.MUL_INT_LIT8}, m = "emit", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 176)
 public final class FlowKt__TransformKt$mapNotNull$$inlined$unsafeTransform$1$2$1 extends ContinuationImpl {
     int I$0;
@@ -18,10 +18,10 @@ public final class FlowKt__TransformKt$mapNotNull$$inlined$unsafeTransform$1$2$1
     Object L$4;
     int label;
     /* synthetic */ Object result;
-    final /* synthetic */ AbstractC5289 this$0;
+    final /* synthetic */ AbstractC5290 this$0;
 
-    public FlowKt__TransformKt$mapNotNull$$inlined$unsafeTransform$1$2$1(AbstractC5289 abstractC5289, InterfaceC4356 interfaceC4356) {
-        super(interfaceC4356);
+    public FlowKt__TransformKt$mapNotNull$$inlined$unsafeTransform$1$2$1(AbstractC5290 abstractC5290, InterfaceC4357 interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl

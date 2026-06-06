@@ -3,7 +3,7 @@ package bsh;
 import java.lang.reflect.Array;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHFormalParameter extends SimpleNode {
     public static final Class UNTYPED = null;
@@ -20,7 +20,7 @@ class BSHFormalParameter extends SimpleNode {
         this.dimensions = 0;
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
         if (jjtGetNumChildren() > 0) {
             Class<?> type = ((BSHType) jjtGetChild(0)).getType(callStack, interpreter);

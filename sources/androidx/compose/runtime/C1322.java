@@ -1,21 +1,21 @@
 package androidx.compose.runtime;
 
-import p052.InterfaceC6542;
+import p052.InterfaceC6543;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C1322 implements InterfaceC6542 {
+public final class C1322 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Object f3830;
+    public final Object f3831;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f3831;
+    public final /* synthetic */ int f3832;
 
     public /* synthetic */ C1322(Object obj, int i) {
-        this.f3831 = i;
-        this.f3830 = obj;
+        this.f3832 = i;
+        this.f3831 = obj;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -50,7 +50,7 @@ public final class C1322 implements InterfaceC6542 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

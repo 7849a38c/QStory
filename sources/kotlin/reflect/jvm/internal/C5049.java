@@ -1,43 +1,51 @@
 package kotlin.reflect.jvm.internal;
 
-import java.util.HashSet;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4473;
 import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property;
-import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4822;
-import p052.InterfaceC6553;
+import kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmPropertySignature;
+import p007.C6157;
+import p034.AbstractC6344;
+import p070.InterfaceC6908;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏哲兰世楪, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5049 implements InterfaceC6553 {
+public final class C5049 extends AbstractC6344 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C5049 f14570 = new C5049(0);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final C6157 f14566;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final C5049 f14571 = new C5049(1);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final InterfaceC6908 f14567;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f14572;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final JvmProtoBuf$JvmPropertySignature f14568;
 
-    public /* synthetic */ C5049(int i) {
-        this.f14572 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final ProtoBuf$Property f14569;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final InterfaceC4473 f14570;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final String f14571;
+
+    /* JADX WARN: Removed duplicated region for block: B:25:0x00df  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public C5049(kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4473 r3, kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property r4, kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmPropertySignature r5, p070.InterfaceC6908 r6, p007.C6157 r7) {
+        /*
+            Method dump skipped, instruction units count: 250
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.C5049.<init>(kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子世苏哲兰楪, kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property, kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmPropertySignature, 飘花落叶言世楪哲兰子苏.飘花落叶言子楪苏世哲兰, 飘花落叶言世兰子哲苏楪.飘花落叶言子楪苏哲兰世):void");
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(Object obj, Object obj2) {
-        C4822 c4822 = (C4822) obj;
-        ProtoBuf$Property protoBuf$Property = (ProtoBuf$Property) obj2;
-        switch (this.f14572) {
-            case 0:
-                HashSet hashSet = C5003.f14421;
-                c4822.getClass();
-                protoBuf$Property.getClass();
-                break;
-            default:
-                int i = C4991.f14401;
-                c4822.getClass();
-                protoBuf$Property.getClass();
-                break;
-        }
-        return c4822.m9572(protoBuf$Property, true);
+    @Override // p034.AbstractC6344
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final String mo10001() {
+        return this.f14571;
     }
 }

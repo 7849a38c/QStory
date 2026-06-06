@@ -6,15 +6,15 @@ import com.esotericsoftware.asm.ClassWriter;
 import com.esotericsoftware.asm.Label;
 import com.esotericsoftware.asm.MethodVisitor;
 import com.esotericsoftware.asm.Type;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class FieldAccess {
     private String[] fieldNames;
@@ -24,7 +24,7 @@ public abstract class FieldAccess {
     public static FieldAccess get(Class cls) {
         Class clsLoadAccessClass;
         if (cls.getSuperclass() == null) {
-            C5919.m11249("The type must not be the Object class, an interface, a primitive type, or void.");
+            C5925.m11310("The type must not be the Object class, an interface, a primitive type, or void.");
             return null;
         }
         ArrayList arrayList = new ArrayList();
@@ -104,7 +104,7 @@ public abstract class FieldAccess {
             fieldAccess.fields = (Field[]) arrayList.toArray(new Field[arrayList.size()]);
             return fieldAccess;
         } catch (Throwable th2) {
-            C0276.m847("Error constructing field access class: ".concat(strConcat), th2);
+            C0276.m848("Error constructing field access class: ".concat(strConcat), th2);
             return null;
         }
     }
@@ -216,7 +216,7 @@ public abstract class FieldAccess {
                 i2 = 176;
                 break;
         }
-        MethodVisitor methodVisitorVisitMethod = classWriter.visitMethod(1, str2, AbstractC0053.m152("(Ljava/lang/Object;I)", descriptor), null, null);
+        MethodVisitor methodVisitorVisitMethod = classWriter.visitMethod(1, str2, AbstractC0053.m157("(Ljava/lang/Object;I)", descriptor), null, null);
         methodVisitorVisitMethod.visitCode();
         methodVisitorVisitMethod.visitVarInsn(21, 2);
         if (arrayList.isEmpty()) {
@@ -442,7 +442,7 @@ public abstract class FieldAccess {
                 i = 25;
                 break;
         }
-        MethodVisitor methodVisitorVisitMethod = classWriter.visitMethod(1, str3, AbstractC0053.m156("(Ljava/lang/Object;I", descriptor, ")V"), null, null);
+        MethodVisitor methodVisitorVisitMethod = classWriter.visitMethod(1, str3, AbstractC0053.m158("(Ljava/lang/Object;I", descriptor, ")V"), null, null);
         methodVisitorVisitMethod.visitCode();
         methodVisitorVisitMethod.visitVarInsn(21, 2);
         if (arrayList.isEmpty()) {
@@ -556,7 +556,7 @@ public abstract class FieldAccess {
                 return i;
             }
         }
-        C5919.m11249(AbstractC0053.m152("Unable to find non-private field: ", str));
+        C5925.m11310(AbstractC0053.m157("Unable to find non-private field: ", str));
         return 0;
     }
 
@@ -601,7 +601,7 @@ public abstract class FieldAccess {
                 return i;
             }
         }
-        C4210.m8614(field, "Unable to find non-private field: ");
+        C4211.m8604(field, "Unable to find non-private field: ");
         return 0;
     }
 

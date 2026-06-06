@@ -2,12 +2,12 @@ package androidx.collection;
 
 import java.util.Collection;
 import java.util.Iterator;
-import p054.InterfaceC6561;
+import p054.InterfaceC6562;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0237 extends AbstractC0284 implements InterfaceC6561 {
+public final class C0237 extends AbstractC0284 implements InterfaceC6562 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C0235 f882;
@@ -19,7 +19,7 @@ public final class C0237 extends AbstractC0284 implements InterfaceC6561 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean add(Object obj) {
-        return this.f882.m740(obj);
+        return this.f882.m741(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -30,14 +30,14 @@ public final class C0237 extends AbstractC0284 implements InterfaceC6561 {
         int i = c0235.f998;
         Iterator it = collection.iterator();
         while (it.hasNext()) {
-            c0235.m744(it.next());
+            c0235.m745(it.next());
         }
         return i != c0235.f998;
     }
 
     @Override // java.util.Set, java.util.Collection
     public final void clear() {
-        this.f882.m739();
+        this.f882.m740();
     }
 
     @Override // java.util.Set, java.util.Collection, java.lang.Iterable
@@ -47,7 +47,7 @@ public final class C0237 extends AbstractC0284 implements InterfaceC6561 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean remove(Object obj) {
-        return this.f882.m745(obj);
+        return this.f882.m746(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -58,7 +58,7 @@ public final class C0237 extends AbstractC0284 implements InterfaceC6561 {
         int i = c0235.f998;
         Iterator it = collection.iterator();
         while (it.hasNext()) {
-            c0235.m746(it.next());
+            c0235.m747(it.next());
         }
         return i != c0235.f998;
     }
@@ -112,9 +112,9 @@ public final class C0237 extends AbstractC0284 implements InterfaceC6561 {
             r13 = r17
             java.lang.Iterable r13 = (java.lang.Iterable) r13
             r14 = r1[r12]
-            boolean r13 = kotlin.collections.AbstractC4343.m8789(r13, r14)
+            boolean r13 = kotlin.collections.AbstractC4344.m8806(r13, r14)
             if (r13 != 0) goto L4e
-            r0.m741(r12)
+            r0.m742(r12)
         L4e:
             long r7 = r7 >> r10
             int r11 = r11 + 1

@@ -1,9 +1,9 @@
 package com.android.dx.io.instructions;
 
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ShortArrayCodeOutput extends BaseCodeCursor implements CodeOutput {
     private final short[] array;
@@ -12,7 +12,7 @@ public final class ShortArrayCodeOutput extends BaseCodeCursor implements CodeOu
         if (i >= 0) {
             this.array = new short[i];
         } else {
-            C5919.m11249("maxSize < 0");
+            C5925.m11310("maxSize < 0");
             throw null;
         }
     }

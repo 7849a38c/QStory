@@ -1,6 +1,6 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHPrimaryExpression extends SimpleNode {
     private static final long serialVersionUID = 1;
@@ -29,14 +29,14 @@ class BSHPrimaryExpression extends SimpleNode {
             }
             lhs = bSHPrimarySuffix.doSuffix(lhs, z, callStack, interpreter);
         }
-        if (lhs instanceof InterfaceC2618) {
+        if (lhs instanceof InterfaceC2619) {
             if (lhs instanceof BSHAmbiguousName) {
                 lhs = z ? ((BSHAmbiguousName) lhs).toLHS(callStack, interpreter) : ((BSHAmbiguousName) lhs).toObject(callStack, interpreter);
             } else {
                 if (z) {
                     throw new EvalException("Can't assign to prefix.", this, callStack);
                 }
-                lhs = ((InterfaceC2618) lhs).eval(callStack, interpreter);
+                lhs = ((InterfaceC2619) lhs).eval(callStack, interpreter);
             }
         }
         if (this.isMapExpression) {
@@ -57,11 +57,11 @@ class BSHPrimaryExpression extends SimpleNode {
 
     public void setArrayExpression(BSHArrayInitializer bSHArrayInitializer) {
         this.isArrayExpression = true;
-        InterfaceC2618 interfaceC2618 = this.parent;
-        if (!(interfaceC2618 instanceof BSHAssignment) || ((BSHAssignment) interfaceC2618).operator == null) {
+        InterfaceC2619 interfaceC2619 = this.parent;
+        if (!(interfaceC2619 instanceof BSHAssignment) || ((BSHAssignment) interfaceC2619).operator == null) {
             return;
         }
-        boolean z = ((BSHAssignment) interfaceC2618).operator.intValue() == 85;
+        boolean z = ((BSHAssignment) interfaceC2619).operator.intValue() == 85;
         this.isMapExpression = z;
         if (z && (bSHArrayInitializer.jjtGetParent() instanceof BSHArrayInitializer)) {
             bSHArrayInitializer.setMapInArray(true);
@@ -72,7 +72,7 @@ class BSHPrimaryExpression extends SimpleNode {
         return (LHS) eval(interpreter.getStrictJava() || !this.isMapExpression, callStack, interpreter);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) {
         return eval(false, callStack, interpreter);
     }

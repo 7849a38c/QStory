@@ -6,44 +6,44 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 import java.util.ArrayList;
-import p190.C7790;
-import p190.C7799;
-import p190.InterfaceC7789;
-import p190.MenuC7801;
-import p190.SubMenuC7774;
-import p192.InterfaceC7808;
+import p190.C7791;
+import p190.C7800;
+import p190.InterfaceC7790;
+import p190.MenuC7802;
+import p190.SubMenuC7775;
+import p192.InterfaceC7809;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子兰苏楪世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0159 implements InterfaceC7789 {
+public final class C0159 implements InterfaceC7790 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public C7799 f643;
+    public C7800 f643;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final /* synthetic */ Toolbar f644;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public MenuC7801 f645;
+    public MenuC7802 f645;
 
     public C0159(Toolbar toolbar) {
         this.f644 = toolbar;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final boolean mo608() {
+    public final boolean mo609() {
         return false;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final boolean mo609(C7799 c7799) {
+    public final boolean mo610(C7800 c7800) {
         Toolbar toolbar = this.f644;
         KeyEvent.Callback callback = toolbar.f506;
-        if (callback instanceof InterfaceC7808) {
-            ((C7790) ((InterfaceC7808) callback)).f21200.onActionViewCollapsed();
+        if (callback instanceof InterfaceC7809) {
+            ((C7791) ((InterfaceC7809) callback)).f21197.onActionViewCollapsed();
         }
         toolbar.removeView(toolbar.f506);
         toolbar.removeView(toolbar.f505);
@@ -55,51 +55,51 @@ public final class C0159 implements InterfaceC7789 {
         arrayList.clear();
         this.f643 = null;
         toolbar.requestLayout();
-        c7799.f21219 = false;
-        c7799.f21228.m13136(false);
-        toolbar.m501();
+        c7800.f21216 = false;
+        c7800.f21225.m13164(false);
+        toolbar.m502();
         return true;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void mo610(Context context, MenuC7801 menuC7801) {
-        C7799 c7799;
-        MenuC7801 menuC78012 = this.f645;
-        if (menuC78012 != null && (c7799 = this.f643) != null) {
-            menuC78012.mo13099(c7799);
+    public final void mo611(Context context, MenuC7802 menuC7802) {
+        C7800 c7800;
+        MenuC7802 menuC78022 = this.f645;
+        if (menuC78022 != null && (c7800 = this.f643) != null) {
+            menuC78022.mo13127(c7800);
         }
-        this.f645 = menuC7801;
+        this.f645 = menuC7802;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean mo611(SubMenuC7774 subMenuC7774) {
+    public final boolean mo612(SubMenuC7775 subMenuC7775) {
         return false;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void mo613() {
+    public final void mo614() {
         if (this.f643 != null) {
-            MenuC7801 menuC7801 = this.f645;
-            if (menuC7801 != null) {
-                int size = menuC7801.f21268.size();
+            MenuC7802 menuC7802 = this.f645;
+            if (menuC7802 != null) {
+                int size = menuC7802.f21265.size();
                 for (int i = 0; i < size; i++) {
                     if (this.f645.getItem(i) == this.f643) {
                         return;
                     }
                 }
             }
-            mo609(this.f643);
+            mo610(this.f643);
         }
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final boolean mo614(C7799 c7799) {
+    public final boolean mo615(C7800 c7800) {
         Toolbar toolbar = this.f644;
-        toolbar.m495();
+        toolbar.m496();
         ViewParent parent = toolbar.f505.getParent();
         if (parent != toolbar) {
             if (parent instanceof ViewGroup) {
@@ -107,18 +107,18 @@ public final class C0159 implements InterfaceC7789 {
             }
             toolbar.addView(toolbar.f505);
         }
-        View actionView = c7799.getActionView();
+        View actionView = c7800.getActionView();
         toolbar.f506 = actionView;
-        this.f643 = c7799;
+        this.f643 = c7800;
         ViewParent parent2 = actionView.getParent();
         if (parent2 != toolbar) {
             if (parent2 instanceof ViewGroup) {
                 ((ViewGroup) parent2).removeView(toolbar.f506);
             }
-            C0160 c0160M488 = Toolbar.m488();
-            c0160M488.f647 = (toolbar.f492 & 112) | 8388611;
-            c0160M488.f646 = 2;
-            toolbar.f506.setLayoutParams(c0160M488);
+            C0160 c0160M489 = Toolbar.m489();
+            c0160M489.f647 = (toolbar.f492 & 112) | 8388611;
+            c0160M489.f646 = 2;
+            toolbar.f506.setLayoutParams(c0160M489);
             toolbar.addView(toolbar.f506);
         }
         for (int childCount = toolbar.getChildCount() - 1; childCount >= 0; childCount--) {
@@ -129,18 +129,18 @@ public final class C0159 implements InterfaceC7789 {
             }
         }
         toolbar.requestLayout();
-        c7799.f21219 = true;
-        c7799.f21228.m13136(false);
+        c7800.f21216 = true;
+        c7800.f21225.m13164(false);
         KeyEvent.Callback callback = toolbar.f506;
-        if (callback instanceof InterfaceC7808) {
-            ((C7790) ((InterfaceC7808) callback)).f21200.onActionViewExpanded();
+        if (callback instanceof InterfaceC7809) {
+            ((C7791) ((InterfaceC7809) callback)).f21197.onActionViewExpanded();
         }
-        toolbar.m501();
+        toolbar.m502();
         return true;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo612(MenuC7801 menuC7801, boolean z) {
+    public final void mo613(MenuC7802 menuC7802, boolean z) {
     }
 }

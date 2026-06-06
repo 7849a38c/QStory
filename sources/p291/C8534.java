@@ -1,116 +1,59 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
+import com.alibaba.fastjson2.AbstractC2897;
 import com.alibaba.fastjson2.JSONWriter$Feature;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
 import java.lang.reflect.Type;
-import java.util.List;
+import java.util.UUID;
+import java.util.function.Function;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8534 extends C8532 {
+public final class C8534 extends AbstractC8418 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public final AbstractC8502 f23745;
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
+    public final Function f23774;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final AbstractC8502 f23746;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final AbstractC8502 f23747;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public final AbstractC8502 f23748;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final AbstractC8502 f23749;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final AbstractC8502 f23750;
-
-    public C8534(Class cls, String str, String str2, long j, List list) {
-        super(cls, str, str2, j, list);
-        this.f23746 = (AbstractC8502) list.get(0);
-        this.f23749 = (AbstractC8502) list.get(1);
-        this.f23750 = (AbstractC8502) list.get(2);
-        this.f23747 = (AbstractC8502) list.get(3);
-        this.f23748 = (AbstractC8502) list.get(4);
-        this.f23745 = (AbstractC8502) list.get(5);
+    public C8534(int i, long j, Class cls, String str, String str2, String str3, Field field, Method method, Type type, Function function) {
+        super(str, i, j, str2, str3, type, cls, field, method);
+        this.f23774 = function;
     }
 
-    @Override // p291.C8532, p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
-    public final AbstractC8502 mo14072(long j) {
-        AbstractC8502 abstractC8502 = this.f23746;
-        if (j == abstractC8502.f23609) {
-            return abstractC8502;
-        }
-        AbstractC8502 abstractC85022 = this.f23749;
-        if (j == abstractC85022.f23609) {
-            return abstractC85022;
-        }
-        AbstractC8502 abstractC85023 = this.f23750;
-        if (j == abstractC85023.f23609) {
-            return abstractC85023;
-        }
-        AbstractC8502 abstractC85024 = this.f23747;
-        if (j == abstractC85024.f23609) {
-            return abstractC85024;
-        }
-        AbstractC8502 abstractC85025 = this.f23748;
-        if (j == abstractC85025.f23609) {
-            return abstractC85025;
-        }
-        AbstractC8502 abstractC85026 = this.f23745;
-        if (j == abstractC85026.f23609) {
-            return abstractC85026;
-        }
-        return null;
+    @Override // p291.AbstractC8494
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Function mo14000() {
+        return this.f23774;
     }
 
-    @Override // p291.C8532, p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        long j2 = j | this.f23727;
-        long j3 = j2 | abstractC2896.f9176.f9151;
-        boolean z = (JSONWriter$Feature.BeanToArray.mask & j3) != 0;
-        if (abstractC2896.f9169) {
-            if (z) {
-                mo13999(abstractC2896, obj, type, j);
-                return;
-            } else {
-                mo5633(abstractC2896, obj, obj2, type, j);
-                return;
+    @Override // p291.AbstractC8494
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final Object mo13995(Object obj) {
+        return this.f23774.apply(obj);
+    }
+
+    @Override // p291.AbstractC8418, p291.C8421, p291.AbstractC8494
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public final boolean mo13999(AbstractC2897 abstractC2897, Object obj) {
+        UUID uuid = (UUID) this.f23774.apply(obj);
+        if (uuid == null) {
+            if (((this.f23611 | abstractC2897.f9178.f9153) & JSONWriter$Feature.WriteNulls.mask) == 0) {
+                return false;
             }
+            m14078(abstractC2897);
+            abstractC2897.mo5967();
+            return true;
         }
-        if (z) {
-            mo14000(abstractC2896, obj, obj2, type, j2);
-            return;
+        m14078(abstractC2897);
+        if (this.f23324 == null) {
+            this.f23324 = mo13994(abstractC2897, UUID.class);
         }
-        if (!this.f23728) {
-            if ((JSONWriter$Feature.ErrorOnNoneSerializable.mask & j3) != 0) {
-                m14082();
-                throw null;
-            }
-            if ((JSONWriter$Feature.IgnoreNoneSerializable.mask & j3) != 0) {
-                abstractC2896.mo5922();
-                return;
-            }
+        if (this.f23324 != C8488.f23572) {
+            this.f23324.mo5679(abstractC2897, uuid, this.f23618, this.f23323, this.f23611);
+            return true;
         }
-        if (mo14078(abstractC2896)) {
-            m14080(abstractC2896, obj, obj2, type, 0L);
-            return;
-        }
-        abstractC2896.mo5952();
-        if ((JSONWriter$Feature.WriteClassName.mask & j2) != 0 || abstractC2896.m6013(obj, j)) {
-            m14081(abstractC2896);
-        }
-        this.f23746.mo13980(abstractC2896, obj);
-        this.f23749.mo13980(abstractC2896, obj);
-        this.f23750.mo13980(abstractC2896, obj);
-        this.f23747.mo13980(abstractC2896, obj);
-        this.f23748.mo13980(abstractC2896, obj);
-        this.f23745.mo13980(abstractC2896, obj);
-        abstractC2896.mo5949();
+        abstractC2897.mo6002(uuid);
+        return true;
     }
 }

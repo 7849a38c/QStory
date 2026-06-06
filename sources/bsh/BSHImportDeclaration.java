@@ -2,7 +2,7 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHImportDeclaration extends SimpleNode {
     private static final long serialVersionUID = 1;
@@ -14,7 +14,7 @@ class BSHImportDeclaration extends SimpleNode {
         super(i);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
         Class<?> cls;
         NameSpace pVar = callStack.top();
@@ -40,7 +40,7 @@ class BSHImportDeclaration extends SimpleNode {
                     try {
                         cls = pVar.getClass(Name.prefix(bSHAmbiguousName.text));
                         try {
-                            object = AbstractC2666.m5390(cls, strSuffix);
+                            object = AbstractC2667.m5435(cls, strSuffix);
                         } catch (Exception unused) {
                         }
                     } catch (Exception unused2) {
@@ -48,7 +48,7 @@ class BSHImportDeclaration extends SimpleNode {
                     }
                     if (cls != null && object == null) {
                         try {
-                            object = AbstractC2666.m5406(cls, strSuffix);
+                            object = AbstractC2667.m5451(cls, strSuffix);
                         } catch (Exception unused3) {
                         }
                     }
@@ -72,7 +72,7 @@ class BSHImportDeclaration extends SimpleNode {
                             return Primitive.VOID;
                         }
                     }
-                    throw new EvalException(AbstractC0053.m146(new StringBuilder(), bSHAmbiguousName.text, " is not a static member of a class"), this, callStack);
+                    throw new EvalException(AbstractC0053.m151(new StringBuilder(), bSHAmbiguousName.text, " is not a static member of a class"), this, callStack);
                 }
                 pVar.importStatic(bSHAmbiguousName.toClass(callStack, interpreter));
             }

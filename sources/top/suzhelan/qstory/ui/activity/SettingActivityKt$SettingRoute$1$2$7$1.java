@@ -1,79 +1,76 @@
 package top.suzhelan.qstory.ui.activity;
 
-import com.bumptech.glide.AbstractC3056;
-import io.ktor.util.C4210;
-import kotlin.C5175;
+import io.ktor.util.C4211;
+import kotlin.C5176;
 import kotlin.Metadata;
 import kotlin.collections.EmptyList;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 import kotlin.jvm.internal.FunctionReferenceImpl;
-import kotlinx.coroutines.flow.C5266;
+import kotlinx.coroutines.flow.C5267;
 import lin.xposed.hook.view.main.itemview.info.DirectoryUiInfo;
-import p007.C6132;
-import p007.C6143;
-import p052.InterfaceC6557;
-import p354.AbstractC8892;
-import p354.C8885;
-import p354.C8891;
+import p009.C6170;
+import p009.C6174;
+import p052.InterfaceC6558;
+import p287.AbstractC8405;
+import p350.AbstractC8860;
+import p350.C8853;
+import p350.C8859;
 import top.suzhelan.qstory.ui.viewmodel.SettingPageTransitionDirection;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(k = 3, mv = {2, 3, 0}, xi = 50)
-final /* synthetic */ class SettingActivityKt$SettingRoute$1$2$7$1 extends FunctionReferenceImpl implements InterfaceC6557 {
+final /* synthetic */ class SettingActivityKt$SettingRoute$1$2$7$1 extends FunctionReferenceImpl implements InterfaceC6558 {
     public SettingActivityKt$SettingRoute$1$2$7$1(Object obj) {
-        super(1, obj, C8891.class, AbstractC3056.m6668(-3937286985224553895L), AbstractC3056.m6668(-3937286946569848231L), 0);
+        super(1, obj, C8859.class, AbstractC8405.m13972(2895), AbstractC8405.m13972(2896), 0);
     }
 
-    public final void invoke(C6143 c6143) {
+    public final void invoke(C6174 c6174) {
         Object value;
-        C8885 c8885M14524;
-        AbstractC3056.m6668(-3937677187298362791L);
-        c6143.getClass();
-        C8891 c8891 = (C8891) this.receiver;
-        c8891.getClass();
-        AbstractC3056.m6668(-3937609880865867175L);
-        C6132 c6132 = C6132.f16715;
-        String str = c6143.f16743;
-        c6132.getClass();
-        C6132.m11527(str);
-        C5266 c5266 = c8891.f25055;
+        C8853 c8853M14520;
+        AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵呜喵喵喵呜喵呜");
+        c6174.getClass();
+        C8859 c8859 = (C8859) this.receiver;
+        c8859.getClass();
+        AbstractC8405.m13973("喵喵喵喵喵喵喵呜~喵喵喵呜喵喵喵喵~喵喵喵喵呜喵喵呜~喵喵喵呜呜呜喵呜~喵喵喵喵呜喵喵呜~喵喵喵呜呜喵喵喵");
+        C6170 c6170 = C6170.f16967;
+        String str = c6174.f16983;
+        c6170.getClass();
+        C6170.m11565(str);
+        C5267 c5267 = c8859.f24979;
         do {
-            value = c5266.getValue();
-            C8885 c8885 = (C8885) value;
-            int i = AbstractC8892.f25056[c6143.f16739.ordinal()];
+            value = c5267.getValue();
+            C8853 c8853 = (C8853) value;
+            int i = AbstractC8860.f24980[c6174.f16979.ordinal()];
             if (i == 1 || i == 2) {
-                Object obj = c6143.f16738;
+                Object obj = c6174.f16978;
                 DirectoryUiInfo directoryUiInfo = obj instanceof DirectoryUiInfo ? (DirectoryUiInfo) obj : null;
                 if (directoryUiInfo == null) {
-                    String strM6668 = AbstractC3056.m6668(-3937561979095614887L);
-                    C6132.f16715.getClass();
-                    c8885M14524 = C8885.m14524(c8885, null, 0, 0, false, null, strM6668, C6132.m11528(), EmptyList.INSTANCE, 47);
+                    C6170.f16967.getClass();
+                    c8853M14520 = C8853.m14520(c8853, null, 0, 0, false, null, "", C6170.m11566(), EmptyList.INSTANCE, 47);
                 } else {
-                    int i2 = c6143.f16740;
-                    DirectoryUiInfo directoryUiInfo2 = c8885.f25041;
-                    SettingPageTransitionDirection settingPageTransitionDirection = AbstractC4394.m8917(directoryUiInfo2 != null ? directoryUiInfo2.getItemName() : null, directoryUiInfo.getItemName()) ? c8885.f25037 : SettingPageTransitionDirection.Forward;
-                    String strM66682 = AbstractC3056.m6668(-3937561979095614887L);
-                    C6132.f16715.getClass();
-                    c8885M14524 = C8885.m14524(c8885, directoryUiInfo, i2, 0, false, settingPageTransitionDirection, strM66682, C6132.m11528(), EmptyList.INSTANCE, 9);
+                    int i2 = c6174.f16980;
+                    DirectoryUiInfo directoryUiInfo2 = c8853.f24965;
+                    SettingPageTransitionDirection settingPageTransitionDirection = AbstractC4395.m8907(directoryUiInfo2 != null ? directoryUiInfo2.getItemName() : null, directoryUiInfo.getItemName()) ? c8853.f24961 : SettingPageTransitionDirection.Forward;
+                    C6170.f16967.getClass();
+                    c8853M14520 = C8853.m14520(c8853, directoryUiInfo, i2, 0, false, settingPageTransitionDirection, "", C6170.m11566(), EmptyList.INSTANCE, 9);
                 }
             } else {
                 if (i != 3) {
-                    C4210.m8621();
+                    C4211.m8611();
                     return;
                 }
-                int i3 = c6143.f16740;
+                int i3 = c6174.f16980;
                 SettingPageTransitionDirection settingPageTransitionDirection2 = SettingPageTransitionDirection.Backward;
-                String strM66683 = AbstractC3056.m6668(-3937561979095614887L);
-                C6132.f16715.getClass();
-                c8885M14524 = C8885.m14524(c8885, null, i3, 0, false, settingPageTransitionDirection2, strM66683, C6132.m11528(), EmptyList.INSTANCE, 9);
+                C6170.f16967.getClass();
+                c8853M14520 = C8853.m14520(c8853, null, i3, 0, false, settingPageTransitionDirection2, "", C6170.m11566(), EmptyList.INSTANCE, 9);
             }
-        } while (!c5266.m10308(value, c8885M14524));
+        } while (!c5267.m10312(value, c8853M14520));
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
-        invoke((C6143) obj);
-        return C5175.f14739;
+        invoke((C6174) obj);
+        return C5176.f14739;
     }
 }

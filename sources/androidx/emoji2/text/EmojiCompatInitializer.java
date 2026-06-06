@@ -7,51 +7,51 @@ import androidx.lifecycle.ProcessLifecycleInitializer;
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
-import p133.C7506;
-import p133.InterfaceC7505;
-import p167.C7697;
-import p167.C7711;
+import p133.C7507;
+import p133.InterfaceC7506;
+import p167.C7698;
 import p167.C7712;
 import p167.C7713;
+import p167.C7714;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class EmojiCompatInitializer implements InterfaceC7505 {
-    @Override // p133.InterfaceC7505
+public class EmojiCompatInitializer implements InterfaceC7506 {
+    @Override // p133.InterfaceC7506
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object mo4314(Context context) {
-        Object objM12697;
-        C7697 c7697 = new C7697(new C7711(context));
-        c7697.f7309 = 1;
-        if (C7712.f20922 == null) {
-            synchronized (C7712.f20923) {
+    public final Object mo4324(Context context) {
+        Object objM12726;
+        C7698 c7698 = new C7698(new C7712(context));
+        c7698.f7310 = 1;
+        if (C7713.f20917 == null) {
+            synchronized (C7713.f20918) {
                 try {
-                    if (C7712.f20922 == null) {
-                        C7712.f20922 = new C7712(c7697);
+                    if (C7713.f20917 == null) {
+                        C7713.f20917 = new C7713(c7698);
                     }
                 } finally {
                 }
             }
         }
-        C7506 c7506M12696 = C7506.m12696(context);
-        c7506M12696.getClass();
-        synchronized (C7506.f20375) {
+        C7507 c7507M12725 = C7507.m12725(context);
+        c7507M12725.getClass();
+        synchronized (C7507.f20370) {
             try {
-                objM12697 = c7506M12696.f20379.get(ProcessLifecycleInitializer.class);
-                if (objM12697 == null) {
-                    objM12697 = c7506M12696.m12697(ProcessLifecycleInitializer.class, new HashSet());
+                objM12726 = c7507M12725.f20374.get(ProcessLifecycleInitializer.class);
+                if (objM12726 == null) {
+                    objM12726 = c7507M12725.m12726(ProcessLifecycleInitializer.class, new HashSet());
                 }
             } finally {
             }
         }
-        AbstractC2402 lifecycle = ((InterfaceC2388) objM12697).getLifecycle();
-        lifecycle.mo4493(new C7713(this, lifecycle));
+        AbstractC2402 lifecycle = ((InterfaceC2388) objM12726).getLifecycle();
+        lifecycle.mo4503(new C7714(this, lifecycle));
         return Boolean.TRUE;
     }
 
-    @Override // p133.InterfaceC7505
+    @Override // p133.InterfaceC7506
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List mo4315() {
+    public final List mo4325() {
         return Collections.singletonList(ProcessLifecycleInitializer.class);
     }
 }

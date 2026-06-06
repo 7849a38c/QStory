@@ -1,33 +1,10 @@
 package com.alibaba.fastjson2;
 
-import androidx.collection.C0276;
+import kotlin.Metadata;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2934 extends AbstractC2951 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C2934 f9306 = new C2934();
-
-    @Override // com.alibaba.fastjson2.AbstractC2951
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo5908(C2925 c2925) {
-        C2925 c29252 = c2925.f9271;
-        if (c29252 == null) {
-            c29252 = c2925;
-        }
-        c2925.f9267 = c29252.f9268;
-    }
-
-    @Override // com.alibaba.fastjson2.AbstractC2951
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo5909(AbstractC2898 abstractC2898, C2925 c2925) {
-        if (c2925.f9271 != null) {
-            C0276.m849("not support operation");
-        } else {
-            c2925.f9267 = abstractC2898.mo6078();
-            c2925.f9273 = true;
-        }
-    }
+@Metadata(d1 = {"\u0000\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000*\u0001\u0000\b\n\u0018\u00002\b\u0012\u0004\u0012\u00028\u00000\u0001¨\u0006\u0002¸\u0006\u0000"}, d2 = {"com/alibaba/fastjson2/飘花落叶言子哲兰楪世苏", "Lcom/alibaba/fastjson2/飘花落叶言子哲苏兰世楪;", "fastjson2-kotlin"}, k = 1, mv = {2, 1, 0}, xi = 176)
+public final class C2934 extends AbstractC2907<Object> {
 }

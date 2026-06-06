@@ -1,6 +1,6 @@
 package org.apache.commons.lang3;
 
-import bsh.C2663;
+import bsh.C2664;
 import java.io.Serializable;
 import java.util.Collections;
 import java.util.HashMap;
@@ -10,7 +10,7 @@ import java.util.Set;
 import java.util.function.Predicate;
 import java.util.stream.Stream;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class CharSet implements Serializable {
     public static final CharSet ASCII_ALPHA;
@@ -45,7 +45,7 @@ public class CharSet implements Serializable {
     }
 
     public CharSet(String... strArr) {
-        Stream.of((Object[]) strArr).forEach(new C2663(this, 3));
+        Stream.of((Object[]) strArr).forEach(new C2664(this, 3));
     }
 
     public static CharSet getInstance(String... strArr) {

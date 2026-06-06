@@ -1,113 +1,38 @@
 package io.ktor.util;
 
-import com.materialkolor.dynamiccolor.C3806;
-import java.util.Collection;
-import java.util.LinkedHashMap;
-import java.util.Map;
-import java.util.Set;
-import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6562;
-
-/* JADX INFO: renamed from: io.ktor.util.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.util.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4205 implements Map, InterfaceC6562 {
+public final class C4205 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final LinkedHashMap f12691 = new LinkedHashMap();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int f12693;
 
-    @Override // java.util.Map
-    public final void clear() {
-        this.f12691.clear();
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f12694;
 
-    @Override // java.util.Map
-    public final boolean containsKey(Object obj) {
-        if (!(obj instanceof String)) {
-            return false;
-        }
-        return this.f12691.containsKey(new C4204((String) obj));
-    }
-
-    @Override // java.util.Map
-    public final boolean containsValue(Object obj) {
-        if (obj == null) {
-            return false;
-        }
-        return this.f12691.containsValue(obj);
-    }
-
-    @Override // java.util.Map
-    public final Set entrySet() {
-        return new C4220(this.f12691.entrySet(), new C3806(27), new C3806(28));
-    }
-
-    @Override // java.util.Map
-    public final boolean equals(Object obj) {
-        if (obj == null || !(obj instanceof C4205)) {
-            return false;
-        }
-        return AbstractC4394.m8917(((C4205) obj).f12691, this.f12691);
-    }
-
-    @Override // java.util.Map
-    public final Object get(Object obj) {
-        if (!(obj instanceof String)) {
-            return null;
-        }
-        return this.f12691.get(new C4204((String) obj));
-    }
-
-    @Override // java.util.Map
-    public final int hashCode() {
-        return this.f12691.hashCode();
-    }
-
-    @Override // java.util.Map
-    public final boolean isEmpty() {
-        return this.f12691.isEmpty();
-    }
-
-    @Override // java.util.Map
-    public final Set keySet() {
-        return new C4220(this.f12691.keySet(), new C3806(29), new C4206(0));
-    }
-
-    @Override // java.util.Map
-    public final Object put(Object obj, Object obj2) {
-        String str = (String) obj;
+    public C4205(String str) {
         str.getClass();
-        obj2.getClass();
-        return this.f12691.put(new C4204(str), obj2);
-    }
-
-    @Override // java.util.Map
-    public final void putAll(Map map) {
-        map.getClass();
-        for (Map.Entry entry : map.entrySet()) {
-            String str = (String) entry.getKey();
-            Object value = entry.getValue();
-            str.getClass();
-            value.getClass();
-            this.f12691.put(new C4204(str), value);
+        this.f12694 = str;
+        int length = str.length();
+        int lowerCase = 0;
+        for (int i = 0; i < length; i++) {
+            lowerCase = (lowerCase * 31) + Character.toLowerCase(str.charAt(i));
         }
+        this.f12693 = lowerCase;
     }
 
-    @Override // java.util.Map
-    public final Object remove(Object obj) {
-        if (!(obj instanceof String)) {
-            return null;
-        }
-        return this.f12691.remove(new C4204((String) obj));
+    public final boolean equals(Object obj) {
+        String str;
+        C4205 c4205 = obj instanceof C4205 ? (C4205) obj : null;
+        return (c4205 == null || (str = c4205.f12694) == null || !str.equalsIgnoreCase(this.f12694)) ? false : true;
     }
 
-    @Override // java.util.Map
-    public final int size() {
-        return this.f12691.size();
+    public final int hashCode() {
+        return this.f12693;
     }
 
-    @Override // java.util.Map
-    public final Collection values() {
-        return this.f12691.values();
+    public final String toString() {
+        return this.f12694;
     }
 }

@@ -3,49 +3,49 @@ package com.google.protobuf;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世兰苏楪哲子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世兰苏子楪哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public interface InterfaceC3356 extends InterfaceC3441 {
+public interface InterfaceC3356 extends InterfaceC3442 {
     /* synthetic */ List findInitializationErrors();
 
-    @Override // com.google.protobuf.InterfaceC3441
+    @Override // com.google.protobuf.InterfaceC3442
     /* synthetic */ Map getAllFields();
 
-    @Override // com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* bridge */ /* synthetic */ default InterfaceC3440 getDefaultInstanceForType() {
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* bridge */ /* synthetic */ default InterfaceC3441 getDefaultInstanceForType() {
         return getDefaultInstanceForType();
     }
 
-    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* synthetic */ InterfaceC3452 getDefaultInstanceForType();
+    @Override // com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* synthetic */ InterfaceC3453 getDefaultInstanceForType();
 
-    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* synthetic */ C3662 getDescriptorForType();
+    @Override // com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* synthetic */ C3663 getDescriptorForType();
 
-    @Override // com.google.protobuf.InterfaceC3441
-    /* synthetic */ Object getField(C3656 c3656);
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ Object getField(C3657 c3657);
+
+    String getFileName();
+
+    ByteString getFileNameBytes();
 
     /* synthetic */ String getInitializationErrorString();
 
-    /* synthetic */ C3656 getOneofFieldDescriptor(C3593 c3593);
+    /* synthetic */ C3657 getOneofFieldDescriptor(C3594 c3594);
 
-    /* synthetic */ Object getRepeatedField(C3656 c3656, int i);
+    /* synthetic */ Object getRepeatedField(C3657 c3657, int i);
 
-    /* synthetic */ int getRepeatedFieldCount(C3656 c3656);
+    /* synthetic */ int getRepeatedFieldCount(C3657 c3657);
 
-    @Override // com.google.protobuf.InterfaceC3441
-    /* synthetic */ C3703 getUnknownFields();
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ C3704 getUnknownFields();
 
-    String getValue();
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ boolean hasField(C3657 c3657);
 
-    ByteString getValueBytes();
+    /* synthetic */ boolean hasOneof(C3594 c3594);
 
-    @Override // com.google.protobuf.InterfaceC3441
-    /* synthetic */ boolean hasField(C3656 c3656);
-
-    /* synthetic */ boolean hasOneof(C3593 c3593);
-
-    @Override // com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     /* synthetic */ boolean isInitialized();
 }

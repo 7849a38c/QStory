@@ -1,29 +1,29 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.FixedSizeList;
 import com.android.dx.util.Hex;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CatchHandlerList extends FixedSizeList implements Comparable<CatchHandlerList> {
     public static final CatchHandlerList EMPTY = new CatchHandlerList(0);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Entry implements Comparable<Entry> {
         private final CstType exceptionType;
         private final int handler;
 
         public Entry(CstType cstType, int i) {
             if (i < 0) {
-                C5919.m11249("handler < 0");
+                C5925.m11310("handler < 0");
                 throw null;
             }
             if (cstType == null) {
-                C2632.m5298("exceptionType == null");
+                C2633.m5343("exceptionType == null");
                 throw null;
             }
             this.handler = i;

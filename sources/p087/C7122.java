@@ -1,16 +1,34 @@
 package p087;
 
-import p089.InterfaceC7183;
+import p089.InterfaceC7184;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p091.C7192;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7122 {
+public final class C7122 implements InterfaceC7184 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC7183 f19065;
+    public static final C7122 f19059 = new C7122();
 
-    public C7122(InterfaceC7183 interfaceC7183) {
-        this.f19065 = interfaceC7183;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C7125 f19058 = new C7125("kotlin.Byte", C7192.f19192);
+
+    @Override // p089.InterfaceC7184
+    public final Object deserialize(InterfaceC7187 interfaceC7187) {
+        return Byte.valueOf(interfaceC7187.mo10700());
+    }
+
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        return f19058;
+    }
+
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 interfaceC7186, Object obj) {
+        interfaceC7186.mo10647(((Number) obj).byteValue());
     }
 }

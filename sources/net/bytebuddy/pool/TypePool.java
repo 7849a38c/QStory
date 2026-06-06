@@ -1,8 +1,8 @@
 package net.bytebuddy.pool;
 
 import androidx.activity.AbstractC0053;
-import com.alibaba.fastjson2.C2941;
-import io.ktor.util.C4210;
+import com.alibaba.fastjson2.C2942;
+import io.ktor.util.C4211;
 import java.io.IOException;
 import java.lang.annotation.Annotation;
 import java.lang.ref.SoftReference;
@@ -22,7 +22,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 import java.util.concurrent.atomic.AtomicReference;
 import javax.annotation.Nonnull;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.build.CachedReturnPlugin;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
@@ -69,23 +69,23 @@ import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.nullability.UnknownNull;
-import p007.AbstractC6136;
-import p144.C7546;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface TypePool {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class AbstractBase implements TypePool {
         protected static final Map<String, String> PRIMITIVE_DESCRIPTORS;
         protected static final Map<String, TypeDescription> PRIMITIVE_TYPES;
         protected final CacheProvider cacheProvider;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ArrayTypeResolution implements Resolution {
             private final int arity;
@@ -126,7 +126,7 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ComponentTypeReference {
 
             @MaybeNull
@@ -136,7 +136,7 @@ public interface TypePool {
             String resolve();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class Hierarchical extends AbstractBase {
             private final TypePool parent;
@@ -203,7 +203,7 @@ public interface TypePool {
         @Override // net.bytebuddy.pool.TypePool
         public Resolution describe(String str) {
             if (str.contains("/")) {
-                C5919.m11249(str.concat(" contains the illegal character '/'"));
+                C5925.m11310(str.concat(" contains the illegal character '/'"));
                 return null;
             }
             int i = 0;
@@ -217,10 +217,10 @@ public interface TypePool {
                     str = str2;
                 } else {
                     if (!str.startsWith("L") || !str.endsWith(";")) {
-                        C5919.m11249("Not a legitimate array type descriptor: ".concat(str));
+                        C5925.m11310("Not a legitimate array type descriptor: ".concat(str));
                         return null;
                     }
-                    str = AbstractC0053.m160(1, 1, str);
+                    str = AbstractC0053.m161(1, 1, str);
                 }
             }
             TypeDescription typeDescription = PRIMITIVE_TYPES.get(str);
@@ -249,7 +249,7 @@ public interface TypePool {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Default extends AbstractBase.Hierarchical {
 
@@ -259,23 +259,23 @@ public interface TypePool {
         protected final AsmClassReader.Factory classReaderFactory;
         protected final ReaderMode readerMode;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface AnnotationRegistrant {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class AbstractBase implements AnnotationRegistrant {
                 private final String descriptor;
                 private final Map<String, AnnotationValue<?, ?>> values = new HashMap();
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class ForTypeVariable extends AbstractBase {
                     private final String typePath;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static abstract class WithIndex extends ForTypeVariable {
                         private final int index;
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static abstract class DoubleIndexed extends WithIndex {
                             private final int preIndex;
 
@@ -356,11 +356,11 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForByteCodeElement extends AbstractBase {
                 private final List<LazyTypeDescription.AnnotationToken> annotationTokens;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class WithIndex extends AbstractBase {
                     private final Map<Integer, List<LazyTypeDescription.AnnotationToken>> annotationTokens;
                     private final int index;
@@ -394,15 +394,15 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForTypeVariable extends AbstractBase.ForTypeVariable {
                 private final Map<String, List<LazyTypeDescription.AnnotationToken>> pathMap;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class WithIndex extends AbstractBase.ForTypeVariable.WithIndex {
                     private final Map<Integer, Map<String, List<LazyTypeDescription.AnnotationToken>>> indexedPathMap;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class DoubleIndexed extends AbstractBase.ForTypeVariable.WithIndex.DoubleIndexed {
                         private final Map<Integer, Map<Integer, Map<String, List<LazyTypeDescription.AnnotationToken>>>> doubleIndexedPathMap;
 
@@ -444,7 +444,7 @@ public interface TypePool {
             void register(String str, AnnotationValue<?, ?> annotationValue);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ParameterBag {
             private final Map<Integer, String> parameterRegistry = new HashMap();
             private final Type[] parameterType;
@@ -469,7 +469,7 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ReaderMode {
             EXTENDED(4),
             FAST(1);
@@ -515,7 +515,7 @@ public interface TypePool {
                 ClassFileLocator.Resolution resolutionLocate = this.classFileLocator.locate(str);
                 return resolutionLocate.isResolved() ? new Resolution.Simple(doParse(this.classReaderFactory.make(resolutionLocate.resolve()))) : new Resolution.Illegal(str);
             } catch (IOException e) {
-                C8796.m14449("Error while reading class file", e);
+                C8791.m14473("Error while reading class file", e);
                 return null;
             }
         }
@@ -546,7 +546,7 @@ public interface TypePool {
             return this.classReaderFactory.hashCode() + ((this.readerMode.hashCode() + ((this.classFileLocator.hashCode() + (super.hashCode() * 31)) * 31)) * 31);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class LazyTypeDescription extends TypeDescription.AbstractBase.OfSimpleType {
 
             @AlwaysNull
@@ -587,16 +587,16 @@ public interface TypePool {
             private final Map<Integer, Map<String, List<AnnotationToken>>> typeVariableAnnotationTokens;
             private final Map<Integer, Map<Integer, Map<String, List<AnnotationToken>>>> typeVariableBoundsAnnotationTokens;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class AnnotationToken {
                 private final String descriptor;
                 private final Map<String, AnnotationValue<?, ?>> values;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Resolution {
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Illegal implements Resolution {
                         private final String annotationType;
@@ -627,7 +627,7 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Simple implements Resolution {
                         private final AnnotationDescription annotationDescription;
@@ -691,11 +691,11 @@ public interface TypePool {
                 }
 
                 public int hashCode() {
-                    return this.values.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.descriptor);
+                    return this.values.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.descriptor);
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class FieldToken {
                 private final List<AnnotationToken> annotationTokens;
@@ -736,11 +736,11 @@ public interface TypePool {
                 }
 
                 public int hashCode() {
-                    return this.annotationTokens.hashCode() + AbstractC6136.m11538(this.typeAnnotationTokens, (this.signatureResolution.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539((AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31, 31, this.descriptor), 31, this.genericSignature)) * 31, 31);
+                    return this.annotationTokens.hashCode() + AbstractC6183.m11571(this.typeAnnotationTokens, (this.signatureResolution.hashCode() + AbstractC6183.m11572(AbstractC6183.m11572((AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31, 31, this.descriptor), 31, this.genericSignature)) * 31, 31);
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class FieldTokenList extends FieldList.AbstractBase<FieldDescription.InDefinedShape> {
                 public FieldTokenList() {
                 }
@@ -756,13 +756,13 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class LazyAnnotationDescription extends AnnotationDescription.AbstractBase {
                 private final TypeDescription annotationType;
                 protected final TypePool typePool;
                 protected final Map<String, AnnotationValue<?, ?>> values;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Loadable<S extends Annotation> extends LazyAnnotationDescription implements AnnotationDescription.Loadable<S> {
                     private final Class<S> annotationType;
 
@@ -782,7 +782,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class UnresolvedAnnotationList extends AnnotationList.Explicit {
                     private final List<? extends AnnotationToken> tokens;
 
@@ -834,7 +834,7 @@ public interface TypePool {
                     if (!inDefinedShape.getDeclaringType().asErasure().equals(this.annotationType)) {
                         StringBuilder sb = new StringBuilder();
                         sb.append(inDefinedShape);
-                        C5553.m10819(sb, " is not declared by ", getAnnotationType());
+                        C5554.m10876(sb, " is not declared by ", getAnnotationType());
                         return null;
                     }
                     AnnotationValue<?, ?> annotationValue = this.values.get(inDefinedShape.getName());
@@ -852,16 +852,16 @@ public interface TypePool {
                     }
                     StringBuilder sb = new StringBuilder();
                     sb.append(cls);
-                    C5553.m10819(sb, " does not represent ", this.annotationType);
+                    C5554.m10876(sb, " does not represent ", this.annotationType);
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class LazyAnnotationValue<U, V> extends AnnotationValue.AbstractBase<U, V> {
                 private transient /* synthetic */ int hashCode;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForAnnotationValue extends LazyAnnotationValue<AnnotationDescription, Annotation> {
                     private final AnnotationToken annotationToken;
                     private transient /* synthetic */ AnnotationValue resolved;
@@ -896,7 +896,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForArray extends LazyAnnotationValue<Object, Object> {
                     private final AbstractBase.ComponentTypeReference componentTypeReference;
                     private transient /* synthetic */ AnnotationValue resolved;
@@ -932,7 +932,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForEnumerationValue extends LazyAnnotationValue<EnumerationDescription, Enum<?>> {
                     private transient /* synthetic */ AnnotationValue resolved;
                     private final String typeName;
@@ -975,7 +975,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForMismatchedType<W, X> extends AnnotationValue.AbstractBase<W, X> {
                     private final AnnotationValue.Sort sort;
@@ -1013,7 +1013,7 @@ public interface TypePool {
                     }
 
                     public int hashCode() {
-                        return this.sort.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.value);
+                        return this.sort.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.value);
                     }
 
                     @Override // net.bytebuddy.description.annotation.AnnotationValue
@@ -1027,7 +1027,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForTypeValue extends LazyAnnotationValue<TypeDescription, Class<?>> {
                     private transient /* synthetic */ AnnotationValue resolved;
                     private final String typeName;
@@ -1106,7 +1106,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class LazyModuleDescription extends ModuleDescription.AbstractBase {
                 private final Map<String, ModuleDescription.Exports> exports;
 
@@ -1225,7 +1225,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class LazyNestMemberList extends TypeList.AbstractBase {
                 private final List<String> nestMembers;
                 private final TypeDescription typeDescription;
@@ -1266,7 +1266,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class LazyPackageDescription extends PackageDescription.AbstractBase {
                 private final String name;
                 private final TypePool typePool;
@@ -1288,7 +1288,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class LazyTypeList extends TypeList.AbstractBase {
                 private final List<String> descriptors;
                 private final TypePool typePool;
@@ -1333,7 +1333,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class MethodTokenList extends MethodList.AbstractBase<MethodDescription.InDefinedShape> {
                 public MethodTokenList() {
                 }
@@ -1349,7 +1349,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ModuleToken {
                 private final Map<String, ModuleDescription.Exports> exports;
@@ -1494,21 +1494,21 @@ public interface TypePool {
                 }
 
                 public int hashCode() {
-                    int iM11539 = (AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31;
+                    int iM11572 = (AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31;
                     String str = this.version;
                     if (str != null) {
-                        iM11539 += str.hashCode();
+                        iM11572 += str.hashCode();
                     }
-                    int iHashCode = iM11539 * 31;
+                    int iHashCode = iM11572 * 31;
                     String str2 = this.mainClass;
                     if (str2 != null) {
                         iHashCode += str2.hashCode();
                     }
-                    return this.provides.hashCode() + ((this.uses.hashCode() + AbstractC6136.m11538(this.opens, AbstractC6136.m11538(this.exports, AbstractC6136.m11538(this.requires, (this.packages.hashCode() + (iHashCode * 31)) * 31, 31), 31), 31)) * 31);
+                    return this.provides.hashCode() + ((this.uses.hashCode() + AbstractC6183.m11571(this.opens, AbstractC6183.m11571(this.exports, AbstractC6183.m11571(this.requires, (this.packages.hashCode() + (iHashCode * 31)) * 31, 31), 31), 31)) * 31);
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class RecordComponentToken {
                 private final List<AnnotationToken> annotationTokens;
@@ -1547,11 +1547,11 @@ public interface TypePool {
                 }
 
                 public int hashCode() {
-                    return this.annotationTokens.hashCode() + AbstractC6136.m11538(this.typeAnnotationTokens, (this.signatureResolution.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539(AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name), 31, this.descriptor), 31, this.genericSignature)) * 31, 31);
+                    return this.annotationTokens.hashCode() + AbstractC6183.m11571(this.typeAnnotationTokens, (this.signatureResolution.hashCode() + AbstractC6183.m11572(AbstractC6183.m11572(AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name), 31, this.descriptor), 31, this.genericSignature)) * 31, 31);
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class RecordComponentTokenList extends RecordComponentList.AbstractBase<RecordComponentDescription.InDefinedShape> {
                 public RecordComponentTokenList() {
                 }
@@ -1567,7 +1567,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class TokenizedGenericType extends TypeDescription.Generic.LazyProjection.WithEagerNavigation {
                 private final Map<String, List<AnnotationToken>> annotationTokens;
                 private transient /* synthetic */ TypeDescription erasure;
@@ -1577,12 +1577,12 @@ public interface TypePool {
                 private final TypePool typePool;
                 private final TypeVariableSource typeVariableSource;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Malformed extends TypeDescription.Generic.LazyProjection.WithEagerNavigation {
                     private final String rawTypeDescriptor;
                     private final TypePool typePool;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class TokenList extends TypeList.Generic.AbstractBase {
                         private final List<String> rawTypeDescriptors;
                         private final TypePool typePool;
@@ -1629,7 +1629,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class TokenList extends TypeList.Generic.AbstractBase {
                     private final Map<Integer, Map<String, List<AnnotationToken>>> annotationTokens;
                     private final List<GenericTypeToken> genericTypeTokens;
@@ -1664,7 +1664,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class TypeVariableList extends TypeList.Generic.AbstractBase {
                     private final Map<Integer, Map<String, List<AnnotationToken>>> annotationTokens;
                     private final Map<Integer, Map<Integer, Map<String, List<AnnotationToken>>>> boundAnnotationTokens;
@@ -1739,10 +1739,10 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface TypeContainment {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum SelfContained implements TypeContainment {
                     INSTANCE;
 
@@ -1769,7 +1769,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithinMethod implements TypeContainment {
                     private final String methodDescriptor;
@@ -1797,7 +1797,7 @@ public interface TypePool {
                     public MethodDescription.InDefinedShape getEnclosingMethod(TypePool typePool) {
                         TypeDescription enclosingType = getEnclosingType(typePool);
                         if (enclosingType == null) {
-                            C4210.m8615(this.name, "Could not resolve enclosing type ");
+                            C4211.m8605(this.name, "Could not resolve enclosing type ");
                             return null;
                         }
                         MethodList methodListFilter = enclosingType.getDeclaredMethods().filter(ElementMatchers.hasMethodName(this.methodName).and(ElementMatchers.hasDescriptor(this.methodDescriptor)));
@@ -1813,7 +1813,7 @@ public interface TypePool {
                     }
 
                     public int hashCode() {
-                        return this.methodDescriptor.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name), 31, this.methodName);
+                        return this.methodDescriptor.hashCode() + AbstractC6183.m11572(AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name), 31, this.methodName);
                     }
 
                     @Override // net.bytebuddy.pool.TypePool.Default.LazyTypeDescription.TypeContainment
@@ -1827,7 +1827,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithinType implements TypeContainment {
                     private final boolean localType;
@@ -1861,7 +1861,7 @@ public interface TypePool {
                     }
 
                     public int hashCode() {
-                        return AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name) + (this.localType ? 1 : 0);
+                        return AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name) + (this.localType ? 1 : 0);
                     }
 
                     @Override // net.bytebuddy.pool.TypePool.Default.LazyTypeDescription.TypeContainment
@@ -2068,7 +2068,7 @@ public interface TypePool {
                 return moduleToken == null ? ModuleDescription.UNDEFINED : moduleToken.toModuleDescription(this);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface GenericTypeToken {
                 public static final char COMPONENT_TYPE_PATH = '[';
                 public static final String EMPTY_TYPE_PATH = "";
@@ -2076,12 +2076,12 @@ public interface TypePool {
                 public static final char INNER_CLASS_PATH = '.';
                 public static final char WILDCARD_TYPE_PATH = '*';
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForGenericArray implements GenericTypeToken {
                     private final GenericTypeToken componentTypeToken;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class LazyGenericArray extends TypeDescription.Generic.OfGenericArray {
                         private final Map<String, List<AnnotationToken>> annotationTokens;
                         private final GenericTypeToken componentTypeToken;
@@ -2099,7 +2099,7 @@ public interface TypePool {
 
                         @Override // net.bytebuddy.description.type.TypeDefinition
                         public TypeDescription.Generic getComponentType() {
-                            return this.componentTypeToken.toGenericType(this.typePool, this.typeVariableSource, AbstractC0053.m155(new StringBuilder(), this.typePath, GenericTypeToken.COMPONENT_TYPE_PATH), this.annotationTokens);
+                            return this.componentTypeToken.toGenericType(this.typePool, this.typeVariableSource, AbstractC0053.m148(new StringBuilder(), this.typePath, GenericTypeToken.COMPONENT_TYPE_PATH), this.annotationTokens);
                         }
 
                         @Override // net.bytebuddy.description.annotation.AnnotationSource
@@ -2139,12 +2139,12 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForLowerBoundWildcard implements GenericTypeToken {
                     private final GenericTypeToken boundTypeToken;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class LazyLowerBoundWildcard extends TypeDescription.Generic.OfWildcardType {
                         private final Map<String, List<AnnotationToken>> annotationTokens;
                         private final GenericTypeToken boundTypeToken;
@@ -2207,13 +2207,13 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForParameterizedType implements GenericTypeToken {
                     private final String name;
                     private final List<GenericTypeToken> parameterTypeTokens;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class LazyParameterizedType extends TypeDescription.Generic.OfParameterizedType {
                         private final Map<String, List<AnnotationToken>> annotationTokens;
                         private final String name;
@@ -2261,14 +2261,14 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Nested implements GenericTypeToken {
                         private final String name;
                         private final GenericTypeToken ownerTypeToken;
                         private final List<GenericTypeToken> parameterTypeTokens;
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static class LazyParameterizedType extends TypeDescription.Generic.OfParameterizedType {
                             private final Map<String, List<AnnotationToken>> annotationTokens;
                             private final String name;
@@ -2333,7 +2333,7 @@ public interface TypePool {
                         }
 
                         public int hashCode() {
-                            return this.ownerTypeToken.hashCode() + AbstractC0053.m159(this.parameterTypeTokens, AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name), 31);
+                            return this.ownerTypeToken.hashCode() + AbstractC0053.m160(this.parameterTypeTokens, AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name), 31);
                         }
 
                         @Override // net.bytebuddy.pool.TypePool.Default.LazyTypeDescription.GenericTypeToken
@@ -2369,7 +2369,7 @@ public interface TypePool {
                     }
 
                     public int hashCode() {
-                        return this.parameterTypeTokens.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
+                        return this.parameterTypeTokens.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name);
                     }
 
                     @Override // net.bytebuddy.pool.TypePool.Default.LazyTypeDescription.GenericTypeToken
@@ -2383,7 +2383,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForRawType implements GenericTypeToken {
                     private final String name;
@@ -2419,12 +2419,12 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForTypeVariable implements GenericTypeToken {
                     private final String symbol;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class AnnotatedTypeVariable extends TypeDescription.Generic.OfTypeVariable {
                         private final List<AnnotationToken> annotationTokens;
                         private final TypePool typePool;
@@ -2457,13 +2457,13 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Formal implements OfFormalTypeVariable {
                         private final List<GenericTypeToken> boundTypeTokens;
                         private final String symbol;
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static class LazyTypeVariable extends TypeDescription.Generic.OfTypeVariable {
                             private final Map<String, List<AnnotationToken>> annotationTokens;
                             private final List<GenericTypeToken> boundTypeTokens;
@@ -2472,7 +2472,7 @@ public interface TypePool {
                             private final TypePool typePool;
                             private final TypeVariableSource typeVariableSource;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public static class LazyBoundTokenList extends TypeList.Generic.AbstractBase {
                                 private final Map<Integer, Map<String, List<AnnotationToken>>> annotationTokens;
                                 private final List<GenericTypeToken> boundTypeTokens;
@@ -2551,7 +2551,7 @@ public interface TypePool {
                         }
 
                         public int hashCode() {
-                            return this.boundTypeTokens.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.symbol);
+                            return this.boundTypeTokens.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.symbol);
                         }
 
                         @Override // net.bytebuddy.pool.TypePool.Default.LazyTypeDescription.GenericTypeToken.OfFormalTypeVariable
@@ -2567,7 +2567,7 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class UnresolvedTypeVariable extends TypeDescription.Generic.OfTypeVariable {
                         private final List<AnnotationToken> annotationTokens;
                         private final String symbol;
@@ -2634,11 +2634,11 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum ForUnboundWildcard implements GenericTypeToken {
                     INSTANCE;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class LazyUnboundWildcard extends TypeDescription.Generic.OfWildcardType {
                         private final Map<String, List<AnnotationToken>> annotationTokens;
                         private final String typePath;
@@ -2685,12 +2685,12 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForUpperBoundWildcard implements GenericTypeToken {
                     private final GenericTypeToken boundTypeToken;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class LazyUpperBoundWildcard extends TypeDescription.Generic.OfWildcardType {
                         private final Map<String, List<AnnotationToken>> annotationTokens;
                         private final GenericTypeToken boundTypeToken;
@@ -2753,7 +2753,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class LazyTokenList extends TypeList.Generic.AbstractBase {
                     private final Map<String, List<AnnotationToken>> annotationTokens;
                     private final List<GenericTypeToken> genericTypeTokens;
@@ -2761,7 +2761,7 @@ public interface TypePool {
                     private final TypePool typePool;
                     private final TypeVariableSource typeVariableSource;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class ForWildcardBound extends TypeList.Generic.AbstractBase {
                         private final Map<String, List<AnnotationToken>> annotationTokens;
                         private final GenericTypeToken genericTypeToken;
@@ -2780,9 +2780,9 @@ public interface TypePool {
                         @Override // java.util.AbstractList, java.util.List
                         public TypeDescription.Generic get(int i) {
                             if (i == 0) {
-                                return this.genericTypeToken.toGenericType(this.typePool, this.typeVariableSource, AbstractC0053.m155(new StringBuilder(), this.typePath, GenericTypeToken.WILDCARD_TYPE_PATH), this.annotationTokens);
+                                return this.genericTypeToken.toGenericType(this.typePool, this.typeVariableSource, AbstractC0053.m148(new StringBuilder(), this.typePath, GenericTypeToken.WILDCARD_TYPE_PATH), this.annotationTokens);
                             }
-                            C7546.m12743(AbstractC6136.m11556(i, "index = "));
+                            C7547.m12772(AbstractC6183.m11588(i, "index = "));
                             return null;
                         }
 
@@ -2811,7 +2811,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface OfFormalTypeVariable {
                     TypeDescription.Generic toGenericType(TypePool typePool, TypeVariableSource typeVariableSource, Map<String, List<AnnotationToken>> map, Map<Integer, Map<String, List<AnnotationToken>>> map2);
                 }
@@ -2822,7 +2822,7 @@ public interface TypePool {
 
                 TypeDescription.Generic toGenericType(TypePool typePool, TypeVariableSource typeVariableSource, String str, Map<String, List<AnnotationToken>> map);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum ForPrimitiveType implements GenericTypeToken {
                     BOOLEAN(Boolean.TYPE),
                     BYTE(Byte.TYPE),
@@ -2867,7 +2867,7 @@ public interface TypePool {
                             case 'D':
                                 return DOUBLE;
                             default:
-                                C5553.m10811(c, "Not a valid primitive type descriptor: ");
+                                C5554.m10868(c, "Not a valid primitive type descriptor: ");
                                 return null;
                         }
                     }
@@ -2887,7 +2887,7 @@ public interface TypePool {
                         return new LazyPrimitiveType(typePool, str, map, this.typeDescription);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class LazyPrimitiveType extends TypeDescription.Generic.OfNonGenericType {
                         private final Map<String, List<AnnotationToken>> annotationTokens;
                         private final TypeDescription typeDescription;
@@ -2925,13 +2925,13 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Resolution {
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface ForField {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Tokenized implements ForField {
                             private final GenericTypeToken fieldTypeToken;
@@ -2960,10 +2960,10 @@ public interface TypePool {
                         TypeDescription.Generic resolveFieldType(String str, TypePool typePool, Map<String, List<AnnotationToken>> map, FieldDescription.InDefinedShape inDefinedShape);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface ForMethod extends Resolution {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Tokenized implements ForMethod {
                             private final List<GenericTypeToken> exceptionTypeTokens;
@@ -2990,7 +2990,7 @@ public interface TypePool {
                             }
 
                             public int hashCode() {
-                                return this.typeVariableTokens.hashCode() + AbstractC0053.m159(this.exceptionTypeTokens, AbstractC0053.m159(this.parameterTypeTokens, (this.returnTypeToken.hashCode() + (getClass().hashCode() * 31)) * 31, 31), 31);
+                                return this.typeVariableTokens.hashCode() + AbstractC0053.m160(this.exceptionTypeTokens, AbstractC0053.m160(this.parameterTypeTokens, (this.returnTypeToken.hashCode() + (getClass().hashCode() * 31)) * 31, 31), 31);
                             }
 
                             @Override // net.bytebuddy.pool.TypePool.Default.LazyTypeDescription.GenericTypeToken.Resolution.ForMethod
@@ -3021,10 +3021,10 @@ public interface TypePool {
                         TypeDescription.Generic resolveReturnType(String str, TypePool typePool, Map<String, List<AnnotationToken>> map, MethodDescription.InDefinedShape inDefinedShape);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface ForRecordComponent {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Tokenized implements ForRecordComponent {
                             private final GenericTypeToken recordComponentTypeToken;
@@ -3053,10 +3053,10 @@ public interface TypePool {
                         TypeDescription.Generic resolveRecordType(String str, TypePool typePool, Map<String, List<AnnotationToken>> map, RecordComponentDescription.InDefinedShape inDefinedShape);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface ForType extends Resolution {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Tokenized implements ForType {
                             private final List<GenericTypeToken> interfaceTypeTokens;
@@ -3081,7 +3081,7 @@ public interface TypePool {
                             }
 
                             public int hashCode() {
-                                return this.typeVariableTokens.hashCode() + AbstractC0053.m159(this.interfaceTypeTokens, (this.superClassToken.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
+                                return this.typeVariableTokens.hashCode() + AbstractC0053.m160(this.interfaceTypeTokens, (this.superClassToken.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
                             }
 
                             @Override // net.bytebuddy.pool.TypePool.Default.LazyTypeDescription.GenericTypeToken.Resolution.ForType
@@ -3105,7 +3105,7 @@ public interface TypePool {
                         TypeDescription.Generic resolveSuperClass(String str, TypePool typePool, Map<String, List<AnnotationToken>> map, TypeDescription typeDescription);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public enum Malformed implements ForType, ForField, ForMethod, ForRecordComponent {
                         INSTANCE;
 
@@ -3152,7 +3152,7 @@ public interface TypePool {
 
                     TypeList.Generic resolveTypeVariables(TypePool typePool, TypeVariableSource typeVariableSource, Map<Integer, Map<String, List<AnnotationToken>>> map, Map<Integer, Map<Integer, Map<String, List<AnnotationToken>>>> map2);
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public enum Raw implements ForType, ForField, ForMethod, ForRecordComponent {
                         INSTANCE;
 
@@ -3196,7 +3196,7 @@ public interface TypePool {
                             return new TypeList.Generic.Empty();
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static class RawAnnotatedType extends TypeDescription.Generic.OfNonGenericType {
                             private final Map<String, List<AnnotationToken>> annotationTokens;
                             private final TypeDescription typeDescription;
@@ -3226,7 +3226,7 @@ public interface TypePool {
                             @MaybeNull
                             public TypeDescription.Generic getComponentType() {
                                 TypeDescription componentType = this.typeDescription.getComponentType();
-                                return componentType == null ? TypeDescription.Generic.UNDEFINED : new RawAnnotatedType(this.typePool, AbstractC0053.m155(new StringBuilder(), this.typePath, GenericTypeToken.COMPONENT_TYPE_PATH), this.annotationTokens, componentType);
+                                return componentType == null ? TypeDescription.Generic.UNDEFINED : new RawAnnotatedType(this.typePool, AbstractC0053.m148(new StringBuilder(), this.typePath, GenericTypeToken.COMPONENT_TYPE_PATH), this.annotationTokens, componentType);
                             }
 
                             @Override // net.bytebuddy.description.annotation.AnnotationSource
@@ -3245,7 +3245,7 @@ public interface TypePool {
                                 return declaringType == null ? TypeDescription.Generic.UNDEFINED : new RawAnnotatedType(this.typePool, this.typePath, this.annotationTokens, declaringType);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public static class LazyRawAnnotatedTypeList extends TypeList.Generic.AbstractBase {
                                 private final Map<Integer, Map<String, List<AnnotationToken>>> annotationTokens;
                                 private final List<String> descriptors;
@@ -3299,7 +3299,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class LazyMethodDescription extends MethodDescription.InDefinedShape.AbstractBase {
                 private final List<AnnotationToken> annotationTokens;
 
@@ -3324,7 +3324,7 @@ public interface TypePool {
                 private final Map<Integer, Map<String, List<AnnotationToken>>> typeVariableAnnotationTokens;
                 private final Map<Integer, Map<Integer, Map<String, List<AnnotationToken>>>> typeVariableBoundAnnotationTokens;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class LazyParameterList extends ParameterList.AbstractBase<ParameterDescription.InDefinedShape> {
                     private LazyParameterList() {
                     }
@@ -3458,7 +3458,7 @@ public interface TypePool {
                     return this.signatureResolution.resolveTypeVariables(LazyTypeDescription.this.typePool, this, this.typeVariableAnnotationTokens, this.typeVariableBoundAnnotationTokens);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class LazyNonGenericReceiverType extends TypeDescription.Generic.OfNonGenericType {
                     private final TypeDescription typeDescription;
 
@@ -3498,7 +3498,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class LazyParameterDescription extends ParameterDescription.InDefinedShape.AbstractBase {
                     private final int index;
 
@@ -3553,15 +3553,15 @@ public interface TypePool {
                     return LazyTypeDescription.this;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class LazyParameterizedReceiverType extends TypeDescription.Generic.OfParameterizedType {
                     private final TypeDescription typeDescription;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public class TypeArgumentList extends TypeList.Generic.AbstractBase {
                         private final List<? extends TypeDescription.Generic> typeVariables;
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public class AnnotatedTypeVariable extends TypeDescription.Generic.OfTypeVariable {
                             private final int index;
                             private final TypeDescription.Generic typeVariable;
@@ -3648,7 +3648,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class LazyFieldDescription extends FieldDescription.InDefinedShape.AbstractBase {
                 private final List<AnnotationToken> annotationTokens;
                 private final String descriptor;
@@ -3703,7 +3703,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class LazyRecordComponentDescription extends RecordComponentDescription.InDefinedShape.AbstractBase {
                 private final List<AnnotationToken> annotationTokens;
                 private final String descriptor;
@@ -3751,7 +3751,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class MethodToken {
                 private final List<AnnotationToken> annotationTokens;
@@ -3814,10 +3814,10 @@ public interface TypePool {
                 }
 
                 public int hashCode() {
-                    return this.defaultValue.hashCode() + AbstractC0053.m159(this.parameterTokens, AbstractC6136.m11538(this.parameterAnnotationTokens, AbstractC0053.m159(this.annotationTokens, AbstractC6136.m11538(this.receiverTypeAnnotationTokens, AbstractC6136.m11538(this.exceptionTypeAnnotationTokens, AbstractC6136.m11538(this.parameterTypeAnnotationTokens, AbstractC6136.m11538(this.returnTypeAnnotationTokens, AbstractC6136.m11538(this.typeVariableBoundAnnotationTokens, AbstractC6136.m11538(this.typeVariableAnnotationTokens, (((this.signatureResolution.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539((AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31, 31, this.descriptor), 31, this.genericSignature)) * 31) + Arrays.hashCode(this.exceptionName)) * 31, 31), 31), 31), 31), 31), 31), 31), 31), 31);
+                    return this.defaultValue.hashCode() + AbstractC0053.m160(this.parameterTokens, AbstractC6183.m11571(this.parameterAnnotationTokens, AbstractC0053.m160(this.annotationTokens, AbstractC6183.m11571(this.receiverTypeAnnotationTokens, AbstractC6183.m11571(this.exceptionTypeAnnotationTokens, AbstractC6183.m11571(this.parameterTypeAnnotationTokens, AbstractC6183.m11571(this.returnTypeAnnotationTokens, AbstractC6183.m11571(this.typeVariableBoundAnnotationTokens, AbstractC6183.m11571(this.typeVariableAnnotationTokens, (((this.signatureResolution.hashCode() + AbstractC6183.m11572(AbstractC6183.m11572((AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31, 31, this.descriptor), 31, this.genericSignature)) * 31) + Arrays.hashCode(this.exceptionName)) * 31, 31), 31), 31), 31), 31), 31), 31), 31), 31);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ParameterToken {
 
@@ -3927,11 +3927,11 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface GenericTypeRegistrant {
             void register(LazyTypeDescription.GenericTypeToken genericTypeToken);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class RejectingSignatureVisitor extends SignatureVisitor {
                 private static final String MESSAGE = "Unexpected token in generic signature";
 
@@ -4021,7 +4021,7 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public class TypeExtractor extends ClassVisitor {
             private static final int REAL_MODIFIER_MASK = 65535;
             private static final int SUPER_CLASS_INDEX = -1;
@@ -4064,7 +4064,7 @@ public interface TypePool {
             private final Map<Integer, Map<String, List<LazyTypeDescription.AnnotationToken>>> typeVariableAnnotationTokens;
             private final Map<Integer, Map<Integer, Map<String, List<LazyTypeDescription.AnnotationToken>>>> typeVariableBoundsAnnotationTokens;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class FieldExtractor extends FieldVisitor {
                 private final List<LazyTypeDescription.AnnotationToken> annotationTokens;
                 private final String descriptor;
@@ -4101,7 +4101,7 @@ public interface TypePool {
                 public AnnotationVisitor visitTypeAnnotation(int i, @MaybeNull TypePath typePath, String str, boolean z) {
                     TypeReference typeReference = new TypeReference(i);
                     if (typeReference.getSort() != 19) {
-                        C5919.m11244(typeReference.getSort(), "Unexpected type reference on field: ");
+                        C5925.m11305(typeReference.getSort(), "Unexpected type reference on field: ");
                         return null;
                     }
                     AnnotationRegistrant.ForTypeVariable forTypeVariable = new AnnotationRegistrant.ForTypeVariable(str, typePath, this.typeAnnotationTokens);
@@ -4110,7 +4110,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class ModuleExtractor extends ModuleVisitor {
                 private final Map<String, ModuleDescription.Exports> exports;
 
@@ -4181,7 +4181,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class RecordComponentExtractor extends RecordComponentVisitor {
                 private final List<LazyTypeDescription.AnnotationToken> annotationTokens;
                 private final String descriptor;
@@ -4215,7 +4215,7 @@ public interface TypePool {
                 public AnnotationVisitor visitTypeAnnotation(int i, TypePath typePath, String str, boolean z) {
                     TypeReference typeReference = new TypeReference(i);
                     if (typeReference.getSort() != 19) {
-                        C5919.m11244(typeReference.getSort(), "Unexpected type reference on record component: ");
+                        C5925.m11305(typeReference.getSort(), "Unexpected type reference on record component: ");
                         return null;
                     }
                     AnnotationRegistrant.ForTypeVariable forTypeVariable = new AnnotationRegistrant.ForTypeVariable(str, typePath, this.typeAnnotationTokens);
@@ -4242,7 +4242,7 @@ public interface TypePool {
 
             public TypeDescription toTypeDescription() {
                 if (this.internalName == null || this.classFileVersion == null) {
-                    C5919.m11250("Internal name or class file version were not set");
+                    C5925.m11311("Internal name or class file version were not set");
                     return null;
                 }
                 Map<String, List<LazyTypeDescription.AnnotationToken>> mapRemove = this.superTypeAnnotationTokens.remove(-1);
@@ -4361,7 +4361,7 @@ public interface TypePool {
                     withIndex = new AnnotationRegistrant.ForTypeVariable.WithIndex(str2, typePath, typeReference.getSuperTypeIndex(), this.superTypeAnnotationTokens);
                 } else {
                     if (sort != 17) {
-                        C2941.m6334(typeReference.getSort(), "Unexpected type reference: ");
+                        C2942.m6392(typeReference.getSort(), "Unexpected type reference: ");
                         return null;
                     }
                     str2 = str;
@@ -4370,12 +4370,12 @@ public interface TypePool {
                 return new AnnotationExtractor(withIndex, new ComponentTypeLocator.ForAnnotationProperty(Default.this, str2));
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class AnnotationExtractor extends AnnotationVisitor {
                 private final AnnotationRegistrant annotationRegistrant;
                 private final ComponentTypeLocator componentTypeLocator;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class AnnotationLookup implements AnnotationRegistrant {
                     private final String descriptor;
                     private final String name;
@@ -4397,7 +4397,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class ArrayLookup implements AnnotationRegistrant {
                     private final AbstractBase.ComponentTypeReference componentTypeReference;
                     private final String name;
@@ -4467,7 +4467,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class MethodExtractor extends MethodVisitor implements AnnotationRegistrant {
                 private final List<LazyTypeDescription.AnnotationToken> annotationTokens;
 
@@ -4633,7 +4633,7 @@ public interface TypePool {
                                 str2 = str;
                                 break;
                             default:
-                                C5919.m11244(typeReference.getSort(), "Unexpected type reference on method: ");
+                                C5925.m11305(typeReference.getSort(), "Unexpected type reference on method: ");
                                 return null;
                         }
                     }
@@ -4647,18 +4647,18 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class WithLazyResolution extends Default {
             private final LazinessMode lazinessMode;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum LazinessMode {
                 NAME,
                 EXTENDED
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class LazyResolution implements Resolution {
                 private final String name;
@@ -4679,7 +4679,7 @@ public interface TypePool {
                 }
 
                 public int hashCode() {
-                    return WithLazyResolution.this.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
+                    return WithLazyResolution.this.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name);
                 }
 
                 @Override // net.bytebuddy.pool.TypePool.Resolution
@@ -4693,7 +4693,7 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class LazyTypeDescription extends TypeDescription.AbstractBase.OfSimpleType.WithDelegation {
                 private transient /* synthetic */ TypeDescription delegate;
                 private final String name;
@@ -4796,11 +4796,11 @@ public interface TypePool {
                 this.lazinessMode = lazinessMode;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class ExtendedLazyTypeDescription extends TypeDescription.AbstractBase.OfSimpleType.WithDelegation {
                 private Delegate delegate;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public abstract class Delegate {
                     private Delegate() {
                     }
@@ -4817,7 +4817,7 @@ public interface TypePool {
                     public abstract ResolvedDelegate resolve();
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class LazyInterface extends TypeDescription.Generic.LazyProjection.WithLazyNavigation {
                     private final int index;
                     private final String internalName;
@@ -4843,7 +4843,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class LazyInterfaceList extends TypeList.Generic.AbstractBase {
                     private final List<String> internalNames;
 
@@ -4862,7 +4862,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class LazySuperClass extends TypeDescription.Generic.LazyProjection.WithLazyNavigation {
                     private final String internalName;
 
@@ -4886,7 +4886,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class UnresolvedDelegate extends Delegate {
                     private final AsmClassReader classReader;
 
@@ -4971,7 +4971,7 @@ public interface TypePool {
                     return (this.delegate.getModifiers() & 512) == 512;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class ResolvedDelegate extends Delegate {
                     private final TypeDescription typeDescription;
 
@@ -5047,16 +5047,16 @@ public interface TypePool {
             return of(ClassFileLocator.ForClassLoader.of(classLoader));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ComponentTypeLocator {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForAnnotationProperty implements ComponentTypeLocator {
                 private final String annotationName;
                 private final TypePool typePool;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class Bound implements AbstractBase.ComponentTypeReference {
                     private final String name;
@@ -5077,7 +5077,7 @@ public interface TypePool {
                     }
 
                     public int hashCode() {
-                        return ForAnnotationProperty.this.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
+                        return ForAnnotationProperty.this.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name);
                     }
 
                     @Override // net.bytebuddy.pool.TypePool.AbstractBase.ComponentTypeReference
@@ -5114,25 +5114,25 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Illegal implements ComponentTypeLocator {
                 INSTANCE;
 
                 @Override // net.bytebuddy.pool.TypePool.Default.ComponentTypeLocator
                 public AbstractBase.ComponentTypeReference bind(String str) {
-                    throw new IllegalStateException(AbstractC0053.m152("Unexpected lookup of component type for ", str));
+                    throw new IllegalStateException(AbstractC0053.m157("Unexpected lookup of component type for ", str));
                 }
             }
 
             AbstractBase.ComponentTypeReference bind(String str);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForArrayType implements ComponentTypeLocator, AbstractBase.ComponentTypeReference {
                 private final String componentType;
 
                 public ForArrayType(String str) {
-                    this.componentType = AbstractC0053.m160(2, 0, Type.getMethodType(str).getReturnType().getClassName());
+                    this.componentType = AbstractC0053.m161(2, 0, Type.getMethodType(str).getReturnType().getClassName());
                 }
 
                 public boolean equals(@MaybeNull Object obj) {
@@ -5158,14 +5158,14 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class GenericTypeExtractor extends GenericTypeRegistrant.RejectingSignatureVisitor implements GenericTypeRegistrant {
             private final GenericTypeRegistrant genericTypeRegistrant;
 
             @UnknownNull
             private IncompleteToken incompleteToken;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class ForSignature<T extends LazyTypeDescription.GenericTypeToken.Resolution> extends GenericTypeRegistrant.RejectingSignatureVisitor implements GenericTypeRegistrant {
 
                 @UnknownNull
@@ -5175,7 +5175,7 @@ public interface TypePool {
                 protected String currentTypeParameter;
                 protected final List<LazyTypeDescription.GenericTypeToken.OfFormalTypeVariable> typeVariableTokens = new ArrayList();
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class OfField implements GenericTypeRegistrant {
 
                     @UnknownNull
@@ -5205,7 +5205,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class OfMethod extends ForSignature<LazyTypeDescription.GenericTypeToken.Resolution.ForMethod> {
 
                     @UnknownNull
@@ -5213,7 +5213,7 @@ public interface TypePool {
                     private final List<LazyTypeDescription.GenericTypeToken> parameterTypeTokens = new ArrayList();
                     private final List<LazyTypeDescription.GenericTypeToken> exceptionTypeTokens = new ArrayList();
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class ExceptionTypeRegistrant implements GenericTypeRegistrant {
                         public ExceptionTypeRegistrant() {
@@ -5236,7 +5236,7 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class ParameterTypeRegistrant implements GenericTypeRegistrant {
                         public ParameterTypeRegistrant() {
@@ -5259,7 +5259,7 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class ReturnTypeTypeRegistrant implements GenericTypeRegistrant {
                         public ReturnTypeTypeRegistrant() {
@@ -5312,7 +5312,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class OfRecordComponent implements GenericTypeRegistrant {
 
                     @UnknownNull
@@ -5342,14 +5342,14 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class OfType extends ForSignature<LazyTypeDescription.GenericTypeToken.Resolution.ForType> {
                     private final List<LazyTypeDescription.GenericTypeToken> interfaceTypeTokens = new ArrayList();
 
                     @UnknownNull
                     private LazyTypeDescription.GenericTypeToken superClassToken;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class InterfaceTypeRegistrant implements GenericTypeRegistrant {
                         public InterfaceTypeRegistrant() {
@@ -5372,7 +5372,7 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class SuperClassRegistrant implements GenericTypeRegistrant {
                         public SuperClassRegistrant() {
@@ -5438,7 +5438,7 @@ public interface TypePool {
                     if (list != null) {
                         list.add(genericTypeToken);
                     } else {
-                        C5553.m10826(genericTypeToken, "Did not expect ", " before finding formal parameter");
+                        C5554.m10883(genericTypeToken, "Did not expect ", " before finding formal parameter");
                     }
                 }
 
@@ -5462,14 +5462,14 @@ public interface TypePool {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface IncompleteToken {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase implements IncompleteToken {
                     protected final List<LazyTypeDescription.GenericTypeToken> parameters = new ArrayList();
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public class ForDirectBound implements GenericTypeRegistrant {
                         public ForDirectBound() {
                         }
@@ -5480,7 +5480,7 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public class ForLowerBound implements GenericTypeRegistrant {
                         public ForLowerBound() {
                         }
@@ -5491,7 +5491,7 @@ public interface TypePool {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public class ForUpperBound implements GenericTypeRegistrant {
                         public ForUpperBound() {
                         }
@@ -5523,7 +5523,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForInnerClass extends AbstractBase {
                     private static final char INNER_CLASS_SEPARATOR = '$';
@@ -5552,7 +5552,7 @@ public interface TypePool {
                     }
 
                     public int hashCode() {
-                        return this.outerTypeToken.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.internalName);
+                        return this.outerTypeToken.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.internalName);
                     }
 
                     @Override // net.bytebuddy.pool.TypePool.Default.GenericTypeExtractor.IncompleteToken
@@ -5566,7 +5566,7 @@ public interface TypePool {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForTopLevelType extends AbstractBase {
                     private final String internalName;
@@ -5662,7 +5662,7 @@ public interface TypePool {
                 if (c == '=') {
                     return this.incompleteToken.appendDirectBound();
                 }
-                C5553.m10811(c, "Unknown wildcard: ");
+                C5554.m10868(c, "Unknown wildcard: ");
                 return null;
             }
 
@@ -5678,12 +5678,12 @@ public interface TypePool {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class LazyFacade extends AbstractBase {
         private final TypePool typePool;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class LazyResolution implements Resolution {
             private final String name;
@@ -5720,7 +5720,7 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class LazyTypeDescription extends TypeDescription.AbstractBase.OfSimpleType.WithDelegation {
             private transient /* synthetic */ TypeDescription delegate;
             private final String name;
@@ -5780,10 +5780,10 @@ public interface TypePool {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Resolution {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Illegal implements Resolution {
             private final String name;
@@ -5814,13 +5814,13 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class NoSuchTypeException extends IllegalStateException {
             private static final long serialVersionUID = 1;
             private final String name;
 
             public NoSuchTypeException(String str) {
-                super(AbstractC0053.m152("Cannot resolve type description for ", str));
+                super(AbstractC0053.m157("Cannot resolve type description for ", str));
                 this.name = str;
             }
 
@@ -5829,7 +5829,7 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Simple implements Resolution {
             private final TypeDescription typeDescription;
@@ -5869,13 +5869,13 @@ public interface TypePool {
 
     Resolution describe(String str);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface CacheProvider {
 
         @AlwaysNull
         public static final Resolution UNRESOLVED = null;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Discriminating implements CacheProvider {
             private final CacheProvider matched;
             private final ElementMatcher<String> matcher;
@@ -5908,7 +5908,7 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class WithIllegalResolutionReattempt implements CacheProvider {
             private final CacheProvider delegate;
@@ -5957,11 +5957,11 @@ public interface TypePool {
 
         Resolution register(String str, Resolution resolution);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Simple implements CacheProvider {
             private final ConcurrentMap<String, Resolution> storage;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class UsingSoftReference implements CacheProvider {
                 private final AtomicReference<SoftReference<Simple>> delegate = new AtomicReference<>(new SoftReference(new Simple()));
 
@@ -6067,7 +6067,7 @@ public interface TypePool {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements CacheProvider {
             INSTANCE;
 
@@ -6088,7 +6088,7 @@ public interface TypePool {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Explicit extends AbstractBase.Hierarchical {
         private final Map<String, TypeDescription> types;
@@ -6137,7 +6137,7 @@ public interface TypePool {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ClassLoading extends AbstractBase.Hierarchical {
 
@@ -6231,7 +6231,7 @@ public interface TypePool {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Empty implements TypePool {
         INSTANCE;
 

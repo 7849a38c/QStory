@@ -9,7 +9,7 @@ import androidx.core.view.AbstractC2270;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AlertDialogLayout extends AbstractC0166 {
     public AlertDialogLayout(Context context, AttributeSet attributeSet) {
@@ -17,8 +17,8 @@ public class AlertDialogLayout extends AbstractC0166 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static int m487(View view) {
-        WeakHashMap weakHashMap = AbstractC2270.f6593;
+    public static int m488(View view) {
+        WeakHashMap weakHashMap = AbstractC2270.f6594;
         int minimumHeight = view.getMinimumHeight();
         if (minimumHeight > 0) {
             return minimumHeight;
@@ -26,7 +26,7 @@ public class AlertDialogLayout extends AbstractC0166 {
         if (view instanceof ViewGroup) {
             ViewGroup viewGroup = (ViewGroup) view;
             if (viewGroup.getChildCount() == 1) {
-                return m487(viewGroup.getChildAt(0));
+                return m488(viewGroup.getChildAt(0));
             }
         }
         return 0;
@@ -120,7 +120,7 @@ public class AlertDialogLayout extends AbstractC0166 {
             int r8 = r6.rightMargin
             goto L8b
         L98:
-            boolean r8 = r9.m622(r0)
+            boolean r8 = r9.m623(r0)
             if (r8 == 0) goto L9f
             int r12 = r12 + r14
         L9f:
@@ -145,7 +145,7 @@ public class AlertDialogLayout extends AbstractC0166 {
     @Override // androidx.appcompat.widget.AbstractC0166, android.view.View
     public final void onMeasure(int i, int i2) {
         int iCombineMeasuredStates;
-        int iM487;
+        int iM488;
         int measuredHeight;
         int measuredHeight2;
         AlertDialogLayout alertDialogLayout = this;
@@ -183,12 +183,12 @@ public class AlertDialogLayout extends AbstractC0166 {
         }
         if (view2 != null) {
             view2.measure(i, 0);
-            iM487 = m487(view2);
-            measuredHeight = view2.getMeasuredHeight() - iM487;
-            paddingBottom += iM487;
+            iM488 = m488(view2);
+            measuredHeight = view2.getMeasuredHeight() - iM488;
+            paddingBottom += iM488;
             iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, view2.getMeasuredState());
         } else {
-            iM487 = 0;
+            iM488 = 0;
             measuredHeight = 0;
         }
         if (view3 != null) {
@@ -201,13 +201,13 @@ public class AlertDialogLayout extends AbstractC0166 {
         }
         int i4 = size - paddingBottom;
         if (view2 != null) {
-            int i5 = paddingBottom - iM487;
+            int i5 = paddingBottom - iM488;
             int iMin = Math.min(i4, measuredHeight);
             if (iMin > 0) {
                 i4 -= iMin;
-                iM487 += iMin;
+                iM488 += iMin;
             }
-            view2.measure(i, View.MeasureSpec.makeMeasureSpec(iM487, 1073741824));
+            view2.measure(i, View.MeasureSpec.makeMeasureSpec(iM488, 1073741824));
             paddingBottom = i5 + view2.getMeasuredHeight();
             iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, view2.getMeasuredState());
         }

@@ -16,18 +16,18 @@ import net.bytebuddy.implementation.bytecode.member.MethodInvocation;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class ExceptionMethod implements Implementation, ByteCodeAppender {
     private final ConstructionDelegate constructionDelegate;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface ConstructionDelegate {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForDefaultConstructor implements ConstructionDelegate {
             private final MethodDescription targetConstructor;
@@ -50,7 +50,7 @@ public class ExceptionMethod implements Implementation, ByteCodeAppender {
             }
 
             public int hashCode() {
-                return this.targetConstructor.hashCode() + AbstractC2442.m4574(this.throwableType, getClass().hashCode() * 31, 31);
+                return this.targetConstructor.hashCode() + AbstractC2442.m4584(this.throwableType, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.implementation.ExceptionMethod.ConstructionDelegate
@@ -59,7 +59,7 @@ public class ExceptionMethod implements Implementation, ByteCodeAppender {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForStringConstructor implements ConstructionDelegate {
             private final String message;
@@ -84,7 +84,7 @@ public class ExceptionMethod implements Implementation, ByteCodeAppender {
             }
 
             public int hashCode() {
-                return this.message.hashCode() + AbstractC2442.m4557(this.targetConstructor, AbstractC2442.m4574(this.throwableType, getClass().hashCode() * 31, 31), 31);
+                return this.message.hashCode() + AbstractC2442.m4567(this.targetConstructor, AbstractC2442.m4584(this.throwableType, getClass().hashCode() * 31, 31), 31);
             }
 
             @Override // net.bytebuddy.implementation.ExceptionMethod.ConstructionDelegate
@@ -104,7 +104,7 @@ public class ExceptionMethod implements Implementation, ByteCodeAppender {
         if (typeDescription.isAssignableTo(Throwable.class)) {
             return new ExceptionMethod(new ConstructionDelegate.ForDefaultConstructor(typeDescription));
         }
-        C5919.m11249(AbstractC2442.m4554(typeDescription, " does not extend throwable"));
+        C5925.m11310(AbstractC2442.m4565(typeDescription, " does not extend throwable"));
         return null;
     }
 
@@ -146,7 +146,7 @@ public class ExceptionMethod implements Implementation, ByteCodeAppender {
         if (typeDescription.isAssignableTo(Throwable.class)) {
             return new ExceptionMethod(new ConstructionDelegate.ForStringConstructor(typeDescription, str));
         }
-        C5919.m11249(AbstractC2442.m4554(typeDescription, " does not extend throwable"));
+        C5925.m11310(AbstractC2442.m4565(typeDescription, " does not extend throwable"));
         return null;
     }
 }

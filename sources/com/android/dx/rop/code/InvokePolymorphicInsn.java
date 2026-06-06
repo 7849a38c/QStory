@@ -1,7 +1,7 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.cst.CstMethodRef;
 import com.android.dx.rop.cst.CstNat;
@@ -11,10 +11,10 @@ import com.android.dx.rop.cst.CstType;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeList;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class InvokePolymorphicInsn extends Insn {
     private final CstMethodRef callSiteMethod;
@@ -28,20 +28,20 @@ public class InvokePolymorphicInsn extends Insn {
     public InvokePolymorphicInsn(Rop rop, SourcePosition sourcePosition, RegisterSpecList registerSpecList, TypeList typeList, CstMethodRef cstMethodRef) {
         super(rop, sourcePosition, null, registerSpecList);
         if (rop.getBranchingness() != 6) {
-            C2941.m6334(rop.getBranchingness(), "opcode with invalid branchingness: ");
+            C2942.m6392(rop.getBranchingness(), "opcode with invalid branchingness: ");
             throw null;
         }
         if (typeList == null) {
-            C2632.m5298("catches == null");
+            C2633.m5343("catches == null");
             throw null;
         }
         this.catches = typeList;
         if (cstMethodRef == null) {
-            C2632.m5298("callSiteMethod == null");
+            C2633.m5343("callSiteMethod == null");
             throw null;
         }
         if (!cstMethodRef.isSignaturePolymorphic()) {
-            C5919.m11249("callSiteMethod is not signature polymorphic");
+            C5925.m11310("callSiteMethod is not signature polymorphic");
             throw null;
         }
         this.callSiteMethod = cstMethodRef;
@@ -99,7 +99,7 @@ public class InvokePolymorphicInsn extends Insn {
                     return new CstMethodRef(definingClass, new CstNat(name, VARHANDLE_SET_DESCRIPTOR));
             }
         }
-        C7546.m12735(cstMethodRef.toHuman(), "Unknown signature polymorphic method: ");
+        C7547.m12764(cstMethodRef.toHuman(), "Unknown signature polymorphic method: ");
         return null;
     }
 

@@ -10,63 +10,63 @@ import androidx.compose.ui.InterfaceC2129;
 import java.util.ArrayList;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0712 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final ArrayList f2006;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final ArrayList f2007;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final ArrayList f2008;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final ArrayList f2009;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C0235 f2009;
+    public final C0235 f2010;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C0678 f2010;
+    public C0678 f2011;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C0236 f2011;
+    public final C0236 f2012;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final ArrayList f2012;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final ArrayList f2013;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final ArrayList f2014;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final InterfaceC2129 f2014;
+    public final InterfaceC2129 f2015;
 
     public C0712() {
         long[] jArr = AbstractC0290.f1007;
-        this.f2011 = new C0236();
+        this.f2012 = new C0236();
         C0235 c0235 = AbstractC0285.f997;
-        this.f2009 = new C0235();
+        this.f2010 = new C0235();
+        this.f2009 = new ArrayList();
         this.f2008 = new ArrayList();
         this.f2007 = new ArrayList();
-        this.f2006 = new ArrayList();
+        this.f2014 = new ArrayList();
         this.f2013 = new ArrayList();
-        this.f2012 = new ArrayList();
-        this.f2014 = new C0717(this);
+        this.f2015 = new C0717(this);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static int m1498(int[] iArr, C0749 c0749) {
+    public static int m1508(int[] iArr, C0749 c0749) {
         c0749.getClass();
-        int i = iArr[0] + c0749.f2169;
+        int i = iArr[0] + c0749.f2170;
         iArr[0] = i;
         return Math.max(0, i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m1499(C0749 c0749, boolean z) {
-        Object objM756 = this.f2011.m756(c0749.f2167);
-        objM756.getClass();
-        AbstractC0053.m137(objM756);
+    public final void m1509(C0749 c0749, boolean z) {
+        Object objM757 = this.f2012.m757(c0749.f2168);
+        objM757.getClass();
+        AbstractC0053.m137(objM757);
         throw null;
     }
 
@@ -76,11 +76,11 @@ public final class C0712 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m1500() {
+    public final void m1510() {
         /*
             r14 = this;
-            androidx.collection.飘花落叶言子世兰楪苏哲 r14 = r14.f2011
-            boolean r0 = r14.m760()
+            androidx.collection.飘花落叶言子世兰楪苏哲 r14 = r14.f2012
+            boolean r0 = r14.m761()
             if (r0 == 0) goto L50
             java.lang.Object[] r0 = r14.f879
             long[] r1 = r14.f881
@@ -129,11 +129,11 @@ public final class C0712 {
             int r4 = r4 + 1
             goto L13
         L4d:
-            r14.m753()
+            r14.m754()
         L50:
             return
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.lazy.layout.C0712.m1500():void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.lazy.layout.C0712.m1510():void");
     }
 
     /* JADX WARN: Removed duplicated region for block: B:66:0x0160  */
@@ -143,17 +143,17 @@ public final class C0712 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m1501(int r32, int r33, java.util.ArrayList r34, androidx.compose.foundation.lazy.layout.C0678 r35, androidx.compose.foundation.lazy.C0754 r36, boolean r37, boolean r38, int r39, int r40) {
+    public final void m1511(int r32, int r33, java.util.ArrayList r34, androidx.compose.foundation.lazy.layout.C0678 r35, androidx.compose.foundation.lazy.C0754 r36, boolean r37, boolean r38, int r39, int r40) {
         /*
             Method dump skipped, instruction units count: 629
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.lazy.layout.C0712.m1501(int, int, java.util.ArrayList, androidx.compose.foundation.lazy.layout.飘花落叶言子世兰哲楪苏, androidx.compose.foundation.lazy.飘花落叶言子楪哲世兰苏, boolean, boolean, int, int):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.lazy.layout.C0712.m1511(int, int, java.util.ArrayList, androidx.compose.foundation.lazy.layout.飘花落叶言子世兰哲楪苏, androidx.compose.foundation.lazy.飘花落叶言子楪哲世兰苏, boolean, boolean, int, int):void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final long m1502() {
-        ArrayList arrayList = this.f2012;
+    public final long m1512() {
+        ArrayList arrayList = this.f2013;
         if (arrayList.size() <= 0) {
             return 0L;
         }

@@ -1,42 +1,42 @@
 package androidx.compose.ui.layout;
 
 import java.util.Map;
-import p052.InterfaceC6557;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1674 implements InterfaceC1657 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC1657 f4899;
+    public final /* synthetic */ InterfaceC1657 f4900;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ int f4900;
+    public final /* synthetic */ int f4901;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ C1661 f4901;
+    public final /* synthetic */ C1661 f4902;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC1657 f4902;
+    public final /* synthetic */ InterfaceC1657 f4903;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f4903;
+    public final /* synthetic */ int f4904;
 
     public /* synthetic */ C1674(InterfaceC1657 interfaceC1657, C1661 c1661, int i, InterfaceC1657 interfaceC16572, int i2) {
-        this.f4903 = i2;
-        this.f4901 = c1661;
-        this.f4900 = i;
-        this.f4899 = interfaceC16572;
-        this.f4902 = interfaceC1657;
+        this.f4904 = i2;
+        this.f4902 = c1661;
+        this.f4901 = i;
+        this.f4900 = interfaceC16572;
+        this.f4903 = interfaceC1657;
     }
 
     @Override // androidx.compose.ui.layout.InterfaceC1657
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final InterfaceC6557 mo1460() {
-        switch (this.f4903) {
+    public final InterfaceC6558 mo1470() {
+        switch (this.f4904) {
         }
-        return this.f4902.mo1460();
+        return this.f4903.mo1470();
     }
 
     /* JADX WARN: Removed duplicated region for block: B:29:0x0089  */
@@ -46,33 +46,33 @@ public final class C1674 implements InterfaceC1657 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void mo1461() {
+    public final void mo1471() {
         /*
             r17 = this;
             r0 = r17
-            int r1 = r0.f4903
-            androidx.compose.ui.layout.飘花落叶言子世兰苏哲楪 r2 = r0.f4899
-            int r3 = r0.f4900
-            androidx.compose.ui.layout.飘花落叶言子世哲楪兰苏 r0 = r0.f4901
+            int r1 = r0.f4904
+            androidx.compose.ui.layout.飘花落叶言子世兰苏哲楪 r2 = r0.f4900
+            int r3 = r0.f4901
+            androidx.compose.ui.layout.飘花落叶言子世哲楪兰苏 r0 = r0.f4902
             switch(r1) {
                 case 0: goto L1e;
                 default: goto Ld;
             }
         Ld:
-            r0.f4866 = r3
-            r2.mo1461()
-            androidx.compose.ui.node.飘花落叶言子世楪兰哲苏 r1 = r0.f4873
-            androidx.compose.ui.node.飘花落叶言子世楪兰哲苏 r1 = r1.f5119
+            r0.f4867 = r3
+            r2.mo1471()
+            androidx.compose.ui.node.飘花落叶言子世楪兰哲苏 r1 = r0.f4874
+            androidx.compose.ui.node.飘花落叶言子世楪兰哲苏 r1 = r1.f5120
             if (r1 != 0) goto L1d
-            int r1 = r0.f4866
-            r0.m3058(r1)
+            int r1 = r0.f4867
+            r0.m3068(r1)
         L1d:
             return
         L1e:
-            r0.f4865 = r3
-            r2.mo1461()
-            androidx.compose.runtime.collection.飘花落叶言子楪世苏兰哲 r1 = r0.f4860
-            androidx.collection.飘花落叶言子世兰楪苏哲 r2 = r0.f4861
+            r0.f4866 = r3
+            r2.mo1471()
+            androidx.compose.runtime.collection.飘花落叶言子楪世苏兰哲 r1 = r0.f4861
+            androidx.collection.飘花落叶言子世兰楪苏哲 r2 = r0.f4862
             long[] r3 = r2.f881
             int r4 = r3.length
             int r4 = r4 + (-2)
@@ -108,23 +108,23 @@ public final class C1674 implements InterfaceC1657 {
             java.lang.Object[] r14 = r2.f879
             r14 = r14[r12]
             androidx.compose.ui.layout.飘花落叶言子苏兰楪世哲 r14 = (androidx.compose.ui.layout.InterfaceC1718) r14
-            int r15 = r1.m2044(r13)
+            int r15 = r1.m2054(r13)
             if (r15 < 0) goto L6b
-            int r5 = r0.f4865
+            int r5 = r0.f4866
             if (r15 < r5) goto L83
         L6b:
             if (r15 < 0) goto L75
-            java.lang.Object[] r5 = r1.f3520
+            java.lang.Object[] r5 = r1.f3521
             r16 = r5[r15]
-            java.lang.Object r16 = androidx.compose.ui.layout.AbstractC1670.f4892
+            java.lang.Object r16 = androidx.compose.ui.layout.AbstractC1670.f4893
             r5[r15] = r16
         L75:
-            androidx.collection.飘花落叶言子世兰楪苏哲 r5 = r0.f4863
-            boolean r5 = r5.m752(r13)
+            androidx.collection.飘花落叶言子世兰楪苏哲 r5 = r0.f4864
+            boolean r5 = r5.m753(r13)
             if (r5 == 0) goto L80
             r14.dispose()
         L80:
-            r2.m758(r12)
+            r2.m759(r12)
         L83:
             long r7 = r7 >> r10
             int r11 = r11 + 1
@@ -136,34 +136,34 @@ public final class C1674 implements InterfaceC1657 {
             int r6 = r6 + 1
             goto L2f
         L8e:
-            int r1 = r0.f4866
-            r0.m3058(r1)
+            int r1 = r0.f4867
+            r0.m3068(r1)
             return
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.layout.C1674.mo1461():void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.layout.C1674.mo1471():void");
     }
 
     @Override // androidx.compose.ui.layout.InterfaceC1657
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final Map mo1462() {
-        switch (this.f4903) {
+    public final Map mo1472() {
+        switch (this.f4904) {
         }
-        return this.f4902.mo1462();
+        return this.f4903.mo1472();
     }
 
     @Override // androidx.compose.ui.layout.InterfaceC1657
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final int mo1463() {
-        switch (this.f4903) {
+    public final int mo1473() {
+        switch (this.f4904) {
         }
-        return this.f4902.mo1463();
+        return this.f4903.mo1473();
     }
 
     @Override // androidx.compose.ui.layout.InterfaceC1657
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final int mo1464() {
-        switch (this.f4903) {
+    public final int mo1474() {
+        switch (this.f4904) {
         }
-        return this.f4902.mo1464();
+        return this.f4903.mo1474();
     }
 }

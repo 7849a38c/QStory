@@ -1,8 +1,8 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHAssignment extends SimpleNode implements InterfaceC2614 {
+class BSHAssignment extends SimpleNode implements InterfaceC2615 {
     private static final long serialVersionUID = 1;
     public Integer operator;
 
@@ -12,17 +12,17 @@ class BSHAssignment extends SimpleNode implements InterfaceC2614 {
 
     private Object operation(Object obj, Object obj2, int i) throws UtilEvalError {
         if ((obj instanceof String) || obj.getClass().isArray()) {
-            return AbstractC2617.m5246(obj, i, obj2);
+            return AbstractC2618.m5291(obj, i, obj2);
         }
         if (obj2 == Primitive.NULL) {
             throw new UtilEvalError("Illegal use of null object or 'null' literal");
         }
         if (((obj instanceof Boolean) || (obj instanceof Character) || (obj instanceof Number) || (obj instanceof Primitive)) && ((obj2 instanceof Boolean) || (obj2 instanceof Character) || (obj2 instanceof Number) || (obj2 instanceof Primitive))) {
-            return AbstractC2617.m5243(obj, i, obj2);
+            return AbstractC2618.m5288(obj, i, obj2);
         }
         StringBuilder sb = new StringBuilder("Non primitive value in operator: ");
         sb.append(obj.getClass());
-        String str = InterfaceC2614.f7846[i];
+        String str = InterfaceC2615.f7848[i];
         Class<?> cls = obj2.getClass();
         sb.append(" ");
         sb.append(str);
@@ -31,7 +31,7 @@ class BSHAssignment extends SimpleNode implements InterfaceC2614 {
         throw new UtilEvalError(sb.toString());
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
         Object value;
         if (this.operator == null) {
@@ -124,7 +124,7 @@ class BSHAssignment extends SimpleNode implements InterfaceC2614 {
         if (this.operator == null) {
             str = "";
         } else {
-            str = ": " + InterfaceC2614.f7846[this.operator.intValue()];
+            str = ": " + InterfaceC2615.f7848[this.operator.intValue()];
         }
         sb.append(str);
         return sb.toString();

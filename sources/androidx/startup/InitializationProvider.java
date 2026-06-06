@@ -8,10 +8,10 @@ import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.Trace;
-import p000.AbstractC6087;
-import p133.C7506;
+import p133.C7507;
+import p251.AbstractC8175;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class InitializationProvider extends ContentProvider {
     @Override // android.content.ContentProvider
@@ -38,13 +38,13 @@ public class InitializationProvider extends ContentProvider {
         if (context.getApplicationContext() == null) {
             return true;
         }
-        C7506 c7506M12696 = C7506.m12696(context);
+        C7507 c7507M12725 = C7507.m12725(context);
         Class<?> cls = getClass();
-        Context context2 = c7506M12696.f20377;
+        Context context2 = c7507M12725.f20372;
         try {
             try {
-                AbstractC6087.m11401("Startup");
-                c7506M12696.m12698(context2.getPackageManager().getProviderInfo(new ComponentName(context2, cls), 128).metaData);
+                AbstractC8175.m13651("Startup");
+                c7507M12725.m12727(context2.getPackageManager().getProviderInfo(new ComponentName(context2, cls), 128).metaData);
                 return true;
             } catch (PackageManager.NameNotFoundException e) {
                 throw new StartupException(e);

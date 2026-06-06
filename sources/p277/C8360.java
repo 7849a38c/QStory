@@ -1,50 +1,37 @@
 package p277;
 
 import com.davemorrissey.labs.subscaleview.R;
-import kotlin.reflect.jvm.internal.AbstractC5061;
+import com.kongzue.dialogx.interfaces.DialogXStyle$PopTipSettings$ALIGN;
+import io.ktor.client.plugins.AbstractC3933;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲苏子世兰.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲苏子世兰.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8360 extends AbstractC5061 {
+public final class C8360 extends AbstractC3933 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ int f23043;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ int f23041;
 
     public /* synthetic */ C8360(int i) {
-        this.f23043 = i;
+        this.f23041 = i;
     }
 
-    @Override // kotlin.reflect.jvm.internal.AbstractC5061
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏 */
-    public final int mo10052(boolean z) {
-        switch (this.f23043) {
-            case 0:
-                return z ? R.drawable.button_dialogx_material_light : R.drawable.button_dialogx_material_night;
-            default:
-                return z ? R.drawable.button_dialogx_material_you_light : R.drawable.button_dialogx_material_you_night;
+    @Override // io.ktor.client.plugins.AbstractC3933
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final DialogXStyle$PopTipSettings$ALIGN mo8323() {
+        switch (this.f23041) {
         }
+        return DialogXStyle$PopTipSettings$ALIGN.BOTTOM;
     }
 
-    @Override // kotlin.reflect.jvm.internal.AbstractC5061
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰 */
-    public final int mo10053(boolean z) {
-        switch (this.f23043) {
+    @Override // io.ktor.client.plugins.AbstractC3933
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
+    public final int mo8324(boolean z) {
+        switch (this.f23041) {
             case 0:
-                return z ? R.drawable.button_dialogx_material_light : R.drawable.button_dialogx_material_night;
+                return z ? R.layout.layout_dialogx_poptip_material : R.layout.layout_dialogx_poptip_material_dark;
             default:
-                return z ? R.drawable.button_dialogx_material_you_light : R.drawable.button_dialogx_material_you_night;
-        }
-    }
-
-    @Override // kotlin.reflect.jvm.internal.AbstractC5061
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰 */
-    public final int mo10054(boolean z) {
-        switch (this.f23043) {
-            case 0:
-                return z ? R.drawable.button_dialogx_material_light : R.drawable.button_dialogx_material_night;
-            default:
-                return z ? R.drawable.button_dialogx_material_you_light : R.drawable.button_dialogx_material_you_night;
+                return z ? R.layout.layout_dialogx_poptip_material_you : R.layout.layout_dialogx_poptip_material_you_dark;
         }
     }
 }

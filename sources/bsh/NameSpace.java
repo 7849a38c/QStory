@@ -15,17 +15,17 @@ import java.util.List;
 import java.util.Map;
 import java.util.Stack;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
+public class NameSpace implements Serializable, InterfaceC2657, Cloneable {
     public static final NameSpace JAVACODE;
     private static final long serialVersionUID = 1;
-    InterfaceC2618 callerInfoNode;
+    InterfaceC2619 callerInfoNode;
     private transient Map<String, Class<?>> classCache;
     Object classInstance;
-    private transient C2659 classManager;
+    private transient C2660 classManager;
     Class<?> classStatic;
     protected Map<String, String> importedClasses;
     private List<String> importedCommands;
@@ -37,7 +37,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     boolean isInterface;
     boolean isMethod;
     private Map<String, List<BshMethod>> methods;
-    private List<InterfaceC2616> nameSourceListeners;
+    private List<InterfaceC2617> nameSourceListeners;
     private Map<String, Name> names;
     private String nsName;
     private String packageName;
@@ -51,7 +51,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         nameSpace.isMethod = true;
     }
 
-    public NameSpace(NameSpace nameSpace, C2659 c2659, String str) {
+    public NameSpace(NameSpace nameSpace, C2660 c2660, String str) {
         this.variables = new HashMap();
         this.methods = new HashMap();
         this.importedClasses = new HashMap();
@@ -64,12 +64,12 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         this.classCache = new HashMap();
         setName(str);
         setParent(nameSpace);
-        setClassManager(c2659);
-        getClassManager().mo5090(this);
+        setClassManager(c2660);
+        getClassManager().mo5135(this);
     }
 
     private Class<?> classForName(String str) {
-        return getClassManager().mo5089(str);
+        return getClassManager().mo5134(str);
     }
 
     private <K, V> Map<K, V> clone(Map<K, V> map) {
@@ -85,7 +85,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             return;
         }
         for (BshMethod bshMethod : list) {
-            if (bshMethod.isExtension && (cls2 = bshMethod.receiverType) != null && AbstractC2661.m5335(cls2, cls)) {
+            if (bshMethod.isExtension && (cls2 = bshMethod.receiverType) != null && AbstractC2662.m5380(cls2, cls)) {
                 list2.add(bshMethod);
             }
         }
@@ -114,7 +114,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     private Class<?> getImportedClassImpl(String str) {
-        String strMo5097;
+        String strMo5142;
         String str2 = this.importedClasses.get(str);
         if (str2 != null) {
             Class<?> clsClassForName = classForName(str2);
@@ -131,7 +131,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             if (clsClassForName == null) {
                 return null;
             }
-            getClassManager().m5325(clsClassForName, str2);
+            getClassManager().m5370(clsClassForName, str2);
             return clsClassForName;
         }
         Iterator<String> it = this.importedPackages.iterator();
@@ -141,15 +141,15 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
                 return clsClassForName2;
             }
         }
-        C2659 classManager = getClassManager();
-        if (!classManager.mo5096() || (strMo5097 = classManager.mo5097(str)) == null) {
+        C2660 classManager = getClassManager();
+        if (!classManager.mo5141() || (strMo5142 = classManager.mo5142(str)) == null) {
             return null;
         }
-        return classForName(strMo5097);
+        return classForName(strMo5142);
     }
 
-    public static Class<?> identifierToClass(C2645 c2645) {
-        return c2645.f7917;
+    public static Class<?> identifierToClass(C2646 c2646) {
+        return c2646.f7919;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -179,21 +179,21 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ Variable lambda$toLambdaNameSpace$6(String str, Variable variable) {
-        Variable variableClone = variable.m5087clone();
+        Variable variableClone = variable.m5132clone();
         variableClone.modifiers.addModifier("final");
         return variableClone;
     }
 
     private BshMethod loadScriptedCommand(InputStream inputStream, String str, Class<?>[] clsArr, String str2, Interpreter interpreter) throws UtilEvalError {
         try {
-            C2633 c2633 = new C2633(inputStream);
+            C2634 c2634 = new C2634(inputStream);
             try {
-                interpreter.eval(c2633, this, str2);
-                c2633.close();
+                interpreter.eval(c2634, this, str2);
+                c2634.close();
                 return getMethod(str, clsArr);
             } catch (Throwable th) {
                 try {
-                    c2633.close();
+                    c2634.close();
                 } catch (Throwable th2) {
                     th.addSuppressed(th2);
                 }
@@ -223,13 +223,13 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         if (list.isEmpty()) {
             return null;
         }
-        Object[] objArr = AbstractC2666.f8000;
+        Object[] objArr = AbstractC2667.f8002;
         Interpreter.debug("find most specific BshMethod for: " + Arrays.toString(clsArr));
-        int iM5396 = AbstractC2666.m5396(clsArr, list);
-        if (iM5396 == -1) {
+        int iM5441 = AbstractC2667.m5441(clsArr, list);
+        if (iM5441 == -1) {
             return null;
         }
-        return list.get(iM5396);
+        return list.get(iM5441);
     }
 
     private synchronized void writeObject(ObjectOutputStream objectOutputStream) {
@@ -237,18 +237,18 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         objectOutputStream.defaultWriteObject();
     }
 
-    public void addNameSourceListener(InterfaceC2616 interfaceC2616) {
-        this.nameSourceListeners.add(interfaceC2616);
+    public void addNameSourceListener(InterfaceC2617 interfaceC2617) {
+        this.nameSourceListeners.add(interfaceC2617);
     }
 
     public boolean attemptSetPropertyValue(String str, Object obj, Interpreter interpreter) throws UtilEvalError {
-        String strM5398 = AbstractC2666.m5398("set", str);
+        String strM5443 = AbstractC2667.m5443("set", str);
         Object objUnwrap = Primitive.unwrap(obj);
-        if (getMethod(strM5398, new Class[]{objUnwrap == null ? null : objUnwrap.getClass()}) == null) {
+        if (getMethod(strM5443, new Class[]{objUnwrap == null ? null : objUnwrap.getClass()}) == null) {
             return false;
         }
         try {
-            invokeMethod(strM5398, new Object[]{obj}, interpreter);
+            invokeMethod(strM5443, new Object[]{obj}, interpreter);
             return true;
         } catch (EvalError e) {
             throw new UtilEvalError("'This' property accessor threw exception: " + e.getMessage(), e);
@@ -259,7 +259,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         this.classCache.put(str, cls);
     }
 
-    @Override // bsh.InterfaceC2656
+    @Override // bsh.InterfaceC2657
     public void classLoaderChanged() {
         nameSpaceChanged();
     }
@@ -292,7 +292,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             nameSpace.names = clone(this.names);
             return nameSpace;
         } catch (CloneNotSupportedException e) {
-            C2632.m5292(e);
+            C2633.m5337(e);
             return null;
         }
     }
@@ -302,7 +302,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public void doSuperImport() throws Capabilities$Unavailable {
-        getClassManager().mo5094();
+        getClassManager().mo5139();
     }
 
     public Object get(String str, Interpreter interpreter) {
@@ -337,7 +337,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         if (nameSpace != null) {
             return nameSpace.getClass(str);
         }
-        Iterator it = this.classManager.f7962.f19374.iterator();
+        Iterator it = this.classManager.f7964.f19369.iterator();
         while (true) {
             if (!it.hasNext()) {
                 System.err.println("[BeanShell] GetLoaderClass: " + str + " is null");
@@ -367,16 +367,16 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         throw new InterpreterError("Can't resolve class instance 'this' in: " + this);
     }
 
-    public C2659 getClassManager() {
-        C2659 c2659 = this.classManager;
-        if (c2659 != null) {
-            return c2659;
+    public C2660 getClassManager() {
+        C2660 c2660 = this.classManager;
+        if (c2660 != null) {
+            return c2660;
         }
         NameSpace nameSpace = this.parent;
         if (nameSpace != null && nameSpace != JAVACODE) {
             return nameSpace.getClassManager();
         }
-        setClassManager(C2659.m5323(null));
+        setClassManager(C2660.m5368(null));
         return this.classManager;
     }
 
@@ -385,21 +385,21 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         String str2;
         Class<?>[] clsArr2;
         Interpreter interpreter2;
-        String strM146;
+        String strM151;
         Interpreter.debug("Get command: ", str);
-        C2659 classManager = interpreter.getClassManager();
+        C2660 classManager = interpreter.getClassManager();
         for (String str3 : this.importedCommands) {
             String str4 = str3.equals("/") ? str3 + str + ".bsh" : str3 + "/" + str + ".bsh";
             Interpreter.debug("searching for script: ".concat(str4));
-            URL urlMo5098 = classManager.mo5098(str4);
-            if (urlMo5098 != null) {
+            URL urlMo5143 = classManager.mo5143(str4);
+            if (urlMo5143 != null) {
                 try {
                     nameSpace = this;
                     str2 = str;
                     clsArr2 = clsArr;
                     interpreter2 = interpreter;
                     try {
-                        return nameSpace.loadScriptedCommand((InputStream) urlMo5098.getContent(), str2, clsArr2, str4, interpreter2);
+                        return nameSpace.loadScriptedCommand((InputStream) urlMo5143.getContent(), str2, clsArr2, str4, interpreter2);
                     } catch (IOException unused) {
                     }
                 } catch (IOException unused2) {
@@ -415,16 +415,16 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
                 interpreter2 = interpreter;
             }
             if (str3.equals("/")) {
-                strM146 = str2;
+                strM151 = str2;
             } else {
                 StringBuilder sb = new StringBuilder();
                 sb.append(str3.substring(1).replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH));
-                strM146 = AbstractC0053.m146(sb, ".", str2);
+                strM151 = AbstractC0053.m151(sb, ".", str2);
             }
-            Interpreter.debug(AbstractC0053.m152("searching for class: ", strM146));
-            Class clsMo5089 = classManager.mo5089(strM146);
-            if (clsMo5089 != null) {
-                return clsMo5089;
+            Interpreter.debug(AbstractC0053.m157("searching for class: ", strM151));
+            Class clsMo5134 = classManager.mo5134(strM151);
+            if (clsMo5134 != null) {
+                return clsMo5134;
             }
             this = nameSpace;
             str = str2;
@@ -442,7 +442,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public Variable[] getDeclaredVariables() {
-        return (Variable[]) this.variables.values().stream().toArray(new C2649(5));
+        return (Variable[]) this.variables.values().stream().toArray(new C2650(5));
     }
 
     public BshMethod getExtensionMethod(Class<?> cls, String str, Class<?>[] clsArr) {
@@ -454,10 +454,10 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             collectExtensionMatches(parent.methods.get(str), cls, arrayList);
             for (Object obj : parent.importedObjects) {
                 if (obj != null) {
-                    for (Class<?> superclass = obj.getClass(); superclass != null && AbstractC2666.m5387(superclass); superclass = superclass.getSuperclass()) {
-                        This thisM5393 = AbstractC2666.m5393(obj, superclass.getSimpleName());
-                        if (thisM5393 != null) {
-                            collectExtensionMatches(thisM5393.getNameSpace().methods.get(str), cls, arrayList);
+                    for (Class<?> superclass = obj.getClass(); superclass != null && AbstractC2667.m5432(superclass); superclass = superclass.getSuperclass()) {
+                        This thisM5438 = AbstractC2667.m5438(obj, superclass.getSimpleName());
+                        if (thisM5438 != null) {
+                            collectExtensionMatches(thisM5438.getNameSpace().methods.get(str), cls, arrayList);
                         }
                     }
                 }
@@ -466,12 +466,12 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         if (arrayList.isEmpty()) {
             return null;
         }
-        Object[] objArr = AbstractC2666.f8000;
+        Object[] objArr = AbstractC2667.f8002;
         Interpreter.debug("find most specific extension method for: receiver: " + cls + " args: " + Arrays.toString(clsArr));
         ArrayList arrayList2 = new ArrayList();
         for (int i = 0; i < arrayList.size(); i++) {
             BshMethod bshMethod = (BshMethod) arrayList.get(i);
-            if (bshMethod.isExtension && (cls3 = bshMethod.receiverType) != null && AbstractC2661.m5335(cls3, cls)) {
+            if (bshMethod.isExtension && (cls3 = bshMethod.receiverType) != null && AbstractC2662.m5380(cls3, cls)) {
                 arrayList2.add(Integer.valueOf(i));
             }
         }
@@ -502,8 +502,8 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
                 while (it.hasNext()) {
                     arrayList4.add((BshMethod) arrayList.get(((Integer) it.next()).intValue()));
                 }
-                int iM5396 = AbstractC2666.m5396(clsArr, arrayList4);
-                iIntValue = iM5396 >= 0 ? ((Integer) arrayList3.get(iM5396)).intValue() : ((Integer) arrayList3.get(0)).intValue();
+                int iM5441 = AbstractC2667.m5441(clsArr, arrayList4);
+                iIntValue = iM5441 >= 0 ? ((Integer) arrayList3.get(iM5441)).intValue() : ((Integer) arrayList3.get(0)).intValue();
             }
         }
         if (iIntValue == -1) {
@@ -519,39 +519,39 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
 
     public BshMethod getImportedMethod(String str, Class<?>[] clsArr) {
         for (Object obj : this.importedObjects) {
-            AbstractC2624 abstractC2624M5392 = AbstractC2666.m5392(obj.getClass(), str, clsArr, false);
-            if (abstractC2624M5392 != null) {
-                return new BshMethod(abstractC2624M5392, obj);
+            AbstractC2625 abstractC2625M5437 = AbstractC2667.m5437(obj.getClass(), str, clsArr, false);
+            if (abstractC2625M5437 != null) {
+                return new BshMethod(abstractC2625M5437, obj);
             }
         }
         Iterator<Class<?>> it = this.importedStatic.iterator();
         while (it.hasNext()) {
-            AbstractC2624 abstractC2624M53922 = AbstractC2666.m5392(it.next(), str, clsArr, true);
-            if (abstractC2624M53922 != null) {
-                return new BshMethod(abstractC2624M53922, (Object) null);
+            AbstractC2625 abstractC2625M54372 = AbstractC2667.m5437(it.next(), str, clsArr, true);
+            if (abstractC2625M54372 != null) {
+                return new BshMethod(abstractC2625M54372, (Object) null);
             }
         }
         return null;
     }
 
     public Variable getImportedVar(String str) {
-        AbstractC2624 abstractC2624M5384;
-        AbstractC2624 abstractC2624M53842;
-        This thisM5393;
+        AbstractC2625 abstractC2625M5429;
+        AbstractC2625 abstractC2625M54292;
+        This thisM5438;
         Variable variableCreateVariable = null;
         for (Object obj : this.importedObjects) {
             try {
-                abstractC2624M53842 = AbstractC2666.m5384(obj.getClass(), str, false);
+                abstractC2625M54292 = AbstractC2667.m5429(obj.getClass(), str, false);
             } catch (ReflectError unused) {
-                abstractC2624M53842 = null;
+                abstractC2625M54292 = null;
             }
-            if (abstractC2624M53842 != null) {
-                variableCreateVariable = createVariable(str, (Class<?>) abstractC2624M53842.mo5251(), new LHS(obj, abstractC2624M53842));
+            if (abstractC2625M54292 != null) {
+                variableCreateVariable = createVariable(str, (Class<?>) abstractC2625M54292.mo5296(), new LHS(obj, abstractC2625M54292));
             } else if (this.isClass) {
                 Class<?> superclass = obj.getClass();
                 while (true) {
                     superclass = superclass.getSuperclass();
-                    if (!AbstractC2666.m5387(superclass) || ((thisM5393 = AbstractC2666.m5393(obj, superclass.getSimpleName())) != null && (variableCreateVariable = thisM5393.getNameSpace().variables.get(str)) != null)) {
+                    if (!AbstractC2667.m5432(superclass) || ((thisM5438 = AbstractC2667.m5438(obj, superclass.getSimpleName())) != null && (variableCreateVariable = thisM5438.getNameSpace().variables.get(str)) != null)) {
                         break;
                     }
                 }
@@ -564,12 +564,12 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         Iterator<Class<?>> it = this.importedStatic.iterator();
         while (it.hasNext()) {
             try {
-                abstractC2624M5384 = AbstractC2666.m5384(it.next(), str, true);
+                abstractC2625M5429 = AbstractC2667.m5429(it.next(), str, true);
             } catch (ReflectError unused2) {
-                abstractC2624M5384 = null;
+                abstractC2625M5429 = null;
             }
-            if (abstractC2624M5384 != null) {
-                Variable variableCreateVariable2 = createVariable(str, (Class<?>) abstractC2624M5384.mo5251(), new LHS(abstractC2624M5384));
+            if (abstractC2625M5429 != null) {
+                Variable variableCreateVariable2 = createVariable(str, (Class<?>) abstractC2625M5429.mo5296(), new LHS(abstractC2625M5429));
                 this.variables.put(str, variableCreateVariable2);
                 return variableCreateVariable2;
             }
@@ -578,7 +578,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public int getInvocationLine() {
-        InterfaceC2618 node = getNode();
+        InterfaceC2619 node = getNode();
         if (node != null) {
             return node.getLineNumber();
         }
@@ -586,7 +586,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public String getInvocationText() {
-        InterfaceC2618 node = getNode();
+        InterfaceC2619 node = getNode();
         return node != null ? node.getText() : "<invoked from Java code>";
     }
 
@@ -604,11 +604,11 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public String[] getMethodNames() {
-        return (String[]) this.methods.keySet().stream().toArray(new C2649(8));
+        return (String[]) this.methods.keySet().stream().toArray(new C2650(8));
     }
 
     public BshMethod[] getMethods() {
-        return (BshMethod[]) this.methods.values().stream().flatMap(new C2640(12)).toArray(new C2649(7));
+        return (BshMethod[]) this.methods.values().stream().flatMap(new C2641(12)).toArray(new C2650(7));
     }
 
     public String getName() {
@@ -622,10 +622,10 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         return this.names.get(str);
     }
 
-    public InterfaceC2618 getNode() {
-        InterfaceC2618 interfaceC2618 = this.callerInfoNode;
-        if (interfaceC2618 != null) {
-            return interfaceC2618;
+    public InterfaceC2619 getNode() {
+        InterfaceC2619 interfaceC2619 = this.callerInfoNode;
+        if (interfaceC2619 != null) {
+            return interfaceC2619;
         }
         NameSpace nameSpace = this.parent;
         if (nameSpace != null) {
@@ -651,14 +651,14 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public Object getPropertyValue(String str, Interpreter interpreter) throws UtilEvalError {
-        String strM5398 = AbstractC2666.m5398("get", str);
-        Class<?>[] clsArr = AbstractC2666.f7999;
-        BshMethod method = getMethod(strM5398, clsArr);
+        String strM5443 = AbstractC2667.m5443("get", str);
+        Class<?>[] clsArr = AbstractC2667.f8001;
+        BshMethod method = getMethod(strM5443, clsArr);
         try {
             if (method != null) {
                 return method.invoke(null, interpreter);
             }
-            BshMethod method2 = getMethod(AbstractC2666.m5398("is", str), clsArr);
+            BshMethod method2 = getMethod(AbstractC2667.m5443("is", str), clsArr);
             return (method2 == null || method2.getReturnType() != Boolean.TYPE) ? Primitive.VOID : method2.invoke(null, interpreter);
         } catch (EvalError e) {
             throw new UtilEvalError("'This' property accessor threw exception: " + e.getMessage(), e);
@@ -669,8 +669,8 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         Class<?> cls;
         if (this.isClass && (cls = this.classStatic) != null) {
             Class<? super Object> superclass = cls.getSuperclass();
-            if (AbstractC2666.m5387(superclass)) {
-                return AbstractC2666.m5393(this.classInstance, superclass.getSimpleName());
+            if (AbstractC2667.m5432(superclass)) {
+                return AbstractC2667.m5438(this.classInstance, superclass.getSimpleName());
             }
         }
         NameSpace nameSpace = this.parent;
@@ -700,7 +700,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public String[] getVariableNames() {
-        return (String[]) this.variables.keySet().stream().toArray(new C2649(6));
+        return (String[]) this.variables.keySet().stream().toArray(new C2650(6));
     }
 
     public Object getVariableOrProperty(String str, Interpreter interpreter) {
@@ -709,7 +709,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public Variable[] getVariables() {
-        return (Variable[]) this.variables.values().stream().toArray(new C2649(4));
+        return (Variable[]) this.variables.values().stream().toArray(new C2650(4));
     }
 
     public void importClass(String str) {
@@ -723,7 +723,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             strReplace = "/".concat(strReplace);
         }
         if (strReplace.length() > 1 && strReplace.endsWith("/")) {
-            strReplace = AbstractC0053.m160(1, 0, strReplace);
+            strReplace = AbstractC0053.m161(1, 0, strReplace);
         }
         this.importedCommands.remove(strReplace);
         this.importedCommands.add(0, strReplace);
@@ -748,59 +748,59 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         nameSpaceChanged();
     }
 
-    public Object invokeCommand(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2618 interfaceC2618, boolean z) throws EvalError {
+    public Object invokeCommand(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2619 interfaceC2619, boolean z) throws EvalError {
         String str2;
         CallStack callStack2;
-        InterfaceC2618 interfaceC26182;
-        Class<?>[] clsArrM5351 = AbstractC2661.m5351(objArr);
+        InterfaceC2619 interfaceC26192;
+        Class<?>[] clsArrM5396 = AbstractC2662.m5396(objArr);
         try {
-            Object command = getCommand(str, clsArrM5351, interpreter);
+            Object command = getCommand(str, clsArrM5396, interpreter);
             if (command != null) {
                 if (command instanceof BshMethod) {
-                    return ((BshMethod) command).invoke(objArr, interpreter, callStack, interfaceC2618);
+                    return ((BshMethod) command).invoke(objArr, interpreter, callStack, interfaceC2619);
                 }
                 try {
-                    return AbstractC2666.m5401((Class) command, objArr, interpreter, callStack, interfaceC2618);
+                    return AbstractC2667.m5446((Class) command, objArr, interpreter, callStack, interfaceC2619);
                 } catch (UtilEvalError e) {
-                    throw e.toEvalError("Error invoking compiled command: ", interfaceC2618, callStack);
+                    throw e.toEvalError("Error invoking compiled command: ", interfaceC2619, callStack);
                 }
             }
             if (z) {
                 str2 = str;
                 callStack2 = callStack;
-                interfaceC26182 = interfaceC2618;
+                interfaceC26192 = interfaceC2619;
             } else {
                 boolean[] zArr = new boolean[1];
                 str2 = str;
                 callStack2 = callStack;
-                interfaceC26182 = interfaceC2618;
-                Object objInvokeDefaultInvokeMethod = invokeDefaultInvokeMethod(str2, objArr, interpreter, callStack2, interfaceC26182, zArr);
+                interfaceC26192 = interfaceC2619;
+                Object objInvokeDefaultInvokeMethod = invokeDefaultInvokeMethod(str2, objArr, interpreter, callStack2, interfaceC26192, zArr);
                 if (zArr[0]) {
                     return objInvokeDefaultInvokeMethod;
                 }
             }
-            throw new EvalException("Command not found: ".concat(AbstractC2628.m5289(str2, clsArrM5351)), interfaceC26182, callStack2);
+            throw new EvalException("Command not found: ".concat(AbstractC2629.m5334(str2, clsArrM5396)), interfaceC26192, callStack2);
         } catch (UtilEvalError e2) {
-            throw e2.toEvalError("Error loading command: ", interfaceC2618, callStack);
+            throw e2.toEvalError("Error loading command: ", interfaceC2619, callStack);
         }
     }
 
-    public Object invokeDefaultInvokeMethod(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2618 interfaceC2618, boolean[] zArr) {
+    public Object invokeDefaultInvokeMethod(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2619 interfaceC2619, boolean[] zArr) {
         try {
             BshMethod method = getMethod("invoke", new Class[]{null, null});
             boolean z = method != null;
             zArr[0] = z;
             if (z) {
-                return method.invoke(new Object[]{str, objArr}, interpreter, callStack, interfaceC2618);
+                return method.invoke(new Object[]{str, objArr}, interpreter, callStack, interfaceC2619);
             }
             return null;
         } catch (UtilEvalError e) {
-            throw e.toEvalError("Local method invocation", interfaceC2618, callStack);
+            throw e.toEvalError("Local method invocation", interfaceC2619, callStack);
         }
     }
 
-    public Object invokeMethod(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2618 interfaceC2618) {
-        return getThis(interpreter).invokeMethod(str, objArr, interpreter, callStack, interfaceC2618, false);
+    public Object invokeMethod(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2619 interfaceC2619) {
+        return getThis(interpreter).invokeMethod(str, objArr, interpreter, callStack, interfaceC2619, false);
     }
 
     public boolean isChildOf(NameSpace nameSpace) {
@@ -845,8 +845,8 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         importObject(obj);
     }
 
-    public void setClassManager(C2659 c2659) {
-        this.classManager = c2659;
+    public void setClassManager(C2660 c2660) {
+        this.classManager = c2660;
     }
 
     public void setClassStatic(Class<?> cls) {
@@ -875,8 +875,8 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         this.nsName = str;
     }
 
-    public void setNode(InterfaceC2618 interfaceC2618) {
-        this.callerInfoNode = interfaceC2618;
+    public void setNode(InterfaceC2619 interfaceC2619) {
+        this.callerInfoNode = interfaceC2619;
     }
 
     public void setPackage(String str) {
@@ -897,9 +897,9 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             return;
         }
         if (variableImpl.getType() != cls) {
-            StringBuilder sbM11550 = AbstractC6136.m11550("Typed variable: ", str, " was previously declared with type: ");
-            sbM11550.append(variableImpl.getType());
-            throw new UtilEvalError(sbM11550.toString());
+            StringBuilder sbM11585 = AbstractC6183.m11585("Typed variable: ", str, " was previously declared with type: ");
+            sbM11585.append(variableImpl.getType());
+            throw new UtilEvalError(sbM11585.toString());
         }
         if (variableImpl.modifiers == null) {
             variableImpl.modifiers = modifiers;
@@ -917,7 +917,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             return variableImpl;
         }
         if (z) {
-            throw new UtilEvalError(AbstractC0053.m152("(Strict Java mode) Assignment to undeclared variable: ", str));
+            throw new UtilEvalError(AbstractC0053.m157("(Strict Java mode) Assignment to undeclared variable: ", str));
         }
         Variable variableCreateVariable = createVariable(str, obj, (Modifiers) null);
         this.variables.put(str, variableCreateVariable);
@@ -934,7 +934,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
 
     public void setVariableOrProperty(String str, Object obj, boolean z, boolean z2) throws UtilEvalError {
         if (obj == null) {
-            C2632.m5297("null variable value");
+            C2633.m5342("null variable value");
             return;
         }
         Variable variableImpl = getVariableImpl(str, z2);
@@ -943,13 +943,13 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
                 variableImpl.setValue(obj, 1);
                 return;
             } catch (UtilEvalError e) {
-                StringBuilder sbM11550 = AbstractC6136.m11550("Variable assignment: ", str, ": ");
-                sbM11550.append(e.getMessage());
-                throw new UtilEvalError(sbM11550.toString(), e);
+                StringBuilder sbM11585 = AbstractC6183.m11585("Variable assignment: ", str, ": ");
+                sbM11585.append(e.getMessage());
+                throw new UtilEvalError(sbM11585.toString(), e);
             }
         }
         if (z) {
-            throw new UtilEvalError(AbstractC0053.m152("(Strict Java mode) Assignment to undeclared variable: ", str));
+            throw new UtilEvalError(AbstractC0053.m157("(Strict Java mode) Assignment to undeclared variable: ", str));
         }
         This r3 = this.thisReference;
         if (attemptSetPropertyValue(str, obj, r3 != null ? r3.declaringInterpreter : null)) {
@@ -975,22 +975,22 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
                 nameSpaceCopy.variables.putAll(nameSpace.variables);
             }
         }
-        nameSpaceCopy.variables.replaceAll(new C2615());
+        nameSpaceCopy.variables.replaceAll(new C2616());
         return nameSpaceCopy;
     }
 
     public String toString() {
-        String strM146;
+        String strM151;
         StringBuilder sb = new StringBuilder("NameSpace: ");
         if (this.nsName == null) {
-            strM146 = super.toString();
+            strM151 = super.toString();
         } else {
             StringBuilder sb2 = new StringBuilder();
             sb2.append(this.nsName);
             sb2.append(" (");
-            strM146 = AbstractC0053.m146(sb2, super.toString(), ")");
+            strM151 = AbstractC0053.m151(sb2, super.toString(), ")");
         }
-        sb.append(strM146);
+        sb.append(strM151);
         sb.append(this.isClass ? " (class) " : "");
         sb.append(this.isInterface ? " (interface) " : "");
         sb.append(this.isEnum ? " (enum) " : "");
@@ -1065,15 +1065,15 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         this(null, null, str);
     }
 
-    public NameSpace(String str, C2659 c2659) {
-        this(null, c2659, str);
+    public NameSpace(String str, C2660 c2660) {
+        this(null, c2660, str);
     }
 
     public NameSpace(NameSpace nameSpace, String str) {
         this(nameSpace, null, str);
     }
 
-    public Object invokeCommand(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2618 interfaceC2618) {
-        return invokeCommand(str, objArr, interpreter, callStack, interfaceC2618, false);
+    public Object invokeCommand(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2619 interfaceC2619) {
+        return invokeCommand(str, objArr, interpreter, callStack, interfaceC2619, false);
     }
 }

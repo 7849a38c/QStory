@@ -1,85 +1,30 @@
 package top.suzhelan.qstory.hook.item;
 
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XposedBridge;
 import de.robv.android.xposed.XposedHelpers;
-import java.lang.reflect.Method;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.Metadata;
+import net.bytebuddy.description.method.MethodDescription;
+import p026.AbstractC6311;
+import p033.AbstractC6337;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏兰世哲楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5940 extends XC_MethodHook {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ C5943 f16131;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f16132;
-
-    public /* synthetic */ C5940(C5943 c5943, int i) {
-        this.f16132 = i;
-        this.f16131 = c5943;
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子苏兰世哲楪;", "L飘花落叶言世哲兰苏子楪/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5940 extends AbstractC6311 {
+    @Override // p026.AbstractC6314
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵呜呜呜呜喵");
+        classLoader.getClass();
+        try {
+            XposedHelpers.findAndHookMethod(AbstractC6337.m11866(AbstractC8405.m13972(2060)), AbstractC8405.m13972(2061), new Object[]{String.class, Integer.TYPE, new C5915(19)});
+        } catch (ClassNotFoundException | Exception unused) {
+        }
     }
 
-    public final void afterHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
-        Object result;
-        int i = this.f16132;
-        int i2 = 0;
-        AbstractC3056.m6668(-3937697365054719399L);
-        methodHookParam.getClass();
-        switch (i) {
-            case 0:
-                if (this.f16131.f17376.booleanValue() && (result = methodHookParam.getResult()) != null) {
-                    try {
-                        try {
-                            XposedHelpers.setIntField(result, AbstractC3056.m6668(-3937767175453148583L), 0);
-                        } catch (NoSuchFieldError unused) {
-                            XposedHelpers.setLongField(result, AbstractC3056.m6668(-3937767175453148583L), 0L);
-                        }
-                    } catch (Exception unused2) {
-                        return;
-                    }
-                }
-                break;
-            default:
-                if (this.f16131.f17376.booleanValue()) {
-                    Object obj = methodHookParam.args[1];
-                    String str = obj instanceof String ? (String) obj : null;
-                    Object result2 = methodHookParam.getResult();
-                    ClassLoader classLoader = result2 instanceof ClassLoader ? (ClassLoader) result2 : null;
-                    if (AbstractC4394.m8917(str, AbstractC3056.m6668(-3937750004173899175L)) && classLoader != null && !this.f16131.f16133) {
-                        this.f16131.f16133 = true;
-                        C5943 c5943 = this.f16131;
-                        try {
-                            Class clsFindClassIfExists = XposedHelpers.findClassIfExists(AbstractC3056.m6668(-3937766836150732199L), classLoader);
-                            if (clsFindClassIfExists != null) {
-                                Method[] declaredMethods = clsFindClassIfExists.getDeclaredMethods();
-                                AbstractC3056.m6668(-3937714304405734823L);
-                                declaredMethods.getClass();
-                                for (Method method : declaredMethods) {
-                                    Class<?>[] parameterTypes = method.getParameterTypes();
-                                    if (method.getReturnType().getName().equals(AbstractC3056.m6668(-3937766707301713319L)) && parameterTypes.length == 2) {
-                                        Class<?> cls = parameterTypes[0];
-                                        Class cls2 = Long.TYPE;
-                                        if (AbstractC4394.m8917(cls, cls2) || AbstractC4394.m8917(parameterTypes[0], cls2)) {
-                                            Class<?> cls3 = parameterTypes[1];
-                                            Class cls4 = Boolean.TYPE;
-                                            if (AbstractC4394.m8917(cls3, cls4) || AbstractC4394.m8917(parameterTypes[1], cls4)) {
-                                                XposedBridge.hookMethod(method, new C5940(c5943, i2));
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        } catch (Exception unused3) {
-                            return;
-                        }
-                        break;
-                    }
-                }
-                break;
-        }
+    @Override // p026.AbstractC6311
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo11235() {
+        return AbstractC8405.m13972(2059);
     }
 }

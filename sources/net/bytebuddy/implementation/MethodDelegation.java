@@ -9,7 +9,7 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.field.FieldDescription;
 import net.bytebuddy.description.method.MethodDescription;
@@ -36,10 +36,10 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class MethodDelegation implements Implementation.Composable {
@@ -50,7 +50,7 @@ public class MethodDelegation implements Implementation.Composable {
     private final List<TargetMethodAnnotationDrivenBinder.ParameterBinder<?>> parameterBinders;
     private final MethodDelegationBinder.TerminationHandler terminationHandler;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Appender implements ByteCodeAppender {
         private final Assigner assigner;
@@ -84,7 +84,7 @@ public class MethodDelegation implements Implementation.Composable {
         }
 
         public int hashCode() {
-            return this.compiled.hashCode() + AbstractC2442.m4579(this.assigner, (this.terminationHandler.hashCode() + ((this.processor.hashCode() + ((this.implementationTarget.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31)) * 31, 31);
+            return this.compiled.hashCode() + AbstractC2442.m4589(this.assigner, (this.terminationHandler.hashCode() + ((this.processor.hashCode() + ((this.implementationTarget.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31)) * 31, 31);
         }
     }
 
@@ -144,7 +144,7 @@ public class MethodDelegation implements Implementation.Composable {
     }
 
     public int hashCode() {
-        return this.assigner.hashCode() + ((this.bindingResolver.hashCode() + ((this.terminationHandler.hashCode() + ((this.ambiguityResolver.hashCode() + AbstractC0053.m159(this.parameterBinders, (this.implementationDelegate.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31)) * 31)) * 31);
+        return this.assigner.hashCode() + ((this.bindingResolver.hashCode() + ((this.terminationHandler.hashCode() + ((this.ambiguityResolver.hashCode() + AbstractC0053.m160(this.parameterBinders, (this.implementationDelegate.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31)) * 31)) * 31);
     }
 
     @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -180,7 +180,7 @@ public class MethodDelegation implements Implementation.Composable {
         return withDefaultConfiguration().toField(str, compiler);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class WithCustomProperties {
         private final MethodDelegationBinder.AmbiguityResolver ambiguityResolver;
@@ -211,18 +211,18 @@ public class MethodDelegation implements Implementation.Composable {
         }
 
         public int hashCode() {
-            return this.matcher.hashCode() + ((this.bindingResolver.hashCode() + AbstractC0053.m159(this.parameterBinders, (this.ambiguityResolver.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31);
+            return this.matcher.hashCode() + ((this.bindingResolver.hashCode() + AbstractC0053.m160(this.parameterBinders, (this.ambiguityResolver.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31);
         }
 
         public MethodDelegation to(TypeDescription typeDescription) {
             if (typeDescription.isArray()) {
-                C5919.m11249(AbstractC2442.m4566("Cannot delegate to array ", typeDescription));
+                C5925.m11310(AbstractC2442.m4572("Cannot delegate to array ", typeDescription));
                 return null;
             }
             if (!typeDescription.isPrimitive()) {
                 return new MethodDelegation(ImplementationDelegate.ForStaticMethod.of(typeDescription.getDeclaredMethods().filter(ElementMatchers.isStatic().and(this.matcher)), TargetMethodAnnotationDrivenBinder.of(this.parameterBinders)), this.parameterBinders, this.ambiguityResolver, this.bindingResolver);
             }
-            C5919.m11249(AbstractC2442.m4566("Cannot delegate to primitive ", typeDescription));
+            C5925.m11310(AbstractC2442.m4572("Cannot delegate to primitive ", typeDescription));
             return null;
         }
 
@@ -334,7 +334,7 @@ public class MethodDelegation implements Implementation.Composable {
             if (typeDefinition.asErasure().isInstance(obj)) {
                 return new MethodDelegation(new ImplementationDelegate.ForField.WithInstance(str, compiler, this.parameterBinders, this.matcher, obj, typeDefinition.asGenericType()), this.parameterBinders, this.ambiguityResolver, this.bindingResolver);
             }
-            C5553.m10808(obj, " is not an instance of ", typeDefinition);
+            C5554.m10865(obj, " is not an instance of ", typeDefinition);
             return null;
         }
     }
@@ -391,14 +391,14 @@ public class MethodDelegation implements Implementation.Composable {
         return withDefaultConfiguration().to(obj, typeDefinition, str, compiler);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface ImplementationDelegate extends InstrumentedType.Prepareable {
         public static final String FIELD_NAME_PREFIX = "delegate";
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Compiled {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForConstruction implements Compiled {
                 private final List<MethodDelegationBinder.Record> records;
@@ -426,7 +426,7 @@ public class MethodDelegation implements Implementation.Composable {
                 }
 
                 public int hashCode() {
-                    return this.records.hashCode() + AbstractC2442.m4574(this.typeDescription, getClass().hashCode() * 31, 31);
+                    return this.records.hashCode() + AbstractC2442.m4584(this.typeDescription, getClass().hashCode() * 31, 31);
                 }
 
                 @Override // net.bytebuddy.implementation.MethodDelegation.ImplementationDelegate.Compiled
@@ -440,7 +440,7 @@ public class MethodDelegation implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForField implements Compiled {
                 private final FieldDescription fieldDescription;
@@ -481,12 +481,12 @@ public class MethodDelegation implements Implementation.Composable {
                     if (!methodDescription.isStatic() || this.fieldDescription.isStatic()) {
                         return new StackManipulation.Compound(this.fieldDescription.isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis(), FieldAccess.forField(this.fieldDescription).read());
                     }
-                    C0276.m846("Cannot read ", this.fieldDescription, " from ", methodDescription);
+                    C0276.m847("Cannot read ", this.fieldDescription, " from ", methodDescription);
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForMethodReturn implements Compiled {
                 private final MethodDescription methodDescription;
@@ -514,7 +514,7 @@ public class MethodDelegation implements Implementation.Composable {
                 }
 
                 public int hashCode() {
-                    return this.records.hashCode() + AbstractC2442.m4557(this.methodDescription, getClass().hashCode() * 31, 31);
+                    return this.records.hashCode() + AbstractC2442.m4567(this.methodDescription, getClass().hashCode() * 31, 31);
                 }
 
                 @Override // net.bytebuddy.implementation.MethodDelegation.ImplementationDelegate.Compiled
@@ -527,12 +527,12 @@ public class MethodDelegation implements Implementation.Composable {
                     if (!methodDescription.isStatic() || this.methodDescription.isStatic()) {
                         return new StackManipulation.Compound(this.methodDescription.isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis(), MethodInvocation.invoke(this.methodDescription));
                     }
-                    C0276.m846("Cannot invoke ", this.methodDescription, " from ", methodDescription);
+                    C0276.m847("Cannot invoke ", this.methodDescription, " from ", methodDescription);
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForStaticCall implements Compiled {
                 private final List<MethodDelegationBinder.Record> records;
@@ -577,7 +577,7 @@ public class MethodDelegation implements Implementation.Composable {
 
         Compiled compile(TypeDescription typeDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class ForField implements ImplementationDelegate {
             protected final String fieldName;
@@ -585,7 +585,7 @@ public class MethodDelegation implements Implementation.Composable {
             protected final MethodGraph.Compiler methodGraphCompiler;
             protected final List<? extends TargetMethodAnnotationDrivenBinder.ParameterBinder<?>> parameterBinders;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class WithInstance extends ForField {
                 private final TypeDescription.Generic fieldType;
@@ -627,7 +627,7 @@ public class MethodDelegation implements Implementation.Composable {
                     if (this.fieldType.asErasure().isVisibleTo(typeDescription)) {
                         return (FieldDescription) typeDescription.getDeclaredFields().filter(ElementMatchers.named(this.fieldName).and(ElementMatchers.fieldType(this.fieldType.asErasure()))).getOnly();
                     }
-                    C5553.m10809(this.fieldType, " is not visible to ", typeDescription);
+                    C5554.m10866(this.fieldType, " is not visible to ", typeDescription);
                     return null;
                 }
             }
@@ -643,7 +643,7 @@ public class MethodDelegation implements Implementation.Composable {
             public Compiled compile(TypeDescription typeDescription) {
                 FieldDescription fieldDescriptionResolve = resolve(typeDescription);
                 if (!fieldDescriptionResolve.getType().asErasure().isVisibleTo(typeDescription)) {
-                    C5553.m10816(fieldDescriptionResolve, " is not visible to ", typeDescription);
+                    C5554.m10873(fieldDescriptionResolve, " is not visible to ", typeDescription);
                     return null;
                 }
                 MethodList methodListFilter = this.methodGraphCompiler.compile(fieldDescriptionResolve.getType(), typeDescription).listNodes().asMethodList().filter(this.matcher);
@@ -668,12 +668,12 @@ public class MethodDelegation implements Implementation.Composable {
             }
 
             public int hashCode() {
-                return this.matcher.hashCode() + AbstractC0053.m159(this.parameterBinders, (this.methodGraphCompiler.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.fieldName)) * 31, 31);
+                return this.matcher.hashCode() + AbstractC0053.m160(this.parameterBinders, (this.methodGraphCompiler.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.fieldName)) * 31, 31);
             }
 
             public abstract FieldDescription resolve(TypeDescription typeDescription);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class WithLookup extends ForField {
                 private final FieldLocator.Factory fieldLocatorFactory;
@@ -705,7 +705,7 @@ public class MethodDelegation implements Implementation.Composable {
                     if (resolutionLocate.isResolved()) {
                         return resolutionLocate.getField();
                     }
-                    C0276.m846("Could not locate ", this.fieldName, " on ", typeDescription);
+                    C0276.m847("Could not locate ", this.fieldName, " on ", typeDescription);
                     return null;
                 }
 
@@ -716,7 +716,7 @@ public class MethodDelegation implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForConstruction implements ImplementationDelegate {
             private final List<MethodDelegationBinder.Record> records;
@@ -753,7 +753,7 @@ public class MethodDelegation implements Implementation.Composable {
             }
 
             public int hashCode() {
-                return this.records.hashCode() + AbstractC2442.m4574(this.typeDescription, getClass().hashCode() * 31, 31);
+                return this.records.hashCode() + AbstractC2442.m4584(this.typeDescription, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -762,7 +762,7 @@ public class MethodDelegation implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodReturn implements ImplementationDelegate {
             private final ElementMatcher<? super MethodDescription> matcher;
@@ -791,7 +791,7 @@ public class MethodDelegation implements Implementation.Composable {
                     throw new IllegalStateException(sb.toString());
                 }
                 if (!((MethodDescription) methodListFilter.getOnly()).getReturnType().asErasure().isVisibleTo(typeDescription)) {
-                    C5553.m10809(methodListFilter.getOnly(), " is not visible to ", typeDescription);
+                    C5554.m10866(methodListFilter.getOnly(), " is not visible to ", typeDescription);
                     return null;
                 }
                 MethodList methodListFilter2 = this.methodGraphCompiler.compile(((MethodDescription) methodListFilter.getOnly()).getReturnType(), typeDescription).listNodes().asMethodList().filter(this.matcher);
@@ -816,7 +816,7 @@ public class MethodDelegation implements Implementation.Composable {
             }
 
             public int hashCode() {
-                return this.matcher.hashCode() + AbstractC0053.m159(this.parameterBinders, (this.methodGraphCompiler.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name)) * 31, 31);
+                return this.matcher.hashCode() + AbstractC0053.m160(this.parameterBinders, (this.methodGraphCompiler.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name)) * 31, 31);
             }
 
             @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -825,7 +825,7 @@ public class MethodDelegation implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForStaticMethod implements ImplementationDelegate {
             private final List<MethodDelegationBinder.Record> records;

@@ -4,10 +4,10 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.util.SparseIntArray;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ParcelableSparseIntArray extends SparseIntArray implements Parcelable {
-    public static final Parcelable.Creator<ParcelableSparseIntArray> CREATOR = new C3162(1);
+    public static final Parcelable.Creator<ParcelableSparseIntArray> CREATOR = new C3163(1);
 
     @Override // android.os.Parcelable
     public final int describeContents() {

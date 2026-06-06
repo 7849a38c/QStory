@@ -1,6 +1,6 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.io.Opcodes;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.SourcePosition;
@@ -11,9 +11,9 @@ import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ArrayData extends VariableSizeInsn {
     private final Constant arrayType;
@@ -25,15 +25,15 @@ public final class ArrayData extends VariableSizeInsn {
     public ArrayData(SourcePosition sourcePosition, CodeAddress codeAddress, ArrayList<Constant> arrayList, Constant constant) {
         super(sourcePosition, RegisterSpecList.EMPTY);
         if (codeAddress == null) {
-            C2632.m5298("user == null");
+            C2633.m5343("user == null");
             throw null;
         }
         if (arrayList == null) {
-            C2632.m5298("values == null");
+            C2633.m5343("values == null");
             throw null;
         }
         if (arrayList.size() <= 0) {
-            C5919.m11249("Illegal number of init values");
+            C5925.m11310("Illegal number of init values");
             throw null;
         }
         this.arrayType = constant;
@@ -45,7 +45,7 @@ public final class ArrayData extends VariableSizeInsn {
             this.elemWidth = 4;
         } else {
             if (constant != CstType.LONG_ARRAY && constant != CstType.DOUBLE_ARRAY) {
-                C5919.m11249("Unexpected constant type");
+                C5925.m11310("Unexpected constant type");
                 throw null;
             }
             this.elemWidth = 8;

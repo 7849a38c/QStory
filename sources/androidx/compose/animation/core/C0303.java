@@ -3,11 +3,11 @@ package androidx.compose.animation.core;
 import androidx.collection.C0246;
 import androidx.collection.C0247;
 import java.util.Arrays;
-import kotlin.collections.AbstractC4346;
-import p144.C7546;
+import kotlin.collections.AbstractC4347;
+import p144.C7547;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0303 implements InterfaceC0338 {
 
@@ -20,7 +20,7 @@ public final class C0303 implements InterfaceC0338 {
 
     @Override // androidx.compose.animation.core.InterfaceC0349
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters and merged with bridge method [inline-methods] */
-    public final C0319 mo926(InterfaceC0358 interfaceC0358) {
+    public final C0319 mo927(InterfaceC0358 interfaceC0358) {
         int[] iArr;
         Object[] objArr;
         int[] iArr2;
@@ -47,11 +47,11 @@ public final class C0303 implements InterfaceC0338 {
                             int i6 = (i2 << 3) + i5;
                             int i7 = iArr3[i6];
                             C0313 c0313 = (C0313) objArr3[i6];
-                            c0247.m794(i7);
+                            c0247.m795(i7);
                             i = i3;
                             iArr2 = iArr3;
                             objArr2 = objArr3;
-                            c02462.m789(i7, new C0324((AbstractC0343) interfaceC0358.mo1061().invoke(c0313.f1052), c0313.f1051));
+                            c02462.m790(i7, new C0324((AbstractC0343) interfaceC0358.mo1062().invoke(c0313.f1052), c0313.f1051));
                         } else {
                             iArr2 = iArr3;
                             objArr2 = objArr3;
@@ -80,23 +80,23 @@ public final class C0303 implements InterfaceC0338 {
                 objArr3 = objArr;
             }
         }
-        if (!c0246.m833(0)) {
+        if (!c0246.m834(0)) {
             int i8 = c0247.f985;
             if (i8 < 0) {
-                C7546.m12743("Index must be between 0 and size");
+                C7547.m12772("Index must be between 0 and size");
                 return null;
             }
-            c0247.m793(i8 + 1);
+            c0247.m794(i8 + 1);
             int[] iArr4 = c0247.f986;
             int i9 = c0247.f985;
             if (i9 != 0) {
-                AbstractC4346.m8842(1, 0, i9, iArr4, iArr4);
+                AbstractC4347.m8836(1, 0, i9, iArr4, iArr4);
             }
             iArr4[0] = 0;
             c0247.f985++;
         }
-        if (!c0246.m833(c0312.f1050)) {
-            c0247.m794(c0312.f1050);
+        if (!c0246.m834(c0312.f1050)) {
+            c0247.m795(c0312.f1050);
         }
         int i10 = c0247.f985;
         if (i10 != 0) {

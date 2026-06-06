@@ -10,18 +10,18 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.activity.AbstractC0053;
 import androidx.fragment.app.RunnableC2346;
-import com.bumptech.glide.AbstractC3056;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.Iterator;
 import java.util.Map;
 import lin.xposed.hook.javaplugin.PluginCallback;
 import lin.xposed.hook.javaplugin.controller.PluginLoader;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
-import lin.xposed.hook.javaplugin.view.ViewOnClickListenerC5543;
+import lin.xposed.hook.javaplugin.view.ViewOnClickListenerC5544;
 import lin.xposed.hook.javaplugin.view.menu.PluginMenuGroupView;
-import p010.AbstractC6154;
+import p010.AbstractC6185;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginMenuGroupView extends LinearLayout {
     private final PluginLoader pluginLoader;
@@ -36,7 +36,7 @@ public class PluginMenuGroupView extends LinearLayout {
         this.pluginNameTextView = textView;
         String pluginName = pluginLoader.getJavaPluginInfo().getPluginName();
         textView.setText(pluginName);
-        textView.setOnClickListener(new ViewOnClickListenerC5543(this, pluginName, pluginLoader, 1));
+        textView.setOnClickListener(new ViewOnClickListenerC5544(this, pluginName, pluginLoader, 3));
         initView();
     }
 
@@ -58,20 +58,20 @@ public class PluginMenuGroupView extends LinearLayout {
             LinearLayout linearLayout = (LinearLayout) LayoutInflater.from(getContext()).inflate(R.layout.plugin_menu_btn_layout, (ViewGroup) null, false);
             Button button = (Button) linearLayout.findViewById(R.id.plugin_menu_btn);
             button.setText(key);
-            button.setOnClickListener(new View.OnClickListener(this) { // from class: 飘花落叶言世哲兰楪子苏.飘花落叶言子楪世苏哲兰
+            button.setOnClickListener(new View.OnClickListener(this) { // from class: 飘花落叶言世哲兰子苏楪.飘花落叶言子楪世苏哲兰
 
                 /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ PluginMenuGroupView f17368;
+                public final /* synthetic */ PluginMenuGroupView f17417;
 
                 {
-                    this.f17368 = this;
+                    this.f17417 = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     int i2 = i;
                     String str = key;
-                    PluginMenuGroupView pluginMenuGroupView = this.f17368;
+                    PluginMenuGroupView pluginMenuGroupView = this.f17417;
                     switch (i2) {
                         case 0:
                             pluginMenuGroupView.lambda$initView$2(str, view);
@@ -91,20 +91,20 @@ public class PluginMenuGroupView extends LinearLayout {
             Button button2 = (Button) linearLayout2.findViewById(R.id.plugin_menu_btn);
             button2.setText(key2);
             final int i2 = 1;
-            button2.setOnClickListener(new View.OnClickListener(this) { // from class: 飘花落叶言世哲兰楪子苏.飘花落叶言子楪世苏哲兰
+            button2.setOnClickListener(new View.OnClickListener(this) { // from class: 飘花落叶言世哲兰子苏楪.飘花落叶言子楪世苏哲兰
 
                 /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ PluginMenuGroupView f17368;
+                public final /* synthetic */ PluginMenuGroupView f17417;
 
                 {
-                    this.f17368 = this;
+                    this.f17417 = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     int i22 = i2;
                     String str = key2;
-                    PluginMenuGroupView pluginMenuGroupView = this.f17368;
+                    PluginMenuGroupView pluginMenuGroupView = this.f17417;
                     switch (i22) {
                         case 0:
                             pluginMenuGroupView.lambda$initView$2(str, view);
@@ -139,7 +139,7 @@ public class PluginMenuGroupView extends LinearLayout {
             try {
                 pluginLoader.loadPlugin();
             } catch (Exception e) {
-                AbstractC6154.m11561(AbstractC3056.m6668(-3937638416628581799L) + Log.getStackTraceString(e));
+                AbstractC6185.m11592(AbstractC8405.m13972(766) + Log.getStackTraceString(e));
                 PluginManager.stopPlugin(pluginLoader.getJavaPluginInfo());
             }
         } finally {
@@ -150,14 +150,14 @@ public class PluginMenuGroupView extends LinearLayout {
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$new$1(String str, PluginLoader pluginLoader, View view) {
         TextView textView = this.pluginNameTextView;
-        StringBuilder sbM149 = AbstractC0053.m149(str);
-        sbM149.append(AbstractC3056.m6668(-3937638476758123943L));
-        textView.setText(sbM149.toString());
+        StringBuilder sbM140 = AbstractC0053.m140(str);
+        sbM140.append(AbstractC8405.m13972(764));
+        textView.setText(sbM140.toString());
         pluginLoader.stopPlugin();
         TextView textView2 = this.pluginNameTextView;
-        StringBuilder sbM1492 = AbstractC0053.m149(str);
-        sbM1492.append(AbstractC3056.m6668(-3937638515412829607L));
-        textView2.setText(sbM1492.toString());
+        StringBuilder sbM1402 = AbstractC0053.m140(str);
+        sbM1402.append(AbstractC8405.m13972(765));
+        textView2.setText(sbM1402.toString());
         new Thread(new RunnableC2346(this, pluginLoader, str, 5)).start();
     }
 }

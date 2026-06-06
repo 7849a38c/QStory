@@ -2,45 +2,45 @@ package lin.xposed.hook.util.qq;
 
 import android.os.Bundle;
 import androidx.compose.runtime.internal.C1245;
-import com.bumptech.glide.AbstractC3056;
 import java.lang.reflect.Method;
 import java.util.List;
-import p032.AbstractC6318;
-import p032.C6316;
+import p033.AbstractC6337;
+import p033.C6335;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class CommonQQMethodTools {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class LegacyQQ {
         public static Class<?> getMessageClass() {
-            return AbstractC6318.m11838(AbstractC3056.m6668(-3937565891810821543L));
+            return AbstractC6337.m11866(AbstractC8405.m13972(124));
         }
 
         public static Class<?> getMessageRecordClass() {
-            return AbstractC6318.m11838(AbstractC3056.m6668(-3937646791814808999L));
+            return AbstractC6337.m11866(AbstractC8405.m13972(872));
         }
     }
 
     public static Class<?> getAIOContactClass() {
-        return AbstractC6318.m11838(AbstractC3056.m6668(-3937591446866232743L));
+        return AbstractC6337.m11866(AbstractC8405.m13972(345));
     }
 
     public static Class<?> getAIOMsgItemClass() {
-        return AbstractC6318.m11838(AbstractC3056.m6668(-3937564551781025191L));
+        return AbstractC6337.m11866(AbstractC8405.m13972(160));
     }
 
     public static Class<?> getMsgRecordClass() {
-        return AbstractC6318.m11838(AbstractC3056.m6668(-3937646688735593895L));
+        return AbstractC6337.m11866(AbstractC8405.m13972(873));
     }
 
     public static Method getQQNTAIOMsgItemViewMethod() {
-        C6316 c6316M11825 = C6316.m11825(AbstractC3056.m6668(-3937594028141577639L));
+        C6335 c6335M11853 = C6335.m11853(AbstractC8405.m13972(326));
         Class[] clsArr = {Integer.TYPE, Object.class, List.class, Bundle.class};
-        C1245 c1245 = c6316M11825.f17409;
-        c1245.f3618 = clsArr;
-        c1245.f3616 = Void.TYPE;
-        return c6316M11825.m11827();
+        C1245 c1245 = c6335M11853.f17458;
+        c1245.f3619 = clsArr;
+        c1245.f3617 = Void.TYPE;
+        return c6335M11853.m11855();
     }
 }

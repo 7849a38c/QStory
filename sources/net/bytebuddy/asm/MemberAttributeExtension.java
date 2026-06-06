@@ -22,10 +22,10 @@ import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public abstract class MemberAttributeExtension<T> {
@@ -52,10 +52,10 @@ public abstract class MemberAttributeExtension<T> {
         return this.attributeAppenderFactory.hashCode() + ((this.annotationValueFilterFactory.hashCode() + (getClass().hashCode() * 31)) * 31);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForField extends MemberAttributeExtension<FieldAttributeAppender.Factory> implements AsmVisitorWrapper.ForDeclaredFields.FieldVisitorWrapper {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class FieldAttributeVisitor extends FieldVisitor {
             private final AnnotationValueFilter annotationValueFilter;
             private final FieldAttributeAppender fieldAttributeAppender;
@@ -117,10 +117,10 @@ public abstract class MemberAttributeExtension<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForMethod extends MemberAttributeExtension<MethodAttributeAppender.Factory> implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisitorWrapper {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class AttributeAppendingMethodVisitor extends MethodVisitor {
             private final AnnotationValueFilter annotationValueFilter;
             private boolean applicable;
@@ -166,7 +166,7 @@ public abstract class MemberAttributeExtension<T> {
             if (i >= 0) {
                 return attribute(new MethodAttributeAppender.Explicit(i, new ArrayList(collection)));
             }
-            C5919.m11249(AbstractC6136.m11556(i, "Parameter index cannot be negative: "));
+            C5925.m11310(AbstractC6183.m11588(i, "Parameter index cannot be negative: "));
             return null;
         }
 

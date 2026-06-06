@@ -1,28 +1,36 @@
 package io.ktor.server.http.content;
 
-import io.ktor.http.content.AbstractC3993;
-import java.net.URL;
+import io.ktor.http.content.AbstractC3994;
+import io.ktor.utils.io.InterfaceC4252;
+import java.io.InputStream;
+import p018.AbstractC6253;
 
-/* JADX INFO: renamed from: io.ktor.server.http.content.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.server.http.content.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4117 {
+public final class C4117 extends AbstractC3994 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final CompressedFileType f12501;
+    public final /* synthetic */ Object f12503;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final AbstractC3993 f12502;
+    public final /* synthetic */ int f12504;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final URL f12503;
+    public /* synthetic */ C4117(Object obj, int i) {
+        this.f12504 = i;
+        this.f12503 = obj;
+    }
 
-    public C4117(URL url, AbstractC3993 abstractC3993, CompressedFileType compressedFileType) {
-        url.getClass();
-        abstractC3993.getClass();
-        compressedFileType.getClass();
-        this.f12503 = url;
-        this.f12502 = abstractC3993;
-        this.f12501 = compressedFileType;
+    @Override // io.ktor.http.content.AbstractC3994
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final InterfaceC4252 mo8286() {
+        int i = this.f12504;
+        Object obj = this.f12503;
+        switch (i) {
+            case 0:
+                return AbstractC6253.m11738((InputStream) obj);
+            default:
+                return (InterfaceC4252) obj;
+        }
     }
 }

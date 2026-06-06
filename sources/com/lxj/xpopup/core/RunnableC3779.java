@@ -1,73 +1,31 @@
 package com.lxj.xpopup.core;
 
-import androidx.appcompat.app.RunnableC0062;
-import androidx.lifecycle.Lifecycle$Event;
-import com.lxj.xpopup.enums.PopupStatus;
-import com.lxj.xpopup.util.AbstractC3787;
-import p276.AbstractC8356;
-
-/* JADX INFO: renamed from: com.lxj.xpopup.core.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.lxj.xpopup.core.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC3779 implements Runnable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ AbstractC3780 f11805;
+    public final /* synthetic */ AbstractC3776 f11808;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f11806;
+    public final /* synthetic */ int f11809;
 
-    public /* synthetic */ RunnableC3779(AbstractC3780 abstractC3780, int i) {
-        this.f11806 = i;
-        this.f11805 = abstractC3780;
+    public /* synthetic */ RunnableC3779(AbstractC3776 abstractC3776, int i) {
+        this.f11809 = i;
+        this.f11808 = abstractC3776;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        int i = this.f11806;
-        AbstractC3780 abstractC3780 = this.f11805;
+        int i = this.f11809;
+        AbstractC3776 abstractC3776 = this.f11808;
         switch (i) {
             case 0:
-                abstractC3780.popupStatus = PopupStatus.Dismiss;
-                abstractC3780.lifecycleRegistry.m4489(Lifecycle$Event.ON_STOP);
-                if (abstractC3780.popupInfo != null) {
-                    abstractC3780.onDismiss();
-                    int i2 = AbstractC8356.f23039;
-                    abstractC3780.popupInfo.getClass();
-                    Runnable runnable = abstractC3780.dismissWithRunnable;
-                    if (runnable != null) {
-                        runnable.run();
-                        abstractC3780.dismissWithRunnable = null;
-                    }
-                    abstractC3780.popupInfo.getClass();
-                    abstractC3780.popupInfo.getClass();
-                    DialogC3782 dialogC3782 = abstractC3780.dialog;
-                    if (dialogC3782 != null) {
-                        dialogC3782.dismiss();
-                    }
-                    break;
-                }
-                break;
-            case 1:
-                abstractC3780.popupStatus = PopupStatus.Show;
-                abstractC3780.lifecycleRegistry.m4489(Lifecycle$Event.ON_RESUME);
-                abstractC3780.onShow();
-                if (abstractC3780.getHostWindow() != null && AbstractC3787.m8117(abstractC3780.getHostWindow()) > 0 && !abstractC3780.hasMoveUp) {
-                    AbstractC3787.f11829 = AbstractC3787.m8117(abstractC3780.getHostWindow());
-                    abstractC3780.post(new RunnableC0062(abstractC3780, 11));
-                    break;
-                }
+                abstractC3776.delayDismiss(abstractC3776.getAnimationDuration() + 50);
                 break;
             default:
-                if (abstractC3780.getHostWindow() != null) {
-                    abstractC3780.beforeShow();
-                    abstractC3780.lifecycleRegistry.m4489(Lifecycle$Event.ON_START);
-                    abstractC3780.focusAndProcessBackPress();
-                    abstractC3780.initAnimator();
-                    abstractC3780.doShowAnimation();
-                    abstractC3780.doAfterShow();
-                    break;
-                }
+                abstractC3776.dismiss();
                 break;
         }
     }

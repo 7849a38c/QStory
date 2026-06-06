@@ -1,55 +1,105 @@
 package p091;
 
-import java.util.ArrayList;
-import java.util.HashSet;
 import java.util.List;
-import kotlin.collections.EmptyList;
-import p007.AbstractC6136;
+import kotlin.jvm.internal.AbstractC4395;
+import kotlin.reflect.InterfaceC5093;
+import p253.AbstractC8190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰楪子哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰楪子哲.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7194 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f19208;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public List f19207 = EmptyList.INSTANCE;
+public final class C7194 implements InterfaceC7191 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final ArrayList f19206 = new ArrayList();
+    public final String f19195;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final HashSet f19205 = new HashSet();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final ArrayList f19204 = new ArrayList();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final ArrayList f19203 = new ArrayList();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final ArrayList f19209 = new ArrayList();
-
-    public C7194(String str) {
-        this.f19208 = str;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final InterfaceC5093 f19196;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m12410(C7194 c7194, String str, InterfaceC7190 interfaceC7190) {
-        EmptyList emptyList = EmptyList.INSTANCE;
-        c7194.getClass();
-        interfaceC7190.getClass();
-        emptyList.getClass();
-        if (!c7194.f19205.add(str)) {
-            StringBuilder sbM11550 = AbstractC6136.m11550("Element with name '", str, "' is already registered in ");
-            sbM11550.append(c7194.f19208);
-            throw new IllegalArgumentException(sbM11550.toString().toString());
-        }
-        c7194.f19206.add(str);
-        c7194.f19204.add(interfaceC7190);
-        c7194.f19203.add(emptyList);
-        c7194.f19209.add(false);
+    public final C7190 f19197;
+
+    public C7194(C7190 c7190, InterfaceC5093 interfaceC5093) {
+        interfaceC5093.getClass();
+        this.f19197 = c7190;
+        this.f19196 = interfaceC5093;
+        this.f19195 = c7190.f19177 + '<' + interfaceC5093.getSimpleName() + '>';
+    }
+
+    public final boolean equals(Object obj) {
+        C7194 c7194 = obj instanceof C7194 ? (C7194) obj : null;
+        return c7194 != null && this.f19197.equals(c7194.f19197) && AbstractC4395.m8907(c7194.f19196, this.f19196);
+    }
+
+    @Override // p091.InterfaceC7191
+    public final List getAnnotations() {
+        return this.f19197.f19174;
+    }
+
+    @Override // p091.InterfaceC7191
+    public final AbstractC8190 getKind() {
+        return this.f19197.f19176;
+    }
+
+    public final int hashCode() {
+        return this.f19195.hashCode() + (this.f19196.hashCode() * 31);
+    }
+
+    @Override // p091.InterfaceC7191
+    public final boolean isInline() {
+        return false;
+    }
+
+    public final String toString() {
+        return "ContextDescriptor(kClass: " + this.f19196 + ", original: " + this.f19197 + ')';
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo12379(int i) {
+        return this.f19197.f19172[i];
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final int mo12380() {
+        return this.f19197.f19175;
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final int mo12381(String str) {
+        str.getClass();
+        return this.f19197.mo12381(str);
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final boolean mo12410() {
+        return false;
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final String mo12382() {
+        return this.f19195;
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final InterfaceC7191 mo12383(int i) {
+        return this.f19197.f19179[i];
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final List mo12384(int i) {
+        return this.f19197.f19178[i];
+    }
+
+    @Override // p091.InterfaceC7191
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public final boolean mo12385(int i) {
+        return this.f19197.f19182[i];
     }
 }

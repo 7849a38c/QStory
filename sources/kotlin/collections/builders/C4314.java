@@ -1,28 +1,86 @@
 package kotlin.collections.builders;
 
-import androidx.core.view.AbstractC2192;
-import bsh.C2632;
-import java.util.Iterator;
-import p054.InterfaceC6566;
+import java.util.ConcurrentModificationException;
+import java.util.Map;
+import kotlin.jvm.internal.AbstractC4395;
+import net.bytebuddy.jar.asm.signature.SignatureVisitor;
+import p054.InterfaceC6564;
 
-/* JADX INFO: renamed from: kotlin.collections.builders.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.collections.builders.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4314 extends AbstractC2192 implements Iterator, InterfaceC6566 {
-    @Override // java.util.Iterator
-    public final Object next() {
-        m3990();
-        int i = this.f6466;
-        MapBuilder mapBuilder = (MapBuilder) this.f6463;
-        if (i >= mapBuilder.length) {
-            C2632.m5291();
-            return null;
+public final class C4314 implements Map.Entry, InterfaceC6564 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final int f12893;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final int f12894;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final MapBuilder f12895;
+
+    public C4314(MapBuilder mapBuilder, int i) {
+        this.f12895 = mapBuilder;
+        this.f12893 = i;
+        this.f12894 = mapBuilder.modCount;
+    }
+
+    @Override // java.util.Map.Entry
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof Map.Entry)) {
+            return false;
         }
-        int i2 = this.f6466;
-        this.f6466 = i2 + 1;
-        this.f6464 = i2;
-        C4313 c4313 = new C4313(mapBuilder, i2);
-        m3987();
-        return c4313;
+        Map.Entry entry = (Map.Entry) obj;
+        return AbstractC4395.m8907(entry.getKey(), getKey()) && AbstractC4395.m8907(entry.getValue(), getValue());
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        m8756();
+        return this.f12895.keysArray[this.f12893];
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        m8756();
+        Object[] objArr = this.f12895.valuesArray;
+        objArr.getClass();
+        return objArr[this.f12893];
+    }
+
+    @Override // java.util.Map.Entry
+    public final int hashCode() {
+        Object key = getKey();
+        int iHashCode = key != null ? key.hashCode() : 0;
+        Object value = getValue();
+        return iHashCode ^ (value != null ? value.hashCode() : 0);
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object setValue(Object obj) {
+        m8756();
+        MapBuilder mapBuilder = this.f12895;
+        mapBuilder.checkIsMutable$kotlin_stdlib();
+        Object[] objArrAllocateValuesArray = mapBuilder.allocateValuesArray();
+        int i = this.f12893;
+        Object obj2 = objArrAllocateValuesArray[i];
+        objArrAllocateValuesArray[i] = obj;
+        return obj2;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append(getKey());
+        sb.append(SignatureVisitor.INSTANCEOF);
+        sb.append(getValue());
+        return sb.toString();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void m8756() {
+        if (this.f12895.modCount != this.f12894) {
+            throw new ConcurrentModificationException("The backing map has been modified after this entry was obtained.");
+        }
     }
 }

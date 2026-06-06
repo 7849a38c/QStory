@@ -1,41 +1,59 @@
 package kotlin.collections;
 
-import kotlin.jvm.internal.AbstractC4394;
+import java.util.ListIterator;
+import java.util.NoSuchElementException;
+import p054.InterfaceC6567;
 
-/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4340 {
+public final class C4340 implements ListIterator, InterfaceC6567 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object f12919;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public static final C4340 f12922 = new C4340();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f12920;
-
-    public C4340(int i, Object obj) {
-        this.f12920 = i;
-        this.f12919 = obj;
+    @Override // java.util.ListIterator
+    public final /* bridge */ /* synthetic */ void add(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C4340)) {
-            return false;
-        }
-        C4340 c4340 = (C4340) obj;
-        return this.f12920 == c4340.f12920 && AbstractC4394.m8917(this.f12919, c4340.f12919);
+    @Override // java.util.ListIterator, java.util.Iterator
+    public final boolean hasNext() {
+        return false;
     }
 
-    public final int hashCode() {
-        int iHashCode = Integer.hashCode(this.f12920) * 31;
-        Object obj = this.f12919;
-        return iHashCode + (obj == null ? 0 : obj.hashCode());
+    @Override // java.util.ListIterator
+    public final boolean hasPrevious() {
+        return false;
     }
 
-    public final String toString() {
-        return "IndexedValue(index=" + this.f12920 + ", value=" + this.f12919 + ')';
+    @Override // java.util.ListIterator, java.util.Iterator
+    public final Object next() {
+        throw new NoSuchElementException();
+    }
+
+    @Override // java.util.ListIterator
+    public final int nextIndex() {
+        return 0;
+    }
+
+    @Override // java.util.ListIterator
+    public final Object previous() {
+        throw new NoSuchElementException();
+    }
+
+    @Override // java.util.ListIterator
+    public final int previousIndex() {
+        return -1;
+    }
+
+    @Override // java.util.ListIterator, java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.ListIterator
+    public final /* bridge */ /* synthetic */ void set(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

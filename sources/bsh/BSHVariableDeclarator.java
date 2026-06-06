@@ -1,6 +1,6 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHVariableDeclarator extends SimpleNode {
     public int dimensions;
@@ -28,8 +28,8 @@ class BSHVariableDeclarator extends SimpleNode {
             objEval = Primitive.getDefaultValue(bSHType.getBaseType());
         }
         if (jjtGetNumChildren() > 0) {
-            InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
-            objEval = interfaceC2618JjtGetChild instanceof BSHArrayInitializer ? ((BSHArrayInitializer) interfaceC2618JjtGetChild).eval(bSHType.getBaseType(), getArrayDims(bSHType), callStack, interpreter) : interfaceC2618JjtGetChild.eval(callStack, interpreter);
+            InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
+            objEval = interfaceC2619JjtGetChild instanceof BSHArrayInitializer ? ((BSHArrayInitializer) interfaceC2619JjtGetChild).eval(bSHType.getBaseType(), getArrayDims(bSHType), callStack, interpreter) : interfaceC2619JjtGetChild.eval(callStack, interpreter);
         }
         if (objEval != Primitive.VOID) {
             return objEval;

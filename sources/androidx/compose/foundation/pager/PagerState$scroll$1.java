@@ -1,15 +1,15 @@
 package androidx.compose.foundation.pager;
 
-import kotlin.AbstractC5184;
+import kotlin.AbstractC5185;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.pager.PagerState", f = "PagerState.kt", l = {691, 696}, m = "scroll$suspendImpl", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.pager.PagerState", f = "PagerState.kt", l = {691, 696}, m = "scroll$suspendImpl", v = 1)
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
 final class PagerState$scroll$1 extends ContinuationImpl {
     Object L$0;
@@ -19,8 +19,8 @@ final class PagerState$scroll$1 extends ContinuationImpl {
     /* synthetic */ Object result;
     final /* synthetic */ AbstractC0768 this$0;
 
-    public PagerState$scroll$1(AbstractC0768 abstractC0768, InterfaceC4356<? super PagerState$scroll$1> interfaceC4356) {
-        super(interfaceC4356);
+    public PagerState$scroll$1(AbstractC0768 abstractC0768, InterfaceC4357<? super PagerState$scroll$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -30,7 +30,7 @@ final class PagerState$scroll$1 extends ContinuationImpl {
         this.label = i;
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         if (i == 0) {
-            AbstractC5184.m10206(obj);
+            AbstractC5185.m10210(obj);
             this.L$0 = null;
             this.L$1 = null;
             this.L$2 = null;
@@ -44,13 +44,13 @@ final class PagerState$scroll$1 extends ContinuationImpl {
             if (this.L$0 != null) {
                 throw new ClassCastException();
             }
-            AbstractC5184.m10206(obj);
+            AbstractC5185.m10210(obj);
             throw null;
         }
         if (this.L$0 != null) {
             throw new ClassCastException();
         }
-        AbstractC5184.m10206(obj);
+        AbstractC5185.m10210(obj);
         throw null;
     }
 }

@@ -4,18 +4,18 @@ import androidx.compose.runtime.InterfaceC1333;
 import androidx.compose.runtime.InterfaceC1395;
 import androidx.compose.ui.input.pointer.InterfaceC1633;
 import com.android.dx.io.Opcodes;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "top.yukonga.miuix.kmp.basic.ColorPaletteKt$PaletteCanvas$2$1$1", f = "ColorPalette.kt", l = {Opcodes.REM_DOUBLE_2ADDR, Opcodes.OR_INT_LIT16}, m = "invokeSuspend", v = 2)
+@InterfaceC6862(c = "top.yukonga.miuix.kmp.basic.ColorPaletteKt$PaletteCanvas$2$1$1", f = "ColorPalette.kt", l = {Opcodes.REM_DOUBLE_2ADDR, Opcodes.OR_INT_LIT16}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 3, 0})
-final class ColorPaletteKt$PaletteCanvas$2$1$1 extends RestrictedSuspendLambda implements InterfaceC6553 {
+final class ColorPaletteKt$PaletteCanvas$2$1$1 extends RestrictedSuspendLambda implements InterfaceC6554 {
     final /* synthetic */ boolean $isRtl;
     final /* synthetic */ InterfaceC1333 $onSelectState;
     final /* synthetic */ int $rows;
@@ -29,8 +29,8 @@ final class ColorPaletteKt$PaletteCanvas$2$1$1 extends RestrictedSuspendLambda i
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ColorPaletteKt$PaletteCanvas$2$1$1(int i, int i2, boolean z, InterfaceC1333 interfaceC1333, InterfaceC1395 interfaceC1395, InterfaceC4356<? super ColorPaletteKt$PaletteCanvas$2$1$1> interfaceC4356) {
-        super(2, interfaceC4356);
+    public ColorPaletteKt$PaletteCanvas$2$1$1(int i, int i2, boolean z, InterfaceC1333 interfaceC1333, InterfaceC1395 interfaceC1395, InterfaceC4357<? super ColorPaletteKt$PaletteCanvas$2$1$1> interfaceC4357) {
+        super(2, interfaceC4357);
         this.$rows = i;
         this.$totalColumns = i2;
         this.$isRtl = z;
@@ -39,15 +39,15 @@ final class ColorPaletteKt$PaletteCanvas$2$1$1 extends RestrictedSuspendLambda i
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        ColorPaletteKt$PaletteCanvas$2$1$1 colorPaletteKt$PaletteCanvas$2$1$1 = new ColorPaletteKt$PaletteCanvas$2$1$1(this.$rows, this.$totalColumns, this.$isRtl, this.$onSelectState, this.$sizePx$delegate, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        ColorPaletteKt$PaletteCanvas$2$1$1 colorPaletteKt$PaletteCanvas$2$1$1 = new ColorPaletteKt$PaletteCanvas$2$1$1(this.$rows, this.$totalColumns, this.$isRtl, this.$onSelectState, this.$sizePx$delegate, interfaceC4357);
         colorPaletteKt$PaletteCanvas$2$1$1.L$0 = obj;
         return colorPaletteKt$PaletteCanvas$2$1$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((ColorPaletteKt$PaletteCanvas$2$1$1) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((ColorPaletteKt$PaletteCanvas$2$1$1) create(interfaceC1633, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:11:0x003c, code lost:

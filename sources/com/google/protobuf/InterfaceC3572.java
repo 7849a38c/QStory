@@ -1,31 +1,71 @@
 package com.google.protobuf;
 
-import com.google.protobuf.DescriptorProtos$EnumDescriptorProto;
+import com.google.protobuf.DescriptorProtos$DescriptorProto;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public interface InterfaceC3572 extends InterfaceC3441 {
+public interface InterfaceC3572 extends InterfaceC3442 {
     /* synthetic */ List findInitializationErrors();
 
-    @Override // com.google.protobuf.InterfaceC3441
+    @Override // com.google.protobuf.InterfaceC3442
     /* synthetic */ Map getAllFields();
 
-    @Override // com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* bridge */ /* synthetic */ default InterfaceC3440 getDefaultInstanceForType() {
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* bridge */ /* synthetic */ default InterfaceC3441 getDefaultInstanceForType() {
         return getDefaultInstanceForType();
     }
 
-    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* synthetic */ InterfaceC3452 getDefaultInstanceForType();
+    @Override // com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* synthetic */ InterfaceC3453 getDefaultInstanceForType();
 
-    @Override // com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* synthetic */ C3662 getDescriptorForType();
+    @Override // com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* synthetic */ C3663 getDescriptorForType();
 
-    @Override // com.google.protobuf.InterfaceC3441
-    /* synthetic */ Object getField(C3656 c3656);
+    DescriptorProtos$EnumDescriptorProto getEnumType(int i);
+
+    int getEnumTypeCount();
+
+    List<DescriptorProtos$EnumDescriptorProto> getEnumTypeList();
+
+    InterfaceC3573 getEnumTypeOrBuilder(int i);
+
+    List<? extends InterfaceC3573> getEnumTypeOrBuilderList();
+
+    DescriptorProtos$FieldDescriptorProto getExtension(int i);
+
+    int getExtensionCount();
+
+    List<DescriptorProtos$FieldDescriptorProto> getExtensionList();
+
+    InterfaceC3505 getExtensionOrBuilder(int i);
+
+    List<? extends InterfaceC3505> getExtensionOrBuilderList();
+
+    DescriptorProtos$DescriptorProto.ExtensionRange getExtensionRange(int i);
+
+    int getExtensionRangeCount();
+
+    List<DescriptorProtos$DescriptorProto.ExtensionRange> getExtensionRangeList();
+
+    InterfaceC3460 getExtensionRangeOrBuilder(int i);
+
+    List<? extends InterfaceC3460> getExtensionRangeOrBuilderList();
+
+    DescriptorProtos$FieldDescriptorProto getField(int i);
+
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ Object getField(C3657 c3657);
+
+    int getFieldCount();
+
+    List<DescriptorProtos$FieldDescriptorProto> getFieldList();
+
+    InterfaceC3505 getFieldOrBuilder(int i);
+
+    List<? extends InterfaceC3505> getFieldOrBuilderList();
 
     /* synthetic */ String getInitializationErrorString();
 
@@ -33,15 +73,35 @@ public interface InterfaceC3572 extends InterfaceC3441 {
 
     ByteString getNameBytes();
 
-    /* synthetic */ C3656 getOneofFieldDescriptor(C3593 c3593);
+    DescriptorProtos$DescriptorProto getNestedType(int i);
 
-    DescriptorProtos$EnumOptions getOptions();
+    int getNestedTypeCount();
 
-    InterfaceC3557 getOptionsOrBuilder();
+    List<DescriptorProtos$DescriptorProto> getNestedTypeList();
 
-    /* synthetic */ Object getRepeatedField(C3656 c3656, int i);
+    InterfaceC3572 getNestedTypeOrBuilder(int i);
 
-    /* synthetic */ int getRepeatedFieldCount(C3656 c3656);
+    List<? extends InterfaceC3572> getNestedTypeOrBuilderList();
+
+    DescriptorProtos$OneofDescriptorProto getOneofDecl(int i);
+
+    int getOneofDeclCount();
+
+    List<DescriptorProtos$OneofDescriptorProto> getOneofDeclList();
+
+    InterfaceC3489 getOneofDeclOrBuilder(int i);
+
+    List<? extends InterfaceC3489> getOneofDeclOrBuilderList();
+
+    /* synthetic */ C3657 getOneofFieldDescriptor(C3594 c3594);
+
+    DescriptorProtos$MessageOptions getOptions();
+
+    InterfaceC3502 getOptionsOrBuilder();
+
+    /* synthetic */ Object getRepeatedField(C3657 c3657, int i);
+
+    /* synthetic */ int getRepeatedFieldCount(C3657 c3657);
 
     String getReservedName(int i);
 
@@ -51,42 +111,32 @@ public interface InterfaceC3572 extends InterfaceC3441 {
 
     List<String> getReservedNameList();
 
-    DescriptorProtos$EnumDescriptorProto.EnumReservedRange getReservedRange(int i);
+    DescriptorProtos$DescriptorProto.ReservedRange getReservedRange(int i);
 
     int getReservedRangeCount();
 
-    List<DescriptorProtos$EnumDescriptorProto.EnumReservedRange> getReservedRangeList();
+    List<DescriptorProtos$DescriptorProto.ReservedRange> getReservedRangeList();
 
-    InterfaceC3575 getReservedRangeOrBuilder(int i);
+    InterfaceC3457 getReservedRangeOrBuilder(int i);
 
-    List<? extends InterfaceC3575> getReservedRangeOrBuilderList();
+    List<? extends InterfaceC3457> getReservedRangeOrBuilderList();
 
-    @Override // com.google.protobuf.InterfaceC3441
-    /* synthetic */ C3703 getUnknownFields();
-
-    DescriptorProtos$EnumValueDescriptorProto getValue(int i);
-
-    int getValueCount();
-
-    List<DescriptorProtos$EnumValueDescriptorProto> getValueList();
-
-    InterfaceC3555 getValueOrBuilder(int i);
-
-    List<? extends InterfaceC3555> getValueOrBuilderList();
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ C3704 getUnknownFields();
 
     DescriptorProtos$SymbolVisibility getVisibility();
 
-    @Override // com.google.protobuf.InterfaceC3441
-    /* synthetic */ boolean hasField(C3656 c3656);
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ boolean hasField(C3657 c3657);
 
     boolean hasName();
 
-    /* synthetic */ boolean hasOneof(C3593 c3593);
+    /* synthetic */ boolean hasOneof(C3594 c3594);
 
     boolean hasOptions();
 
     boolean hasVisibility();
 
-    @Override // com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     /* synthetic */ boolean isInitialized();
 }

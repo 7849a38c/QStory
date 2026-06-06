@@ -1,7 +1,7 @@
 package androidx.compose.animation.core;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0348 extends AbstractC0343 {
 
@@ -34,7 +34,7 @@ public final class C0348 extends AbstractC0343 {
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final void mo1036(float f, int i) {
+    public final void mo1037(float f, int i) {
         if (i == 0) {
             this.f1195 = f;
         } else {
@@ -47,26 +47,26 @@ public final class C0348 extends AbstractC0343 {
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo1037() {
+    public final void mo1038() {
         this.f1195 = 0.0f;
         this.f1194 = 0.0f;
     }
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final AbstractC0343 mo1038() {
+    public final AbstractC0343 mo1039() {
         return new C0348(0.0f, 0.0f);
     }
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final int mo1039() {
+    public final int mo1040() {
         return 2;
     }
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final float mo1040(int i) {
+    public final float mo1041(int i) {
         if (i == 0) {
             return this.f1195;
         }

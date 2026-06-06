@@ -5,21 +5,21 @@ import android.view.FocusFinder;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import p112.C7327;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.ui.focus.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1481 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final int[] f4201 = new int[2];
+    public static final int[] f4202 = new int[2];
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final Rect f4200 = new Rect();
+    public static final Rect f4201 = new Rect();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C1464 m2640(int i) {
+    public static final C1464 m2650(int i) {
         if (i == 1) {
             return new C1464(2);
         }
@@ -42,7 +42,7 @@ public abstract class AbstractC1481 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final Integer m2641(int i) {
+    public static final Integer m2651(int i) {
         if (i == 5) {
             return 33;
         }
@@ -62,7 +62,7 @@ public abstract class AbstractC1481 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final boolean m2642(View view, Integer num, Rect rect) {
+    public static final boolean m2652(View view, Integer num, Rect rect) {
         if (num == null) {
             return view.requestFocus();
         }
@@ -88,16 +88,16 @@ public abstract class AbstractC1481 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7327 m2643(View view, View view2) {
-        int[] iArr = f4201;
+    public static final C7328 m2653(View view, View view2) {
+        int[] iArr = f4202;
         view.getLocationInWindow(iArr);
         int i = iArr[0];
         int i2 = iArr[1];
         view2.getLocationInWindow(iArr);
         int i3 = iArr[0];
         float f = i2 - iArr[1];
-        view.getFocusedRect(f4200);
+        view.getFocusedRect(f4201);
         float f2 = (i - i3) + r1.left;
-        return new C7327(f2, r1.top + f, r1.width() + f2, f + r1.top + r1.height());
+        return new C7328(f2, r1.top + f, r1.width() + f2, f + r1.top + r1.height());
     }
 }

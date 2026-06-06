@@ -1,45 +1,31 @@
 package io.ktor.http.cio;
 
-import kotlinx.io.C5476;
-import p058.AbstractC6854;
+import io.ktor.http.cio.internals.C3953;
+import p236.C8099;
 
-/* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes2.dex */
-public final class C3966 {
+/* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes.dex */
+public final class C3966 extends AbstractC3972 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C5476 f12201 = new C5476();
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final CharSequence f12202;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m8368(int i, CharSequence charSequence, String str) {
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final CharSequence f12203;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final C8099 f12204;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C3966(C8099 c8099, CharSequence charSequence, CharSequence charSequence2, C3974 c3974, C3953 c3953) {
+        super(c3974, c3953);
+        c8099.getClass();
         charSequence.getClass();
-        C5476 c5476 = this.f12201;
-        AbstractC6854.m12058(c5476, str, 0, 14);
-        c5476.m10610((byte) 32);
-        AbstractC6854.m12058(c5476, String.valueOf(i), 0, 14);
-        c5476.m10610((byte) 32);
-        AbstractC6854.m12058(c5476, charSequence, 0, 14);
-        c5476.m10610((byte) 13);
-        c5476.m10610((byte) 10);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m8369(String str, String str2) {
-        str.getClass();
-        str2.getClass();
-        C5476 c5476 = this.f12201;
-        AbstractC6854.m12054(c5476, str);
-        AbstractC6854.m12054(c5476, ": ");
-        AbstractC6854.m12054(c5476, str2);
-        c5476.m10610((byte) 13);
-        c5476.m10610((byte) 10);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m8370() {
-        C5476 c5476 = this.f12201;
-        c5476.m10610((byte) 13);
-        c5476.m10610((byte) 10);
+        charSequence2.getClass();
+        c3953.getClass();
+        this.f12204 = c8099;
+        this.f12203 = charSequence;
+        this.f12202 = charSequence2;
     }
 }

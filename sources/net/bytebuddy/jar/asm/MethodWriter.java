@@ -1,6 +1,6 @@
 package net.bytebuddy.jar.asm;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.attrib.AttAnnotationDefault;
 import com.android.dx.cf.attrib.AttCode;
 import com.android.dx.cf.attrib.AttExceptions;
@@ -11,10 +11,10 @@ import com.android.dx.cf.attrib.AttRuntimeInvisibleParameterAnnotations;
 import com.android.dx.cf.attrib.AttRuntimeVisibleParameterAnnotations;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.jar.asm.Attribute;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class MethodWriter extends MethodVisitor {
     static final int COMPUTE_ALL_FRAMES = 4;
@@ -450,7 +450,7 @@ final class MethodWriter extends MethodVisitor {
     }
 
     public int computeMethodInfoSize() {
-        int iM11541;
+        int iM11574;
         if (this.sourceOffset != 0) {
             return this.sourceLength + 6;
         }
@@ -461,45 +461,45 @@ final class MethodWriter extends MethodVisitor {
                 throw new MethodTooLargeException(symbolTable.getClassName(), this.name, this.descriptor, this.code.length);
             }
             symbolTable.addConstantUtf8(AttCode.ATTRIBUTE_NAME);
-            iM11541 = this.code.length + 16 + Handler.getExceptionTableSize(this.firstHandler) + 8;
+            iM11574 = this.code.length + 16 + Handler.getExceptionTableSize(this.firstHandler) + 8;
             if (this.stackMapTableEntries != null) {
                 this.symbolTable.addConstantUtf8(this.symbolTable.getMajorVersion() >= 50 ? "StackMapTable" : "StackMap");
-                iM11541 += this.stackMapTableEntries.length + 8;
+                iM11574 += this.stackMapTableEntries.length + 8;
             }
             if (this.lineNumberTable != null) {
                 this.symbolTable.addConstantUtf8(AttLineNumberTable.ATTRIBUTE_NAME);
-                iM11541 += this.lineNumberTable.length + 8;
+                iM11574 += this.lineNumberTable.length + 8;
             }
             if (this.localVariableTable != null) {
                 this.symbolTable.addConstantUtf8(AttLocalVariableTable.ATTRIBUTE_NAME);
-                iM11541 += this.localVariableTable.length + 8;
+                iM11574 += this.localVariableTable.length + 8;
             }
             if (this.localVariableTypeTable != null) {
                 this.symbolTable.addConstantUtf8(AttLocalVariableTypeTable.ATTRIBUTE_NAME);
-                iM11541 += this.localVariableTypeTable.length + 8;
+                iM11574 += this.localVariableTypeTable.length + 8;
             }
             AnnotationWriter annotationWriter = this.lastCodeRuntimeVisibleTypeAnnotation;
             if (annotationWriter != null) {
-                iM11541 += annotationWriter.computeAnnotationsSize("RuntimeVisibleTypeAnnotations");
+                iM11574 += annotationWriter.computeAnnotationsSize("RuntimeVisibleTypeAnnotations");
             }
             AnnotationWriter annotationWriter2 = this.lastCodeRuntimeInvisibleTypeAnnotation;
             if (annotationWriter2 != null) {
-                iM11541 += annotationWriter2.computeAnnotationsSize("RuntimeInvisibleTypeAnnotations");
+                iM11574 += annotationWriter2.computeAnnotationsSize("RuntimeInvisibleTypeAnnotations");
             }
             Attribute attribute = this.firstCodeAttribute;
             if (attribute != null) {
                 SymbolTable symbolTable2 = this.symbolTable;
                 ByteVector byteVector = this.code;
-                iM11541 += attribute.computeAttributesSize(symbolTable2, byteVector.data, byteVector.length, this.maxStack, this.maxLocals);
+                iM11574 += attribute.computeAttributesSize(symbolTable2, byteVector.data, byteVector.length, this.maxStack, this.maxLocals);
             }
         } else {
-            iM11541 = 8;
+            iM11574 = 8;
         }
         if (this.numberOfExceptions > 0) {
             this.symbolTable.addConstantUtf8(AttExceptions.ATTRIBUTE_NAME);
-            iM11541 = AbstractC6136.m11541(this.numberOfExceptions, 2, 8, iM11541);
+            iM11574 = AbstractC6183.m11574(this.numberOfExceptions, 2, 8, iM11574);
         }
-        int iComputeAttributesSize = Attribute.computeAttributesSize(this.symbolTable, this.accessFlags, this.signatureIndex) + iM11541 + AnnotationWriter.computeAnnotationsSize(this.lastRuntimeVisibleAnnotation, this.lastRuntimeInvisibleAnnotation, this.lastRuntimeVisibleTypeAnnotation, this.lastRuntimeInvisibleTypeAnnotation);
+        int iComputeAttributesSize = Attribute.computeAttributesSize(this.symbolTable, this.accessFlags, this.signatureIndex) + iM11574 + AnnotationWriter.computeAnnotationsSize(this.lastRuntimeVisibleAnnotation, this.lastRuntimeInvisibleAnnotation, this.lastRuntimeVisibleTypeAnnotation, this.lastRuntimeInvisibleTypeAnnotation);
         AnnotationWriter[] annotationWriterArr = this.lastRuntimeVisibleParameterAnnotations;
         if (annotationWriterArr != null) {
             int length = this.visibleAnnotableParameterCount;
@@ -851,7 +851,7 @@ final class MethodWriter extends MethodVisitor {
             visitFrameEnd();
         } else {
             if (this.symbolTable.getMajorVersion() < 50) {
-                C5919.m11249("Class versions V1_5 or less must use F_NEW frames.");
+                C5925.m11310("Class versions V1_5 or less must use F_NEW frames.");
                 return;
             }
             if (this.stackMapTableEntries == null) {
@@ -863,7 +863,7 @@ final class MethodWriter extends MethodVisitor {
                     if (i == 3) {
                         return;
                     }
-                    C2632.m5296();
+                    C2633.m5341();
                     return;
                 }
             }
@@ -895,7 +895,7 @@ final class MethodWriter extends MethodVisitor {
                 }
             } else {
                 if (i != 4) {
-                    C5919.m11245();
+                    C5925.m11306();
                     return;
                 }
                 ByteVector byteVector2 = this.stackMapTableEntries;

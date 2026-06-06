@@ -11,11 +11,11 @@ import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.jar.asm.Opcodes;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ClassFileVersion implements Comparable<ClassFileVersion>, Serializable {
     private static final boolean ACCESS_CONTROLLER;
@@ -51,13 +51,13 @@ public class ClassFileVersion implements Comparable<ClassFileVersion>, Serializa
     private static final long serialVersionUID = 1;
     private final int versionNumber;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface VersionLocator {
         public static final String EARLY_ACCESS = "-ea";
         public static final String INTERNAL = "-internal";
         public static final String JAVA_VERSION = "java.version";
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Resolved implements VersionLocator {
             private final ClassFileVersion classFileVersion;
@@ -83,7 +83,7 @@ public class ClassFileVersion implements Comparable<ClassFileVersion>, Serializa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Resolver implements PrivilegedAction<VersionLocator> {
             INSTANCE;
 
@@ -131,7 +131,7 @@ public class ClassFileVersion implements Comparable<ClassFileVersion>, Serializa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Unresolved implements VersionLocator {
             private final String message;
@@ -248,13 +248,13 @@ public class ClassFileVersion implements Comparable<ClassFileVersion>, Serializa
         if (bArr.length >= 7) {
             return ofMinorMajor(bArr[7] | (bArr[4] << 24) | (bArr[5] << 16) | (bArr[6] << 8));
         }
-        C5919.m11249(AbstractC0053.m147(new StringBuilder("Supplied byte array is too short to be a class file with "), " byte", bArr.length));
+        C5925.m11310(AbstractC0053.m147(new StringBuilder("Supplied byte array is too short to be a class file with "), " byte", bArr.length));
         return null;
     }
 
     public static ClassFileVersion ofJavaVersion(int i) {
         if (i < 1) {
-            C5919.m11249(AbstractC6136.m11556(i, "Java version must be positive: "));
+            C5925.m11310(AbstractC6183.m11588(i, "Java version must be positive: "));
             return null;
         }
         int i2 = i - 1;
@@ -277,7 +277,7 @@ public class ClassFileVersion implements Comparable<ClassFileVersion>, Serializa
             }
             return ofJavaVersion(i);
         } catch (NumberFormatException e) {
-            C8796.m14449("Failed to read Java version from: ".concat(str), e);
+            C8791.m14473("Failed to read Java version from: ".concat(str), e);
             return null;
         }
     }
@@ -287,7 +287,7 @@ public class ClassFileVersion implements Comparable<ClassFileVersion>, Serializa
         if (classFileVersion.getMajorVersion() <= 0 || classFileVersion.getMajorVersion() > 44) {
             return classFileVersion;
         }
-        C5919.m11249(AbstractC0053.m161(i, "Class version ", " is not valid"));
+        C5925.m11310(AbstractC0053.m162(i, "Class version ", " is not valid"));
         return null;
     }
 

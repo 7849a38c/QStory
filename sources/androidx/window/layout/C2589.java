@@ -1,44 +1,54 @@
 package androidx.window.layout;
 
-/* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import p147.C7567;
+import top.suzhelan.qstory.hook.item.C5925;
+
+/* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2589 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C2589 f7764;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final C2589 f7765;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C2589 f7766;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C2589 f7767;
+    public final C2590 f7763;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f7768;
+    public final C2590 f7764;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f7769;
+    public final C7567 f7765;
 
-    static {
-        int i = 0;
-        f7767 = new C2589("FLAT", i);
-        f7766 = new C2589("HALF_OPENED", i);
-        int i2 = 1;
-        f7765 = new C2589("FOLD", i2);
-        f7764 = new C2589("HINGE", i2);
+    public C2589(C7567 c7567, C2590 c2590, C2590 c25902) {
+        this.f7765 = c7567;
+        this.f7764 = c2590;
+        this.f7763 = c25902;
+        if (c7567.m12793() == 0 && c7567.m12794() == 0) {
+            C5925.m11310("Bounds must be non zero");
+            throw null;
+        }
+        if (c7567.f20482 == 0 || c7567.f20481 == 0) {
+            return;
+        }
+        C5925.m11310("Bounding rectangle must start at the top or left window edge for folding features");
+        throw null;
     }
 
-    public /* synthetic */ C2589(String str, int i) {
-        this.f7769 = i;
-        this.f7768 = str;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (C2589.class.equals(obj != null ? obj.getClass() : null)) {
+            obj.getClass();
+            C2589 c2589 = (C2589) obj;
+            return this.f7765.equals(c2589.f7765) && this.f7764 == c2589.f7764 && this.f7763 == c2589.f7763;
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.f7763.hashCode() + ((this.f7764.hashCode() + (this.f7765.hashCode() * 31)) * 31);
     }
 
     public final String toString() {
-        int i = this.f7769;
-        return this.f7768;
+        return C2589.class.getSimpleName() + " { " + this.f7765 + ", type=" + this.f7764 + ", state=" + this.f7763 + " }";
     }
 }

@@ -1,54 +1,54 @@
 package androidx.lifecycle;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2376 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ AbstractC2375 f7007;
+    public final /* synthetic */ AbstractC2375 f7008;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f7008 = -1;
+    public int f7009 = -1;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public boolean f7009;
+    public boolean f7010;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC2370 f7010;
+    public final InterfaceC2370 f7011;
 
     public C2376(AbstractC2375 abstractC2375, InterfaceC2370 interfaceC2370) {
-        this.f7007 = abstractC2375;
-        this.f7010 = interfaceC2370;
+        this.f7008 = abstractC2375;
+        this.f7011 = interfaceC2370;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m4485(boolean z) {
-        if (z == this.f7009) {
+    public final void m4495(boolean z) {
+        if (z == this.f7010) {
             return;
         }
-        this.f7009 = z;
+        this.f7010 = z;
         int i = z ? 1 : -1;
-        AbstractC2375 abstractC2375 = this.f7007;
-        int i2 = abstractC2375.f7001;
-        abstractC2375.f7001 = i + i2;
-        if (!abstractC2375.f7000) {
-            abstractC2375.f7000 = true;
+        AbstractC2375 abstractC2375 = this.f7008;
+        int i2 = abstractC2375.f7002;
+        abstractC2375.f7002 = i + i2;
+        if (!abstractC2375.f7001) {
+            abstractC2375.f7001 = true;
             while (true) {
                 try {
-                    int i3 = abstractC2375.f7001;
+                    int i3 = abstractC2375.f7002;
                     if (i2 == i3) {
                         break;
                     } else {
                         i2 = i3;
                     }
                 } finally {
-                    abstractC2375.f7000 = false;
+                    abstractC2375.f7001 = false;
                 }
             }
         }
-        if (this.f7009) {
-            abstractC2375.m4484(this);
+        if (this.f7010) {
+            abstractC2375.m4494(this);
         }
     }
 }

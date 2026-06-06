@@ -11,15 +11,15 @@ import androidx.activity.result.IntentSenderRequest;
 import androidx.fragment.app.FragmentActivity;
 import java.util.Arrays;
 import java.util.HashSet;
-import p124.C7412;
-import p170.AbstractC7721;
-import p171.AbstractC7728;
-import top.suzhelan.qstory.hook.item.C5919;
+import p124.C7413;
+import p170.AbstractC7722;
+import p171.AbstractC7729;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0050 extends AbstractC7728 {
+public final class C0050 extends AbstractC7729 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final /* synthetic */ ComponentActivity f104;
@@ -28,38 +28,38 @@ public final class C0050 extends AbstractC7728 {
         this.f104 = componentActivity;
     }
 
-    @Override // p171.AbstractC7728
+    @Override // p171.AbstractC7729
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo135(int i, AbstractC7721 abstractC7721, Object obj) {
+    public final void mo135(int i, AbstractC7722 abstractC7722, Object obj) {
         Bundle bundleExtra;
         int i2;
         ComponentActivity componentActivity = this.f104;
-        C7412 c7412Mo4409 = abstractC7721.mo4409(componentActivity, obj);
-        if (c7412Mo4409 != null) {
-            new Handler(Looper.getMainLooper()).post(new RunnableC0052(i, 0, this, c7412Mo4409));
+        C7413 c7413Mo4419 = abstractC7722.mo4419(componentActivity, obj);
+        if (c7413Mo4419 != null) {
+            new Handler(Looper.getMainLooper()).post(new RunnableC0052(i, 0, this, c7413Mo4419));
             return;
         }
-        Intent intentMo4410 = abstractC7721.mo4410(componentActivity, obj);
-        if (intentMo4410.getExtras() != null) {
-            Bundle extras = intentMo4410.getExtras();
+        Intent intentMo4420 = abstractC7722.mo4420(componentActivity, obj);
+        if (intentMo4420.getExtras() != null) {
+            Bundle extras = intentMo4420.getExtras();
             extras.getClass();
             if (extras.getClassLoader() == null) {
-                intentMo4410.setExtrasClassLoader(componentActivity.getClassLoader());
+                intentMo4420.setExtrasClassLoader(componentActivity.getClassLoader());
             }
         }
-        if (intentMo4410.hasExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE")) {
-            bundleExtra = intentMo4410.getBundleExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
-            intentMo4410.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+        if (intentMo4420.hasExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE")) {
+            bundleExtra = intentMo4420.getBundleExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+            intentMo4420.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
         } else {
             bundleExtra = null;
         }
         Bundle bundle = bundleExtra;
-        if (!"androidx.activity.result.contract.action.REQUEST_PERMISSIONS".equals(intentMo4410.getAction())) {
-            if (!"androidx.activity.result.contract.action.INTENT_SENDER_REQUEST".equals(intentMo4410.getAction())) {
-                componentActivity.startActivityForResult(intentMo4410, i, bundle);
+        if (!"androidx.activity.result.contract.action.REQUEST_PERMISSIONS".equals(intentMo4420.getAction())) {
+            if (!"androidx.activity.result.contract.action.INTENT_SENDER_REQUEST".equals(intentMo4420.getAction())) {
+                componentActivity.startActivityForResult(intentMo4420, i, bundle);
                 return;
             }
-            IntentSenderRequest intentSenderRequest = (IntentSenderRequest) intentMo4410.getParcelableExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST");
+            IntentSenderRequest intentSenderRequest = (IntentSenderRequest) intentMo4420.getParcelableExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST");
             try {
                 intentSenderRequest.getClass();
                 i2 = i;
@@ -76,14 +76,14 @@ public final class C0050 extends AbstractC7728 {
                 return;
             }
         }
-        String[] stringArrayExtra = intentMo4410.getStringArrayExtra("androidx.activity.result.contract.extra.PERMISSIONS");
+        String[] stringArrayExtra = intentMo4420.getStringArrayExtra("androidx.activity.result.contract.extra.PERMISSIONS");
         if (stringArrayExtra == null) {
             stringArrayExtra = new String[0];
         }
         HashSet hashSet = new HashSet();
         for (int i3 = 0; i3 < stringArrayExtra.length; i3++) {
             if (TextUtils.isEmpty(stringArrayExtra[i3])) {
-                C5919.m11249(AbstractC0053.m146(new StringBuilder("Permission request for permissions "), Arrays.toString(stringArrayExtra), " must not contain null or empty values"));
+                C5925.m11310(AbstractC0053.m151(new StringBuilder("Permission request for permissions "), Arrays.toString(stringArrayExtra), " must not contain null or empty values"));
                 return;
             }
             if (Build.VERSION.SDK_INT < 33 && TextUtils.equals(stringArrayExtra[i3], "android.permission.POST_NOTIFICATIONS")) {

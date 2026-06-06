@@ -1,14 +1,14 @@
 package kotlin.reflect.jvm.internal.impl.load.java.typeEnhancement;
 
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class NullabilityQualifier {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ NullabilityQualifier[] $VALUES;
     public static final NullabilityQualifier FORCE_FLEXIBILITY = new NullabilityQualifier("FORCE_FLEXIBILITY", 0);
     public static final NullabilityQualifier NULLABLE = new NullabilityQualifier("NULLABLE", 1);
@@ -21,7 +21,7 @@ public final class NullabilityQualifier {
     static {
         NullabilityQualifier[] nullabilityQualifierArr$values = $values();
         $VALUES = nullabilityQualifierArr$values;
-        $ENTRIES = AbstractC4363.m8876(nullabilityQualifierArr$values);
+        $ENTRIES = AbstractC4364.m8866(nullabilityQualifierArr$values);
     }
 
     private NullabilityQualifier(String str, int i) {

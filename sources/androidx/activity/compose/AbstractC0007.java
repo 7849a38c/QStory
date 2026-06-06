@@ -7,10 +7,10 @@ import androidx.activity.ComponentActivity;
 import androidx.compose.runtime.internal.C1242;
 import androidx.compose.ui.platform.C1905;
 import androidx.lifecycle.AbstractC2435;
-import p392.AbstractC9124;
+import com.bumptech.glide.AbstractC3057;
 
 /* JADX INFO: renamed from: androidx.activity.compose.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0007 {
 
@@ -30,13 +30,13 @@ public abstract class AbstractC0007 {
         c19052.setParentCompositionContext(null);
         c19052.setContent(c1242);
         View decorView = componentActivity.getWindow().getDecorView();
-        if (AbstractC2435.m4519(decorView) == null) {
+        if (AbstractC2435.m4529(decorView) == null) {
             decorView.setTag(com.davemorrissey.labs.subscaleview.R.id.view_tree_lifecycle_owner, componentActivity);
         }
-        if (AbstractC2435.m4518(decorView) == null) {
+        if (AbstractC2435.m4528(decorView) == null) {
             decorView.setTag(com.davemorrissey.labs.subscaleview.R.id.view_tree_view_model_store_owner, componentActivity);
         }
-        if (AbstractC9124.m14675(decorView) == null) {
+        if (AbstractC3057.m6758(decorView) == null) {
             decorView.setTag(com.davemorrissey.labs.subscaleview.R.id.view_tree_saved_state_registry_owner, componentActivity);
         }
         componentActivity.setContentView(c19052, f16);

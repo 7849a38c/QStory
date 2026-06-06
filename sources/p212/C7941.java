@@ -1,48 +1,157 @@
 package p212;
 
-import androidx.activity.AbstractC0053;
+import android.os.Build;
+import android.text.BoringLayout;
+import android.text.SpannableString;
+import android.text.Spanned;
+import android.text.TextDirectionHeuristic;
+import android.text.TextPaint;
+import android.text.style.CharacterStyle;
+import android.text.style.MetricAffectingSpan;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7941 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public BoringLayout.Metrics f21976;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean f21987;
+    public final int f21979;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int f21988;
+    public final TextPaint f21980;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f21989;
+    public final CharSequence f21981;
 
-    public C7941(int i, int i2, boolean z) {
-        this.f21989 = i;
-        this.f21988 = i2;
-        this.f21987 = z;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public CharSequence f21982;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public boolean f21983;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public float f21978 = Float.NaN;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public float f21977 = Float.NaN;
+
+    public C7941(CharSequence charSequence, TextPaint textPaint, int i) {
+        this.f21981 = charSequence;
+        this.f21980 = textPaint;
+        this.f21979 = i;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    /* JADX WARN: Removed duplicated region for block: B:22:0x0051  */
+    /* JADX WARN: Removed duplicated region for block: B:25:0x005a  */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final float m13426() {
+        /*
+            r6 = this;
+            float r0 = r6.f21978
+            boolean r0 = java.lang.Float.isNaN(r0)
+            if (r0 != 0) goto Lb
+            float r6 = r6.f21978
+            return r6
+        Lb:
+            android.text.BoringLayout$Metrics r0 = r6.m13428()
+            if (r0 == 0) goto L14
+            int r0 = r0.width
+            goto L15
+        L14:
+            r0 = -1
+        L15:
+            float r0 = (float) r0
+            r1 = 0
+            int r2 = (r0 > r1 ? 1 : (r0 == r1 ? 0 : -1))
+            android.text.TextPaint r3 = r6.f21980
+            if (r2 >= 0) goto L34
+            java.lang.CharSequence r0 = r6.m13427()
+            int r0 = r0.length()
+            java.lang.CharSequence r2 = r6.m13427()
+            r4 = 0
+            float r0 = android.text.Layout.getDesiredWidth(r2, r4, r0, r3)
+            double r4 = (double) r0
+            double r4 = java.lang.Math.ceil(r4)
+            float r0 = (float) r4
+        L34:
+            int r2 = (r0 > r1 ? 1 : (r0 == r1 ? 0 : -1))
+            if (r2 != 0) goto L39
+            goto L5d
+        L39:
+            java.lang.CharSequence r2 = r6.f21981
+            boolean r4 = r2 instanceof android.text.Spanned
+            if (r4 == 0) goto L51
+            android.text.Spanned r2 = (android.text.Spanned) r2
+            java.lang.Class<飘花落叶言子苏世楪兰哲.飘花落叶言子楪世兰哲苏> r4 = p196.C7835.class
+            boolean r4 = p212.AbstractC7948.m13430(r2, r4)
+            if (r4 != 0) goto L5a
+            java.lang.Class<飘花落叶言子苏世楪兰哲.飘花落叶言子楪世兰苏哲> r4 = p196.C7836.class
+            boolean r2 = p212.AbstractC7948.m13430(r2, r4)
+            if (r2 != 0) goto L5a
+        L51:
+            float r2 = r3.getLetterSpacing()
+            int r1 = (r2 > r1 ? 1 : (r2 == r1 ? 0 : -1))
+            if (r1 != 0) goto L5a
+            goto L5d
+        L5a:
+            r1 = 1056964608(0x3f000000, float:0.5)
+            float r0 = r0 + r1
+        L5d:
+            r6.f21978 = r0
+            return r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p212.C7941.m13426():float");
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final CharSequence m13427() {
+        CharSequence charSequence = this.f21982;
+        if (charSequence != null) {
+            charSequence.getClass();
+            return charSequence;
         }
-        if (!(obj instanceof C7941)) {
-            return false;
+        CharSequence charSequence2 = this.f21981;
+        if (charSequence2 instanceof Spanned) {
+            Spanned spanned = (Spanned) charSequence2;
+            if (AbstractC7948.m13430(spanned, CharacterStyle.class)) {
+                CharacterStyle[] characterStyleArr = (CharacterStyle[]) spanned.getSpans(0, charSequence2.length(), CharacterStyle.class);
+                if (characterStyleArr != null && characterStyleArr.length != 0) {
+                    SpannableString spannableString = null;
+                    for (CharacterStyle characterStyle : characterStyleArr) {
+                        if (!(characterStyle instanceof MetricAffectingSpan)) {
+                            if (spannableString == null) {
+                                spannableString = new SpannableString(charSequence2);
+                            }
+                            spannableString.removeSpan(characterStyle);
+                        }
+                    }
+                    if (spannableString != null) {
+                        charSequence2 = spannableString;
+                    }
+                }
+            }
         }
-        C7941 c7941 = (C7941) obj;
-        return this.f21989 == c7941.f21989 && this.f21988 == c7941.f21988 && this.f21987 == c7941.f21987;
+        this.f21982 = charSequence2;
+        return charSequence2;
     }
 
-    public final int hashCode() {
-        return Boolean.hashCode(this.f21987) + AbstractC0053.m143(this.f21988, Integer.hashCode(this.f21989) * 31, 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("BidiRun(start=");
-        sb.append(this.f21989);
-        sb.append(", end=");
-        sb.append(this.f21988);
-        sb.append(", isRtl=");
-        return AbstractC0053.m150(sb, this.f21987, ')');
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final BoringLayout.Metrics m13428() {
+        if (!this.f21983) {
+            TextDirectionHeuristic textDirectionHeuristicM13436 = AbstractC7949.m13436(this.f21979);
+            int i = Build.VERSION.SDK_INT;
+            CharSequence charSequence = this.f21981;
+            TextPaint textPaint = this.f21980;
+            this.f21976 = i >= 33 ? BoringLayout.isBoring(charSequence, textPaint, textDirectionHeuristicM13436, true, null) : !textDirectionHeuristicM13436.isRtl(charSequence, 0, charSequence.length()) ? BoringLayout.isBoring(charSequence, textPaint, null) : null;
+            this.f21983 = true;
+        }
+        return this.f21976;
     }
 }

@@ -1,15 +1,15 @@
 package kotlin.reflect.jvm.internal.impl.load.java;
 
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
-import kotlin.jvm.internal.AbstractC4384;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
+import kotlin.jvm.internal.AbstractC4385;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SpecialGenericSignatures$TypeSafeBarrierDescription {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ SpecialGenericSignatures$TypeSafeBarrierDescription[] $VALUES;
     private final Object defaultValue;
     public static final SpecialGenericSignatures$TypeSafeBarrierDescription NULL = new SpecialGenericSignatures$TypeSafeBarrierDescription("NULL", 0, null);
@@ -17,7 +17,7 @@ public class SpecialGenericSignatures$TypeSafeBarrierDescription {
     public static final SpecialGenericSignatures$TypeSafeBarrierDescription FALSE = new SpecialGenericSignatures$TypeSafeBarrierDescription("FALSE", 2, Boolean.FALSE);
     public static final SpecialGenericSignatures$TypeSafeBarrierDescription MAP_GET_OR_DEFAULT = new SpecialGenericSignatures$TypeSafeBarrierDescription("MAP_GET_OR_DEFAULT", 3) { // from class: kotlin.reflect.jvm.internal.impl.load.java.SpecialGenericSignatures$TypeSafeBarrierDescription.MAP_GET_OR_DEFAULT
         {
-            AbstractC4384 abstractC4384 = null;
+            AbstractC4385 abstractC4385 = null;
         }
     };
 
@@ -28,7 +28,7 @@ public class SpecialGenericSignatures$TypeSafeBarrierDescription {
     static {
         SpecialGenericSignatures$TypeSafeBarrierDescription[] specialGenericSignatures$TypeSafeBarrierDescriptionArr$values = $values();
         $VALUES = specialGenericSignatures$TypeSafeBarrierDescriptionArr$values;
-        $ENTRIES = AbstractC4363.m8876(specialGenericSignatures$TypeSafeBarrierDescriptionArr$values);
+        $ENTRIES = AbstractC4364.m8866(specialGenericSignatures$TypeSafeBarrierDescriptionArr$values);
     }
 
     private SpecialGenericSignatures$TypeSafeBarrierDescription(String str, int i, Object obj) {
@@ -43,7 +43,7 @@ public class SpecialGenericSignatures$TypeSafeBarrierDescription {
         return (SpecialGenericSignatures$TypeSafeBarrierDescription[]) $VALUES.clone();
     }
 
-    public /* synthetic */ SpecialGenericSignatures$TypeSafeBarrierDescription(String str, int i, Object obj, AbstractC4384 abstractC4384) {
+    public /* synthetic */ SpecialGenericSignatures$TypeSafeBarrierDescription(String str, int i, Object obj, AbstractC4385 abstractC4385) {
         this(str, i, obj);
     }
 }

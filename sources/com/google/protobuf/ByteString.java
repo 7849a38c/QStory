@@ -22,32 +22,32 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import org.slf4j.Marker;
-import p007.AbstractC6136;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class ByteString implements Iterable<Byte>, Serializable {
     static final int CONCATENATE_BY_COPY_SIZE = 128;
-    public static final ByteString EMPTY = new LiteralByteString(AbstractC3401.f11052);
+    public static final ByteString EMPTY = new LiteralByteString(AbstractC3402.f11057);
     static final int MAX_READ_FROM_CHUNK_SIZE = 8192;
     static final int MIN_READ_FROM_CHUNK_SIZE = 256;
     private static final int UNSIGNED_BYTE_MASK = 255;
     private static final Comparator<ByteString> UNSIGNED_LEXICOGRAPHICAL_COMPARATOR;
-    private static final InterfaceC3471 byteArrayCopier;
+    private static final InterfaceC3472 byteArrayCopier;
     private static final long serialVersionUID = 1;
     private int hash = 0;
 
     static {
-        byteArrayCopier = AbstractC3546.m7799() ? new C3472(1) : new C3472(0);
-        UNSIGNED_LEXICOGRAPHICAL_COMPARATOR = new C3536(0);
+        byteArrayCopier = AbstractC3547.m7786() ? new C3473(1) : new C3473(0);
+        UNSIGNED_LEXICOGRAPHICAL_COMPARATOR = new C3537(0);
     }
 
     private static ByteString balancedConcat(Iterator<ByteString> it, int i) {
         if (i < 1) {
             Locale locale = Locale.ROOT;
-            C5919.m11249(AbstractC0053.m161(i, "length (", ") must be >= 1"));
+            C5925.m11310(AbstractC0053.m162(i, "length (", ") must be >= 1"));
             return null;
         }
         if (i == 1) {
@@ -60,9 +60,9 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     public static void checkIndex(int i, int i2) {
         if (((i2 - (i + 1)) | i) < 0) {
             if (i >= 0) {
-                throw new ArrayIndexOutOfBoundsException(AbstractC6136.m11559(i, i2, "Index > length: ", ", "));
+                throw new ArrayIndexOutOfBoundsException(AbstractC6183.m11591(i, i2, "Index > length: ", ", "));
             }
-            throw new ArrayIndexOutOfBoundsException(AbstractC6136.m11556(i, "Index < 0: "));
+            throw new ArrayIndexOutOfBoundsException(AbstractC6183.m11588(i, "Index < 0: "));
         }
     }
 
@@ -72,14 +72,14 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
             return i4;
         }
         if (i < 0) {
-            C7546.m12743(AbstractC0053.m161(i, "Beginning index: ", " < 0"));
+            C7547.m12772(AbstractC0053.m162(i, "Beginning index: ", " < 0"));
             return 0;
         }
         if (i2 < i) {
-            C7546.m12743(AbstractC6136.m11559(i, i2, "Beginning index larger than ending index: ", ", "));
+            C7547.m12772(AbstractC6183.m11591(i, i2, "Beginning index larger than ending index: ", ", "));
             return 0;
         }
-        C7546.m12743(AbstractC6136.m11559(i2, i3, "End index: ", " >= "));
+        C7547.m12772(AbstractC6183.m11591(i2, i3, "End index: ", " >= "));
         return 0;
     }
 
@@ -99,7 +99,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     }
 
     public static ByteString copyFromUtf8(String str) {
-        return str.isEmpty() ? EMPTY : new LiteralByteString(str.getBytes(AbstractC3401.f11054));
+        return str.isEmpty() ? EMPTY : new LiteralByteString(str.getBytes(AbstractC3402.f11059));
     }
 
     public static final ByteString empty() {
@@ -111,19 +111,19 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         if (iHexDigit != -1) {
             return iHexDigit;
         }
-        StringBuilder sbM11550 = AbstractC6136.m11550("Invalid hexString ", str, " must only contain [0-9a-fA-F] but contained ");
-        sbM11550.append(str.charAt(i));
-        sbM11550.append(" at index ");
-        sbM11550.append(i);
-        throw new NumberFormatException(sbM11550.toString());
+        StringBuilder sbM11585 = AbstractC6183.m11585("Invalid hexString ", str, " must only contain [0-9a-fA-F] but contained ");
+        sbM11585.append(str.charAt(i));
+        sbM11585.append(" at index ");
+        sbM11585.append(i);
+        throw new NumberFormatException(sbM11585.toString());
     }
 
     public static ByteString fromHex(String str) {
         if (str.length() % 2 != 0) {
-            StringBuilder sbM11550 = AbstractC6136.m11550("Invalid hexString ", str, " of length ");
-            sbM11550.append(str.length());
-            sbM11550.append(" must be even.");
-            throw new NumberFormatException(sbM11550.toString());
+            StringBuilder sbM11585 = AbstractC6183.m11585("Invalid hexString ", str, " of length ");
+            sbM11585.append(str.length());
+            sbM11585.append(" must be even.");
+            throw new NumberFormatException(sbM11585.toString());
         }
         int length = str.length() / 2;
         byte[] bArr = new byte[length];
@@ -147,12 +147,12 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         return c - 'W';
     }
 
-    public static C3469 newCodedBuilder(int i) {
-        return new C3469(i);
+    public static C3470 newCodedBuilder(int i) {
+        return new C3470(i);
     }
 
-    public static C3468 newOutput() {
-        return new C3468(128);
+    public static C3469 newOutput() {
+        return new C3469(128);
     }
 
     private static ByteString readChunk(InputStream inputStream, int i) throws IOException {
@@ -204,7 +204,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     }
 
     private String truncateAndEscapeForDisplay() {
-        return size() <= 50 ? AbstractC3412.m7527(toByteArray()) : AbstractC3412.m7527(substring(0, 47).toByteArray()).concat("...");
+        return size() <= 50 ? AbstractC3413.m7514(toByteArray()) : AbstractC3413.m7514(substring(0, 47).toByteArray()).concat("...");
     }
 
     public static Comparator<ByteString> unsignedLexicographicalComparator() {
@@ -212,24 +212,24 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     }
 
     public static ByteString wrap(ByteBuffer byteBuffer, boolean z) throws InvalidProtocolBufferException {
-        boolean zM7539;
+        boolean zM7526;
         if (byteBuffer.remaining() == 0) {
             return EMPTY;
         }
         if (z) {
-            AbstractC3412 abstractC3412 = AbstractC3723.f11538;
+            AbstractC3413 abstractC3413 = AbstractC3724.f11543;
             int iPosition = byteBuffer.position();
             int iRemaining = byteBuffer.remaining() + iPosition;
             if (byteBuffer.hasArray()) {
                 int iArrayOffset = byteBuffer.arrayOffset();
-                zM7539 = abstractC3412.mo7545(iPosition + iArrayOffset, byteBuffer.array(), iArrayOffset + iRemaining);
+                zM7526 = abstractC3413.mo7532(iPosition + iArrayOffset, byteBuffer.array(), iArrayOffset + iRemaining);
             } else if (byteBuffer.isDirect()) {
-                zM7539 = abstractC3412.mo7544(byteBuffer, iPosition, iRemaining);
+                zM7526 = abstractC3413.mo7531(byteBuffer, iPosition, iRemaining);
             } else {
-                abstractC3412.getClass();
-                zM7539 = AbstractC3412.m7539(byteBuffer, iPosition, iRemaining);
+                abstractC3413.getClass();
+                zM7526 = AbstractC3413.m7526(byteBuffer, iPosition, iRemaining);
             }
-            if (!zM7539) {
+            if (!zM7526) {
                 throw InvalidProtocolBufferException.invalidUtf8();
             }
         }
@@ -325,10 +325,10 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     @Override // java.lang.Iterable
     /* JADX INFO: renamed from: iterator, reason: merged with bridge method [inline-methods] */
     public Iterator<Byte> iterator2() {
-        return new C3539(this);
+        return new C3540(this);
     }
 
-    public abstract AbstractC3473 newCodedInput();
+    public abstract AbstractC3474 newCodedInput();
 
     public abstract InputStream newInput();
 
@@ -353,7 +353,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     public final byte[] toByteArray() {
         int size = size();
         if (size == 0) {
-            return AbstractC3401.f11052;
+            return AbstractC3402.f11057;
         }
         byte[] bArr = new byte[size];
         copyToInternal(bArr, 0, 0, size);
@@ -370,16 +370,16 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         sb.append(" size=");
         sb.append(size);
         sb.append(" contents=\"");
-        return AbstractC0053.m146(sb, strTruncateAndEscapeForDisplay, "\">");
+        return AbstractC0053.m151(sb, strTruncateAndEscapeForDisplay, "\">");
     }
 
     public abstract String toStringInternal(Charset charset);
 
     public final String toStringUtf8() {
-        return toString(AbstractC3401.f11054);
+        return toString(AbstractC3402.f11059);
     }
 
-    public abstract void writeTo(AbstractC3538 abstractC3538);
+    public abstract void writeTo(AbstractC3539 abstractC3539);
 
     public abstract void writeTo(OutputStream outputStream);
 
@@ -392,13 +392,13 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
 
     public abstract void writeToInternal(OutputStream outputStream, int i, int i2);
 
-    public abstract void writeToReverse(AbstractC3538 abstractC3538);
+    public abstract void writeToReverse(AbstractC3539 abstractC3539);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class LeafByteString extends ByteString {
         private static final long serialVersionUID = 1;
 
-        public /* synthetic */ LeafByteString(C3539 c3539) {
+        public /* synthetic */ LeafByteString(C3540 c3540) {
             this();
         }
 
@@ -420,19 +420,19 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         }
 
         @Override // com.google.protobuf.ByteString
-        public void writeToReverse(AbstractC3538 abstractC3538) {
-            writeTo(abstractC3538);
+        public void writeToReverse(AbstractC3539 abstractC3539) {
+            writeTo(abstractC3539);
         }
 
         private LeafByteString() {
         }
     }
 
-    public static C3468 newOutput(int i) {
-        return new C3468(i);
+    public static C3469 newOutput(int i) {
+        return new C3469(i);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class BoundedByteString extends LeafByteString {
         private static final long serialVersionUID = 1;
         private final byte[] bytes;
@@ -489,7 +489,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
             }
             int i3 = i + i2;
             if (i3 > byteString.size()) {
-                C7546.m12747(AbstractC0053.m151(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
+                C7547.m12776(AbstractC0053.m149(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
                 return false;
             }
             if (byteString instanceof LiteralByteString) {
@@ -513,12 +513,12 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         public boolean isValidUtf8() {
             byte[] bArr = this.bytes;
             int i = this.offset;
-            return AbstractC3723.f11538.mo7545(i, bArr, this.length + i);
+            return AbstractC3724.f11543.mo7532(i, bArr, this.length + i);
         }
 
         @Override // com.google.protobuf.ByteString
-        public AbstractC3473 newCodedInput() {
-            return AbstractC3473.m7707(this.bytes, this.offset, this.length, true);
+        public AbstractC3474 newCodedInput() {
+            return AbstractC3474.m7694(this.bytes, this.offset, this.length, true);
         }
 
         @Override // com.google.protobuf.ByteString
@@ -528,7 +528,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
 
         @Override // com.google.protobuf.ByteString
         public int partialHash(int i, int i2, int i3) {
-            return AbstractC3401.m7514(i, this.bytes, this.offset + i2, i3);
+            return AbstractC3402.m7501(i, this.bytes, this.offset + i2, i3);
         }
 
         @Override // com.google.protobuf.ByteString
@@ -552,8 +552,8 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         }
 
         @Override // com.google.protobuf.ByteString
-        public void writeTo(AbstractC3538 abstractC3538) {
-            abstractC3538.mo7699(this.offset, this.bytes, this.length);
+        public void writeTo(AbstractC3539 abstractC3539) {
+            abstractC3539.mo7686(this.offset, this.bytes, this.length);
         }
 
         @Override // com.google.protobuf.ByteString
@@ -567,7 +567,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class LiteralByteString extends LeafByteString {
         private static final long serialVersionUID = 1;
         private final byte[] bytes;
@@ -615,7 +615,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
             }
             int i3 = i + i2;
             if (i3 > byteString.size()) {
-                C7546.m12747(AbstractC0053.m151(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
+                C7547.m12776(AbstractC0053.m149(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
                 return false;
             }
             if (byteString instanceof LiteralByteString) {
@@ -636,12 +636,12 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         @Override // com.google.protobuf.ByteString
         public boolean isValidUtf8() {
             byte[] bArr = this.bytes;
-            return AbstractC3723.f11538.mo7545(0, bArr, bArr.length);
+            return AbstractC3724.f11543.mo7532(0, bArr, bArr.length);
         }
 
         @Override // com.google.protobuf.ByteString
-        public AbstractC3473 newCodedInput() {
-            return AbstractC3473.m7707(this.bytes, 0, size(), true);
+        public AbstractC3474 newCodedInput() {
+            return AbstractC3474.m7694(this.bytes, 0, size(), true);
         }
 
         @Override // com.google.protobuf.ByteString
@@ -651,7 +651,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
 
         @Override // com.google.protobuf.ByteString
         public int partialHash(int i, int i2, int i3) {
-            return AbstractC3401.m7514(i, this.bytes, i2, i3);
+            return AbstractC3402.m7501(i, this.bytes, i2, i3);
         }
 
         @Override // com.google.protobuf.ByteString
@@ -671,8 +671,8 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         }
 
         @Override // com.google.protobuf.ByteString
-        public void writeTo(AbstractC3538 abstractC3538) {
-            abstractC3538.mo7699(0, this.bytes, size());
+        public void writeTo(AbstractC3539 abstractC3539) {
+            abstractC3539.mo7686(0, this.bytes, size());
         }
 
         @Override // com.google.protobuf.ByteString
@@ -704,10 +704,10 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         }
         int i3 = i + i2;
         checkRange(i, i3, bArr.length);
-        if (z && !AbstractC3723.f11538.mo7545(i, bArr, i3)) {
+        if (z && !AbstractC3724.f11543.mo7532(i, bArr, i3)) {
             throw InvalidProtocolBufferException.invalidUtf8();
         }
-        return new LiteralByteString(byteArrayCopier.mo7702(i, bArr, i2));
+        return new LiteralByteString(byteArrayCopier.mo7689(i, bArr, i2));
     }
 
     public static ByteString copyFrom(byte[] bArr) {
@@ -770,7 +770,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
 
     public static ByteString wrap(byte[] bArr, int i, int i2, boolean z) throws InvalidProtocolBufferException {
         if (z) {
-            if (!AbstractC3723.f11538.mo7545(i, bArr, i + i2)) {
+            if (!AbstractC3724.f11543.mo7532(i, bArr, i + i2)) {
                 throw InvalidProtocolBufferException.invalidUtf8();
             }
         }
@@ -789,7 +789,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         if (bArr.length == 0) {
             return EMPTY;
         }
-        if (z && !AbstractC3723.f11538.mo7545(0, bArr, bArr.length)) {
+        if (z && !AbstractC3724.f11543.mo7532(0, bArr, bArr.length)) {
             throw InvalidProtocolBufferException.invalidUtf8();
         }
         return new LiteralByteString(bArr);

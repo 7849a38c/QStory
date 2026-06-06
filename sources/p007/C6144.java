@@ -1,68 +1,76 @@
 package p007;
 
-import android.graphics.drawable.GradientDrawable;
-import android.view.View;
-import android.view.ViewStub;
-import android.widget.Switch;
-import android.widget.TextView;
-import com.bumptech.glide.AbstractC3056;
-import com.davemorrissey.labs.subscaleview.R;
-import p026.AbstractC6293;
+import io.ktor.client.plugins.AbstractC3933;
+import java.nio.charset.Charset;
+import kotlin.jvm.internal.AbstractC4395;
+import kotlin.text.AbstractC5139;
+import kotlin.text.Regex;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世兰子哲苏楪.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C6144 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final TextView f16744;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final ViewStub f16745;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Switch f16746;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final TextView f16747;
+    public final String[] f16860;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final TextView f16748;
+    public final String f16861;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final View f16749;
+    public final String f16862;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public String f16750;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final Regex f16859 = new Regex("([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)/([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)");
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final TextView f16751;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final Regex f16858 = new Regex(";\\s*(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)=(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)|\"([^\"]*)\"))?");
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final TextView f16752;
+    public C6144(String str, String str2, String str3, String[] strArr) {
+        str.getClass();
+        strArr.getClass();
+        this.f16862 = str;
+        this.f16861 = str2;
+        this.f16860 = strArr;
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public AbstractC6293 f16753;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static Charset m11529(C6144 c6144) {
+        String str;
+        String[] strArr = c6144.f16860;
+        int i = 0;
+        int iM8307 = AbstractC3933.m8307(0, strArr.length - 1, 2);
+        if (iM8307 < 0) {
+            str = null;
+            break;
+        }
+        while (!AbstractC5139.m10130(strArr[i], "charset")) {
+            if (i == iM8307) {
+                str = null;
+                break;
+            }
+            i += 2;
+        }
+        str = strArr[i + 1];
+        if (str == null) {
+            return null;
+        }
+        try {
+            return Charset.forName(str);
+        } catch (IllegalArgumentException unused) {
+            return null;
+        }
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public GradientDrawable f16754;
+    public final boolean equals(Object obj) {
+        return (obj instanceof C6144) && AbstractC4395.m8907(((C6144) obj).f16862, this.f16862);
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final TextView f16755;
+    public final int hashCode() {
+        return this.f16862.hashCode();
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public View f16756;
-
-    public C6144(View view) {
-        AbstractC3056.m6668(-3937690364258026919L);
-        this.f16749 = view;
-        this.f16748 = (TextView) view.findViewById(R.id.item_left_text);
-        this.f16747 = (TextView) view.findViewById(R.id.item_left_tips_text);
-        this.f16746 = (Switch) view.findViewById(R.id.common_item_switch);
-        this.f16745 = (ViewStub) view.findViewById(R.id.limit_layout_view_stub);
-        this.f16744 = (TextView) view.findViewById(R.id.base_item_left_text);
-        this.f16752 = (TextView) view.findViewById(R.id.base_item_left_tips_text);
-        this.f16751 = (TextView) view.findViewById(R.id.dir_item_left_text);
-        this.f16755 = (TextView) view.findViewById(R.id.group_name_text);
+    public final String toString() {
+        return this.f16862;
     }
 }

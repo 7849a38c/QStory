@@ -1,7 +1,7 @@
 package com.android.dx.dex.code;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.SourcePosition;
@@ -10,9 +10,9 @@ import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import com.android.dx.util.TwoColumnOutput;
 import java.util.BitSet;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class DalvInsn {
     private int address;
@@ -22,15 +22,15 @@ public abstract class DalvInsn {
 
     public DalvInsn(Dop dop, SourcePosition sourcePosition, RegisterSpecList registerSpecList) {
         if (dop == null) {
-            C2632.m5298("opcode == null");
+            C2633.m5343("opcode == null");
             throw null;
         }
         if (sourcePosition == null) {
-            C2632.m5298("position == null");
+            C2633.m5343("position == null");
             throw null;
         }
         if (registerSpecList == null) {
-            C2632.m5298("registers == null");
+            C2633.m5343("registers == null");
             throw null;
         }
         this.address = -1;
@@ -91,7 +91,7 @@ public abstract class DalvInsn {
         if (i >= 0) {
             return i;
         }
-        C2632.m5294("address not yet known");
+        C2633.m5339("address not yet known");
         return 0;
     }
 
@@ -163,10 +163,10 @@ public abstract class DalvInsn {
         if (strListingString0 == null) {
             return null;
         }
-        StringBuilder sbM149 = AbstractC0053.m149(str);
-        sbM149.append(identifierString());
-        sbM149.append(": ");
-        String string = sbM149.toString();
+        StringBuilder sbM140 = AbstractC0053.m140(str);
+        sbM140.append(identifierString());
+        sbM140.append(": ");
+        String string = sbM140.toString();
         int length = string.length();
         return TwoColumnOutput.toString(string, length, "", strListingString0, i == 0 ? strListingString0.length() : i - length);
     }
@@ -177,7 +177,7 @@ public abstract class DalvInsn {
         if (i >= 0) {
             this.address = i;
         } else {
-            C5919.m11249("address < 0");
+            C5925.m11310("address < 0");
         }
     }
 

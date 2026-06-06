@@ -12,84 +12,84 @@ import android.widget.TextView;
 import androidx.appcompat.widget.Toolbar;
 import androidx.compose.animation.C0426;
 import com.davemorrissey.labs.subscaleview.R;
-import com.google.android.material.internal.AbstractC3159;
+import com.google.android.material.internal.AbstractC3160;
+import io.ktor.client.plugins.AbstractC3933;
 import java.util.ArrayList;
 import java.util.Collections;
-import kotlin.reflect.jvm.internal.AbstractC5061;
-import p053.AbstractC6560;
-import p268.AbstractC8266;
-import p305.C8648;
-import p305.C8651;
-import p314.AbstractC8669;
+import p034.AbstractC6344;
+import p268.AbstractC8267;
+import p305.C8640;
+import p305.C8643;
+import p314.AbstractC8661;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialToolbar extends Toolbar {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
-    public static final ImageView.ScaleType[] f9942 = {ImageView.ScaleType.MATRIX, ImageView.ScaleType.FIT_XY, ImageView.ScaleType.FIT_START, ImageView.ScaleType.FIT_CENTER, ImageView.ScaleType.FIT_END, ImageView.ScaleType.CENTER, ImageView.ScaleType.CENTER_CROP, ImageView.ScaleType.CENTER_INSIDE};
+    public static final ImageView.ScaleType[] f9947 = {ImageView.ScaleType.MATRIX, ImageView.ScaleType.FIT_XY, ImageView.ScaleType.FIT_START, ImageView.ScaleType.FIT_CENTER, ImageView.ScaleType.FIT_END, ImageView.ScaleType.CENTER, ImageView.ScaleType.CENTER_CROP, ImageView.ScaleType.CENTER_INSIDE};
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
-    public boolean f9943;
+    public boolean f9948;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
-    public boolean f9944;
+    public boolean f9949;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲兰世楪, reason: contains not printable characters */
-    public Boolean f9945;
+    public Boolean f9950;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
-    public ImageView.ScaleType f9946;
+    public ImageView.ScaleType f9951;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-    public Integer f9947;
+    public Integer f9952;
 
     public MaterialToolbar(Context context, AttributeSet attributeSet) {
-        super(AbstractC8266.m13812(context, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar), attributeSet, 0);
+        super(AbstractC8267.m13829(context, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar), attributeSet, 0);
         Context context2 = getContext();
-        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8669.f24423, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar, new int[0]);
-        if (typedArrayM7195.hasValue(2)) {
-            setNavigationIconTint(typedArrayM7195.getColor(2, -1));
+        TypedArray typedArrayM7182 = AbstractC3160.m7182(context2, attributeSet, AbstractC8661.f24414, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar, new int[0]);
+        if (typedArrayM7182.hasValue(2)) {
+            setNavigationIconTint(typedArrayM7182.getColor(2, -1));
         }
-        this.f9944 = typedArrayM7195.getBoolean(6, false);
-        this.f9943 = typedArrayM7195.getBoolean(5, false);
-        int i = typedArrayM7195.getInt(1, -1);
+        this.f9949 = typedArrayM7182.getBoolean(6, false);
+        this.f9948 = typedArrayM7182.getBoolean(5, false);
+        int i = typedArrayM7182.getInt(1, -1);
         if (i >= 0) {
-            ImageView.ScaleType[] scaleTypeArr = f9942;
+            ImageView.ScaleType[] scaleTypeArr = f9947;
             if (i < scaleTypeArr.length) {
-                this.f9946 = scaleTypeArr[i];
+                this.f9951 = scaleTypeArr[i];
             }
         }
-        if (typedArrayM7195.hasValue(0)) {
-            this.f9945 = Boolean.valueOf(typedArrayM7195.getBoolean(0, false));
+        if (typedArrayM7182.hasValue(0)) {
+            this.f9950 = Boolean.valueOf(typedArrayM7182.getBoolean(0, false));
         }
-        typedArrayM7195.recycle();
-        C8648 c8648M14301 = C8648.m14303(context2, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar).m14301();
+        typedArrayM7182.recycle();
+        C8640 c8640M14319 = C8640.m14321(context2, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar).m14319();
         Drawable background = getBackground();
-        ColorStateList colorStateListValueOf = background == null ? ColorStateList.valueOf(0) : AbstractC5061.m10038(background);
+        ColorStateList colorStateListValueOf = background == null ? ColorStateList.valueOf(0) : AbstractC3933.m8320(background);
         if (colorStateListValueOf != null) {
-            C8651 c8651 = new C8651(c8648M14301);
-            c8651.m14323(colorStateListValueOf);
-            c8651.m14320(context2);
-            c8651.m14322(getElevation());
-            setBackground(c8651);
+            C8643 c8643 = new C8643(c8640M14319);
+            c8643.m14341(colorStateListValueOf);
+            c8643.m14338(context2);
+            c8643.m14340(getElevation());
+            setBackground(c8643);
         }
     }
 
     public ImageView.ScaleType getLogoScaleType() {
-        return this.f9946;
+        return this.f9951;
     }
 
     public Integer getNavigationIconTint() {
-        return this.f9947;
+        return this.f9952;
     }
 
     @Override // androidx.appcompat.widget.Toolbar, android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
         Drawable background = getBackground();
-        if (background instanceof C8651) {
-            AbstractC6560.m12000(this, (C8651) background);
+        if (background instanceof C8643) {
+            AbstractC6344.m11869(this, (C8643) background);
         }
     }
 
@@ -98,14 +98,14 @@ public class MaterialToolbar extends Toolbar {
         ImageView imageView;
         Drawable drawable;
         super.onLayout(z, i, i2, i3, i4);
-        C0426 c0426 = AbstractC3159.f10508;
+        C0426 c0426 = AbstractC3160.f10513;
         int i5 = 0;
         ImageView imageView2 = null;
-        if (this.f9944 || this.f9943) {
-            ArrayList arrayListM7196 = AbstractC3159.m7196(this, getTitle());
-            TextView textView = arrayListM7196.isEmpty() ? null : (TextView) Collections.min(arrayListM7196, c0426);
-            ArrayList arrayListM71962 = AbstractC3159.m7196(this, getSubtitle());
-            TextView textView2 = arrayListM71962.isEmpty() ? null : (TextView) Collections.max(arrayListM71962, c0426);
+        if (this.f9949 || this.f9948) {
+            ArrayList arrayListM7183 = AbstractC3160.m7183(this, getTitle());
+            TextView textView = arrayListM7183.isEmpty() ? null : (TextView) Collections.min(arrayListM7183, c0426);
+            ArrayList arrayListM71832 = AbstractC3160.m7183(this, getSubtitle());
+            TextView textView2 = arrayListM71832.isEmpty() ? null : (TextView) Collections.max(arrayListM71832, c0426);
             if (textView != null || textView2 != null) {
                 int measuredWidth = getMeasuredWidth();
                 int i6 = measuredWidth / 2;
@@ -123,11 +123,11 @@ public class MaterialToolbar extends Toolbar {
                     }
                 }
                 Pair pair = new Pair(Integer.valueOf(paddingLeft), Integer.valueOf(paddingRight));
-                if (this.f9944 && textView != null) {
-                    m7014(textView, pair);
+                if (this.f9949 && textView != null) {
+                    m7001(textView, pair);
                 }
-                if (this.f9943 && textView2 != null) {
-                    m7014(textView2, pair);
+                if (this.f9948 && textView2 != null) {
+                    m7001(textView2, pair);
                 }
             }
         }
@@ -146,11 +146,11 @@ public class MaterialToolbar extends Toolbar {
             }
         }
         if (imageView2 != null) {
-            Boolean bool = this.f9945;
+            Boolean bool = this.f9950;
             if (bool != null) {
                 imageView2.setAdjustViewBounds(bool.booleanValue());
             }
-            ImageView.ScaleType scaleType = this.f9946;
+            ImageView.ScaleType scaleType = this.f9951;
             if (scaleType != null) {
                 imageView2.setScaleType(scaleType);
             }
@@ -161,37 +161,37 @@ public class MaterialToolbar extends Toolbar {
     public void setElevation(float f) {
         super.setElevation(f);
         Drawable background = getBackground();
-        if (background instanceof C8651) {
-            ((C8651) background).m14322(f);
+        if (background instanceof C8643) {
+            ((C8643) background).m14340(f);
         }
     }
 
     public void setLogoAdjustViewBounds(boolean z) {
-        Boolean bool = this.f9945;
+        Boolean bool = this.f9950;
         if (bool == null || bool.booleanValue() != z) {
-            this.f9945 = Boolean.valueOf(z);
+            this.f9950 = Boolean.valueOf(z);
             requestLayout();
         }
     }
 
     public void setLogoScaleType(ImageView.ScaleType scaleType) {
-        if (this.f9946 != scaleType) {
-            this.f9946 = scaleType;
+        if (this.f9951 != scaleType) {
+            this.f9951 = scaleType;
             requestLayout();
         }
     }
 
     @Override // androidx.appcompat.widget.Toolbar
     public void setNavigationIcon(Drawable drawable) {
-        if (drawable != null && this.f9947 != null) {
+        if (drawable != null && this.f9952 != null) {
             drawable = drawable.mutate();
-            drawable.setTint(this.f9947.intValue());
+            drawable.setTint(this.f9952.intValue());
         }
         super.setNavigationIcon(drawable);
     }
 
     public void setNavigationIconTint(int i) {
-        this.f9947 = Integer.valueOf(i);
+        this.f9952 = Integer.valueOf(i);
         Drawable navigationIcon = getNavigationIcon();
         if (navigationIcon != null) {
             setNavigationIcon(navigationIcon);
@@ -199,21 +199,21 @@ public class MaterialToolbar extends Toolbar {
     }
 
     public void setSubtitleCentered(boolean z) {
-        if (this.f9943 != z) {
-            this.f9943 = z;
+        if (this.f9948 != z) {
+            this.f9948 = z;
             requestLayout();
         }
     }
 
     public void setTitleCentered(boolean z) {
-        if (this.f9944 != z) {
-            this.f9944 = z;
+        if (this.f9949 != z) {
+            this.f9949 = z;
             requestLayout();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final void m7014(TextView textView, Pair pair) {
+    public final void m7001(TextView textView, Pair pair) {
         int measuredWidth = getMeasuredWidth();
         int measuredWidth2 = textView.getMeasuredWidth();
         int i = (measuredWidth / 2) - (measuredWidth2 / 2);

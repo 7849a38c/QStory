@@ -1,20 +1,20 @@
 package androidx.compose.foundation.gestures;
 
 import androidx.compose.ui.input.pointer.InterfaceC1633;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import p052.InterfaceC6551;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import p052.InterfaceC6552;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.gestures.TransformGestureDetectorKt$detectTransformGestures$2", f = "TransformGestureDetector.kt", l = {60, 62}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.gestures.TransformGestureDetectorKt$detectTransformGestures$2", f = "TransformGestureDetector.kt", l = {60, 62}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class TransformGestureDetectorKt$detectTransformGestures$2 extends RestrictedSuspendLambda implements InterfaceC6553 {
-    final /* synthetic */ InterfaceC6551 $onGesture;
+final class TransformGestureDetectorKt$detectTransformGestures$2 extends RestrictedSuspendLambda implements InterfaceC6554 {
+    final /* synthetic */ InterfaceC6552 $onGesture;
     final /* synthetic */ boolean $panZoomLock;
     float F$0;
     float F$1;
@@ -26,22 +26,22 @@ final class TransformGestureDetectorKt$detectTransformGestures$2 extends Restric
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public TransformGestureDetectorKt$detectTransformGestures$2(boolean z, InterfaceC6551 interfaceC6551, InterfaceC4356<? super TransformGestureDetectorKt$detectTransformGestures$2> interfaceC4356) {
-        super(2, interfaceC4356);
+    public TransformGestureDetectorKt$detectTransformGestures$2(boolean z, InterfaceC6552 interfaceC6552, InterfaceC4357<? super TransformGestureDetectorKt$detectTransformGestures$2> interfaceC4357) {
+        super(2, interfaceC4357);
         this.$panZoomLock = z;
-        this.$onGesture = interfaceC6551;
+        this.$onGesture = interfaceC6552;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        TransformGestureDetectorKt$detectTransformGestures$2 transformGestureDetectorKt$detectTransformGestures$2 = new TransformGestureDetectorKt$detectTransformGestures$2(this.$panZoomLock, this.$onGesture, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        TransformGestureDetectorKt$detectTransformGestures$2 transformGestureDetectorKt$detectTransformGestures$2 = new TransformGestureDetectorKt$detectTransformGestures$2(this.$panZoomLock, this.$onGesture, interfaceC4357);
         transformGestureDetectorKt$detectTransformGestures$2.L$0 = obj;
         return transformGestureDetectorKt$detectTransformGestures$2;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((TransformGestureDetectorKt$detectTransformGestures$2) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((TransformGestureDetectorKt$detectTransformGestures$2) create(interfaceC1633, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:16:0x0097, code lost:

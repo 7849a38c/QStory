@@ -3,20 +3,20 @@ package lin.xposed.hook.util.qq;
 import android.text.TextUtils;
 import androidx.compose.runtime.internal.C1245;
 import com.android.dx.io.Opcodes;
-import com.bumptech.glide.AbstractC3056;
 import java.util.HashMap;
-import p007.AbstractC6136;
-import p010.AbstractC6157;
-import p032.AbstractC6314;
-import p032.AbstractC6317;
-import p032.AbstractC6318;
-import p032.C6316;
+import p009.AbstractC6183;
+import p010.AbstractC6188;
+import p033.AbstractC6333;
+import p033.AbstractC6336;
+import p033.AbstractC6337;
+import p033.C6335;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class QQEmotionUtils {
     private static Object getIEmojiSpanService() {
-        return AbstractC6136.m11554(-3937658701759120807L);
+        return AbstractC6183.m11587(925);
     }
 
     private static String parseLocalSmallFace(int i) {
@@ -27,30 +27,30 @@ public class QQEmotionUtils {
         try {
             Object iEmojiSpanService = getIEmojiSpanService();
             if (iEmojiSpanService != null) {
-                C6316 c6316M11826 = C6316.m11826(iEmojiSpanService.getClass());
-                String strM6668 = AbstractC3056.m6668(-3937658435471148455L);
-                C1245 c1245 = c6316M11826.f17409;
-                c1245.f3617 = strM6668;
-                c1245.f3618 = new Class[]{cls, cls};
-                c1245.f3616 = String.class;
-                String str = (String) c6316M11826.m11828(iEmojiSpanService, Integer.valueOf(i), 1);
+                C6335 c6335M11854 = C6335.m11854(iEmojiSpanService.getClass());
+                String strM13972 = AbstractC8405.m13972(926);
+                C1245 c1245 = c6335M11854.f17458;
+                c1245.f3618 = strM13972;
+                c1245.f3619 = new Class[]{cls, cls};
+                c1245.f3617 = String.class;
+                String str = (String) c6335M11854.m11856(iEmojiSpanService, Integer.valueOf(i), 1);
                 if (TextUtils.isEmpty(str)) {
-                    throw new RuntimeException(AbstractC3056.m6668(-3937658246492587431L));
+                    throw new RuntimeException(AbstractC8405.m13972(927));
                 }
                 return str;
             }
         } catch (Exception e) {
-            String strM66682 = AbstractC3056.m6668(-3937658203542914471L);
-            String str2 = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM66682, e.toString(), e, true);
+            String strM139722 = AbstractC8405.m13972(928);
+            String str2 = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM139722, e.toString(), e, true);
         }
         try {
-            return String.valueOf(new char[]{20, (char) ((Integer) AbstractC6314.m11815(AbstractC6318.m11838(AbstractC3056.m6668(-3937658169183176103L)), cls, AbstractC3056.m6668(-3937657911485138343L), new Class[]{cls}).invoke(null, Integer.valueOf(i))).intValue()});
+            return String.valueOf(new char[]{20, (char) ((Integer) AbstractC6333.m11843(AbstractC6337.m11866(AbstractC8405.m13972(929)), cls, AbstractC8405.m13972(930), new Class[]{cls}).invoke(null, Integer.valueOf(i))).intValue()});
         } catch (Exception e2) {
-            String strM66683 = AbstractC3056.m6668(-3937657911485138343L);
-            String str3 = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM66683, e2.toString(), e2, true);
-            return AbstractC3056.m6668(-3937561979095614887L);
+            String strM139723 = AbstractC8405.m13972(930);
+            String str3 = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM139723, e2.toString(), e2, true);
+            return "";
         }
     }
 
@@ -58,47 +58,47 @@ public class QQEmotionUtils {
         try {
             Object iEmojiSpanService = getIEmojiSpanService();
             if (iEmojiSpanService != null) {
-                String strM6668 = AbstractC3056.m6668(-3937657821290825127L);
+                String strM13972 = AbstractC8405.m13972(933);
                 Class cls = Integer.TYPE;
                 Object[] objArr = {Integer.valueOf(i), Integer.valueOf(i2), Integer.valueOf(i3)};
-                HashMap map = AbstractC6314.f17407;
-                CharSequence charSequence = (CharSequence) AbstractC6314.m11815(iEmojiSpanService.getClass(), CharSequence.class, strM6668, new Class[]{cls, cls, cls}).invoke(iEmojiSpanService, objArr);
+                HashMap map = AbstractC6333.f17456;
+                CharSequence charSequence = (CharSequence) AbstractC6333.m11843(iEmojiSpanService.getClass(), CharSequence.class, strM13972, new Class[]{cls, cls, cls}).invoke(iEmojiSpanService, objArr);
                 if (TextUtils.isEmpty(charSequence)) {
-                    throw new RuntimeException(AbstractC3056.m6668(-3937658246492587431L));
+                    throw new RuntimeException(AbstractC8405.m13972(927));
                 }
                 return String.valueOf(charSequence);
             }
         } catch (Exception e) {
-            String strM66682 = AbstractC3056.m6668(-3937657709621675431L);
-            String str = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM66682, e.toString(), e, true);
+            String strM139722 = AbstractC8405.m13972(934);
+            String str = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM139722, e.toString(), e, true);
         }
         return String.valueOf(new char[]{20, (char) (i3 == 2 ? 511 : 255), (char) i2, (char) (i & Opcodes.CONST_METHOD_TYPE), 0});
     }
 
     private static String parseMarketSmallFaceElement(Object obj) {
         try {
-            String strM6668 = AbstractC3056.m6668(-3937657838470694311L);
+            String strM13972 = AbstractC8405.m13972(931);
             Class cls = Integer.TYPE;
-            int iIntValue = ((Integer) AbstractC6317.m11831(cls, strM6668, obj)).intValue();
-            return parseMarketSmallFace((16711680 & iIntValue) >>> 16, iIntValue & (-16711681), ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937657881420367271L), obj)).intValue());
+            int iIntValue = ((Integer) AbstractC6336.m11859(cls, strM13972, obj)).intValue();
+            return parseMarketSmallFace((16711680 & iIntValue) >>> 16, iIntValue & (-16711681), ((Integer) AbstractC6336.m11859(cls, AbstractC8405.m13972(932), obj)).intValue());
         } catch (Exception unused) {
-            return AbstractC3056.m6668(-3937561979095614887L);
+            return "";
         }
     }
 
     public static String smallFaceElementToStrCode(Object obj) {
         try {
-            int iIntValue = ((Integer) AbstractC6314.m11816(obj, AbstractC3056.m6668(-3937657589362591143L))).intValue();
+            int iIntValue = ((Integer) AbstractC6333.m11844(obj, AbstractC8405.m13972(935))).intValue();
             if (iIntValue == 1 || iIntValue == 2) {
-                return parseLocalSmallFace(((Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937657838470694311L), obj)).intValue());
+                return parseLocalSmallFace(((Integer) AbstractC6336.m11859(Integer.TYPE, AbstractC8405.m13972(931), obj)).intValue());
             }
-            return iIntValue == 4 ? parseMarketSmallFaceElement(obj) : AbstractC3056.m6668(-3937561979095614887L);
+            return iIntValue == 4 ? parseMarketSmallFaceElement(obj) : "";
         } catch (Exception e) {
-            String strM6668 = AbstractC3056.m6668(-3937657606542460327L);
-            String str = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM6668, e.toString(), e, true);
-            return AbstractC3056.m6668(-3937561979095614887L);
+            String strM13973 = AbstractC8405.m13973("喵喵喵呜喵呜呜喵~喵喵喵呜呜喵喵喵~喵喵喵呜喵呜喵呜~喵喵喵呜呜呜喵喵~喵喵喵喵呜呜喵喵~喵喵喵喵喵喵呜呜~喵喵喵喵呜呜呜呜");
+            String str = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM13973, e.toString(), e, true);
+            return "";
         }
     }
 }

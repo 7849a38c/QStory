@@ -9,12 +9,12 @@ import java.util.Arrays;
 import java.util.Date;
 import java.util.GregorianCalendar;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class dir {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final String[] f7820 = {"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
+    public static final String[] f7822 = {"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
 
     public static void invoke(Interpreter interpreter, CallStack callStack, String str) {
         try {
@@ -33,10 +33,10 @@ public class dir {
             }
             Arrays.sort(list);
             for (String str2 : list) {
-                StringBuilder sbM149 = AbstractC0053.m149(absolutePath);
-                sbM149.append(File.separator);
-                sbM149.append(str2);
-                File file = new File(sbM149.toString());
+                StringBuilder sbM140 = AbstractC0053.m140(absolutePath);
+                sbM140.append(File.separator);
+                sbM140.append(str2);
+                File file = new File(sbM140.toString());
                 StringBuilder sb = new StringBuilder();
                 sb.append(file.canRead() ? "r" : "-");
                 sb.append(file.canWrite() ? "w" : "-");
@@ -45,7 +45,7 @@ public class dir {
                 GregorianCalendar gregorianCalendar = new GregorianCalendar();
                 gregorianCalendar.setTime(date);
                 int i = gregorianCalendar.get(5);
-                sb.append(f7820[gregorianCalendar.get(2)] + " " + i);
+                sb.append(f7822[gregorianCalendar.get(2)] + " " + i);
                 if (i < 10) {
                     sb.append(" ");
                 }

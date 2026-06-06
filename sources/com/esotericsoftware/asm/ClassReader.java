@@ -19,7 +19,7 @@ import java.io.InputStream;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: loaded from: classes.dex */
 public class ClassReader {
@@ -36,7 +36,7 @@ public class ClassReader {
     public ClassReader(byte[] bArr, int i, int i2) {
         this.b = bArr;
         if (readShort(i + 6) > 52) {
-            C5919.m11245();
+            C5925.m11306();
             throw null;
         }
         int[] iArr = new int[readUnsignedShort(i + 8)];
@@ -2193,7 +2193,7 @@ public class ClassReader {
             throw r0
         L4b:
             java.lang.String r5 = "Class not found"
-            top.suzhelan.qstory.hook.item.C5919.m11246(r5)
+            top.suzhelan.qstory.hook.item.C5925.m11307(r5)
             r5 = 0
             return r5
         */
@@ -2284,7 +2284,7 @@ public class ClassReader {
             byte[] r8 = r14.b
             r12.<init>(r8, r1)
         L6e:
-            int r1 = p007.AbstractC6136.m11541(r10, r5, r9, r1)
+            int r1 = p009.AbstractC6183.m11574(r10, r5, r9, r1)
             int r8 = r1 + 2
             java.lang.String r1 = r14.readUTF8(r1, r2)
             r11 = r18

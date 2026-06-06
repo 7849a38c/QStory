@@ -1,90 +1,94 @@
 package com.alibaba.fastjson2.reader;
 
-import androidx.collection.C0276;
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.C2942;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.C2943;
 import java.lang.reflect.Type;
-import java.time.Instant;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.time.LocalTime;
 import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.Map;
-import p278.AbstractC8363;
+import java.util.Calendar;
+import p278.AbstractC8364;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子哲兰世楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子哲世苏楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2724 extends AbstractC8363 implements InterfaceC2787 {
+public final class C2724 extends AbstractC8364 implements InterfaceC2788 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C2724 f8291 = new C2724(null, null);
+    public static final C2724 f8292 = new C2724(null, null);
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        C2942 c2942 = abstractC2898.f9199;
-        boolean zMo6135 = abstractC2898.mo6135();
-        boolean z = this.f23070;
-        if (zMo6135) {
-            c2942.getClass();
-            long jMo6164 = abstractC2898.mo6164();
-            if (z) {
-                jMo6164 *= 1000;
+    public final Object mo5463(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        DateTimeFormatter dateTimeFormatterM13869;
+        boolean zMo6179 = abstractC2899.mo6179();
+        C2943 c2943 = abstractC2899.f9201;
+        boolean z = this.f23069;
+        if (!zMo6179) {
+            if (abstractC2899.mo6119()) {
+                return null;
             }
-            return Instant.ofEpochMilli(jMo6164);
+            long jMo6209 = abstractC2899.mo6209();
+            if (z) {
+                jMo6209 *= 1000;
+            } else {
+                c2943.getClass();
+            }
+            Calendar calendar = Calendar.getInstance();
+            calendar.setTimeInMillis(jMo6209);
+            return calendar;
         }
-        if (abstractC2898.mo6073()) {
+        if (this.f23070 != null && (dateTimeFormatterM13869 = m13869()) != null) {
+            String strMo6184 = abstractC2899.mo6184();
+            if (strMo6184.isEmpty()) {
+                return null;
+            }
+            long epochMilli = ZonedDateTime.of(LocalDateTime.parse(strMo6184, dateTimeFormatterM13869), c2943.m6409()).toInstant().toEpochMilli();
+            Calendar calendar2 = Calendar.getInstance();
+            calendar2.setTimeInMillis(epochMilli);
+            return calendar2;
+        }
+        long jM6204 = abstractC2899.m6204();
+        if (jM6204 == 0 && abstractC2899.f9196) {
             return null;
         }
-        if (this.f23071 == null || this.f23081 || this.f23068 || abstractC2898.mo6131()) {
-            return abstractC2898.mo6072();
-        }
-        String strMo6139 = abstractC2898.mo6139();
-        if (strMo6139.isEmpty()) {
-            return null;
-        }
-        if (!this.f23069 && !z) {
-            abstractC2898.m6061();
-            DateTimeFormatter dateTimeFormatterM13851 = m13851();
-            return !this.f23077 ? ZonedDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13851), LocalTime.MIN, c2942.m6351()).toInstant() : !this.f23067 ? ZonedDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6139, dateTimeFormatterM13851), c2942.m6351()).toInstant() : ZonedDateTime.of(LocalDateTime.parse(strMo6139, dateTimeFormatterM13851), c2942.m6351()).toInstant();
-        }
-        long j2 = Long.parseLong(strMo6139);
         if (z) {
-            j2 *= 1000;
+            jM6204 *= 1000;
         }
-        return Instant.ofEpochMilli(j2);
+        Calendar calendar3 = Calendar.getInstance();
+        calendar3.setTimeInMillis(jM6204);
+        return calendar3;
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Class mo5453() {
-        return Instant.class;
+    public final Class mo5498() {
+        return Calendar.class;
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        return abstractC2898.mo6072();
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final Object mo5462(Map map, long j) {
-        Number number = (Number) map.get("nano");
-        Number number2 = (Number) map.get("epochSecond");
-        if (number != null && number2 != null) {
-            return Instant.ofEpochSecond(number2.longValue(), number.longValue());
+    public final Object mo5467(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        boolean zMo6181 = abstractC2899.mo6181();
+        boolean z = this.f23069;
+        if (zMo6181) {
+            long jMo6209 = abstractC2899.mo6209();
+            if (z) {
+                jMo6209 *= 1000;
+            }
+            Calendar calendar = Calendar.getInstance();
+            calendar.setTimeInMillis(jMo6209);
+            return calendar;
         }
-        if (number2 != null) {
-            return Instant.ofEpochSecond(number2.longValue());
+        if (abstractC2899.mo6119()) {
+            return null;
         }
-        Number number3 = (Number) map.get("epochMilli");
-        if (number3 != null) {
-            return Instant.ofEpochMilli(number3.longValue());
+        long jM6204 = abstractC2899.m6204();
+        if (z) {
+            jM6204 *= 1000;
         }
-        C0276.m849("can not create instant.");
-        return null;
+        Calendar calendar2 = Calendar.getInstance();
+        calendar2.setTimeInMillis(jM6204);
+        return calendar2;
     }
 }

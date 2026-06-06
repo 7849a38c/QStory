@@ -2,47 +2,60 @@ package p371;
 
 import java.io.IOException;
 import java.io.StringWriter;
-import java.util.Locale;
+import java.util.HashMap;
+import java.util.HashSet;
 
-/* JADX INFO: renamed from: 飘花落叶言苏子哲兰世楪.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言苏子哲兰楪世.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C8965 extends AbstractC8967 {
+public final class C8965 extends AbstractC8969 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final int f25180;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final int f25181;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ int f25194;
+    public final HashMap f25183 = new HashMap();
 
-    @Override // p371.AbstractC8967
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean mo14546(int i, StringWriter stringWriter) throws IOException {
-        switch (this.f25194) {
-            case 0:
-                if (i < 32 || i > 127) {
-                    if (i > 65535) {
-                        char[] chars = Character.toChars(i);
-                        StringBuilder sb = new StringBuilder("\\u");
-                        String hexString = Integer.toHexString(chars[0]);
-                        Locale locale = Locale.ENGLISH;
-                        sb.append(hexString.toUpperCase(locale));
-                        sb.append("\\u");
-                        sb.append(Integer.toHexString(chars[1]).toUpperCase(locale));
-                        stringWriter.write(sb.toString());
-                    } else {
-                        stringWriter.write("\\u");
-                        char[] cArr = AbstractC8968.f25205;
-                        stringWriter.write(cArr[(i >> 12) & 15]);
-                        stringWriter.write(cArr[(i >> 8) & 15]);
-                        stringWriter.write(cArr[(i >> 4) & 15]);
-                        stringWriter.write(cArr[i & 15]);
-                    }
-                }
-                break;
-            default:
-                if (i >= 55296 && i <= 57343) {
-                    break;
-                }
-                break;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final HashSet f25182 = new HashSet();
+
+    public C8965(CharSequence[]... charSequenceArr) {
+        int i = Integer.MAX_VALUE;
+        int i2 = 0;
+        for (CharSequence[] charSequenceArr2 : charSequenceArr) {
+            this.f25183.put(charSequenceArr2[0].toString(), charSequenceArr2[1].toString());
+            this.f25182.add(Character.valueOf(charSequenceArr2[0].charAt(0)));
+            int length = charSequenceArr2[0].length();
+            i = length < i ? length : i;
+            if (length > i2) {
+                i2 = length;
+            }
         }
-        return true;
+        this.f25181 = i;
+        this.f25180 = i2;
+    }
+
+    @Override // p371.AbstractC8969
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final int mo11060(CharSequence charSequence, int i, StringWriter stringWriter) throws IOException {
+        if (!this.f25182.contains(Character.valueOf(charSequence.charAt(i)))) {
+            return 0;
+        }
+        int length = this.f25180;
+        if (i + length > charSequence.length()) {
+            length = charSequence.length() - i;
+        }
+        while (length >= this.f25181) {
+            String str = (String) this.f25183.get(charSequence.subSequence(i, i + length).toString());
+            if (str != null) {
+                stringWriter.write(str);
+                return length;
+            }
+            length--;
+        }
+        return 0;
     }
 }

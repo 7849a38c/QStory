@@ -3,20 +3,20 @@ package androidx.compose.ui.graphics;
 import android.graphics.Bitmap;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1610 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Bitmap f4718;
+    public final Bitmap f4719;
 
     public C1610(Bitmap bitmap) {
-        this.f4718 = bitmap;
+        this.f4719 = bitmap;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int m2965() {
-        Bitmap.Config config = this.f4718.getConfig();
+    public final int m2975() {
+        Bitmap.Config config = this.f4719.getConfig();
         config.getClass();
         if (config == Bitmap.Config.ALPHA_8) {
             return 1;

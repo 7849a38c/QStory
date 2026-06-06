@@ -1,33 +1,35 @@
 package p197;
 
-import android.text.SegmentFinder;
-import kotlin.reflect.jvm.internal.impl.types.C4870;
+import android.text.TextPaint;
+import p018.AbstractC6253;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7848 extends SegmentFinder {
+public final class C7848 extends AbstractC6253 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ C4870 f21412;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final TextPaint f21407;
 
-    public C7848(C4870 c4870) {
-        this.f21412 = c4870;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final CharSequence f21408;
+
+    public C7848(CharSequence charSequence, TextPaint textPaint) {
+        this.f21408 = charSequence;
+        this.f21407 = textPaint;
     }
 
-    public final int nextEndBoundary(int i) {
-        return this.f21412.mo8333(i);
+    @Override // p018.AbstractC6253
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    public final int mo11759(int i) {
+        CharSequence charSequence = this.f21408;
+        return this.f21407.getTextRunCursor(charSequence, 0, charSequence.length(), false, i, 2);
     }
 
-    public final int nextStartBoundary(int i) {
-        return this.f21412.mo8324(i);
-    }
-
-    public final int previousEndBoundary(int i) {
-        return this.f21412.mo8325(i);
-    }
-
-    public final int previousStartBoundary(int i) {
-        return this.f21412.mo8334(i);
+    @Override // p018.AbstractC6253
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
+    public final int mo11760(int i) {
+        CharSequence charSequence = this.f21408;
+        return this.f21407.getTextRunCursor(charSequence, 0, charSequence.length(), false, i, 0);
     }
 }

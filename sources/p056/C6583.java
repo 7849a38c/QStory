@@ -1,39 +1,39 @@
 package p056;
 
-import p007.AbstractC6136;
-import p089.InterfaceC7180;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
+import kotlin.LazyThreadSafetyMode;
+import p089.InterfaceC7181;
+import p089.InterfaceC7184;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子楪哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7180
-public final class C6583 implements InterfaceC6581 {
-    public static final C6584 Companion = new C6584();
+@InterfaceC7181
+public final class C6583 implements InterfaceC6582 {
+    public static final C6583 INSTANCE = new C6583();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f17963;
-
-    public /* synthetic */ C6583(String str) {
-        this.f17963 = str;
-    }
+    public static final /* synthetic */ InterfaceC5184 f17957 = AbstractC5187.m10215(LazyThreadSafetyMode.PUBLICATION, new C6631(27));
 
     public final boolean equals(Object obj) {
-        if (obj instanceof C6583) {
-            return this.f17963.equals(((C6583) obj).f17963);
-        }
-        return false;
+        return this == obj || (obj instanceof C6583);
     }
 
-    @Override // p056.InterfaceC6581
+    @Override // p056.InterfaceC6582
     public final String getValue() {
-        return this.f17963;
+        return "stopSequence";
     }
 
     public final int hashCode() {
-        return this.f17963.hashCode();
+        return 811533554;
+    }
+
+    public final InterfaceC7184 serializer() {
+        return (InterfaceC7184) f17957.getValue();
     }
 
     public final String toString() {
-        return AbstractC6136.m11558(')', "Other(value=", this.f17963);
+        return "StopSequence";
     }
 }

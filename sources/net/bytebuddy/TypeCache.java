@@ -18,7 +18,7 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class TypeCache<T> extends ReferenceQueue<ClassLoader> {
 
@@ -27,7 +27,7 @@ public class TypeCache<T> extends ReferenceQueue<ClassLoader> {
     protected final ConcurrentMap<StorageKey, ConcurrentMap<T, Object>> cache;
     protected final Sort sort;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class LookupKey {
 
         @MaybeNull
@@ -60,7 +60,7 @@ public class TypeCache<T> extends ReferenceQueue<ClassLoader> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Sort {
         WEAK { // from class: net.bytebuddy.TypeCache.Sort.1
             @Override // net.bytebuddy.TypeCache.Sort
@@ -99,7 +99,7 @@ public class TypeCache<T> extends ReferenceQueue<ClassLoader> {
         public abstract Object wrap(Class<?> cls);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class StorageKey extends WeakReference<ClassLoader> {
         private final int hashCode;
 
@@ -197,7 +197,7 @@ public class TypeCache<T> extends ReferenceQueue<ClassLoader> {
         return cls;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class WithInlineExpunction<S> extends TypeCache<S> {
         public WithInlineExpunction() {
             this(Sort.STRONG);
@@ -260,7 +260,7 @@ public class TypeCache<T> extends ReferenceQueue<ClassLoader> {
         return clsFindOrInsert;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SimpleKey {
         private transient /* synthetic */ int hashCode;
         private final Set<String> types;

@@ -5,14 +5,14 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
-import kotlin.jvm.internal.AbstractC4381;
-import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6564;
+import kotlin.jvm.internal.AbstractC4382;
+import kotlin.jvm.internal.AbstractC4395;
+import p054.InterfaceC6565;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0241 implements List, InterfaceC6564 {
+public final class C0241 implements List, InterfaceC6565 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public int f890;
@@ -116,7 +116,7 @@ public final class C0241 implements List, InterfaceC6564 {
             case 0:
                 int i3 = this.f890;
                 while (i2 < i3) {
-                    if (!AbstractC4394.m8917(list.get(i2), obj)) {
+                    if (!AbstractC4395.m8907(list.get(i2), obj)) {
                         i2++;
                     }
                     break;
@@ -125,7 +125,7 @@ public final class C0241 implements List, InterfaceC6564 {
             default:
                 int i4 = this.f890;
                 while (i2 < i4) {
-                    if (!AbstractC4394.m8917(list.get(i2), obj)) {
+                    if (!AbstractC4395.m8907(list.get(i2), obj)) {
                         i2++;
                     }
                     break;
@@ -166,10 +166,10 @@ public final class C0241 implements List, InterfaceC6564 {
         List list = this.f891;
         switch (i2) {
             case 0:
-                AbstractC0287.m875(i, this);
+                AbstractC0287.m876(i, this);
                 break;
             default:
-                AbstractC1223.m2032(i, this);
+                AbstractC1223.m2042(i, this);
                 break;
         }
         return list.get(i + i3);
@@ -184,7 +184,7 @@ public final class C0241 implements List, InterfaceC6564 {
             case 0:
                 int i3 = this.f890;
                 for (int i4 = i2; i4 < i3; i4++) {
-                    if (AbstractC4394.m8917(list.get(i4), obj)) {
+                    if (AbstractC4395.m8907(list.get(i4), obj)) {
                         return i4 - i2;
                     }
                 }
@@ -192,7 +192,7 @@ public final class C0241 implements List, InterfaceC6564 {
             default:
                 int i5 = this.f890;
                 for (int i6 = i2; i6 < i5; i6++) {
-                    if (AbstractC4394.m8917(list.get(i6), obj)) {
+                    if (AbstractC4395.m8907(list.get(i6), obj)) {
                         return i6 - i2;
                     }
                 }
@@ -234,7 +234,7 @@ public final class C0241 implements List, InterfaceC6564 {
             case 0:
                 int i3 = this.f890 - 1;
                 if (i2 <= i3) {
-                    while (!AbstractC4394.m8917(list.get(i3), obj)) {
+                    while (!AbstractC4395.m8907(list.get(i3), obj)) {
                         if (i3 != i2) {
                             i3--;
                         }
@@ -244,7 +244,7 @@ public final class C0241 implements List, InterfaceC6564 {
             default:
                 int i4 = this.f890 - 1;
                 if (i2 <= i4) {
-                    while (!AbstractC4394.m8917(list.get(i4), obj)) {
+                    while (!AbstractC4395.m8907(list.get(i4), obj)) {
                         if (i4 != i2) {
                             i4--;
                         }
@@ -274,7 +274,7 @@ public final class C0241 implements List, InterfaceC6564 {
             case 0:
                 int i3 = this.f890;
                 while (i2 < i3) {
-                    if (AbstractC4394.m8917(list.get(i2), obj)) {
+                    if (AbstractC4395.m8907(list.get(i2), obj)) {
                         list.remove(i2);
                         this.f890--;
                     } else {
@@ -286,7 +286,7 @@ public final class C0241 implements List, InterfaceC6564 {
             default:
                 int i4 = this.f890;
                 while (i2 < i4) {
-                    if (AbstractC4394.m8917(list.get(i2), obj)) {
+                    if (AbstractC4395.m8907(list.get(i2), obj)) {
                         list.remove(i2);
                         this.f890--;
                     } else {
@@ -377,10 +377,10 @@ public final class C0241 implements List, InterfaceC6564 {
         List list = this.f891;
         switch (i2) {
             case 0:
-                AbstractC0287.m875(i, this);
+                AbstractC0287.m876(i, this);
                 break;
             default:
-                AbstractC1223.m2032(i, this);
+                AbstractC1223.m2042(i, this);
                 break;
         }
         return list.set(i + i3, obj);
@@ -407,10 +407,10 @@ public final class C0241 implements List, InterfaceC6564 {
     public final List subList(int i, int i2) {
         switch (this.f893) {
             case 0:
-                AbstractC0287.m874(this, i, i2);
+                AbstractC0287.m875(this, i, i2);
                 return new C0241(this, i, i2, 0);
             default:
-                AbstractC1223.m2031(this, i, i2);
+                AbstractC1223.m2041(this, i, i2);
                 return new C0241(this, i, i2, 1);
         }
     }
@@ -422,14 +422,14 @@ public final class C0241 implements List, InterfaceC6564 {
                 objArr.getClass();
                 break;
         }
-        return AbstractC4381.m8884(this, objArr);
+        return AbstractC4382.m8874(this, objArr);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray() {
         switch (this.f893) {
         }
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     @Override // java.util.List
@@ -491,11 +491,11 @@ public final class C0241 implements List, InterfaceC6564 {
         List list = this.f891;
         switch (i2) {
             case 0:
-                AbstractC0287.m875(i, this);
+                AbstractC0287.m876(i, this);
                 this.f890--;
                 return list.remove(i + i3);
             default:
-                AbstractC1223.m2032(i, this);
+                AbstractC1223.m2042(i, this);
                 this.f890--;
                 return list.remove(i + i3);
         }

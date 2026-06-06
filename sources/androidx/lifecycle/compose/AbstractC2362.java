@@ -7,19 +7,19 @@ import androidx.compose.runtime.C1334;
 import androidx.lifecycle.InterfaceC2388;
 import java.lang.annotation.Annotation;
 import java.lang.reflect.Method;
-import kotlin.InterfaceC5168;
+import kotlin.InterfaceC5169;
 import kotlin.Result;
 
 /* JADX INFO: renamed from: androidx.lifecycle.compose.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2362 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final AbstractC1390 f6992;
+    public static final AbstractC1390 f6993;
 
     static {
-        Object objM162;
+        Object objM163;
         AbstractC1390 abstractC1390;
         try {
             ClassLoader classLoader = InterfaceC2388.class.getClassLoader();
@@ -34,21 +34,21 @@ public abstract class AbstractC2362 {
                     if (objInvoke instanceof AbstractC1390) {
                         abstractC1390 = (AbstractC1390) objInvoke;
                     }
-                } else if (annotations[i] instanceof InterfaceC5168) {
+                } else if (annotations[i] instanceof InterfaceC5169) {
                     break;
                 } else {
                     i++;
                 }
             }
             abstractC1390 = null;
-            objM162 = Result.m8755constructorimpl(abstractC1390);
+            objM163 = Result.m8745constructorimpl(abstractC1390);
         } catch (Throwable th) {
-            objM162 = AbstractC0053.m162(th);
+            objM163 = AbstractC0053.m163(th);
         }
-        AbstractC1390 c1334 = (AbstractC1390) (Result.m8761isFailureimpl(objM162) ? null : objM162);
+        AbstractC1390 c1334 = (AbstractC1390) (Result.m8751isFailureimpl(objM163) ? null : objM163);
         if (c1334 == null) {
             c1334 = new C1334(new C0011(28));
         }
-        f6992 = c1334;
+        f6993 = c1334;
     }
 }

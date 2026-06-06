@@ -4,19 +4,19 @@ import android.content.Context;
 import android.content.res.Resources;
 import android.os.Parcel;
 import android.os.Parcelable;
-import com.bumptech.glide.AbstractC3056;
+import androidx.window.area.AbstractC2567;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.ArrayList;
 import java.util.Locale;
-import p251.AbstractC8174;
+import p053.AbstractC6561;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SingleDateSelector implements DateSelector<Long> {
-    public static final Parcelable.Creator<SingleDateSelector> CREATOR = new C3133(4);
+    public static final Parcelable.Creator<SingleDateSelector> CREATOR = new C3134(4);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public Long f10274;
+    public Long f10279;
 
     @Override // android.os.Parcelable
     public final int describeContents() {
@@ -25,23 +25,23 @@ public class SingleDateSelector implements DateSelector<Long> {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeValue(this.f10274);
+        parcel.writeValue(this.f10279);
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪 */
-    public final void mo7106(long j) {
-        this.f10274 = Long.valueOf(j);
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏 */
+    public final void mo7093(long j) {
+        this.f10279 = Long.valueOf(j);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:15:0x0050  */
     @Override // com.google.android.material.datepicker.DateSelector
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰 */
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final android.view.View mo7107(android.view.LayoutInflater r11, android.view.ViewGroup r12, com.google.android.material.datepicker.CalendarConstraints r13, com.google.android.material.datepicker.C3134 r14) {
+    public final android.view.View mo7094(android.view.LayoutInflater r11, android.view.ViewGroup r12, com.google.android.material.datepicker.CalendarConstraints r13, com.google.android.material.datepicker.C3135 r14) {
         /*
             r10 = this;
             r0 = 604766422(0x240c00d6, float:3.035837E-17)
@@ -54,7 +54,7 @@ public class SingleDateSelector implements DateSelector<Long> {
             android.widget.EditText r12 = r6.getEditText()
             android.content.Context r0 = r11.getContext()
             r2 = 604242225(0x24040131, float:2.8623947E-17)
-            java.lang.Integer r0 = kotlin.reflect.jvm.internal.types.AbstractC4921.m9893(r0, r2)
+            java.lang.Integer r0 = kotlin.reflect.jvm.internal.AbstractC5062.m10046(r0, r2)
             if (r0 == 0) goto L2a
             int r0 = r0.intValue()
             r12.setHintTextColor(r0)
@@ -82,9 +82,9 @@ public class SingleDateSelector implements DateSelector<Long> {
             r0 = 17
             r12.setInputType(r0)
         L55:
-            java.text.SimpleDateFormat r5 = com.google.android.material.datepicker.AbstractC3120.m7144()
+            java.text.SimpleDateFormat r5 = com.google.android.material.datepicker.AbstractC3121.m7131()
             android.content.res.Resources r0 = r11.getResources()
-            java.lang.String r4 = com.google.android.material.datepicker.AbstractC3120.m7143(r0, r5)
+            java.lang.String r4 = com.google.android.material.datepicker.AbstractC3121.m7130(r0, r5)
             android.text.SpannableString r0 = new android.text.SpannableString
             r0.<init>(r4)
             android.text.style.TtsSpan$Builder r2 = new android.text.style.TtsSpan$Builder
@@ -95,7 +95,7 @@ public class SingleDateSelector implements DateSelector<Long> {
             r7 = 33
             r0.setSpan(r2, r1, r3, r7)
             r6.setPlaceholderText(r0)
-            java.lang.Long r0 = r10.f10274
+            java.lang.Long r0 = r10.f10279
             if (r0 == 0) goto L95
             java.lang.String r0 = r5.format(r0)
             r12.setText(r0)
@@ -121,43 +121,35 @@ public class SingleDateSelector implements DateSelector<Long> {
             return r11
         Lb6:
             android.widget.EditText[] r10 = new android.widget.EditText[]{r12}
-            com.google.android.material.datepicker.DateSelector.m7105(r10)
+            com.google.android.material.datepicker.DateSelector.m7092(r10)
             return r11
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.datepicker.SingleDateSelector.mo7107(android.view.LayoutInflater, android.view.ViewGroup, com.google.android.material.datepicker.CalendarConstraints, com.google.android.material.datepicker.飘花落叶言子楪兰苏世哲):android.view.View");
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.datepicker.SingleDateSelector.mo7094(android.view.LayoutInflater, android.view.ViewGroup, com.google.android.material.datepicker.CalendarConstraints, com.google.android.material.datepicker.飘花落叶言子楪兰苏世哲):android.view.View");
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
-    public final boolean mo7108() {
-        return this.f10274 != null;
+    public final boolean mo7095() {
+        return this.f10279 != null;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
-    public final int mo7109(Context context) {
-        return AbstractC8174.m13595(context, C3135.class.getCanonicalName(), R.attr.materialCalendarTheme).data;
-    }
-
-    @Override // com.google.android.material.datepicker.DateSelector
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
-    public final String mo7110(Context context) {
-        Resources resources = context.getResources();
-        Long l = this.f10274;
-        return resources.getString(R.string.mtrl_picker_announce_current_selection, l == null ? resources.getString(R.string.mtrl_picker_announce_current_selection_none) : AbstractC3056.m6666(l.longValue(), Locale.getDefault()));
+    public final int mo7096(Context context) {
+        return AbstractC6561.m12067(context, C3136.class.getCanonicalName(), R.attr.materialCalendarTheme).data;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪 */
-    public final Object mo7111() {
-        return this.f10274;
+    public final Object mo7097() {
+        return this.f10279;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰 */
-    public final ArrayList mo7112() {
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲 */
+    public final ArrayList mo7098() {
         ArrayList arrayList = new ArrayList();
-        Long l = this.f10274;
+        Long l = this.f10279;
         if (l != null) {
             arrayList.add(l);
         }
@@ -165,16 +157,24 @@ public class SingleDateSelector implements DateSelector<Long> {
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final String mo7113(Context context) {
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
+    public final String mo7099(Context context) {
         Resources resources = context.getResources();
-        Long l = this.f10274;
-        return l == null ? resources.getString(R.string.mtrl_picker_date_header_unselected) : resources.getString(R.string.mtrl_picker_date_header_selected, AbstractC3056.m6666(l.longValue(), Locale.getDefault()));
+        Long l = this.f10279;
+        return resources.getString(R.string.mtrl_picker_announce_current_selection, l == null ? resources.getString(R.string.mtrl_picker_announce_current_selection_none) : AbstractC2567.m5065(l.longValue(), Locale.getDefault()));
+    }
+
+    @Override // com.google.android.material.datepicker.DateSelector
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final String mo7100(Context context) {
+        Resources resources = context.getResources();
+        Long l = this.f10279;
+        return l == null ? resources.getString(R.string.mtrl_picker_date_header_unselected) : resources.getString(R.string.mtrl_picker_date_header_selected, AbstractC2567.m5065(l.longValue(), Locale.getDefault()));
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final ArrayList mo7114() {
+    public final ArrayList mo7101() {
         return new ArrayList();
     }
 }

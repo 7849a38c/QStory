@@ -1,52 +1,47 @@
 package top.yukonga.miuix.kmp.basic;
 
-import androidx.compose.foundation.layout.InterfaceC0608;
+import androidx.compose.animation.core.C0345;
 import androidx.compose.runtime.AbstractC1347;
-import androidx.compose.runtime.AbstractC1367;
 import androidx.compose.runtime.InterfaceC1395;
-import androidx.compose.ui.unit.LayoutDirection;
-import p205.InterfaceC7895;
+import androidx.compose.ui.text.C2033;
+import kotlin.C5176;
+import p052.InterfaceC6558;
 
-/* JADX INFO: renamed from: top.yukonga.miuix.kmp.basic.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.yukonga.miuix.kmp.basic.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6019 implements InterfaceC0608 {
+public final /* synthetic */ class C6019 implements InterfaceC6558 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC1395 f16443;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final /* synthetic */ Object f16441;
 
-    public C6019(InterfaceC0608 interfaceC0608) {
-        interfaceC0608.getClass();
-        this.f16443 = AbstractC1367.m2465(interfaceC0608);
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f16442;
+
+    public /* synthetic */ C6019(Object obj, int i) {
+        this.f16442 = i;
+        this.f16441 = obj;
     }
 
-    @Override // androidx.compose.foundation.layout.InterfaceC0608
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final int mo1360(InterfaceC7895 interfaceC7895, LayoutDirection layoutDirection) {
-        interfaceC7895.getClass();
-        layoutDirection.getClass();
-        return ((InterfaceC0608) ((AbstractC1347) this.f16443).getValue()).mo1360(interfaceC7895, layoutDirection);
-    }
-
-    @Override // androidx.compose.foundation.layout.InterfaceC0608
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final int mo1361(InterfaceC7895 interfaceC7895) {
-        interfaceC7895.getClass();
-        return ((InterfaceC0608) ((AbstractC1347) this.f16443).getValue()).mo1361(interfaceC7895);
-    }
-
-    @Override // androidx.compose.foundation.layout.InterfaceC0608
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final int mo1362(InterfaceC7895 interfaceC7895) {
-        interfaceC7895.getClass();
-        return ((InterfaceC0608) ((AbstractC1347) this.f16443).getValue()).mo1362(interfaceC7895);
-    }
-
-    @Override // androidx.compose.foundation.layout.InterfaceC0608
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final int mo1363(InterfaceC7895 interfaceC7895, LayoutDirection layoutDirection) {
-        interfaceC7895.getClass();
-        layoutDirection.getClass();
-        return ((InterfaceC0608) ((AbstractC1347) this.f16443).getValue()).mo1363(interfaceC7895, layoutDirection);
+    @Override // p052.InterfaceC6558
+    public final Object invoke(Object obj) {
+        int i = this.f16442;
+        C5176 c5176 = C5176.f14739;
+        Object obj2 = this.f16441;
+        switch (i) {
+            case 0:
+                break;
+            case 1:
+                C2033 c2033 = (C2033) obj;
+                c2033.getClass();
+                ((InterfaceC1395) obj2).setValue(Integer.valueOf((int) (c2033.f5989 & 4294967295L)));
+                break;
+            default:
+                C0345 c0345 = (C0345) obj;
+                c0345.getClass();
+                ((C6034) obj2).m11394(((Number) ((AbstractC1347) c0345.f1183).getValue()).floatValue());
+                break;
+        }
+        return c5176;
     }
 }

@@ -1,10 +1,10 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.AnnotatedOutput;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AnnotationSetRefItem extends OffsettedItem {
     private static final int ALIGNMENT = 4;
@@ -16,7 +16,7 @@ public final class AnnotationSetRefItem extends OffsettedItem {
         if (annotationSetItem != null) {
             this.annotations = annotationSetItem;
         } else {
-            C2632.m5298("annotations == null");
+            C2633.m5343("annotations == null");
             throw null;
         }
     }
@@ -40,7 +40,7 @@ public final class AnnotationSetRefItem extends OffsettedItem {
     public void writeTo0(DexFile dexFile, AnnotatedOutput annotatedOutput) {
         int absoluteOffset = this.annotations.getAbsoluteOffset();
         if (annotatedOutput.annotates()) {
-            AbstractC2442.m4552(absoluteOffset, new StringBuilder("  annotations_off: "), annotatedOutput, 4);
+            AbstractC2442.m4563(absoluteOffset, new StringBuilder("  annotations_off: "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(absoluteOffset);
     }

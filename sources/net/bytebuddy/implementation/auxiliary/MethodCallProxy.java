@@ -41,9 +41,9 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class MethodCallProxy implements AuxiliaryType {
@@ -52,7 +52,7 @@ public class MethodCallProxy implements AuxiliaryType {
     private final boolean serializableProxy;
     private final Implementation.SpecialMethodInvocation specialMethodInvocation;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class AssignableSignatureCall extends StackManipulation.AbstractBase {
         private final boolean serializable;
@@ -107,7 +107,7 @@ public class MethodCallProxy implements AuxiliaryType {
     }
 
     private static String fieldName(int i) {
-        return AbstractC6136.m11556(i, FIELD_NAME_PREFIX);
+        return AbstractC6183.m11588(i, FIELD_NAME_PREFIX);
     }
 
     public boolean equals(@MaybeNull Object obj) {
@@ -144,7 +144,7 @@ public class MethodCallProxy implements AuxiliaryType {
         return builderIntercept.make();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum PrecomputedMethodGraph implements MethodGraph.Compiler {
         INSTANCE;
 
@@ -193,13 +193,13 @@ public class MethodCallProxy implements AuxiliaryType {
         this(specialMethodInvocation, z, Assigner.DEFAULT);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum ConstructorCall implements Implementation {
         INSTANCE;
 
         private final MethodDescription objectTypeDefaultConstructor = (MethodDescription) TypeDescription.ForLoadedType.of(Object.class).getDeclaredMethods().filter(ElementMatchers.isConstructor()).getOnly();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Appender implements ByteCodeAppender {
             private final TypeDescription instrumentedType;
@@ -247,13 +247,13 @@ public class MethodCallProxy implements AuxiliaryType {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class MethodCall implements Implementation {
         private final MethodDescription accessorMethod;
         private final Assigner assigner;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Appender implements ByteCodeAppender {
             private final TypeDescription instrumentedType;
@@ -285,7 +285,7 @@ public class MethodCallProxy implements AuxiliaryType {
             }
 
             public int hashCode() {
-                return MethodCall.this.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                return MethodCall.this.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
             }
         }
 
@@ -311,7 +311,7 @@ public class MethodCallProxy implements AuxiliaryType {
         }
 
         public int hashCode() {
-            return this.assigner.hashCode() + AbstractC2442.m4557(this.accessorMethod, getClass().hashCode() * 31, 31);
+            return this.assigner.hashCode() + AbstractC2442.m4567(this.accessorMethod, getClass().hashCode() * 31, 31);
         }
 
         @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable

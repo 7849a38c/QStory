@@ -6,12 +6,12 @@ import android.util.Log;
 import android.view.MenuItem;
 import android.widget.PopupWindow;
 import java.lang.reflect.Method;
-import p190.C7799;
-import p190.MenuC7801;
-import top.suzhelan.qstory.hook.item.chat.C5851;
+import p190.C7800;
+import p190.MenuC7802;
+import top.suzhelan.qstory.hook.item.chat.C5856;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0168 extends C0182 implements InterfaceC0181 {
 
@@ -19,7 +19,7 @@ public final class C0168 extends C0182 implements InterfaceC0181 {
     public static final Method f677;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public C5851 f678;
+    public C5856 f678;
 
     static {
         try {
@@ -33,16 +33,16 @@ public final class C0168 extends C0182 implements InterfaceC0181 {
 
     @Override // androidx.appcompat.widget.InterfaceC0181
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final void mo623(MenuC7801 menuC7801, C7799 c7799) {
-        C5851 c5851 = this.f678;
-        if (c5851 != null) {
-            c5851.mo623(menuC7801, c7799);
+    public final void mo624(MenuC7802 menuC7802, C7800 c7800) {
+        C5856 c5856 = this.f678;
+        if (c5856 != null) {
+            c5856.mo624(menuC7802, c7800);
         }
     }
 
     @Override // androidx.appcompat.widget.C0182
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final C0177 mo624(Context context, boolean z) {
+    public final C0177 mo625(Context context, boolean z) {
         C0167 c0167 = new C0167(context, z);
         c0167.setHoverListener(this);
         return c0167;
@@ -50,10 +50,10 @@ public final class C0168 extends C0182 implements InterfaceC0181 {
 
     @Override // androidx.appcompat.widget.InterfaceC0181
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final void mo625(MenuC7801 menuC7801, MenuItem menuItem) {
-        C5851 c5851 = this.f678;
-        if (c5851 != null) {
-            c5851.mo625(menuC7801, menuItem);
+    public final void mo626(MenuC7802 menuC7802, MenuItem menuItem) {
+        C5856 c5856 = this.f678;
+        if (c5856 != null) {
+            c5856.mo626(menuC7802, menuItem);
         }
     }
 }

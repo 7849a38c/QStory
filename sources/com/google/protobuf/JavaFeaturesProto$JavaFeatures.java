@@ -1,20 +1,20 @@
 package com.google.protobuf;
 
 import androidx.profileinstaller.AbstractC2442;
-import com.google.protobuf.AbstractC3532;
+import com.google.protobuf.AbstractC3533;
 import com.google.protobuf.GeneratedMessage;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage implements InterfaceC3385 {
+public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage implements InterfaceC3386 {
     private static final JavaFeaturesProto$JavaFeatures DEFAULT_INSTANCE;
     public static final int LARGE_ENUM_FIELD_NUMBER = 3;
     public static final int LEGACY_CLOSED_ENUM_FIELD_NUMBER = 1;
     public static final int NEST_IN_FILE_CLASS_FIELD_NUMBER = 5;
-    private static final InterfaceC3374 PARSER;
+    private static final InterfaceC3375 PARSER;
     public static final int USE_OLD_OUTER_CLASSNAME_DEFAULT_FIELD_NUMBER = 4;
     public static final int UTF8_VALIDATION_FIELD_NUMBER = 2;
     private static final long serialVersionUID = 0;
@@ -27,13 +27,13 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
     private int utf8Validation_;
 
     static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "JavaFeatures");
+        AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "JavaFeatures");
         DEFAULT_INSTANCE = new JavaFeaturesProto$JavaFeatures();
-        PARSER = new C3390();
+        PARSER = new C3391();
     }
 
-    private JavaFeaturesProto$JavaFeatures(GeneratedMessage.AbstractC3304 abstractC3304) {
-        super(abstractC3304);
+    private JavaFeaturesProto$JavaFeatures(GeneratedMessage.AbstractC3305 abstractC3305) {
+        super(abstractC3305);
         this.legacyClosedEnum_ = false;
         this.utf8Validation_ = 0;
         this.largeEnum_ = false;
@@ -52,11 +52,11 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         return DEFAULT_INSTANCE;
     }
 
-    public static final C3662 getDescriptor() {
-        return AbstractC3384.f11037;
+    public static final C3663 getDescriptor() {
+        return AbstractC3385.f11042;
     }
 
-    public static C3311 newBuilder(JavaFeaturesProto$JavaFeatures javaFeaturesProto$JavaFeatures) {
+    public static C3312 newBuilder(JavaFeaturesProto$JavaFeatures javaFeaturesProto$JavaFeatures) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(javaFeaturesProto$JavaFeatures);
     }
 
@@ -65,14 +65,14 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
     }
 
     public static JavaFeaturesProto$JavaFeatures parseFrom(ByteBuffer byteBuffer) {
-        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
     }
 
-    public static InterfaceC3374 parser() {
+    public static InterfaceC3375 parser() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -99,93 +99,93 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         return false;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    public C3662 getDescriptorForType() {
-        return AbstractC3384.f11037;
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    public C3663 getDescriptorForType() {
+        return AbstractC3385.f11042;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean getLargeEnum() {
         return this.largeEnum_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean getLegacyClosedEnum() {
         return this.legacyClosedEnum_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public NestInFileClassFeature.NestInFileClass getNestInFileClass() {
         NestInFileClassFeature.NestInFileClass nestInFileClassForNumber = NestInFileClassFeature.NestInFileClass.forNumber(this.nestInFileClass_);
         return nestInFileClassForNumber == null ? NestInFileClassFeature.NestInFileClass.NEST_IN_FILE_CLASS_UNKNOWN : nestInFileClassForNumber;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public InterfaceC3374 getParserForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public InterfaceC3375 getParserForType() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
     public int getSerializedSize() {
         int i = this.memoizedSize;
         if (i != -1) {
             return i;
         }
-        int iM7647 = (this.bitField0_ & 1) != 0 ? AbstractC3461.m7647(1) : 0;
+        int iM7634 = (this.bitField0_ & 1) != 0 ? AbstractC3462.m7634(1) : 0;
         if ((this.bitField0_ & 2) != 0) {
-            iM7647 += AbstractC3461.m7645(2, this.utf8Validation_);
+            iM7634 += AbstractC3462.m7632(2, this.utf8Validation_);
         }
         if ((this.bitField0_ & 4) != 0) {
-            iM7647 += AbstractC3461.m7647(3);
+            iM7634 += AbstractC3462.m7634(3);
         }
         if ((this.bitField0_ & 8) != 0) {
-            iM7647 += AbstractC3461.m7647(4);
+            iM7634 += AbstractC3462.m7634(4);
         }
         if ((this.bitField0_ & 16) != 0) {
-            iM7647 += AbstractC3461.m7645(5, this.nestInFileClass_);
+            iM7634 += AbstractC3462.m7632(5, this.nestInFileClass_);
         }
-        int serializedSize = getUnknownFields().getSerializedSize() + iM7647;
+        int serializedSize = getUnknownFields().getSerializedSize() + iM7634;
         this.memoizedSize = serializedSize;
         return serializedSize;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean getUseOldOuterClassnameDefault() {
         return this.useOldOuterClassnameDefault_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public Utf8Validation getUtf8Validation() {
         Utf8Validation utf8ValidationForNumber = Utf8Validation.forNumber(this.utf8Validation_);
         return utf8ValidationForNumber == null ? Utf8Validation.UTF8_VALIDATION_UNKNOWN : utf8ValidationForNumber;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean hasLargeEnum() {
         return (this.bitField0_ & 4) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean hasLegacyClosedEnum() {
         return (this.bitField0_ & 1) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean hasNestInFileClass() {
         return (this.bitField0_ & 16) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean hasUseOldOuterClassnameDefault() {
         return (this.bitField0_ & 8) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3385
+    @Override // com.google.protobuf.InterfaceC3386
     public boolean hasUtf8Validation() {
         return (this.bitField0_ & 2) != 0;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public int hashCode() {
         int i = this.memoizedHashCode;
         if (i != 0) {
@@ -193,19 +193,19 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         }
         int iHashCode = getDescriptor().hashCode() + 779;
         if (hasLegacyClosedEnum()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 1, 53) + AbstractC3401.m7516(getLegacyClosedEnum());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 1, 53) + AbstractC3402.m7503(getLegacyClosedEnum());
         }
         if (hasUtf8Validation()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 2, 53) + this.utf8Validation_;
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 2, 53) + this.utf8Validation_;
         }
         if (hasLargeEnum()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 3, 53) + AbstractC3401.m7516(getLargeEnum());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 3, 53) + AbstractC3402.m7503(getLargeEnum());
         }
         if (hasUseOldOuterClassnameDefault()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 4, 53) + AbstractC3401.m7516(getUseOldOuterClassnameDefault());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 4, 53) + AbstractC3402.m7503(getUseOldOuterClassnameDefault());
         }
         if (hasNestInFileClass()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 5, 53) + this.nestInFileClass_;
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 5, 53) + this.nestInFileClass_;
         }
         int iHashCode2 = getUnknownFields().hashCode() + (iHashCode * 29);
         this.memoizedHashCode = iHashCode2;
@@ -213,13 +213,13 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
     }
 
     @Override // com.google.protobuf.GeneratedMessage
-    public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC3384.f11036;
-        c3618.m7840(JavaFeaturesProto$JavaFeatures.class, C3311.class);
-        return c3618;
+    public C3619 internalGetFieldAccessorTable() {
+        C3619 c3619 = AbstractC3385.f11041;
+        c3619.m7827(JavaFeaturesProto$JavaFeatures.class, C3312.class);
+        return c3619;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -232,51 +232,51 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         return true;
     }
 
-    @Override // com.google.protobuf.AbstractC3532
-    public C3311 newBuilderForType(InterfaceC3531 interfaceC3531) {
-        return new C3311(interfaceC3531);
+    @Override // com.google.protobuf.AbstractC3533
+    public C3312 newBuilderForType(InterfaceC3532 interfaceC3532) {
+        return new C3312(interfaceC3532);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3311 toBuilder() {
-        return this == DEFAULT_INSTANCE ? new C3311() : new C3311().mergeFrom(this);
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3312 toBuilder() {
+        return this == DEFAULT_INSTANCE ? new C3312() : new C3312().mergeFrom(this);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public void writeTo(AbstractC3461 abstractC3461) {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public void writeTo(AbstractC3462 abstractC3462) {
         if ((this.bitField0_ & 1) != 0) {
-            abstractC3461.mo7676(1, this.legacyClosedEnum_);
+            abstractC3462.mo7663(1, this.legacyClosedEnum_);
         }
         if ((this.bitField0_ & 2) != 0) {
-            abstractC3461.mo7664(2, this.utf8Validation_);
+            abstractC3462.mo7651(2, this.utf8Validation_);
         }
         if ((this.bitField0_ & 4) != 0) {
-            abstractC3461.mo7676(3, this.largeEnum_);
+            abstractC3462.mo7663(3, this.largeEnum_);
         }
         if ((this.bitField0_ & 8) != 0) {
-            abstractC3461.mo7676(4, this.useOldOuterClassnameDefault_);
+            abstractC3462.mo7663(4, this.useOldOuterClassnameDefault_);
         }
         if ((this.bitField0_ & 16) != 0) {
-            abstractC3461.mo7664(5, this.nestInFileClass_);
+            abstractC3462.mo7651(5, this.nestInFileClass_);
         }
-        getUnknownFields().writeTo(abstractC3461);
+        getUnknownFields().writeTo(abstractC3462);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class NestInFileClassFeature extends GeneratedMessage implements InterfaceC3388 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class NestInFileClassFeature extends GeneratedMessage implements InterfaceC3389 {
         private static final NestInFileClassFeature DEFAULT_INSTANCE;
-        private static final InterfaceC3374 PARSER;
+        private static final InterfaceC3375 PARSER;
         private static final long serialVersionUID = 0;
         private byte memoizedIsInitialized;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "NestInFileClassFeature");
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "NestInFileClassFeature");
             DEFAULT_INSTANCE = new NestInFileClassFeature();
-            PARSER = new C3393();
+            PARSER = new C3394();
         }
 
-        private NestInFileClassFeature(GeneratedMessage.AbstractC3304 abstractC3304) {
-            super(abstractC3304);
+        private NestInFileClassFeature(GeneratedMessage.AbstractC3305 abstractC3305) {
+            super(abstractC3305);
             this.memoizedIsInitialized = (byte) -1;
         }
 
@@ -284,11 +284,11 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return DEFAULT_INSTANCE;
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3384.f11035;
+        public static final C3663 getDescriptor() {
+            return AbstractC3385.f11040;
         }
 
-        public static C3310 newBuilder(NestInFileClassFeature nestInFileClassFeature) {
+        public static C3311 newBuilder(NestInFileClassFeature nestInFileClassFeature) {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(nestInFileClassFeature);
         }
 
@@ -297,14 +297,14 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         }
 
         public static NestInFileClassFeature parseFrom(ByteBuffer byteBuffer) {
-            return (NestInFileClassFeature) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+            return (NestInFileClassFeature) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
         }
 
-        public static InterfaceC3374 parser() {
+        public static InterfaceC3375 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -312,17 +312,17 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return !(obj instanceof NestInFileClassFeature) ? super.equals(obj) : getUnknownFields().equals(((NestInFileClassFeature) obj).getUnknownFields());
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3384.f11035;
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3385.f11040;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public InterfaceC3374 getParserForType() {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public InterfaceC3375 getParserForType() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
         public int getSerializedSize() {
             int i = this.memoizedSize;
             if (i != -1) {
@@ -333,7 +333,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return serializedSize;
         }
 
-        @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
         public int hashCode() {
             int i = this.memoizedHashCode;
             if (i != 0) {
@@ -345,13 +345,13 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         }
 
         @Override // com.google.protobuf.GeneratedMessage
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3384.f11034;
-            c3618.m7840(NestInFileClassFeature.class, C3310.class);
-            return c3618;
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3385.f11039;
+            c3619.m7827(NestInFileClassFeature.class, C3311.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             byte b = this.memoizedIsInitialized;
             if (b == 1) {
@@ -364,70 +364,70 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return true;
         }
 
-        @Override // com.google.protobuf.AbstractC3532
-        public C3310 newBuilderForType(InterfaceC3531 interfaceC3531) {
-            return new C3310(interfaceC3531);
+        @Override // com.google.protobuf.AbstractC3533
+        public C3311 newBuilderForType(InterfaceC3532 interfaceC3532) {
+            return new C3311(interfaceC3532);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public C3310 toBuilder() {
-            return this == DEFAULT_INSTANCE ? new C3310() : new C3310().mergeFrom(this);
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public C3311 toBuilder() {
+            return this == DEFAULT_INSTANCE ? new C3311() : new C3311().mergeFrom(this);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public void writeTo(AbstractC3461 abstractC3461) {
-            getUnknownFields().writeTo(abstractC3461);
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public void writeTo(AbstractC3462 abstractC3462) {
+            getUnknownFields().writeTo(abstractC3462);
         }
 
         /* JADX INFO: renamed from: com.google.protobuf.JavaFeaturesProto$JavaFeatures$NestInFileClassFeature$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-        public static final class C3310 extends GeneratedMessage.AbstractC3304 implements InterfaceC3388 {
-            public static final C3662 getDescriptor() {
-                return AbstractC3384.f11035;
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+        public static final class C3311 extends GeneratedMessage.AbstractC3305 implements InterfaceC3389 {
+            public static final C3663 getDescriptor() {
+                return AbstractC3385.f11040;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
             public NestInFileClassFeature build() {
                 NestInFileClassFeature nestInFileClassFeatureBuildPartial = buildPartial();
                 if (nestInFileClassFeatureBuildPartial.isInitialized()) {
                     return nestInFileClassFeatureBuildPartial;
                 }
-                throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) nestInFileClassFeatureBuildPartial);
+                throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) nestInFileClassFeatureBuildPartial);
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
             public NestInFileClassFeature buildPartial() {
                 NestInFileClassFeature nestInFileClassFeature = new NestInFileClassFeature(this);
                 onBuilt();
                 return nestInFileClassFeature;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-            public C3662 getDescriptorForType() {
-                return AbstractC3384.f11035;
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+            public C3663 getDescriptorForType() {
+                return AbstractC3385.f11040;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-            public C3618 internalGetFieldAccessorTable() {
-                C3618 c3618 = AbstractC3384.f11034;
-                c3618.m7840(NestInFileClassFeature.class, C3310.class);
-                return c3618;
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+            public C3619 internalGetFieldAccessorTable() {
+                C3619 c3619 = AbstractC3385.f11039;
+                c3619.m7827(NestInFileClassFeature.class, C3311.class);
+                return c3619;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
             public final boolean isInitialized() {
                 return true;
             }
 
-            @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-            public C3310 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-                c3696.getClass();
+            @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+            public C3311 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+                c3697.getClass();
                 boolean z = false;
                 while (!z) {
                     try {
                         try {
-                            int iMo7718 = abstractC3473.mo7718();
-                            if (iMo7718 == 0 || !super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                            int iMo7705 = abstractC3474.mo7705();
+                            if (iMo7705 == 0 || !super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                                 z = true;
                             }
                         } catch (InvalidProtocolBufferException e) {
@@ -440,35 +440,35 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
                 return this;
             }
 
-            private C3310() {
+            private C3311() {
             }
 
-            private C3310(InterfaceC3531 interfaceC3531) {
-                super(interfaceC3531);
+            private C3311(InterfaceC3532 interfaceC3532) {
+                super(interfaceC3532);
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
             public NestInFileClassFeature getDefaultInstanceForType() {
                 return NestInFileClassFeature.getDefaultInstance();
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
             /* JADX INFO: renamed from: clear */
-            public C3310 mo7355clear() {
-                super.mo7355clear();
+            public C3311 mo7342clear() {
+                super.mo7342clear();
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-            public C3310 mergeFrom(InterfaceC3452 interfaceC3452) {
-                if (interfaceC3452 instanceof NestInFileClassFeature) {
-                    return mergeFrom((NestInFileClassFeature) interfaceC3452);
+            @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+            public C3311 mergeFrom(InterfaceC3453 interfaceC3453) {
+                if (interfaceC3453 instanceof NestInFileClassFeature) {
+                    return mergeFrom((NestInFileClassFeature) interfaceC3453);
                 }
-                super.mergeFrom(interfaceC3452);
+                super.mergeFrom(interfaceC3453);
                 return this;
             }
 
-            public C3310 mergeFrom(NestInFileClassFeature nestInFileClassFeature) {
+            public C3311 mergeFrom(NestInFileClassFeature nestInFileClassFeature) {
                 if (nestInFileClassFeature == NestInFileClassFeature.getDefaultInstance()) {
                     return this;
                 }
@@ -478,7 +478,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             }
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public NestInFileClassFeature getDefaultInstanceForType() {
             return DEFAULT_INSTANCE;
         }
@@ -487,33 +487,33 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static NestInFileClassFeature parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-            return (NestInFileClassFeature) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+        public static NestInFileClassFeature parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+            return (NestInFileClassFeature) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public C3310 newBuilderForType() {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public C3311 newBuilderForType() {
             return newBuilder();
         }
 
-        public static C3310 newBuilder() {
+        public static C3311 newBuilder() {
             return DEFAULT_INSTANCE.toBuilder();
         }
 
-        public static NestInFileClassFeature parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-            return (NestInFileClassFeature) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+        public static NestInFileClassFeature parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+            return (NestInFileClassFeature) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
         }
 
         public static NestInFileClassFeature parseFrom(ByteString byteString) {
-            return (NestInFileClassFeature) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+            return (NestInFileClassFeature) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
         }
 
-        public static NestInFileClassFeature parseFrom(ByteString byteString, C3696 c3696) {
-            return (NestInFileClassFeature) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+        public static NestInFileClassFeature parseFrom(ByteString byteString, C3697 c3697) {
+            return (NestInFileClassFeature) ((AbstractC3528) PARSER).m7754(byteString, c3697);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-        public enum NestInFileClass implements InterfaceC3380 {
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+        public enum NestInFileClass implements InterfaceC3381 {
             NEST_IN_FILE_CLASS_UNKNOWN(0),
             NO(1),
             YES(2),
@@ -524,12 +524,12 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             public static final int NO_VALUE = 1;
             private static final NestInFileClass[] VALUES;
             public static final int YES_VALUE = 2;
-            private static final InterfaceC3397 internalValueMap;
+            private static final InterfaceC3398 internalValueMap;
             private final int value;
 
             static {
-                AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "NestInFileClass");
-                internalValueMap = new C3392();
+                AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "NestInFileClass");
+                internalValueMap = new C3393();
                 VALUES = values();
             }
 
@@ -553,34 +553,34 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
                 return LEGACY;
             }
 
-            public static C3665 getDescriptor() {
-                return NestInFileClassFeature.getDescriptor().f11372[0];
+            public static C3666 getDescriptor() {
+                return NestInFileClassFeature.getDescriptor().f11377[0];
             }
 
-            public static InterfaceC3397 internalGetValueMap() {
+            public static InterfaceC3398 internalGetValueMap() {
                 return internalValueMap;
             }
 
-            public static NestInFileClass valueOf(C3663 c3663) {
-                if (c3663.f11379 == getDescriptor()) {
-                    return VALUES[c3663.f11380];
+            public static NestInFileClass valueOf(C3664 c3664) {
+                if (c3664.f11384 == getDescriptor()) {
+                    return VALUES[c3664.f11385];
                 }
-                C5919.m11249("EnumValueDescriptor is not for this type.");
+                C5925.m11310("EnumValueDescriptor is not for this type.");
                 return null;
             }
 
-            public final C3665 getDescriptorForType() {
+            public final C3666 getDescriptorForType() {
                 return getDescriptor();
             }
 
-            @Override // com.google.protobuf.InterfaceC3398
+            @Override // com.google.protobuf.InterfaceC3399
             public final int getNumber() {
                 return this.value;
             }
 
-            public final C3663 getValueDescriptor() {
-                C3665 descriptor = getDescriptor();
-                return descriptor.f11389[ordinal()];
+            public final C3664 getValueDescriptor() {
+                C3666 descriptor = getDescriptor();
+                return descriptor.f11394[ordinal()];
             }
 
             @Deprecated
@@ -590,33 +590,33 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         }
 
         public static NestInFileClassFeature parseFrom(byte[] bArr) {
-            return (NestInFileClassFeature) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+            return (NestInFileClassFeature) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
         }
 
-        public static NestInFileClassFeature parseFrom(byte[] bArr, C3696 c3696) {
-            return (NestInFileClassFeature) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+        public static NestInFileClassFeature parseFrom(byte[] bArr, C3697 c3697) {
+            return (NestInFileClassFeature) ((AbstractC3528) PARSER).m7752(bArr, c3697);
         }
 
         public static NestInFileClassFeature parseFrom(InputStream inputStream) {
             return (NestInFileClassFeature) GeneratedMessage.parseWithIOException(PARSER, inputStream);
         }
 
-        public static NestInFileClassFeature parseFrom(InputStream inputStream, C3696 c3696) {
-            return (NestInFileClassFeature) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+        public static NestInFileClassFeature parseFrom(InputStream inputStream, C3697 c3697) {
+            return (NestInFileClassFeature) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
         }
 
-        public static NestInFileClassFeature parseFrom(AbstractC3473 abstractC3473) {
-            return (NestInFileClassFeature) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+        public static NestInFileClassFeature parseFrom(AbstractC3474 abstractC3474) {
+            return (NestInFileClassFeature) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
         }
 
-        public static NestInFileClassFeature parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            return (NestInFileClassFeature) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+        public static NestInFileClassFeature parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            return (NestInFileClassFeature) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
         }
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.JavaFeaturesProto$JavaFeatures$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class C3311 extends GeneratedMessage.AbstractC3304 implements InterfaceC3385 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class C3312 extends GeneratedMessage.AbstractC3305 implements InterfaceC3386 {
         private int bitField0_;
         private boolean largeEnum_;
         private boolean legacyClosedEnum_;
@@ -624,7 +624,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         private boolean useOldOuterClassnameDefault_;
         private int utf8Validation_;
 
-        private C3311() {
+        private C3312() {
             this.utf8Validation_ = 0;
             this.nestInFileClass_ = 0;
         }
@@ -657,20 +657,20 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             JavaFeaturesProto$JavaFeatures.access$1576(javaFeaturesProto$JavaFeatures, i);
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3384.f11037;
+        public static final C3663 getDescriptor() {
+            return AbstractC3385.f11042;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public JavaFeaturesProto$JavaFeatures build() {
             JavaFeaturesProto$JavaFeatures javaFeaturesProto$JavaFeaturesBuildPartial = buildPartial();
             if (javaFeaturesProto$JavaFeaturesBuildPartial.isInitialized()) {
                 return javaFeaturesProto$JavaFeaturesBuildPartial;
             }
-            throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) javaFeaturesProto$JavaFeaturesBuildPartial);
+            throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) javaFeaturesProto$JavaFeaturesBuildPartial);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public JavaFeaturesProto$JavaFeatures buildPartial() {
             JavaFeaturesProto$JavaFeatures javaFeaturesProto$JavaFeatures = new JavaFeaturesProto$JavaFeatures(this);
             if (this.bitField0_ != 0) {
@@ -680,10 +680,10 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return javaFeaturesProto$JavaFeatures;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
         /* JADX INFO: renamed from: clear */
-        public C3311 mo7355clear() {
-            super.mo7355clear();
+        public C3312 mo7342clear() {
+            super.mo7342clear();
             this.bitField0_ = 0;
             this.legacyClosedEnum_ = false;
             this.utf8Validation_ = 0;
@@ -693,145 +693,145 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return this;
         }
 
-        public C3311 clearLargeEnum() {
+        public C3312 clearLargeEnum() {
             this.bitField0_ &= -5;
             this.largeEnum_ = false;
             onChanged();
             return this;
         }
 
-        public C3311 clearLegacyClosedEnum() {
+        public C3312 clearLegacyClosedEnum() {
             this.bitField0_ &= -2;
             this.legacyClosedEnum_ = false;
             onChanged();
             return this;
         }
 
-        public C3311 clearNestInFileClass() {
+        public C3312 clearNestInFileClass() {
             this.bitField0_ &= -17;
             this.nestInFileClass_ = 0;
             onChanged();
             return this;
         }
 
-        public C3311 clearUseOldOuterClassnameDefault() {
+        public C3312 clearUseOldOuterClassnameDefault() {
             this.bitField0_ &= -9;
             this.useOldOuterClassnameDefault_ = false;
             onChanged();
             return this;
         }
 
-        public C3311 clearUtf8Validation() {
+        public C3312 clearUtf8Validation() {
             this.bitField0_ &= -3;
             this.utf8Validation_ = 0;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3384.f11037;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3385.f11042;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean getLargeEnum() {
             return this.largeEnum_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean getLegacyClosedEnum() {
             return this.legacyClosedEnum_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public NestInFileClassFeature.NestInFileClass getNestInFileClass() {
             NestInFileClassFeature.NestInFileClass nestInFileClassForNumber = NestInFileClassFeature.NestInFileClass.forNumber(this.nestInFileClass_);
             return nestInFileClassForNumber == null ? NestInFileClassFeature.NestInFileClass.NEST_IN_FILE_CLASS_UNKNOWN : nestInFileClassForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean getUseOldOuterClassnameDefault() {
             return this.useOldOuterClassnameDefault_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public Utf8Validation getUtf8Validation() {
             Utf8Validation utf8ValidationForNumber = Utf8Validation.forNumber(this.utf8Validation_);
             return utf8ValidationForNumber == null ? Utf8Validation.UTF8_VALIDATION_UNKNOWN : utf8ValidationForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean hasLargeEnum() {
             return (this.bitField0_ & 4) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean hasLegacyClosedEnum() {
             return (this.bitField0_ & 1) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean hasNestInFileClass() {
             return (this.bitField0_ & 16) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean hasUseOldOuterClassnameDefault() {
             return (this.bitField0_ & 8) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3385
+        @Override // com.google.protobuf.InterfaceC3386
         public boolean hasUtf8Validation() {
             return (this.bitField0_ & 2) != 0;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3384.f11036;
-            c3618.m7840(JavaFeaturesProto$JavaFeatures.class, C3311.class);
-            return c3618;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3385.f11041;
+            c3619.m7827(JavaFeaturesProto$JavaFeatures.class, C3312.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             return true;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-        public C3311 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            c3696.getClass();
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+        public C3312 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            c3697.getClass();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iMo7718 = abstractC3473.mo7718();
-                        if (iMo7718 != 0) {
-                            if (iMo7718 == 8) {
-                                this.legacyClosedEnum_ = abstractC3473.mo7733();
+                        int iMo7705 = abstractC3474.mo7705();
+                        if (iMo7705 != 0) {
+                            if (iMo7705 == 8) {
+                                this.legacyClosedEnum_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 1;
-                            } else if (iMo7718 == 16) {
-                                int iMo7737 = abstractC3473.mo7737();
-                                if (Utf8Validation.forNumber(iMo7737) == null) {
-                                    mergeUnknownVarintField(2, iMo7737);
+                            } else if (iMo7705 == 16) {
+                                int iMo7724 = abstractC3474.mo7724();
+                                if (Utf8Validation.forNumber(iMo7724) == null) {
+                                    mergeUnknownVarintField(2, iMo7724);
                                 } else {
-                                    this.utf8Validation_ = iMo7737;
+                                    this.utf8Validation_ = iMo7724;
                                     this.bitField0_ |= 2;
                                 }
-                            } else if (iMo7718 == 24) {
-                                this.largeEnum_ = abstractC3473.mo7733();
+                            } else if (iMo7705 == 24) {
+                                this.largeEnum_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 4;
-                            } else if (iMo7718 == 32) {
-                                this.useOldOuterClassnameDefault_ = abstractC3473.mo7733();
+                            } else if (iMo7705 == 32) {
+                                this.useOldOuterClassnameDefault_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 8;
-                            } else if (iMo7718 == 40) {
-                                int iMo77372 = abstractC3473.mo7737();
-                                if (NestInFileClassFeature.NestInFileClass.forNumber(iMo77372) == null) {
-                                    mergeUnknownVarintField(5, iMo77372);
+                            } else if (iMo7705 == 40) {
+                                int iMo77242 = abstractC3474.mo7724();
+                                if (NestInFileClassFeature.NestInFileClass.forNumber(iMo77242) == null) {
+                                    mergeUnknownVarintField(5, iMo77242);
                                 } else {
-                                    this.nestInFileClass_ = iMo77372;
+                                    this.nestInFileClass_ = iMo77242;
                                     this.bitField0_ |= 16;
                                 }
-                            } else if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                            } else if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                             }
                         }
                         z = true;
@@ -847,21 +847,21 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return this;
         }
 
-        public C3311 setLargeEnum(boolean z) {
+        public C3312 setLargeEnum(boolean z) {
             this.largeEnum_ = z;
             this.bitField0_ |= 4;
             onChanged();
             return this;
         }
 
-        public C3311 setLegacyClosedEnum(boolean z) {
+        public C3312 setLegacyClosedEnum(boolean z) {
             this.legacyClosedEnum_ = z;
             this.bitField0_ |= 1;
             onChanged();
             return this;
         }
 
-        public C3311 setNestInFileClass(NestInFileClassFeature.NestInFileClass nestInFileClass) {
+        public C3312 setNestInFileClass(NestInFileClassFeature.NestInFileClass nestInFileClass) {
             nestInFileClass.getClass();
             this.bitField0_ |= 16;
             this.nestInFileClass_ = nestInFileClass.getNumber();
@@ -869,14 +869,14 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return this;
         }
 
-        public C3311 setUseOldOuterClassnameDefault(boolean z) {
+        public C3312 setUseOldOuterClassnameDefault(boolean z) {
             this.useOldOuterClassnameDefault_ = z;
             this.bitField0_ |= 8;
             onChanged();
             return this;
         }
 
-        public C3311 setUtf8Validation(Utf8Validation utf8Validation) {
+        public C3312 setUtf8Validation(Utf8Validation utf8Validation) {
             utf8Validation.getClass();
             this.bitField0_ |= 2;
             this.utf8Validation_ = utf8Validation.getNumber();
@@ -884,27 +884,27 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public JavaFeaturesProto$JavaFeatures getDefaultInstanceForType() {
             return JavaFeaturesProto$JavaFeatures.getDefaultInstance();
         }
 
-        private C3311(InterfaceC3531 interfaceC3531) {
-            super(interfaceC3531);
+        private C3312(InterfaceC3532 interfaceC3532) {
+            super(interfaceC3532);
             this.utf8Validation_ = 0;
             this.nestInFileClass_ = 0;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-        public C3311 mergeFrom(InterfaceC3452 interfaceC3452) {
-            if (interfaceC3452 instanceof JavaFeaturesProto$JavaFeatures) {
-                return mergeFrom((JavaFeaturesProto$JavaFeatures) interfaceC3452);
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+        public C3312 mergeFrom(InterfaceC3453 interfaceC3453) {
+            if (interfaceC3453 instanceof JavaFeaturesProto$JavaFeatures) {
+                return mergeFrom((JavaFeaturesProto$JavaFeatures) interfaceC3453);
             }
-            super.mergeFrom(interfaceC3452);
+            super.mergeFrom(interfaceC3453);
             return this;
         }
 
-        public C3311 mergeFrom(JavaFeaturesProto$JavaFeatures javaFeaturesProto$JavaFeatures) {
+        public C3312 mergeFrom(JavaFeaturesProto$JavaFeatures javaFeaturesProto$JavaFeatures) {
             if (javaFeaturesProto$JavaFeatures == JavaFeaturesProto$JavaFeatures.getDefaultInstance()) {
                 return this;
             }
@@ -929,30 +929,30 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         }
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
     public JavaFeaturesProto$JavaFeatures getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
     }
 
-    public static JavaFeaturesProto$JavaFeatures parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+    public static JavaFeaturesProto$JavaFeatures parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3311 newBuilderForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3312 newBuilderForType() {
         return newBuilder();
     }
 
-    public static C3311 newBuilder() {
+    public static C3312 newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
     }
 
-    public static JavaFeaturesProto$JavaFeatures parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+    public static JavaFeaturesProto$JavaFeatures parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
     }
 
     public static JavaFeaturesProto$JavaFeatures parseFrom(ByteString byteString) {
-        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
     }
 
     private JavaFeaturesProto$JavaFeatures() {
@@ -964,12 +964,12 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         this.nestInFileClass_ = 0;
     }
 
-    public static JavaFeaturesProto$JavaFeatures parseFrom(ByteString byteString, C3696 c3696) {
-        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+    public static JavaFeaturesProto$JavaFeatures parseFrom(ByteString byteString, C3697 c3697) {
+        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3528) PARSER).m7754(byteString, c3697);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum Utf8Validation implements InterfaceC3380 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum Utf8Validation implements InterfaceC3381 {
         UTF8_VALIDATION_UNKNOWN(0),
         DEFAULT(1),
         VERIFY(2);
@@ -978,12 +978,12 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         public static final int UTF8_VALIDATION_UNKNOWN_VALUE = 0;
         private static final Utf8Validation[] VALUES;
         public static final int VERIFY_VALUE = 2;
-        private static final InterfaceC3397 internalValueMap;
+        private static final InterfaceC3398 internalValueMap;
         private final int value;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "Utf8Validation");
-            internalValueMap = new C3389();
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "Utf8Validation");
+            internalValueMap = new C3390();
             VALUES = values();
         }
 
@@ -1004,34 +1004,34 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return VERIFY;
         }
 
-        public static C3665 getDescriptor() {
-            return JavaFeaturesProto$JavaFeatures.getDescriptor().f11372[0];
+        public static C3666 getDescriptor() {
+            return JavaFeaturesProto$JavaFeatures.getDescriptor().f11377[0];
         }
 
-        public static InterfaceC3397 internalGetValueMap() {
+        public static InterfaceC3398 internalGetValueMap() {
             return internalValueMap;
         }
 
-        public static Utf8Validation valueOf(C3663 c3663) {
-            if (c3663.f11379 == getDescriptor()) {
-                return VALUES[c3663.f11380];
+        public static Utf8Validation valueOf(C3664 c3664) {
+            if (c3664.f11384 == getDescriptor()) {
+                return VALUES[c3664.f11385];
             }
-            C5919.m11249("EnumValueDescriptor is not for this type.");
+            C5925.m11310("EnumValueDescriptor is not for this type.");
             return null;
         }
 
-        public final C3665 getDescriptorForType() {
+        public final C3666 getDescriptorForType() {
             return getDescriptor();
         }
 
-        @Override // com.google.protobuf.InterfaceC3398
+        @Override // com.google.protobuf.InterfaceC3399
         public final int getNumber() {
             return this.value;
         }
 
-        public final C3663 getValueDescriptor() {
-            C3665 descriptor = getDescriptor();
-            return descriptor.f11389[ordinal()];
+        public final C3664 getValueDescriptor() {
+            C3666 descriptor = getDescriptor();
+            return descriptor.f11394[ordinal()];
         }
 
         @Deprecated
@@ -1041,26 +1041,26 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
     }
 
     public static JavaFeaturesProto$JavaFeatures parseFrom(byte[] bArr) {
-        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
     }
 
-    public static JavaFeaturesProto$JavaFeatures parseFrom(byte[] bArr, C3696 c3696) {
-        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+    public static JavaFeaturesProto$JavaFeatures parseFrom(byte[] bArr, C3697 c3697) {
+        return (JavaFeaturesProto$JavaFeatures) ((AbstractC3528) PARSER).m7752(bArr, c3697);
     }
 
     public static JavaFeaturesProto$JavaFeatures parseFrom(InputStream inputStream) {
         return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseWithIOException(PARSER, inputStream);
     }
 
-    public static JavaFeaturesProto$JavaFeatures parseFrom(InputStream inputStream, C3696 c3696) {
-        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+    public static JavaFeaturesProto$JavaFeatures parseFrom(InputStream inputStream, C3697 c3697) {
+        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
     }
 
-    public static JavaFeaturesProto$JavaFeatures parseFrom(AbstractC3473 abstractC3473) {
-        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+    public static JavaFeaturesProto$JavaFeatures parseFrom(AbstractC3474 abstractC3474) {
+        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
     }
 
-    public static JavaFeaturesProto$JavaFeatures parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+    public static JavaFeaturesProto$JavaFeatures parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+        return (JavaFeaturesProto$JavaFeatures) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
     }
 }

@@ -14,11 +14,11 @@ import androidx.core.view.C2244;
 import androidx.core.view.InterfaceC2245;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0122 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static boolean m527(DragEvent dragEvent, View view, Activity activity) {
+    public static boolean m528(DragEvent dragEvent, View view, Activity activity) {
         InterfaceC2245 c0113;
         activity.requestDragAndDropPermissions(dragEvent);
         ClipData clipData = dragEvent.getClipData();
@@ -26,16 +26,16 @@ public abstract class AbstractC0122 {
             c0113 = new C0113(clipData, 3);
         } else {
             C2244 c2244 = new C2244();
-            c2244.f6541 = clipData;
-            c2244.f6542 = 3;
+            c2244.f6542 = clipData;
+            c2244.f6543 = 3;
             c0113 = c2244;
         }
-        AbstractC2270.m4237(view, c0113.build());
+        AbstractC2270.m4247(view, c0113.build());
         return true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static boolean m528(DragEvent dragEvent, TextView textView, Activity activity) {
+    public static boolean m529(DragEvent dragEvent, TextView textView, Activity activity) {
         InterfaceC2245 c0113;
         activity.requestDragAndDropPermissions(dragEvent);
         int offsetForPosition = textView.getOffsetForPosition(dragEvent.getX(), dragEvent.getY());
@@ -47,11 +47,11 @@ public abstract class AbstractC0122 {
                 c0113 = new C0113(clipData, 3);
             } else {
                 C2244 c2244 = new C2244();
-                c2244.f6541 = clipData;
-                c2244.f6542 = 3;
+                c2244.f6542 = clipData;
+                c2244.f6543 = 3;
                 c0113 = c2244;
             }
-            AbstractC2270.m4237(textView, c0113.build());
+            AbstractC2270.m4247(textView, c0113.build());
             textView.endBatchEdit();
             return true;
         } catch (Throwable th) {

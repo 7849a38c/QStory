@@ -1,51 +1,51 @@
 package p251;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰子苏哲世.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪兰子苏哲世.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8171 extends AbstractC8172 {
+public final class C8171 extends AbstractC8173 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public boolean f22509;
+    public double f22506;
 
-    public C8171(int i, boolean z) {
-        this.f22510 = i;
-        this.f22509 = z;
+    public C8171(int i, double d) {
+        this.f22508 = i;
+        this.f22506 = d;
     }
 
-    @Override // p251.AbstractC8172
+    @Override // p251.AbstractC8173
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo13588() {
-        return this.f22509 ? "true" : "false";
+    public final String mo13617() {
+        return String.valueOf(this.f22506);
     }
 
-    @Override // p251.AbstractC8172
+    @Override // p251.AbstractC8173
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final long mo13589() {
-        return this.f22509 ? 1L : 0L;
+    public final long mo13618() {
+        return (long) this.f22506;
     }
 
-    @Override // p251.AbstractC8172
+    @Override // p251.AbstractC8173
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final int mo13590() {
-        return this.f22509 ? 1 : 0;
+    public final int mo13619() {
+        return (int) this.f22506;
     }
 
-    @Override // p251.AbstractC8172
+    @Override // p251.AbstractC8173
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final float mo13591() {
-        return this.f22509 ? 1.0f : 0.0f;
+    public final float mo13620() {
+        return (float) this.f22506;
     }
 
-    @Override // p251.AbstractC8172
+    @Override // p251.AbstractC8173
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final boolean mo13592() {
-        return this.f22509;
+    public final boolean mo13621() {
+        return this.f22506 != 0.0d;
     }
 
-    @Override // p251.AbstractC8172
+    @Override // p251.AbstractC8173
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final byte mo13593() {
-        return (byte) 1;
+    public final byte mo13622() {
+        return (byte) 5;
     }
 }

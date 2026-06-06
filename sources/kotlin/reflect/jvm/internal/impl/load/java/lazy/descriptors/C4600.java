@@ -1,280 +1,319 @@
 package kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors;
 
-import androidx.appcompat.app.C0108;
 import androidx.compose.animation.core.C0325;
-import androidx.recyclerview.widget.C2495;
-import bsh.C2621;
+import androidx.compose.foundation.draganddrop.AbstractC0455;
+import androidx.compose.foundation.text.C1012;
+import androidx.window.area.AbstractC2567;
 import com.bumptech.glide.AbstractC3056;
-import java.lang.annotation.Annotation;
-import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Modifier;
-import java.lang.reflect.Type;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Iterator;
+import java.util.Collection;
 import java.util.List;
-import kotlin.InterfaceC5183;
-import kotlin.Pair;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.AbstractC4344;
-import kotlin.collections.AbstractC4346;
-import kotlin.collections.EmptyList;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.impl.descriptors.C4489;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4462;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.AbstractC4436;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4435;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4437;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4439;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4441;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4450;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4451;
-import kotlin.reflect.jvm.internal.impl.load.java.AbstractC4614;
-import kotlin.reflect.jvm.internal.impl.load.java.AbstractC4616;
-import kotlin.reflect.jvm.internal.impl.load.java.descriptors.C4567;
-import kotlin.reflect.jvm.internal.impl.name.C4690;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import kotlin.reflect.jvm.internal.impl.types.TypeUsage;
-import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p000.AbstractC6087;
-import p033.AbstractC6325;
-import p046.C6473;
-import p046.C6481;
-import p052.InterfaceC6542;
-import p065.C6868;
-import p073.C6925;
-import p077.C6967;
-import p079.AbstractC6988;
-import p079.C6978;
-import p079.C7017;
-import p082.C7033;
-import p083.C7038;
-import p083.C7040;
-import p083.InterfaceC7036;
-import p144.C7546;
-import p253.AbstractC8189;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
+import kotlin.collections.AbstractC4347;
+import kotlin.jvm.internal.AbstractC4395;
+import kotlin.reflect.jvm.internal.impl.descriptors.AbstractC4459;
+import kotlin.reflect.jvm.internal.impl.descriptors.AbstractC4489;
+import kotlin.reflect.jvm.internal.impl.descriptors.AbstractC4501;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4461;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4472;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4488;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4490;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4503;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4507;
+import kotlin.reflect.jvm.internal.impl.descriptors.ClassKind;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4499;
+import kotlin.reflect.jvm.internal.impl.descriptors.Modality;
+import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4452;
+import kotlin.reflect.jvm.internal.impl.load.java.AbstractC4617;
+import kotlin.reflect.jvm.internal.impl.name.C4686;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
+import kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.AbstractC4773;
+import kotlin.reflect.jvm.internal.impl.storage.C4845;
+import kotlin.reflect.jvm.internal.impl.storage.C4847;
+import kotlin.reflect.jvm.internal.impl.types.InterfaceC4873;
+import kotlin.reflect.jvm.internal.impl.types.checker.AbstractC4861;
+import kotlin.reflect.jvm.internal.impl.types.checker.C4855;
+import p018.AbstractC6253;
+import p046.InterfaceC6481;
+import p066.AbstractC6870;
+import p077.C6968;
+import p078.C6974;
+import p078.C6975;
+import p078.C6976;
+import p079.AbstractC6989;
+import p079.AbstractC7000;
+import p079.AbstractC7019;
+import p079.C7018;
+import p083.C7039;
+import p083.C7041;
+import p101.C7264;
+import p101.InterfaceC7254;
+import p251.AbstractC8175;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4600 implements InterfaceC6542 {
+public final class C4600 extends AbstractC7019 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C0325 f13431;
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+    public final C4847 f13419;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C4589 f13432;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+    public final boolean f13420;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f13433 = 1;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public final AbstractC4501 f13421;
 
-    public C4600(C0325 c0325, C4589 c4589) {
-        this.f13431 = c0325;
-        this.f13432 = c4589;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    public final Modality f13422;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public final ClassKind f13423;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final InterfaceC5184 f13424;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public final C0325 f13425;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
+    public final C7039 f13426;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
+    public final C4572 f13427;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+    public final C7264 f13428;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+    public final C4472 f13429;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+    public final C4590 f13430;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public final C4596 f13431;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final C4452 f13432;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final AbstractC6989 f13433;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final C0325 f13434;
+
+    static {
+        AbstractC4347.m8845(new String[]{"equals", "hashCode", "getClass", "wait", "notify", "notifyAll", "toString"});
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r3v0, types: [kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子世楪苏兰哲, kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子楪哲世兰苏] */
-    /* JADX WARN: Type inference failed for: r4v11, types: [java.util.List] */
-    /* JADX WARN: Type inference failed for: r4v12, types: [java.util.List] */
-    /* JADX WARN: Type inference failed for: r4v13, types: [java.util.ArrayList] */
-    /* JADX WARN: Type inference failed for: r5v7, types: [kotlin.reflect.jvm.internal.impl.load.java.descriptors.飘花落叶言子楪世苏兰哲, 飘花落叶言世楪子苏兰哲.飘花落叶言子楪兰世哲苏, 飘花落叶言世楪子苏兰哲.飘花落叶言子楪苏哲世兰] */
-    /* JADX WARN: Type inference failed for: r7v10, types: [java.lang.Object] */
-    /* JADX WARN: Type inference failed for: r7v11 */
-    /* JADX WARN: Type inference failed for: r7v2 */
-    /* JADX WARN: Type inference fix 'apply assigned field type' failed
-    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
-    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:593)
-    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
-    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
-    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
-     */
-    @Override // p052.InterfaceC6542
-    public final Object invoke() throws IllegalAccessException, InvocationTargetException {
-        C6473 c6473;
-        ?? arrayList;
-        ?? r7;
-        Pair pair;
-        List listM8993;
-        int i = this.f13433;
-        C0325 c0325 = this.f13431;
-        switch (i) {
-            case 0:
-                ?? r3 = this.f13432;
-                C4451 c4451 = r3.f13385;
-                C0325 c03252 = r3.f13332;
-                AbstractC6988 abstractC6988 = r3.f13382;
-                List<C4441> listM9002 = c4451.m9002();
-                ArrayList arrayList2 = new ArrayList(listM9002.size());
-                for (C4441 c4441 : listM9002) {
-                    C7038 c7038M11852 = AbstractC6325.m11852(c03252, c4441);
-                    C7040 c7040 = (C7040) c03252.f1095;
-                    c7040.f18917.getClass();
-                    C4567 c4567M9155 = C4567.m9155(abstractC6988, c7038M11852, false, C6967.m12257(c4441));
-                    C0325 c03253 = new C0325(c7040, new C2495(c03252, c4567M9155, c4441, abstractC6988.mo9025().size()), (InterfaceC5183) c03252.f1094);
-                    Constructor constructor = c4441.f13067;
-                    Type[] genericParameterTypes = constructor.getGenericParameterTypes();
-                    genericParameterTypes.getClass();
-                    if (genericParameterTypes.length == 0) {
-                        listM8993 = EmptyList.INSTANCE;
-                    } else {
-                        Class declaringClass = constructor.getDeclaringClass();
-                        if (declaringClass.getDeclaringClass() != null && !Modifier.isStatic(declaringClass.getModifiers())) {
-                            genericParameterTypes = (Type[]) AbstractC4346.m8862(genericParameterTypes, 1, genericParameterTypes.length);
-                        }
-                        Annotation[][] parameterAnnotations = constructor.getParameterAnnotations();
-                        if (parameterAnnotations.length < genericParameterTypes.length) {
-                            C7546.m12745(constructor, "Illegal generic signature: ");
-                            return null;
-                        }
-                        if (parameterAnnotations.length > genericParameterTypes.length) {
-                            parameterAnnotations = (Annotation[][]) AbstractC4346.m8862(parameterAnnotations, parameterAnnotations.length - genericParameterTypes.length, parameterAnnotations.length);
-                        }
-                        listM8993 = c4441.m8993(genericParameterTypes, parameterAnnotations, constructor.isVarArgs());
-                    }
-                    C2621 c2621M9173 = AbstractC4574.m9173(c03253, c4567M9155, listM8993);
-                    List listMo9025 = abstractC6988.mo9025();
-                    listMo9025.getClass();
-                    ArrayList typeParameters = c4441.getTypeParameters();
-                    ArrayList arrayList3 = new ArrayList(AbstractC4344.m8832(typeParameters, 10));
-                    Iterator it = typeParameters.iterator();
-                    while (it.hasNext()) {
-                        InterfaceC4462 interfaceC4462Mo4933 = ((InterfaceC7036) c03253.f1096).mo4933((C4437) it.next());
-                        interfaceC4462Mo4933.getClass();
-                        arrayList3.add(interfaceC4462Mo4933);
-                    }
-                    c4567M9155.m12336(c2621M9173.f7861, AbstractC3056.m6711(c4441.m8992()), AbstractC4343.m8825(arrayList3, listMo9025));
-                    c4567M9155.mo9159(false);
-                    c4567M9155.mo9158(c2621M9173.f7860);
-                    c4567M9155.m12307(abstractC6988.mo9035());
-                    ((C7040) c03253.f1095).f18913.getClass();
-                    arrayList2.add(c4567M9155);
-                }
-                boolean zM9003 = c4451.m9003();
-                Class cls = c4451.f13079;
-                C6473 c64732 = C6481.f17772;
-                if (zM9003) {
-                    ((C7040) c03252.f1095).f18917.getClass();
-                    C4567 c4567M91552 = C4567.m9155(abstractC6988, c64732, true, C6967.m12257(c4451));
-                    ArrayList<C4439> arrayListM9004 = c4451.m9004();
-                    ArrayList arrayList4 = new ArrayList(arrayListM9004.size());
-                    C7033 c7033M9872 = AbstractC4921.m9872(TypeUsage.COMMON, false, null, 6);
-                    int i2 = 0;
-                    for (C4439 c4439 : arrayListM9004) {
-                        AbstractC4881 abstractC4881M356 = ((C0108) c03252.f1093).m356(c4439.m8991(), c7033M9872);
-                        C4690 c4690M8994 = c4439.m8994();
-                        ((C7040) c03252.f1095).f18917.getClass();
-                        C6473 c64733 = c64732;
-                        arrayList4.add(new C6978(c4567M91552, null, i2, c64733, c4690M8994, abstractC4881M356, false, false, false, null, C6967.m12257(c4439)));
-                        i2++;
-                        c64732 = c64733;
-                    }
-                    c6473 = c64732;
-                    c4567M91552.mo9158(false);
-                    C4489 visibility = abstractC6988.getVisibility();
-                    visibility.getClass();
-                    if (visibility.equals(AbstractC4616.f13513)) {
-                        visibility = AbstractC4616.f13512;
-                        visibility.getClass();
-                    }
-                    c4567M91552.m12335(arrayList4, visibility);
-                    c4567M91552.mo9159(false);
-                    c4567M91552.m12307(abstractC6988.mo9035());
-                    String strM11410 = AbstractC6087.m11410(c4567M91552, 2);
-                    if (arrayList2.isEmpty()) {
-                        arrayList2.add(c4567M91552);
-                        ((C7040) c0325.f1095).f18913.getClass();
-                    } else {
-                        Iterator it2 = arrayList2.iterator();
-                        while (it2.hasNext()) {
-                            if (AbstractC6087.m11410((C7017) it2.next(), 2).equals(strM11410)) {
-                            }
-                        }
-                        arrayList2.add(c4567M91552);
-                        ((C7040) c0325.f1095).f18913.getClass();
-                    }
-                } else {
-                    c6473 = c64732;
-                }
-                ((C6868) ((C7040) c0325.f1095).f18903).m12070(abstractC6988, arrayList2, c0325);
-                C6925 c6925 = ((C7040) c0325.f1095).f18909;
-                boolean zIsEmpty = arrayList2.isEmpty();
-                List listM13658 = arrayList2;
-                if (zIsEmpty) {
-                    boolean zIsAnnotation = cls.isAnnotation();
-                    if (!cls.isInterface()) {
-                        c4451.getClass();
-                    }
-                    if (zIsAnnotation) {
-                        C7040 c70402 = (C7040) c03252.f1095;
-                        C0108 c0108 = (C0108) c03252.f1093;
-                        c70402.f18917.getClass();
-                        ?? M9155 = C4567.m9155(abstractC6988, c6473, true, C6967.m12257(c4451));
-                        if (zIsAnnotation) {
-                            List listM8999 = c4451.m8999();
-                            arrayList = new ArrayList(listM8999.size());
-                            C7033 c7033M98722 = AbstractC4921.m9872(TypeUsage.COMMON, true, null, 6);
-                            ArrayList arrayList5 = new ArrayList();
-                            ArrayList arrayList6 = new ArrayList();
-                            for (Object obj : listM8999) {
-                                if (AbstractC4394.m8917(((C4435) obj).m8994(), AbstractC4614.f13480)) {
-                                    arrayList5.add(obj);
-                                } else {
-                                    arrayList6.add(obj);
-                                }
-                            }
-                            Pair pair2 = new Pair(arrayList5, arrayList6);
-                            List list = (List) pair2.component1();
-                            List<C4435> list2 = (List) pair2.component2();
-                            list.size();
-                            C4435 c4435 = (C4435) AbstractC4343.m8830(list);
-                            if (c4435 != null) {
-                                AbstractC4436 abstractC4436M8988 = c4435.m8988();
-                                if (abstractC4436M8988 instanceof C4450) {
-                                    C4450 c4450 = (C4450) abstractC4436M8988;
-                                    pair = new Pair(c0108.m355(c4450, c7033M98722, true), c0108.m356(c4450.f13077, c7033M98722));
-                                } else {
-                                    pair = new Pair(c0108.m356(abstractC4436M8988, c7033M98722), null);
-                                }
-                                r3.m9218(arrayList, M9155, 0, c4435, (AbstractC4881) pair.component1(), (AbstractC4881) pair.component2());
-                            }
-                            int i3 = c4435 != null ? 1 : 0;
-                            int i4 = 0;
-                            for (C4435 c44352 : list2) {
-                                r3.m9218(arrayList, M9155, i4 + i3, c44352, c0108.m356(c44352.m8988(), c7033M98722), null);
-                                i4++;
-                            }
-                        } else {
-                            arrayList = Collections.EMPTY_LIST;
-                        }
-                        M9155.mo9158(false);
-                        C4489 visibility2 = abstractC6988.getVisibility();
-                        visibility2.getClass();
-                        if (visibility2.equals(AbstractC4616.f13513)) {
-                            visibility2 = AbstractC4616.f13512;
-                            visibility2.getClass();
-                        }
-                        M9155.m12335(arrayList, visibility2);
-                        M9155.mo9159(true);
-                        M9155.m12307(abstractC6988.mo9035());
-                        ((C7040) c03252.f1095).f18913.getClass();
-                        r7 = M9155;
-                    } else {
-                        r7 = 0;
-                    }
-                    listM13658 = AbstractC8189.m13658(r7);
-                }
-                return AbstractC4343.m8804(c6925.m12196(c0325, listM13658));
-            default:
-                return AbstractC4343.m8800(((C6868) ((C7040) c0325.f1095).f18903).m12065(this.f13432.f13382, c0325));
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C4600(C0325 c0325, InterfaceC4499 interfaceC4499, C4452 c4452, AbstractC6989 abstractC6989) throws IllegalAccessException, InvocationTargetException {
+        Modality modality;
+        c0325.getClass();
+        interfaceC4499.getClass();
+        c4452.getClass();
+        C7041 c7041 = (C7041) c0325.f1095;
+        C4845 c4845 = c7041.f18894;
+        C4691 c4691M8988 = c4452.m8988();
+        c7041.f18912.getClass();
+        super(c4845, interfaceC4499, c4691M8988, C6968.m12284(c4452));
+        this.f13434 = c0325;
+        this.f13432 = c4452;
+        this.f13433 = abstractC6989;
+        C0325 c0325M1174 = AbstractC0455.m1174(c0325, this, c4452, 4);
+        this.f13425 = c0325M1174;
+        C7041 c70412 = (C7041) c0325M1174.f1095;
+        C4845 c48452 = c70412.f18894;
+        c70412.f18908.getClass();
+        this.f13424 = AbstractC5187.m10214(new C4597(this, 0));
+        Class cls = c4452.f13083;
+        this.f13423 = cls.isAnnotation() ? ClassKind.ANNOTATION_CLASS : cls.isInterface() ? ClassKind.INTERFACE : cls.isEnum() ? ClassKind.ENUM_CLASS : ClassKind.CLASS;
+        int i = 1;
+        if (cls.isAnnotation() || cls.isEnum()) {
+            modality = Modality.FINAL;
+        } else {
+            C4488 c4488 = Modality.Companion;
+            Boolean boolM6693 = AbstractC3056.m6693(cls);
+            boolean zBooleanValue = boolM6693 != null ? boolM6693.booleanValue() : false;
+            Boolean boolM66932 = AbstractC3056.m6693(cls);
+            boolean z = (boolM66932 != null ? boolM66932.booleanValue() : false) || Modifier.isAbstract(cls.getModifiers()) || cls.isInterface();
+            boolean zIsFinal = Modifier.isFinal(cls.getModifiers());
+            c4488.getClass();
+            modality = zBooleanValue ? Modality.SEALED : z ? Modality.ABSTRACT : !zIsFinal ? Modality.OPEN : Modality.FINAL;
         }
+        this.f13422 = modality;
+        int modifiers = cls.getModifiers();
+        this.f13421 = Modifier.isPublic(modifiers) ? C4507.f13146 : Modifier.isPrivate(modifiers) ? C4503.f13142 : Modifier.isProtected(modifiers) ? Modifier.isStatic(modifiers) ? C6974.f18665 : C6975.f18666 : C6976.f18667;
+        Class<?> declaringClass = cls.getDeclaringClass();
+        this.f13420 = ((declaringClass != null ? new C4452(declaringClass) : null) == null || Modifier.isStatic(cls.getModifiers())) ? false : true;
+        this.f13431 = new C4596(this);
+        C4590 c4590 = new C4590(c0325M1174, this, c4452, abstractC6989 != null, null);
+        this.f13430 = c4590;
+        C4461 c4461 = C4472.f13103;
+        ((C4855) c70412.f18899).getClass();
+        C1012 c1012 = new C1012(this, 9);
+        c4461.getClass();
+        c48452.getClass();
+        this.f13429 = new C4472(this, c48452, c1012);
+        this.f13428 = new C7264(c4590);
+        this.f13427 = new C4572(c0325M1174, c4452, this);
+        this.f13426 = AbstractC2567.m5060(c0325M1174, c4452);
+        C4597 c4597 = new C4597(this, i);
+        c48452.getClass();
+        this.f13419 = new C4847(c48452, c4597);
     }
 
-    public C4600(C4589 c4589, C0325 c0325) {
-        this.f13432 = c4589;
-        this.f13431 = c0325;
+    @Override // p046.InterfaceC6479
+    public final InterfaceC6481 getAnnotations() {
+        return this.f13426;
+    }
+
+    @Override // p079.AbstractC6989, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4487, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498
+    public final C4490 getVisibility() {
+        C4490 c4490 = AbstractC4489.f13120;
+        AbstractC4501 abstractC4501 = this.f13421;
+        if (AbstractC4395.m8907(abstractC4501, c4490)) {
+            Class<?> declaringClass = this.f13432.f13083.getDeclaringClass();
+            if ((declaringClass != null ? new C4452(declaringClass) : null) == null) {
+                C4490 c44902 = AbstractC4617.f13518;
+                c44902.getClass();
+                return c44902;
+            }
+        }
+        return AbstractC8175.m13626(abstractC4501);
+    }
+
+    @Override // p079.AbstractC6989
+    public final boolean isInline() {
+        return false;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Lazy Java class ");
+        int i = AbstractC4773.f13909;
+        C4686 c4686M12101 = AbstractC6870.m12101(this);
+        c4686M12101.getClass();
+        sb.append(c4686M12101);
+        return sb.toString();
+    }
+
+    @Override // p079.AbstractC7000, p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
+    public final InterfaceC7254 mo9214() {
+        return (C4590) super.mo9214();
+    }
+
+    @Override // p079.AbstractC7000, p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
+    public final InterfaceC7254 mo9215() {
+        return this.f13428;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
+    public final InterfaceC7254 mo9006() {
+        return this.f13427;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4477
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final InterfaceC4873 mo9001() {
+        return this.f13431;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final Collection mo9007() {
+        return (List) this.f13430.f13387.invoke();
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4487
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    public final boolean mo9008() {
+        return false;
+    }
+
+    @Override // p079.AbstractC6989, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4487
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
+    public final Modality mo9009() {
+        return this.f13422;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final ClassKind mo9010() {
+        return this.f13423;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4496
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final boolean mo9011() {
+        return this.f13420;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子苏世兰哲楪 */
+    public final boolean mo9012() {
+        return false;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲 */
+    public final boolean mo9013() {
+        return false;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏兰世哲楪, reason: contains not printable characters */
+    public final C4590 m9216() {
+        return (C4590) super.mo9214();
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子苏兰楪世哲 */
+    public final boolean mo9014() {
+        return false;
+    }
+
+    @Override // p079.AbstractC6989, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4496
+    /* JADX INFO: renamed from: 飘花落叶言子苏哲世兰楪 */
+    public final List mo9015() {
+        return (List) this.f13419.invoke();
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4487
+    /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰 */
+    public final boolean mo9016() {
+        return false;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子苏哲兰世楪 */
+    public final boolean mo9017() {
+        return false;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
+    public final C7018 mo9018() {
+        return null;
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰 */
+    public final InterfaceC7254 mo9019(AbstractC4861 abstractC4861) {
+        C4472 c4472 = this.f13429;
+        AbstractC7000 abstractC7000 = c4472.f13106;
+        int i = AbstractC4773.f13909;
+        AbstractC6870.m12104(abstractC7000).getClass();
+        return (C4590) ((InterfaceC7254) AbstractC6253.m11749(c4472.f13104, C4472.f13102[0]));
+    }
+
+    @Override // p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰 */
+    public final AbstractC4459 mo9020() {
+        return null;
     }
 }

@@ -1,14 +1,14 @@
 package androidx.compose.foundation;
 
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
 import kotlin.jvm.internal.FunctionReferenceImpl;
-import p052.InterfaceC6557;
+import p052.InterfaceC6558;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
-final /* synthetic */ class AbstractClickableNode$focusableNode$1 extends FunctionReferenceImpl implements InterfaceC6557 {
+final /* synthetic */ class AbstractClickableNode$focusableNode$1 extends FunctionReferenceImpl implements InterfaceC6558 {
     public AbstractClickableNode$focusableNode$1(Object obj) {
         super(1, obj, AbstractC1054.class, "onFocusChange", "onFocusChange(Z)V", 0);
     }
@@ -24,12 +24,12 @@ final /* synthetic */ class AbstractClickableNode$focusableNode$1 extends Functi
             r0 = r18
             java.lang.Object r0 = r0.receiver
             androidx.compose.foundation.飘花落叶言子楪世苏兰哲 r0 = (androidx.compose.foundation.AbstractC1054) r0
-            androidx.collection.飘花落叶言子世苏哲楪兰 r1 = r0.f3116
+            androidx.collection.飘花落叶言子世苏哲楪兰 r1 = r0.f3117
             if (r19 == 0) goto Le
-            r0.m1957()
+            r0.m1967()
             return
         Le:
-            androidx.compose.foundation.interaction.飘花落叶言子楪苏兰哲世 r2 = r0.f3128
+            androidx.compose.foundation.interaction.飘花落叶言子楪苏兰哲世 r2 = r0.f3129
             r3 = 0
             if (r2 == 0) goto L71
             java.lang.Object[] r2 = r1.f927
@@ -66,10 +66,10 @@ final /* synthetic */ class AbstractClickableNode$focusableNode$1 extends Functi
             int r14 = r14 + r13
             r14 = r2[r14]
             androidx.compose.foundation.interaction.飘花落叶言子楪哲苏世兰 r14 = (androidx.compose.foundation.interaction.C0575) r14
-            kotlinx.coroutines.飘花落叶言子世楪哲兰苏 r15 = r0.m3857()
+            kotlinx.coroutines.飘花落叶言子世楪哲兰苏 r15 = r0.m3867()
             androidx.compose.foundation.AbstractClickableNode$onFocusChange$1$1 r7 = new androidx.compose.foundation.AbstractClickableNode$onFocusChange$1$1
             r7.<init>(r0, r14, r3)
-            kotlinx.coroutines.AbstractC5398.m10473(r15, r3, r3, r7, r6)
+            kotlinx.coroutines.AbstractC5399.m10477(r15, r3, r3, r7, r6)
         L56:
             long r9 = r9 >> r12
             int r13 = r13 + 1
@@ -81,24 +81,24 @@ final /* synthetic */ class AbstractClickableNode$focusableNode$1 extends Functi
             int r8 = r8 + 1
             goto L1e
         L61:
-            androidx.compose.foundation.interaction.飘花落叶言子楪哲苏世兰 r2 = r0.f3113
+            androidx.compose.foundation.interaction.飘花落叶言子楪哲苏世兰 r2 = r0.f3114
             if (r2 == 0) goto L71
-            kotlinx.coroutines.飘花落叶言子世楪哲兰苏 r4 = r0.m3857()
+            kotlinx.coroutines.飘花落叶言子世楪哲兰苏 r4 = r0.m3867()
             androidx.compose.foundation.AbstractClickableNode$onFocusChange$2$1 r5 = new androidx.compose.foundation.AbstractClickableNode$onFocusChange$2$1
             r5.<init>(r0, r2, r3)
-            kotlinx.coroutines.AbstractC5398.m10473(r4, r3, r3, r5, r6)
+            kotlinx.coroutines.AbstractC5399.m10477(r4, r3, r3, r5, r6)
         L71:
-            r1.m816()
-            r0.f3113 = r3
-            r0.mo1918()
+            r1.m817()
+            r0.f3114 = r3
+            r0.mo1928()
             return
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.AbstractClickableNode$focusableNode$1.invoke(boolean):void");
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
         invoke(((Boolean) obj).booleanValue());
-        return C5175.f14739;
+        return C5176.f14739;
     }
 }

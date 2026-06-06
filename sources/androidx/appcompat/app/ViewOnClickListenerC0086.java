@@ -11,16 +11,16 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.compose.animation.core.C0325;
 import androidx.recyclerview.widget.C2492;
 import com.davemorrissey.labs.subscaleview.R;
-import com.kongzue.dialogx.interfaces.AbstractC3737;
-import p008.C6150;
-import p027.DialogC6300;
-import p038.ViewOnClickListenerC6416;
-import p190.C7799;
-import p192.AbstractC7809;
-import p257.C8222;
+import com.kongzue.dialogx.interfaces.AbstractC3738;
+import p006.C6117;
+import p028.DialogC6319;
+import p039.ViewOnClickListenerC6410;
+import p190.C7800;
+import p192.AbstractC7810;
+import p257.C8223;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnClickListenerC0086 implements View.OnClickListener {
 
@@ -45,39 +45,41 @@ public final class ViewOnClickListenerC0086 implements View.OnClickListener {
                 c0106.f301.obtainMessage(1, c0106.f295).sendToTarget();
                 break;
             case 1:
-                ((AbstractC7809) obj).mo410();
+                ((AbstractC7810) obj).mo411();
                 break;
             case 2:
                 C0159 c0159 = ((Toolbar) obj).f522;
-                C7799 c7799 = c0159 != null ? c0159.f643 : null;
-                if (c7799 != null) {
-                    c7799.collapseActionView();
+                C7800 c7800 = c0159 != null ? c0159.f643 : null;
+                if (c7800 != null) {
+                    c7800.collapseActionView();
                 }
                 break;
             case 3:
-                ((C6150) obj).m4433().finish();
+                ((C6117) obj).m4443().finish();
                 break;
             case 4:
-                ViewOnClickListenerC6416 viewOnClickListenerC6416 = (ViewOnClickListenerC6416) obj;
+                ViewOnClickListenerC6410 viewOnClickListenerC6410 = (ViewOnClickListenerC6410) obj;
                 Context context = view.getContext();
-                viewOnClickListenerC6416.f17580 = new DialogC6300(context);
+                viewOnClickListenerC6410.f17586 = new DialogC6319(context);
                 ViewGroup viewGroup = (ViewGroup) LayoutInflater.from(context).inflate(R.layout.set_pic_summary, (ViewGroup) null, false);
                 EditText editText = (EditText) viewGroup.findViewById(R.id.summary_edit);
-                viewOnClickListenerC6416.f17577 = editText;
-                editText.setText(viewOnClickListenerC6416.m11928());
-                ((Button) viewGroup.findViewById(R.id.save_summary_btn)).setOnClickListener(viewOnClickListenerC6416);
-                viewOnClickListenerC6416.f17580.setContentView(viewGroup);
-                viewOnClickListenerC6416.f17580.show();
+                viewOnClickListenerC6410.f17583 = editText;
+                editText.setText(viewOnClickListenerC6410.m11967());
+                ((Button) viewGroup.findViewById(R.id.save_summary_btn)).setOnClickListener(viewOnClickListenerC6410);
+                viewOnClickListenerC6410.f17586.setContentView(viewGroup);
+                viewOnClickListenerC6410.f17586.show();
                 break;
             case 5:
                 ((C0325) obj).m978(view);
                 break;
             case 6:
-                ((C8222) obj).m13732(view);
+                C8223 c8223 = (C8223) obj;
+                c8223.f22691.getClass();
+                c8223.m13749(view);
                 break;
             default:
-                AbstractC3737.m8049(view);
-                ((C2492) obj).m4923(view);
+                AbstractC3738.m8036(view);
+                ((C2492) obj).m4933(view);
                 break;
         }
     }

@@ -8,21 +8,21 @@ import java.net.URL;
 import java.util.HashMap;
 import java.util.jar.Attributes;
 import java.util.jar.Manifest;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
+import p336.C8791;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface PackageDefinitionStrategy {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Definition {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Simple implements Definition {
 
             @MaybeNull
@@ -166,7 +166,7 @@ public interface PackageDefinitionStrategy {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Trivial implements Definition {
             INSTANCE;
 
@@ -229,7 +229,7 @@ public interface PackageDefinitionStrategy {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Undefined implements Definition {
             INSTANCE;
 
@@ -305,7 +305,7 @@ public interface PackageDefinitionStrategy {
         boolean isDefined();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum NoOp implements PackageDefinitionStrategy {
         INSTANCE;
 
@@ -315,7 +315,7 @@ public interface PackageDefinitionStrategy {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Trivial implements PackageDefinitionStrategy {
         INSTANCE;
 
@@ -327,7 +327,7 @@ public interface PackageDefinitionStrategy {
 
     Definition define(ClassLoader classLoader, String str, String str2);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ManifestReading implements PackageDefinitionStrategy {
         private static final Attributes.Name[] ATTRIBUTE_NAMES = {Attributes.Name.SPECIFICATION_TITLE, Attributes.Name.SPECIFICATION_VERSION, Attributes.Name.SPECIFICATION_VENDOR, Attributes.Name.IMPLEMENTATION_TITLE, Attributes.Name.IMPLEMENTATION_VERSION, Attributes.Name.IMPLEMENTATION_VENDOR, Attributes.Name.SEALED};
@@ -373,7 +373,7 @@ public interface PackageDefinitionStrategy {
                     throw th;
                 }
             } catch (IOException e) {
-                C8796.m14449("Error while reading manifest file", e);
+                C8791.m14473("Error while reading manifest file", e);
                 return null;
             }
         }
@@ -389,10 +389,10 @@ public interface PackageDefinitionStrategy {
             return this.sealBaseLocator.hashCode() + (getClass().hashCode() * 31);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface SealBaseLocator {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForFixedValue implements SealBaseLocator {
 
@@ -431,7 +431,7 @@ public interface PackageDefinitionStrategy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum NonSealing implements SealBaseLocator {
                 INSTANCE;
 
@@ -445,7 +445,7 @@ public interface PackageDefinitionStrategy {
             @MaybeNull
             URL findSealBase(ClassLoader classLoader, String str);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForTypeResourceUrl implements SealBaseLocator {
                 private static final String CLASS_FILE_EXTENSION = ".class";
@@ -486,7 +486,7 @@ public interface PackageDefinitionStrategy {
                             }
                             return resource;
                         } catch (MalformedURLException e) {
-                            C5553.m10818("Unexpected URL: ", resource, e);
+                            C5554.m10875("Unexpected URL: ", resource, e);
                             return null;
                         }
                     }

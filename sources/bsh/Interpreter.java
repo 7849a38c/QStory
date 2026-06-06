@@ -15,36 +15,36 @@ import java.io.Serializable;
 import java.io.StringReader;
 import java.lang.reflect.InvocationTargetException;
 import java.net.URL;
-import p007.AbstractC6136;
-import p103.C7270;
-import p137.InterfaceC7527;
-import p281.C8371;
+import p009.AbstractC6183;
+import p103.C7271;
+import p137.InterfaceC7528;
+import p281.C8372;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
+public class Interpreter implements Runnable, Serializable, InterfaceC2657 {
     public static boolean COMPATIBIILTY = false;
     public static boolean TRACE = false;
     public static final String VERSION = "3.0.0.beta11";
     private static final long serialVersionUID = 1;
     private boolean EOF;
     private boolean compatibility;
-    InterfaceC2626 console;
+    InterfaceC2627 console;
     protected boolean evalOnly;
     private boolean exitOnEOF;
     NameSpace globalNameSpace;
     protected boolean interactive;
     Interpreter parent;
-    transient C2613 parser;
+    transient C2614 parser;
     private boolean showResults;
     String sourceFileInfo;
     private boolean strictJava;
     private int yield_for;
-    public static final ThreadLocal<Boolean> DEBUG = ThreadLocal.withInitial(new C2631(0));
+    public static final ThreadLocal<Boolean> DEBUG = ThreadLocal.withInitial(new C2632(0));
     private static final This SYSTEM_OBJECT = This.getThis(new NameSpace(null, null, "bsh.system"), null);
-    public static final C8371 mainSecurityGuard = new C8371();
+    public static final C8372 mainSecurityGuard = new C8372();
 
-    public Interpreter(InterfaceC2626 interfaceC2626, boolean z, NameSpace nameSpace, Interpreter interpreter, String str) {
+    public Interpreter(InterfaceC2627 interfaceC2627, boolean z, NameSpace nameSpace, Interpreter interpreter, String str) {
         this.strictJava = false;
         this.yield_for = -1;
         this.exitOnEOF = true;
@@ -60,10 +60,10 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
             this.evalOnly = interpreter.evalOnly;
         }
         this.sourceFileInfo = str;
-        nameSpace = nameSpace == null ? new NameSpace(nameSpace, C2659.m5323(this), "global") : nameSpace;
-        setConsole(interfaceC2626);
+        nameSpace = nameSpace == null ? new NameSpace(nameSpace, C2660.m5368(this), "global") : nameSpace;
+        setConsole(interfaceC2627);
         setNameSpace(nameSpace);
-        getClassManager().mo5090(this);
+        getClassManager().mo5135(this);
         if (threadLocal.get().booleanValue()) {
             debug("Time to initialize interpreter: interactive=", Boolean.valueOf(z), " ", Long.valueOf(System.nanoTime() - jNanoTime), " nanoseconds.");
         }
@@ -125,11 +125,11 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
     }
 
     private JJTParserState get_jjtree() {
-        return this.parser.f7845;
+        return this.parser.f7847;
     }
 
     private void initRootSystemObject() {
-        C2659 classManager = getClassManager();
+        C2660 classManager = getClassManager();
         setu("bsh", new NameSpace(null, classManager, "Bsh Object").getThis(this));
         This r1 = SYSTEM_OBJECT;
         setu("bsh.system", r1);
@@ -142,9 +142,9 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
     }
 
     public static void invokeMain(Class<?> cls, String[] strArr) {
-        AbstractC2624 abstractC2624M5392 = AbstractC2666.m5392(cls, "main", new Class[]{String[].class}, true);
-        if (abstractC2624M5392 != null) {
-            abstractC2624M5392.mo5272(null, strArr);
+        AbstractC2625 abstractC2625M5437 = AbstractC2667.m5437(cls, "main", new Class[]{String[].class}, true);
+        if (abstractC2625M5437 != null) {
+            abstractC2625M5437.mo5317(null, strArr);
         }
     }
 
@@ -152,13 +152,13 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         String[] strArr2;
         if (strArr.length <= 0) {
             try {
-                C2633 c2633 = new C2633(System.in);
+                C2634 c2634 = new C2634(System.in);
                 try {
-                    C2627 c2627 = new C2627(c2633);
+                    C2628 c2628 = new C2628(c2634);
                     try {
-                        new Interpreter(c2627, System.out, System.err, true).run();
-                        c2627.close();
-                        c2633.close();
+                        new Interpreter(c2628, System.out, System.err, true).run();
+                        c2628.close();
+                        c2634.close();
                         return;
                     } finally {
                     }
@@ -228,7 +228,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
 
     private boolean readLine() throws ParseException {
         try {
-            return this.parser.m5127();
+            return this.parser.m5172();
         } catch (ParseException e) {
             this._yield();
             if (this.EOF) {
@@ -256,9 +256,9 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                 sb.append(cArr, 0, i);
             }
         } catch (IOException e) {
-            StringBuilder sbM11550 = AbstractC6136.m11550("Sourced file: ", str, " read error: ");
-            sbM11550.append(e.getMessage());
-            throw new EvalError(sbM11550.toString(), null, null, e);
+            StringBuilder sbM11585 = AbstractC6183.m11585("Sourced file: ", str, " read error: ");
+            sbM11585.append(e.getMessage());
+            throw new EvalError(sbM11585.toString(), null, null, e);
         }
     }
 
@@ -276,7 +276,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         try {
             SYSTEM_OBJECT.getNameSpace().setVariable("shutdownOnExit", Boolean.valueOf(z), false);
         } catch (UtilEvalError e) {
-            C2632.m5292(e);
+            C2633.m5337(e);
         }
     }
 
@@ -301,19 +301,19 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
     }
 
     public void addClassLoader(ClassLoader classLoader) {
-        C2659 classManager = getClassManager();
-        C7270 c7270 = classManager.f7962;
+        C2660 classManager = getClassManager();
+        C7271 c7271 = classManager.f7964;
         if (classLoader != null) {
-            c7270.f19374.add(classLoader);
+            c7271.f19369.add(classLoader);
         } else {
-            c7270.getClass();
+            c7271.getClass();
         }
-        classManager.mo5088();
+        classManager.mo5133();
     }
 
-    @Override // bsh.InterfaceC2656
+    @Override // bsh.InterfaceC2657
     public void classLoaderChanged() {
-        AbstractC2666.f7995.clear();
+        AbstractC2667.f7997.clear();
     }
 
     public final void error(Object obj) {
@@ -327,7 +327,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         CallStack callStack = new CallStack(nameSpace);
         Object objEval = null;
         boolean z = false;
-        InterfaceC2618 interfaceC2618RootNode = null;
+        InterfaceC2619 interfaceC2619RootNode = null;
         while (true) {
             if (z) {
                 break;
@@ -338,17 +338,17 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                         try {
                             boolean line = interpreter.readLine();
                             if (interpreter.get_jjtree().nodeArity() > 0) {
-                                interfaceC2618RootNode = interpreter.get_jjtree().rootNode();
-                                interfaceC2618RootNode.setSourceFile(str);
+                                interfaceC2619RootNode = interpreter.get_jjtree().rootNode();
+                                interfaceC2619RootNode.setSourceFile(str);
                                 if (TRACE) {
-                                    println("// " + interfaceC2618RootNode.getText());
+                                    println("// " + interfaceC2619RootNode.getText());
                                 }
-                                objEval = interfaceC2618RootNode.eval(callStack, interpreter);
+                                objEval = interfaceC2619RootNode.eval(callStack, interpreter);
                                 if (callStack.depth() > 1) {
                                     throw new InterpreterError("Callstack growing: " + callStack);
                                 }
-                                if (objEval instanceof C2667) {
-                                    objEval = ((C2667) objEval).f8003;
+                                if (objEval instanceof C2668) {
+                                    objEval = ((C2668) objEval).f8005;
                                     interpreter.get_jjtree().reset();
                                     if (callStack.depth() > 1) {
                                         callStack.clear();
@@ -367,14 +367,14 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                                 e.printStackTrace();
                             }
                             if (e.getNode() == null) {
-                                e.setNode(interfaceC2618RootNode);
+                                e.setNode(interfaceC2619RootNode);
                             }
                             throw e.reThrow("Sourced file: " + str);
                         } catch (TokenMgrException e2) {
-                            throw new EvalError("Sourced file: " + str + " Token Parsing Error: " + e2.getMessage(), interfaceC2618RootNode, callStack, e2);
+                            throw new EvalError("Sourced file: " + str + " Token Parsing Error: " + e2.getMessage(), interfaceC2619RootNode, callStack, e2);
                         }
                     } catch (InterpreterError e3) {
-                        throw new EvalError("Sourced file: " + str + " internal Error: " + e3.getMessage(), interfaceC2618RootNode, callStack, e3);
+                        throw new EvalError("Sourced file: " + str + " internal Error: " + e3.getMessage(), interfaceC2619RootNode, callStack, e3);
                     } catch (ParseException e4) {
                         ThreadLocal<Boolean> threadLocal = DEBUG;
                         if (threadLocal.get().booleanValue()) {
@@ -385,14 +385,14 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                     }
                 } catch (TargetError e5) {
                     if (e5.getNode() == null) {
-                        e5.setNode(interfaceC2618RootNode);
+                        e5.setNode(interfaceC2619RootNode);
                     }
                     throw e5.reThrow("Sourced file: " + str);
                 } catch (Exception e6) {
                     if (DEBUG.get().booleanValue()) {
                         e6.printStackTrace();
                     }
-                    throw new EvalError("Sourced file: " + str + " unknown error: " + e6.getMessage(), interfaceC2618RootNode, callStack, e6);
+                    throw new EvalError("Sourced file: " + str + " unknown error: " + e6.getMessage(), interfaceC2619RootNode, callStack, e6);
                 }
             } finally {
             }
@@ -404,11 +404,11 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         try {
             return Primitive.unwrap(this.globalNameSpace.get(str, this));
         } catch (UtilEvalError e) {
-            throw e.toEvalError(InterfaceC2618.f7849, new CallStack());
+            throw e.toEvalError(InterfaceC2619.f7851, new CallStack());
         }
     }
 
-    public C2659 getClassManager() {
+    public C2660 getClassManager() {
         return getNameSpace().getClassManager();
     }
 
@@ -457,20 +457,20 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         try {
             return get(str);
         } catch (EvalError e) {
-            C2632.m5293("set: ", e);
+            C2633.m5338("set: ", e);
             return null;
         }
     }
 
-    public void installModule(InterfaceC7527 interfaceC7527) {
-        interfaceC7527.m12724();
+    public void installModule(InterfaceC7528 interfaceC7528) {
+        interfaceC7528.m12753();
     }
 
-    public void installModules(InterfaceC7527... interfaceC7527Arr) {
-        if (interfaceC7527Arr.length <= 0) {
+    public void installModules(InterfaceC7528... interfaceC7528Arr) {
+        if (interfaceC7528Arr.length <= 0) {
             return;
         }
-        InterfaceC7527 interfaceC7527 = interfaceC7527Arr[0];
+        InterfaceC7528 interfaceC7528 = interfaceC7528Arr[0];
         throw null;
     }
 
@@ -486,7 +486,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         String str2 = (String) getu("bsh.cwd");
         File file = new File(str);
         if (!file.isAbsolute()) {
-            file = new File(AbstractC0053.m146(AbstractC0053.m149(str2), File.separator, str));
+            file = new File(AbstractC0053.m151(AbstractC0053.m140(str2), File.separator, str));
         }
         return new File(file.getCanonicalPath());
     }
@@ -500,16 +500,16 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
     }
 
     public void reset() {
-        getClassManager().mo5092();
+        getClassManager().mo5137();
         this.globalNameSpace.clear();
         Name.clearParts();
-        AbstractC2666.f7995.clear();
+        AbstractC2667.f7997.clear();
     }
 
     @Override // java.lang.Runnable
     public void run() {
         if (this.evalOnly) {
-            C2632.m5294("bsh Interpreter: No stream");
+            C2633.m5339("bsh Interpreter: No stream");
             return;
         }
         if (this.interactive && getParent() == null) {
@@ -533,20 +533,20 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                                 }
                                 this.EOF = readLine();
                                 if (get_jjtree().nodeArity() > 0) {
-                                    InterfaceC2618 interfaceC2618RootNode = get_jjtree().rootNode();
-                                    interfaceC2618RootNode.setSourceFile(this.sourceFileInfo);
+                                    InterfaceC2619 interfaceC2619RootNode = get_jjtree().rootNode();
+                                    interfaceC2619RootNode.setSourceFile(this.sourceFileInfo);
                                     if (DEBUG.get().booleanValue()) {
-                                        interfaceC2618RootNode.dump(">");
+                                        interfaceC2619RootNode.dump(">");
                                     }
                                     if (TRACE) {
-                                        println("// " + interfaceC2618RootNode.getText());
+                                        println("// " + interfaceC2619RootNode.getText());
                                     }
-                                    Object objEval = interfaceC2618RootNode.eval(callStack, this);
+                                    Object objEval = interfaceC2619RootNode.eval(callStack, this);
                                     if (callStack.depth() > 1) {
                                         throw new InterpreterError("Callstack growing: " + callStack);
                                     }
-                                    if (objEval instanceof C2667) {
-                                        objEval = ((C2667) objEval).f8003;
+                                    if (objEval instanceof C2668) {
+                                        objEval = ((C2668) objEval).f8005;
                                     }
                                     if (this.interactive) {
                                         if (objEval != Primitive.VOID) {
@@ -561,7 +561,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                                                 sb2.append("--> $");
                                                 sb2.append(i % 10);
                                                 sb2.append(" = ");
-                                                sb2.append(AbstractC2628.m5284(objEval) + " :" + AbstractC2628.m5283(objEval));
+                                                sb2.append(AbstractC2629.m5329(objEval) + " :" + AbstractC2629.m5328(objEval));
                                                 println(sb2.toString());
                                             }
                                         } else if (this.showResults) {
@@ -582,7 +582,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                                 if (!this.interactive) {
                                     this.EOF = true;
                                 }
-                                this.parser.m5239(getIn());
+                                this.parser.m5284(getIn());
                                 get_jjtree().reset();
                                 if (callStack.depth() > 1) {
                                 }
@@ -637,7 +637,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                     }
                 } catch (TokenMgrException e6) {
                     error("Error parsing input: " + e6);
-                    this.parser.m5240(getIn());
+                    this.parser.m5285(getIn());
                     if (!this.interactive) {
                         this.EOF = true;
                     }
@@ -674,27 +674,27 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                 nameSpace.setVariable(str, obj, false);
             }
         } catch (UtilEvalError e) {
-            throw e.toEvalError(InterfaceC2618.f7849, callStack);
+            throw e.toEvalError(InterfaceC2619.f7851, callStack);
         }
     }
 
     public void setClassLoader(ClassLoader classLoader) {
-        C2659 classManager = getClassManager();
-        classManager.f7963 = classLoader;
-        classManager.mo5088();
+        C2660 classManager = getClassManager();
+        classManager.f7965 = classLoader;
+        classManager.mo5133();
     }
 
     public void setCompatibility(boolean z) {
         this.compatibility = z;
     }
 
-    public void setConsole(InterfaceC2626 interfaceC2626) {
+    public void setConsole(InterfaceC2627 interfaceC2627) {
         Interpreter interpreter;
-        this.console = interfaceC2626;
+        this.console = interfaceC2627;
         if (this.parser == null || get_jjtree().nodeArity() != 0 || ((interpreter = this.parent) != null && interpreter.interactive)) {
-            this.parser = new C2613(getIn());
+            this.parser = new C2614(getIn());
         } else {
-            this.parser.m5124(getIn());
+            this.parser.m5169(getIn());
         }
     }
 
@@ -722,7 +722,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                     loadRCFiles();
                 }
             } catch (UtilEvalError e) {
-                C2632.m5292(e);
+                C2633.m5337(e);
             }
         }
     }
@@ -747,7 +747,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         try {
             set(str, obj);
         } catch (EvalError e) {
-            C2632.m5293("set: ", e);
+            C2633.m5338("set: ", e);
         }
     }
 
@@ -760,19 +760,19 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
 
     public Object source(URL url, NameSpace nameSpace) throws IOException {
         debug("Sourcing file: ", url.toString());
-        C2633 c2633 = new C2633(url.openStream());
+        C2634 c2634 = new C2634(url.openStream());
         try {
-            BufferedReader bufferedReader = new BufferedReader(c2633);
+            BufferedReader bufferedReader = new BufferedReader(c2634);
             try {
                 Object objEval = eval(bufferedReader, nameSpace, url.toString());
                 bufferedReader.close();
-                c2633.close();
+                c2634.close();
                 return objEval;
             } finally {
             }
         } catch (Throwable th) {
             try {
-                c2633.close();
+                c2634.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -790,37 +790,37 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
             if (lhs.type == 0) {
                 lhs.nameSpace.unsetVariable(lhs.getName());
             } else {
-                throw new EvalError("Can't unset, not a variable: " + str, InterfaceC2618.f7849, new CallStack());
+                throw new EvalError("Can't unset, not a variable: " + str, InterfaceC2619.f7851, new CallStack());
             }
         } catch (UtilEvalError e) {
-            throw new EvalError(e.getMessage(), InterfaceC2618.f7849, new CallStack(), e);
+            throw new EvalError(e.getMessage(), InterfaceC2619.f7851, new CallStack(), e);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static class Console implements InterfaceC2626, Serializable {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static class Console implements InterfaceC2627, Serializable {
         public static transient PrintStream debug = System.err;
         private static final long serialVersionUID = 1;
         public static String systemLineSeparator = "\n";
-        private InterfaceC2625 console;
+        private InterfaceC2626 console;
         private transient PrintStream err;
         private transient Reader in;
         private transient PrintStream out;
 
-        public Console(InterfaceC2625 interfaceC2625) {
-            this.console = interfaceC2625;
-            this.in = interfaceC2625.getIn();
-            this.out = interfaceC2625.getOut();
-            PrintStream err = interfaceC2625.getErr();
+        public Console(InterfaceC2626 interfaceC2626) {
+            this.console = interfaceC2626;
+            this.in = interfaceC2626.getIn();
+            this.out = interfaceC2626.getOut();
+            PrintStream err = interfaceC2626.getErr();
             this.err = err;
             debug = err;
         }
 
-        @Override // bsh.InterfaceC2625
+        @Override // bsh.InterfaceC2626
         public void error(Object obj) {
-            InterfaceC2625 interfaceC2625 = this.console;
-            if (interfaceC2625 != null) {
-                interfaceC2625.error("// Error: " + obj + systemLineSeparator);
+            InterfaceC2626 interfaceC2626 = this.console;
+            if (interfaceC2626 != null) {
+                interfaceC2626.error("// Error: " + obj + systemLineSeparator);
                 return;
             }
             if (this.out != null) {
@@ -828,7 +828,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
             }
         }
 
-        @Override // bsh.InterfaceC2625
+        @Override // bsh.InterfaceC2626
         public PrintStream getErr() {
             if (this.err == null) {
                 this.err = System.err;
@@ -836,12 +836,12 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
             return this.err;
         }
 
-        @Override // bsh.InterfaceC2625
+        @Override // bsh.InterfaceC2626
         public Reader getIn() {
             return this.in;
         }
 
-        @Override // bsh.InterfaceC2625
+        @Override // bsh.InterfaceC2626
         public PrintStream getOut() {
             if (this.out == null) {
                 this.out = System.out;
@@ -849,11 +849,11 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
             return this.out;
         }
 
-        @Override // bsh.InterfaceC2625
+        @Override // bsh.InterfaceC2626
         public void print(Object obj) {
-            InterfaceC2625 interfaceC2625 = this.console;
-            if (interfaceC2625 != null) {
-                interfaceC2625.print(obj);
+            InterfaceC2626 interfaceC2626 = this.console;
+            if (interfaceC2626 != null) {
+                interfaceC2626.print(obj);
                 return;
             }
             PrintStream printStream = this.out;
@@ -863,37 +863,37 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
             }
         }
 
-        @Override // bsh.InterfaceC2625
+        @Override // bsh.InterfaceC2626
         public void println(Object obj) {
-            InterfaceC2625 interfaceC2625 = this.console;
-            if (interfaceC2625 != null) {
-                interfaceC2625.println(obj);
+            InterfaceC2626 interfaceC2626 = this.console;
+            if (interfaceC2626 != null) {
+                interfaceC2626.println(obj);
                 return;
             }
             print(obj + systemLineSeparator);
         }
 
-        @Override // bsh.InterfaceC2625
+        @Override // bsh.InterfaceC2626
         public void prompt(String str) {
-            InterfaceC2625 interfaceC2625 = this.console;
-            if (interfaceC2625 != null) {
-                interfaceC2625.prompt(str);
+            InterfaceC2626 interfaceC2626 = this.console;
+            if (interfaceC2626 != null) {
+                interfaceC2626.prompt(str);
             } else {
                 print(str);
             }
         }
 
-        @Override // bsh.InterfaceC2626
+        @Override // bsh.InterfaceC2627
         public void setErr(PrintStream printStream) {
             this.err = printStream;
         }
 
-        @Override // bsh.InterfaceC2626
+        @Override // bsh.InterfaceC2627
         public void setIn(Reader reader) {
             this.in = reader;
         }
 
-        @Override // bsh.InterfaceC2626
+        @Override // bsh.InterfaceC2627
         public void setOut(PrintStream printStream) {
             this.out = printStream;
         }
@@ -927,13 +927,13 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         set(str, z ? Primitive.TRUE : Primitive.FALSE);
     }
 
-    public void setConsole(InterfaceC2625 interfaceC2625) {
-        setConsole((InterfaceC2626) new Console(interfaceC2625));
+    public void setConsole(InterfaceC2626 interfaceC2626) {
+        setConsole((InterfaceC2627) new Console(interfaceC2626));
     }
 
     public Object source(File file, NameSpace nameSpace) throws IOException {
         debug("Sourcing file: ", file);
-        BufferedReader bufferedReader = new BufferedReader(new C2633(new FileInputStream(file)));
+        BufferedReader bufferedReader = new BufferedReader(new C2634(new FileInputStream(file)));
         try {
             return eval(bufferedReader, nameSpace, file.getName());
         } finally {
@@ -969,20 +969,20 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         this(reader, printStream, printStream2, z, (NameSpace) null);
     }
 
-    public Interpreter(InterfaceC2625 interfaceC2625, NameSpace nameSpace, Interpreter interpreter) {
-        this((InterfaceC2626) new Console(interfaceC2625), true, nameSpace, interpreter, interpreter == null ? null : interpreter.sourceFileInfo);
+    public Interpreter(InterfaceC2626 interfaceC2626, NameSpace nameSpace, Interpreter interpreter) {
+        this((InterfaceC2627) new Console(interfaceC2626), true, nameSpace, interpreter, interpreter == null ? null : interpreter.sourceFileInfo);
     }
 
-    public Interpreter(InterfaceC2625 interfaceC2625, Interpreter interpreter) {
-        this(interfaceC2625, interpreter.globalNameSpace, interpreter);
+    public Interpreter(InterfaceC2626 interfaceC2626, Interpreter interpreter) {
+        this(interfaceC2626, interpreter.globalNameSpace, interpreter);
     }
 
-    public Interpreter(InterfaceC2625 interfaceC2625, NameSpace nameSpace) {
-        this(interfaceC2625, nameSpace, (Interpreter) null);
+    public Interpreter(InterfaceC2626 interfaceC2626, NameSpace nameSpace) {
+        this(interfaceC2626, nameSpace, (Interpreter) null);
     }
 
-    public Interpreter(InterfaceC2625 interfaceC2625) {
-        this(interfaceC2625, (NameSpace) null, (Interpreter) null);
+    public Interpreter(InterfaceC2626 interfaceC2626) {
+        this(interfaceC2626, (NameSpace) null, (Interpreter) null);
     }
 
     public Interpreter() {

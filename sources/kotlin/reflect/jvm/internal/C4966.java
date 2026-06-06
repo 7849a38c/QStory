@@ -1,34 +1,68 @@
 package kotlin.reflect.jvm.internal;
 
+import java.util.List;
+import kotlin.reflect.InterfaceC5087;
 import kotlin.reflect.KParameter$Kind;
-import kotlin.reflect.jvm.internal.impl.km.C4525;
-import p052.InterfaceC6542;
-import p316.C8675;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰世楪苏哲, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰世楪哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4966 implements InterfaceC6542 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AbstractC4968 f14352;
+public final class C4966 extends AbstractC5060 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f14353;
+    public final AbstractC4982 f14353;
 
-    public /* synthetic */ C4966(AbstractC4968 abstractC4968, int i) {
-        this.f14353 = i;
-        this.f14352 = abstractC4968;
+    public C4966(AbstractC4982 abstractC4982) {
+        abstractC4982.getClass();
+        this.f14353 = abstractC4982;
     }
 
-    @Override // p052.InterfaceC6542
-    public final Object invoke() {
-        switch (this.f14353) {
-            case 0:
-                AbstractC4968 abstractC4968 = this.f14352;
-                C4525 c4525 = abstractC4968.mo9962().f14376.f13222;
-                return c4525 != null ? new C4979(abstractC4968, c4525, abstractC4968.mo9962().mo9964().size(), KParameter$Kind.VALUE, (C5069) abstractC4968.mo9962().f14379.getValue()) : new C4965(abstractC4968.mo9962());
-            default:
-                return C8675.m14366(this.f14352, false);
-        }
+    @Override // kotlin.reflect.InterfaceC5095
+    public final List getAnnotations() {
+        throw null;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    public final int getIndex() {
+        return 0;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    public final KParameter$Kind getKind() {
+        return KParameter$Kind.VALUE;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    public final String getName() {
+        return null;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    public final InterfaceC5087 getType() {
+        return this.f14353.getReturnType();
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
+    public final boolean mo9954() {
+        return false;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.AbstractC5060
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final InterfaceC5064 mo9955() {
+        return this.f14353;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.AbstractC5060
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
+    public final boolean mo9956() {
+        return false;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5108
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final boolean mo9958() {
+        return false;
     }
 }

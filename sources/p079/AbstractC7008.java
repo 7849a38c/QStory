@@ -1,103 +1,111 @@
 package p079;
 
-import androidx.compose.runtime.AbstractC1332;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498;
-import kotlin.reflect.jvm.internal.impl.name.C4690;
-import kotlin.reflect.jvm.internal.impl.renderer.C4743;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4462;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4499;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4500;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
 import net.bytebuddy.description.method.MethodDescription;
-import p046.InterfaceC6480;
+import p046.InterfaceC6481;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪子苏兰哲.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世楪子苏兰哲.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC7008 extends AbstractC1332 implements InterfaceC4498 {
+public abstract class AbstractC7008 extends AbstractC7009 implements InterfaceC4500 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C4690 f18834;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final InterfaceC4462 f18827;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final InterfaceC4499 f18828;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public AbstractC7008(InterfaceC6480 interfaceC6480, C4690 c4690) {
-        super(interfaceC6480);
-        if (interfaceC6480 == null) {
-            m12321(0);
+    public AbstractC7008(InterfaceC4499 interfaceC4499, InterfaceC6481 interfaceC6481, C4691 c4691, InterfaceC4462 interfaceC4462) {
+        super(interfaceC6481, c4691);
+        if (interfaceC4499 == null) {
+            m12346(0);
             throw null;
         }
-        if (c4690 == null) {
-            m12321(1);
+        if (interfaceC6481 == null) {
+            m12346(1);
             throw null;
         }
-        this.f18834 = c4690;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
-    public static String m12320(InterfaceC4498 interfaceC4498) {
-        try {
-            return C4743.f13884.m9483(interfaceC4498) + "[" + interfaceC4498.getClass().getSimpleName() + "@" + Integer.toHexString(System.identityHashCode(interfaceC4498)) + "]";
-        } catch (Throwable unused) {
-            return interfaceC4498.getClass().getSimpleName() + " " + interfaceC4498.getName();
+        if (c4691 == null) {
+            m12346(2);
+            throw null;
         }
+        if (interfaceC4462 == null) {
+            m12346(3);
+            throw null;
+        }
+        this.f18828 = interfaceC4499;
+        this.f18827 = interfaceC4462;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
-    public static /* synthetic */ void m12321(int i) {
-        String str = (i == 2 || i == 3 || i == 5 || i == 6) ? "@NotNull method %s.%s must not return null" : "Argument for @NotNull parameter '%s' of %s.%s must not be null";
-        Object[] objArr = new Object[(i == 2 || i == 3 || i == 5 || i == 6) ? 2 : 3];
+    public static /* synthetic */ void m12346(int i) {
+        String str = (i == 4 || i == 5 || i == 6) ? "@NotNull method %s.%s must not return null" : "Argument for @NotNull parameter '%s' of %s.%s must not be null";
+        Object[] objArr = new Object[(i == 4 || i == 5 || i == 6) ? 2 : 3];
         switch (i) {
             case 1:
-                objArr[0] = "name";
-                break;
-            case 2:
-            case 3:
-            case 5:
-            case 6:
-                objArr[0] = "kotlin/reflect/jvm/internal/impl/descriptors/impl/DeclarationDescriptorImpl";
-                break;
-            case 4:
-                objArr[0] = "descriptor";
-                break;
-            default:
                 objArr[0] = "annotations";
                 break;
+            case 2:
+                objArr[0] = "name";
+                break;
+            case 3:
+                objArr[0] = "source";
+                break;
+            case 4:
+            case 5:
+            case 6:
+                objArr[0] = "kotlin/reflect/jvm/internal/impl/descriptors/impl/DeclarationDescriptorNonRootImpl";
+                break;
+            default:
+                objArr[0] = "containingDeclaration";
+                break;
         }
-        if (i == 2) {
-            objArr[1] = "getName";
-        } else if (i == 3) {
+        if (i == 4) {
             objArr[1] = "getOriginal";
-        } else if (i == 5 || i == 6) {
-            objArr[1] = "toString";
+        } else if (i == 5) {
+            objArr[1] = "getContainingDeclaration";
+        } else if (i != 6) {
+            objArr[1] = "kotlin/reflect/jvm/internal/impl/descriptors/impl/DeclarationDescriptorNonRootImpl";
         } else {
-            objArr[1] = "kotlin/reflect/jvm/internal/impl/descriptors/impl/DeclarationDescriptorImpl";
+            objArr[1] = "getSource";
         }
-        if (i != 2 && i != 3) {
-            if (i == 4) {
-                objArr[2] = "toString";
-            } else if (i != 5 && i != 6) {
-                objArr[2] = MethodDescription.CONSTRUCTOR_INTERNAL_NAME;
-            }
+        if (i != 4 && i != 5 && i != 6) {
+            objArr[2] = MethodDescription.CONSTRUCTOR_INTERNAL_NAME;
         }
         String str2 = String.format(str, objArr);
-        if (i != 2 && i != 3 && i != 5 && i != 6) {
+        if (i != 4 && i != 5 && i != 6) {
             throw new IllegalArgumentException(str2);
         }
         throw new IllegalStateException(str2);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498
-    public final C4690 getName() {
-        C4690 c4690 = this.f18834;
-        if (c4690 != null) {
-            return c4690;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public InterfaceC4462 mo9026() {
+        InterfaceC4462 interfaceC4462 = this.f18827;
+        if (interfaceC4462 != null) {
+            return interfaceC4462;
         }
-        m12321(2);
+        m12346(6);
         throw null;
     }
 
-    public String toString() {
-        return m12320(this);
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public InterfaceC4499 mo9028() {
+        InterfaceC4499 interfaceC4499 = this.f18828;
+        if (interfaceC4499 != null) {
+            return interfaceC4499;
+        }
+        m12346(5);
+        throw null;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public InterfaceC4498 mo9012() {
+    @Override // p079.AbstractC7009, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4499
+    /* JADX INFO: renamed from: 飘花落叶言子哲世兰楪苏 */
+    public InterfaceC4500 mo9002() {
         return this;
     }
 }

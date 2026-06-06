@@ -7,17 +7,17 @@ import java.util.List;
 import java.util.ListIterator;
 import java.util.RandomAccess;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4381;
+import kotlin.jvm.internal.AbstractC4382;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
-import p054.InterfaceC6566;
-import p144.C7546;
+import p009.AbstractC6183;
+import p054.InterfaceC6567;
+import p144.C7547;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000V\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\u0010\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\b\n\u0002\u0010\u001e\n\u0002\b\u0005\n\u0002\u0010(\n\u0000\n\u0002\u0010*\n\u0002\b\u0005\bÀ\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u00012\u00060\u0003j\u0002`\u00042\u00060\u0005j\u0002`\u0006B\t\bB¢\u0006\u0004\b\u0007\u0010\bJ\u0014\u0010\u000b\u001a\u00020\f2\b\u0010\r\u001a\u0004\u0018\u00010\u000eH\u0096\u0082\u0004J\n\u0010\u000f\u001a\u00020\u0010H\u0096\u0080\u0004J\n\u0010\u0011\u001a\u00020\u0012H\u0096\u0080\u0004J\n\u0010\u0016\u001a\u00020\fH\u0096\u0080\u0004J\u0012\u0010\u0017\u001a\u00020\f2\u0006\u0010\u0018\u001a\u00020\u0002H\u0096\u0082\u0004J\u0018\u0010\u0019\u001a\u00020\f2\f\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00020\u001bH\u0096\u0080\u0004J\u0012\u0010\u001c\u001a\u00020\u00022\u0006\u0010\u001d\u001a\u00020\u0010H\u0096\u0082\u0004J\u0012\u0010\u001e\u001a\u00020\u00102\u0006\u0010\u0018\u001a\u00020\u0002H\u0096\u0080\u0004J\u0012\u0010\u001f\u001a\u00020\u00102\u0006\u0010\u0018\u001a\u00020\u0002H\u0096\u0080\u0004J\u0010\u0010 \u001a\b\u0012\u0004\u0012\u00020\u00020!H\u0096\u0082\u0004J\u0010\u0010\"\u001a\b\u0012\u0004\u0012\u00020\u00020#H\u0096\u0080\u0004J\u0018\u0010\"\u001a\b\u0012\u0004\u0012\u00020\u00020#2\u0006\u0010\u001d\u001a\u00020\u0010H\u0096\u0080\u0004J \u0010$\u001a\b\u0012\u0004\u0012\u00020\u00020\u00012\u0006\u0010%\u001a\u00020\u00102\u0006\u0010&\u001a\u00020\u0010H\u0096\u0080\u0004J\n\u0010'\u001a\u00020\u000eH\u0082\u0080\u0004R\u000f\u0010\t\u001a\u00020\nX\u0082Ô\b¢\u0006\u0002\n\u0000R\u0015\u0010\u0013\u001a\u00020\u00108VX\u0096\u0084\b¢\u0006\u0006\u001a\u0004\b\u0014\u0010\u0015¨\u0006("}, d2 = {"Lkotlin/collections/EmptyList;", "", "", "Ljava/io/Serializable;", "Lkotlin/io/Serializable;", "Ljava/util/RandomAccess;", "Lkotlin/collections/RandomAccess;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "serialVersionUID", "", "equals", "", "other", "", "hashCode", "", "toString", "", "size", "getSize", "()I", "isEmpty", "contains", "element", "containsAll", "elements", "", "get", "index", "indexOf", "lastIndexOf", "iterator", "", "listIterator", "", "subList", "fromIndex", "toIndex", "readResolve", "kotlin-stdlib"}, k = 1, mv = {2, 3, 0}, xi = 48)
-public final class EmptyList implements List, Serializable, RandomAccess, InterfaceC6566 {
+public final class EmptyList implements List, Serializable, RandomAccess, InterfaceC6567 {
     public static final EmptyList INSTANCE = new EmptyList();
     private static final long serialVersionUID = -7390468764508069838L;
 
@@ -91,7 +91,7 @@ public final class EmptyList implements List, Serializable, RandomAccess, Interf
 
     @Override // java.util.List, java.util.Collection, java.lang.Iterable
     public Iterator iterator() {
-        return C4339.f12918;
+        return C4340.f12922;
     }
 
     @Override // java.util.List
@@ -105,9 +105,9 @@ public final class EmptyList implements List, Serializable, RandomAccess, Interf
     @Override // java.util.List
     public ListIterator listIterator(int index) {
         if (index == 0) {
-            return C4339.f12918;
+            return C4340.f12922;
         }
-        C7546.m12743(AbstractC6136.m11556(index, "Index: "));
+        C7547.m12772(AbstractC6183.m11588(index, "Index: "));
         return null;
     }
 
@@ -141,14 +141,14 @@ public final class EmptyList implements List, Serializable, RandomAccess, Interf
         if (fromIndex == 0 && toIndex == 0) {
             return this;
         }
-        C7546.m12743(AbstractC6136.m11559(fromIndex, toIndex, "fromIndex: ", ", toIndex: "));
+        C7547.m12772(AbstractC6183.m11591(fromIndex, toIndex, "fromIndex: ", ", toIndex: "));
         return null;
     }
 
     @Override // java.util.List, java.util.Collection
     public <T> T[] toArray(T[] tArr) {
         tArr.getClass();
-        return (T[]) AbstractC4381.m8884(this, tArr);
+        return (T[]) AbstractC4382.m8874(this, tArr);
     }
 
     public String toString() {
@@ -175,7 +175,7 @@ public final class EmptyList implements List, Serializable, RandomAccess, Interf
 
     @Override // java.util.List, java.util.Collection
     public Object[] toArray() {
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     @Override // java.util.List, java.util.Collection
@@ -209,6 +209,6 @@ public final class EmptyList implements List, Serializable, RandomAccess, Interf
 
     @Override // java.util.List
     public ListIterator listIterator() {
-        return C4339.f12918;
+        return C4340.f12922;
     }
 }

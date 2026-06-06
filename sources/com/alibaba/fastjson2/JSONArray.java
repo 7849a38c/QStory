@@ -2,12 +2,12 @@ package com.alibaba.fastjson2;
 
 import androidx.collection.C0276;
 import androidx.profileinstaller.AbstractC2442;
-import com.alibaba.fastjson2.reader.C2801;
-import com.alibaba.fastjson2.reader.InterfaceC2787;
+import com.alibaba.fastjson2.reader.C2802;
+import com.alibaba.fastjson2.reader.InterfaceC2788;
 import com.alibaba.fastjson2.schema.JSONSchema;
-import com.alibaba.fastjson2.util.AbstractC2826;
-import com.alibaba.fastjson2.util.AbstractC2865;
+import com.alibaba.fastjson2.util.AbstractC2827;
 import com.alibaba.fastjson2.util.AbstractC2866;
+import com.alibaba.fastjson2.util.AbstractC2867;
 import java.io.IOException;
 import java.lang.reflect.Array;
 import java.lang.reflect.Type;
@@ -29,13 +29,13 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.function.Function;
-import p291.C8532;
-import p291.InterfaceC8531;
+import p291.C8524;
+import p291.InterfaceC8523;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class JSONArray extends ArrayList<Object> {
-    static InterfaceC8531 arrayWriter = null;
+    static InterfaceC8523 arrayWriter = null;
     private static final long serialVersionUID = 1;
 
     public JSONArray(Object... objArr) {
@@ -48,7 +48,7 @@ public class JSONArray extends ArrayList<Object> {
     }
 
     public static JSONArray from(Object obj) {
-        return (JSONArray) InterfaceC2915.m6313(obj, null);
+        return (JSONArray) InterfaceC2916.m6371(obj, null);
     }
 
     public static JSONArray of(Object obj, Object obj2, Object obj3) {
@@ -60,28 +60,28 @@ public class JSONArray extends ArrayList<Object> {
     }
 
     public static JSONArray parse(String str, JSONReader$Feature... jSONReader$FeatureArr) {
-        return InterfaceC2915.m6315(str, jSONReader$FeatureArr);
+        return InterfaceC2916.m6373(str, jSONReader$FeatureArr);
     }
 
     public static <T> List<T> parseArray(String str, Class<T> cls) throws IOException {
         if (str == null || str.isEmpty()) {
             return null;
         }
-        C2942 c2942M6331 = AbstractC2932.m6331();
-        AbstractC2898 abstractC2898M6047 = AbstractC2898.m6047(str, c2942M6331);
+        C2943 c2943M6389 = AbstractC2933.m6389();
+        AbstractC2899 abstractC2899M6092 = AbstractC2899.m6092(str, c2943M6389);
         try {
-            List<T> listMo6076 = abstractC2898M6047.mo6076(cls);
-            if (abstractC2898M6047.f9198 != null) {
-                abstractC2898M6047.m6137(listMo6076);
+            List<T> listMo6122 = abstractC2899M6092.mo6122(cls);
+            if (abstractC2899M6092.f9200 != null) {
+                abstractC2899M6092.m6182(listMo6122);
             }
-            if (abstractC2898M6047.f9191 != 26 && (c2942M6331.f9318 & JSONReader$Feature.IgnoreCheckClose.mask) == 0) {
-                throw new JSONException(abstractC2898M6047.mo6124("input not end"));
+            if (abstractC2899M6092.f9193 != 26 && (c2943M6389.f9320 & JSONReader$Feature.IgnoreCheckClose.mask) == 0) {
+                throw new JSONException(abstractC2899M6092.mo6170("input not end"));
             }
-            abstractC2898M6047.close();
-            return listMo6076;
+            abstractC2899M6092.close();
+            return listMo6122;
         } catch (Throwable th) {
             try {
-                abstractC2898M6047.close();
+                abstractC2899M6092.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -143,12 +143,12 @@ public class JSONArray extends ArrayList<Object> {
         }
         if (!(obj instanceof Number)) {
             if (obj instanceof String) {
-                return AbstractC2866.m5868(((String) obj).trim());
+                return AbstractC2867.m5913(((String) obj).trim());
             }
             if (obj instanceof Boolean) {
                 return ((Boolean) obj).booleanValue() ? BigDecimal.ONE : BigDecimal.ZERO;
             }
-            C0276.m849(AbstractC2442.m4570(obj, "' to BigDecimal", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to BigDecimal", new StringBuilder("Can not cast '")));
             return null;
         }
         if (obj instanceof BigDecimal) {
@@ -158,12 +158,12 @@ public class JSONArray extends ArrayList<Object> {
             return new BigDecimal((BigInteger) obj);
         }
         if (!(obj instanceof Float)) {
-            return obj instanceof Double ? AbstractC2866.m5870(((Double) obj).doubleValue()) : BigDecimal.valueOf(((Number) obj).longValue());
+            return obj instanceof Double ? AbstractC2867.m5915(((Double) obj).doubleValue()) : BigDecimal.valueOf(((Number) obj).longValue());
         }
         float fFloatValue = ((Float) obj).floatValue();
-        Class cls = AbstractC2866.f9049;
+        Class cls = AbstractC2867.f9051;
         byte[] bArr = new byte[15];
-        return AbstractC2866.m5888(0, bArr, AbstractC2826.m5630(bArr, 0, fFloatValue));
+        return AbstractC2867.m5933(0, bArr, AbstractC2827.m5675(bArr, 0, fFloatValue));
     }
 
     public BigInteger getBigInteger(int i) {
@@ -178,7 +178,7 @@ public class JSONArray extends ArrayList<Object> {
             if (obj instanceof Boolean) {
                 return ((Boolean) obj).booleanValue() ? BigInteger.ONE : BigInteger.ZERO;
             }
-            C0276.m849(AbstractC2442.m4570(obj, "' to BigInteger", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to BigInteger", new StringBuilder("Can not cast '")));
             return null;
         }
         String strTrim = ((String) obj).trim();
@@ -200,7 +200,7 @@ public class JSONArray extends ArrayList<Object> {
             return Boolean.valueOf(((Number) obj).intValue() == 1);
         }
         if (!(obj instanceof String)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to boolean", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to boolean", new StringBuilder("Can not cast '")));
             return null;
         }
         String str = (String) obj;
@@ -224,7 +224,7 @@ public class JSONArray extends ArrayList<Object> {
             return Byte.valueOf(((Number) obj).byteValue());
         }
         if (!(obj instanceof String)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to byte", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to byte", new StringBuilder("Can not cast '")));
             return null;
         }
         String strTrim = ((String) obj).trim();
@@ -251,10 +251,10 @@ public class JSONArray extends ArrayList<Object> {
             return (Date) obj;
         }
         if (obj instanceof String) {
-            return AbstractC2865.m5823((String) obj);
+            return AbstractC2866.m5868((String) obj);
         }
         if (!(obj instanceof Number)) {
-            return AbstractC2866.m5874(obj);
+            return AbstractC2867.m5919(obj);
         }
         long jLongValue = ((Number) obj).longValue();
         if (jLongValue == 0) {
@@ -275,7 +275,7 @@ public class JSONArray extends ArrayList<Object> {
             return Double.valueOf(((Number) obj).doubleValue());
         }
         if (!(obj instanceof String)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to double", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to double", new StringBuilder("Can not cast '")));
             return null;
         }
         String strTrim = ((String) obj).trim();
@@ -305,7 +305,7 @@ public class JSONArray extends ArrayList<Object> {
             return Float.valueOf(((Number) obj).floatValue());
         }
         if (!(obj instanceof String)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to float", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to float", new StringBuilder("Can not cast '")));
             return null;
         }
         String strTrim = ((String) obj).trim();
@@ -332,7 +332,7 @@ public class JSONArray extends ArrayList<Object> {
             return (Instant) obj;
         }
         if (!(obj instanceof Number)) {
-            return AbstractC2866.m5861(obj);
+            return AbstractC2867.m5906(obj);
         }
         long jLongValue = ((Number) obj).longValue();
         if (jLongValue == 0) {
@@ -350,7 +350,7 @@ public class JSONArray extends ArrayList<Object> {
             return ((Number) obj).intValue();
         }
         if (!(obj instanceof String)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to int value", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to int value", new StringBuilder("Can not cast '")));
             return 0;
         }
         String strTrim = ((String) obj).trim();
@@ -375,7 +375,7 @@ public class JSONArray extends ArrayList<Object> {
             if (obj instanceof Boolean) {
                 return ((Boolean) obj).booleanValue() ? 1 : 0;
             }
-            C0276.m849(AbstractC2442.m4570(obj, "' to Integer", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to Integer", new StringBuilder("Can not cast '")));
             return null;
         }
         String strTrim = ((String) obj).trim();
@@ -401,7 +401,7 @@ public class JSONArray extends ArrayList<Object> {
             if (str.charAt(0) != '[') {
                 return of((Object) str);
             }
-            return (JSONArray) AbstractC2932.f9280.mo5418(AbstractC2898.m6046(str), null, null, 0L);
+            return (JSONArray) AbstractC2933.f9282.mo5463(AbstractC2899.m6091(str), null, null, 0L);
         }
         if (obj instanceof Collection) {
             JSONArray jSONArray = new JSONArray((Collection<?>) obj);
@@ -438,7 +438,7 @@ public class JSONArray extends ArrayList<Object> {
             if (str.isEmpty() || "null".equalsIgnoreCase(str)) {
                 return null;
             }
-            return (JSONObject) AbstractC2932.f9279.mo5418(AbstractC2898.m6046(str), null, null, 0L);
+            return (JSONObject) AbstractC2933.f9281.mo5463(AbstractC2899.m6091(str), null, null, 0L);
         }
         if (obj instanceof Map) {
             JSONObject jSONObject = new JSONObject((Map) obj);
@@ -446,25 +446,25 @@ public class JSONArray extends ArrayList<Object> {
             return jSONObject;
         }
         Class<?> cls = obj.getClass();
-        InterfaceC8531 interfaceC8531M14087 = AbstractC2932.f9292.m14087(cls, cls, false);
-        JSONObject jSONObjectMo14073 = interfaceC8531M14087 instanceof C8532 ? ((C8532) interfaceC8531M14087).mo14073(obj, 0L) : (JSONObject) InterfaceC2915.m6313(obj, null);
-        set(i, jSONObjectMo14073);
-        return jSONObjectMo14073;
+        InterfaceC8523 interfaceC8523M14106 = AbstractC2933.f9294.m14106(cls, cls, false);
+        JSONObject jSONObjectMo14092 = interfaceC8523M14106 instanceof C8524 ? ((C8524) interfaceC8523M14106).mo14092(obj, 0L) : (JSONObject) InterfaceC2916.m6371(obj, null);
+        set(i, jSONObjectMo14092);
+        return jSONObjectMo14092;
     }
 
     public LocalDate getLocalDate(int i, LocalDate localDate) {
         Object obj = super.get(i);
-        return obj == null ? localDate : obj instanceof LocalDate ? (LocalDate) obj : (LocalDate) AbstractC2866.m5882(LocalDate.class, obj);
+        return obj == null ? localDate : obj instanceof LocalDate ? (LocalDate) obj : (LocalDate) AbstractC2867.m5927(LocalDate.class, obj);
     }
 
     public LocalDateTime getLocalDateTime(int i, LocalDateTime localDateTime) {
         Object obj = super.get(i);
-        return obj == null ? localDateTime : obj instanceof LocalDateTime ? (LocalDateTime) obj : (LocalDateTime) AbstractC2866.m5882(LocalDateTime.class, obj);
+        return obj == null ? localDateTime : obj instanceof LocalDateTime ? (LocalDateTime) obj : (LocalDateTime) AbstractC2867.m5927(LocalDateTime.class, obj);
     }
 
     public LocalTime getLocalTime(int i, LocalTime localTime) {
         Object obj = super.get(i);
-        return obj == null ? localTime : obj instanceof LocalTime ? (LocalTime) obj : (LocalTime) AbstractC2866.m5882(LocalTime.class, obj);
+        return obj == null ? localTime : obj instanceof LocalTime ? (LocalTime) obj : (LocalTime) AbstractC2867.m5927(LocalTime.class, obj);
     }
 
     public Long getLong(int i) {
@@ -486,7 +486,7 @@ public class JSONArray extends ArrayList<Object> {
             return strTrim.indexOf(46) != -1 ? Long.valueOf((long) Double.parseDouble(strTrim)) : Long.valueOf(Long.parseLong(strTrim));
         }
         if (!(obj instanceof Boolean)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to Long", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to Long", new StringBuilder("Can not cast '")));
             return null;
         }
         if (((Boolean) obj).booleanValue()) {
@@ -504,7 +504,7 @@ public class JSONArray extends ArrayList<Object> {
             return ((Number) obj).longValue();
         }
         if (!(obj instanceof String)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to long value", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to long value", new StringBuilder("Can not cast '")));
             return 0L;
         }
         String strTrim = ((String) obj).trim();
@@ -529,8 +529,8 @@ public class JSONArray extends ArrayList<Object> {
             goto L89
         L9:
             java.lang.Class r0 = r10.getClass()
-            com.alibaba.fastjson2.reader.飘花落叶言楪子苏哲兰世 r1 = com.alibaba.fastjson2.AbstractC2932.m6329()
-            java.util.function.Function r0 = r1.m5586(r0, r12)
+            com.alibaba.fastjson2.reader.飘花落叶言楪子苏哲兰世 r1 = com.alibaba.fastjson2.AbstractC2933.m6387()
+            java.util.function.Function r0 = r1.m5631(r0, r12)
             if (r0 == 0) goto L1c
             java.lang.Object r10 = r0.apply(r10)
             return r10
@@ -554,19 +554,19 @@ public class JSONArray extends ArrayList<Object> {
         L31:
             boolean r0 = r10 instanceof java.util.Map
             if (r0 == 0) goto L40
-            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r11 = r1.m5588(r12, r3)
+            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r11 = r1.m5633(r12, r3)
             java.util.Map r10 = (java.util.Map) r10
-            java.lang.Object r10 = r11.mo5462(r10, r4)
+            java.lang.Object r10 = r11.mo5507(r10, r4)
             return r10
         L40:
             boolean r0 = r10 instanceof java.util.Collection
             if (r0 == 0) goto L4f
-            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r11 = r1.m5588(r12, r3)
+            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r11 = r1.m5633(r12, r3)
             java.util.Collection r10 = (java.util.Collection) r10
-            java.lang.Object r10 = r11.mo5424(r10, r4)
+            java.lang.Object r10 = r11.mo5469(r10, r4)
             return r10
         L4f:
-            java.lang.Class r12 = com.alibaba.fastjson2.util.AbstractC2866.m5897(r12)
+            java.lang.Class r12 = com.alibaba.fastjson2.util.AbstractC2867.m5942(r12)
             boolean r0 = r12.isInstance(r10)
             if (r0 == 0) goto L5a
             return r10
@@ -584,37 +584,37 @@ public class JSONArray extends ArrayList<Object> {
         L70:
             boolean r2 = r12.isEnum()
             if (r2 == 0) goto L8a
-            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r2 = r1.m5588(r12, r3)
-            boolean r4 = r2 instanceof com.alibaba.fastjson2.reader.C2736
+            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r2 = r1.m5633(r12, r3)
+            boolean r4 = r2 instanceof com.alibaba.fastjson2.reader.C2737
             if (r4 == 0) goto L8b
-            long r10 = com.alibaba.fastjson2.util.AbstractC2859.m5729(r0)
-            com.alibaba.fastjson2.reader.飘花落叶言子哲苏世兰楪 r2 = (com.alibaba.fastjson2.reader.C2736) r2
-            java.lang.Enum r10 = r2.m5490(r10)
+            long r10 = com.alibaba.fastjson2.util.AbstractC2860.m5774(r0)
+            com.alibaba.fastjson2.reader.飘花落叶言子哲苏世兰楪 r2 = (com.alibaba.fastjson2.reader.C2737) r2
+            java.lang.Enum r10 = r2.m5535(r10)
             return r10
         L89:
             return r11
         L8a:
             r2 = r11
         L8b:
-            java.lang.String r10 = com.alibaba.fastjson2.InterfaceC2915.m6317(r10)
-            com.alibaba.fastjson2.飘花落叶言子哲楪世兰苏 r5 = com.alibaba.fastjson2.AbstractC2898.m6046(r10)
-            com.alibaba.fastjson2.飘花落叶言子苏兰哲世楪 r0 = r5.f9199
-            r0.m6354(r13)
+            java.lang.String r10 = com.alibaba.fastjson2.InterfaceC2916.m6375(r10)
+            com.alibaba.fastjson2.飘花落叶言子哲楪世兰苏 r5 = com.alibaba.fastjson2.AbstractC2899.m6091(r10)
+            com.alibaba.fastjson2.飘花落叶言子苏兰哲世楪 r0 = r5.f9201
+            r0.m6412(r13)
             if (r2 != 0) goto L9e
-            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r2 = r1.m5588(r12, r3)
+            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r2 = r1.m5633(r12, r3)
         L9e:
             r4 = r2
             r7 = 0
             r8 = 0
             r6 = 0
-            java.lang.Object r12 = r4.mo5418(r5, r6, r7, r8)
-            boolean r13 = r5.mo6119()
+            java.lang.Object r12 = r4.mo5463(r5, r6, r7, r8)
+            boolean r13 = r5.mo6165()
             if (r13 == 0) goto Lae
             return r12
         Lae:
             java.lang.String r12 = "not support input "
             java.lang.String r10 = r12.concat(r10)
-            androidx.collection.C0276.m849(r10)
+            androidx.collection.C0276.m850(r10)
             return r11
         */
         throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.JSONArray.getObject(int, java.lang.Class, com.alibaba.fastjson2.JSONReader$Feature[]):java.lang.Object");
@@ -622,12 +622,12 @@ public class JSONArray extends ArrayList<Object> {
 
     public OffsetDateTime getOffsetDateTime(int i, OffsetDateTime offsetDateTime) {
         Object obj = super.get(i);
-        return obj == null ? offsetDateTime : obj instanceof OffsetDateTime ? (OffsetDateTime) obj : (OffsetDateTime) AbstractC2866.m5882(OffsetDateTime.class, obj);
+        return obj == null ? offsetDateTime : obj instanceof OffsetDateTime ? (OffsetDateTime) obj : (OffsetDateTime) AbstractC2867.m5927(OffsetDateTime.class, obj);
     }
 
     public OffsetTime getOffsetTime(int i, OffsetTime offsetTime) {
         Object obj = super.get(i);
-        return obj == null ? offsetTime : obj instanceof OffsetTime ? (OffsetTime) obj : (OffsetTime) AbstractC2866.m5882(OffsetTime.class, obj);
+        return obj == null ? offsetTime : obj instanceof OffsetTime ? (OffsetTime) obj : (OffsetTime) AbstractC2867.m5927(OffsetTime.class, obj);
     }
 
     public Short getShort(int i) {
@@ -642,7 +642,7 @@ public class JSONArray extends ArrayList<Object> {
             return Short.valueOf(((Number) obj).shortValue());
         }
         if (!(obj instanceof String)) {
-            C0276.m849(AbstractC2442.m4570(obj, "' to short", new StringBuilder("Can not cast '")));
+            C0276.m850(AbstractC2442.m4580(obj, "' to short", new StringBuilder("Can not cast '")));
             return null;
         }
         String strTrim = ((String) obj).trim();
@@ -665,16 +665,16 @@ public class JSONArray extends ArrayList<Object> {
         if (obj == null) {
             return null;
         }
-        return obj instanceof String ? (String) obj : obj instanceof Date ? AbstractC2865.m5841(((Date) obj).getTime(), AbstractC2865.f9025) : ((obj instanceof Boolean) || (obj instanceof Character) || (obj instanceof Number) || (obj instanceof UUID) || (obj instanceof Enum) || (obj instanceof TemporalAccessor)) ? obj.toString() : InterfaceC2915.m6317(obj);
+        return obj instanceof String ? (String) obj : obj instanceof Date ? AbstractC2866.m5886(((Date) obj).getTime(), AbstractC2866.f9027) : ((obj instanceof Boolean) || (obj instanceof Character) || (obj instanceof Number) || (obj instanceof UUID) || (obj instanceof Enum) || (obj instanceof TemporalAccessor)) ? obj.toString() : InterfaceC2916.m6375(obj);
     }
 
     public ZonedDateTime getZonedDateTime(int i, ZonedDateTime zonedDateTime) {
         Object obj = super.get(i);
-        return obj == null ? zonedDateTime : obj instanceof ZonedDateTime ? (ZonedDateTime) obj : (ZonedDateTime) AbstractC2866.m5882(ZonedDateTime.class, obj);
+        return obj == null ? zonedDateTime : obj instanceof ZonedDateTime ? (ZonedDateTime) obj : (ZonedDateTime) AbstractC2867.m5927(ZonedDateTime.class, obj);
     }
 
     public boolean isValid(JSONSchema jSONSchema) {
-        return jSONSchema.mo5603(this).f2155;
+        return jSONSchema.mo5648(this).f2156;
     }
 
     @Override // java.util.ArrayList, java.util.AbstractList, java.util.List
@@ -707,12 +707,12 @@ public class JSONArray extends ArrayList<Object> {
 
     /* JADX WARN: Multi-variable type inference failed */
     public <T> T to(Class<T> cls) {
-        return cls == String.class ? (T) toString() : cls == InterfaceC2915.class ? this : (T) AbstractC2932.m6329().m5588(cls, false).mo5424(this, 0L);
+        return cls == String.class ? (T) toString() : cls == InterfaceC2916.class ? this : (T) AbstractC2933.m6387().m5633(cls, false).mo5469(this, 0L);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public <T> T[] toArray(Class<T> cls, JSONReader$Feature... jSONReader$FeatureArr) {
-        String str = AbstractC2932.f9287;
+        String str = AbstractC2933.f9289;
         long j = 0;
         boolean z = false;
         for (JSONReader$Feature jSONReader$Feature : jSONReader$FeatureArr) {
@@ -721,40 +721,40 @@ public class JSONArray extends ArrayList<Object> {
                 z = true;
             }
         }
-        C2801 c2801M6329 = AbstractC2932.m6329();
-        InterfaceC2787 interfaceC2787M5588 = c2801M6329.m5588(cls, z);
+        C2802 c2802M6387 = AbstractC2933.m6387();
+        InterfaceC2788 interfaceC2788M5633 = c2802M6387.m5633(cls, z);
         T[] tArr = (T[]) ((Object[]) Array.newInstance((Class<?>) cls, size()));
         for (int i = 0; i < size(); i++) {
-            Object objMo5462 = get(i);
-            if ((objMo5462 instanceof JSONObject) || (objMo5462 instanceof Map)) {
-                objMo5462 = interfaceC2787M5588.mo5462((Map) objMo5462, j);
+            Object objMo5507 = get(i);
+            if ((objMo5507 instanceof JSONObject) || (objMo5507 instanceof Map)) {
+                objMo5507 = interfaceC2788M5633.mo5507((Map) objMo5507, j);
             } else {
-                if (objMo5462 != null && !cls.isInstance(objMo5462)) {
-                    Class<?> cls2 = objMo5462.getClass();
-                    Function functionM5586 = c2801M6329.m5586(cls2, cls);
-                    if (functionM5586 == null) {
+                if (objMo5507 != null && !cls.isInstance(objMo5507)) {
+                    Class<?> cls2 = objMo5507.getClass();
+                    Function functionM5631 = c2802M6387.m5631(cls2, cls);
+                    if (functionM5631 == null) {
                         throw new JSONException(cls2 + " cannot be converted to " + cls);
                     }
-                    tArr[i] = functionM5586.apply(objMo5462);
+                    tArr[i] = functionM5631.apply(objMo5507);
                 }
             }
-            tArr[i] = objMo5462;
+            tArr[i] = objMo5507;
         }
         return tArr;
     }
 
     public byte[] toJSONBBytes(JSONWriter$Feature... jSONWriter$FeatureArr) {
-        int i = AbstractC2896.f9159;
-        C2895 c2895 = new C2895(new C2894(AbstractC2932.f9292, jSONWriter$FeatureArr));
+        int i = AbstractC2897.f9161;
+        C2896 c2896 = new C2896(new C2895(AbstractC2933.f9294, jSONWriter$FeatureArr));
         try {
-            c2895.m6039(this);
-            c2895.mo5953(this);
-            byte[] bArrCopyOf = Arrays.copyOf(c2895.f9157, c2895.f9167);
-            c2895.close();
+            c2896.m6085(this);
+            c2896.mo5998(this);
+            byte[] bArrCopyOf = Arrays.copyOf(c2896.f9159, c2896.f9169);
+            c2896.close();
             return bArrCopyOf;
         } catch (Throwable th) {
             try {
-                c2895.close();
+                c2896.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -776,7 +776,7 @@ public class JSONArray extends ArrayList<Object> {
     }
 
     public <T> List<T> toList(Class<T> cls, JSONReader$Feature... jSONReader$FeatureArr) {
-        String str = AbstractC2932.f9287;
+        String str = AbstractC2933.f9289;
         long j = 0;
         boolean z = false;
         for (JSONReader$Feature jSONReader$Feature : jSONReader$FeatureArr) {
@@ -785,42 +785,42 @@ public class JSONArray extends ArrayList<Object> {
                 z = true;
             }
         }
-        C2801 c2801M6329 = AbstractC2932.m6329();
-        InterfaceC2787 interfaceC2787M5588 = c2801M6329.m5588(cls, z);
+        C2802 c2802M6387 = AbstractC2933.m6387();
+        InterfaceC2788 interfaceC2788M5633 = c2802M6387.m5633(cls, z);
         ArrayList arrayList = new ArrayList(size());
         for (int i = 0; i < size(); i++) {
-            Object objMo5462 = get(i);
-            if ((objMo5462 instanceof JSONObject) || (objMo5462 instanceof Map)) {
-                objMo5462 = interfaceC2787M5588.mo5462((Map) objMo5462, j);
+            Object objMo5507 = get(i);
+            if ((objMo5507 instanceof JSONObject) || (objMo5507 instanceof Map)) {
+                objMo5507 = interfaceC2788M5633.mo5507((Map) objMo5507, j);
             } else {
-                if (objMo5462 != null && !cls.isInstance(objMo5462)) {
-                    Class<?> cls2 = objMo5462.getClass();
-                    Function functionM5586 = c2801M6329.m5586(cls2, cls);
-                    if (functionM5586 == null) {
+                if (objMo5507 != null && !cls.isInstance(objMo5507)) {
+                    Class<?> cls2 = objMo5507.getClass();
+                    Function functionM5631 = c2802M6387.m5631(cls2, cls);
+                    if (functionM5631 == null) {
                         throw new JSONException(cls2 + " cannot be converted to " + cls);
                     }
-                    arrayList.add(functionM5586.apply(objMo5462));
+                    arrayList.add(functionM5631.apply(objMo5507));
                 }
             }
-            arrayList.add(objMo5462);
+            arrayList.add(objMo5507);
         }
         return arrayList;
     }
 
     public String toString(JSONWriter$Feature... jSONWriter$FeatureArr) throws IOException {
-        AbstractC2896 abstractC2896M6010 = AbstractC2896.m6010(jSONWriter$FeatureArr);
+        AbstractC2897 abstractC2897M6055 = AbstractC2897.m6055(jSONWriter$FeatureArr);
         try {
-            if ((abstractC2896M6010.f9176.f9151 & JSONObject.NONE_DIRECT_FEATURES) == 0) {
-                abstractC2896M6010.mo5953(this);
+            if ((abstractC2897M6055.f9178.f9153 & JSONObject.NONE_DIRECT_FEATURES) == 0) {
+                abstractC2897M6055.mo5998(this);
             } else {
-                abstractC2896M6010.m6039(this);
+                abstractC2897M6055.m6085(this);
                 if (arrayWriter == null) {
-                    arrayWriter = abstractC2896M6010.m6034(JSONArray.class, JSONArray.class);
+                    arrayWriter = abstractC2897M6055.m6080(JSONArray.class, JSONArray.class);
                 }
-                arrayWriter.mo5634(abstractC2896M6010, this, null, null, 0L);
+                arrayWriter.mo5679(abstractC2897M6055, this, null, null, 0L);
             }
-            String string = abstractC2896M6010.toString();
-            abstractC2896M6010.close();
+            String string = abstractC2897M6055.toString();
+            abstractC2897M6055.close();
             return string;
         } finally {
         }
@@ -832,11 +832,11 @@ public class JSONArray extends ArrayList<Object> {
     }
 
     public static String toJSONString(Object obj, JSONWriter$Feature... jSONWriter$FeatureArr) {
-        return InterfaceC2915.m6314(obj, jSONWriter$FeatureArr);
+        return InterfaceC2916.m6372(obj, jSONWriter$FeatureArr);
     }
 
     public static JSONArray from(Object obj, JSONWriter$Feature... jSONWriter$FeatureArr) {
-        return (JSONArray) InterfaceC2915.m6313(obj, jSONWriter$FeatureArr);
+        return (JSONArray) InterfaceC2916.m6371(obj, jSONWriter$FeatureArr);
     }
 
     public JSONArray(int i) {
@@ -895,7 +895,7 @@ public class JSONArray extends ArrayList<Object> {
         if (type == String.class) {
             return (T) toString();
         }
-        return (T) AbstractC2932.m6329().m5588(type, false).mo5424(this, j);
+        return (T) AbstractC2933.m6387().m5633(type, false).mo5469(this, j);
     }
 
     public <T> T to(Type type) {
@@ -909,16 +909,16 @@ public class JSONArray extends ArrayList<Object> {
 
     @Override // java.util.AbstractCollection
     public String toString() throws IOException {
-        AbstractC2896 abstractC2896M6012 = AbstractC2896.m6012();
+        AbstractC2897 abstractC2897M6057 = AbstractC2897.m6057();
         try {
-            abstractC2896M6012.m6039(this);
-            abstractC2896M6012.mo5953(this);
-            String string = abstractC2896M6012.toString();
-            abstractC2896M6012.close();
+            abstractC2897M6057.m6085(this);
+            abstractC2897M6057.mo5998(this);
+            String string = abstractC2897M6057.toString();
+            abstractC2897M6057.close();
             return string;
         } catch (Throwable th) {
             try {
-                abstractC2896M6012.close();
+                abstractC2897M6057.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -927,28 +927,28 @@ public class JSONArray extends ArrayList<Object> {
     }
 
     public static JSONArray parseArray(String str, JSONReader$Feature... jSONReader$FeatureArr) {
-        return InterfaceC2915.m6315(str, jSONReader$FeatureArr);
+        return InterfaceC2916.m6373(str, jSONReader$FeatureArr);
     }
 
     public static <T> List<T> parseArray(String str, Class<T> cls, JSONReader$Feature... jSONReader$FeatureArr) throws IOException {
         if (str == null || str.isEmpty()) {
             return null;
         }
-        C2942 c2942M6330 = AbstractC2932.m6330(jSONReader$FeatureArr);
-        AbstractC2898 abstractC2898M6047 = AbstractC2898.m6047(str, c2942M6330);
+        C2943 c2943M6388 = AbstractC2933.m6388(jSONReader$FeatureArr);
+        AbstractC2899 abstractC2899M6092 = AbstractC2899.m6092(str, c2943M6388);
         try {
-            List<T> listMo6076 = abstractC2898M6047.mo6076(cls);
-            if (abstractC2898M6047.f9198 != null) {
-                abstractC2898M6047.m6137(listMo6076);
+            List<T> listMo6122 = abstractC2899M6092.mo6122(cls);
+            if (abstractC2899M6092.f9200 != null) {
+                abstractC2899M6092.m6182(listMo6122);
             }
-            if (abstractC2898M6047.f9191 != 26 && (c2942M6330.f9318 & JSONReader$Feature.IgnoreCheckClose.mask) == 0) {
-                throw new JSONException(abstractC2898M6047.mo6124("input not end"));
+            if (abstractC2899M6092.f9193 != 26 && (c2943M6388.f9320 & JSONReader$Feature.IgnoreCheckClose.mask) == 0) {
+                throw new JSONException(abstractC2899M6092.mo6170("input not end"));
             }
-            abstractC2898M6047.close();
-            return listMo6076;
+            abstractC2899M6092.close();
+            return listMo6122;
         } catch (Throwable th) {
             try {
-                abstractC2898M6047.close();
+                abstractC2899M6092.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -962,10 +962,10 @@ public class JSONArray extends ArrayList<Object> {
             return null;
         }
         Class<?> cls = t.getClass();
-        C2801 c2801M6329 = AbstractC2932.m6329();
-        Function functionM5586 = c2801M6329.m5586(cls, type);
-        if (functionM5586 != null) {
-            return (T) functionM5586.apply(t);
+        C2802 c2802M6387 = AbstractC2933.m6387();
+        Function functionM5631 = c2802M6387.m5631(cls, type);
+        if (functionM5631 != null) {
+            return (T) functionM5631.apply(t);
         }
         long j = 0;
         boolean z = false;
@@ -976,18 +976,18 @@ public class JSONArray extends ArrayList<Object> {
             }
         }
         if (t instanceof Map) {
-            return (T) c2801M6329.m5588(type, z).mo5462((Map) t, j);
+            return (T) c2802M6387.m5633(type, z).mo5507((Map) t, j);
         }
         if (t instanceof Collection) {
-            return (T) c2801M6329.m5588(type, z).mo5424((Collection) t, j);
+            return (T) c2802M6387.m5633(type, z).mo5469((Collection) t, j);
         }
-        Class clsM5897 = AbstractC2866.m5897(type);
-        if (clsM5897.isInstance(t)) {
+        Class clsM5942 = AbstractC2867.m5942(type);
+        if (clsM5942.isInstance(t)) {
             return t;
         }
-        AbstractC2898 abstractC2898M6046 = AbstractC2898.m6046(InterfaceC2915.m6317(t));
-        abstractC2898M6046.f9199.m6354(jSONReader$FeatureArr);
-        return (T) c2801M6329.m5588(clsM5897, z).mo5418(abstractC2898M6046, null, null, 0L);
+        AbstractC2899 abstractC2899M6091 = AbstractC2899.m6091(InterfaceC2916.m6375(t));
+        abstractC2899M6091.f9201.m6412(jSONReader$FeatureArr);
+        return (T) c2802M6387.m5633(clsM5942, z).mo5463(abstractC2899M6091, null, null, 0L);
     }
 
     public <T> T getObject(int i, Function<JSONObject, T> function) {

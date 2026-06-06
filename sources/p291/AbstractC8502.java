@@ -1,448 +1,348 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.AbstractC2932;
-import com.alibaba.fastjson2.C2893;
-import com.alibaba.fastjson2.C2894;
-import com.alibaba.fastjson2.C2941;
-import com.alibaba.fastjson2.InterfaceC2911;
+import androidx.profileinstaller.AbstractC2442;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.C2895;
 import com.alibaba.fastjson2.JSONWriter$Feature;
-import com.alibaba.fastjson2.util.AbstractC2836;
-import com.alibaba.fastjson2.util.AbstractC2853;
-import com.alibaba.fastjson2.util.AbstractC2859;
 import com.alibaba.fastjson2.util.AbstractC2866;
-import com.alibaba.fastjson2.util.C2832;
-import com.alibaba.fastjson2.util.C2834;
-import com.alibaba.fastjson2.util.C2837;
-import com.alibaba.fastjson2.util.C2838;
-import com.android.dx.io.Opcodes;
-import java.io.Serializable;
-import java.lang.reflect.Field;
-import java.lang.reflect.Method;
-import java.lang.reflect.Modifier;
-import java.lang.reflect.ParameterizedType;
-import java.lang.reflect.Type;
-import java.math.BigDecimal;
-import java.text.DecimalFormat;
+import java.time.DateTimeException;
 import java.time.Instant;
-import java.time.LocalDate;
-import java.time.LocalDateTime;
-import java.time.LocalTime;
-import java.time.OffsetDateTime;
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
-import java.time.temporal.ChronoField;
-import java.util.Calendar;
-import java.util.List;
-import java.util.Locale;
-import java.util.Map;
-import java.util.Optional;
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-import java.util.function.Function;
-import lin.xposed.hook.javaplugin.C5553;
-import p144.C7546;
+import java.time.format.DateTimeFormatter;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC8502 implements Comparable {
+public abstract class AbstractC8502 extends AbstractC8494 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public static final AtomicReferenceFieldUpdater f23601 = AtomicReferenceFieldUpdater.newUpdater(AbstractC8502.class, InterfaceC8531.class, "飘花落叶言子世哲苏兰楪");
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
+    public final boolean f23623;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public Object f23602;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
+    public final boolean f23624;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-    public final boolean f23603;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
+    public final boolean f23625;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public final boolean f23604;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
+    public DateTimeFormatter f23626;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public volatile InterfaceC8531 f23605;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
+    public final boolean f23627;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public transient C2893 f23606;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
+    public final boolean f23628;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public final char[] f23607;
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
+    public C8476 f23629;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public final byte[] f23608;
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
+    public final boolean f23630;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public final long f23609;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final boolean f23610;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final long f23611;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public final Method f23612;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public final boolean f23613;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public final boolean f23614;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public final boolean f23615;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public final C2893 f23616;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public final boolean f23617;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public final byte[] f23618;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final int f23619;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final long f23620;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final DecimalFormat f23621;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public final Field f23622;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final String f23623;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final Locale f23624;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Type f23625;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final Class f23626;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final String f23627;
-
-    public AbstractC8502(String str, int i, long j, String str2, Locale locale, String str3, Type type, Class cls, Field field, Method method) {
-        if ("string".equals(str2) && cls != String.class) {
-            j |= JSONWriter$Feature.WriteNonStringValueAsString.mask;
-        }
-        this.f23627 = str;
-        this.f23619 = i;
-        this.f23623 = str2;
-        this.f23624 = locale;
-        this.f23609 = AbstractC2859.m5729(str);
-        this.f23620 = j;
-        Class cls2 = AbstractC2866.f9049;
-        if (type instanceof ParameterizedType) {
-            ParameterizedType parameterizedType = (ParameterizedType) type;
-            Type rawType = parameterizedType.getRawType();
-            Type[] actualTypeArguments = parameterizedType.getActualTypeArguments();
-            if (rawType == List.class && actualTypeArguments.length == 1 && actualTypeArguments[0] == String.class) {
-                type = AbstractC2866.f9044;
-            }
-        }
-        this.f23625 = type;
-        this.f23626 = cls;
-        this.f23617 = cls != null && (Serializable.class.isAssignableFrom(cls) || !Modifier.isFinal(cls.getModifiers()));
-        this.f23622 = field;
-        this.f23612 = method;
-        this.f23610 = cls.isPrimitive();
-        this.f23618 = InterfaceC2911.m6297(str);
-        this.f23621 = (str2 == null || !(cls == Float.TYPE || cls == float[].class || cls == Float.class || cls == Float[].class || cls == Double.TYPE || cls == double[].class || cls == Double.class || cls == Double[].class || cls == BigDecimal.class || cls == BigDecimal[].class)) ? null : new DecimalFormat(str2);
-        this.f23611 = field != null ? AbstractC2853.f8919.objectFieldOffset(field) : -1L;
-        this.f23615 = "symbol".equals(str2);
-        this.f23614 = "trim".equals(str2);
-        this.f23613 = (1125899906842624L & j) != 0;
-        this.f23604 = (JSONWriter$Feature.ReferenceDetection.mask & j) != 0;
-        this.f23603 = (j & 2305843009213693952L) != 0;
-        this.f23616 = new C2893(C2893.f9141, str);
-        int length = str.length();
-        int i2 = length + 3;
-        int i3 = i2;
-        for (int i4 = 0; i4 < length; i4++) {
-            char cCharAt = str.charAt(i4);
-            if (cCharAt < 1 || cCharAt > 127) {
-                i3 = cCharAt > 2047 ? i3 + 2 : i3 + 1;
-            }
-        }
-        byte[] bArr = new byte[i3];
-        bArr[0] = 34;
-        int i5 = 1;
-        for (int i6 = 0; i6 < length; i6++) {
-            char cCharAt2 = str.charAt(i6);
-            if (cCharAt2 >= 1 && cCharAt2 <= 127) {
-                bArr[i5] = (byte) cCharAt2;
-                i5++;
-            } else if (cCharAt2 > 2047) {
-                bArr[i5] = (byte) (((cCharAt2 >> '\f') & 15) | Opcodes.SHL_INT_LIT8);
-                int i7 = i5 + 2;
-                bArr[i5 + 1] = (byte) (((cCharAt2 >> 6) & 63) | 128);
-                i5 += 3;
-                bArr[i7] = (byte) ((cCharAt2 & '?') | 128);
-            } else {
-                int i8 = i5 + 1;
-                bArr[i5] = (byte) (((cCharAt2 >> 6) & 31) | 192);
-                i5 += 2;
-                bArr[i8] = (byte) ((cCharAt2 & '?') | 128);
-            }
-        }
-        bArr[i5] = 34;
-        bArr[i5 + 1] = 58;
-        this.f23608 = bArr;
-        char[] cArr = new char[i2];
-        cArr[0] = '\"';
-        str.getChars(0, str.length(), cArr, 1);
-        cArr[length + 1] = '\"';
-        cArr[length + 2] = ':';
-        this.f23607 = cArr;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static InterfaceC8531 m14057(Type type, Class cls, String str, Locale locale, Class cls2) {
-        if (Map.class.isAssignableFrom(cls2)) {
-            return cls.isAssignableFrom(cls2) ? C8470.m14003(type, str, cls2) : C8470.m14004(cls2);
-        }
-        if (Calendar.class.isAssignableFrom(cls2)) {
-            return (str == null || str.isEmpty()) ? C8481.f23515 : new C8481(str, locale);
-        }
-        Object obj = null;
-        if (ZonedDateTime.class.isAssignableFrom(cls2)) {
-            return (str == null || str.isEmpty()) ? C8460.f23402 : new C8460(str, locale, null);
-        }
-        if (OffsetDateTime.class.isAssignableFrom(cls2)) {
-            return (str == null || str.isEmpty()) ? C8469.f23433 : new C8469(str, locale);
-        }
-        int i = 0;
-        if (LocalDateTime.class.isAssignableFrom(cls2)) {
-            InterfaceC8531 interfaceC8531M14087 = AbstractC2932.f9292.m14087(LocalDateTime.class, LocalDateTime.class, false);
-            return (interfaceC8531M14087 == null || interfaceC8531M14087 == C8468.f23432) ? (str == null || str.isEmpty()) ? C8468.f23432 : new C8468(str, locale) : interfaceC8531M14087;
-        }
-        if (LocalDate.class.isAssignableFrom(cls2)) {
-            InterfaceC8531 interfaceC8531M140872 = AbstractC2932.f9292.m14087(LocalDate.class, LocalDate.class, false);
-            return (interfaceC8531M140872 == null || interfaceC8531M140872 == C8472.f23456) ? str == null ? C8472.f23456 : new C8472(str, locale) : interfaceC8531M140872;
-        }
-        if (LocalTime.class.isAssignableFrom(cls2)) {
-            InterfaceC8531 interfaceC8531M140873 = AbstractC2932.f9292.m14087(LocalTime.class, LocalTime.class, false);
-            return (interfaceC8531M140873 == null || interfaceC8531M140873 == C8467.f23431) ? (str == null || str.isEmpty()) ? C8467.f23431 : new C8467(str, locale) : interfaceC8531M140873;
-        }
-        if (Instant.class == cls2) {
-            return (str == null || str.isEmpty()) ? C8466.f23430 : new C8466(str, locale);
-        }
-        if (BigDecimal.class == cls2) {
-            return (str == null || str.isEmpty()) ? C8494.f23569 : new C8494(new DecimalFormat(str), i, obj);
-        }
-        if (BigDecimal[].class == cls2) {
-            return (str == null || str.isEmpty()) ? new C8527(BigDecimal.class, null) : new C8527(BigDecimal.class, new DecimalFormat(str));
-        }
-        if (Optional.class == cls2) {
-            return str == null ? C8458.f23398 : new C8458(str, locale);
-        }
-        String name = cls2.getName();
-        if (name.equals("org.joda.time.LocalDate")) {
-            int i2 = AbstractC2836.f8828;
-            return new C2837(cls2, str);
-        }
-        if (name.equals("java.sql.Date")) {
-            return new C8484(str, locale);
-        }
-        if (name.equals("java.sql.Time")) {
-            return str == null ? C2834.f8819 : new C2834(str, null);
-        }
-        if (name.equals("java.sql.Timestamp")) {
-            return new C2832(str, null);
-        }
-        if (!name.equals("org.joda.time.LocalDateTime")) {
-            return null;
-        }
-        int i3 = AbstractC2836.f8828;
-        return new C2838(cls2, str);
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0035  */
-    @Override // java.lang.Comparable
+    /* JADX WARN: Removed duplicated region for block: B:41:0x0087  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final int compareTo(java.lang.Object r18) {
+    public AbstractC8502(java.lang.String r13, int r14, long r15, java.lang.String r17, java.lang.String r18, java.lang.Class r19, java.lang.Class r20, java.lang.reflect.Field r21, java.lang.reflect.Method r22) {
         /*
-            Method dump skipped, instruction units count: 449
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: p291.AbstractC8502.compareTo(java.lang.Object):int");
-    }
-
-    public final String toString() {
-        return this.f23627;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public InterfaceC8531 mo13975(AbstractC2896 abstractC2896, Class cls) {
-        DecimalFormat decimalFormat = this.f23621;
-        return cls == Float[].class ? decimalFormat != null ? new C8527(Float.class, decimalFormat) : C8527.f23699 : cls == Double[].class ? decimalFormat != null ? new C8527(Double.class, decimalFormat) : C8527.f23700 : cls == BigDecimal[].class ? decimalFormat != null ? new C8527(BigDecimal.class, decimalFormat) : C8527.f23701 : abstractC2896.m6031(cls);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public Class mo13991() {
-        return null;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public InterfaceC8531 mo13983() {
-        return null;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public Function mo13981() {
-        return null;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public Object mo13976(Object obj) {
-        String str = this.f23627;
-        if (obj == null) {
-            C2941.m6346(str, "field.get error, ");
-            return null;
-        }
-        Field field = this.f23622;
-        if (field == null) {
-            C5553.m10825();
-            return null;
-        }
-        try {
-            long j = this.f23611;
-            return (j == -1 || this.f23610) ? field.get(obj) : AbstractC2853.f8919.getObject(obj, j);
-        } catch (IllegalAccessException e) {
-            e = e;
-            C7546.m12746("field.get error, ", str, e);
-            return null;
-        } catch (IllegalArgumentException e2) {
-            e = e2;
-            C7546.m12746("field.get error, ", str, e);
-            return null;
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final boolean m14058(AbstractC2896 abstractC2896) {
-        long jM6032 = abstractC2896.m6032(this.f23620);
-        long j = JSONWriter$Feature.WriteNulls.mask;
-        JSONWriter$Feature jSONWriter$Feature = JSONWriter$Feature.NullAsDefaultValue;
-        long j2 = j | jSONWriter$Feature.mask;
-        JSONWriter$Feature jSONWriter$Feature2 = JSONWriter$Feature.WriteNullNumberAsZero;
-        if (((j2 | jSONWriter$Feature2.mask) & jM6032) == 0) {
-            return false;
-        }
-        m14059(abstractC2896);
-        if ((jSONWriter$Feature.mask & jM6032) != 0) {
-            abstractC2896.mo5938(0.0f);
-            return true;
-        }
-        if ((jM6032 & jSONWriter$Feature2.mask) != 0) {
-            abstractC2896.mo5928(0);
-            return true;
-        }
-        abstractC2896.mo5922();
-        return true;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void m14059(AbstractC2896 abstractC2896) {
-        if (abstractC2896.f9169) {
-            abstractC2896.mo5988(this.f23609, this.f23618);
-            return;
-        }
-        if (!abstractC2896.f9168 && (abstractC2896.f9176.f9151 & JSONWriter$Feature.UnquoteFieldName.mask) == 0) {
-            if (abstractC2896.f9174) {
-                abstractC2896.mo5929(this.f23608);
-                return;
-            } else if (abstractC2896.f9175) {
-                abstractC2896.mo5921(this.f23607);
-                return;
+            r12 = this;
+            r6 = 0
+            r0 = r12
+            r1 = r13
+            r2 = r14
+            r3 = r15
+            r5 = r17
+            r7 = r18
+            r8 = r19
+            r9 = r20
+            r10 = r21
+            r11 = r22
+            r0.<init>(r1, r2, r3, r5, r6, r7, r8, r9, r10, r11)
+            r13 = 0
+            if (r5 == 0) goto L87
+            int r14 = r5.hashCode()
+            r1 = 1
+            r2 = -1
+            switch(r14) {
+                case -1074095546: goto L58;
+                case -288020395: goto L4d;
+                case -276306848: goto L42;
+                case 1333195168: goto L37;
+                case 1349114208: goto L2c;
+                case 2095190916: goto L21;
+                default: goto L20;
             }
-        }
-        abstractC2896.mo5986(this.f23627);
-        abstractC2896.mo5934();
+        L20:
+            goto L62
+        L21:
+            java.lang.String r14 = "iso8601"
+            boolean r14 = r5.equals(r14)
+            if (r14 != 0) goto L2a
+            goto L62
+        L2a:
+            r2 = 5
+            goto L62
+        L2c:
+            java.lang.String r14 = "yyyyMMddHHmmss"
+            boolean r14 = r5.equals(r14)
+            if (r14 != 0) goto L35
+            goto L62
+        L35:
+            r2 = 4
+            goto L62
+        L37:
+            java.lang.String r14 = "yyyy-MM-dd HH:mm:ss"
+            boolean r14 = r5.equals(r14)
+            if (r14 != 0) goto L40
+            goto L62
+        L40:
+            r2 = 3
+            goto L62
+        L42:
+            java.lang.String r14 = "yyyyMMdd"
+            boolean r14 = r5.equals(r14)
+            if (r14 != 0) goto L4b
+            goto L62
+        L4b:
+            r2 = 2
+            goto L62
+        L4d:
+            java.lang.String r14 = "unixtime"
+            boolean r14 = r5.equals(r14)
+            if (r14 != 0) goto L56
+            goto L62
+        L56:
+            r2 = r1
+            goto L62
+        L58:
+            java.lang.String r14 = "millis"
+            boolean r14 = r5.equals(r14)
+            if (r14 != 0) goto L61
+            goto L62
+        L61:
+            r2 = r13
+        L62:
+            switch(r2) {
+                case 0: goto L81;
+                case 1: goto L7c;
+                case 2: goto L77;
+                case 3: goto L71;
+                case 4: goto L6b;
+                case 5: goto L66;
+                default: goto L65;
+            }
+        L65:
+            goto L87
+        L66:
+            r14 = r13
+            r2 = r14
+        L68:
+            r3 = r2
+            r4 = r3
+            goto L8b
+        L6b:
+            r14 = r13
+            r2 = r14
+            r4 = r2
+            r3 = r1
+        L6f:
+            r1 = r4
+            goto L8b
+        L71:
+            r14 = r13
+            r2 = r14
+            r3 = r2
+            r4 = r1
+            r1 = r3
+            goto L8b
+        L77:
+            r14 = r13
+            r3 = r14
+            r4 = r3
+            r2 = r1
+            goto L6f
+        L7c:
+            r2 = r13
+            r3 = r2
+            r4 = r3
+            r14 = r1
+            goto L6f
+        L81:
+            r14 = r13
+            r2 = r14
+            r3 = r2
+            r4 = r3
+            r13 = r1
+            goto L6f
+        L87:
+            r14 = r13
+            r1 = r14
+            r2 = r1
+            goto L68
+        L8b:
+            r12.f23625 = r13
+            r12.f23628 = r1
+            r12.f23630 = r14
+            r12.f23627 = r2
+            r12.f23623 = r3
+            r12.f23624 = r4
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p291.AbstractC8502.<init>(java.lang.String, int, long, java.lang.String, java.lang.String, java.lang.Class, java.lang.Class, java.lang.reflect.Field, java.lang.reflect.Method):void");
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final boolean m14060(AbstractC2896 abstractC2896) {
-        long j = abstractC2896.f9176.f9151 | this.f23620;
-        long j2 = JSONWriter$Feature.WriteNulls.mask;
-        JSONWriter$Feature jSONWriter$Feature = JSONWriter$Feature.NullAsDefaultValue;
-        long j3 = j2 | jSONWriter$Feature.mask;
-        JSONWriter$Feature jSONWriter$Feature2 = JSONWriter$Feature.WriteNullNumberAsZero;
-        if (((j3 | jSONWriter$Feature2.mask) & j) == 0) {
-            return false;
+    @Override // p291.AbstractC8494
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final InterfaceC8523 mo13994(AbstractC2897 abstractC2897, Class cls) {
+        if (cls != this.f23617) {
+            return abstractC2897.m6077(cls);
         }
-        m14059(abstractC2896);
-        if ((j & (jSONWriter$Feature2.mask | jSONWriter$Feature.mask)) != 0) {
-            abstractC2896.mo5928(0);
-            return true;
+        C8539 c8539 = abstractC2897.f9178.f9154;
+        C8476 c8476 = this.f23629;
+        if (c8476 != null) {
+            return c8476;
         }
-        abstractC2896.mo5922();
-        return true;
+        c8539.getClass();
+        String str = this.f23614;
+        if (str == null) {
+            C8476 c84762 = C8476.f23518;
+            this.f23629 = c84762;
+            return c84762;
+        }
+        C8476 c84763 = new C8476(str, null);
+        this.f23629 = c84763;
+        return c84763;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public abstract void mo13979(AbstractC2896 abstractC2896, Object obj);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public boolean mo13985() {
-        return false;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final void m14061(AbstractC2896 abstractC2896, long j) {
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final void m14084(AbstractC2897 abstractC2897, long j) {
+        String str;
         long j2;
-        if (abstractC2896.f9169) {
-            abstractC2896.mo5987(j);
+        boolean z;
+        AbstractC2897 abstractC28972;
+        ZonedDateTime zonedDateTime;
+        int year;
+        if (abstractC2897.f9171) {
+            m14078(abstractC2897);
+            abstractC2897.mo6032(j);
             return;
         }
-        C2894 c2894 = abstractC2896.f9176;
-        if (((AbstractC8510) this).f23634) {
-            abstractC2896.mo5918(j);
+        C2895 c2895 = abstractC2897.f9178;
+        boolean z2 = this.f23630;
+        if (z2) {
+            m14078(abstractC2897);
+            abstractC2897.mo5963(j / 1000);
             return;
         }
-        ZoneId zoneIdM5980 = c2894.m5980();
-        Instant instantOfEpochMilli = Instant.ofEpochMilli(j);
-        long epochSecond = instantOfEpochMilli.getEpochSecond() + ((long) zoneIdM5980.getRules().getOffset(instantOfEpochMilli).getTotalSeconds());
-        long jFloorDiv = Math.floorDiv(epochSecond, 86400L);
-        int iFloorMod = (int) Math.floorMod(epochSecond, 86400L);
-        long j3 = 719468 + jFloorDiv;
-        if (j3 < 0) {
-            long j4 = ((jFloorDiv + 719469) / 146097) - 1;
-            j2 = j4 * 400;
-            j3 += (-j4) * 146097;
+        boolean z3 = this.f23625;
+        if (z3 || (abstractC2897.m6078(this.f23611) & JSONWriter$Feature.WriterUtilDateAsMillis.mask) != 0) {
+            m14078(abstractC2897);
+            abstractC2897.mo5963(j);
+            return;
+        }
+        ZoneId zoneIdM6025 = c2895.m6025();
+        String str2 = this.f23614;
+        String str3 = str2 != null ? str2 : null;
+        boolean z4 = this.f23623;
+        boolean z5 = this.f23624;
+        if (str3 == null || z4 || z5) {
+            long jFloorDiv = Math.floorDiv(j, 1000L);
+            long jM5857 = jFloorDiv + ((long) ((zoneIdM6025 == AbstractC2866.f9026 || zoneIdM6025.getRules() == AbstractC2866.f9025) ? AbstractC2866.m5857(jFloorDiv) : zoneIdM6025.getRules().getOffset(Instant.ofEpochMilli(j)).getTotalSeconds()));
+            long jFloorDiv2 = Math.floorDiv(jM5857, 86400L);
+            int iFloorMod = (int) Math.floorMod(jM5857, 86400L);
+            long j3 = jFloorDiv2 + 719468;
+            if (j3 < 0) {
+                str = str2;
+                long j4 = ((jFloorDiv2 + 719469) / 146097) - 1;
+                j2 = j4 * 400;
+                j3 += (-j4) * 146097;
+            } else {
+                str = str2;
+                j2 = 0;
+            }
+            long j5 = ((j3 * 400) + 591) / 146097;
+            long j6 = j3 - ((j5 / 400) + (((j5 / 4) + (j5 * 365)) - (j5 / 100)));
+            if (j6 < 0) {
+                j5--;
+                j6 = j3 - ((j5 / 400) + (((j5 / 4) + (365 * j5)) - (j5 / 100)));
+            }
+            long j7 = j5 + j2;
+            int i = (int) j6;
+            int i2 = ((i * 5) + 2) / 153;
+            int i3 = ((i2 + 2) % 12) + 1;
+            int i4 = (i - (((i2 * 306) + 5) / 10)) + 1;
+            z = z2;
+            long j8 = j7 + ((long) (i2 / 10));
+            if (j8 < -999999999 || j8 > 999999999) {
+                throw new DateTimeException(AbstractC2442.m4583(j8, "Invalid year "));
+            }
+            int i5 = (int) j8;
+            long j9 = iFloorMod;
+            if (j9 < 0 || j9 > 86399) {
+                throw new DateTimeException(AbstractC2442.m4583(j9, "Invalid secondOfDay "));
+            }
+            int i6 = (int) (j9 / 3600);
+            long j10 = j9 - ((long) (i6 * 3600));
+            int i7 = (int) (j10 / 60);
+            int i8 = (int) (j10 - ((long) (i7 * 60)));
+            if (i5 >= 0 && i5 <= 9999) {
+                if (z4) {
+                    m14078(abstractC2897);
+                    abstractC2897.mo5981(i5, i3, i4, i6, i7, i8);
+                    return;
+                }
+                if (z5) {
+                    m14078(abstractC2897);
+                    abstractC2897.mo5977(i5, i3, i4, i6, i7, i8);
+                    return;
+                }
+                int iFloorMod2 = (int) Math.floorMod(j, 1000L);
+                if (iFloorMod2 == 0) {
+                    m14078(abstractC2897);
+                    abstractC2897.mo5977(i5, i3, i4, i6, i7, i8);
+                    return;
+                } else {
+                    int totalSeconds = c2895.m6025().getRules().getOffset(Instant.ofEpochMilli(j)).getTotalSeconds();
+                    m14078(abstractC2897);
+                    abstractC2897.mo5978(i5, i3, i4, i6, i7, i8, iFloorMod2, totalSeconds, false);
+                    return;
+                }
+            }
         } else {
-            j2 = 0;
+            z = z2;
+            str = str2;
         }
-        long j5 = ((j3 * 400) + 591) / 146097;
-        long j6 = j3 - ((j5 / 400) + (((j5 / 4) + (j5 * 365)) - (j5 / 100)));
-        if (j6 < 0) {
-            j5--;
-            j6 = j3 - ((j5 / 400) + (((j5 / 4) + (365 * j5)) - (j5 / 100)));
+        m14078(abstractC2897);
+        ZonedDateTime zonedDateTimeOfInstant = ZonedDateTime.ofInstant(Instant.ofEpochMilli(j), zoneIdM6025);
+        boolean z6 = this.f23628;
+        if (z6) {
+            int year2 = zonedDateTimeOfInstant.getYear();
+            if (year2 >= 0 && year2 <= 9999) {
+                abstractC2897.mo5978(year2, zonedDateTimeOfInstant.getMonthValue(), zonedDateTimeOfInstant.getDayOfMonth(), zonedDateTimeOfInstant.getHour(), zonedDateTimeOfInstant.getMinute(), zonedDateTimeOfInstant.getSecond(), zonedDateTimeOfInstant.getNano() / 1000000, zonedDateTimeOfInstant.getOffset().getTotalSeconds(), true);
+                return;
+            } else {
+                abstractC28972 = abstractC2897;
+                zonedDateTime = zonedDateTimeOfInstant;
+            }
+        } else {
+            zonedDateTime = zonedDateTimeOfInstant;
+            abstractC28972 = abstractC2897;
         }
-        int i = (int) j6;
-        int i2 = ((i * 5) + 2) / 153;
-        int i3 = ((i2 + 2) % 12) + 1;
-        int i4 = (i - (((i2 * 306) + 5) / 10)) + 1;
-        int iCheckValidIntValue = ChronoField.YEAR.checkValidIntValue(j5 + j2 + ((long) (i2 / 10)));
-        long j7 = iFloorMod;
-        ChronoField.SECOND_OF_DAY.checkValidValue(j7);
-        int i5 = (int) (j7 / 3600);
-        long j8 = j7 - ((long) (i5 * 3600));
-        int i6 = (int) (j8 / 60);
-        abstractC2896.mo5932(iCheckValidIntValue, i3, i4, i5, i6, (int) (j8 - ((long) (i6 * 60))));
+        if (this.f23627 && (year = zonedDateTime.getYear()) >= 0 && year <= 9999) {
+            abstractC28972.mo5993(year, zonedDateTime.getMonthValue(), zonedDateTime.getDayOfMonth());
+            return;
+        }
+        if (this.f23626 == null && str != null && !z3 && !z6 && !z) {
+            this.f23626 = DateTimeFormatter.ofPattern(str);
+        }
+        DateTimeFormatter dateTimeFormatter = this.f23626;
+        DateTimeFormatter dateTimeFormatter2 = dateTimeFormatter == null ? null : dateTimeFormatter;
+        if (dateTimeFormatter2 != null) {
+            abstractC28972.mo6017(dateTimeFormatter2.format(zonedDateTime));
+        } else {
+            abstractC28972.mo6001(zonedDateTime);
+        }
     }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public abstract boolean mo13980(AbstractC2896 abstractC2896, Object obj);
 }

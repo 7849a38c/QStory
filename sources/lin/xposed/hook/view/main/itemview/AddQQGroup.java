@@ -5,26 +5,26 @@ import android.content.Intent;
 import android.net.Uri;
 import android.view.View;
 import androidx.compose.animation.core.C0325;
-import com.bumptech.glide.AbstractC3056;
-import com.google.gson.C3251;
+import com.android.dx.io.Opcodes;
 import com.google.gson.C3252;
+import com.google.gson.C3253;
 import java.util.ArrayList;
 import java.util.Map;
 import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
-import p007.AbstractC6136;
-import p010.AbstractC6154;
-import p010.AbstractC6157;
-import p257.C8197;
-import p257.C8204;
-import p348.InterfaceC8862;
-import p349.C8865;
-import p398.C9152;
-import retrofit2.C5754;
-import retrofit2.InterfaceC5777;
-import retrofit2.InterfaceC5794;
+import p010.AbstractC6185;
+import p010.AbstractC6188;
+import p257.C8198;
+import p257.C8205;
+import p287.AbstractC8405;
+import p345.C8834;
+import p348.InterfaceC8844;
+import p396.C9113;
+import retrofit2.C5755;
+import retrofit2.InterfaceC5778;
+import retrofit2.InterfaceC5795;
 import top.suzhelan.qstory.entity.QSResult;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AddQQGroup extends OtherViewItemInfo {
     public AddQQGroup(Context context) {
@@ -33,33 +33,33 @@ public class AddQQGroup extends OtherViewItemInfo {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void lambda$getOnClick$0(final View view) {
-        C8197.m13690(AbstractC3056.m6668(-3937664766252942759L));
-        C8865 c8865 = C8865.f24976;
-        C3251 c3251 = new C3251();
-        c3251.m7347();
-        C3252 c3252M7348 = c3251.m7348();
+        C8198.m13707(AbstractC8405.m13972(1024));
+        C8834 c8834 = C8834.f24936;
+        C3252 c3252 = new C3252();
+        c3252.m7334();
+        C3253 c3253M7335 = c3252.m7335();
         C0325 c0325 = new C0325(19);
-        c0325.m971(AbstractC3056.m6668(-3937274572769068455L));
-        C8865.f24976.getClass();
-        c0325.f1095 = C8865.m14511(false);
-        ((ArrayList) c0325.f1094).add(new C9152(c3252M7348));
-        Object objM547 = c0325.m970().m547(InterfaceC8862.class);
-        AbstractC3056.m6668(-3937274383790507431L);
-        objM547.getClass();
-        ((InterfaceC8862) objM547).m14502().mo11106(new InterfaceC5794() { // from class: lin.xposed.hook.view.main.itemview.AddQQGroup.1
-            @Override // retrofit2.InterfaceC5794
-            public void onFailure(InterfaceC5777<QSResult<Map<String, String>>> interfaceC5777, Throwable th) {
-                String strM6668 = AbstractC3056.m6668(-3937664804907648423L);
-                String str = AbstractC6157.f16779;
-                AbstractC6157.m11574(strM6668, th.toString(), th, true);
-                C8197.m13693();
-                AbstractC6154.m11561(AbstractC3056.m6668(-3937664804907648423L));
+        c0325.m971(AbstractC8405.m13972(2860));
+        C8834.f24936.getClass();
+        c0325.f1095 = C8834.m14491(false);
+        ((ArrayList) c0325.f1094).add(new C9113(c3253M7335));
+        Object objM548 = c0325.m970().m548(InterfaceC8844.class);
+        AbstractC8405.m13972(2861);
+        objM548.getClass();
+        ((InterfaceC8844) objM548).m14517().mo11163(new InterfaceC5795() { // from class: lin.xposed.hook.view.main.itemview.AddQQGroup.1
+            @Override // retrofit2.InterfaceC5795
+            public void onFailure(InterfaceC5778<QSResult<Map<String, String>>> interfaceC5778, Throwable th) {
+                String strM13972 = AbstractC8405.m13972(1021);
+                String str = AbstractC6188.f17016;
+                AbstractC6188.m11605(strM13972, th.toString(), th, true);
+                C8198.m13710();
+                AbstractC6185.m11592(AbstractC8405.m13972(1021));
             }
 
-            @Override // retrofit2.InterfaceC5794
-            public void onResponse(InterfaceC5777<QSResult<Map<String, String>>> interfaceC5777, C5754<QSResult<Map<String, String>>> c5754) {
-                C8197.m13693();
-                QSResult qSResult = (QSResult) c5754.f15756;
+            @Override // retrofit2.InterfaceC5795
+            public void onResponse(InterfaceC5778<QSResult<Map<String, String>>> interfaceC5778, C5755<QSResult<Map<String, String>>> c5755) {
+                C8198.m13710();
+                QSResult qSResult = (QSResult) c5755.f15756;
                 if (qSResult == null || !qSResult.isSuccess()) {
                     return;
                 }
@@ -69,13 +69,9 @@ public class AddQQGroup extends OtherViewItemInfo {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static /* synthetic */ boolean lambda$showDialog$1(String[] strArr, Map map, Context context, C8204 c8204, CharSequence charSequence, int i) {
+    public static /* synthetic */ boolean lambda$showDialog$1(String[] strArr, Map map, Context context, C8205 c8205, CharSequence charSequence, int i) {
         String str = (String) map.get(strArr[i]);
-        String strM6668 = AbstractC3056.m6668(-3937572549010130343L);
-        StringBuilder sb = new StringBuilder();
-        AbstractC6136.m11544(-3937587375237236135L, sb, str);
-        sb.append(AbstractC3056.m6668(-3937587117539198375L));
-        context.startActivity(new Intent(strM6668, Uri.parse(sb.toString())));
+        context.startActivity(new Intent(AbstractC8405.m13972(Opcodes.ADD_DOUBLE_2ADDR), Uri.parse(AbstractC8405.m13972(227) + str + AbstractC8405.m13972(228))));
         return false;
     }
 
@@ -83,23 +79,23 @@ public class AddQQGroup extends OtherViewItemInfo {
     public void showDialog(Context context, QSResult<Map<String, String>> qSResult) {
         Map<String, String> data = qSResult.getData();
         String[] strArr = (String[]) data.keySet().toArray(new String[0]);
-        C8204 c8204M13701 = C8204.m13701();
-        c8204M13701.f22615 = AbstractC3056.m6668(-3937664727598237095L);
-        c8204M13701.m13710();
-        c8204M13701.f22627 = qSResult.getMsg();
-        c8204M13701.m13710();
-        c8204M13701.m13711(strArr);
-        c8204M13701.f22609 = new C5564(strArr, data, context, 0);
-        c8204M13701.m13714();
+        C8205 c8205M13718 = C8205.m13718();
+        c8205M13718.f22614 = AbstractC8405.m13972(1023);
+        c8205M13718.m13727();
+        c8205M13718.f22626 = qSResult.getMsg();
+        c8205M13718.m13727();
+        c8205M13718.m13728(strArr);
+        c8205M13718.f22608 = new C5565(strArr, data, context, 0);
+        c8205M13718.m13731();
     }
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
     public String getLeftText() {
-        return AbstractC3056.m6668(-3937664839267386791L);
+        return AbstractC8405.m13972(1022);
     }
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
     public View.OnClickListener getOnClick() {
-        return new ViewOnClickListenerC5565(this, 0);
+        return new ViewOnClickListenerC5566(this, 0);
     }
 }

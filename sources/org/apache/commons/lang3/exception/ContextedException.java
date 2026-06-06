@@ -3,46 +3,46 @@ package org.apache.commons.lang3.exception;
 import java.util.List;
 import java.util.Set;
 import org.apache.commons.lang3.tuple.Pair;
-import p374.InterfaceC8974;
+import p372.InterfaceC8973;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class ContextedException extends Exception implements InterfaceC8974 {
+public class ContextedException extends Exception implements InterfaceC8973 {
     private static final long serialVersionUID = 20110706;
-    private final InterfaceC8974 exceptionContext;
+    private final InterfaceC8973 exceptionContext;
 
-    public ContextedException(String str, Throwable th, InterfaceC8974 interfaceC8974) {
+    public ContextedException(String str, Throwable th, InterfaceC8973 interfaceC8973) {
         super(str, th);
-        this.exceptionContext = interfaceC8974 == null ? new DefaultExceptionContext() : interfaceC8974;
+        this.exceptionContext = interfaceC8973 == null ? new DefaultExceptionContext() : interfaceC8973;
     }
 
-    @Override // p374.InterfaceC8974
+    @Override // p372.InterfaceC8973
     public ContextedException addContextValue(String str, Object obj) {
         this.exceptionContext.addContextValue(str, obj);
         return this;
     }
 
-    @Override // p374.InterfaceC8974
+    @Override // p372.InterfaceC8973
     public List<Pair<String, Object>> getContextEntries() {
         return this.exceptionContext.getContextEntries();
     }
 
-    @Override // p374.InterfaceC8974
+    @Override // p372.InterfaceC8973
     public Set<String> getContextLabels() {
         return this.exceptionContext.getContextLabels();
     }
 
-    @Override // p374.InterfaceC8974
+    @Override // p372.InterfaceC8973
     public List<Object> getContextValues(String str) {
         return this.exceptionContext.getContextValues(str);
     }
 
-    @Override // p374.InterfaceC8974
+    @Override // p372.InterfaceC8973
     public Object getFirstContextValue(String str) {
         return this.exceptionContext.getFirstContextValue(str);
     }
 
-    @Override // p374.InterfaceC8974
+    @Override // p372.InterfaceC8973
     public String getFormattedExceptionMessage(String str) {
         return this.exceptionContext.getFormattedExceptionMessage(str);
     }
@@ -56,7 +56,7 @@ public class ContextedException extends Exception implements InterfaceC8974 {
         return super.getMessage();
     }
 
-    @Override // p374.InterfaceC8974
+    @Override // p372.InterfaceC8973
     public ContextedException setContextValue(String str, Object obj) {
         this.exceptionContext.setContextValue(str, obj);
         return this;

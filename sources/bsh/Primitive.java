@@ -1,13 +1,13 @@
 package bsh;
 
+import androidx.activity.AbstractC0053;
 import java.io.Serializable;
 import java.math.BigDecimal;
 import java.math.BigInteger;
 import java.util.HashMap;
 import java.util.Map;
-import p383.AbstractC9032;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Primitive implements Serializable {
     public static final Primitive FALSE;
@@ -31,7 +31,7 @@ public final class Primitive implements Serializable {
     static final Map<Class<?>, Class<?>> wrapperMap;
     private Object value;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Special {
         NULL_VALUE,
         VOID_TYPE
@@ -101,7 +101,7 @@ public final class Primitive implements Serializable {
         if (cls2 != null && !cls2.isPrimitive()) {
             return cls2;
         }
-        C2632.m5297(AbstractC9032.m14590(cls, "Not a primitive type: "));
+        C2633.m5342(AbstractC0053.m154(cls, "Not a primitive type: "));
         return null;
     }
 
@@ -151,9 +151,9 @@ public final class Primitive implements Serializable {
             }
         } else {
             if (cls == BigDecimal.class) {
-                return number instanceof BigInteger ? new BigDecimal((BigInteger) number).setScale(1) : AbstractC2661.m5345(number) ? BigDecimal.valueOf(number.doubleValue()) : new BigDecimal(number.longValue()).setScale(1);
+                return number instanceof BigInteger ? new BigDecimal((BigInteger) number).setScale(1) : AbstractC2662.m5390(number) ? BigDecimal.valueOf(number.doubleValue()) : new BigDecimal(number.longValue()).setScale(1);
             }
-            BigInteger bigInteger = number instanceof BigInteger ? (BigInteger) number : number instanceof BigDecimal ? ((BigDecimal) number).toBigInteger() : AbstractC2661.m5345(number) ? BigDecimal.valueOf(number.doubleValue()).toBigInteger() : BigInteger.valueOf(number.longValue());
+            BigInteger bigInteger = number instanceof BigInteger ? (BigInteger) number : number instanceof BigDecimal ? ((BigDecimal) number).toBigInteger() : AbstractC2662.m5390(number) ? BigDecimal.valueOf(number.doubleValue()).toBigInteger() : BigInteger.valueOf(number.longValue());
             if ((cls == Long.class || cls == cls2) && bigInteger.compareTo(LONG_MIN) >= 0 && bigInteger.compareTo(LONG_MAX) <= 0) {
                 return Long.valueOf(number.longValue());
             }
@@ -176,27 +176,27 @@ public final class Primitive implements Serializable {
     public static Primitive castPrimitive(Class<?> cls, Class<?> cls2, Primitive primitive, boolean z, int i) throws UtilEvalError {
         if (cls2 == Void.TYPE) {
             if (z) {
-                return AbstractC2661.f7968;
+                return AbstractC2662.f7970;
             }
-            throw AbstractC2661.m5330(AbstractC2628.m5280(cls), "void value", null, i);
+            throw AbstractC2662.m5375(AbstractC2629.m5325(cls), "void value", null, i);
         }
-        if (!z && primitive.isNumber() && AbstractC2661.m5334(cls)) {
+        if (!z && primitive.isNumber() && AbstractC2662.m5379(cls)) {
             return new Primitive(castNumber(cls, primitive.numberValue()));
         }
         if (cls.isPrimitive()) {
             if (cls2 == null && !VOID.equals(primitive)) {
-                return z ? AbstractC2661.f7969 : getDefaultValue(cls);
+                return z ? AbstractC2662.f7971 : getDefaultValue(cls);
             }
             Class<?> cls3 = Boolean.TYPE;
-            return cls == cls3 ? z ? AbstractC2661.f7969 : new Primitive(castWrapper(cls, primitive)) : (z && cls2 == cls3) ? cls != cls3 ? AbstractC2661.f7968 : AbstractC2661.f7969 : (i != 1 || AbstractC2661.m5343(cls, cls2) || AbstractC2661.m5335(cls, cls2) || !z) ? z ? AbstractC2661.f7969 : new Primitive(castWrapper(cls, primitive)) : AbstractC2661.f7968;
+            return cls == cls3 ? z ? AbstractC2662.f7971 : new Primitive(castWrapper(cls, primitive)) : (z && cls2 == cls3) ? cls != cls3 ? AbstractC2662.f7970 : AbstractC2662.f7971 : (i != 1 || AbstractC2662.m5388(cls, cls2) || AbstractC2662.m5380(cls, cls2) || !z) ? z ? AbstractC2662.f7971 : new Primitive(castWrapper(cls, primitive)) : AbstractC2662.f7970;
         }
         if (cls2 == null) {
-            return z ? AbstractC2661.f7969 : NULL;
+            return z ? AbstractC2662.f7971 : NULL;
         }
         if (z) {
-            return AbstractC2661.f7968;
+            return AbstractC2662.f7970;
         }
-        throw AbstractC2661.m5330("object type ".concat(cls.getName()), "primitive value", null, i);
+        throw AbstractC2662.m5375("object type ".concat(cls.getName()), "primitive value", null, i);
     }
 
     public static Object castWrapper(Class<?> cls, Object obj) {
@@ -205,7 +205,7 @@ public final class Primitive implements Serializable {
         }
         Object objUnwrap = unwrap(obj);
         if (!isWrapperType(cls) && !cls.isPrimitive()) {
-            C2632.m5297(AbstractC9032.m14590(cls, "invalid type in castWrapper: "));
+            C2633.m5342(AbstractC0053.m154(cls, "invalid type in castWrapper: "));
             return null;
         }
         if (objUnwrap instanceof Character) {
@@ -239,7 +239,7 @@ public final class Primitive implements Serializable {
         if (objUnwrap instanceof Number) {
             return castNumber(cls, (Number) objUnwrap);
         }
-        C2632.m5297("bad type in cast ".concat(AbstractC2628.m5284(objUnwrap) + " :" + AbstractC2628.m5283(objUnwrap)));
+        C2633.m5342("bad type in cast ".concat(AbstractC2629.m5329(objUnwrap) + " :" + AbstractC2629.m5328(objUnwrap)));
         return null;
     }
 
@@ -257,11 +257,11 @@ public final class Primitive implements Serializable {
 
     public static Primitive shrinkWrap(Object obj) {
         if (!(obj instanceof Number)) {
-            C2632.m5297("Can only shrink wrap Number types");
+            C2633.m5342("Can only shrink wrap Number types");
             return null;
         }
         Number number = (Number) obj;
-        if (AbstractC2661.m5345(obj)) {
+        if (AbstractC2662.m5390(obj)) {
             return obj instanceof Float ? new Primitive(number.floatValue()) : !Double.isInfinite(number.doubleValue()) ? new Primitive(number.doubleValue()) : new Primitive((BigDecimal) obj);
         }
         BigInteger bigIntegerValueOf = obj instanceof BigInteger ? (BigInteger) obj : BigInteger.valueOf(number.longValue());
@@ -273,7 +273,7 @@ public final class Primitive implements Serializable {
         if (cls2 != null && (cls2.isPrimitive() || cls2 == cls)) {
             return cls2;
         }
-        C2632.m5297(AbstractC9032.m14590(cls, "Not a primitive wrapper type: "));
+        C2633.m5342(AbstractC0053.m154(cls, "Not a primitive wrapper type: "));
         return null;
     }
 
@@ -295,7 +295,7 @@ public final class Primitive implements Serializable {
         if (obj == null) {
             return NULL;
         }
-        Map map = AbstractC2661.f7970;
+        Map map = AbstractC2662.f7972;
         return (cls.isPrimitive() || cls == BigInteger.class || cls == BigDecimal.class) ? obj instanceof Boolean ? ((Boolean) obj).booleanValue() ? TRUE : FALSE : isWrapperType(obj.getClass()) ? new Primitive(obj) : obj : obj;
     }
 
@@ -311,7 +311,7 @@ public final class Primitive implements Serializable {
             obj = new Primitive(obj);
         }
         Primitive primitive = (Primitive) obj;
-        return (primitive.isNumber() && isNumber()) ? getType() == BigDecimal.class ? this.value.equals(castNumber(BigDecimal.class, primitive.numberValue())) : primitive.getType() == BigDecimal.class ? primitive.value.equals(castNumber(BigDecimal.class, numberValue())) : (AbstractC2661.m5345(this.value) || AbstractC2661.m5345(primitive.value)) ? numberValue().doubleValue() == primitive.numberValue().doubleValue() : getType() == BigInteger.class ? this.value.equals(castNumber(BigInteger.class, primitive.numberValue())) : primitive.getType() == BigInteger.class ? primitive.value.equals(castNumber(BigInteger.class, numberValue())) : numberValue().longValue() == primitive.numberValue().longValue() : this.value.equals(primitive.value);
+        return (primitive.isNumber() && isNumber()) ? getType() == BigDecimal.class ? this.value.equals(castNumber(BigDecimal.class, primitive.numberValue())) : primitive.getType() == BigDecimal.class ? primitive.value.equals(castNumber(BigDecimal.class, numberValue())) : (AbstractC2662.m5390(this.value) || AbstractC2662.m5390(primitive.value)) ? numberValue().doubleValue() == primitive.numberValue().doubleValue() : getType() == BigInteger.class ? this.value.equals(castNumber(BigInteger.class, primitive.numberValue())) : primitive.getType() == BigInteger.class ? primitive.value.equals(castNumber(BigInteger.class, numberValue())) : numberValue().longValue() == primitive.numberValue().longValue() : this.value.equals(primitive.value);
     }
 
     public Class<?> getType() {
@@ -332,7 +332,7 @@ public final class Primitive implements Serializable {
         if (obj != Special.VOID_TYPE) {
             return obj;
         }
-        C2632.m5297("attempt to unwrap void type");
+        C2633.m5342("attempt to unwrap void type");
         return null;
     }
 
@@ -342,7 +342,7 @@ public final class Primitive implements Serializable {
 
     public boolean isNumber() {
         Object obj = this.value;
-        return ((obj instanceof Boolean) || this == NULL || this == VOID || !AbstractC2661.m5338(obj)) ? false : true;
+        return ((obj instanceof Boolean) || this == NULL || this == VOID || !AbstractC2662.m5383(obj)) ? false : true;
     }
 
     public Number numberValue() {
@@ -358,7 +358,7 @@ public final class Primitive implements Serializable {
         if (objValueOf instanceof Boolean) {
             return Integer.valueOf(((Boolean) objValueOf).booleanValue() ? 1 : 0);
         }
-        C2632.m5297("Primitive not a number");
+        C2633.m5342("Primitive not a number");
         return null;
     }
 
@@ -414,7 +414,7 @@ public final class Primitive implements Serializable {
         if (obj != null) {
             this.value = obj;
         } else {
-            C2632.m5297("Use Primitve.NULL instead of Primitive(null)");
+            C2633.m5342("Use Primitve.NULL instead of Primitive(null)");
             throw null;
         }
     }

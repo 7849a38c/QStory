@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.annotation.Annotations;
 import com.android.dx.rop.annotation.AnnotationsList;
 import com.android.dx.rop.cst.CstFieldRef;
@@ -12,9 +12,9 @@ import java.io.PrintWriter;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AnnotationsDirectoryItem extends OffsettedItem {
     private static final int ALIGNMENT = 4;
@@ -96,7 +96,7 @@ public final class AnnotationsDirectoryItem extends OffsettedItem {
         if (isInternable()) {
             return this.classAnnotations.compareTo((OffsettedItem) ((AnnotationsDirectoryItem) offsettedItem).classAnnotations);
         }
-        C5919.m11247("uninternable instance");
+        C5925.m11308("uninternable instance");
         return 0;
     }
 
@@ -181,11 +181,11 @@ public final class AnnotationsDirectoryItem extends OffsettedItem {
 
     public void setClassAnnotations(Annotations annotations, DexFile dexFile) {
         if (annotations == null) {
-            C2632.m5298("annotations == null");
+            C2633.m5343("annotations == null");
         } else if (this.classAnnotations == null) {
             this.classAnnotations = new AnnotationSetItem(annotations, dexFile);
         } else {
-            C5919.m11247("class annotations already set");
+            C5925.m11308("class annotations already set");
         }
     }
 
@@ -208,7 +208,7 @@ public final class AnnotationsDirectoryItem extends OffsettedItem {
             annotatedOutput.annotate(4, sb.toString());
             annotatedOutput.annotate(4, "  fields_size:           " + Hex.u4(iListSize));
             annotatedOutput.annotate(4, "  methods_size:          " + Hex.u4(iListSize2));
-            AbstractC2442.m4552(iListSize3, new StringBuilder("  parameters_size:       "), annotatedOutput, 4);
+            AbstractC2442.m4563(iListSize3, new StringBuilder("  parameters_size:       "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(absoluteOffsetOr0);
         annotatedOutput.writeInt(iListSize);

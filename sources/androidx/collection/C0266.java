@@ -5,13 +5,13 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.BiFunction;
 import java.util.function.Function;
-import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6566;
+import kotlin.jvm.internal.AbstractC4395;
+import p054.InterfaceC6567;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0266 implements Map, InterfaceC6566 {
+public final class C0266 implements Map, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public C0281 f956;
@@ -52,12 +52,12 @@ public final class C0266 implements Map, InterfaceC6566 {
 
     @Override // java.util.Map
     public final boolean containsKey(Object obj) {
-        return this.f959.m751(obj);
+        return this.f959.m752(obj);
     }
 
     @Override // java.util.Map
     public final boolean containsValue(Object obj) {
-        return this.f959.m750(obj);
+        return this.f959.m751(obj);
     }
 
     @Override // java.util.Map
@@ -79,12 +79,12 @@ public final class C0266 implements Map, InterfaceC6566 {
         if (obj == null || C0266.class != obj.getClass()) {
             return false;
         }
-        return AbstractC4394.m8917(this.f959, ((C0266) obj).f959);
+        return AbstractC4395.m8907(this.f959, ((C0266) obj).f959);
     }
 
     @Override // java.util.Map
     public final Object get(Object obj) {
-        return this.f959.m756(obj);
+        return this.f959.m757(obj);
     }
 
     @Override // java.util.Map
@@ -94,7 +94,7 @@ public final class C0266 implements Map, InterfaceC6566 {
 
     @Override // java.util.Map
     public final boolean isEmpty() {
-        return this.f959.m759();
+        return this.f959.m760();
     }
 
     @Override // java.util.Map

@@ -1,149 +1,151 @@
 package com.materialkolor.dynamiccolor;
 
 import com.materialkolor.scheme.Variant;
-import p052.InterfaceC6557;
-import p265.C8259;
+import p018.AbstractC6253;
+import p052.InterfaceC6558;
+import p263.AbstractC8256;
+import p265.C8260;
+import p266.C8263;
 
-/* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C3798 implements InterfaceC6557 {
+public final /* synthetic */ class C3798 implements InterfaceC6558 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f11960;
+    public final /* synthetic */ int f11964;
 
-    public /* synthetic */ C3798(int i) {
-        this.f11960 = i;
+    public /* synthetic */ C3798(C3817 c3817) {
+        this.f11964 = 23;
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public final Object invoke(Object obj) {
-        int i = this.f11960;
-        double dM8145 = 100.0d;
-        C3811 c3811 = C3795.f11957;
+        boolean z;
+        int i = this.f11964;
+        double d = 90.0d;
+        C3812 c3812 = C3796.f11962;
+        C8260 c8260 = (C8260) obj;
         switch (i) {
             case 0:
-                C8259 c8259 = (C8259) obj;
-                c8259.getClass();
-                return Double.valueOf(c8259.f22868 == Variant.MONOCHROME ? 90.0d : 30.0d);
-            case 1:
-                ((C8259) obj).getClass();
-                return c3811.mo8178();
-            case 2:
-                ((C8259) obj).getClass();
-                return c3811.mo8177();
-            case 3:
-                ((C8259) obj).getClass();
-                return new C3802(3.0d, 4.5d, 7.0d, 11.0d);
-            case 4:
-                C8259 c82592 = (C8259) obj;
-                c82592.getClass();
-                return c82592.f22864;
-            case 5:
-                C8259 c82593 = (C8259) obj;
-                c82593.getClass();
-                return Double.valueOf(c82593.f22867 ? 6.0d : 98.0d);
-            case 6:
-                C8259 c82594 = (C8259) obj;
-                c82594.getClass();
-                return Double.valueOf(c82594.f22868 == Variant.MONOCHROME ? 40.0d : 90.0d);
-            case 7:
-                ((C8259) obj).getClass();
-                return new C3802(1.0d, 1.0d, 3.0d, 4.5d);
-            case 8:
-                C8259 c82595 = (C8259) obj;
-                c82595.getClass();
-                return c82595.f22866;
-            case 9:
-                C8259 c82596 = (C8259) obj;
-                c82596.getClass();
-                boolean z = c82596.f22868 == Variant.MONOCHROME;
-                boolean z2 = c82596.f22867;
-                if (!z) {
-                    dM8145 = z2 ? 80.0d : 40.0d;
+                c8260.getClass();
+                z = c8260.f22867 == Variant.MONOCHROME;
+                boolean z2 = c8260.f22866;
+                if (z) {
+                    if (!z2) {
+                        d = 10.0d;
+                    }
                 } else if (!z2) {
-                    dM8145 = 0.0d;
+                    d = 30.0d;
                 }
-                return Double.valueOf(dM8145);
+                return Double.valueOf(d);
+            case 1:
+                c8260.getClass();
+                return c3812.mo8154();
+            case 2:
+                c8260.getClass();
+                return new C3803(3.0d, 4.5d, 7.0d, 11.0d);
+            case 3:
+                c8260.getClass();
+                return c8260.f22863;
+            case 4:
+                c8260.getClass();
+                return Double.valueOf(c8260.f22867 == Variant.MONOCHROME ? 100.0d : 10.0d);
+            case 5:
+                c8260.getClass();
+                return c8260.f22870;
+            case 6:
+                c8260.getClass();
+                return c3812.mo8141();
+            case 7:
+                c8260.getClass();
+                return c3812.mo8142();
+            case 8:
+                c8260.getClass();
+                return new C3803(4.5d, 7.0d, 11.0d, 21.0d);
+            case 9:
+                c8260.getClass();
+                return c8260.f22863;
             case 10:
-                ((C8259) obj).getClass();
-                return new C3802(3.0d, 4.5d, 7.0d, 7.0d);
-            case 11:
-                C8259 c82597 = (C8259) obj;
-                c82597.getClass();
-                return c82597.f22871;
-            case 12:
-                C8259 c82598 = (C8259) obj;
-                c82598.getClass();
-                return Double.valueOf(c82598.f22867 ? 10.0d : 96.0d);
-            case 13:
-                C8259 c82599 = (C8259) obj;
-                c82599.getClass();
-                return c82599.f22871;
-            case 14:
-                C8259 c825910 = (C8259) obj;
-                c825910.getClass();
-                return c825910.f22870;
-            case 15:
-                C8259 c825911 = (C8259) obj;
-                c825911.getClass();
-                return Double.valueOf(c825911.f22867 ? 6.0d : 98.0d);
-            case 16:
-                C8259 c825912 = (C8259) obj;
-                c825912.getClass();
-                return c825912.f22866;
-            case 17:
-                C8259 c825913 = (C8259) obj;
-                c825913.getClass();
-                return Double.valueOf(c825913.f22868 == Variant.MONOCHROME ? 40.0d : 90.0d);
-            case 18:
-                ((C8259) obj).getClass();
-                return new C3802(1.0d, 1.0d, 3.0d, 4.5d);
-            case 19:
-                C8259 c825914 = (C8259) obj;
-                c825914.getClass();
-                return c825914.f22864;
-            case 20:
-                C8259 c825915 = (C8259) obj;
-                c825915.getClass();
-                return Double.valueOf(c825915.f22868 == Variant.MONOCHROME ? 90.0d : 30.0d);
-            case 21:
-                ((C8259) obj).getClass();
-                return c3811.mo8154();
-            case 22:
-                ((C8259) obj).getClass();
-                return c3811.mo8155();
-            case 23:
-                ((C8259) obj).getClass();
-                return new C3802(3.0d, 4.5d, 7.0d, 11.0d);
-            case 24:
-                C8259 c825916 = (C8259) obj;
-                c825916.getClass();
-                return Double.valueOf(c825916.f22867 ? 30.0d : 90.0d);
-            case 25:
-                C8259 c825917 = (C8259) obj;
-                c825917.getClass();
-                return c825917.f22864;
-            case 26:
-                C8259 c825918 = (C8259) obj;
-                c825918.getClass();
-                boolean z3 = c825918.f22867;
-                if (c825918.f22868 != Variant.MONOCHROME) {
-                    dM8145 = !C3816.m8186(c825918) ? z3 ? 90.0d : 30.0d : AbstractC3803.m8145(((Number) c3811.mo8156().f11983.invoke(c825918)).doubleValue(), 4.5d);
+                c8260.getClass();
+                z = c8260.f22867 == Variant.MONOCHROME;
+                boolean z3 = c8260.f22866;
+                if (z) {
+                    d = z3 ? 10.0d : 90.0d;
                 } else if (z3) {
-                    dM8145 = 0.0d;
+                    d = 20.0d;
                 }
-                return Double.valueOf(dM8145);
+                return Double.valueOf(d);
+            case 11:
+                c8260.getClass();
+                return c3812.mo8144();
+            case 12:
+                c8260.getClass();
+                return new C3803(4.5d, 7.0d, 11.0d, 21.0d);
+            case 13:
+                c8260.getClass();
+                return c8260.f22869;
+            case 14:
+                c8260.getClass();
+                return Double.valueOf(c8260.f22866 ? 80.0d : 30.0d);
+            case 15:
+                c8260.getClass();
+                return new C3803(3.0d, 4.5d, 7.0d, 11.0d);
+            case 16:
+                c8260.getClass();
+                return Double.valueOf(c8260.f22870.f22876.f22854);
+            case 17:
+                c8260.getClass();
+                return c8260.f22865;
+            case 18:
+                c8260.getClass();
+                return Double.valueOf(c8260.f22867 == Variant.MONOCHROME ? 100.0d : 10.0d);
+            case 19:
+                c8260.getClass();
+                return c3812.mo8165();
+            case 20:
+                c8260.getClass();
+                return c3812.mo8164();
+            case 21:
+                c8260.getClass();
+                return new C3803(4.5d, 7.0d, 11.0d, 21.0d);
+            case 22:
+                c8260.getClass();
+                return c8260.f22863;
+            case 23:
+                c8260.getClass();
+                boolean z4 = c8260.f22866;
+                if (c8260.f22867 == Variant.MONOCHROME) {
+                    d = z4 ? 60.0d : 49.0d;
+                } else if (C3817.m8173(c8260)) {
+                    C8263 c8263 = c8260.f22863;
+                    d = AbstractC6253.m11756(AbstractC8256.m13823(c8263.f22878, c8263.f22877, c8260.f22868.f22854)).f22854;
+                } else if (z4) {
+                    d = 30.0d;
+                }
+                return Double.valueOf(d);
+            case 24:
+                c8260.getClass();
+                return new C3803(1.0d, 1.0d, 3.0d, 4.5d);
+            case 25:
+                c8260.getClass();
+                return c8260.f22865;
+            case 26:
+                c8260.getClass();
+                return Double.valueOf(0.0d);
             case 27:
-                ((C8259) obj).getClass();
-                return c3811.mo8156();
+                c8260.getClass();
+                return Double.valueOf(c8260.f22865.f22876.f22854);
             case 28:
-                ((C8259) obj).getClass();
-                return new C3802(3.0d, 4.5d, 7.0d, 11.0d);
+                c8260.getClass();
+                return c8260.f22869;
             default:
-                C8259 c825919 = (C8259) obj;
-                c825919.getClass();
-                return c825919.f22875;
+                c8260.getClass();
+                return Double.valueOf(c8260.f22866 ? 80.0d : 30.0d);
         }
+    }
+
+    public /* synthetic */ C3798(int i) {
+        this.f11964 = i;
     }
 }

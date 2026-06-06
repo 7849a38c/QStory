@@ -7,15 +7,15 @@ import java.util.Iterator;
 import java.util.LinkedList;
 import java.util.Queue;
 import java.util.concurrent.LinkedBlockingQueue;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class Pool<T> {
     private final Queue<T> freeObjects;
     private int peak;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Poolable {
         void reset();
     }
@@ -63,7 +63,7 @@ public abstract class Pool<T> {
 
     public void free(T t) {
         if (t == null) {
-            C5919.m11249("object cannot be null.");
+            C5925.m11310("object cannot be null.");
             return;
         }
         reset(t);
@@ -100,7 +100,7 @@ public abstract class Pool<T> {
         this.peak = 0;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SoftReferenceQueue<T> implements Queue<T> {
         private final Queue<SoftReference<T>> delegate;
 
@@ -124,7 +124,7 @@ public abstract class Pool<T> {
         }
 
         public void clean() {
-            this.delegate.removeIf(new C3074());
+            this.delegate.removeIf(new C3075());
         }
 
         public void cleanOne() {

@@ -22,10 +22,10 @@ import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ModuleDescription extends NamedElement, ModifierReviewable.ForModuleDescription, AnnotationSource {
     public static final String MODULE_CLASS_NAME = "module-info";
@@ -33,7 +33,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
     @AlwaysNull
     public static final ModuleDescription UNDEFINED = null;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements ModuleDescription {
         @Override // net.bytebuddy.description.module.ModuleDescription
         public void accept(ClassVisitor classVisitor) {
@@ -101,10 +101,10 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Exports extends ModifierReviewable.OfMandatable {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements Exports {
             public boolean equals(Object obj) {
                 if (!(obj instanceof Exports)) {
@@ -128,7 +128,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Simple extends AbstractBase {
             protected final int modifiers;
             private final Set<String> targets;
@@ -154,7 +154,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         boolean isQualified();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForLoadedModule extends AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
         protected static final Module MODULE;
@@ -166,7 +166,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         protected static final Optional OPTIONAL;
         private final AnnotatedElement module;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.Module")
         public interface Module {
             @JavaDispatcher.Proxied("getDescriptor")
@@ -186,11 +186,11 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
             boolean isNamed(Object obj);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.module.ModuleDescriptor")
         public interface ModuleDescriptor {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.module.ModuleDescriptor$Exports")
             public interface Exports {
                 @JavaDispatcher.Proxied("modifiers")
@@ -203,7 +203,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
                 Set<String> targets(Object obj);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.module.ModuleDescriptor$Opens")
             public interface Opens {
                 @JavaDispatcher.Proxied("modifiers")
@@ -216,7 +216,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
                 Set<String> targets(Object obj);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.module.ModuleDescriptor$Provides")
             public interface Provides {
                 @JavaDispatcher.Proxied("providers")
@@ -226,7 +226,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
                 String service(Object obj);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.module.ModuleDescriptor$Requires")
             public interface Requires {
                 @JavaDispatcher.Proxied("modifiers")
@@ -273,7 +273,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
             Set<String> uses(Object obj);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.util.Optional")
         public interface Optional {
             @MaybeNull
@@ -313,13 +313,13 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         public static ModuleDescription of(Object obj) {
             Module module = MODULE;
             if (!module.isInstance(obj)) {
-                C5919.m11249(AbstractC0053.m153(obj, "Not a Java module: "));
+                C5925.m11310(AbstractC0053.m153(obj, "Not a Java module: "));
                 return null;
             }
             if (module.isNamed(obj)) {
                 return new ForLoadedModule((AnnotatedElement) obj);
             }
-            C5919.m11249(AbstractC0053.m153(obj, "Not a named module: "));
+            C5925.m11310(AbstractC0053.m153(obj, "Not a named module: "));
             return null;
         }
 
@@ -345,7 +345,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
                         i |= 4096;
                     } else {
                         if (!strName.equals("MANDATED")) {
-                            C5919.m11250("Unknown export modifier: ".concat(strName));
+                            C5925.m11311("Unknown export modifier: ".concat(strName));
                             return null;
                         }
                         i |= 32768;
@@ -375,7 +375,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
                     i |= 32768;
                 } else {
                     if (!strName.equals("OPEN")) {
-                        C5919.m11250("Unknown module modifier: ".concat(strName));
+                        C5925.m11311("Unknown module modifier: ".concat(strName));
                         return 0;
                     }
                     i |= 32;
@@ -396,7 +396,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
                         i |= 4096;
                     } else {
                         if (!strName.equals("MANDATED")) {
-                            C5919.m11250("Unknown opens modifier: ".concat(strName));
+                            C5925.m11311("Unknown opens modifier: ".concat(strName));
                             return null;
                         }
                         i |= 32768;
@@ -439,7 +439,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
                         i |= 32;
                     } else {
                         if (!strName.equals("STATIC")) {
-                            C5919.m11250("Unknown requires modifier: ".concat(strName));
+                            C5925.m11311("Unknown requires modifier: ".concat(strName));
                             return null;
                         }
                         i |= 64;
@@ -468,7 +468,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Latent extends AbstractBase {
         private final List<? extends AnnotationDescription> annotations;
         private final Map<String, Exports> exports;
@@ -558,10 +558,10 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Opens extends ModifierReviewable.OfMandatable {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements Opens {
             public boolean equals(Object obj) {
                 if (!(obj instanceof Opens)) {
@@ -585,7 +585,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Simple extends AbstractBase {
             protected final int modifiers;
             private final Set<String> targets;
@@ -611,10 +611,10 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         boolean isQualified();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Provides {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase implements Provides {
             public boolean equals(Object obj) {
                 if (obj instanceof Provides) {
@@ -632,7 +632,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Simple extends AbstractBase {
             private final Set<String> providers;
 
@@ -649,10 +649,10 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
         Set<String> getProviders();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Requires extends ModifierReviewable.ForModuleRequirement {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements Requires {
             public boolean equals(Object obj) {
                 if (!(obj instanceof Requires)) {
@@ -672,7 +672,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
             public String toString() {
                 String version = getVersion();
                 StringBuilder sb = new StringBuilder("Requires{version=");
-                sb.append(version == null ? "" : AbstractC6136.m11558('\'', "\"", version));
+                sb.append(version == null ? "" : AbstractC6183.m11590('\'', "\"", version));
                 sb.append(",modifiers=");
                 sb.append(getModifiers());
                 sb.append('}');
@@ -680,7 +680,7 @@ public interface ModuleDescription extends NamedElement, ModifierReviewable.ForM
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Simple extends AbstractBase {
             private final int modifiers;
 

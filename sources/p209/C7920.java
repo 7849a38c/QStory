@@ -1,65 +1,56 @@
 package p209;
 
-import androidx.activity.AbstractC0053;
-import androidx.compose.ui.graphics.AbstractC1574;
 import androidx.compose.ui.graphics.AbstractC1598;
 import androidx.compose.ui.graphics.C1599;
-import kotlin.jvm.internal.AbstractC4394;
+import p195.AbstractC7834;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7920 implements InterfaceC7922 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final float f21945;
+public final class C7920 implements InterfaceC7923 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final AbstractC1574 f21946;
+    public final long f21941;
 
-    public C7920(AbstractC1574 abstractC1574, float f) {
-        this.f21946 = abstractC1574;
-        this.f21945 = f;
+    public C7920(long j) {
+        this.f21941 = j;
+        if (j != 16) {
+            return;
+        }
+        AbstractC7834.m13198("ColorStyle value must be specified, use TextForegroundStyle.Unspecified instead.");
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (!(obj instanceof C7920)) {
-            return false;
-        }
-        C7920 c7920 = (C7920) obj;
-        return AbstractC4394.m8917(this.f21946, c7920.f21946) && Float.compare(this.f21945, c7920.f21945) == 0;
+        return (obj instanceof C7920) && C1599.m2949(this.f21941, ((C7920) obj).f21941);
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f21945) + (this.f21946.hashCode() * 31);
+        int i = C1599.f4699;
+        return Long.hashCode(this.f21941);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("BrushStyle(value=");
-        sb.append(this.f21946);
-        sb.append(", alpha=");
-        return AbstractC0053.m157(sb, this.f21945, ')');
+        return "ColorStyle(value=" + ((Object) C1599.m2954(this.f21941)) + ')';
     }
 
-    @Override // p209.InterfaceC7922
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final AbstractC1598 mo13388() {
-        return this.f21946;
+    @Override // p209.InterfaceC7923
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final AbstractC1598 mo13416() {
+        return null;
     }
 
-    @Override // p209.InterfaceC7922
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final long mo13389() {
-        int i = C1599.f4698;
-        return C1599.f4696;
+    @Override // p209.InterfaceC7923
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final long mo13417() {
+        return this.f21941;
     }
 
-    @Override // p209.InterfaceC7922
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final float mo13390() {
-        return this.f21945;
+    @Override // p209.InterfaceC7923
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final float mo13418() {
+        return C1599.m2948(this.f21941);
     }
 }

@@ -26,16 +26,16 @@ import net.bytebuddy.implementation.bytecode.member.MethodInvocation;
 import net.bytebuddy.implementation.bytecode.member.MethodVariableAccess;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.JavaType;
-import p144.C7546;
+import p144.C7547;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
 @Retention(RetentionPolicy.RUNTIME)
 public @interface SuperCallHandle {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<SuperCallHandle> {
         INSTANCE;
 
@@ -54,7 +54,7 @@ public @interface SuperCallHandle {
             TypeDescription typeDescriptionAsErasure = parameterDescription.getType().asErasure();
             JavaType javaType = JavaType.METHOD_HANDLE;
             if (!typeDescriptionAsErasure.isAssignableFrom(javaType.getTypeStub())) {
-                C7546.m12745(parameterDescription, "A method handle for a super method invocation cannot be assigned to ");
+                C7547.m12774(parameterDescription, "A method handle for a super method invocation cannot be assigned to ");
                 return null;
             }
             if (methodDescription.isConstructor()) {

@@ -3,11 +3,11 @@ package com.android.dx.merge;
 import androidx.activity.AbstractC0053;
 import com.android.dex.DexException;
 import java.util.Comparator;
+import p292.C8540;
 import p292.C8548;
-import p292.C8556;
-import p292.C8566;
+import p292.C8558;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class SortableType {
     public static final Comparator<SortableType> NULLS_LAST_ORDER = new Comparator<SortableType>() { // from class: com.android.dx.merge.SortableType.1
@@ -34,22 +34,22 @@ final class SortableType {
             return typeIndex - typeIndex2;
         }
     };
-    private final C8548 classDef;
+    private final C8540 classDef;
     private int depth = -1;
-    private final C8566 dex;
+    private final C8558 dex;
     private final IndexMap indexMap;
 
-    public SortableType(C8566 c8566, IndexMap indexMap, C8548 c8548) {
-        this.dex = c8566;
+    public SortableType(C8558 c8558, IndexMap indexMap, C8540 c8540) {
+        this.dex = c8558;
         this.indexMap = indexMap;
-        this.classDef = c8548;
+        this.classDef = c8540;
     }
 
-    public C8548 getClassDef() {
+    public C8540 getClassDef() {
         return this.classDef;
     }
 
-    public C8566 getDex() {
+    public C8558 getDex() {
         return this.dex;
     }
 
@@ -58,7 +58,7 @@ final class SortableType {
     }
 
     public int getTypeIndex() {
-        return this.classDef.f23803;
+        return this.classDef.f23794;
     }
 
     public boolean isDepthAssigned() {
@@ -67,14 +67,14 @@ final class SortableType {
 
     public boolean tryAssignDepth(SortableType[] sortableTypeArr) {
         int iMax;
-        C8556 c8556M14103;
-        C8548 c8548 = this.classDef;
-        int i = c8548.f23801;
+        C8548 c8548M14122;
+        C8540 c8540 = this.classDef;
+        int i = c8540.f23792;
         if (i == -1) {
             iMax = 0;
         } else {
-            if (i == c8548.f23803) {
-                throw new DexException(AbstractC0053.m147(new StringBuilder("Class with type index "), " extends itself", this.classDef.f23803));
+            if (i == c8540.f23794) {
+                throw new DexException(AbstractC0053.m147(new StringBuilder("Class with type index "), " extends itself", this.classDef.f23794));
             }
             SortableType sortableType = sortableTypeArr[i];
             if (sortableType != null) {
@@ -85,15 +85,15 @@ final class SortableType {
             }
             iMax = 1;
         }
-        C8566 c8566 = c8548.f23805;
-        int i2 = c8548.f23800;
+        C8558 c8558 = c8540.f23796;
+        int i2 = c8540.f23791;
         if (i2 == 0) {
-            c8566.getClass();
-            c8556M14103 = C8556.f23857;
+            c8558.getClass();
+            c8548M14122 = C8548.f23848;
         } else {
-            c8556M14103 = c8566.m14114(i2).m14103();
+            c8548M14122 = c8558.m14133(i2).m14122();
         }
-        for (short s : c8556M14103.f23858) {
+        for (short s : c8548M14122.f23849) {
             SortableType sortableType2 = sortableTypeArr[s];
             if (sortableType2 == null) {
                 iMax = Math.max(iMax, 1);

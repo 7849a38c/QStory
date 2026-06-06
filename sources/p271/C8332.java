@@ -1,44 +1,42 @@
 package p271;
 
-import androidx.activity.AbstractC0053;
-import com.google.gson.AbstractC3250;
-import com.google.gson.JsonSyntaxException;
-import com.google.gson.stream.JsonToken;
-import java.io.IOException;
-import p259.C8243;
-import p259.C8244;
+import com.google.gson.AbstractC3251;
+import com.google.gson.C3253;
+import com.google.gson.InterfaceC3249;
+import org.slf4j.Marker;
+import p260.C8246;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C8332 extends AbstractC3250 {
-    @Override // com.google.gson.AbstractC3250
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7335(C8243 c8243, Object obj) throws IOException {
-        if (((Number) obj) == null) {
-            c8243.m13762();
-        } else {
-            c8243.m13752(r4.byteValue());
-        }
+public final class C8332 implements InterfaceC3249 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final /* synthetic */ Class f22992;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ AbstractC3251 f22993;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ Class f22994;
+
+    public C8332(Class cls, Class cls2, AbstractC3251 abstractC3251) {
+        this.f22994 = cls;
+        this.f22992 = cls2;
+        this.f22993 = abstractC3251;
     }
 
-    @Override // com.google.gson.AbstractC3250
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7336(C8244 c8244) throws IOException {
-        if (c8244.m13770() == JsonToken.NULL) {
-            c8244.m13775();
-            return null;
+    public final String toString() {
+        return "Factory[type=" + this.f22992.getName() + Marker.ANY_NON_NULL_MARKER + this.f22994.getName() + ",adapter=" + this.f22993 + "]";
+    }
+
+    @Override // com.google.gson.InterfaceC3249
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final AbstractC3251 mo7321(C3253 c3253, C8246 c8246) {
+        Class cls = c8246.f22815;
+        if (cls == this.f22994 || cls == this.f22992) {
+            return this.f22993;
         }
-        try {
-            int iM13782 = c8244.m13782();
-            if (iM13782 <= 255 && iM13782 >= -128) {
-                return Byte.valueOf((byte) iM13782);
-            }
-            StringBuilder sbM148 = AbstractC0053.m148(iM13782, "Lossy conversion from ", " to byte; at path ");
-            sbM148.append(c8244.m13789(true));
-            throw new JsonSyntaxException(sbM148.toString());
-        } catch (NumberFormatException e) {
-            throw new JsonSyntaxException(e);
-        }
+        return null;
     }
 }

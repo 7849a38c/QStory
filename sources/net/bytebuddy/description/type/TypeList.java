@@ -25,7 +25,7 @@ import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface TypeList extends FilterableList<TypeDescription, TypeList> {
 
@@ -35,7 +35,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
     @AlwaysNull
     public static final TypeList UNDEFINED = null;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase extends FilterableList.AbstractBase<TypeDescription, TypeList> implements TypeList {
         @Override // net.bytebuddy.description.type.TypeList
         public Generic asGenericTypes() {
@@ -68,7 +68,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Empty extends FilterableList.Empty<TypeDescription, TypeList> implements TypeList {
         @Override // net.bytebuddy.description.type.TypeList
         public Generic asGenericTypes() {
@@ -93,10 +93,10 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
     @MaybeNull
     String[] toInternalNames();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Generic extends FilterableList<TypeDescription.Generic, Generic> {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase extends FilterableList.AbstractBase<TypeDescription.Generic, Generic> implements Generic {
             @Override // net.bytebuddy.description.type.TypeList.Generic
             public Generic accept(TypeDescription.Generic.Visitor<? extends TypeDescription.Generic> visitor) {
@@ -155,11 +155,11 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfConstructorExceptionTypes extends AbstractBase {
             private final Constructor<?> constructor;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class TypeProjection extends TypeDescription.Generic.LazyProjection.WithEagerNavigation.OfAnnotatedElement {
                 private final Constructor<?> constructor;
                 private final Class<?>[] erasure;
@@ -221,11 +221,11 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfLoadedInterfaceTypes extends AbstractBase {
             private final Class<?> type;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class TypeProjection extends TypeDescription.Generic.LazyProjection.WithLazyNavigation.OfAnnotatedElement {
                 private final Class<?>[] erasure;
                 private final int index;
@@ -287,11 +287,11 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfMethodExceptionTypes extends AbstractBase {
             private final Method method;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class TypeProjection extends TypeDescription.Generic.LazyProjection.WithEagerNavigation.OfAnnotatedElement {
                 private final Class<?>[] erasure;
                 private final int index;
@@ -363,7 +363,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
 
         int getStackSize();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ForLoadedTypes extends AbstractBase {
             private final List<? extends Type> types;
 
@@ -381,7 +381,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
                 return this.types.size();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class OfTypeVariables extends AbstractBase {
                 private final List<TypeVariable<?>> typeVariables;
 
@@ -414,7 +414,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Explicit extends AbstractBase {
             private final List<? extends TypeDefinition> typeDefinitions;
 
@@ -437,18 +437,18 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ForDetachedTypes extends AbstractBase {
             private final List<? extends TypeDescription.Generic> detachedTypes;
             private final TypeDescription.Generic.Visitor<? extends TypeDescription.Generic> visitor;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class OfTypeVariables extends AbstractBase {
                 private final List<? extends TypeVariableToken> detachedTypeVariables;
                 private final TypeVariableSource typeVariableSource;
                 private final TypeDescription.Generic.Visitor<? extends TypeDescription.Generic> visitor;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class AttachedTypeVariable extends TypeDescription.Generic.OfTypeVariable {
                     private final TypeVariableSource typeVariableSource;
                     private final TypeVariableToken typeVariableToken;
@@ -498,7 +498,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class WithResolvedErasure extends AbstractBase {
                 private final List<? extends TypeDescription.Generic> detachedTypes;
                 private final TypeDescription.Generic.Visitor<? extends TypeDescription.Generic> visitor;
@@ -555,7 +555,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Empty extends FilterableList.Empty<TypeDescription.Generic, Generic> implements Generic {
             @Override // net.bytebuddy.description.type.TypeList.Generic
             public Generic accept(TypeDescription.Generic.Visitor<? extends TypeDescription.Generic> visitor) {
@@ -584,7 +584,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Explicit extends AbstractBase {
         private final List<? extends TypeDescription> typeDescriptions;
 
@@ -616,7 +616,7 @@ public interface TypeList extends FilterableList<TypeDescription, TypeList> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForLoadedTypes extends AbstractBase {
         private final List<? extends Class<?>> types;
 

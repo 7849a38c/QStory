@@ -2,10 +2,10 @@ package kotlin.reflect.jvm.internal.impl.protobuf;
 
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class InvalidProtocolBufferException extends IOException {
-    private InterfaceC4700 unfinishedMessage;
+    private InterfaceC4701 unfinishedMessage;
 
     public InvalidProtocolBufferException(String str) {
         super(str);
@@ -48,12 +48,12 @@ public class InvalidProtocolBufferException extends IOException {
         return new InvalidProtocolBufferException("While parsing a protocol message, the input ended unexpectedly in the middle of a field.  This could mean either than the input has been truncated or that an embedded message misreported its own length.");
     }
 
-    public InterfaceC4700 getUnfinishedMessage() {
+    public InterfaceC4701 getUnfinishedMessage() {
         return this.unfinishedMessage;
     }
 
-    public InvalidProtocolBufferException setUnfinishedMessage(InterfaceC4700 interfaceC4700) {
-        this.unfinishedMessage = interfaceC4700;
+    public InvalidProtocolBufferException setUnfinishedMessage(InterfaceC4701 interfaceC4701) {
+        this.unfinishedMessage = interfaceC4701;
         return this;
     }
 }

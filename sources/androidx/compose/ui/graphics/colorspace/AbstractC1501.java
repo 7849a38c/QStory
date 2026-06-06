@@ -1,59 +1,59 @@
 package androidx.compose.ui.graphics.colorspace;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.colorspace.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1501 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C1494 f4278 = new C1494(0.31006f, 0.31616f);
+    public static final C1494 f4279 = new C1494(0.31006f, 0.31616f);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C1494 f4277 = new C1494(0.34567f, 0.3585f);
+    public static final C1494 f4278 = new C1494(0.34567f, 0.3585f);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C1494 f4276 = new C1494(0.32168f, 0.33767f);
+    public static final C1494 f4277 = new C1494(0.32168f, 0.33767f);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C1494 f4275 = new C1494(0.31271f, 0.32902f);
+    public static final C1494 f4276 = new C1494(0.31271f, 0.32902f);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final float[] f4274 = {0.964212f, 1.0f, 0.825188f};
+    public static final float[] f4275 = {0.964212f, 1.0f, 0.825188f};
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final boolean m2658(long j, long j2) {
+    public static final boolean m2668(long j, long j2) {
         return j == j2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final C1486 m2659(AbstractC1490 abstractC1490, AbstractC1490 abstractC14902) {
-        return abstractC1490 == abstractC14902 ? new C1488(abstractC1490, abstractC1490, 1) : (m2658(abstractC1490.f4235, 12884901888L) && m2658(abstractC14902.f4235, 12884901888L)) ? new C1487((C1495) abstractC1490, (C1495) abstractC14902) : new C1486(abstractC1490, abstractC14902, 0);
+    public static final C1486 m2669(AbstractC1490 abstractC1490, AbstractC1490 abstractC14902) {
+        return abstractC1490 == abstractC14902 ? new C1488(abstractC1490, abstractC1490, 1) : (m2668(abstractC1490.f4236, 12884901888L) && m2668(abstractC14902.f4236, 12884901888L)) ? new C1487((C1495) abstractC1490, (C1495) abstractC14902) : new C1486(abstractC1490, abstractC14902, 0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final boolean m2660(C1494 c1494, C1494 c14942) {
+    public static final boolean m2670(C1494 c1494, C1494 c14942) {
         if (c1494 == c14942) {
             return true;
         }
-        return Math.abs(c1494.f4244 - c14942.f4244) < 0.001f && Math.abs(c1494.f4243 - c14942.f4243) < 0.001f;
+        return Math.abs(c1494.f4245 - c14942.f4245) < 0.001f && Math.abs(c1494.f4244 - c14942.f4244) < 0.001f;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final float[] m2661(float[] fArr, float[] fArr2, float[] fArr3) {
-        m2666(fArr, fArr2);
-        m2666(fArr, fArr3);
+    public static final float[] m2671(float[] fArr, float[] fArr2, float[] fArr3) {
+        m2676(fArr, fArr2);
+        m2676(fArr, fArr3);
         float[] fArr4 = {fArr3[0] / fArr2[0], fArr3[1] / fArr2[1], fArr3[2] / fArr2[2]};
-        float[] fArrM2665 = m2665(fArr);
+        float[] fArrM2675 = m2675(fArr);
         float f = fArr4[0];
         float f2 = fArr[0] * f;
         float f3 = fArr4[1];
         float f4 = fArr[1] * f3;
         float f5 = fArr4[2];
-        return m2664(fArrM2665, new float[]{f2, f4, fArr[2] * f5, fArr[3] * f, fArr[4] * f3, fArr[5] * f5, f * fArr[6], f3 * fArr[7], f5 * fArr[8]});
+        return m2674(fArrM2675, new float[]{f2, f4, fArr[2] * f5, fArr[3] * f, fArr[4] * f3, fArr[5] * f5, f * fArr[6], f3 * fArr[7], f5 * fArr[8]});
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static float m2662(float[] fArr) {
+    public static float m2672(float[] fArr) {
         if (fArr.length < 6) {
             return 0.0f;
         }
@@ -68,20 +68,20 @@ public abstract class AbstractC1501 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static AbstractC1490 m2663(AbstractC1490 abstractC1490) {
-        if (m2658(abstractC1490.f4235, 12884901888L)) {
+    public static AbstractC1490 m2673(AbstractC1490 abstractC1490) {
+        if (m2668(abstractC1490.f4236, 12884901888L)) {
             C1495 c1495 = (C1495) abstractC1490;
-            C1494 c1494 = c1495.f4248;
-            C1494 c14942 = f4277;
-            if (!m2660(c1494, c14942)) {
-                return new C1495(c1495.f4236, c1495.f4254, c14942, m2664(m2661(C1491.f4237.f4238, c1494.m2657(), c14942.m2657()), c1495.f4258), c1495.f4256, c1495.f4249, c1495.f4247, c1495.f4246, c1495.f4255, -1);
+            C1494 c1494 = c1495.f4249;
+            C1494 c14942 = f4278;
+            if (!m2670(c1494, c14942)) {
+                return new C1495(c1495.f4237, c1495.f4255, c14942, m2674(m2671(C1491.f4238.f4239, c1494.m2667(), c14942.m2667()), c1495.f4259), c1495.f4257, c1495.f4250, c1495.f4248, c1495.f4247, c1495.f4256, -1);
             }
         }
         return abstractC1490;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final float[] m2664(float[] fArr, float[] fArr2) {
+    public static final float[] m2674(float[] fArr, float[] fArr2) {
         float[] fArr3 = new float[9];
         if (fArr.length < 9 || fArr2.length < 9) {
             return fArr3;
@@ -131,7 +131,7 @@ public abstract class AbstractC1501 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final float[] m2665(float[] fArr) {
+    public static final float[] m2675(float[] fArr) {
         float f = fArr[0];
         float f2 = fArr[3];
         float f3 = fArr[6];
@@ -159,7 +159,7 @@ public abstract class AbstractC1501 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static final float[] m2666(float[] fArr, float[] fArr2) {
+    public static final float[] m2676(float[] fArr, float[] fArr2) {
         if (fArr.length < 9 || fArr2.length < 3) {
             return fArr2;
         }

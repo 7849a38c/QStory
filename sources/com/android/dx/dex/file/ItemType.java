@@ -4,7 +4,7 @@ import androidx.activity.AbstractC0053;
 import com.android.dx.util.ToHuman;
 import top.linl.dexparser.bean.DexMap;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public enum ItemType implements ToHuman {
     TYPE_HEADER_ITEM(0, "header_item"),
@@ -39,7 +39,7 @@ public enum ItemType implements ToHuman {
     ItemType(int i, String str) {
         this.mapValue = i;
         this.typeName = str;
-        this.humanName = (str.endsWith("_item") ? AbstractC0053.m160(5, 0, str) : str).replace('_', ' ');
+        this.humanName = (str.endsWith("_item") ? AbstractC0053.m161(5, 0, str) : str).replace('_', ' ');
     }
 
     public int getMapValue() {

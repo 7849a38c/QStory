@@ -2,7 +2,7 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHArrayDimensions extends SimpleNode {
     private static final long serialVersionUID = 1;
@@ -23,28 +23,28 @@ class BSHArrayDimensions extends SimpleNode {
         this.numUndefinedDims++;
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalException {
-        InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
-        if (!(interfaceC2618JjtGetChild instanceof BSHArrayInitializer)) {
+        InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
+        if (!(interfaceC2619JjtGetChild instanceof BSHArrayInitializer)) {
             this.definedDimensions = new int[this.numDefinedDims];
             for (int i = 0; i < this.numDefinedDims; i++) {
                 try {
                     this.definedDimensions[i] = ((Integer) Primitive.castWrapper(Integer.TYPE, jjtGetChild(i).eval(callStack, interpreter))).intValue();
                 } catch (Exception e) {
-                    throw new EvalException(AbstractC0053.m161(i, "Array index: ", " length does not evaluate to an integer"), this, callStack, e);
+                    throw new EvalException(AbstractC0053.m162(i, "Array index: ", " length does not evaluate to an integer"), this, callStack, e);
                 }
             }
             return Primitive.VOID;
         }
-        Object objEval = ((BSHArrayInitializer) interfaceC2618JjtGetChild).eval(this.baseType, this.numUndefinedDims, callStack, interpreter);
+        Object objEval = ((BSHArrayInitializer) interfaceC2619JjtGetChild).eval(this.baseType, this.numUndefinedDims, callStack, interpreter);
         if (objEval.getClass().isArray()) {
-            int[] iArrM5277 = AbstractC2628.m5277(objEval);
-            this.definedDimensions = iArrM5277;
+            int[] iArrM5322 = AbstractC2629.m5322(objEval);
+            this.definedDimensions = iArrM5322;
             if (-1 == this.numUndefinedDims) {
-                this.numUndefinedDims = iArrM5277.length;
+                this.numUndefinedDims = iArrM5322.length;
             }
-            if (iArrM5277.length != this.numUndefinedDims) {
+            if (iArrM5322.length != this.numUndefinedDims) {
                 StringBuilder sb = new StringBuilder("Incompatible initializer. Allocation calls for a ");
                 sb.append(this.numUndefinedDims);
                 sb.append(" dimensional array, but initializer is a ");

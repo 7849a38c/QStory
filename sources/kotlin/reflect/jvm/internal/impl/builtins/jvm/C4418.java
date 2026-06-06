@@ -1,63 +1,89 @@
 package kotlin.reflect.jvm.internal.impl.builtins.jvm;
 
-import androidx.activity.AbstractC0053;
-import io.ktor.client.plugins.AbstractC3932;
-import kotlin.jvm.internal.Ref$ObjectRef;
-import kotlin.reflect.jvm.internal.impl.load.kotlin.C4651;
+import androidx.compose.foundation.text.C1012;
+import java.io.InputStream;
+import java.util.ArrayList;
+import java.util.Collection;
+import kotlin.collections.EmptySet;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4466;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4475;
 import kotlin.reflect.jvm.internal.impl.name.C4687;
-import kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.AbstractC4772;
-import net.bytebuddy.pool.TypePool;
-import p065.C6867;
-import p079.AbstractC6988;
-import p103.AbstractC7274;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4833;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.C4777;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.C4778;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.C4780;
+import kotlin.reflect.jvm.internal.impl.storage.C4845;
+import kotlin.reflect.jvm.internal.impl.storage.C4848;
+import kotlin.reflect.jvm.internal.types.AbstractC4922;
+import p049.AbstractC6526;
+import p052.InterfaceC6558;
+import p077.C6971;
+import p079.C6988;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.builtins.jvm.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.builtins.jvm.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4418 extends AbstractC7274 {
+public final class C4418 implements InterfaceC4475 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final C4848 f13013;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ Ref$ObjectRef f13013;
+    public C4833 f13014;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ String f13014;
+    public final C6988 f13015;
 
-    public C4418(String str, Ref$ObjectRef ref$ObjectRef) {
-        this.f13014 = str;
-        this.f13013 = ref$ObjectRef;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C4845 f13016;
+
+    public C4418(C4845 c4845, C6971 c6971, C6988 c6988) {
+        this.f13016 = c4845;
+        this.f13015 = c6988;
+        this.f13013 = c4845.m9578(new C1012(this, 14));
     }
 
-    /* JADX WARN: Type inference failed for: r3v6, types: [T, kotlin.reflect.jvm.internal.impl.builtins.jvm.JvmBuiltInsCustomizer$JDKMemberStatus] */
-    /* JADX WARN: Type inference failed for: r3v7, types: [T, kotlin.reflect.jvm.internal.impl.builtins.jvm.JvmBuiltInsCustomizer$JDKMemberStatus] */
-    /* JADX WARN: Type inference failed for: r3v8, types: [T, kotlin.reflect.jvm.internal.impl.builtins.jvm.JvmBuiltInsCustomizer$JDKMemberStatus] */
-    /* JADX WARN: Type inference failed for: r3v9, types: [T, kotlin.reflect.jvm.internal.impl.builtins.jvm.JvmBuiltInsCustomizer$JDKMemberStatus] */
-    @Override // p103.AbstractC7274
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean mo8965(Object obj) {
-        AbstractC6988 abstractC6988 = (AbstractC6988) obj;
-        abstractC6988.getClass();
-        String str = C4409.f12983;
-        C4687 c4687M8955 = C4409.m8955(AbstractC4772.m9515(abstractC6988).f13692);
-        String strM163 = AbstractC0053.m163(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, c4687M8955 != null ? C6867.m12060(c4687M8955) : AbstractC3932.m8304(abstractC6988, C4651.f13589), this.f13014);
-        boolean zContains = C4413.f13002.contains(strM163);
-        Ref$ObjectRef ref$ObjectRef = this.f13013;
-        if (zContains) {
-            ref$ObjectRef.element = JvmBuiltInsCustomizer$JDKMemberStatus.HIDDEN;
-        } else if (C4413.f13000.contains(strM163)) {
-            ref$ObjectRef.element = JvmBuiltInsCustomizer$JDKMemberStatus.VISIBLE;
-        } else if (C4413.f13001.contains(strM163)) {
-            ref$ObjectRef.element = JvmBuiltInsCustomizer$JDKMemberStatus.DEPRECATED_LIST_METHODS;
-        } else if (C4413.f13003.contains(strM163)) {
-            ref$ObjectRef.element = JvmBuiltInsCustomizer$JDKMemberStatus.DROP;
+    public final C4778 m8951(C4687 c4687) {
+        InputStream inputStreamM9508;
+        c4687.getClass();
+        C4691 c4691 = AbstractC6526.f17852;
+        c4691.getClass();
+        if (c4687.f13696.m9317(c4691)) {
+            C4780.f13922.getClass();
+            inputStreamM9508 = C4777.m9508(C4780.m9511(c4687));
+        } else {
+            inputStreamM9508 = null;
         }
-        return ref$ObjectRef.element == 0;
+        if (inputStreamM9508 != null) {
+            return AbstractC4922.m9891(c4687, this.f13016, this.f13015, inputStreamM9508);
+        }
+        return null;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // p103.AbstractC7274
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4475
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final boolean mo8952(C4687 c4687) {
+        c4687.getClass();
+        C4848 c4848 = this.f13013;
+        return (c4848.m9584(c4687) ? (InterfaceC4466) c4848.invoke(c4687) : m8951(c4687)) == null;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4475
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void mo8953(C4687 c4687, ArrayList arrayList) throws Throwable {
+        c4687.getClass();
+        Object objInvoke = this.f13013.invoke(c4687);
+        if (objInvoke != null) {
+            arrayList.add(objInvoke);
+        }
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4475
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final Object mo8966() {
-        JvmBuiltInsCustomizer$JDKMemberStatus jvmBuiltInsCustomizer$JDKMemberStatus = (JvmBuiltInsCustomizer$JDKMemberStatus) this.f13013.element;
-        return jvmBuiltInsCustomizer$JDKMemberStatus == null ? JvmBuiltInsCustomizer$JDKMemberStatus.NOT_CONSIDERED : jvmBuiltInsCustomizer$JDKMemberStatus;
+    public final Collection mo8954(C4687 c4687, InterfaceC6558 interfaceC6558) {
+        c4687.getClass();
+        return EmptySet.INSTANCE;
     }
 }

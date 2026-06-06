@@ -1,9 +1,9 @@
 package lin.xposed.hook.loader.config;
 
-import com.bumptech.glide.AbstractC3056;
 import java.io.Serializable;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class HookItemConfig implements Serializable {
     private Boolean bypassDefaultLoad;
@@ -42,7 +42,7 @@ public class HookItemConfig implements Serializable {
     }
 
     public String toString() {
-        return AbstractC3056.m6668(-3937637308527019431L) + this.itemPath + '\'' + AbstractC3056.m6668(-3937637282757215655L) + this.enabled + AbstractC3056.m6668(-3937637158203164071L) + this.bypassDefaultLoad + '}';
+        return AbstractC8405.m13972(782) + this.itemPath + '\'' + AbstractC8405.m13972(783) + this.enabled + AbstractC8405.m13972(784) + this.bypassDefaultLoad + '}';
     }
 
     public HookItemConfig() {

@@ -1,15 +1,15 @@
 package com.esotericsoftware.kryo.util;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.List;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
     static final Object dummy = new Object();
@@ -21,7 +21,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
     int threshold;
     V[] valueTable;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Entry<K, V> {
         public K key;
         public V value;
@@ -31,7 +31,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class MapIterator<K, V, I> implements Iterable<I>, Iterator<I> {
         int currentIndex;
         public boolean hasNext;
@@ -62,7 +62,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         public void remove() {
             int i = this.currentIndex;
             if (i < 0) {
-                C5919.m11250("next must be called before remove.");
+                C5925.m11311("next must be called before remove.");
                 return;
             }
             ObjectMap<K, V> objectMap = this.map;
@@ -103,7 +103,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
 
     public ObjectMap(int i, float f) {
         if (f <= 0.0f || f >= 1.0f) {
-            C3075.m6914("loadFactor must be > 0 and < 1: ", f);
+            C3076.m6901("loadFactor must be > 0 and < 1: ", f);
             throw null;
         }
         this.loadFactor = f;
@@ -140,14 +140,14 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
 
     public static int tableSize(int i, float f) {
         if (i < 0) {
-            C5919.m11249(AbstractC6136.m11556(i, "capacity must be >= 0: "));
+            C5925.m11310(AbstractC6183.m11588(i, "capacity must be >= 0: "));
             return 0;
         }
         int iNextPowerOfTwo = nextPowerOfTwo(Math.max(2, (int) Math.ceil(i / f)));
         if (iNextPowerOfTwo <= 1073741824) {
             return iNextPowerOfTwo;
         }
-        C5919.m11249(AbstractC6136.m11556(i, "The required capacity is too large: "));
+        C5925.m11310(AbstractC6183.m11588(i, "The required capacity is too large: "));
         return 0;
     }
 
@@ -387,7 +387,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
 
     public int locateKey(K k) {
         if (k == null) {
-            C5919.m11249("key cannot be null.");
+            C5925.m11310("key cannot be null.");
             return 0;
         }
         K[] kArr = this.keyTable;
@@ -497,7 +497,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
 
     public void shrink(int i) {
         if (i < 0) {
-            C5919.m11249(AbstractC6136.m11556(i, "maximumCapacity must be >= 0: "));
+            C5925.m11310(AbstractC6183.m11588(i, "maximumCapacity must be >= 0: "));
             return;
         }
         int iTableSize = tableSize(i, this.loadFactor);
@@ -510,7 +510,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         return new Values<>(this);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Entries<K, V> extends MapIterator<K, V, Entry<K, V>> {
         Entry<K, V> entry;
 
@@ -527,7 +527,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         @Override // java.util.Iterator
         public Entry<K, V> next() {
             if (!this.hasNext) {
-                C2632.m5291();
+                C2633.m5336();
                 return null;
             }
             ObjectMap<K, V> objectMap = this.map;
@@ -557,7 +557,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Keys<K> extends MapIterator<K, Object, K> {
         public Keys(ObjectMap<K, ?> objectMap) {
             super(objectMap);
@@ -571,7 +571,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         @Override // java.util.Iterator
         public K next() {
             if (!this.hasNext) {
-                C2632.m5291();
+                C2633.m5336();
                 return null;
             }
             K[] kArr = this.map.keyTable;
@@ -609,7 +609,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Values<V> extends MapIterator<Object, V, V> {
         public Values(ObjectMap<?, V> objectMap) {
             super(objectMap);
@@ -623,7 +623,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         @Override // java.util.Iterator
         public V next() {
             if (!this.hasNext) {
-                C2632.m5291();
+                C2633.m5336();
                 return null;
             }
             V[] vArr = this.map.valueTable;

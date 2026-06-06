@@ -1,16 +1,31 @@
 package io.ktor.websocket;
 
-import kotlinx.coroutines.C5401;
-
-/* JADX INFO: renamed from: io.ktor.websocket.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.websocket.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC4272 {
+public abstract /* synthetic */ class AbstractC4272 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C5401 f12826 = new C5401("ws-ponger");
+    public static final /* synthetic */ int[] f12829;
 
     static {
-        new C5401("ws-pinger");
+        int[] iArr = new int[FrameParser$State.values().length];
+        try {
+            iArr[FrameParser$State.HEADER0.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[FrameParser$State.LENGTH.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[FrameParser$State.MASK_KEY.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[FrameParser$State.BODY.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        f12829 = iArr;
     }
 }

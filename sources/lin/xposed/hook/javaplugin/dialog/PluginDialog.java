@@ -17,38 +17,39 @@ import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 import androidx.compose.foundation.lazy.layout.C0707;
-import com.alibaba.fastjson2.reader.C2699;
-import com.bumptech.glide.AbstractC3056;
+import com.alibaba.fastjson2.reader.C2700;
+import com.android.dx.io.Opcodes;
+import com.bumptech.glide.AbstractC3055;
 import com.davemorrissey.labs.subscaleview.R;
-import com.kongzue.dialogx.interfaces.AbstractC3748;
-import io.ktor.client.plugins.AbstractC3932;
+import com.kongzue.dialogx.interfaces.AbstractC3749;
+import io.ktor.client.plugins.AbstractC3933;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import kotlin.reflect.jvm.internal.types.AbstractC4922;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
-import lin.xposed.hook.javaplugin.controller.C5531;
+import lin.xposed.hook.javaplugin.controller.C5532;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
 import lin.xposed.hook.javaplugin.util.PluginDemoBuildUtil;
 import lin.xposed.hook.javaplugin.view.PluginItemView;
-import p010.AbstractC6154;
-import p010.AbstractC6157;
-import p175.AbstractC7738;
-import p257.C8232;
-import p316.C8675;
+import p010.AbstractC6185;
+import p010.AbstractC6188;
+import p257.C8233;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginDialog {
     private List<PluginInfo> currentPluginList;
     private String currentSortType;
-    private final C8232 dialog;
+    private final C8233 dialog;
     private ProgressBar loadingView;
     private final String pluginDir;
     private LinearLayout pluginListContainer;
     private View rootView;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface PluginLoadCallback {
         void notificationError();
 
@@ -56,21 +57,21 @@ public class PluginDialog {
     }
 
     public PluginDialog(Context context) {
-        C8232 c8232M13736 = C8232.m13736();
-        this.dialog = c8232M13736;
-        this.pluginDir = AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937629702139938215L));
+        C8233 c8233M13752 = C8233.m13752();
+        this.dialog = c8233M13752;
+        this.pluginDir = AbstractC3933.m8315().concat(AbstractC8405.m13972(684));
         this.currentPluginList = new ArrayList();
-        this.currentSortType = AbstractC3056.m6668(-3937630127341700519L);
-        c8232M13736.f22723 = new AbstractC3748(R.layout.dialog_java_plugin_pager) { // from class: lin.xposed.hook.javaplugin.dialog.PluginDialog.1
-            @Override // com.kongzue.dialogx.interfaces.AbstractC3748
-            public void onBind(C8232 c8232, View view) {
+        this.currentSortType = AbstractC8405.m13973("喵喵喵呜喵呜呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜呜喵~喵喵喵喵呜呜喵呜");
+        c8233M13752.f22722 = new AbstractC3749(R.layout.dialog_java_plugin_pager) { // from class: lin.xposed.hook.javaplugin.dialog.PluginDialog.1
+            @Override // com.kongzue.dialogx.interfaces.AbstractC3749
+            public void onBind(C8233 c8233, View view) {
                 PluginDialog.this.rootView = view;
                 PluginDialog.this.initViews();
                 PluginDialog.this.setupPluginList();
                 PluginDialog.this.loadPlugins();
             }
         };
-        c8232M13736.m13737();
+        c8233M13752.m13753();
     }
 
     private void displayPlugins(List<PluginInfo> list) {
@@ -129,7 +130,7 @@ public class PluginDialog {
             }
         });
         TextView textView = (TextView) this.rootView.findViewById(R.id.plugin_path);
-        textView.setText(AbstractC3056.m6668(-3937629603355690407L) + this.pluginDir);
+        textView.setText(AbstractC8405.m13972(685) + this.pluginDir);
         final int i2 = 1;
         textView.setOnClickListener(new View.OnClickListener(this) { // from class: lin.xposed.hook.javaplugin.dialog.飘花落叶言子楪世苏兰哲
 
@@ -184,25 +185,25 @@ public class PluginDialog {
                 }
             }
         });
-        ((Button) this.rootView.findViewById(R.id.scriptDevelopmentDocumentation_btn)).setOnClickListener(new ViewOnClickListenerC5532(i));
+        ((Button) this.rootView.findViewById(R.id.scriptDevelopmentDocumentation_btn)).setOnClickListener(new ViewOnClickListenerC5533(i));
         this.loadingView = (ProgressBar) this.rootView.findViewById(R.id.pb_loading);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$initViews$0(View view) {
-        this.dialog.m13739();
+        this.dialog.m13755();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$initViews$1(View view) {
-        C8675.m14361(this.rootView.getContext(), this.pluginDir);
-        AbstractC6154.m11561(AbstractC3056.m6668(-3937629002060268967L));
+        AbstractC4922.m9890(this.rootView.getContext(), this.pluginDir);
+        AbstractC6185.m11592(AbstractC8405.m13972(691));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$initViews$2(View view) {
-        AbstractC6154.m11561(AbstractC3056.m6668(-3937629083664647591L));
-        this.dialog.m13739();
+        AbstractC6185.m11592(AbstractC8405.m13972(690));
+        this.dialog.m13755();
         new PluginDialog(view.getContext()).show();
     }
 
@@ -210,31 +211,31 @@ public class PluginDialog {
     public void lambda$initViews$3(View view) {
         try {
             new PluginDemoBuildUtil().createDemoPlugin(view.getContext());
-            new Handler(Looper.getMainLooper()).post(new RunnableC5534(this, view, 0));
+            new Handler(Looper.getMainLooper()).post(new RunnableC5535(this, view, 0));
         } catch (Exception e) {
-            AbstractC6154.m11561(AbstractC3056.m6668(-3937629118024385959L));
-            String strM6668 = AbstractC3056.m6668(-3937629173858960807L);
-            String str = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            AbstractC6185.m11592(AbstractC8405.m13972(688));
+            String strM13972 = AbstractC8405.m13972(689);
+            String str = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM13972, e.toString(), e, true);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$initViews$4(View view) {
-        new Thread(new RunnableC5534(this, view, 1)).start();
+        new Thread(new RunnableC5535(this, view, 1)).start();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static void lambda$initViews$5(View view) {
         Intent intent = new Intent();
-        intent.setAction(AbstractC3056.m6668(-3937572549010130343L));
-        intent.setData(Uri.parse(AbstractC3056.m6668(-3937629478801638823L)));
-        AbstractC7738.m13031().startActivity(intent);
+        intent.setAction(AbstractC8405.m13972(Opcodes.ADD_DOUBLE_2ADDR));
+        intent.setData(Uri.parse(AbstractC8405.m13972(687)));
+        AbstractC3055.m6653().startActivity(intent);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ void lambda$setupPluginList$6(View view) {
-        AbstractC6154.m11561(AbstractC3056.m6668(-3937629530341246375L));
+        AbstractC6185.m11592(AbstractC8405.m13972(686));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -279,7 +280,7 @@ public class PluginDialog {
     }
 
     private File[] scanScriptDirectory() {
-        return new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L))).listFiles(new C5531(0));
+        return new File(AbstractC3933.m8315().concat(AbstractC8405.m13973("喵呜喵呜呜呜喵喵~喵喵呜喵喵呜喵呜~喵喵喵呜喵呜呜喵~喵喵喵呜呜呜喵呜~喵喵喵喵喵喵呜喵~喵喵喵喵喵呜喵呜~喵喵喵喵呜呜呜呜"))).listFiles(new C5532(0));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -303,13 +304,13 @@ public class PluginDialog {
             public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
             }
         });
-        textView.setOnClickListener(new ViewOnClickListenerC5532(1));
+        textView.setOnClickListener(new ViewOnClickListenerC5533(1));
         frameLayout.addView(viewInflate);
     }
 
     private void sortPlugins(String str) {
         ArrayList arrayList = new ArrayList(this.currentPluginList);
-        arrayList.sort(Comparator.comparing(new C2699(11), new C0707(5)));
+        arrayList.sort(Comparator.comparing(new C2700(11), new C0707(5)));
         displayPlugins(arrayList);
     }
 
@@ -318,7 +319,7 @@ public class PluginDialog {
     }
 
     public void show() {
-        this.dialog.m13738();
+        this.dialog.m13754();
     }
 
     public void switchToLocalScript() {

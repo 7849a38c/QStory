@@ -1,26 +1,32 @@
 package p209;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import androidx.compose.ui.graphics.AbstractC1598;
+import androidx.compose.ui.graphics.C1599;
+
+/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7924 {
+public final class C7924 implements InterfaceC7923 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f21949;
+    public static final C7924 f21945 = new C7924();
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof C7924) {
-            return this.f21949 == ((C7924) obj).f21949;
-        }
-        return false;
+    @Override // p209.InterfaceC7923
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final AbstractC1598 mo13416() {
+        return null;
     }
 
-    public final int hashCode() {
-        return Integer.hashCode(this.f21949);
+    @Override // p209.InterfaceC7923
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final long mo13417() {
+        int i = C1599.f4699;
+        return C1599.f4697;
     }
 
-    public final String toString() {
-        int i = this.f21949;
-        return i == 1 ? "Linearity.Linear" : i == 2 ? "Linearity.FontHinting" : i == 3 ? "Linearity.None" : "Invalid";
+    @Override // p209.InterfaceC7923
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final float mo13418() {
+        return Float.NaN;
     }
 }

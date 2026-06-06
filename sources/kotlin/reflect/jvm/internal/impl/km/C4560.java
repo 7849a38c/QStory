@@ -1,31 +1,46 @@
 package kotlin.reflect.jvm.internal.impl.km;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import androidx.activity.AbstractC0053;
+import kotlin.jvm.internal.AbstractC4395;
+import net.bytebuddy.pool.TypePool;
+
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4560 extends AbstractC4555 {
+public final class C4560 extends AbstractC4548 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final String f13311;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float f13309;
+    public final String f13312;
 
-    public C4560(float f) {
-        this.f13309 = f;
+    public C4560(String str, String str2) {
+        str.getClass();
+        str2.getClass();
+        this.f13312 = str;
+        this.f13311 = str2;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof C4560) && Float.compare(this.f13309, ((C4560) obj).f13309) == 0;
+        if (!(obj instanceof C4560)) {
+            return false;
+        }
+        C4560 c4560 = (C4560) obj;
+        return AbstractC4395.m8907(this.f13312, c4560.f13312) && AbstractC4395.m8907(this.f13311, c4560.f13311);
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f13309);
+        return this.f13311.hashCode() + (this.f13312.hashCode() * 31);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.km.AbstractC4555
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo9144() {
-        return Float.valueOf(this.f13309);
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("EnumValue(");
+        sb.append(this.f13312);
+        sb.append(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH);
+        return AbstractC0053.m148(sb, this.f13311, ')');
     }
 }

@@ -7,63 +7,63 @@ import java.util.Calendar;
 import java.util.Date;
 import java.util.GregorianCalendar;
 import java.util.Locale;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class Month implements Comparable<Month>, Parcelable {
-    public static final Parcelable.Creator<Month> CREATOR = new C3133(0);
+    public static final Parcelable.Creator<Month> CREATOR = new C3134(0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final int f10262;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final int f10263;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final long f10264;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public String f10265;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final int f10266;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final int f10267;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final int f10268;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final long f10269;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public String f10270;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final int f10271;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final int f10272;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final Calendar f10268;
+    public final Calendar f10273;
 
     public Month(Calendar calendar) {
         calendar.set(5, 1);
-        Calendar calendarM7145 = AbstractC3120.m7145(calendar);
-        this.f10268 = calendarM7145;
-        this.f10266 = calendarM7145.get(2);
-        this.f10267 = calendarM7145.get(1);
-        this.f10263 = calendarM7145.getMaximum(7);
-        this.f10262 = calendarM7145.getActualMaximum(5);
-        this.f10264 = calendarM7145.getTimeInMillis();
+        Calendar calendarM7132 = AbstractC3121.m7132(calendar);
+        this.f10273 = calendarM7132;
+        this.f10271 = calendarM7132.get(2);
+        this.f10272 = calendarM7132.get(1);
+        this.f10268 = calendarM7132.getMaximum(7);
+        this.f10267 = calendarM7132.getActualMaximum(5);
+        this.f10269 = calendarM7132.getTimeInMillis();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static Month m7127(long j) {
-        Calendar calendarM7148 = AbstractC3120.m7148(null);
-        calendarM7148.setTimeInMillis(j);
-        return new Month(calendarM7148);
+    public static Month m7114(long j) {
+        Calendar calendarM7135 = AbstractC3121.m7135(null);
+        calendarM7135.setTimeInMillis(j);
+        return new Month(calendarM7135);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static Month m7128(int i, int i2) {
-        Calendar calendarM7148 = AbstractC3120.m7148(null);
-        calendarM7148.set(1, i);
-        calendarM7148.set(2, i2);
-        return new Month(calendarM7148);
+    public static Month m7115(int i, int i2) {
+        Calendar calendarM7135 = AbstractC3121.m7135(null);
+        calendarM7135.set(1, i);
+        calendarM7135.set(2, i2);
+        return new Month(calendarM7135);
     }
 
     @Override // java.lang.Comparable
     public final int compareTo(Month month) {
-        return this.f10268.compareTo(month.f10268);
+        return this.f10273.compareTo(month.f10273);
     }
 
     @Override // android.os.Parcelable
@@ -79,33 +79,33 @@ final class Month implements Comparable<Month>, Parcelable {
             return false;
         }
         Month month = (Month) obj;
-        return this.f10266 == month.f10266 && this.f10267 == month.f10267;
+        return this.f10271 == month.f10271 && this.f10272 == month.f10272;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f10266), Integer.valueOf(this.f10267)});
+        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f10271), Integer.valueOf(this.f10272)});
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        parcel.writeInt(this.f10267);
-        parcel.writeInt(this.f10266);
+        parcel.writeInt(this.f10272);
+        parcel.writeInt(this.f10271);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int m7129(Month month) {
-        if (this.f10268 instanceof GregorianCalendar) {
-            return (month.f10266 - this.f10266) + ((month.f10267 - this.f10267) * 12);
+    public final int m7116(Month month) {
+        if (this.f10273 instanceof GregorianCalendar) {
+            return (month.f10271 - this.f10271) + ((month.f10272 - this.f10272) * 12);
         }
-        C5919.m11249("Only Gregorian calendars are supported.");
+        C5925.m11310("Only Gregorian calendars are supported.");
         return 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final String m7130() {
-        if (this.f10265 == null) {
-            this.f10265 = AbstractC3120.m7146("yMMMM", Locale.getDefault()).format(new Date(this.f10268.getTimeInMillis()));
+    public final String m7117() {
+        if (this.f10270 == null) {
+            this.f10270 = AbstractC3121.m7133("yMMMM", Locale.getDefault()).format(new Date(this.f10273.getTimeInMillis()));
         }
-        return this.f10265;
+        return this.f10270;
     }
 }

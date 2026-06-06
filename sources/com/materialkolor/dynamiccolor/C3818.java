@@ -2,171 +2,209 @@ package com.materialkolor.dynamiccolor;
 
 import com.materialkolor.scheme.DynamicScheme$Platform;
 import com.materialkolor.scheme.Variant;
-import p000.AbstractC6087;
-import p052.InterfaceC6557;
-import p263.AbstractC8255;
-import p263.C8254;
-import p265.C8259;
-import p266.C8262;
+import io.ktor.client.plugins.api.C3886;
+import p052.InterfaceC6558;
+import p265.C8260;
+import p265.C8261;
+import p266.C8263;
 
-/* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C3818 implements InterfaceC6557 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ C3811 f12006;
+public final /* synthetic */ class C3818 implements InterfaceC6558 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f12007;
+    public final /* synthetic */ int f12010;
 
-    public /* synthetic */ C3818(C3811 c3811, int i) {
-        this.f12007 = i;
-        this.f12006 = c3811;
+    public /* synthetic */ C3818(int i) {
+        this.f12010 = i;
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public final Object invoke(Object obj) {
-        double dM8149;
-        double d;
-        double d2;
-        C8254 c8254M13806;
-        int i = this.f12007;
-        C3811 c3811 = this.f12006;
-        C8259 c8259 = (C8259) obj;
+        double dM8262;
+        int i = this.f12010;
+        double d = 1.6d;
+        double d2 = 98.0d;
+        C3812 c3812 = C3796.f11962;
         switch (i) {
             case 0:
-                c8259.getClass();
-                return c3811.mo8176();
+                C8260 c8260 = (C8260) obj;
+                c8260.getClass();
+                return c8260.f22870;
             case 1:
-                c8259.getClass();
-                return c8259.f22874 == DynamicScheme$Platform.PHONE ? c8259.f22867 ? c3811.mo8172() : c3811.mo8173() : c3811.m8158();
+                C8260 c82602 = (C8260) obj;
+                c82602.getClass();
+                if (c82602.f22873 != DynamicScheme$Platform.PHONE) {
+                    return Double.valueOf(1.0d);
+                }
+                Variant variant = c82602.f22867;
+                if (variant == Variant.NEUTRAL) {
+                    d = 2.2d;
+                } else if (variant == Variant.TONAL_SPOT) {
+                    d = 1.7d;
+                } else if (variant != Variant.EXPRESSIVE) {
+                    d = 1.0d;
+                } else if (c82602.f22870.f22876.m13818()) {
+                    d = c82602.f22866 ? 3.0d : 2.3d;
+                }
+                return Double.valueOf(d);
             case 2:
-                c8259.getClass();
-                return Double.valueOf(c3811.mo8155().m8149(c8259));
+                C8260 c82603 = (C8260) obj;
+                c82603.getClass();
+                return c82603.f22873 == DynamicScheme$Platform.PHONE ? c82603.f22866 ? C3886.m8268(6.0d) : C3886.m8268(4.5d) : C3886.m8268(7.0d);
             case 3:
-                c8259.getClass();
-                return new C3794(c3811.mo8154(), c3811.mo8155(), 5.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.EXACT, 16);
+                C8260 c82604 = (C8260) obj;
+                c82604.getClass();
+                return c82604.f22863;
             case 4:
-                c8259.getClass();
-                return c8259.f22874 == DynamicScheme$Platform.PHONE ? c8259.f22867 ? c3811.mo8172() : c3811.mo8173() : c3811.m8158();
+                C8260 c82605 = (C8260) obj;
+                c82605.getClass();
+                return c82605.f22865;
             case 5:
-                c8259.getClass();
-                if (c8259.f22874 == DynamicScheme$Platform.PHONE) {
-                    return new C3794(c3811.mo8156(), c3811.mo8157(), 5.0d, TonePolarity.RELATIVE_LIGHTER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-                }
-                return null;
+                C8260 c82606 = (C8260) obj;
+                c82606.getClass();
+                return c82606.f22873 == DynamicScheme$Platform.PHONE ? c3812.mo8166() : c3812.m8148();
             case 6:
-                c8259.getClass();
-                return Double.valueOf(c3811.mo8174().m8149(c8259));
+                C8260 c82607 = (C8260) obj;
+                c82607.getClass();
+                return c82607.f22873 == DynamicScheme$Platform.PHONE ? C3886.m8268(6.0d) : C3886.m8268(7.0d);
             case 7:
-                c8259.getClass();
-                return new C3794(c3811.mo8175(), c3811.mo8174(), 5.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.EXACT, 16);
+                ((C8260) obj).getClass();
+                return c3812.mo8141();
             case 8:
-                c8259.getClass();
-                return Double.valueOf(c3811.mo8177().m8149(c8259));
+                C8260 c82608 = (C8260) obj;
+                c82608.getClass();
+                return Double.valueOf(c82608.f22873 != DynamicScheme$Platform.WATCH ? c3812.m8150().m8136(c82608) : 100.0d);
             case 9:
-                c8259.getClass();
-                return new C3794(c3811.mo8178(), c3811.mo8177(), 5.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.EXACT, 16);
+                C8260 c82609 = (C8260) obj;
+                c82609.getClass();
+                return c82609.f22863;
             case 10:
-                c8259.getClass();
-                return Double.valueOf(c3811.mo8170().m8149(new C8259(c8259.f22869, c8259.f22868, false, c8259.f22866, c8259.f22865, c8259.f22864, c8259.f22871, c8259.f22870, c8259.f22874, c8259.f22872, c8259.f22875)));
-            case 11:
-                c8259.getClass();
-                if (c8259.f22874 == DynamicScheme$Platform.PHONE) {
-                    return c8259.f22867 ? c3811.mo8172() : c3811.mo8173();
-                }
-                return null;
-            case 12:
-                c8259.getClass();
-                return c3811.m8158();
-            case 13:
-                c8259.getClass();
-                return new C3794(c3811.m8160(), c3811.mo8171(), 5.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-            case 14:
-                c8259.getClass();
-                return c3811.m8158();
-            case 15:
-                c8259.getClass();
-                return new C3794(c3811.m8150(), c3811.mo8157(), 5.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-            case 16:
-                c8259.getClass();
-                return c3811.m8158();
-            case 17:
-                c8259.getClass();
-                return new C3794(c3811.m8161(), c3811.mo8179(), 5.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-            case 18:
-                c8259.getClass();
-                return c3811.m8158();
-            case 19:
-                c8259.getClass();
-                return new C3794(c3811.m8153(), c3811.mo8168(), 5.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-            case 20:
-                c8259.getClass();
-                return c8259.f22874 == DynamicScheme$Platform.PHONE ? c8259.f22867 ? c3811.mo8172() : c3811.mo8173() : c3811.m8158();
-            case 21:
-                c8259.getClass();
-                if (c8259.f22874 == DynamicScheme$Platform.PHONE) {
-                    return new C3794(c3811.mo8180(), c3811.mo8179(), 5.0d, TonePolarity.RELATIVE_LIGHTER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-                }
-                return null;
-            case 22:
-                c8259.getClass();
-                return c8259.f22874 == DynamicScheme$Platform.PHONE ? c8259.f22867 ? c3811.mo8172() : c3811.mo8173() : c3811.m8158();
-            case 23:
-                c8259.getClass();
-                if (c8259.f22874 == DynamicScheme$Platform.PHONE) {
-                    return new C3794(c3811.mo8167(), c3811.mo8168(), 5.0d, TonePolarity.RELATIVE_LIGHTER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-                }
-                return null;
-            case 24:
-                c8259.getClass();
-                if (c8259.f22874 == DynamicScheme$Platform.PHONE) {
-                    return c8259.f22867 ? c3811.mo8172() : c3811.mo8173();
-                }
-                return null;
-            case 25:
-                c8259.getClass();
-                return Double.valueOf(c3811.mo8180().m8149(new C8259(c8259.f22869, c8259.f22868, false, c8259.f22866, c8259.f22865, c8259.f22864, c8259.f22871, c8259.f22870, c8259.f22874, c8259.f22872, c8259.f22875)));
-            case 26:
-                c8259.getClass();
-                if (c8259.f22874 == DynamicScheme$Platform.PHONE) {
-                    return c8259.f22867 ? c3811.mo8172() : c3811.mo8173();
-                }
-                return null;
-            case 27:
-                c8259.getClass();
-                if (c8259.f22868 == Variant.VIBRANT) {
-                    C8262 c8262 = c8259.f22871;
-                    double d3 = c8262.f22879;
-                    double d4 = 1.1d * c8262.f22878;
-                    double d5 = 100.0d;
-                    C8254 c8254M138062 = AbstractC8255.m13806(d3, d4, 100.0d);
-                    while (true) {
-                        d = d5;
-                        do {
-                            d2 = c8254M138062.f22856;
-                            if (d2 < d4 && 0.0d <= d5 && d5 <= 100.0d) {
-                                d5 -= 1.0d;
-                                c8254M13806 = AbstractC8255.m13806(d3, d4, d5);
-                            }
-                        } while (d2 >= c8254M13806.f22856);
-                        c8254M138062 = c8254M13806;
-                    }
-                    dM8149 = AbstractC6087.m11415(d, 0.0d, 100.0d);
+                C8260 c826010 = (C8260) obj;
+                c826010.getClass();
+                C8263 c8263 = c826010.f22863;
+                boolean z = c826010.f22866;
+                DynamicScheme$Platform dynamicScheme$Platform = c826010.f22873;
+                DynamicScheme$Platform dynamicScheme$Platform2 = DynamicScheme$Platform.WATCH;
+                Variant variant2 = c826010.f22867;
+                if (dynamicScheme$Platform == dynamicScheme$Platform2) {
+                    dM8262 = variant2 == Variant.TONAL_SPOT ? C3886.m8262(c8263, 0.0d, 90.0d) : C3886.m8262(c8263, 0.0d, 100.0d);
+                } else if (variant2 == Variant.EXPRESSIVE || variant2 == Variant.VIBRANT) {
+                    dM8262 = C3886.m8262(c8263, 0.0d, c8263.f22876.m13819() ? 88 : z ? 98 : 100);
                 } else {
-                    dM8149 = (c8259.f22874 == DynamicScheme$Platform.PHONE ? c8259.f22867 ? c3811.mo8172() : c3811.mo8173() : c3811.m8158()).m8149(c8259);
+                    dM8262 = z ? C3886.m8262(c8263, 0.0d, 98.0d) : C3886.m8262(c8263, 0.0d, 100.0d);
                 }
-                return Double.valueOf(dM8149);
-            case 28:
-                c8259.getClass();
-                return c8259.f22874 == DynamicScheme$Platform.PHONE ? c8259.f22867 ? c3811.mo8172() : c3811.mo8173() : c3811.m8158();
-            default:
-                c8259.getClass();
-                if (c8259.f22874 == DynamicScheme$Platform.WATCH) {
-                    return new C3794(c3811.mo8167(), c3811.m8153(), 10.0d, TonePolarity.DARKER, false, ToneDeltaPair$DeltaConstraint.FARTHER, 16);
-                }
+                return Double.valueOf(dM8262);
+            case 11:
+                C8260 c826011 = (C8260) obj;
+                c826011.getClass();
+                return c826011.f22873 == DynamicScheme$Platform.PHONE ? C3886.m8268(4.5d) : C3886.m8268(7.0d);
+            case 12:
+                C8260 c826012 = (C8260) obj;
+                c826012.getClass();
+                return c826012.f22864;
+            case 13:
+                C8260 c826013 = (C8260) obj;
+                c826013.getClass();
+                return c826013.f22865;
+            case 14:
+                ((C8260) obj).getClass();
+                return C3886.m8268(7.0d);
+            case 15:
+                C8260 c826014 = (C8260) obj;
+                c826014.getClass();
+                return c826014.f22864;
+            case 16:
+                ((C8260) obj).getClass();
+                C8261 c8261 = DynamicScheme$Platform.Companion;
                 return null;
+            case 17:
+                C8260 c826015 = (C8260) obj;
+                c826015.getClass();
+                return c826015.f22874;
+            case 18:
+                C8260 c826016 = (C8260) obj;
+                c826016.getClass();
+                return c826016.f22873 == DynamicScheme$Platform.PHONE ? c3812.mo8155() : c3812.m8140();
+            case 19:
+                C8260 c826017 = (C8260) obj;
+                c826017.getClass();
+                return c826017.f22873 == DynamicScheme$Platform.PHONE ? C3886.m8268(6.0d) : C3886.m8268(7.0d);
+            case 20:
+                C8260 c826018 = (C8260) obj;
+                c826018.getClass();
+                return c826018.f22870;
+            case 21:
+                C8260 c826019 = (C8260) obj;
+                c826019.getClass();
+                return c826019.f22864;
+            case 22:
+                C8260 c826020 = (C8260) obj;
+                c826020.getClass();
+                if (c826020.f22873 != DynamicScheme$Platform.PHONE) {
+                    return Double.valueOf(1.0d);
+                }
+                Variant variant3 = c826020.f22867;
+                if (variant3 == Variant.NEUTRAL) {
+                    d = 2.2d;
+                } else if (variant3 == Variant.TONAL_SPOT) {
+                    d = 1.7d;
+                } else if (variant3 != Variant.EXPRESSIVE) {
+                    d = variant3 == Variant.VIBRANT ? 1.29d : 1.0d;
+                } else if (c826020.f22870.f22876.m13818()) {
+                    d = c826020.f22866 ? 3.0d : 2.3d;
+                }
+                return Double.valueOf(d);
+            case 23:
+                C8260 c826021 = (C8260) obj;
+                c826021.getClass();
+                return c826021.f22873 == DynamicScheme$Platform.PHONE ? c826021.f22866 ? c3812.mo8159() : c3812.mo8160() : c3812.m8145();
+            case 24:
+                C8260 c826022 = (C8260) obj;
+                c826022.getClass();
+                return c826022.f22873 == DynamicScheme$Platform.PHONE ? C3886.m8268(1.5d) : C3886.m8268(3.0d);
+            case 25:
+                C8260 c826023 = (C8260) obj;
+                c826023.getClass();
+                return c826023.f22870;
+            case 26:
+                C8260 c826024 = (C8260) obj;
+                c826024.getClass();
+                if (c826024.f22866) {
+                    d2 = 18.0d;
+                } else if (c826024.f22870.f22876.m13818()) {
+                    d2 = 99.0d;
+                } else if (c826024.f22867 == Variant.VIBRANT) {
+                    d2 = 97.0d;
+                }
+                return Double.valueOf(d2);
+            case 27:
+                C8260 c826025 = (C8260) obj;
+                c826025.getClass();
+                if (c826025.f22866) {
+                    Variant variant4 = c826025.f22867;
+                    if (variant4 == Variant.NEUTRAL) {
+                        return Double.valueOf(2.5d);
+                    }
+                    if (variant4 == Variant.TONAL_SPOT) {
+                        return Double.valueOf(1.7d);
+                    }
+                    if (variant4 == Variant.EXPRESSIVE) {
+                        return c826025.f22870.f22876.m13818() ? Double.valueOf(2.7d) : Double.valueOf(1.75d);
+                    }
+                    if (variant4 == Variant.VIBRANT) {
+                        return Double.valueOf(1.36d);
+                    }
+                }
+                return Double.valueOf(1.0d);
+            case 28:
+                C8260 c826026 = (C8260) obj;
+                c826026.getClass();
+                return c826026.f22863;
+            default:
+                ((C8260) obj).getClass();
+                return c3812.mo8141();
         }
     }
 }

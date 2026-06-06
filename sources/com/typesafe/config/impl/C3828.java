@@ -1,62 +1,61 @@
 package com.typesafe.config.impl;
 
-import java.util.ListIterator;
-import p250.InterfaceC8166;
+import androidx.activity.AbstractC0053;
+import p009.AbstractC6183;
+import p250.InterfaceC8161;
 
-/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3828 implements ListIterator {
+public final class C3828 extends C3837 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ ListIterator f12027;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final boolean f12028;
 
-    public C3828(ListIterator listIterator) {
-        this.f12027 = listIterator;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final String f12029;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final String f12030;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final Throwable f12031;
+
+    public C3828(InterfaceC8161 interfaceC8161, String str, String str2, boolean z, Throwable th) {
+        super(TokenType.PROBLEM, interfaceC8161, null, null);
+        this.f12030 = str;
+        this.f12029 = str2;
+        this.f12028 = z;
+        this.f12031 = th;
     }
 
-    @Override // java.util.ListIterator
-    public final void add(Object obj) {
-        throw SimpleConfigList.weAreImmutable("listIterator().add");
+    @Override // com.typesafe.config.impl.C3837
+    public final boolean equals(Object obj) {
+        if (!super.equals(obj)) {
+            return false;
+        }
+        C3828 c3828 = (C3828) obj;
+        return c3828.f12030.equals(this.f12030) && c3828.f12029.equals(this.f12029) && c3828.f12028 == this.f12028 && AbstractC3864.m8249(c3828.f12031, this.f12031);
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final boolean hasNext() {
-        return this.f12027.hasNext();
+    @Override // com.typesafe.config.impl.C3837
+    public final int hashCode() {
+        int iHashCode = (Boolean.valueOf(this.f12028).hashCode() + AbstractC6183.m11572(AbstractC6183.m11572((this.f12053.hashCode() + 41) * 41, 41, this.f12030), 41, this.f12029)) * 41;
+        Throwable th = this.f12031;
+        return th != null ? (th.hashCode() + iHashCode) * 41 : iHashCode;
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.f12027.hasPrevious();
+    @Override // com.typesafe.config.impl.C3837
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("'");
+        sb.append(this.f12030);
+        sb.append("' (");
+        return AbstractC0053.m151(sb, this.f12029, ")");
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final Object next() {
-        return (InterfaceC8166) this.f12027.next();
-    }
-
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.f12027.nextIndex();
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        return (InterfaceC8166) this.f12027.previous();
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.f12027.previousIndex();
-    }
-
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final void remove() {
-        throw SimpleConfigList.weAreImmutable("listIterator().remove");
-    }
-
-    @Override // java.util.ListIterator
-    public final void set(Object obj) {
-        throw SimpleConfigList.weAreImmutable("listIterator().set");
+    @Override // com.typesafe.config.impl.C3837
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final boolean mo8197(C3837 c3837) {
+        return c3837 instanceof C3828;
     }
 }

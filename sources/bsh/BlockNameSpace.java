@@ -2,13 +2,13 @@ package bsh;
 
 import bsh.util.ValueReferenceMap$Type;
 import java.util.concurrent.atomic.AtomicInteger;
-import p280.C8370;
+import p280.C8371;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BlockNameSpace extends NameSpace {
     public static final AtomicInteger blockCount = new AtomicInteger();
-    private static C8370 blockspaces = new C8370(new C2640(0), ValueReferenceMap$Type.Weak);
+    private static C8371 blockspaces = new C8371(new C2641(0), ValueReferenceMap$Type.Weak);
     public final AtomicInteger used;
 
     public BlockNameSpace(NameSpace nameSpace, int i) {
@@ -18,11 +18,11 @@ class BlockNameSpace extends NameSpace {
     }
 
     public static NameSpace getInstance(NameSpace nameSpace, int i) {
-        C8370 c8370 = blockspaces;
-        C2639 c2639 = new C2639();
-        c2639.f7909 = nameSpace;
-        c2639.f7908 = i;
-        BlockNameSpace blockNameSpace = (BlockNameSpace) c8370.m13853(c2639);
+        C8371 c8371 = blockspaces;
+        C2640 c2640 = new C2640();
+        c2640.f7911 = nameSpace;
+        c2640.f7910 = i;
+        BlockNameSpace blockNameSpace = (BlockNameSpace) c8371.m13870(c2640);
         blockNameSpace.clear();
         return blockNameSpace;
     }
@@ -33,8 +33,8 @@ class BlockNameSpace extends NameSpace {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static /* synthetic */ BlockNameSpace lambda$static$0(C2639 c2639) {
-        return new BlockNameSpace(c2639.f7909, c2639.f7908);
+    public static /* synthetic */ BlockNameSpace lambda$static$0(C2640 c2640) {
+        return new BlockNameSpace(c2640.f7911, c2640.f7910);
     }
 
     private boolean weHaveVar(String str) {

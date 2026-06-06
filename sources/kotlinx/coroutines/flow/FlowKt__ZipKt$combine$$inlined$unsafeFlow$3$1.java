@@ -1,7 +1,7 @@
 package kotlinx.coroutines.flow;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 
 /* JADX INFO: loaded from: classes2.dex */
@@ -9,10 +9,10 @@ import kotlin.coroutines.jvm.internal.ContinuationImpl;
 public final class FlowKt__ZipKt$combine$$inlined$unsafeFlow$3$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
-    final /* synthetic */ AbstractC5297 this$0;
+    final /* synthetic */ AbstractC5298 this$0;
 
-    public FlowKt__ZipKt$combine$$inlined$unsafeFlow$3$1(AbstractC5297 abstractC5297, InterfaceC4356 interfaceC4356) {
-        super(interfaceC4356);
+    public FlowKt__ZipKt$combine$$inlined$unsafeFlow$3$1(AbstractC5298 abstractC5298, InterfaceC4357 interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl

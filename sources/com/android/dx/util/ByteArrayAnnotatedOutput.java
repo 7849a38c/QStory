@@ -1,19 +1,19 @@
 package com.android.dx.util;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dex.util.ExceptionWithContext;
-import com.bumptech.glide.AbstractC3065;
+import com.bumptech.glide.AbstractC3055;
 import java.io.Writer;
 import java.util.ArrayList;
 import java.util.Arrays;
-import p284.InterfaceC8384;
-import top.suzhelan.qstory.hook.item.C5919;
+import p284.InterfaceC8385;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, InterfaceC8384 {
+public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, InterfaceC8385 {
     private static final int DEFAULT_SIZE = 1000;
     private int annotationWidth;
     private ArrayList<Annotation> annotations;
@@ -25,7 +25,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
 
     private ByteArrayAnnotatedOutput(byte[] bArr, boolean z) {
         if (bArr == null) {
-            C2632.m5298("data == null");
+            C2633.m5343("data == null");
             throw null;
         }
         this.stretchy = z;
@@ -54,7 +54,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
     public void alignTo(int i) {
         int i2 = i - 1;
         if (i < 0 || (i & i2) != 0) {
-            C5919.m11249("bogus alignment");
+            C5925.m11310("bogus alignment");
             return;
         }
         int i3 = (this.cursor + i2) & (~i2);
@@ -93,9 +93,9 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
         if (this.cursor == i) {
             return;
         }
-        StringBuilder sbM148 = AbstractC0053.m148(i, "expected cursor ", "; actual value: ");
-        sbM148.append(this.cursor);
-        throw new ExceptionWithContext(sbM148.toString());
+        StringBuilder sbM150 = AbstractC0053.m150(i, "expected cursor ", "; actual value: ");
+        sbM150.append(this.cursor);
+        throw new ExceptionWithContext(sbM150.toString());
     }
 
     /* JADX WARN: Removed duplicated region for block: B:10:0x0017 A[PHI: r1
@@ -137,11 +137,11 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
             return
         L2e:
             java.lang.String r3 = "annotationWidth < 40"
-            top.suzhelan.qstory.hook.item.C5919.m11249(r3)
+            top.suzhelan.qstory.hook.item.C5925.m11310(r3)
             return
         L34:
             java.lang.String r3 = "cannot enable annotations"
-            bsh.C2632.m5294(r3)
+            bsh.C2633.m5339(r3)
             return
         */
         throw new UnsupportedOperationException("Method not decompiled: com.android.dx.util.ByteArrayAnnotatedOutput.enableAnnotations(int, boolean):void");
@@ -212,7 +212,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
         int i4 = i3 + i2;
         int i5 = i + i2;
         if ((i | i2 | i4) < 0 || i5 > bArr.length) {
-            C2941.m6348("bytes.length ", bArr.length, "; ", i, "..!", i4);
+            C2942.m6406("bytes.length ", bArr.length, "; ", i, "..!", i4);
             return;
         }
         if (this.stretchy) {
@@ -267,7 +267,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
         twoColumnOutput.flush();
     }
 
-    @Override // com.android.dx.util.Output, p284.InterfaceC8384
+    @Override // com.android.dx.util.Output, p284.InterfaceC8385
     public void writeByte(int i) {
         int i2 = this.cursor;
         int i3 = i2 + 1;
@@ -345,7 +345,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
             ensureCapacity(this.cursor + 5);
         }
         int i2 = this.cursor;
-        AbstractC3065.m6827(this, i);
+        AbstractC3055.m6633(this, i);
         return this.cursor - i2;
     }
 
@@ -355,14 +355,14 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
             ensureCapacity(this.cursor + 5);
         }
         int i2 = this.cursor;
-        AbstractC3065.m6829(this, i);
+        AbstractC3055.m6634(this, i);
         return this.cursor - i2;
     }
 
     @Override // com.android.dx.util.Output
     public void writeZeroes(int i) {
         if (i < 0) {
-            C5919.m11249("count < 0");
+            C5925.m11310("count < 0");
             return;
         }
         int i2 = this.cursor + i;
@@ -376,7 +376,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
         this.cursor = i2;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Annotation {
         private int end;
         private final int start;

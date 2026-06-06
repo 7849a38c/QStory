@@ -1,7 +1,7 @@
 package androidx.collection;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0269 {
 
@@ -84,14 +84,14 @@ public abstract class AbstractC0269 {
             r14 = r3[r13]
             r13 = r5[r13]
             if (r13 != 0) goto L5e
-            java.lang.Object r13 = r1.m832(r14)
+            java.lang.Object r13 = r1.m833(r14)
             if (r13 != 0) goto L5d
-            boolean r13 = r1.m833(r14)
+            boolean r13 = r1.m834(r14)
             if (r13 != 0) goto L69
         L5d:
             return r4
         L5e:
-            java.lang.Object r14 = r1.m832(r14)
+            java.lang.Object r14 = r1.m833(r14)
             boolean r13 = r13.equals(r14)
             if (r13 != 0) goto L69
             return r4
@@ -243,7 +243,7 @@ public abstract class AbstractC0269 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object m832(int r14) {
+    public final java.lang.Object m833(int r14) {
         /*
             r13 = this;
             int r0 = java.lang.Integer.hashCode(r14)
@@ -322,7 +322,7 @@ public abstract class AbstractC0269 {
             r0 = r0 & r2
             goto L13
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0269.m832(int):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0269.m833(int):java.lang.Object");
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:11:0x0067, code lost:
@@ -338,7 +338,7 @@ public abstract class AbstractC0269 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m833(int r19) {
+    public final boolean m834(int r19) {
         /*
             r18 = this;
             r0 = r18
@@ -418,6 +418,6 @@ public abstract class AbstractC0269 {
             r1 = r1 & r3
             goto L16
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0269.m833(int):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0269.m834(int):boolean");
     }
 }

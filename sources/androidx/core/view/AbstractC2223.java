@@ -2,108 +2,108 @@ package androidx.core.view;
 
 import android.graphics.Rect;
 import java.util.List;
-import p164.C7664;
+import p164.C7665;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子哲世苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2223 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Rect[][] f6515;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final Rect[][] f6516;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final Rect[][] f6517;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C7664[] f6517;
+    public C7665[] f6518;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C2225 f6518;
+    public final C2225 f6519;
 
     public AbstractC2223(C2225 c2225) {
+        this.f6517 = new Rect[10][];
         this.f6516 = new Rect[10][];
-        this.f6515 = new Rect[10][];
-        this.f6518 = c2225;
-        mo4014(c2225);
+        this.f6519 = c2225;
+        mo4024(c2225);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public abstract void mo4044(C7664 c7664);
+    public abstract void mo4054(C7665 c7665);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public void mo4013(int i, C7664 c7664) {
-        if (this.f6517 == null) {
-            this.f6517 = new C7664[10];
+    public void mo4023(int i, C7665 c7665) {
+        if (this.f6518 == null) {
+            this.f6518 = new C7665[10];
         }
         for (int i2 = 1; i2 <= 512; i2 <<= 1) {
             if ((i & i2) != 0) {
-                this.f6517[AbstractC2267.m4221(i2)] = c7664;
+                this.f6518[AbstractC2267.m4231(i2)] = c7665;
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public void mo4014(C2225 c2225) {
+    public void mo4024(C2225 c2225) {
         for (int i = 1; i <= 512; i <<= 1) {
-            List<Rect> listMo4029 = c2225.f6520.mo4029(i);
-            int iM4221 = AbstractC2267.m4221(i);
-            this.f6516[iM4221] = (Rect[]) listMo4029.toArray(new Rect[listMo4029.size()]);
+            List<Rect> listMo4039 = c2225.f6521.mo4039(i);
+            int iM4231 = AbstractC2267.m4231(i);
+            this.f6517[iM4231] = (Rect[]) listMo4039.toArray(new Rect[listMo4039.size()]);
             if (i != 8) {
-                List<Rect> listMo4041 = c2225.f6520.mo4041(i);
-                this.f6515[iM4221] = (Rect[]) listMo4041.toArray(new Rect[listMo4041.size()]);
+                List<Rect> listMo4051 = c2225.f6521.mo4051(i);
+                this.f6516[iM4231] = (Rect[]) listMo4051.toArray(new Rect[listMo4051.size()]);
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public abstract C2225 mo4046();
+    public abstract C2225 mo4056();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m4047() {
-        C7664[] c7664Arr = this.f6517;
-        if (c7664Arr != null) {
-            C7664 c7664Mo4042 = c7664Arr[0];
-            C7664 c7664Mo40422 = c7664Arr[1];
-            C2225 c2225 = this.f6518;
-            if (c7664Mo40422 == null) {
-                c7664Mo40422 = c2225.f6520.mo4042(2);
+    public final void m4057() {
+        C7665[] c7665Arr = this.f6518;
+        if (c7665Arr != null) {
+            C7665 c7665Mo4052 = c7665Arr[0];
+            C7665 c7665Mo40522 = c7665Arr[1];
+            C2225 c2225 = this.f6519;
+            if (c7665Mo40522 == null) {
+                c7665Mo40522 = c2225.f6521.mo4052(2);
             }
-            if (c7664Mo4042 == null) {
-                c7664Mo4042 = c2225.f6520.mo4042(1);
+            if (c7665Mo4052 == null) {
+                c7665Mo4052 = c2225.f6521.mo4052(1);
             }
-            mo4048(C7664.m12912(c7664Mo4042, c7664Mo40422));
-            C7664 c7664 = this.f6517[AbstractC2267.m4221(16)];
-            if (c7664 != null) {
-                mo4049(c7664);
+            mo4058(C7665.m12941(c7665Mo4052, c7665Mo40522));
+            C7665 c7665 = this.f6518[AbstractC2267.m4231(16)];
+            if (c7665 != null) {
+                mo4059(c7665);
             }
-            C7664 c76642 = this.f6517[AbstractC2267.m4221(32)];
-            if (c76642 != null) {
-                mo4045(c76642);
+            C7665 c76652 = this.f6518[AbstractC2267.m4231(32)];
+            if (c76652 != null) {
+                mo4055(c76652);
             }
-            C7664 c76643 = this.f6517[AbstractC2267.m4221(64)];
-            if (c76643 != null) {
-                mo4050(c76643);
+            C7665 c76653 = this.f6518[AbstractC2267.m4231(64)];
+            if (c76653 != null) {
+                mo4060(c76653);
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public abstract void mo4048(C7664 c7664);
+    public abstract void mo4058(C7665 c7665);
 
     public AbstractC2223() {
         this(new C2225((C2225) null));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public void mo4045(C7664 c7664) {
+    public void mo4055(C7665 c7665) {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public void mo4049(C7664 c7664) {
+    public void mo4059(C7665 c7665) {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public void mo4050(C7664 c7664) {
+    public void mo4060(C7665 c7665) {
     }
 }

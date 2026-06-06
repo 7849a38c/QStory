@@ -1,177 +1,233 @@
 package com.bumptech.glide.load.engine.bitmap_recycle;
 
 import android.graphics.Bitmap;
-import androidx.activity.AbstractC0053;
-import androidx.appcompat.app.C0076;
-import java.util.ArrayDeque;
+import android.util.Log;
 import java.util.Arrays;
-import java.util.HashMap;
-import java.util.Map;
-import java.util.NavigableMap;
-import java.util.TreeMap;
-import net.bytebuddy.pool.TypePool;
-import p222.AbstractC7988;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Set;
+import p222.AbstractC7989;
+import p305.C8623;
 
-/* JADX INFO: renamed from: com.bumptech.glide.load.engine.bitmap_recycle.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.bumptech.glide.load.engine.bitmap_recycle.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2981 {
+public final class C2981 implements InterfaceC2979 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final Bitmap.Config[] f9425;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public static final Bitmap.Config f9417 = Bitmap.Config.ARGB_8888;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final Bitmap.Config[] f9426;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public long f9418;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final Bitmap.Config[] f9427;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final long f9419;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final Bitmap.Config[] f9428;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public int f9420;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final Bitmap.Config[] f9429;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public int f9421;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C2974 f9432 = new C2974(1);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public int f9422;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C0076 f9431 = new C0076(15);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public int f9423;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final HashMap f9430 = new HashMap();
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Set f9424;
 
-    static {
-        Bitmap.Config[] configArr = (Bitmap.Config[]) Arrays.copyOf(new Bitmap.Config[]{Bitmap.Config.ARGB_8888, null}, 3);
-        configArr[configArr.length - 1] = Bitmap.Config.RGBA_F16;
-        f9427 = configArr;
-        f9426 = configArr;
-        f9425 = new Bitmap.Config[]{Bitmap.Config.RGB_565};
-        f9429 = new Bitmap.Config[]{Bitmap.Config.ARGB_4444};
-        f9428 = new Bitmap.Config[]{Bitmap.Config.ALPHA_8};
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final C8623 f9425;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final C2982 f9426;
+
+    public C2981(long j) {
+        C2982 c2982 = new C2982();
+        HashSet hashSet = new HashSet(Arrays.asList(Bitmap.Config.values()));
+        hashSet.add(null);
+        hashSet.remove(Bitmap.Config.HARDWARE);
+        Set setUnmodifiableSet = Collections.unmodifiableSet(hashSet);
+        this.f9419 = j;
+        this.f9426 = c2982;
+        this.f9424 = setUnmodifiableSet;
+        this.f9425 = new C8623(16);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static String m6405(int i, Bitmap.Config config) {
-        return "[" + i + "](" + config + ")";
-    }
-
-    public final String toString() {
-        StringBuilder sbM149 = AbstractC0053.m149("SizeConfigStrategy{groupedMap=");
-        sbM149.append(this.f9431);
-        sbM149.append(", sortedSizes=(");
-        HashMap map = this.f9430;
-        for (Map.Entry entry : map.entrySet()) {
-            sbM149.append(entry.getKey());
-            sbM149.append(TypePool.Default.LazyTypeDescription.GenericTypeToken.COMPONENT_TYPE_PATH);
-            sbM149.append(entry.getValue());
-            sbM149.append("], ");
-        }
-        if (!map.isEmpty()) {
-            sbM149.replace(sbM149.length() - 2, sbM149.length(), "");
-        }
-        sbM149.append(")}");
-        return sbM149.toString();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m6406(Bitmap bitmap) {
-        int iM13440 = AbstractC7988.m13440(bitmap);
-        Bitmap.Config config = bitmap.getConfig();
-        C2974 c2974 = this.f9432;
-        InterfaceC2979 interfaceC2979M6392 = (InterfaceC2979) ((ArrayDeque) c2974.f3894).poll();
-        if (interfaceC2979M6392 == null) {
-            interfaceC2979M6392 = c2974.m6392();
-        }
-        C2983 c2983 = (C2983) interfaceC2979M6392;
-        c2983.f9435 = iM13440;
-        c2983.f9434 = config;
-        this.f9431.m255(c2983, bitmap);
-        NavigableMap navigableMapM6407 = m6407(bitmap.getConfig());
-        Integer num = (Integer) navigableMapM6407.get(Integer.valueOf(c2983.f9435));
-        navigableMapM6407.put(Integer.valueOf(c2983.f9435), Integer.valueOf(num != null ? 1 + num.intValue() : 1));
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final NavigableMap m6407(Bitmap.Config config) {
-        HashMap map = this.f9430;
-        NavigableMap navigableMap = (NavigableMap) map.get(config);
-        if (navigableMap != null) {
-            return navigableMap;
-        }
-        TreeMap treeMap = new TreeMap();
-        map.put(config, treeMap);
-        return treeMap;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Bitmap m6408(int i, int i2, Bitmap.Config config) {
-        Bitmap.Config[] configArr;
-        int iM13447 = AbstractC7988.m13447(config) * i * i2;
-        C2974 c2974 = this.f9432;
-        InterfaceC2979 interfaceC2979M6392 = (InterfaceC2979) ((ArrayDeque) c2974.f3894).poll();
-        if (interfaceC2979M6392 == null) {
-            interfaceC2979M6392 = c2974.m6392();
-        }
-        C2983 c2983 = (C2983) interfaceC2979M6392;
-        c2983.f9435 = iM13447;
-        c2983.f9434 = config;
-        if (Bitmap.Config.RGBA_F16.equals(config)) {
-            configArr = f9426;
-        } else {
-            int i3 = AbstractC2982.f9433[config.ordinal()];
-            configArr = i3 != 1 ? i3 != 2 ? i3 != 3 ? i3 != 4 ? new Bitmap.Config[]{config} : f9428 : f9429 : f9425 : f9427;
-        }
-        int length = configArr.length;
-        int i4 = 0;
-        while (true) {
-            if (i4 >= length) {
-                break;
+    @Override // com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2979
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final synchronized void mo6455(Bitmap bitmap) {
+        try {
+            if (bitmap == null) {
+                throw new NullPointerException("Bitmap must not be null");
             }
-            Bitmap.Config config2 = configArr[i4];
-            Integer num = (Integer) m6407(config2).ceilingKey(Integer.valueOf(iM13447));
-            if (num == null || num.intValue() > iM13447 * 8) {
-                i4++;
-            } else if (num.intValue() != iM13447 || (config2 != null ? !config2.equals(config) : config != null)) {
-                c2974.m2405(c2983);
-                int iIntValue = num.intValue();
-                InterfaceC2979 interfaceC2979M63922 = (InterfaceC2979) ((ArrayDeque) c2974.f3894).poll();
-                if (interfaceC2979M63922 == null) {
-                    interfaceC2979M63922 = c2974.m6392();
+            if (bitmap.isRecycled()) {
+                throw new IllegalStateException("Cannot pool recycled bitmap");
+            }
+            if (bitmap.isMutable()) {
+                this.f9426.getClass();
+                if (AbstractC7989.m13468(bitmap) <= this.f9419 && this.f9424.contains(bitmap.getConfig())) {
+                    this.f9426.getClass();
+                    int iM13468 = AbstractC7989.m13468(bitmap);
+                    this.f9426.m6464(bitmap);
+                    this.f9425.getClass();
+                    this.f9420++;
+                    this.f9418 += (long) iM13468;
+                    if (Log.isLoggable("LruBitmapPool", 2)) {
+                        this.f9426.getClass();
+                        Log.v("LruBitmapPool", "Put bitmap in pool=".concat(C2982.m6463(AbstractC7989.m13468(bitmap), bitmap.getConfig())));
+                    }
+                    if (Log.isLoggable("LruBitmapPool", 2)) {
+                        m6462();
+                    }
+                    m6460(this.f9419);
+                    return;
                 }
-                c2983 = (C2983) interfaceC2979M63922;
-                c2983.f9435 = iIntValue;
-                c2983.f9434 = config2;
+            }
+            if (Log.isLoggable("LruBitmapPool", 2)) {
+                StringBuilder sb = new StringBuilder("Reject bitmap from pool, bitmap: ");
+                this.f9426.getClass();
+                sb.append(C2982.m6463(AbstractC7989.m13468(bitmap), bitmap.getConfig()));
+                sb.append(", is mutable: ");
+                sb.append(bitmap.isMutable());
+                sb.append(", is allowed config: ");
+                sb.append(this.f9424.contains(bitmap.getConfig()));
+                Log.v("LruBitmapPool", sb.toString());
+            }
+            bitmap.recycle();
+        } catch (Throwable th) {
+            throw th;
+        }
+    }
+
+    @Override // com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2979
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final Bitmap mo6456(int i, int i2, Bitmap.Config config) {
+        Bitmap bitmapM6461 = m6461(i, i2, config);
+        if (bitmapM6461 != null) {
+            return bitmapM6461;
+        }
+        if (config == null) {
+            config = f9417;
+        }
+        return Bitmap.createBitmap(i, i2, config);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final synchronized void m6460(long j) {
+        while (this.f9418 > j) {
+            try {
+                C2982 c2982 = this.f9426;
+                Bitmap bitmap = (Bitmap) c2982.f9433.m257();
+                if (bitmap != null) {
+                    c2982.m6467(Integer.valueOf(AbstractC7989.m13468(bitmap)), bitmap);
+                }
+                if (bitmap == null) {
+                    if (Log.isLoggable("LruBitmapPool", 5)) {
+                        Log.w("LruBitmapPool", "Size mismatch, resetting");
+                        m6462();
+                    }
+                    this.f9418 = 0L;
+                    return;
+                }
+                this.f9425.getClass();
+                long j2 = this.f9418;
+                this.f9426.getClass();
+                this.f9418 = j2 - ((long) AbstractC7989.m13468(bitmap));
+                this.f9421++;
+                if (Log.isLoggable("LruBitmapPool", 3)) {
+                    StringBuilder sb = new StringBuilder();
+                    sb.append("Evicting bitmap=");
+                    this.f9426.getClass();
+                    sb.append(C2982.m6463(AbstractC7989.m13468(bitmap), bitmap.getConfig()));
+                    Log.d("LruBitmapPool", sb.toString());
+                }
+                if (Log.isLoggable("LruBitmapPool", 2)) {
+                    m6462();
+                }
+                bitmap.recycle();
+            } catch (Throwable th) {
+                throw th;
             }
         }
-        Bitmap bitmap = (Bitmap) this.f9431.m257(c2983);
-        if (bitmap != null) {
-            m6409(Integer.valueOf(c2983.f9435), bitmap);
-            bitmap.reconfigure(i, i2, config);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final synchronized Bitmap m6461(int i, int i2, Bitmap.Config config) {
+        Bitmap bitmapM6466;
+        try {
+            if (config == Bitmap.Config.HARDWARE) {
+                throw new IllegalArgumentException("Cannot create a mutable Bitmap with config: " + config + ". Consider setting Downsampler#ALLOW_HARDWARE_CONFIG to false in your RequestOptions and/or in GlideBuilder.setDefaultRequestOptions");
+            }
+            bitmapM6466 = this.f9426.m6466(i, i2, config != null ? config : f9417);
+            if (bitmapM6466 == null) {
+                if (Log.isLoggable("LruBitmapPool", 3)) {
+                    this.f9426.getClass();
+                    Log.d("LruBitmapPool", "Missing bitmap=".concat(C2982.m6463(AbstractC7989.m13475(config) * i * i2, config)));
+                }
+                this.f9423++;
+            } else {
+                this.f9422++;
+                long j = this.f9418;
+                this.f9426.getClass();
+                this.f9418 = j - ((long) AbstractC7989.m13468(bitmapM6466));
+                this.f9425.getClass();
+                bitmapM6466.setHasAlpha(true);
+                bitmapM6466.setPremultiplied(true);
+            }
+            if (Log.isLoggable("LruBitmapPool", 2)) {
+                this.f9426.getClass();
+                Log.v("LruBitmapPool", "Get bitmap=".concat(C2982.m6463(AbstractC7989.m13475(config) * i * i2, config)));
+            }
+            if (Log.isLoggable("LruBitmapPool", 2)) {
+                m6462();
+            }
+        } catch (Throwable th) {
+            throw th;
         }
-        return bitmap;
+        return bitmapM6466;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m6409(Integer num, Bitmap bitmap) {
-        NavigableMap navigableMapM6407 = m6407(bitmap.getConfig());
-        Integer num2 = (Integer) navigableMapM6407.get(num);
-        if (num2 != null) {
-            if (num2.intValue() == 1) {
-                navigableMapM6407.remove(num);
-                return;
-            } else {
-                navigableMapM6407.put(num, Integer.valueOf(num2.intValue() - 1));
-                return;
-            }
+    public final void m6462() {
+        Log.v("LruBitmapPool", "Hits=" + this.f9422 + ", misses=" + this.f9423 + ", puts=" + this.f9420 + ", evictions=" + this.f9421 + ", currentSize=" + this.f9418 + ", maxSize=" + this.f9419 + "\nStrategy=" + this.f9426);
+    }
+
+    @Override // com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2979
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
+    public final void mo6457(int i) {
+        if (Log.isLoggable("LruBitmapPool", 3)) {
+            Log.d("LruBitmapPool", "trimMemory, level=" + i);
         }
-        StringBuilder sb = new StringBuilder("Tried to decrement empty size, size: ");
-        sb.append(num);
-        String strM6405 = m6405(AbstractC7988.m13440(bitmap), bitmap.getConfig());
-        sb.append(", removed: ");
-        sb.append(strM6405);
-        sb.append(", this: ");
-        sb.append(this);
-        throw new NullPointerException(sb.toString());
+        if (i >= 40 || i >= 20) {
+            mo6458();
+        } else if (i >= 20 || i == 15) {
+            m6460(this.f9419 / 2);
+        }
+    }
+
+    @Override // com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2979
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
+    public final void mo6458() {
+        if (Log.isLoggable("LruBitmapPool", 3)) {
+            Log.d("LruBitmapPool", "clearMemory");
+        }
+        m6460(0L);
+    }
+
+    @Override // com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2979
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final Bitmap mo6459(int i, int i2, Bitmap.Config config) {
+        Bitmap bitmapM6461 = m6461(i, i2, config);
+        if (bitmapM6461 != null) {
+            bitmapM6461.eraseColor(0);
+            return bitmapM6461;
+        }
+        if (config == null) {
+            config = f9417;
+        }
+        return Bitmap.createBitmap(i, i2, config);
     }
 }

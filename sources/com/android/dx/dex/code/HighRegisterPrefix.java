@@ -4,9 +4,9 @@ import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.SourcePosition;
 import com.android.dx.util.AnnotatedOutput;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class HighRegisterPrefix extends VariableSizeInsn {
     private SimpleInsn[] insns;
@@ -16,7 +16,7 @@ public final class HighRegisterPrefix extends VariableSizeInsn {
         if (registerSpecList.size() != 0) {
             this.insns = null;
         } else {
-            C5919.m11249("registers.size() == 0");
+            C5925.m11310("registers.size() == 0");
             throw null;
         }
     }

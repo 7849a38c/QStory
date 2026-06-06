@@ -1,6 +1,6 @@
 package com.esotericsoftware.asm;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.attrib.AttAnnotationDefault;
 import com.android.dx.cf.attrib.AttCode;
 import com.android.dx.cf.attrib.AttDeprecated;
@@ -17,7 +17,7 @@ import com.android.dx.cf.attrib.AttSynthetic;
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
 /* JADX INFO: loaded from: classes.dex */
 class MethodWriter extends MethodVisitor {
@@ -364,7 +364,7 @@ class MethodWriter extends MethodVisitor {
                                 zArr[iA] = true;
                             }
                             int i16 = (iA + 4) - (iA & 3);
-                            iA = AbstractC6136.m11541(a(bArr, i16 + 4), 8, 8, i16);
+                            iA = AbstractC6183.m11574(a(bArr, i16 + 4), 8, 8, i16);
                             break;
                         case 17:
                             if ((bArr[iA + 1] & DefaultClassResolver.NAME) == 132) {
@@ -1070,7 +1070,7 @@ class MethodWriter extends MethodVisitor {
                     if (i == 3) {
                         return;
                     }
-                    C2632.m5296();
+                    C2633.m5341();
                     return;
                 }
             }
@@ -1898,11 +1898,11 @@ class MethodWriter extends MethodVisitor {
             iA = 8;
         } else {
             if (i > 65535) {
-                C2632.m5294("Method code too large!");
+                C2633.m5339("Method code too large!");
                 return 0;
             }
             this.b.newUTF8(AttCode.ATTRIBUTE_NAME);
-            iA = AbstractC6136.m11541(this.A, 8, this.r.b + 18, 8);
+            iA = AbstractC6183.m11574(this.A, 8, this.r.b + 18, 8);
             if (this.E != null) {
                 this.b.newUTF8(AttLocalVariableTable.ATTRIBUTE_NAME);
                 iA += this.E.b + 8;
@@ -1937,7 +1937,7 @@ class MethodWriter extends MethodVisitor {
         }
         if (this.j > 0) {
             this.b.newUTF8(AttExceptions.ATTRIBUTE_NAME);
-            iA = AbstractC6136.m11541(this.j, 2, 8, iA);
+            iA = AbstractC6183.m11574(this.j, 2, 8, iA);
         }
         int i2 = this.c;
         if ((i2 & 4096) != 0) {

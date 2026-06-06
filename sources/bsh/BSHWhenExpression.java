@@ -2,14 +2,14 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHWhenExpression extends SimpleNode implements InterfaceC2614 {
+class BSHWhenExpression extends SimpleNode implements InterfaceC2615 {
     public BSHWhenExpression(int i) {
         super(i);
     }
 
-    private boolean primitiveEquals(Object obj, Object obj2, CallStack callStack, InterfaceC2618 interfaceC2618) throws EvalError {
+    private boolean primitiveEquals(Object obj, Object obj2, CallStack callStack, InterfaceC2619 interfaceC2619) throws EvalError {
         Primitive primitive = Primitive.VOID;
         if (obj != primitive && obj2 != primitive) {
             Primitive primitive2 = Primitive.NULL;
@@ -24,9 +24,9 @@ class BSHWhenExpression extends SimpleNode implements InterfaceC2614 {
                     return obj.equals(obj2);
                 }
                 try {
-                    return Primitive.unwrap(AbstractC2617.m5243(obj, 92, obj2)).equals(Boolean.TRUE);
+                    return Primitive.unwrap(AbstractC2618.m5288(obj, 92, obj2)).equals(Boolean.TRUE);
                 } catch (UtilEvalError e) {
-                    throw e.toEvalError("When value: " + interfaceC2618.getText() + ": ", this, callStack);
+                    throw e.toEvalError("When value: " + interfaceC2619.getText() + ": ", this, callStack);
                 }
             }
             if (obj == obj2) {
@@ -36,7 +36,7 @@ class BSHWhenExpression extends SimpleNode implements InterfaceC2614 {
         return false;
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalException {
         int iJjtGetNumChildren = jjtGetNumChildren();
         if (iJjtGetNumChildren < 2) {
@@ -47,15 +47,15 @@ class BSHWhenExpression extends SimpleNode implements InterfaceC2614 {
                 throw new EvalException("Else branch must be the last one in when expression.", this, callStack);
             }
         }
-        InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
-        Object objEval = interfaceC2618JjtGetChild.eval(callStack, interpreter);
+        InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
+        Object objEval = interfaceC2619JjtGetChild.eval(callStack, interpreter);
         for (int i2 = 1; i2 < iJjtGetNumChildren; i2++) {
             BSHWhenEntry bSHWhenEntry = (BSHWhenEntry) jjtGetChild(i2);
             if (bSHWhenEntry.isElse) {
                 return bSHWhenEntry.evalResult(callStack, interpreter);
             }
             for (int i3 = 0; i3 < bSHWhenEntry.numConditions; i3++) {
-                if (primitiveEquals(objEval, bSHWhenEntry.jjtGetChild(i3).eval(callStack, interpreter), callStack, interfaceC2618JjtGetChild)) {
+                if (primitiveEquals(objEval, bSHWhenEntry.jjtGetChild(i3).eval(callStack, interpreter), callStack, interfaceC2619JjtGetChild)) {
                     return bSHWhenEntry.evalResult(callStack, interpreter);
                 }
             }
@@ -65,6 +65,6 @@ class BSHWhenExpression extends SimpleNode implements InterfaceC2614 {
 
     @Override // bsh.SimpleNode
     public String toString() {
-        return AbstractC0053.m146(new StringBuilder(), super.toString(), ": when");
+        return AbstractC0053.m151(new StringBuilder(), super.toString(), ": when");
     }
 }

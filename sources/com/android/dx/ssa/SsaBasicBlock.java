@@ -1,6 +1,6 @@
 package com.android.dx.ssa;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.BasicBlock;
 import com.android.dx.rop.code.BasicBlockList;
 import com.android.dx.rop.code.Insn;
@@ -17,16 +17,16 @@ import com.android.dx.ssa.SsaInsn;
 import com.android.dx.util.Hex;
 import com.android.dx.util.IntList;
 import com.android.dx.util.IntSet;
-import com.google.protobuf.C3682;
+import com.google.protobuf.C3683;
 import java.util.ArrayList;
 import java.util.BitSet;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SsaBasicBlock {
     public static final Comparator<SsaBasicBlock> LABEL_COMPARATOR = new LabelComparator();
@@ -44,7 +44,7 @@ public final class SsaBasicBlock {
     private IntList successorList = new IntList();
     private final ArrayList<SsaBasicBlock> domChildren = new ArrayList<>();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class LabelComparator implements Comparator<SsaBasicBlock> {
         @Override // java.util.Comparator
         public int compare(SsaBasicBlock ssaBasicBlock, SsaBasicBlock ssaBasicBlock2) {
@@ -57,7 +57,7 @@ public final class SsaBasicBlock {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Visitor {
         void visitBlock(SsaBasicBlock ssaBasicBlock, SsaBasicBlock ssaBasicBlock2);
     }
@@ -198,13 +198,13 @@ public final class SsaBasicBlock {
 
     public void addMoveToEnd(RegisterSpec registerSpec, RegisterSpec registerSpec2) {
         if (this.successors.cardinality() > 1) {
-            C5919.m11250("Inserting a move to a block with multiple successors");
+            C5925.m11311("Inserting a move to a block with multiple successors");
             return;
         }
         if (registerSpec.getReg() == registerSpec2.getReg()) {
             return;
         }
-        NormalSsaInsn normalSsaInsn = (NormalSsaInsn) AbstractC6136.m11555(1, this.insns);
+        NormalSsaInsn normalSsaInsn = (NormalSsaInsn) AbstractC6183.m11586(1, this.insns);
         if (normalSsaInsn.getResult() != null || normalSsaInsn.getSources().size() > 0) {
             int iNextSetBit = this.successors.nextSetBit(0);
             while (iNextSetBit >= 0) {
@@ -346,7 +346,7 @@ public final class SsaBasicBlock {
     public SsaBasicBlock insertNewSuccessor(SsaBasicBlock ssaBasicBlock) {
         SsaBasicBlock ssaBasicBlockMakeNewGotoBlock = this.parent.makeNewGotoBlock();
         if (!this.successors.get(ssaBasicBlock.index)) {
-            C3682.m7937("Block ", ssaBasicBlock.getRopLabelString(), " not successor of ", getRopLabelString());
+            C3683.m7924("Block ", ssaBasicBlock.getRopLabelString(), " not successor of ", getRopLabelString());
             return null;
         }
         ssaBasicBlockMakeNewGotoBlock.predecessors.set(this.index);
@@ -401,10 +401,10 @@ public final class SsaBasicBlock {
 
     public void replaceLastInsn(Insn insn) {
         if (insn.getOpcode().getBranchingness() == 1) {
-            C5919.m11249("last insn must branch");
+            C5925.m11310("last insn must branch");
             return;
         }
-        SsaInsn ssaInsn = (SsaInsn) AbstractC6136.m11555(1, this.insns);
+        SsaInsn ssaInsn = (SsaInsn) AbstractC6183.m11586(1, this.insns);
         SsaInsn ssaInsnMakeFromRop = SsaInsn.makeFromRop(insn, this);
         ArrayList<SsaInsn> arrayList = this.insns;
         arrayList.set(arrayList.size() - 1, ssaInsnMakeFromRop);
@@ -435,7 +435,7 @@ public final class SsaBasicBlock {
         if (i > 1) {
             scheduleUseBeforeAssigned(this.insns.subList(0, i));
             if (this.insns.get(this.movesFromPhisAtBeginning).isMoveException()) {
-                C2632.m5294("Unexpected: moves from phis before move-exception");
+                C2633.m5339("Unexpected: moves from phis before move-exception");
                 return;
             }
         }

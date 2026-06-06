@@ -7,9 +7,9 @@ import com.android.dx.util.IntIterator;
 import java.util.ArrayList;
 import java.util.BitSet;
 import java.util.Iterator;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SsaConverter {
     public static final boolean DEBUG = false;
@@ -36,7 +36,7 @@ public class SsaConverter {
             if (!ssaBasicBlock.isExitBlock() && ssaBasicBlock.getPredecessors().cardinality() > 1 && ssaBasicBlock.getInsns().get(0).isMoveException()) {
                 BitSet bitSet = (BitSet) ssaBasicBlock.getPredecessors().clone();
                 for (int iNextSetBit = bitSet.nextSetBit(0); iNextSetBit >= 0; iNextSetBit = bitSet.nextSetBit(iNextSetBit + 1)) {
-                    blocks.get(iNextSetBit).insertNewSuccessor(ssaBasicBlock).getInsns().add(0, ssaBasicBlock.getInsns().get(0).mo6367clone());
+                    blocks.get(iNextSetBit).insertNewSuccessor(ssaBasicBlock).getInsns().add(0, ssaBasicBlock.getInsns().get(0).mo6425clone());
                 }
                 ssaBasicBlock.getInsns().remove(0);
             }
@@ -68,7 +68,7 @@ public class SsaConverter {
     }
 
     private static boolean needsNewSuccessor(SsaBasicBlock ssaBasicBlock, SsaBasicBlock ssaBasicBlock2) {
-        SsaInsn ssaInsn = (SsaInsn) AbstractC6136.m11555(1, ssaBasicBlock.getInsns());
+        SsaInsn ssaInsn = (SsaInsn) AbstractC6183.m11586(1, ssaBasicBlock.getInsns());
         if (ssaBasicBlock.getSuccessors().cardinality() <= 1 || ssaBasicBlock2.getPredecessors().cardinality() <= 1) {
             return (ssaInsn.getResult() != null || ssaInsn.getSources().size() > 0) && ssaBasicBlock2.getPredecessors().cardinality() > 1;
         }

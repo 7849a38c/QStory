@@ -1,105 +1,147 @@
 package kotlin.reflect.jvm.internal.impl.metadata;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4728;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4729;
 import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701;
 import kotlin.reflect.jvm.internal.impl.protobuf.UninitializedMessageException;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.metadata.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.metadata.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4659 extends AbstractC4728 implements InterfaceC4699 {
+public final class C4659 extends AbstractC4729 implements InterfaceC4700 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public ProtoBuf$VersionRequirement.Level f13606;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public List f13609;
+    public int f13607;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public ProtoBuf$VersionRequirement.VersionKind f13608;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public int f13609;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
     public int f13610;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public int f13611;
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4716
-    public final InterfaceC4700 build() {
-        ProtoBuf$Annotation protoBuf$AnnotationM9288 = m9288();
-        if (protoBuf$AnnotationM9288.isInitialized()) {
-            return protoBuf$AnnotationM9288;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public int f13612;
+
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4717
+    public final InterfaceC4701 build() {
+        ProtoBuf$VersionRequirement protoBuf$VersionRequirementM9276 = m9276();
+        if (protoBuf$VersionRequirementM9276.isInitialized()) {
+            return protoBuf$VersionRequirementM9276;
         }
-        throw new UninitializedMessageException(protoBuf$AnnotationM9288);
+        throw new UninitializedMessageException(protoBuf$VersionRequirementM9276);
     }
 
     public final Object clone() {
         C4659 c4659 = new C4659();
-        c4659.f13609 = Collections.EMPTY_LIST;
-        c4659.m9287(m9288());
+        c4659.f13606 = ProtoBuf$VersionRequirement.Level.ERROR;
+        c4659.f13608 = ProtoBuf$VersionRequirement.VersionKind.LANGUAGE_VERSION;
+        c4659.m9275(m9276());
         return c4659;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m9287(ProtoBuf$Annotation protoBuf$Annotation) {
-        if (protoBuf$Annotation == ProtoBuf$Annotation.getDefaultInstance()) {
+    public final void m9275(ProtoBuf$VersionRequirement protoBuf$VersionRequirement) {
+        if (protoBuf$VersionRequirement == ProtoBuf$VersionRequirement.getDefaultInstance()) {
             return;
         }
-        if (protoBuf$Annotation.hasId()) {
-            int id = protoBuf$Annotation.getId();
-            this.f13610 |= 1;
-            this.f13611 = id;
+        if (protoBuf$VersionRequirement.hasVersion()) {
+            int version = protoBuf$VersionRequirement.getVersion();
+            this.f13611 |= 1;
+            this.f13612 = version;
         }
-        if (!protoBuf$Annotation.argument_.isEmpty()) {
-            if (this.f13609.isEmpty()) {
-                this.f13609 = protoBuf$Annotation.argument_;
-                this.f13610 &= -3;
-            } else {
-                if ((this.f13610 & 2) != 2) {
-                    this.f13609 = new ArrayList(this.f13609);
-                    this.f13610 |= 2;
-                }
-                this.f13609.addAll(protoBuf$Annotation.argument_);
-            }
+        if (protoBuf$VersionRequirement.hasVersionFull()) {
+            int versionFull = protoBuf$VersionRequirement.getVersionFull();
+            this.f13611 |= 2;
+            this.f13607 = versionFull;
         }
-        this.f13804 = this.f13804.m9411(protoBuf$Annotation.unknownFields);
+        if (protoBuf$VersionRequirement.hasLevel()) {
+            ProtoBuf$VersionRequirement.Level level = protoBuf$VersionRequirement.getLevel();
+            level.getClass();
+            this.f13611 |= 4;
+            this.f13606 = level;
+        }
+        if (protoBuf$VersionRequirement.hasErrorCode()) {
+            int errorCode = protoBuf$VersionRequirement.getErrorCode();
+            this.f13611 |= 8;
+            this.f13609 = errorCode;
+        }
+        if (protoBuf$VersionRequirement.hasMessage()) {
+            int message = protoBuf$VersionRequirement.getMessage();
+            this.f13611 |= 16;
+            this.f13610 = message;
+        }
+        if (protoBuf$VersionRequirement.hasVersionKind()) {
+            ProtoBuf$VersionRequirement.VersionKind versionKind = protoBuf$VersionRequirement.getVersionKind();
+            versionKind.getClass();
+            this.f13611 |= 32;
+            this.f13608 = versionKind;
+        }
+        this.f13808 = this.f13808.m9401(protoBuf$VersionRequirement.unknownFields);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ProtoBuf$Annotation m9288() {
-        ProtoBuf$Annotation protoBuf$Annotation = new ProtoBuf$Annotation(this);
-        int i = (this.f13610 & 1) != 1 ? 0 : 1;
-        protoBuf$Annotation.id_ = this.f13611;
-        if ((this.f13610 & 2) == 2) {
-            this.f13609 = Collections.unmodifiableList(this.f13609);
-            this.f13610 &= -3;
+    public final ProtoBuf$VersionRequirement m9276() {
+        ProtoBuf$VersionRequirement protoBuf$VersionRequirement = new ProtoBuf$VersionRequirement(this);
+        int i = this.f13611;
+        int i2 = (i & 1) != 1 ? 0 : 1;
+        protoBuf$VersionRequirement.version_ = this.f13612;
+        if ((i & 2) == 2) {
+            i2 |= 2;
         }
-        protoBuf$Annotation.argument_ = this.f13609;
-        protoBuf$Annotation.bitField0_ = i;
-        return protoBuf$Annotation;
+        protoBuf$VersionRequirement.versionFull_ = this.f13607;
+        if ((i & 4) == 4) {
+            i2 |= 4;
+        }
+        protoBuf$VersionRequirement.level_ = this.f13606;
+        if ((i & 8) == 8) {
+            i2 |= 8;
+        }
+        protoBuf$VersionRequirement.errorCode_ = this.f13609;
+        if ((i & 16) == 16) {
+            i2 |= 16;
+        }
+        protoBuf$VersionRequirement.message_ = this.f13610;
+        if ((i & 32) == 32) {
+            i2 |= 32;
+        }
+        protoBuf$VersionRequirement.versionKind_ = this.f13608;
+        protoBuf$VersionRequirement.bitField0_ = i2;
+        return protoBuf$VersionRequirement;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4728
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4729
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final /* bridge */ /* synthetic */ AbstractC4728 mo9280(GeneratedMessageLite generatedMessageLite) {
-        m9287((ProtoBuf$Annotation) generatedMessageLite);
+    public final /* bridge */ /* synthetic */ AbstractC4729 mo9270(GeneratedMessageLite generatedMessageLite) {
+        m9275((ProtoBuf$VersionRequirement) generatedMessageLite);
         return this;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:14:0x001b  */
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4716
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4717
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4716 mo9281(kotlin.reflect.jvm.internal.impl.protobuf.C4708 r3, kotlin.reflect.jvm.internal.impl.protobuf.C4725 r4) throws java.lang.Throwable {
+    public final kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4717 mo9271(kotlin.reflect.jvm.internal.impl.protobuf.C4709 r3, kotlin.reflect.jvm.internal.impl.protobuf.C4726 r4) throws java.lang.Throwable {
         /*
             r2 = this;
             r0 = 0
-            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪哲苏兰 r1 = kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation.PARSER     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
-            java.lang.Object r3 = r1.mo9282(r3, r4)     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
-            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation r3 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation) r3     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
-            r2.m9287(r3)
+            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪哲苏兰 r1 = kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement.PARSER     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            java.lang.Object r3 = r1.mo9272(r3, r4)     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement r3 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement) r3     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            r2.m9275(r3)
             return r2
         Ld:
             r3 = move-exception
@@ -107,17 +149,17 @@ public final class C4659 extends AbstractC4728 implements InterfaceC4699 {
         Lf:
             r3 = move-exception
             kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪苏哲兰 r4 = r3.getUnfinishedMessage()     // Catch: java.lang.Throwable -> Ld
-            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation r4 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation) r4     // Catch: java.lang.Throwable -> Ld
+            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement r4 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement) r4     // Catch: java.lang.Throwable -> Ld
             throw r3     // Catch: java.lang.Throwable -> L17
         L17:
             r3 = move-exception
             r0 = r4
         L19:
             if (r0 == 0) goto L1e
-            r2.m9287(r0)
+            r2.m9275(r0)
         L1e:
             throw r3
         */
-        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.impl.metadata.C4659.mo9281(kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世兰苏哲, kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪苏世兰哲):kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪兰哲苏世");
+        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.impl.metadata.C4659.mo9271(kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世兰苏哲, kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪苏世兰哲):kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪兰哲苏世");
     }
 }

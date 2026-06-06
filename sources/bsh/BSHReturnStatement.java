@@ -2,9 +2,9 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHReturnStatement extends SimpleNode implements InterfaceC2614 {
+class BSHReturnStatement extends SimpleNode implements InterfaceC2615 {
     public int kind;
     public String label;
 
@@ -12,28 +12,28 @@ class BSHReturnStatement extends SimpleNode implements InterfaceC2614 {
         super(i);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) {
         String str = this.label;
         if (str != null) {
             int i = this.kind;
-            C2667 c2667 = new C2667();
-            c2667.f8002 = null;
-            c2667.f8003 = Primitive.VOID;
-            c2667.f8004 = i;
-            c2667.f8002 = str;
-            c2667.f8001 = this;
-            return c2667;
+            C2668 c2668 = new C2668();
+            c2668.f8004 = null;
+            c2668.f8005 = Primitive.VOID;
+            c2668.f8006 = i;
+            c2668.f8004 = str;
+            c2668.f8003 = this;
+            return c2668;
         }
         Object objEval = jjtGetNumChildren() > 0 ? jjtGetChild(0).eval(callStack, interpreter) : Primitive.VOID;
         int i2 = this.kind;
-        C2667 c26672 = new C2667();
-        c26672.f8002 = null;
+        C2668 c26682 = new C2668();
+        c26682.f8004 = null;
         Primitive primitive = Primitive.TRUE;
-        c26672.f8004 = i2;
-        c26672.f8003 = objEval;
-        c26672.f8001 = this;
-        return c26672;
+        c26682.f8006 = i2;
+        c26682.f8005 = objEval;
+        c26682.f8003 = this;
+        return c26682;
     }
 
     @Override // bsh.SimpleNode
@@ -41,8 +41,8 @@ class BSHReturnStatement extends SimpleNode implements InterfaceC2614 {
         StringBuilder sb = new StringBuilder();
         sb.append(super.toString());
         sb.append(": ");
-        sb.append(InterfaceC2614.f7846[this.kind]);
+        sb.append(InterfaceC2615.f7848[this.kind]);
         sb.append(" ");
-        return AbstractC0053.m146(sb, this.label, ":");
+        return AbstractC0053.m151(sb, this.label, ":");
     }
 }

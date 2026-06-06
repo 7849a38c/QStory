@@ -4,35 +4,35 @@ import androidx.activity.AbstractC0053;
 import androidx.compose.ui.AbstractC2128;
 import androidx.compose.ui.node.AbstractC1736;
 import kotlin.Metadata;
-import p205.C7892;
+import p205.C7893;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子哲楪世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/foundation/layout/飘花落叶言子哲楪世兰苏;", "Landroidx/compose/ui/node/飘花落叶言子世兰哲楪苏;", "Landroidx/compose/foundation/layout/飘花落叶言子哲楪苏兰世;", "foundation-layout"}, k = 1, mv = {2, 1, 0}, xi = 48)
 final class C0615 extends AbstractC1736 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final boolean f1713;
+    public final boolean f1714;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final float f1714;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final float f1715;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final float f1716;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final float f1717;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final float f1718;
+
     public C0615(float f, float f2, float f3, float f4, boolean z) {
-        this.f1717 = f;
-        this.f1715 = f2;
-        this.f1716 = f3;
-        this.f1714 = f4;
-        this.f1713 = z;
+        this.f1718 = f;
+        this.f1716 = f2;
+        this.f1717 = f3;
+        this.f1715 = f4;
+        this.f1714 = z;
     }
 
     public final boolean equals(Object obj) {
@@ -43,33 +43,33 @@ final class C0615 extends AbstractC1736 {
             return false;
         }
         C0615 c0615 = (C0615) obj;
-        return C7892.m13290(this.f1717, c0615.f1717) && C7892.m13290(this.f1715, c0615.f1715) && C7892.m13290(this.f1716, c0615.f1716) && C7892.m13290(this.f1714, c0615.f1714) && this.f1713 == c0615.f1713;
+        return C7893.m13318(this.f1718, c0615.f1718) && C7893.m13318(this.f1716, c0615.f1716) && C7893.m13318(this.f1717, c0615.f1717) && C7893.m13318(this.f1715, c0615.f1715) && this.f1714 == c0615.f1714;
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.f1713) + AbstractC0053.m144(AbstractC0053.m144(AbstractC0053.m144(Float.hashCode(this.f1717) * 31, this.f1715, 31), this.f1716, 31), this.f1714, 31);
+        return Boolean.hashCode(this.f1714) + AbstractC0053.m145(AbstractC0053.m145(AbstractC0053.m145(Float.hashCode(this.f1718) * 31, this.f1716, 31), this.f1717, 31), this.f1715, 31);
     }
 
     @Override // androidx.compose.ui.node.AbstractC1736
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo1095(AbstractC2128 abstractC2128) {
+    public final void mo1096(AbstractC2128 abstractC2128) {
         C0620 c0620 = (C0620) abstractC2128;
-        c0620.f1725 = this.f1717;
-        c0620.f1729 = this.f1715;
-        c0620.f1728 = this.f1716;
+        c0620.f1726 = this.f1718;
+        c0620.f1730 = this.f1716;
+        c0620.f1729 = this.f1717;
+        c0620.f1728 = this.f1715;
         c0620.f1727 = this.f1714;
-        c0620.f1726 = this.f1713;
     }
 
     @Override // androidx.compose.ui.node.AbstractC1736
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final AbstractC2128 mo1096() {
+    public final AbstractC2128 mo1097() {
         C0620 c0620 = new C0620();
-        c0620.f1725 = this.f1717;
-        c0620.f1729 = this.f1715;
-        c0620.f1728 = this.f1716;
+        c0620.f1726 = this.f1718;
+        c0620.f1730 = this.f1716;
+        c0620.f1729 = this.f1717;
+        c0620.f1728 = this.f1715;
         c0620.f1727 = this.f1714;
-        c0620.f1726 = this.f1713;
         return c0620;
     }
 

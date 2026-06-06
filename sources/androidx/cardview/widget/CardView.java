@@ -8,12 +8,12 @@ import android.graphics.Color;
 import android.graphics.Rect;
 import android.util.AttributeSet;
 import android.widget.FrameLayout;
-import com.bumptech.glide.AbstractC3056;
-import kotlin.reflect.jvm.internal.impl.types.C4870;
-import p182.AbstractC7760;
-import p186.C7770;
+import com.bumptech.glide.AbstractC3066;
+import kotlin.reflect.jvm.internal.impl.types.C4871;
+import p182.AbstractC7761;
+import p186.C7771;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CardView extends FrameLayout {
 
@@ -21,7 +21,7 @@ public class CardView extends FrameLayout {
     public static final int[] f868 = {R.attr.colorBackground};
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final C4870 f869;
+    public final C4871 f869;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final Rect f870;
@@ -41,9 +41,9 @@ public class CardView extends FrameLayout {
         Rect rect = new Rect();
         this.f872 = rect;
         this.f870 = new Rect();
-        C4870 c4870 = new C4870(this, 22);
-        this.f869 = c4870;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7760.f21053, i, com.davemorrissey.labs.subscaleview.R.style.CardView);
+        C4871 c4871 = new C4871(this, 22);
+        this.f869 = c4871;
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7761.f21050, i, com.davemorrissey.labs.subscaleview.R.style.CardView);
         if (typedArrayObtainStyledAttributes.hasValue(2)) {
             colorStateListValueOf = typedArrayObtainStyledAttributes.getColorStateList(2);
         } else {
@@ -68,20 +68,20 @@ public class CardView extends FrameLayout {
         typedArrayObtainStyledAttributes.getDimensionPixelSize(0, 0);
         typedArrayObtainStyledAttributes.getDimensionPixelSize(1, 0);
         typedArrayObtainStyledAttributes.recycle();
-        C7770 c7770 = new C7770(colorStateListValueOf, dimension);
-        c4870.f14160 = c7770;
-        setBackgroundDrawable(c7770);
+        C7771 c7771 = new C7771(colorStateListValueOf, dimension);
+        c4871.f14164 = c7771;
+        setBackgroundDrawable(c7771);
         setClipToOutline(true);
         setElevation(dimension2);
-        AbstractC3056.m6702(c4870, dimension3);
+        AbstractC3066.m6846(c4871, dimension3);
     }
 
     public ColorStateList getCardBackgroundColor() {
-        return ((C7770) this.f869.f14160).f21077;
+        return ((C7771) this.f869.f14164).f21074;
     }
 
     public float getCardElevation() {
-        return ((CardView) this.f869.f14161).getElevation();
+        return ((CardView) this.f869.f14165).getElevation();
     }
 
     public int getContentPaddingBottom() {
@@ -101,7 +101,7 @@ public class CardView extends FrameLayout {
     }
 
     public float getMaxCardElevation() {
-        return ((C7770) this.f869.f14160).f21072;
+        return ((C7771) this.f869.f14164).f21069;
     }
 
     public boolean getPreventCornerOverlap() {
@@ -109,7 +109,7 @@ public class CardView extends FrameLayout {
     }
 
     public float getRadius() {
-        return ((C7770) this.f869.f14160).f21076;
+        return ((C7771) this.f869.f14164).f21073;
     }
 
     public boolean getUseCompatPadding() {
@@ -123,22 +123,22 @@ public class CardView extends FrameLayout {
 
     public void setCardBackgroundColor(int i) {
         ColorStateList colorStateListValueOf = ColorStateList.valueOf(i);
-        C7770 c7770 = (C7770) this.f869.f14160;
+        C7771 c7771 = (C7771) this.f869.f14164;
         if (colorStateListValueOf == null) {
-            c7770.getClass();
+            c7771.getClass();
             colorStateListValueOf = ColorStateList.valueOf(0);
         }
-        c7770.f21077 = colorStateListValueOf;
-        c7770.f21075.setColor(colorStateListValueOf.getColorForState(c7770.getState(), c7770.f21077.getDefaultColor()));
-        c7770.invalidateSelf();
+        c7771.f21074 = colorStateListValueOf;
+        c7771.f21072.setColor(colorStateListValueOf.getColorForState(c7771.getState(), c7771.f21074.getDefaultColor()));
+        c7771.invalidateSelf();
     }
 
     public void setCardElevation(float f) {
-        ((CardView) this.f869.f14161).setElevation(f);
+        ((CardView) this.f869.f14165).setElevation(f);
     }
 
     public void setMaxCardElevation(float f) {
-        AbstractC3056.m6702(this.f869, f);
+        AbstractC3066.m6846(this.f869, f);
     }
 
     @Override // android.view.View
@@ -154,38 +154,38 @@ public class CardView extends FrameLayout {
     public void setPreventCornerOverlap(boolean z) {
         if (z != this.f871) {
             this.f871 = z;
-            C4870 c4870 = this.f869;
-            AbstractC3056.m6702(c4870, ((C7770) c4870.f14160).f21072);
+            C4871 c4871 = this.f869;
+            AbstractC3066.m6846(c4871, ((C7771) c4871.f14164).f21069);
         }
     }
 
     public void setRadius(float f) {
-        C7770 c7770 = (C7770) this.f869.f14160;
-        if (f == c7770.f21076) {
+        C7771 c7771 = (C7771) this.f869.f14164;
+        if (f == c7771.f21073) {
             return;
         }
-        c7770.f21076 = f;
-        c7770.m13093(null);
-        c7770.invalidateSelf();
+        c7771.f21073 = f;
+        c7771.m13121(null);
+        c7771.invalidateSelf();
     }
 
     public void setUseCompatPadding(boolean z) {
         if (this.f873 != z) {
             this.f873 = z;
-            C4870 c4870 = this.f869;
-            AbstractC3056.m6702(c4870, ((C7770) c4870.f14160).f21072);
+            C4871 c4871 = this.f869;
+            AbstractC3066.m6846(c4871, ((C7771) c4871.f14164).f21069);
         }
     }
 
     public void setCardBackgroundColor(ColorStateList colorStateList) {
-        C7770 c7770 = (C7770) this.f869.f14160;
+        C7771 c7771 = (C7771) this.f869.f14164;
         if (colorStateList == null) {
-            c7770.getClass();
+            c7771.getClass();
             colorStateList = ColorStateList.valueOf(0);
         }
-        c7770.f21077 = colorStateList;
-        c7770.f21075.setColor(colorStateList.getColorForState(c7770.getState(), c7770.f21077.getDefaultColor()));
-        c7770.invalidateSelf();
+        c7771.f21074 = colorStateList;
+        c7771.f21072.setColor(colorStateList.getColorForState(c7771.getState(), c7771.f21074.getDefaultColor()));
+        c7771.invalidateSelf();
     }
 
     @Override // android.view.View

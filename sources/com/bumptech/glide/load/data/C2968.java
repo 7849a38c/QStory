@@ -1,44 +1,87 @@
 package com.bumptech.glide.load.data;
 
 import android.os.ParcelFileDescriptor;
-import com.bumptech.glide.load.resource.bitmap.C3046;
-import java.nio.ByteBuffer;
+import com.bumptech.glide.load.engine.bitmap_recycle.C2974;
+import com.bumptech.glide.load.resource.bitmap.C3033;
+import java.io.InputStream;
+import java.util.HashMap;
 
-/* JADX INFO: renamed from: com.bumptech.glide.load.data.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.bumptech.glide.load.data.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2968 implements InterfaceC2960 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f9385;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public static final C2969 f9384 = new C2969(0);
 
-    public /* synthetic */ C2968(int i) {
-        this.f9385 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Object f9385;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f9386;
+
+    public C2968(InputStream inputStream, C2974 c2974) {
+        this.f9386 = 3;
+        C3033 c3033 = new C3033(inputStream, c2974);
+        this.f9385 = c3033;
+        c3033.mark(5242880);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public ParcelFileDescriptor m6440() {
+        return ((ParcelFileDescriptorRewinder$InternalRewinder) this.f9385).rewind();
+    }
+
+    @Override // com.bumptech.glide.load.data.InterfaceC2960
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public Object mo6426() {
+        int i = this.f9386;
+        Object obj = this.f9385;
+        switch (i) {
+            case 1:
+                return ((ParcelFileDescriptorRewinder$InternalRewinder) obj).rewind();
+            case 2:
+                return obj;
+            default:
+                C3033 c3033 = (C3033) obj;
+                c3033.reset();
+                return c3033;
+        }
     }
 
     @Override // com.bumptech.glide.load.data.InterfaceC2960
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC2959 mo6370(Object obj) {
-        switch (this.f9385) {
-            case 0:
-                return new C2967(obj);
+    public void mo6427() {
+        switch (this.f9386) {
             case 1:
-                return new C2967((ParcelFileDescriptor) obj);
+            case 2:
+                break;
             default:
-                return new C3046((ByteBuffer) obj, 3);
+                ((C3033) this.f9385).m6548();
+                break;
         }
     }
 
-    @Override // com.bumptech.glide.load.data.InterfaceC2960
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Class mo6371() {
-        switch (this.f9385) {
-            case 0:
-                throw new UnsupportedOperationException("Not implemented");
-            case 1:
-                return ParcelFileDescriptor.class;
-            default:
-                return ByteBuffer.class;
-        }
+    public C2968() {
+        this.f9386 = 0;
+        this.f9385 = new HashMap();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    private final void m6438() {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    private final void m6439() {
+    }
+
+    public C2968(ParcelFileDescriptor parcelFileDescriptor) {
+        this.f9386 = 1;
+        this.f9385 = new ParcelFileDescriptorRewinder$InternalRewinder(parcelFileDescriptor);
+    }
+
+    public C2968(Object obj) {
+        this.f9386 = 2;
+        this.f9385 = obj;
     }
 }

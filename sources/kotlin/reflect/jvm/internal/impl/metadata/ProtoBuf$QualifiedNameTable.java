@@ -4,29 +4,29 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4728;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4707;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4710;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4729;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4708;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4710;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4725;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4709;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4711;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4726;
 import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4723;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6916;
+import p071.C6917;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6916(16);
+public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite implements InterfaceC4700 {
+    public static InterfaceC4699 PARSER = new C6917(16);
     private static final ProtoBuf$QualifiedNameTable defaultInstance;
     private byte memoizedIsInitialized;
     private int memoizedSerializedSize;
     private List<QualifiedName> qualifiedName_;
-    private final AbstractC4709 unknownFields;
+    private final AbstractC4710 unknownFields;
 
     static {
         ProtoBuf$QualifiedNameTable protoBuf$QualifiedNameTable = new ProtoBuf$QualifiedNameTable(true);
@@ -34,26 +34,26 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         protoBuf$QualifiedNameTable.initFields();
     }
 
-    private ProtoBuf$QualifiedNameTable(C4708 c4708, C4725 c4725) {
+    private ProtoBuf$QualifiedNameTable(C4709 c4709, C4726 c4726) {
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
         initFields();
-        C4710 c4710 = new C4710();
-        C4707 c4707M9375 = C4707.m9375(c4710, 1);
+        C4711 c4711 = new C4711();
+        C4708 c4708M9365 = C4708.m9365(c4711, 1);
         boolean z = false;
         boolean z2 = false;
         while (!z) {
             try {
                 try {
-                    int iM9397 = c4708.m9397();
-                    if (iM9397 != 0) {
-                        if (iM9397 == 10) {
+                    int iM9387 = c4709.m9387();
+                    if (iM9387 != 0) {
+                        if (iM9387 == 10) {
                             if (!z2) {
                                 this.qualifiedName_ = new ArrayList();
                                 z2 = true;
                             }
-                            this.qualifiedName_.add((QualifiedName) c4708.m9390(QualifiedName.PARSER, c4725));
-                        } else if (!parseUnknownField(c4708, c4707M9375, c4725, iM9397)) {
+                            this.qualifiedName_.add((QualifiedName) c4709.m9380(QualifiedName.PARSER, c4726));
+                        } else if (!parseUnknownField(c4709, c4708M9365, c4726, iM9387)) {
                         }
                     }
                     z = true;
@@ -62,13 +62,13 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
                         this.qualifiedName_ = Collections.unmodifiableList(this.qualifiedName_);
                     }
                     try {
-                        c4707M9375.m9386();
+                        c4708M9365.m9376();
                     } catch (IOException unused) {
                     } catch (Throwable th2) {
-                        this.unknownFields = c4710.m9413();
+                        this.unknownFields = c4711.m9403();
                         throw th2;
                     }
-                    this.unknownFields = c4710.m9413();
+                    this.unknownFields = c4711.m9403();
                     makeExtensionsImmutable();
                     throw th;
                 }
@@ -82,13 +82,13 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
             this.qualifiedName_ = Collections.unmodifiableList(this.qualifiedName_);
         }
         try {
-            c4707M9375.m9386();
+            c4708M9365.m9376();
         } catch (IOException unused2) {
         } catch (Throwable th3) {
-            this.unknownFields = c4710.m9413();
+            this.unknownFields = c4711.m9403();
             throw th3;
         }
-        this.unknownFields = c4710.m9413();
+        this.unknownFields = c4711.m9403();
         makeExtensionsImmutable();
     }
 
@@ -100,14 +100,14 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         this.qualifiedName_ = Collections.EMPTY_LIST;
     }
 
-    public static C4671 newBuilder() {
-        C4671 c4671 = new C4671();
-        c4671.f13665 = Collections.EMPTY_LIST;
-        return c4671;
+    public static C4672 newBuilder() {
+        C4672 c4672 = new C4672();
+        c4672.f13669 = Collections.EMPTY_LIST;
+        return c4672;
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
-    public InterfaceC4698 getParserForType() {
+    public InterfaceC4699 getParserForType() {
         return PARSER;
     }
 
@@ -119,22 +119,22 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         return this.qualifiedName_.size();
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
     public int getSerializedSize() {
         int i = this.memoizedSerializedSize;
         if (i != -1) {
             return i;
         }
-        int iM9370 = 0;
+        int iM9360 = 0;
         for (int i2 = 0; i2 < this.qualifiedName_.size(); i2++) {
-            iM9370 += C4707.m9370(1, this.qualifiedName_.get(i2));
+            iM9360 += C4708.m9360(1, this.qualifiedName_.get(i2));
         }
-        int size = this.unknownFields.size() + iM9370;
+        int size = this.unknownFields.size() + iM9360;
         this.memoizedSerializedSize = size;
         return size;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -153,18 +153,18 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         return true;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public void writeTo(C4707 c4707) throws IOException {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public void writeTo(C4708 c4708) throws IOException {
         getSerializedSize();
         for (int i = 0; i < this.qualifiedName_.size(); i++) {
-            c4707.m9380(1, this.qualifiedName_.get(i));
+            c4708.m9370(1, this.qualifiedName_.get(i));
         }
-        c4707.m9385(this.unknownFields);
+        c4708.m9375(this.unknownFields);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class QualifiedName extends GeneratedMessageLite implements InterfaceC4699 {
-        public static InterfaceC4698 PARSER = new C4675();
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class QualifiedName extends GeneratedMessageLite implements InterfaceC4700 {
+        public static InterfaceC4699 PARSER = new C4676();
         private static final QualifiedName defaultInstance;
         private int bitField0_;
         private Kind kind_;
@@ -172,15 +172,15 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         private int memoizedSerializedSize;
         private int parentQualifiedName_;
         private int shortName_;
-        private final AbstractC4709 unknownFields;
+        private final AbstractC4710 unknownFields;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-        public enum Kind implements InterfaceC4721 {
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+        public enum Kind implements InterfaceC4722 {
             CLASS(0, 0),
             PACKAGE(1, 1),
             LOCAL(2, 2);
 
-            private static InterfaceC4722 internalValueMap = new C4673();
+            private static InterfaceC4723 internalValueMap = new C4674();
             private final int value;
 
             Kind(int i, int i2) {
@@ -200,7 +200,7 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
                 return LOCAL;
             }
 
-            @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721
+            @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722
             public final int getNumber() {
                 return this.value;
             }
@@ -212,36 +212,36 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
             qualifiedName.initFields();
         }
 
-        private QualifiedName(C4708 c4708, C4725 c4725) {
+        private QualifiedName(C4709 c4709, C4726 c4726) {
             this.memoizedIsInitialized = (byte) -1;
             this.memoizedSerializedSize = -1;
             initFields();
-            C4710 c4710 = new C4710();
-            C4707 c4707M9375 = C4707.m9375(c4710, 1);
+            C4711 c4711 = new C4711();
+            C4708 c4708M9365 = C4708.m9365(c4711, 1);
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iM9397 = c4708.m9397();
-                            if (iM9397 != 0) {
-                                if (iM9397 == 8) {
+                            int iM9387 = c4709.m9387();
+                            if (iM9387 != 0) {
+                                if (iM9387 == 8) {
                                     this.bitField0_ |= 1;
-                                    this.parentQualifiedName_ = c4708.m9407();
-                                } else if (iM9397 == 16) {
+                                    this.parentQualifiedName_ = c4709.m9397();
+                                } else if (iM9387 == 16) {
                                     this.bitField0_ |= 2;
-                                    this.shortName_ = c4708.m9407();
-                                } else if (iM9397 == 24) {
-                                    int iM9407 = c4708.m9407();
-                                    Kind kindValueOf = Kind.valueOf(iM9407);
+                                    this.shortName_ = c4709.m9397();
+                                } else if (iM9387 == 24) {
+                                    int iM9397 = c4709.m9397();
+                                    Kind kindValueOf = Kind.valueOf(iM9397);
                                     if (kindValueOf == null) {
-                                        c4707M9375.m9376(iM9397);
-                                        c4707M9375.m9376(iM9407);
+                                        c4708M9365.m9366(iM9387);
+                                        c4708M9365.m9366(iM9397);
                                     } else {
                                         this.bitField0_ |= 4;
                                         this.kind_ = kindValueOf;
                                     }
-                                } else if (!parseUnknownField(c4708, c4707M9375, c4725, iM9397)) {
+                                } else if (!parseUnknownField(c4709, c4708M9365, c4726, iM9387)) {
                                 }
                             }
                             z = true;
@@ -253,25 +253,25 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
                     }
                 } catch (Throwable th) {
                     try {
-                        c4707M9375.m9386();
+                        c4708M9365.m9376();
                     } catch (IOException unused) {
                     } catch (Throwable th2) {
-                        this.unknownFields = c4710.m9413();
+                        this.unknownFields = c4711.m9403();
                         throw th2;
                     }
-                    this.unknownFields = c4710.m9413();
+                    this.unknownFields = c4711.m9403();
                     makeExtensionsImmutable();
                     throw th;
                 }
             }
             try {
-                c4707M9375.m9386();
+                c4708M9365.m9376();
             } catch (IOException unused2) {
             } catch (Throwable th3) {
-                this.unknownFields = c4710.m9413();
+                this.unknownFields = c4711.m9403();
                 throw th3;
             }
-            this.unknownFields = c4710.m9413();
+            this.unknownFields = c4711.m9403();
             makeExtensionsImmutable();
         }
 
@@ -285,11 +285,11 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
             this.kind_ = Kind.PACKAGE;
         }
 
-        public static C4676 newBuilder() {
-            C4676 c4676 = new C4676();
-            c4676.f13669 = -1;
-            c4676.f13666 = Kind.PACKAGE;
-            return c4676;
+        public static C4677 newBuilder() {
+            C4677 c4677 = new C4677();
+            c4677.f13673 = -1;
+            c4677.f13670 = Kind.PACKAGE;
+            return c4677;
         }
 
         public Kind getKind() {
@@ -301,24 +301,24 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         }
 
         @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
-        public InterfaceC4698 getParserForType() {
+        public InterfaceC4699 getParserForType() {
             return PARSER;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
         public int getSerializedSize() {
             int i = this.memoizedSerializedSize;
             if (i != -1) {
                 return i;
             }
-            int iM9372 = (this.bitField0_ & 1) == 1 ? C4707.m9372(1, this.parentQualifiedName_) : 0;
+            int iM9362 = (this.bitField0_ & 1) == 1 ? C4708.m9362(1, this.parentQualifiedName_) : 0;
             if ((this.bitField0_ & 2) == 2) {
-                iM9372 += C4707.m9372(2, this.shortName_);
+                iM9362 += C4708.m9362(2, this.shortName_);
             }
             if ((this.bitField0_ & 4) == 4) {
-                iM9372 += C4707.m9373(3, this.kind_.getNumber());
+                iM9362 += C4708.m9363(3, this.kind_.getNumber());
             }
-            int size = this.unknownFields.size() + iM9372;
+            int size = this.unknownFields.size() + iM9362;
             this.memoizedSerializedSize = size;
             return size;
         }
@@ -339,7 +339,7 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
             return (this.bitField0_ & 2) == 2;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
         public final boolean isInitialized() {
             byte b = this.memoizedIsInitialized;
             if (b == 1) {
@@ -356,19 +356,19 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
             return false;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-        public void writeTo(C4707 c4707) throws IOException {
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+        public void writeTo(C4708 c4708) throws IOException {
             getSerializedSize();
             if ((this.bitField0_ & 1) == 1) {
-                c4707.m9388(1, this.parentQualifiedName_);
+                c4708.m9378(1, this.parentQualifiedName_);
             }
             if ((this.bitField0_ & 2) == 2) {
-                c4707.m9388(2, this.shortName_);
+                c4708.m9378(2, this.shortName_);
             }
             if ((this.bitField0_ & 4) == 4) {
-                c4707.m9387(3, this.kind_.getNumber());
+                c4708.m9377(3, this.kind_.getNumber());
             }
-            c4707.m9385(this.unknownFields);
+            c4708.m9375(this.unknownFields);
         }
 
         @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
@@ -376,33 +376,33 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
             return defaultInstance;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-        public C4676 newBuilderForType() {
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+        public C4677 newBuilderForType() {
             return newBuilder();
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-        public C4676 toBuilder() {
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+        public C4677 toBuilder() {
             return newBuilder(this);
         }
 
-        public static C4676 newBuilder(QualifiedName qualifiedName) {
-            C4676 c4676NewBuilder = newBuilder();
-            c4676NewBuilder.m9303(qualifiedName);
-            return c4676NewBuilder;
+        public static C4677 newBuilder(QualifiedName qualifiedName) {
+            C4677 c4677NewBuilder = newBuilder();
+            c4677NewBuilder.m9293(qualifiedName);
+            return c4677NewBuilder;
         }
 
-        private QualifiedName(AbstractC4728 abstractC4728) {
-            super(abstractC4728);
+        private QualifiedName(AbstractC4729 abstractC4729) {
+            super(abstractC4729);
             this.memoizedIsInitialized = (byte) -1;
             this.memoizedSerializedSize = -1;
-            this.unknownFields = abstractC4728.f13804;
+            this.unknownFields = abstractC4729.f13808;
         }
 
         private QualifiedName(boolean z) {
             this.memoizedIsInitialized = (byte) -1;
             this.memoizedSerializedSize = -1;
-            this.unknownFields = AbstractC4709.f13770;
+            this.unknownFields = AbstractC4710.f13774;
         }
     }
 
@@ -411,32 +411,32 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         return defaultInstance;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C4671 newBuilderForType() {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public C4672 newBuilderForType() {
         return newBuilder();
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C4671 toBuilder() {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public C4672 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C4671 newBuilder(ProtoBuf$QualifiedNameTable protoBuf$QualifiedNameTable) {
-        C4671 c4671NewBuilder = newBuilder();
-        c4671NewBuilder.m9301(protoBuf$QualifiedNameTable);
-        return c4671NewBuilder;
+    public static C4672 newBuilder(ProtoBuf$QualifiedNameTable protoBuf$QualifiedNameTable) {
+        C4672 c4672NewBuilder = newBuilder();
+        c4672NewBuilder.m9291(protoBuf$QualifiedNameTable);
+        return c4672NewBuilder;
     }
 
-    private ProtoBuf$QualifiedNameTable(AbstractC4728 abstractC4728) {
-        super(abstractC4728);
+    private ProtoBuf$QualifiedNameTable(AbstractC4729 abstractC4729) {
+        super(abstractC4729);
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
-        this.unknownFields = abstractC4728.f13804;
+        this.unknownFields = abstractC4729.f13808;
     }
 
     private ProtoBuf$QualifiedNameTable(boolean z) {
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
-        this.unknownFields = AbstractC4709.f13770;
+        this.unknownFields = AbstractC4710.f13774;
     }
 }

@@ -9,96 +9,96 @@ import androidx.compose.ui.text.C2033;
 import androidx.compose.ui.text.C2035;
 import androidx.compose.ui.text.C2062;
 import androidx.compose.ui.text.C2068;
-import io.ktor.util.C4210;
-import kotlin.C5175;
-import kotlinx.coroutines.AbstractC5398;
+import androidx.window.area.AbstractC2567;
+import io.ktor.util.C4211;
+import kotlin.C5176;
+import kotlinx.coroutines.AbstractC5399;
 import kotlinx.coroutines.CoroutineStart;
-import kotlinx.coroutines.InterfaceC5400;
-import p000.AbstractC6087;
-import p052.InterfaceC6542;
-import p052.InterfaceC6557;
-import p112.C7328;
-import p205.C7905;
+import kotlinx.coroutines.InterfaceC5401;
+import p052.InterfaceC6543;
+import p052.InterfaceC6558;
+import p112.C7329;
+import p205.C7906;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0937 implements InterfaceC6542 {
+public final /* synthetic */ class C0937 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ Object f2652;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final /* synthetic */ Object f2653;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ Object f2654;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f2654;
+    public final /* synthetic */ int f2655;
 
     public /* synthetic */ C0937(Object obj, int i, Object obj2) {
-        this.f2654 = i;
-        this.f2652 = obj;
-        this.f2653 = obj2;
+        this.f2655 = i;
+        this.f2653 = obj;
+        this.f2654 = obj2;
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public final Object invoke() {
         long j;
-        C0963 c0963M1855;
+        C0963 c0963M1865;
         C0943 c0943;
         C2068 c2068;
-        int i = this.f2654;
-        Object obj = this.f2653;
-        Object obj2 = this.f2652;
+        int i = this.f2655;
+        Object obj = this.f2654;
+        Object obj2 = this.f2653;
         switch (i) {
             case 0:
-                AbstractC5398.m10473((InterfaceC5400) obj2, null, CoroutineStart.UNDISPATCHED, new TextFieldSelectionManager_androidKt$addBasicTextFieldTextContextMenuComponents$1$textFieldSuspendItem$1$1((InterfaceC6557) obj, null), 1);
-                return C5175.f14739;
+                AbstractC5399.m10477((InterfaceC5401) obj2, null, CoroutineStart.UNDISPATCHED, new TextFieldSelectionManager_androidKt$addBasicTextFieldTextContextMenuComponents$1$textFieldSuspendItem$1$1((InterfaceC6558) obj, null), 1);
+                return C5176.f14739;
             default:
                 C0882 c0882 = (C0882) obj2;
-                long j2 = ((C7905) ((InterfaceC1395) obj).getValue()).f21882;
-                C7328 c7328M1759 = c0882.m1759();
+                long j2 = ((C7906) ((InterfaceC1395) obj).getValue()).f21879;
+                C7329 c7329M1769 = c0882.m1769();
                 long jFloatToRawIntBits = 9205357640488583168L;
-                if (c7328M1759 != null) {
-                    long j3 = c7328M1759.f19546;
-                    C2068 c2068M1750 = c0882.m1750();
-                    if (c2068M1750 != null && c2068M1750.f6128.length() != 0) {
-                        Handle handle = (Handle) ((AbstractC1347) c0882.f2499).getValue();
-                        int i2 = handle == null ? -1 : AbstractC0932.f2641[handle.ordinal()];
+                if (c7329M1769 != null) {
+                    long j3 = c7329M1769.f19541;
+                    C2068 c2068M1760 = c0882.m1760();
+                    if (c2068M1760 != null && c2068M1760.f6129.length() != 0) {
+                        Handle handle = (Handle) ((AbstractC1347) c0882.f2500).getValue();
+                        int i2 = handle == null ? -1 : AbstractC0932.f2642[handle.ordinal()];
                         if (i2 != -1) {
                             if (i2 == 1 || i2 == 2) {
-                                long j4 = c0882.m1749().f5945;
-                                int i3 = C2035.f6001;
+                                long j4 = c0882.m1759().f5946;
+                                int i3 = C2035.f6002;
                                 j = j4 >> 32;
                             } else {
                                 if (i2 != 3) {
-                                    C4210.m8621();
+                                    C4211.m8611();
                                     return null;
                                 }
-                                long j5 = c0882.m1749().f5945;
-                                int i4 = C2035.f6001;
+                                long j5 = c0882.m1759().f5946;
+                                int i4 = C2035.f6002;
                                 j = j5 & 4294967295L;
                             }
                             int i5 = (int) j;
-                            C0943 c09432 = c0882.f2486;
-                            if (c09432 != null && (c0963M1855 = c09432.m1855()) != null && (c0943 = c0882.f2486) != null && (c2068 = c0943.f2669.f2955) != null) {
-                                c0882.f2488.mo1872(i5);
-                                int iM11420 = AbstractC6087.m11420(i5, 0, c2068.f6128.length());
-                                float fIntBitsToFloat = Float.intBitsToFloat((int) (c0963M1855.m1866(j3) >> 32));
-                                C2033 c2033 = c0963M1855.f2744;
-                                C2062 c2062 = c2033.f5989;
-                                int iM3778 = c2062.m3778(iM11420);
-                                float fM3731 = c2033.m3731(iM3778);
-                                float fM3730 = c2033.m3730(iM3778);
-                                float fM11419 = AbstractC6087.m11419(fIntBitsToFloat, Math.min(fM3731, fM3730), Math.max(fM3731, fM3730));
-                                if (C7905.m13329(j2, 0L) || Math.abs(fIntBitsToFloat - fM11419) <= ((int) (j2 >> 32)) / 2) {
-                                    float fM3776 = c2062.m3776(iM3778);
-                                    jFloatToRawIntBits = (((long) Float.floatToRawIntBits(fM11419)) << 32) | (((long) Float.floatToRawIntBits(((c2062.m3780(iM3778) - fM3776) / 2.0f) + fM3776)) & 4294967295L);
+                            C0943 c09432 = c0882.f2487;
+                            if (c09432 != null && (c0963M1865 = c09432.m1865()) != null && (c0943 = c0882.f2487) != null && (c2068 = c0943.f2670.f2956) != null) {
+                                c0882.f2489.mo1882(i5);
+                                int iM5090 = AbstractC2567.m5090(i5, 0, c2068.f6129.length());
+                                float fIntBitsToFloat = Float.intBitsToFloat((int) (c0963M1865.m1876(j3) >> 32));
+                                C2033 c2033 = c0963M1865.f2745;
+                                C2062 c2062 = c2033.f5990;
+                                int iM3788 = c2062.m3788(iM5090);
+                                float fM3741 = c2033.m3741(iM3788);
+                                float fM3740 = c2033.m3740(iM3788);
+                                float fM5071 = AbstractC2567.m5071(fIntBitsToFloat, Math.min(fM3741, fM3740), Math.max(fM3741, fM3740));
+                                if (C7906.m13357(j2, 0L) || Math.abs(fIntBitsToFloat - fM5071) <= ((int) (j2 >> 32)) / 2) {
+                                    float fM3786 = c2062.m3786(iM3788);
+                                    jFloatToRawIntBits = (((long) Float.floatToRawIntBits(fM5071)) << 32) | (((long) Float.floatToRawIntBits(((c2062.m3790(iM3788) - fM3786) / 2.0f) + fM3786)) & 4294967295L);
                                 }
                             }
                         }
                     }
                 }
-                return new C7328(jFloatToRawIntBits);
+                return new C7329(jFloatToRawIntBits);
         }
     }
 }

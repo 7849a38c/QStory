@@ -1,62 +1,68 @@
 package com.google.android.material.datepicker;
 
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Rect;
 import android.view.View;
-import androidx.recyclerview.widget.AbstractC2484;
-import androidx.recyclerview.widget.AbstractC2533;
-import androidx.recyclerview.widget.C2452;
-import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.appcompat.widget.C0191;
+import androidx.core.util.C2187;
+import androidx.recyclerview.widget.AbstractC2537;
+import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
+import java.util.Calendar;
 
-/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3141 extends AbstractC2533 {
+public final class C3141 extends AbstractC2537 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ MaterialCalendar f10359;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final /* synthetic */ MaterialCalendar f10361;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ C3113 f10360;
+    public final Calendar f10363 = AbstractC3121.m7135(null);
 
-    public C3141(MaterialCalendar materialCalendar, C3113 c3113) {
-        this.f10359 = materialCalendar;
-        this.f10360 = c3113;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Calendar f10362 = AbstractC3121.m7135(null);
+
+    public C3141(MaterialCalendar materialCalendar) {
+        this.f10361 = materialCalendar;
     }
 
-    @Override // androidx.recyclerview.widget.AbstractC2533
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo4888(RecyclerView recyclerView, int i, int i2) {
-        MaterialCalendar materialCalendar = this.f10359;
-        RecyclerView recyclerView2 = materialCalendar.f10252;
-        int iM4636 = i < 0 ? ((LinearLayoutManager) recyclerView2.getLayoutManager()).m4636() : ((LinearLayoutManager) recyclerView2.getLayoutManager()).m4637();
-        C2452 c2452 = materialCalendar.f10246;
-        C3113 c3113 = this.f10360;
-        if (c2452 == null) {
-            materialCalendar.f10253 = c3113.m7133(iM4636);
-        }
-        materialCalendar.f10248.setText(c3113.m7133(iM4636).m7130());
-        materialCalendar.m7116(iM4636);
-    }
-
-    @Override // androidx.recyclerview.widget.AbstractC2533
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo4889(RecyclerView recyclerView, int i) {
-        MaterialCalendar materialCalendar;
-        C2452 c2452;
-        if (i != 0 || (c2452 = (materialCalendar = this.f10359).f10246) == null) {
-            return;
-        }
-        View viewMo4809 = c2452.mo4809((LinearLayoutManager) materialCalendar.f10252.getLayoutManager());
-        if (viewMo4809 != null) {
-            AbstractC2484 abstractC2484M4679 = RecyclerView.m4679(viewMo4809);
-            int absoluteAdapterPosition = abstractC2484M4679 != null ? abstractC2484M4679.getAbsoluteAdapterPosition() : -1;
-            if (absoluteAdapterPosition != -1) {
-                C3113 c3113 = this.f10360;
-                materialCalendar.f10253 = c3113.m7133(absoluteAdapterPosition);
-                materialCalendar.f10248.setText(c3113.m7133(absoluteAdapterPosition).m7130());
-                materialCalendar.m7116(absoluteAdapterPosition);
+    @Override // androidx.recyclerview.widget.AbstractC2537
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final void mo4888(Canvas canvas, RecyclerView recyclerView) {
+        if ((recyclerView.getAdapter() instanceof C3112) && (recyclerView.getLayoutManager() instanceof GridLayoutManager)) {
+            C3112 c3112 = (C3112) recyclerView.getAdapter();
+            GridLayoutManager gridLayoutManager = (GridLayoutManager) recyclerView.getLayoutManager();
+            MaterialCalendar materialCalendar = this.f10361;
+            for (C2187 c2187 : materialCalendar.f10260.mo7101()) {
+                Object obj = c2187.f6460;
+                Object obj2 = c2187.f6459;
+                if (obj != null && obj2 != null) {
+                    long jLongValue = ((Long) obj).longValue();
+                    Calendar calendar = this.f10363;
+                    calendar.setTimeInMillis(jLongValue);
+                    long jLongValue2 = ((Long) obj2).longValue();
+                    Calendar calendar2 = this.f10362;
+                    calendar2.setTimeInMillis(jLongValue2);
+                    int i = calendar.get(1) - c3112.f10280.f10263.f10240.f10272;
+                    int i2 = calendar2.get(1) - c3112.f10280.f10263.f10240.f10272;
+                    View viewMo4644 = gridLayoutManager.mo4644(i);
+                    View viewMo46442 = gridLayoutManager.mo4644(i2);
+                    int i3 = gridLayoutManager.f7142;
+                    int i4 = i / i3;
+                    int i5 = i2 / i3;
+                    for (int i6 = i4; i6 <= i5; i6++) {
+                        View viewMo46443 = gridLayoutManager.mo4644(gridLayoutManager.f7142 * i6);
+                        if (viewMo46443 != null) {
+                            int top2 = viewMo46443.getTop() + ((Rect) ((C0191) materialCalendar.f10255.f7459).f749).top;
+                            int bottom = viewMo46443.getBottom() - ((Rect) ((C0191) materialCalendar.f10255.f7459).f749).bottom;
+                            canvas.drawRect((i6 != i4 || viewMo4644 == null) ? 0 : (viewMo4644.getWidth() / 2) + viewMo4644.getLeft(), top2, (i6 != i5 || viewMo46442 == null) ? recyclerView.getWidth() : (viewMo46442.getWidth() / 2) + viewMo46442.getLeft(), bottom, (Paint) materialCalendar.f10255.f7463);
+                        }
+                    }
+                }
             }
         }
-        materialCalendar.m7117();
     }
 }

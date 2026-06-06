@@ -2,16 +2,16 @@ package com.typesafe.config.impl;
 
 import com.typesafe.config.ConfigValueType;
 import java.io.Serializable;
-import p250.InterfaceC8160;
+import p250.InterfaceC8161;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class ConfigDouble extends ConfigNumber implements Serializable {
     private static final long serialVersionUID = 2;
     private final double value;
 
-    public ConfigDouble(InterfaceC8160 interfaceC8160, double d, String str) {
-        super(interfaceC8160, str);
+    public ConfigDouble(InterfaceC8161 interfaceC8161, double d, String str) {
+        super(interfaceC8161, str);
         this.value = d;
     }
 
@@ -29,23 +29,23 @@ final class ConfigDouble extends ConfigNumber implements Serializable {
         return (long) this.value;
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
-    public ConfigDouble newCopy(InterfaceC8160 interfaceC8160) {
-        return new ConfigDouble(interfaceC8160, this.value, this.originalText);
+    @Override // com.typesafe.config.impl.AbstractC3843
+    public ConfigDouble newCopy(InterfaceC8161 interfaceC8161) {
+        return new ConfigDouble(interfaceC8161, this.value, this.originalText);
     }
 
-    @Override // com.typesafe.config.impl.ConfigNumber, com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.ConfigNumber, com.typesafe.config.impl.AbstractC3843
     public String transformToString() {
         String strTransformToString = super.transformToString();
         return strTransformToString == null ? Double.toString(this.value) : strTransformToString;
     }
 
-    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8166
+    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8167
     public Double unwrapped() {
         return Double.valueOf(this.value);
     }
 
-    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8166
+    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8167
     public ConfigValueType valueType() {
         return ConfigValueType.NUMBER;
     }

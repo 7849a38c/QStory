@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstArray;
 import com.android.dx.rop.cst.CstLiteralBits;
@@ -16,9 +16,9 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Iterator;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ClassDataItem extends OffsettedItem {
     private final ArrayList<EncodedMethod> directMethods;
@@ -33,7 +33,7 @@ public final class ClassDataItem extends OffsettedItem {
     public ClassDataItem(CstType cstType) {
         super(1, -1);
         if (cstType == null) {
-            C2632.m5298("thisClass == null");
+            C2633.m5343("thisClass == null");
             throw null;
         }
         this.thisClass = cstType;
@@ -154,7 +154,7 @@ public final class ClassDataItem extends OffsettedItem {
         if (encodedMethod != null) {
             this.directMethods.add(encodedMethod);
         } else {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
         }
     }
 
@@ -162,15 +162,15 @@ public final class ClassDataItem extends OffsettedItem {
         if (encodedField != null) {
             this.instanceFields.add(encodedField);
         } else {
-            C2632.m5298("field == null");
+            C2633.m5343("field == null");
         }
     }
 
     public void addStaticField(EncodedField encodedField, Constant constant) {
         if (encodedField == null) {
-            C2632.m5298("field == null");
+            C2633.m5343("field == null");
         } else if (this.staticValuesConstant != null) {
-            C5919.m11247("static fields already sorted");
+            C5925.m11308("static fields already sorted");
         } else {
             this.staticFields.add(encodedField);
             this.staticValues.put(encodedField, constant);
@@ -181,7 +181,7 @@ public final class ClassDataItem extends OffsettedItem {
         if (encodedMethod != null) {
             this.virtualMethods.add(encodedMethod);
         } else {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
         }
     }
 
@@ -189,15 +189,15 @@ public final class ClassDataItem extends OffsettedItem {
         PrintWriter printWriterPrintWriterFor = Writers.printWriterFor(writer);
         int size = this.staticFields.size();
         for (int i = 0; i < size; i++) {
-            StringBuilder sbM148 = AbstractC0053.m148(i, "  sfields[", "]: ");
-            sbM148.append(this.staticFields.get(i));
-            printWriterPrintWriterFor.println(sbM148.toString());
+            StringBuilder sbM150 = AbstractC0053.m150(i, "  sfields[", "]: ");
+            sbM150.append(this.staticFields.get(i));
+            printWriterPrintWriterFor.println(sbM150.toString());
         }
         int size2 = this.instanceFields.size();
         for (int i2 = 0; i2 < size2; i2++) {
-            StringBuilder sbM1482 = AbstractC0053.m148(i2, "  ifields[", "]: ");
-            sbM1482.append(this.instanceFields.get(i2));
-            printWriterPrintWriterFor.println(sbM1482.toString());
+            StringBuilder sbM1502 = AbstractC0053.m150(i2, "  ifields[", "]: ");
+            sbM1502.append(this.instanceFields.get(i2));
+            printWriterPrintWriterFor.println(sbM1502.toString());
         }
         int size3 = this.directMethods.size();
         for (int i3 = 0; i3 < size3; i3++) {

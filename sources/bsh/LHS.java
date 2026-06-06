@@ -8,11 +8,11 @@ import java.lang.reflect.Modifier;
 import java.util.Map;
 import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
-import p281.C8371;
+import p281.C8372;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class LHS implements InterfaceC2614, Serializable {
+class LHS implements InterfaceC2615, Serializable {
     static final int FIELD = 1;
     static final int INDEX = 3;
     static final int LOOSETYPE_FIELD = 5;
@@ -21,7 +21,7 @@ class LHS implements InterfaceC2614, Serializable {
     static final int PROPERTY = 2;
     static final int VARIABLE = 0;
     private static final long serialVersionUID = 1;
-    AbstractC2624 field;
+    AbstractC2625 field;
     int index;
     boolean localVar;
     NameSpace nameSpace;
@@ -31,16 +31,16 @@ class LHS implements InterfaceC2614, Serializable {
     Variable var;
     String varName;
 
-    public LHS(Object obj, AbstractC2624 abstractC2624) {
+    public LHS(Object obj, AbstractC2625 abstractC2625) {
         if (obj == null) {
-            C2632.m5298("constructed empty LHS");
+            C2633.m5343("constructed empty LHS");
             throw null;
         }
         this.type = 1;
         this.object = obj;
-        this.field = abstractC2624;
-        if (abstractC2624 != null) {
-            this.varName = abstractC2624.f7878;
+        this.field = abstractC2625;
+        if (abstractC2625 != null) {
+            this.varName = abstractC2625.f7880;
         }
     }
 
@@ -51,16 +51,16 @@ class LHS implements InterfaceC2614, Serializable {
         }
         if (i == 1) {
             try {
-                AbstractC2624 abstractC2624 = this.field;
-                Objects.requireNonNull(abstractC2624, "get value, field cannot be null");
-                return abstractC2624.mo5272(this.object, new Object[0]);
+                AbstractC2625 abstractC2625 = this.field;
+                Objects.requireNonNull(abstractC2625, "get value, field cannot be null");
+                return abstractC2625.mo5317(this.object, new Object[0]);
             } catch (ReflectiveOperationException e) {
                 throw new UtilEvalError("Can't read field: " + this.field, e);
             }
         }
         if (i == 2) {
             try {
-                return AbstractC2666.m5407(this.object, this.propName);
+                return AbstractC2667.m5452(this.object, this.propName);
             } catch (ReflectError e2) {
                 Interpreter.debug(e2.getMessage());
                 throw new UtilEvalError("No such property: " + this.propName, e2);
@@ -70,11 +70,11 @@ class LHS implements InterfaceC2614, Serializable {
             if (i == 5) {
                 return this.nameSpace.getVariable(this.varName);
             }
-            C2632.m5297("LHS type");
+            C2633.m5342("LHS type");
             return null;
         }
         try {
-            return AbstractC2628.m5275(this.index, this.object);
+            return AbstractC2629.m5320(this.index, this.object);
         } catch (Exception e3) {
             throw new UtilEvalError("Array access: " + e3, e3);
         }
@@ -91,18 +91,18 @@ class LHS implements InterfaceC2614, Serializable {
         if (obj2 instanceof Class) {
             cls = (Class) obj2;
         }
-        C2655 c2655 = (C2655) C2659.f7958.m13853(cls);
+        C2656 c2656 = (C2656) C2660.f7960.m13870(cls);
         String str = this.varName;
-        ConcurrentHashMap concurrentHashMap = c2655.f7946;
-        this.field = !concurrentHashMap.containsKey(str) ? null : (AbstractC2624) concurrentHashMap.get(str);
+        ConcurrentHashMap concurrentHashMap = c2656.f7948;
+        this.field = !concurrentHashMap.containsKey(str) ? null : (AbstractC2625) concurrentHashMap.get(str);
     }
 
     private synchronized void writeObject(ObjectOutputStream objectOutputStream) {
         try {
-            AbstractC2624 abstractC2624 = this.field;
-            if (abstractC2624 != null) {
-                this.object = abstractC2624.f7883;
-                this.varName = abstractC2624.f7878;
+            AbstractC2625 abstractC2625 = this.field;
+            if (abstractC2625 != null) {
+                this.object = abstractC2625.f7885;
+                this.varName = abstractC2625.f7880;
                 this.field = null;
             }
             objectOutputStream.defaultWriteObject();
@@ -126,21 +126,21 @@ class LHS implements InterfaceC2614, Serializable {
         }
         if (i == 1) {
             try {
-                AbstractC2624 abstractC2624 = this.field;
-                Object[] objArr = AbstractC2666.f8000;
-                if (Modifier.isStatic(abstractC2624.getModifiers())) {
-                    C8371 c8371 = Interpreter.mainSecurityGuard;
-                    AbstractC2624 abstractC26242 = this.field;
-                    c8371.m13860(abstractC26242.f7883, abstractC26242.f7878, obj);
+                AbstractC2625 abstractC2625 = this.field;
+                Object[] objArr = AbstractC2667.f8002;
+                if (Modifier.isStatic(abstractC2625.getModifiers())) {
+                    C8372 c8372 = Interpreter.mainSecurityGuard;
+                    AbstractC2625 abstractC26252 = this.field;
+                    c8372.m13877(abstractC26252.f7885, abstractC26252.f7880, obj);
                 } else {
-                    Interpreter.mainSecurityGuard.m13854(this.object, this.field.f7878, obj);
+                    Interpreter.mainSecurityGuard.m13871(this.object, this.field.f7880, obj);
                 }
-                AbstractC2624 abstractC26243 = this.field;
-                Objects.requireNonNull(abstractC26243, "assign value, field cannot be null");
-                abstractC26243.mo5272(this.object, obj);
+                AbstractC2625 abstractC26253 = this.field;
+                Objects.requireNonNull(abstractC26253, "assign value, field cannot be null");
+                abstractC26253.mo5317(this.object, obj);
                 return getValueImpl();
             } catch (ReflectiveOperationException e) {
-                throw new UtilEvalError("LHS (" + this.field.f7878 + ") can't access field: " + e, e);
+                throw new UtilEvalError("LHS (" + this.field.f7880 + ") can't access field: " + e, e);
             }
         }
         if (i == 2) {
@@ -149,12 +149,12 @@ class LHS implements InterfaceC2614, Serializable {
                 boolean z3 = obj2 instanceof String;
                 Object obj3 = this.object;
                 if (!z3) {
-                    return AbstractC2666.m5391(obj3, obj2, obj);
+                    return AbstractC2667.m5436(obj3, obj2, obj);
                 }
                 String str2 = (String) obj2;
-                Object[] objArr2 = AbstractC2666.f8000;
-                Map map = AbstractC2661.f7970;
-                return ((obj3 instanceof Map.Entry) && (str2.equals("val") || str2.equals("value"))) ? ((Map.Entry) obj3).setValue(obj) : AbstractC2666.m5391(obj3, str2, obj);
+                Object[] objArr2 = AbstractC2667.f8002;
+                Map map = AbstractC2662.f7972;
+                return ((obj3 instanceof Map.Entry) && (str2.equals("val") || str2.equals("value"))) ? ((Map.Entry) obj3).setValue(obj) : AbstractC2667.m5436(obj3, str2, obj);
             } catch (ReflectError e2) {
                 Interpreter.debug("Assignment: " + e2.getMessage());
                 throw new UtilEvalError("No such property: " + this.propName, e2);
@@ -166,7 +166,7 @@ class LHS implements InterfaceC2614, Serializable {
                     Object obj4 = this.object;
                     return obj4 instanceof Map.Entry ? ((Map.Entry) obj4).setValue(obj) : new Types$MapEntry(this.object, obj);
                 }
-                C2632.m5297("unknown lhs type");
+                C2633.m5342("unknown lhs type");
                 return null;
             }
             Modifiers modifiers = new Modifiers(3);
@@ -174,17 +174,17 @@ class LHS implements InterfaceC2614, Serializable {
             if (this.nameSpace.isInterface) {
                 modifiers.setConstant();
             }
-            this.nameSpace.setTypedVariable(this.varName, AbstractC2661.m5350(obj, false), obj, modifiers);
+            this.nameSpace.setTypedVariable(this.varName, AbstractC2662.m5395(obj, false), obj, modifiers);
             return obj;
         }
         try {
             if (this.object.getClass().isArray() && obj != null) {
                 try {
-                    obj = AbstractC2661.m5328(obj, AbstractC2661.m5331(this.object.getClass()), 1);
+                    obj = AbstractC2662.m5373(obj, AbstractC2662.m5376(this.object.getClass()), 1);
                 } catch (Exception unused) {
                 }
             }
-            AbstractC2628.m5281(this.object, this.index, obj);
+            AbstractC2629.m5326(this.object, this.index, obj);
             return obj;
         } catch (UtilTargetError e3) {
             if (!IndexOutOfBoundsException.class.isAssignableFrom(e3.getCause().getClass())) {
@@ -197,24 +197,24 @@ class LHS implements InterfaceC2614, Serializable {
     }
 
     public String getName() {
-        AbstractC2624 abstractC2624 = this.field;
-        if (abstractC2624 != null) {
-            return abstractC2624.f7878;
+        AbstractC2625 abstractC2625 = this.field;
+        if (abstractC2625 != null) {
+            return abstractC2625.f7880;
         }
         Variable variable = this.var;
         return variable != null ? variable.getName() : this.varName;
     }
 
     public Class<?> getType() {
-        AbstractC2624 abstractC2624 = this.field;
-        if (abstractC2624 != null) {
-            return abstractC2624.mo5251();
+        AbstractC2625 abstractC2625 = this.field;
+        if (abstractC2625 != null) {
+            return abstractC2625.mo5296();
         }
         if (getVariable() != null) {
             return this.var.getType();
         }
         try {
-            return AbstractC2661.m5350(getValueImpl(), false);
+            return AbstractC2662.m5395(getValueImpl(), false);
         } catch (UtilEvalError unused) {
             return null;
         }
@@ -222,16 +222,16 @@ class LHS implements InterfaceC2614, Serializable {
 
     public Object getValue() {
         if (this.type == 1) {
-            AbstractC2624 abstractC2624 = this.field;
-            Object[] objArr = AbstractC2666.f8000;
-            if (Modifier.isStatic(abstractC2624.getModifiers())) {
-                C8371 c8371 = Interpreter.mainSecurityGuard;
-                AbstractC2624 abstractC26242 = this.field;
-                c8371.m13857(abstractC26242.f7883, abstractC26242.f7878);
+            AbstractC2625 abstractC2625 = this.field;
+            Object[] objArr = AbstractC2667.f8002;
+            if (Modifier.isStatic(abstractC2625.getModifiers())) {
+                C8372 c8372 = Interpreter.mainSecurityGuard;
+                AbstractC2625 abstractC26252 = this.field;
+                c8372.m13874(abstractC26252.f7885, abstractC26252.f7880);
             } else {
-                C8371 c83712 = Interpreter.mainSecurityGuard;
-                String str = this.field.f7878;
-                c83712.m13858();
+                C8372 c83722 = Interpreter.mainSecurityGuard;
+                String str = this.field.f7880;
+                c83722.m13875();
             }
         }
         return getValueImpl();
@@ -246,44 +246,44 @@ class LHS implements InterfaceC2614, Serializable {
         Variable variableImpl = null;
         if (nameSpace != null) {
             String name = getName();
-            Object[] objArr = AbstractC2666.f8000;
+            Object[] objArr = AbstractC2667.f8002;
             try {
                 variableImpl = nameSpace.getVariableImpl(name, false);
             } catch (Exception unused) {
             }
             this.var = variableImpl;
         } else if (isStatic()) {
-            boolean zM5387 = AbstractC2666.m5387(this.field.f7883);
-            AbstractC2624 abstractC2624 = this.field;
-            if (zM5387) {
-                Class cls = abstractC2624.f7883;
+            boolean zM5432 = AbstractC2667.m5432(this.field.f7885);
+            AbstractC2625 abstractC2625 = this.field;
+            if (zM5432) {
+                Class cls = abstractC2625.f7885;
                 String name2 = getName();
-                NameSpace nameSpaceM5400 = AbstractC2666.m5400(cls);
-                if (nameSpaceM5400 != null) {
+                NameSpace nameSpaceM5445 = AbstractC2667.m5445(cls);
+                if (nameSpaceM5445 != null) {
                     try {
-                        variableImpl = nameSpaceM5400.getVariableImpl(name2, false);
+                        variableImpl = nameSpaceM5445.getVariableImpl(name2, false);
                     } catch (Exception unused2) {
                     }
                 }
                 this.var = variableImpl;
             } else {
-                this.var = new Variable(abstractC2624.f7878, (Class<?>) abstractC2624.mo5251(), this);
+                this.var = new Variable(abstractC2625.f7880, (Class<?>) abstractC2625.mo5296(), this);
             }
-        } else if (AbstractC2666.m5387(this.object.getClass())) {
+        } else if (AbstractC2667.m5432(this.object.getClass())) {
             Object obj = this.object;
             String name3 = getName();
-            NameSpace nameSpaceM5399 = AbstractC2666.m5399(obj);
-            if (nameSpaceM5399 != null) {
+            NameSpace nameSpaceM5444 = AbstractC2667.m5444(obj);
+            if (nameSpaceM5444 != null) {
                 try {
-                    variableImpl = nameSpaceM5399.getVariableImpl(name3, false);
+                    variableImpl = nameSpaceM5444.getVariableImpl(name3, false);
                 } catch (Exception unused3) {
                 }
             }
             this.var = variableImpl;
         } else {
-            AbstractC2624 abstractC26242 = this.field;
-            if (abstractC26242 != null) {
-                this.var = new Variable(abstractC26242.f7878, (Class<?>) abstractC26242.mo5251(), this);
+            AbstractC2625 abstractC26252 = this.field;
+            if (abstractC26252 != null) {
+                this.var = new Variable(abstractC26252.f7880, (Class<?>) abstractC26252.mo5296(), this);
             }
         }
         return this.var;
@@ -297,9 +297,9 @@ class LHS implements InterfaceC2614, Serializable {
     }
 
     public boolean isStatic() {
-        AbstractC2624 abstractC2624 = this.field;
-        if (abstractC2624 != null) {
-            return abstractC2624.mo5268();
+        AbstractC2625 abstractC2625 = this.field;
+        if (abstractC2625 != null) {
+            return abstractC2625.mo5313();
         }
         Variable variable = this.var;
         if (variable == null) {
@@ -314,7 +314,7 @@ class LHS implements InterfaceC2614, Serializable {
         StringBuilder sb = new StringBuilder("LHS: ");
         String str3 = "";
         if (this.field != null) {
-            str = "field = " + this.field.f7879;
+            str = "field = " + this.field.f7881;
         } else {
             str = "";
         }
@@ -338,11 +338,11 @@ class LHS implements InterfaceC2614, Serializable {
         this.nameSpace = nameSpace;
     }
 
-    public LHS(AbstractC2624 abstractC2624) {
+    public LHS(AbstractC2625 abstractC2625) {
         this.type = 1;
-        this.object = abstractC2624.f7883;
-        this.field = abstractC2624;
-        this.varName = abstractC2624.f7878;
+        this.object = abstractC2625.f7885;
+        this.field = abstractC2625;
+        this.varName = abstractC2625.f7880;
     }
 
     public LHS(NameSpace nameSpace, String str, boolean z) {
@@ -359,7 +359,7 @@ class LHS implements InterfaceC2614, Serializable {
             this.propName = obj2;
             return;
         }
-        C2632.m5298("constructed empty LHS");
+        C2633.m5343("constructed empty LHS");
         throw null;
     }
 

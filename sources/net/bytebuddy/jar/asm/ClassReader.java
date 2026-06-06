@@ -24,10 +24,10 @@ import java.io.InputStream;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ClassReader {
     static final int EXPAND_ASM_INSNS = 256;
@@ -70,7 +70,7 @@ public class ClassReader {
         L14:
             short r10 = r10.readShort(r13)
             java.lang.String r10 = stringConcat$0(r10)
-            top.suzhelan.qstory.hook.item.C5919.m11249(r10)
+            top.suzhelan.qstory.hook.item.C5925.m11310(r10)
             r10 = 0
             throw r10
         L21:
@@ -119,7 +119,7 @@ public class ClassReader {
                 default: goto L47;
             }
         L47:
-            top.suzhelan.qstory.hook.item.C5919.m11245()
+            top.suzhelan.qstory.hook.item.C5925.m11306()
             r10 = 0
             throw r10
         L4c:
@@ -271,7 +271,7 @@ public class ClassReader {
 
     private Attribute readAttribute(Attribute[] attributeArr, String str, int i, int i2, char[] cArr, int i3, Label[] labelArr) {
         if (i2 > this.classFileBuffer.length - i) {
-            C5919.m11245();
+            C5925.m11306();
             return null;
         }
         for (Attribute attribute : attributeArr) {
@@ -301,7 +301,7 @@ public class ClassReader {
             }
             firstAttributeOffset = i3 + i2;
         }
-        C5919.m11245();
+        C5925.m11306();
         return null;
     }
 
@@ -501,7 +501,7 @@ public class ClassReader {
                     case 68:
                         break;
                     default:
-                        C5919.m11245();
+                        C5925.m11306();
                         return 0;
                 }
             }
@@ -1243,7 +1243,7 @@ public class ClassReader {
             context.currentFrameStackCount = 1;
         } else {
             if (i2 < 247) {
-                C5919.m11245();
+                C5925.m11306();
                 return 0;
             }
             int unsignedShort = readUnsignedShort(verificationTypeInfo);
@@ -1307,7 +1307,7 @@ public class ClassReader {
 
     private static byte[] readStream(InputStream inputStream, boolean z) throws IOException {
         if (inputStream == null) {
-            C5919.m11246("Class not found");
+            C5925.m11307("Class not found");
             return null;
         }
         int iComputeBufferSize = computeBufferSize(inputStream);
@@ -1398,7 +1398,7 @@ public class ClassReader {
                 default: goto L14;
             }
         L14:
-            top.suzhelan.qstory.hook.item.C5919.m11245()
+            top.suzhelan.qstory.hook.item.C5925.m11306()
             return r4
         L18:
             r1 = -16776961(0xffffffffff0000ff, float:-1.7014636E38)
@@ -1521,7 +1521,7 @@ public class ClassReader {
                 default: goto L24;
             }
         L24:
-            top.suzhelan.qstory.hook.item.C5919.m11245()
+            top.suzhelan.qstory.hook.item.C5925.m11306()
             return r10
         L28:
             int r1 = r1 + 4
@@ -1558,7 +1558,7 @@ public class ClassReader {
             byte[] r8 = r14.classFileBuffer
             r10.<init>(r8, r1)
         L65:
-            int r1 = p007.AbstractC6136.m11541(r9, r5, r12, r1)
+            int r1 = p009.AbstractC6183.m11574(r9, r5, r12, r1)
             java.lang.String r8 = r14.readUTF8(r1, r2)
             int r1 = r1 + r5
             r7 = r7 & (-256(0xffffffffffffff00, float:NaN))
@@ -1569,7 +1569,7 @@ public class ClassReader {
         L7b:
             r11 = r18
             r7 = 3
-            int r1 = p007.AbstractC6136.m11541(r9, r5, r7, r1)
+            int r1 = p009.AbstractC6183.m11574(r9, r5, r7, r1)
             int r1 = r14.readElementValues(r10, r1, r12, r2)
         L86:
             int r6 = r6 + 1
@@ -1640,14 +1640,14 @@ public class ClassReader {
                 objArr[i2] = createLabel(readUnsignedShort(i3), labelArr);
                 break;
             default:
-                C5919.m11245();
+                C5925.m11306();
                 return 0;
         }
         return i + 3;
     }
 
     private static /* synthetic */ String stringConcat$0(short s) {
-        return AbstractC6136.m11556(s, "Unsupported class file major version ");
+        return AbstractC6183.m11588(s, "Unsupported class file major version ");
     }
 
     private static /* synthetic */ String stringConcat$1(String str) {
@@ -1753,7 +1753,7 @@ public class ClassReader {
                             i5 = unsignedShort | 4096;
                         } else if (AttSourceDebugExtension.ATTRIBUTE_NAME.equals(utf83)) {
                             if (i21 > this.classFileBuffer.length - i22) {
-                                C5919.m11245();
+                                C5925.m11306();
                                 return;
                             }
                             utf = readUtf(i22, i21, new char[i21]);
@@ -2116,7 +2116,7 @@ public class ClassReader {
                     case 17:
                         return readConstantDynamic(i, cArr);
                     default:
-                        C5919.m11245();
+                        C5925.m11306();
                         return null;
                 }
         }

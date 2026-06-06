@@ -1,120 +1,99 @@
 package p087;
 
+import androidx.core.view.C2268;
+import com.bumptech.glide.AbstractC3057;
+import java.lang.reflect.Array;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
 import java.util.List;
-import java.util.Set;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p091.InterfaceC7190;
+import kotlin.reflect.InterfaceC5093;
+import p089.InterfaceC7184;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7140 implements InterfaceC7190, InterfaceC7119 {
+public final class C7140 extends AbstractC7114 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Set f19100;
+    public final C7104 f19093;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f19101;
+    public final InterfaceC5093 f19094;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC7190 f19102;
-
-    public C7140(InterfaceC7190 interfaceC7190) {
-        interfaceC7190.getClass();
-        this.f19102 = interfaceC7190;
-        this.f19101 = interfaceC7190.mo12355() + '?';
-        this.f19100 = AbstractC7143.m12388(interfaceC7190);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C7140(InterfaceC5093 interfaceC5093, InterfaceC7184 interfaceC7184) {
+        super(interfaceC7184);
+        interfaceC7184.getClass();
+        this.f19094 = interfaceC5093;
+        InterfaceC7191 descriptor = interfaceC7184.getDescriptor();
+        descriptor.getClass();
+        this.f19093 = new C7104(descriptor, 0);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof C7140) {
-            return AbstractC4394.m8917(this.f19102, ((C7140) obj).f19102);
-        }
-        return false;
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        return this.f19093;
     }
 
-    @Override // p091.InterfaceC7190
-    public final List getAnnotations() {
-        return this.f19102.getAnnotations();
-    }
-
-    @Override // p091.InterfaceC7190
-    public final AbstractC4921 getKind() {
-        return this.f19102.getKind();
-    }
-
-    public final int hashCode() {
-        return this.f19102.hashCode() * 31;
-    }
-
-    @Override // p091.InterfaceC7190
-    public final boolean isInline() {
-        return this.f19102.isInline();
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder();
-        sb.append(this.f19102);
-        sb.append('?');
-        return sb.toString();
-    }
-
-    @Override // p091.InterfaceC7190
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo12352(int i) {
-        return this.f19102.mo12352(i);
-    }
-
-    @Override // p091.InterfaceC7190
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final int mo12353() {
-        return this.f19102.mo12353();
-    }
-
-    @Override // p091.InterfaceC7190
+    @Override // p087.AbstractC7105
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final int mo12354(String str) {
-        str.getClass();
-        return this.f19102.mo12354(str);
+    public final int mo12390(Object obj) {
+        Object[] objArr = (Object[]) obj;
+        objArr.getClass();
+        return objArr.length;
     }
 
-    @Override // p091.InterfaceC7190
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean mo12383() {
-        return true;
+    @Override // p087.AbstractC7105
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final Iterator mo12397(Object obj) {
+        Object[] objArr = (Object[]) obj;
+        objArr.getClass();
+        return new C2268(objArr);
     }
 
-    @Override // p087.InterfaceC7119
+    @Override // p087.AbstractC7105
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Set mo12378() {
-        return this.f19100;
+    public final int mo12398(Object obj) {
+        ArrayList arrayList = (ArrayList) obj;
+        arrayList.getClass();
+        return arrayList.size();
     }
 
-    @Override // p091.InterfaceC7190
+    @Override // p087.AbstractC7105
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final String mo12355() {
-        return this.f19101;
+    public final Object mo12399() {
+        return new ArrayList();
     }
 
-    @Override // p091.InterfaceC7190
+    @Override // p087.AbstractC7105
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final InterfaceC7190 mo12356(int i) {
-        return this.f19102.mo12356(i);
+    public final Object mo12400(Object obj) {
+        ArrayList arrayList = (ArrayList) obj;
+        arrayList.getClass();
+        Object objNewInstance = Array.newInstance((Class<?>) AbstractC3057.m6756(this.f19094), arrayList.size());
+        objNewInstance.getClass();
+        Object[] array = arrayList.toArray((Object[]) objNewInstance);
+        array.getClass();
+        return array;
     }
 
-    @Override // p091.InterfaceC7190
+    @Override // p087.AbstractC7105
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final List mo12357(int i) {
-        return this.f19102.mo12357(i);
+    public final Object mo12391(Object obj) {
+        Object[] objArr = (Object[]) obj;
+        objArr.getClass();
+        List listAsList = Arrays.asList(objArr);
+        listAsList.getClass();
+        return new ArrayList(listAsList);
     }
 
-    @Override // p091.InterfaceC7190
+    @Override // p087.AbstractC7114
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final boolean mo12358(int i) {
-        return this.f19102.mo12358(i);
+    public final void mo12401(Object obj, int i, Object obj2) {
+        ArrayList arrayList = (ArrayList) obj;
+        arrayList.getClass();
+        arrayList.add(i, obj2);
     }
 }

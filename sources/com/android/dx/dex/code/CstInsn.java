@@ -1,15 +1,15 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.SourcePosition;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.util.Hex;
-import io.ktor.util.C4210;
-import top.suzhelan.qstory.hook.item.C5919;
+import io.ktor.util.C4211;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CstInsn extends FixedSizeInsn {
     private int classIndex;
@@ -19,7 +19,7 @@ public final class CstInsn extends FixedSizeInsn {
     public CstInsn(Dop dop, SourcePosition sourcePosition, RegisterSpecList registerSpecList, Constant constant) {
         super(dop, sourcePosition, registerSpecList);
         if (constant == null) {
-            C2632.m5298("constant == null");
+            C2633.m5343("constant == null");
             throw null;
         }
         this.constant = constant;
@@ -60,7 +60,7 @@ public final class CstInsn extends FixedSizeInsn {
         if (i >= 0) {
             return i;
         }
-        C5919.m11250("class index not yet set");
+        C5925.m11311("class index not yet set");
         return 0;
     }
 
@@ -73,7 +73,7 @@ public final class CstInsn extends FixedSizeInsn {
         if (i >= 0) {
             return i;
         }
-        C4210.m8615(this.constant, "index not yet set for ");
+        C4211.m8605(this.constant, "index not yet set for ");
         return 0;
     }
 
@@ -87,21 +87,21 @@ public final class CstInsn extends FixedSizeInsn {
 
     public void setClassIndex(int i) {
         if (i < 0) {
-            C5919.m11249("index < 0");
+            C5925.m11310("index < 0");
         } else if (this.classIndex < 0) {
             this.classIndex = i;
         } else {
-            C5919.m11250("class index already set");
+            C5925.m11311("class index already set");
         }
     }
 
     public void setIndex(int i) {
         if (i < 0) {
-            C5919.m11249("index < 0");
+            C5925.m11310("index < 0");
         } else if (this.index < 0) {
             this.index = i;
         } else {
-            C5919.m11250("index already set");
+            C5925.m11311("index already set");
         }
     }
 

@@ -1,11 +1,11 @@
 package com.android.dx.rop.code;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.IntList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RopMethod {
     private final BasicBlockList blocks;
@@ -15,11 +15,11 @@ public final class RopMethod {
 
     public RopMethod(BasicBlockList basicBlockList, int i) {
         if (basicBlockList == null) {
-            C2632.m5298("blocks == null");
+            C2633.m5343("blocks == null");
             throw null;
         }
         if (i < 0) {
-            C5919.m11249("firstLabel < 0");
+            C5925.m11310("firstLabel < 0");
             throw null;
         }
         this.blocks = basicBlockList;
@@ -92,7 +92,7 @@ public final class RopMethod {
         if (intList != null) {
             return intList;
         }
-        C2632.m5294(AbstractC2442.m4550(new StringBuilder("no such block: "), i));
+        C2633.m5339(AbstractC2442.m4560(new StringBuilder("no such block: "), i));
         return null;
     }
 

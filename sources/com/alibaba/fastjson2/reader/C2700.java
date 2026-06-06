@@ -1,81 +1,104 @@
 package com.alibaba.fastjson2.reader;
 
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.C2942;
-import java.lang.reflect.Type;
-import java.time.Instant;
-import java.time.LocalDate;
-import java.time.LocalDateTime;
-import java.time.LocalTime;
-import java.time.OffsetDateTime;
-import java.time.ZoneId;
-import java.time.ZonedDateTime;
-import java.time.format.DateTimeFormatter;
-import p278.AbstractC8363;
+import com.alibaba.fastjson2.JSONObject;
+import com.alibaba.fastjson2.schema.JSONSchema;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.lang.reflect.ParameterizedType;
+import java.math.BigInteger;
+import java.nio.ByteBuffer;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.EnumMap;
+import java.util.Map;
+import java.util.NavigableMap;
+import java.util.Objects;
+import java.util.SortedMap;
+import java.util.function.Function;
+import lin.xposed.hook.javaplugin.bean.PluginInfo;
+import lin.xposed.hook.loader.config.HookItemConfig;
+import org.apache.commons.compress.archivers.zip.ZipMethod;
+import org.apache.commons.lang3.tuple.Pair;
+import p250.C8164;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰哲世楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰世苏楪哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2700 extends AbstractC8363 implements InterfaceC2787 {
+public final /* synthetic */ class C2700 implements Function {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C2700 f8199 = new C2700(null, null);
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f8200;
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        C2942 c2942 = abstractC2898.f9199;
-        boolean zMo6135 = abstractC2898.mo6135();
-        boolean z = this.f23070;
-        if (zMo6135) {
-            long jMo6164 = abstractC2898.mo6164();
-            if (z) {
-                jMo6164 *= 1000;
-            } else {
-                c2942.getClass();
-            }
-            Instant instantOfEpochMilli = Instant.ofEpochMilli(jMo6164);
-            ZoneId zoneIdM6351 = c2942.m6351();
-            return OffsetDateTime.of(LocalDateTime.ofInstant(instantOfEpochMilli, zoneIdM6351), zoneIdM6351.getRules().getOffset(instantOfEpochMilli));
-        }
-        if (abstractC2898.mo6073()) {
-            return null;
-        }
-        if (this.f23071 == null || this.f23081 || this.f23068) {
-            return abstractC2898.mo6146();
-        }
-        String strMo6139 = abstractC2898.mo6139();
-        ZoneId zoneIdM63512 = c2942.m6351();
-        if (this.f23069 || z) {
-            long j2 = Long.parseLong(strMo6139);
-            if (z) {
-                j2 *= 1000;
-            }
-            Instant instantOfEpochMilli2 = Instant.ofEpochMilli(j2);
-            return OffsetDateTime.of(LocalDateTime.ofInstant(instantOfEpochMilli2, zoneIdM63512), zoneIdM63512.getRules().getOffset(instantOfEpochMilli2));
-        }
-        abstractC2898.m6061();
-        DateTimeFormatter dateTimeFormatterM13851 = m13851();
-        if (!this.f23077) {
-            LocalDateTime localDateTimeOf = LocalDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13851), LocalTime.MIN);
-            return OffsetDateTime.of(localDateTimeOf, zoneIdM63512.getRules().getOffset(localDateTimeOf));
-        }
-        if (!this.f23067) {
-            return ZonedDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6139, dateTimeFormatterM13851), zoneIdM63512).toOffsetDateTime();
-        }
-        LocalDateTime localDateTime = LocalDateTime.parse(strMo6139, dateTimeFormatterM13851);
-        return OffsetDateTime.of(localDateTime, zoneIdM63512.getRules().getOffset(localDateTime));
+    public /* synthetic */ C2700(int i) {
+        this.f8200 = i;
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Class mo5453() {
-        return OffsetDateTime.class;
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        return mo5418(abstractC2898, type, obj, j);
+    @Override // java.util.function.Function
+    public final Object apply(Object obj) {
+        switch (this.f8200) {
+            case 0:
+                return Collections.singleton(((Collection) obj).iterator().next());
+            case 1:
+                return Collections.singletonList(((Collection) obj).iterator().next());
+            case 2:
+                return Collections.synchronizedMap((Map) obj);
+            case 3:
+                return Collections.synchronizedNavigableMap((NavigableMap) obj);
+            case 4:
+                return Collections.synchronizedSortedMap((SortedMap) obj);
+            case 5:
+                return Collections.unmodifiableMap((Map) obj);
+            case 6:
+                return Collections.unmodifiableSortedMap((SortedMap) obj);
+            case 7:
+                return Collections.unmodifiableNavigableMap((NavigableMap) obj);
+            case 8:
+                Map.Entry entry = (Map.Entry) ((Map) obj).entrySet().iterator().next();
+                return Collections.singletonMap(entry.getKey(), entry.getValue());
+            case 9:
+                return new EnumMap((Map) obj);
+            case 10:
+                return C8164.m13616((BigInteger) obj);
+            case 11:
+                return ((PluginInfo) obj).getDate();
+            case 12:
+                return new HookItemConfig((String) obj);
+            case 13:
+                return Integer.valueOf(((ZipMethod) obj).getCode());
+            case 14:
+                return new ArrayList();
+            case 15:
+                return JSONSchema.m5640((JSONObject) obj, null);
+            case 16:
+                return ((ByteBuffer) obj).array();
+            case 17:
+                return ((Method) obj).getParameterTypes();
+            case 18:
+                return ((Field) obj).getDeclaringClass();
+            case 19:
+                return ((Field) obj).getName();
+            case 20:
+                return ((ParameterizedType) obj).getActualTypeArguments();
+            case 21:
+                return ((ParameterizedType) obj).getOwnerType();
+            case 22:
+                return ((ParameterizedType) obj).getRawType();
+            case 23:
+                return ((StackTraceElement) obj).getFileName();
+            case 24:
+                return ((StackTraceElement) obj).getClassName();
+            case 25:
+                return ((StackTraceElement) obj).getMethodName();
+            case 26:
+                return ((Method) obj).getDeclaringClass();
+            case 27:
+                return ((Method) obj).getName();
+            case 28:
+                return Objects.toString((Path) obj);
+            default:
+                return ((Pair) obj).getValue();
+        }
     }
 }

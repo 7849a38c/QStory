@@ -1,23 +1,23 @@
 package io.ktor.client.utils;
 
-import io.ktor.client.content.InterfaceC3868;
-import io.ktor.utils.io.C4225;
-import io.ktor.utils.io.InterfaceC4251;
-import kotlin.C5175;
+import io.ktor.client.content.InterfaceC3869;
+import io.ktor.utils.io.C4226;
+import io.ktor.utils.io.InterfaceC4252;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "io.ktor.client.utils.ByteChannelUtilsKt$observable$1", f = "ByteChannelUtils.kt", l = {22, 24, 26, 31}, m = "invokeSuspend")
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes2.dex */
+@InterfaceC6862(c = "io.ktor.client.utils.ByteChannelUtilsKt$observable$1", f = "ByteChannelUtils.kt", l = {22, 24, 26, 31}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lio/ktor/utils/io/飘花落叶言子世楪兰苏哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lio/ktor/utils/io/飘花落叶言子世楪兰苏哲;)V"}, k = 3, mv = {2, 0, 0})
-final class ByteChannelUtilsKt$observable$1 extends SuspendLambda implements InterfaceC6553 {
+final class ByteChannelUtilsKt$observable$1 extends SuspendLambda implements InterfaceC6554 {
     final /* synthetic */ Long $contentLength;
-    final /* synthetic */ InterfaceC3868 $listener;
-    final /* synthetic */ InterfaceC4251 $this_observable;
+    final /* synthetic */ InterfaceC3869 $listener;
+    final /* synthetic */ InterfaceC4252 $this_observable;
     int I$0;
     long J$0;
     private /* synthetic */ Object L$0;
@@ -30,22 +30,22 @@ final class ByteChannelUtilsKt$observable$1 extends SuspendLambda implements Int
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ByteChannelUtilsKt$observable$1(InterfaceC4251 interfaceC4251, InterfaceC3868 interfaceC3868, Long l, InterfaceC4356<? super ByteChannelUtilsKt$observable$1> interfaceC4356) {
-        super(2, interfaceC4356);
-        this.$this_observable = interfaceC4251;
+    public ByteChannelUtilsKt$observable$1(InterfaceC4252 interfaceC4252, InterfaceC3869 interfaceC3869, Long l, InterfaceC4357<? super ByteChannelUtilsKt$observable$1> interfaceC4357) {
+        super(2, interfaceC4357);
+        this.$this_observable = interfaceC4252;
         this.$contentLength = l;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        ByteChannelUtilsKt$observable$1 byteChannelUtilsKt$observable$1 = new ByteChannelUtilsKt$observable$1(this.$this_observable, null, this.$contentLength, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        ByteChannelUtilsKt$observable$1 byteChannelUtilsKt$observable$1 = new ByteChannelUtilsKt$observable$1(this.$this_observable, null, this.$contentLength, interfaceC4357);
         byteChannelUtilsKt$observable$1.L$0 = obj;
         return byteChannelUtilsKt$observable$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(C4225 c4225, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((ByteChannelUtilsKt$observable$1) create(c4225, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(C4226 c4226, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((ByteChannelUtilsKt$observable$1) create(c4226, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Path cross not found for [B:4:0x000d, B:43:0x00c1], limit reached: 84 */

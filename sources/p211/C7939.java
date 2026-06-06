@@ -1,22 +1,23 @@
 package p211;
 
+import android.content.res.Resources;
 import androidx.activity.AbstractC0053;
-import androidx.compose.ui.graphics.vector.C1543;
+import kotlin.jvm.internal.AbstractC4395;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes.dex */
+/* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes2.dex */
 public final class C7939 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int f21977;
+    public final int f21972;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C1543 f21978;
+    public final Resources.Theme f21973;
 
-    public C7939(C1543 c1543, int i) {
-        this.f21978 = c1543;
-        this.f21977 = i;
+    public C7939(Resources.Theme theme, int i) {
+        this.f21973 = theme;
+        this.f21972 = i;
     }
 
     public final boolean equals(Object obj) {
@@ -27,17 +28,17 @@ public final class C7939 {
             return false;
         }
         C7939 c7939 = (C7939) obj;
-        return this.f21978.equals(c7939.f21978) && this.f21977 == c7939.f21977;
+        return AbstractC4395.m8907(this.f21973, c7939.f21973) && this.f21972 == c7939.f21972;
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.f21977) + (this.f21978.hashCode() * 31);
+        return Integer.hashCode(this.f21972) + (this.f21973.hashCode() * 31);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("ImageVectorEntry(imageVector=");
-        sb.append(this.f21978);
-        sb.append(", configFlags=");
-        return AbstractC0053.m154(sb, this.f21977, ')');
+        StringBuilder sb = new StringBuilder("Key(theme=");
+        sb.append(this.f21973);
+        sb.append(", id=");
+        return AbstractC0053.m156(sb, this.f21972, ')');
     }
 }

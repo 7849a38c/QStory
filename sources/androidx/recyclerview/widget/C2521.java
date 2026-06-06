@@ -4,25 +4,25 @@ import android.view.View;
 import android.view.ViewGroup;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2521 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ AbstractC2519 f7598;
+    public final /* synthetic */ AbstractC2519 f7599;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f7599;
+    public final /* synthetic */ int f7600;
 
     public /* synthetic */ C2521(AbstractC2519 abstractC2519, int i) {
-        this.f7599 = i;
-        this.f7598 = abstractC2519;
+        this.f7600 = i;
+        this.f7599 = abstractC2519;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int m5010() {
-        int i = this.f7599;
-        AbstractC2519 abstractC2519 = this.f7598;
+    public final int m5020() {
+        int i = this.f7600;
+        AbstractC2519 abstractC2519 = this.f7599;
         switch (i) {
             case 0:
                 return abstractC2519.getPaddingLeft();
@@ -32,18 +32,18 @@ public final class C2521 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int m5011() {
+    public final int m5021() {
         int i;
         int paddingRight;
-        int i2 = this.f7599;
-        AbstractC2519 abstractC2519 = this.f7598;
+        int i2 = this.f7600;
+        AbstractC2519 abstractC2519 = this.f7599;
         switch (i2) {
             case 0:
-                i = abstractC2519.f7580;
+                i = abstractC2519.f7581;
                 paddingRight = abstractC2519.getPaddingRight();
                 break;
             default:
-                i = abstractC2519.f7579;
+                i = abstractC2519.f7580;
                 paddingRight = abstractC2519.getPaddingBottom();
                 break;
         }
@@ -51,40 +51,40 @@ public final class C2521 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m5012(View view) {
-        int iM4978;
+    public final int m5022(View view) {
+        int iM4988;
         int i;
-        switch (this.f7599) {
+        switch (this.f7600) {
             case 0:
                 C2518 c2518 = (C2518) view.getLayoutParams();
-                iM4978 = AbstractC2519.m4978(view);
+                iM4988 = AbstractC2519.m4988(view);
                 i = ((ViewGroup.MarginLayoutParams) c2518).leftMargin;
                 break;
             default:
                 C2518 c25182 = (C2518) view.getLayoutParams();
-                iM4978 = AbstractC2519.m4971(view);
+                iM4988 = AbstractC2519.m4981(view);
                 i = ((ViewGroup.MarginLayoutParams) c25182).topMargin;
                 break;
         }
-        return iM4978 - i;
+        return iM4988 - i;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int m5013(View view) {
-        int iM4975;
+    public final int m5023(View view) {
+        int iM4985;
         int i;
-        switch (this.f7599) {
+        switch (this.f7600) {
             case 0:
                 C2518 c2518 = (C2518) view.getLayoutParams();
-                iM4975 = AbstractC2519.m4975(view);
+                iM4985 = AbstractC2519.m4985(view);
                 i = ((ViewGroup.MarginLayoutParams) c2518).rightMargin;
                 break;
             default:
                 C2518 c25182 = (C2518) view.getLayoutParams();
-                iM4975 = AbstractC2519.m4976(view);
+                iM4985 = AbstractC2519.m4986(view);
                 i = ((ViewGroup.MarginLayoutParams) c25182).bottomMargin;
                 break;
         }
-        return iM4975 + i;
+        return iM4985 + i;
     }
 }

@@ -1,34 +1,55 @@
 package retrofit2;
 
-import java.lang.annotation.Annotation;
-import java.lang.reflect.ParameterizedType;
-import java.lang.reflect.Type;
 import java.util.concurrent.Executor;
-import kotlin.reflect.jvm.internal.impl.types.C4870;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.reflect.jvm.internal.impl.types.C4871;
+import p007.C6125;
 
-/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5793 extends AbstractC5776 {
+public final class C5793 implements InterfaceC5778 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Executor f15892;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final InterfaceC5778 f15890;
 
-    public C5793(Executor executor) {
-        this.f15892 = executor;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final Executor f15891;
+
+    public C5793(Executor executor, InterfaceC5778 interfaceC5778) {
+        this.f15891 = executor;
+        this.f15890 = interfaceC5778;
     }
 
-    @Override // retrofit2.AbstractC5776
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final InterfaceC5795 mo11111(Type type, Annotation[] annotationArr) {
-        if (AbstractC5784.m11130(type) != InterfaceC5777.class) {
-            return null;
-        }
-        if (type instanceof ParameterizedType) {
-            return new C4870(AbstractC5784.m11131(0, (ParameterizedType) type), 1, AbstractC5784.m11133(annotationArr, InterfaceC5756.class) ? null : this.f15892);
-        }
-        C5919.m11249("Call return type must be parameterized as Call<Foo> or Call<? extends Foo>");
-        return null;
+    @Override // retrofit2.InterfaceC5778
+    public final void cancel() {
+        this.f15890.cancel();
+    }
+
+    @Override // retrofit2.InterfaceC5778
+    public final InterfaceC5778 clone() {
+        return new C5793(this.f15891, this.f15890.clone());
+    }
+
+    @Override // retrofit2.InterfaceC5778
+    public final C5755 execute() {
+        return this.f15890.execute();
+    }
+
+    @Override // retrofit2.InterfaceC5778
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    public final C6125 mo11161() {
+        return this.f15890.mo11161();
+    }
+
+    @Override // retrofit2.InterfaceC5778
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final boolean mo11162() {
+        return this.f15890.mo11162();
+    }
+
+    @Override // retrofit2.InterfaceC5778
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
+    public final void mo11163(InterfaceC5795 interfaceC5795) {
+        this.f15890.mo11163(new C4871(2, this, interfaceC5795, false));
     }
 }

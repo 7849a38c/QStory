@@ -22,10 +22,10 @@ import com.android.dx.rop.type.Type;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import java.util.BitSet;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ConstantPoolParser {
     private final ByteArray bytes;
@@ -125,7 +125,7 @@ public final class ConstantPoolParser {
             case 9:
                 return 8;
             default:
-                C5919.m11249(AbstractC6136.m11556(i, "invalid kind: "));
+                C5925.m11310(AbstractC6183.m11588(i, "invalid kind: "));
                 return 0;
         }
     }
@@ -134,7 +134,7 @@ public final class ConstantPoolParser {
         determineOffsets();
         ParseObserver parseObserver = this.observer;
         if (parseObserver != null) {
-            parseObserver.parsed(this.bytes, 8, 2, AbstractC2442.m4550(new StringBuilder("constant_pool_count: "), this.offsets.length));
+            parseObserver.parsed(this.bytes, 8, 2, AbstractC2442.m4560(new StringBuilder("constant_pool_count: "), this.offsets.length));
             this.observer.parsed(this.bytes, 10, 0, "\nconstant_pool:");
             this.observer.changeIndent(1);
         }

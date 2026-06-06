@@ -1,16 +1,16 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.CstMethodHandle;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.FixedSizeList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BootstrapMethodsList extends FixedSizeList {
     public static final BootstrapMethodsList EMPTY = new BootstrapMethodsList(0);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Item {
         private final BootstrapMethodArgumentsList bootstrapMethodArgumentsList;
         private final CstMethodHandle bootstrapMethodHandle;
@@ -18,15 +18,15 @@ public class BootstrapMethodsList extends FixedSizeList {
 
         public Item(CstType cstType, CstMethodHandle cstMethodHandle, BootstrapMethodArgumentsList bootstrapMethodArgumentsList) {
             if (cstType == null) {
-                C2632.m5298("declaringClass == null");
+                C2633.m5343("declaringClass == null");
                 throw null;
             }
             if (cstMethodHandle == null) {
-                C2632.m5298("bootstrapMethodHandle == null");
+                C2633.m5343("bootstrapMethodHandle == null");
                 throw null;
             }
             if (bootstrapMethodArgumentsList == null) {
-                C2632.m5298("bootstrapMethodArguments == null");
+                C2633.m5343("bootstrapMethodArguments == null");
                 throw null;
             }
             this.bootstrapMethodHandle = cstMethodHandle;
@@ -79,7 +79,7 @@ public class BootstrapMethodsList extends FixedSizeList {
         if (item != null) {
             set0(i, item);
         } else {
-            C2632.m5298("item == null");
+            C2633.m5343("item == null");
         }
     }
 

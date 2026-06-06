@@ -4,16 +4,16 @@ import androidx.activity.AbstractC0053;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class StringMatcher extends ElementMatcher.Junction.ForNonNullValues<String> {
     private final Mode mode;
     private final String value;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Mode {
         EQUALS_FULLY("equals") { // from class: net.bytebuddy.matcher.StringMatcher.Mode.1
             @Override // net.bytebuddy.matcher.StringMatcher.Mode
@@ -110,13 +110,13 @@ public class StringMatcher extends ElementMatcher.Junction.ForNonNullValues<Stri
 
     @Override // net.bytebuddy.matcher.ElementMatcher.Junction.ForNonNullValues
     public int hashCode() {
-        return this.mode.hashCode() + AbstractC6136.m11539(super.hashCode() * 31, 31, this.value);
+        return this.mode.hashCode() + AbstractC6183.m11572(super.hashCode() * 31, 31, this.value);
     }
 
     public String toString() {
         StringBuilder sb = new StringBuilder();
         sb.append(this.mode.getDescription());
         sb.append('(');
-        return AbstractC0053.m155(sb, this.value, ')');
+        return AbstractC0053.m148(sb, this.value, ')');
     }
 }

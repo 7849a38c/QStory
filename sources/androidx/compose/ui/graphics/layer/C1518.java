@@ -6,15 +6,15 @@ import androidx.compose.ui.graphics.AbstractC1594;
 import androidx.compose.ui.graphics.C1595;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.layer.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1518 extends Picture {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C1516 f4374;
+    public final C1516 f4375;
 
     public C1518(C1516 c1516) {
-        this.f4374 = c1516;
+        this.f4375 = c1516;
     }
 
     @Override // android.graphics.Picture
@@ -24,20 +24,20 @@ public final class C1518 extends Picture {
 
     @Override // android.graphics.Picture
     public final void draw(Canvas canvas) {
-        Canvas canvas2 = AbstractC1594.f4686;
+        Canvas canvas2 = AbstractC1594.f4687;
         C1595 c1595 = new C1595();
-        c1595.f4689 = canvas;
-        this.f4374.m2785(c1595, null);
+        c1595.f4690 = canvas;
+        this.f4375.m2795(c1595, null);
     }
 
     @Override // android.graphics.Picture
     public final int getHeight() {
-        return (int) (this.f4374.f4360 & 4294967295L);
+        return (int) (this.f4375.f4361 & 4294967295L);
     }
 
     @Override // android.graphics.Picture
     public final int getWidth() {
-        return (int) (this.f4374.f4360 >> 32);
+        return (int) (this.f4375.f4361 >> 32);
     }
 
     @Override // android.graphics.Picture

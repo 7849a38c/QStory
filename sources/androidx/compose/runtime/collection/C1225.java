@@ -2,15 +2,15 @@ package androidx.compose.runtime.collection;
 
 import androidx.collection.C0236;
 import androidx.collection.C0244;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.collection.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1225 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C0236 f3521;
+    public final C0236 f3522;
 
     /* JADX WARN: Removed duplicated region for block: B:21:0x005c  */
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -18,9 +18,9 @@ public final class C1225 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final androidx.collection.C0244 m2046(androidx.collection.C0236 r14) {
+    public static final androidx.collection.C0244 m2056(androidx.collection.C0236 r14) {
         /*
-            boolean r0 = r14.m759()
+            boolean r0 = r14.m760()
             if (r0 == 0) goto Lc
             androidx.collection.飘花落叶言子世哲苏楪兰 r14 = androidx.collection.AbstractC0287.f1002
             r14.getClass()
@@ -64,11 +64,11 @@ public final class C1225 {
             boolean r11 = r10 instanceof androidx.collection.C0244
             if (r11 == 0) goto L50
             androidx.collection.飘花落叶言子世哲苏楪兰 r10 = (androidx.collection.C0244) r10
-            r0.m773(r10)
+            r0.m774(r10)
             goto L56
         L50:
             r10.getClass()
-            r0.m774(r10)
+            r0.m775(r10)
         L56:
             long r5 = r5 >> r8
             int r9 = r9 + 1
@@ -82,49 +82,49 @@ public final class C1225 {
         L61:
             return r0
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.runtime.collection.C1225.m2046(androidx.collection.飘花落叶言子世兰楪苏哲):androidx.collection.飘花落叶言子世哲苏楪兰");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.runtime.collection.C1225.m2056(androidx.collection.飘花落叶言子世兰楪苏哲):androidx.collection.飘花落叶言子世哲苏楪兰");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final Object m2047(C0236 c0236) {
-        Object objM756 = c0236.m756(null);
-        if (objM756 == null) {
+    public static final Object m2057(C0236 c0236) {
+        Object objM757 = c0236.m757(null);
+        if (objM757 == null) {
             return null;
         }
-        if (!(objM756 instanceof C0244)) {
-            c0236.m757(null);
-            return objM756;
+        if (!(objM757 instanceof C0244)) {
+            c0236.m758(null);
+            return objM757;
         }
-        C0244 c0244 = (C0244) objM756;
-        if (c0244.m878()) {
-            C4210.m8627("List is empty.");
+        C0244 c0244 = (C0244) objM757;
+        if (c0244.m879()) {
+            C4211.m8617("List is empty.");
             return null;
         }
         int i = c0244.f1004 - 1;
-        Object objM880 = c0244.m880(i);
-        c0244.m776(i);
-        objM880.getClass();
-        if (c0244.m878()) {
-            c0236.m757(null);
+        Object objM881 = c0244.m881(i);
+        c0244.m777(i);
+        objM881.getClass();
+        if (c0244.m879()) {
+            c0236.m758(null);
         }
         if (c0244.f1004 == 1) {
-            c0236.m754(null, c0244.m881());
+            c0236.m755(null, c0244.m882());
         }
-        return objM880;
+        return objM881;
     }
 
     public final boolean equals(Object obj) {
         if (obj instanceof C1225) {
-            return this.f3521.equals(((C1225) obj).f3521);
+            return this.f3522.equals(((C1225) obj).f3522);
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f3521.hashCode();
+        return this.f3522.hashCode();
     }
 
     public final String toString() {
-        return "MultiValueMap(map=" + this.f3521 + ')';
+        return "MultiValueMap(map=" + this.f3522 + ')';
     }
 }

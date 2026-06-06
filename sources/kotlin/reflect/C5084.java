@@ -1,75 +1,82 @@
 package kotlin.reflect;
 
-import io.ktor.util.C4210;
-import kotlin.jvm.internal.AbstractC4394;
-import org.slf4j.Marker;
-import top.suzhelan.qstory.hook.item.C5919;
+import java.io.IOException;
+import java.lang.reflect.ParameterizedType;
+import java.lang.reflect.Type;
+import java.util.ArrayList;
+import java.util.Arrays;
+import kotlin.collections.AbstractC4347;
+import kotlin.jvm.internal.AbstractC4395;
 
-/* JADX INFO: renamed from: kotlin.reflect.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5084 {
+public final class C5084 implements ParameterizedType, Type {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C5084 f14636 = new C5084(null, null);
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Type f14633;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC5086 f14637;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final Type[] f14634;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final KVariance f14638;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final Class f14635;
 
-    public C5084(InterfaceC5086 interfaceC5086, KVariance kVariance) {
-        String str;
-        this.f14638 = kVariance;
-        this.f14637 = interfaceC5086;
-        if ((kVariance == null) == (interfaceC5086 == null)) {
-            return;
-        }
-        if (kVariance == null) {
-            str = "Star projection must have no type specified.";
-        } else {
-            str = "The projection variance " + kVariance + " requires type to be specified.";
-        }
-        C5919.m11253(str);
-        throw null;
+    public C5084(Class cls, Type type, ArrayList arrayList) {
+        this.f14635 = cls;
+        this.f14633 = type;
+        this.f14634 = (Type[]) arrayList.toArray(new Type[0]);
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C5084)) {
+        if (!(obj instanceof ParameterizedType)) {
             return false;
         }
-        C5084 c5084 = (C5084) obj;
-        return this.f14638 == c5084.f14638 && AbstractC4394.m8917(this.f14637, c5084.f14637);
+        ParameterizedType parameterizedType = (ParameterizedType) obj;
+        return this.f14635.equals(parameterizedType.getRawType()) && AbstractC4395.m8907(this.f14633, parameterizedType.getOwnerType()) && Arrays.equals(this.f14634, parameterizedType.getActualTypeArguments());
+    }
+
+    @Override // java.lang.reflect.ParameterizedType
+    public final Type[] getActualTypeArguments() {
+        return this.f14634;
+    }
+
+    @Override // java.lang.reflect.ParameterizedType
+    public final Type getOwnerType() {
+        return this.f14633;
+    }
+
+    @Override // java.lang.reflect.ParameterizedType
+    public final Type getRawType() {
+        return this.f14635;
+    }
+
+    @Override // java.lang.reflect.Type
+    public final String getTypeName() throws IOException {
+        StringBuilder sb = new StringBuilder();
+        Class cls = this.f14635;
+        Type type = this.f14633;
+        if (type != null) {
+            sb.append(AbstractC5090.m10104(type));
+            sb.append("$");
+            sb.append(cls.getSimpleName());
+        } else {
+            sb.append(AbstractC5090.m10104(cls));
+        }
+        Type[] typeArr = this.f14634;
+        if (typeArr.length != 0) {
+            AbstractC4347.m8851(typeArr, sb, ", ", "<", ">", "...", ParameterizedTypeImpl$getTypeName$1$1.INSTANCE);
+        }
+        return sb.toString();
     }
 
     public final int hashCode() {
-        KVariance kVariance = this.f14638;
-        int iHashCode = (kVariance == null ? 0 : kVariance.hashCode()) * 31;
-        InterfaceC5086 interfaceC5086 = this.f14637;
-        return iHashCode + (interfaceC5086 != null ? interfaceC5086.hashCode() : 0);
+        int iHashCode = this.f14635.hashCode();
+        Type type = this.f14633;
+        return Arrays.hashCode(this.f14634) ^ (iHashCode ^ (type != null ? type.hashCode() : 0));
     }
 
     public final String toString() {
-        KVariance kVariance = this.f14638;
-        int i = kVariance == null ? -1 : AbstractC5085.f14639[kVariance.ordinal()];
-        if (i == -1) {
-            return Marker.ANY_MARKER;
-        }
-        InterfaceC5086 interfaceC5086 = this.f14637;
-        if (i == 1) {
-            return String.valueOf(interfaceC5086);
-        }
-        if (i == 2) {
-            return "in " + interfaceC5086;
-        }
-        if (i != 3) {
-            C4210.m8621();
-            return null;
-        }
-        return "out " + interfaceC5086;
+        return getTypeName();
     }
 }

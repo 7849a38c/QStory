@@ -1,81 +1,46 @@
 package p166;
 
-import android.text.Editable;
-import android.text.Selection;
-import android.text.Spannable;
-import android.text.TextWatcher;
-import android.widget.EditText;
-import p167.C7712;
+import android.text.InputFilter;
+import android.widget.TextView;
+import p167.C7713;
+import p253.AbstractC8190;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲苏兰世楪.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子哲苏兰世楪.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7686 implements TextWatcher {
+public final class C7686 extends AbstractC8190 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public RunnableC7684 f20872;
+    public final C7679 f20866;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public boolean f20873 = true;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final EditText f20874;
-
-    public C7686(EditText editText) {
-        this.f20874 = editText;
+    public C7686(TextView textView) {
+        super(15);
+        this.f20866 = new C7679(textView);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m12959(EditText editText, int i) {
-        int length;
-        if (i == 1 && editText != null && editText.isAttachedToWindow()) {
-            Editable editableText = editText.getEditableText();
-            int selectionStart = Selection.getSelectionStart(editableText);
-            int selectionEnd = Selection.getSelectionEnd(editableText);
-            C7712 c7712M12980 = C7712.m12980();
-            if (editableText == null) {
-                length = 0;
-            } else {
-                c7712M12980.getClass();
-                length = editableText.length();
-            }
-            c7712M12980.m12986(0, length, 0, editableText);
-            if (selectionStart >= 0 && selectionEnd >= 0) {
-                Selection.setSelection(editableText, selectionStart, selectionEnd);
-            } else if (selectionStart >= 0) {
-                Selection.setSelection(editableText, selectionStart);
-            } else if (selectionEnd >= 0) {
-                Selection.setSelection(editableText, selectionEnd);
-            }
+    @Override // p253.AbstractC8190
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
+    public final void mo12986(boolean z) {
+        boolean zM13009 = C7713.m13009();
+        C7679 c7679 = this.f20866;
+        if (zM13009) {
+            c7679.mo12986(z);
+        } else {
+            c7679.f20852 = z;
         }
     }
 
-    @Override // android.text.TextWatcher
-    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-        EditText editText = this.f20874;
-        if (!editText.isInEditMode() && this.f20873 && C7712.m12979() && i2 <= i3 && (charSequence instanceof Spannable)) {
-            int iM12983 = C7712.m12980().m12983();
-            if (iM12983 != 0) {
-                if (iM12983 == 1) {
-                    C7712.m12980().m12986(i, i3 + i, 0, (Spannable) charSequence);
-                    return;
-                } else if (iM12983 != 3) {
-                    return;
-                }
-            }
-            C7712 c7712M12980 = C7712.m12980();
-            if (this.f20872 == null) {
-                this.f20872 = new RunnableC7684(editText);
-            }
-            c7712M12980.m12985(this.f20872);
+    @Override // p253.AbstractC8190
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
+    public final void mo12987(boolean z) {
+        if (C7713.m13009()) {
+            this.f20866.mo12987(z);
         }
     }
 
-    @Override // android.text.TextWatcher
-    public final void afterTextChanged(Editable editable) {
-    }
-
-    @Override // android.text.TextWatcher
-    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+    @Override // p253.AbstractC8190
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
+    public final InputFilter[] mo12989(InputFilter[] inputFilterArr) {
+        return !C7713.m13009() ? inputFilterArr : this.f20866.mo12989(inputFilterArr);
     }
 }

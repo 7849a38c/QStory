@@ -8,7 +8,7 @@ import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.pool.TypePool;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class ConstructorAccess<T> {
     boolean isNonStaticMemberClass;
@@ -74,7 +74,7 @@ public abstract class ConstructorAccess<T> {
             constructorAccess.isNonStaticMemberClass = z;
             return constructorAccess;
         } catch (Throwable th2) {
-            C0276.m847("Exception constructing constructor access class: ".concat(strConcat), th2);
+            C0276.m848("Exception constructing constructor access class: ".concat(strConcat), th2);
             return null;
         }
     }

@@ -1,141 +1,162 @@
 package com.alibaba.fastjson2;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import com.alibaba.fastjson2.util.AbstractC2860;
+import java.util.Collection;
+import java.util.HashSet;
+import java.util.Map;
+import p291.AbstractC8494;
+import p291.C8539;
+import p291.InterfaceC8523;
+
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2938 extends AbstractC2951 {
+public final class C2938 extends AbstractC2952 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final HashSet f9313 = new HashSet();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final long[] f9314;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int[] f9314;
+    public final String[] f9315;
 
-    public C2938(int[] iArr) {
-        this.f9314 = iArr;
+    public C2938(String[] strArr) {
+        this.f9315 = strArr;
+        this.f9314 = new long[strArr.length];
+        for (int i = 0; i < strArr.length; i++) {
+            this.f9314[i] = AbstractC2860.m5774(strArr[i]);
+            this.f9313.add(strArr[i]);
+        }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:41:0x0086  */
-    /* JADX WARN: Removed duplicated region for block: B:42:0x008c  */
-    @Override // com.alibaba.fastjson2.AbstractC2951
+    @Override // com.alibaba.fastjson2.AbstractC2952
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final void mo5908(com.alibaba.fastjson2.C2925 r9) {
-        /*
-            r8 = this;
-            com.alibaba.fastjson2.飘花落叶言子楪哲兰苏世 r0 = r9.f9271
-            if (r0 != 0) goto L7
-            java.lang.Object r0 = r9.f9268
-            goto L9
-        L7:
-            java.lang.Object r0 = r0.f9267
-        L9:
-            com.alibaba.fastjson2.JSONArray r1 = new com.alibaba.fastjson2.JSONArray
-            r1.<init>()
-            boolean r2 = r0 instanceof com.alibaba.fastjson2.C2920
-            r3 = 0
-            if (r2 == 0) goto L46
-            com.alibaba.fastjson2.飘花落叶言子楪兰苏世哲 r0 = (com.alibaba.fastjson2.C2920) r0
-            java.util.List r0 = r0.f9258
-            int r2 = r0.size()
-        L1b:
-            if (r3 >= r2) goto L43
-            java.lang.Object r4 = r0.get(r3)
-            r9.f9267 = r4
-            com.alibaba.fastjson2.飘花落叶言子楪哲兰苏世 r4 = new com.alibaba.fastjson2.飘花落叶言子楪哲兰苏世
-            com.alibaba.fastjson2.飘花落叶言子楪兰苏哲世 r5 = r9.f9272
-            com.alibaba.fastjson2.飘花落叶言子苏哲楪兰世 r6 = r9.f9270
-            com.alibaba.fastjson2.飘花落叶言子苏哲楪兰世 r7 = r9.f9269
-            r4.<init>(r5, r9, r6, r7)
-            r8.mo5908(r4)
-            java.lang.Object r4 = r4.f9267
-            boolean r5 = r4 instanceof java.util.Collection
-            if (r5 == 0) goto L3d
-            java.util.Collection r4 = (java.util.Collection) r4
-            r1.addAll(r4)
-            goto L40
-        L3d:
-            r1.add(r4)
-        L40:
-            int r3 = r3 + 1
-            goto L1b
-        L43:
-            r9.f9267 = r1
-            return
-        L46:
-            int[] r8 = r8.f9314
-            int r2 = r8.length
-        L49:
-            if (r3 >= r2) goto L92
-            r4 = r8[r3]
-            boolean r5 = r0 instanceof java.util.List
-            if (r5 == 0) goto L6d
-            r5 = r0
-            java.util.List r5 = (java.util.List) r5
-            if (r4 < 0) goto L61
-            int r6 = r5.size()
-            if (r4 >= r6) goto L8f
-            java.lang.Object r4 = r5.get(r4)
-            goto L82
-        L61:
-            int r6 = r5.size()
-            int r6 = r6 + r4
-            if (r6 < 0) goto L8f
-            java.lang.Object r4 = r5.get(r6)
-            goto L82
-        L6d:
-            boolean r5 = r0 instanceof java.lang.Object[]
-            if (r5 == 0) goto L8f
-            r5 = r0
-            java.lang.Object[] r5 = (java.lang.Object[]) r5
-            if (r4 < 0) goto L7c
-            int r6 = r5.length
-            if (r4 >= r6) goto L8f
-            r4 = r5[r4]
-            goto L82
-        L7c:
-            int r6 = r5.length
-            int r6 = r6 + r4
-            if (r6 < 0) goto L8f
-            r4 = r5[r6]
-        L82:
-            boolean r5 = r4 instanceof java.util.Collection
-            if (r5 == 0) goto L8c
-            java.util.Collection r4 = (java.util.Collection) r4
-            r1.addAll(r4)
-            goto L8f
-        L8c:
-            r1.add(r4)
-        L8f:
-            int r3 = r3 + 1
-            goto L49
-        L92:
-            r9.f9267 = r1
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.C2938.mo5908(com.alibaba.fastjson2.飘花落叶言子楪哲兰苏世):void");
+    public final void mo5953(C2926 c2926) {
+        C2926 c29262 = c2926.f9273;
+        Object obj = c29262 == null ? c2926.f9270 : c29262.f9269;
+        boolean z = obj instanceof Map;
+        int i = 0;
+        String[] strArr = this.f9315;
+        if (z) {
+            Map map = (Map) obj;
+            JSONArray jSONArray = new JSONArray(strArr.length);
+            int length = strArr.length;
+            while (i < length) {
+                jSONArray.add(map.get(strArr[i]));
+                i++;
+            }
+            c2926.f9269 = jSONArray;
+            return;
+        }
+        if (obj instanceof Collection) {
+            c2926.f9269 = obj;
+            return;
+        }
+        C8539 c8539 = c2926.f9274.m6379().f9154;
+        Class<?> cls = obj.getClass();
+        InterfaceC8523 interfaceC8523M14106 = c8539.m14106(cls, cls, false);
+        JSONArray jSONArray2 = new JSONArray(strArr.length);
+        while (i < strArr.length) {
+            AbstractC8494 abstractC8494Mo14091 = interfaceC8523M14106.mo14091(this.f9314[i]);
+            jSONArray2.add(abstractC8494Mo14091 != null ? abstractC8494Mo14091.mo13995(obj) : null);
+            i++;
+        }
+        c2926.f9269 = jSONArray2;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:63:0x00c5, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:9:0x0010, code lost:
     
-        r6.f9267 = r0;
+        if ((r0 instanceof com.alibaba.fastjson2.C2939) == false) goto L12;
      */
-    /* JADX WARN: Code restructure failed: missing block: B:64:0x00c7, code lost:
-    
-        return;
-     */
-    /* JADX WARN: Removed duplicated region for block: B:54:0x0097  */
-    @Override // com.alibaba.fastjson2.AbstractC2951
+    @Override // com.alibaba.fastjson2.AbstractC2952
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void mo5909(com.alibaba.fastjson2.AbstractC2898 r5, com.alibaba.fastjson2.C2925 r6) {
+    public final void mo5954(com.alibaba.fastjson2.AbstractC2899 r8, com.alibaba.fastjson2.C2926 r9) {
         /*
-            Method dump skipped, instruction units count: 224
-            To view this dump add '--comments-level debug' option
+            r7 = this;
+            com.alibaba.fastjson2.飘花落叶言子楪哲兰苏世 r0 = r9.f9273
+            if (r0 == 0) goto L16
+            boolean r1 = r0.f9275
+            if (r1 != 0) goto L12
+            com.alibaba.fastjson2.飘花落叶言子苏哲楪兰世 r0 = r0.f9272
+            boolean r1 = r0 instanceof com.alibaba.fastjson2.AbstractC2878
+            if (r1 != 0) goto L12
+            boolean r0 = r0 instanceof com.alibaba.fastjson2.C2939
+            if (r0 == 0) goto L16
+        L12:
+            r7.mo5953(r9)
+            return
+        L16:
+            java.lang.Object r8 = r8.mo6124()
+            boolean r0 = r8 instanceof java.util.Map
+            r1 = 0
+            java.lang.String[] r7 = r7.f9315
+            if (r0 == 0) goto L3b
+            java.util.Map r8 = (java.util.Map) r8
+            com.alibaba.fastjson2.JSONArray r0 = new com.alibaba.fastjson2.JSONArray
+            int r2 = r7.length
+            r0.<init>(r2)
+            int r2 = r7.length
+        L2a:
+            if (r1 >= r2) goto L38
+            r3 = r7[r1]
+            java.lang.Object r3 = r8.get(r3)
+            r0.add(r3)
+            int r1 = r1 + 1
+            goto L2a
+        L38:
+            r9.f9269 = r0
+            return
+        L3b:
+            boolean r0 = r8 instanceof java.util.Collection
+            if (r0 == 0) goto L82
+            com.alibaba.fastjson2.飘花落叶言子苏哲楪兰世 r0 = r9.f9271
+            if (r0 != 0) goto L7f
+            java.util.Collection r8 = (java.util.Collection) r8
+            com.alibaba.fastjson2.JSONArray r0 = new com.alibaba.fastjson2.JSONArray
+            int r2 = r8.size()
+            r0.<init>(r2)
+            java.util.Iterator r8 = r8.iterator()
+        L52:
+            boolean r2 = r8.hasNext()
+            if (r2 == 0) goto L7c
+            java.lang.Object r2 = r8.next()
+            boolean r3 = r2 instanceof java.util.Map
+            if (r3 == 0) goto L52
+            java.util.Map r2 = (java.util.Map) r2
+            com.alibaba.fastjson2.JSONArray r3 = new com.alibaba.fastjson2.JSONArray
+            int r4 = r7.length
+            r3.<init>(r4)
+            int r4 = r7.length
+            r5 = r1
+        L6a:
+            if (r5 >= r4) goto L78
+            r6 = r7[r5]
+            java.lang.Object r6 = r2.get(r6)
+            r3.add(r6)
+            int r5 = r5 + 1
+            goto L6a
+        L78:
+            r0.add(r3)
+            goto L52
+        L7c:
+            r9.f9269 = r0
+            return
+        L7f:
+            r9.f9269 = r8
+            return
+        L82:
+            java.lang.String r7 = "UnsupportedOperation "
+            java.lang.Class<com.alibaba.fastjson2.飘花落叶言子苏世哲楪兰> r8 = com.alibaba.fastjson2.C2938.class
+            java.lang.String r7 = androidx.activity.AbstractC0053.m154(r8, r7)
+            androidx.collection.C0276.m850(r7)
+            return
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.C2938.mo5909(com.alibaba.fastjson2.飘花落叶言子哲楪世兰苏, com.alibaba.fastjson2.飘花落叶言子楪哲兰苏世):void");
+        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.C2938.mo5954(com.alibaba.fastjson2.飘花落叶言子哲楪世兰苏, com.alibaba.fastjson2.飘花落叶言子楪哲兰苏世):void");
     }
 }

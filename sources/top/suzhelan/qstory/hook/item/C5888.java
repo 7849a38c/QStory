@@ -1,41 +1,40 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.content.Context;
-import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.C3069;
-import de.robv.android.xposed.XposedHelpers;
-import kotlin.Metadata;
-import net.bytebuddy.description.method.MethodDescription;
-import p009.InterfaceC6152;
-import p026.AbstractC6293;
+import de.robv.android.xposed.XC_MethodHook;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u00012\u00020\u0002B\u0007¢\u0006\u0004\b\u0003\u0010\u0004¨\u0006\u0005"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世楪苏哲兰;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", "L飘花落叶言世兰子楪苏哲/飘花落叶言子楪世苏哲兰;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5888 extends AbstractC6293 implements InterfaceC6152 {
-    @Override // p026.AbstractC6296
-    public final void loadHook(ClassLoader classLoader) {
-        AbstractC3056.m6668(-3937615941064721831L);
-        classLoader.getClass();
-        XposedHelpers.findAndHookMethod(AbstractC3056.m6668(-3937741358404732327L), classLoader, AbstractC3056.m6668(-3937588616482784679L), new Object[]{Context.class, new C5909(11)});
+public final class C5888 extends XC_MethodHook {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ C5899 f16066;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f16067;
+
+    public /* synthetic */ C5888(C5899 c5899, int i) {
+        this.f16067 = i;
+        this.f16066 = c5899;
     }
 
-    @Override // p026.AbstractC6293
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11178() {
-        return AbstractC3056.m6668(-3937741431419176359L);
-    }
-
-    @Override // p009.InterfaceC6152
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo11179(C3069 c3069) {
-        AbstractC3056.m6668(-3937729770582967719L);
-    }
-
-    @Override // p009.InterfaceC6152
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo11180(C3069 c3069) {
-        AbstractC3056.m6668(-3937741246735582631L);
+    public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        int i = this.f16067;
+        C5899 c5899 = this.f16066;
+        AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜喵喵喵~喵喵喵喵呜喵喵呜~喵喵喵喵呜喵喵喵");
+        methodHookParam.getClass();
+        switch (i) {
+            case 0:
+                if (c5899.f17425.booleanValue()) {
+                    methodHookParam.setResult((Object) null);
+                }
+                break;
+            default:
+                if (c5899.f17425.booleanValue()) {
+                    methodHookParam.setResult((Object) null);
+                }
+                break;
+        }
     }
 }

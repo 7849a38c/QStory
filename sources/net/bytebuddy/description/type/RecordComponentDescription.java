@@ -27,19 +27,19 @@ import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface RecordComponentDescription extends DeclaredByType.WithMandatoryDeclaration, NamedElement.WithDescriptor, AnnotationSource, ByteCodeElement.TypeDependant<InDefinedShape, Token> {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForLoadedRecordComponent extends InDefinedShape.AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
         protected static final RecordComponent RECORD_COMPONENT;
         private final AnnotatedElement recordComponent;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.reflect.RecordComponent")
         public interface RecordComponent {
             @JavaDispatcher.Proxied("getAccessor")
@@ -96,7 +96,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
             if (RECORD_COMPONENT.isInstance(obj)) {
                 return new ForLoadedRecordComponent((AnnotatedElement) obj);
             }
-            C5919.m11249(AbstractC0053.m153(obj, "Not a record component: "));
+            C5925.m11310(AbstractC0053.m153(obj, "Not a record component: "));
             return null;
         }
 
@@ -133,13 +133,13 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InGenericShape extends RecordComponentDescription {
         @Override // net.bytebuddy.description.type.RecordComponentDescription, net.bytebuddy.description.type.RecordComponentDescription.InDefinedShape
         MethodDescription.InGenericShape getAccessor();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeSubstituting extends AbstractBase implements InGenericShape {
         private final TypeDescription.Generic declaringType;
         private final RecordComponentDescription recordComponentDescription;
@@ -190,7 +190,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
 
     TypeDescription.Generic getType();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InDefinedShape extends RecordComponentDescription {
         MethodDescription.InDefinedShape getAccessor();
 
@@ -198,7 +198,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         @Nonnull
         TypeDescription getDeclaringType();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase extends AbstractBase implements InDefinedShape {
             @Override // net.bytebuddy.description.type.RecordComponentDescription, net.bytebuddy.description.type.RecordComponentDescription.InDefinedShape
             public MethodDescription.InDefinedShape getAccessor() {
@@ -212,7 +212,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Latent extends InDefinedShape.AbstractBase {
         private final List<? extends AnnotationDescription> annotations;
         private final TypeDescription declaringType;
@@ -252,7 +252,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Token implements ByteCodeElement.Token<Token> {
         private final List<? extends AnnotationDescription> annotations;
         private transient /* synthetic */ int hashCode;
@@ -297,17 +297,17 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
 
         @CachedReturnPlugin.Enhance("hashCode")
         public int hashCode() {
-            int iM4575;
+            int iM4585;
             if (this.hashCode != 0) {
-                iM4575 = 0;
+                iM4585 = 0;
             } else {
-                iM4575 = AbstractC2442.m4575(this.type, this.name.hashCode() * 31, 31) + this.annotations.hashCode();
+                iM4585 = AbstractC2442.m4585(this.type, this.name.hashCode() * 31, 31) + this.annotations.hashCode();
             }
-            if (iM4575 == 0) {
+            if (iM4585 == 0) {
                 return this.hashCode;
             }
-            this.hashCode = iM4575;
-            return iM4575;
+            this.hashCode = iM4585;
+            return iM4585;
         }
 
         public Token(String str, TypeDescription.Generic generic) {
@@ -320,7 +320,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase implements RecordComponentDescription {
         @Override // net.bytebuddy.description.type.RecordComponentDescription, net.bytebuddy.description.ByteCodeElement.TypeDependant
         public Token asToken(ElementMatcher<? super TypeDescription> elementMatcher) {

@@ -6,22 +6,22 @@ import androidx.compose.ui.input.pointer.C1652;
 import androidx.compose.ui.input.pointer.InterfaceC1635;
 import androidx.compose.ui.platform.InterfaceC1863;
 import java.util.List;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p052.InterfaceC6542;
-import p052.InterfaceC6550;
-import p052.InterfaceC6553;
-import p052.InterfaceC6557;
-import p112.C7328;
+import p052.InterfaceC6543;
+import p052.InterfaceC6551;
+import p052.InterfaceC6554;
+import p052.InterfaceC6558;
+import p112.C7329;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0468 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final float f1429 = 0.125f / 18.0f;
+    public static final float f1430 = 0.125f / 18.0f;
 
     /* JADX WARN: Removed duplicated region for block: B:24:0x00cc  */
     /* JADX WARN: Removed duplicated region for block: B:27:0x00e0  */
@@ -37,12 +37,12 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1225(androidx.compose.ui.input.pointer.InterfaceC1633 r18, long r19, int r21, androidx.compose.foundation.gestures.C0467 r22, kotlin.coroutines.jvm.internal.BaseContinuationImpl r23) {
+    public static final java.lang.Object m1235(androidx.compose.ui.input.pointer.InterfaceC1633 r18, long r19, int r21, androidx.compose.foundation.gestures.C0467 r22, kotlin.coroutines.jvm.internal.BaseContinuationImpl r23) {
         /*
             Method dump skipped, instruction units count: 428
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1225(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, int, androidx.compose.foundation.gestures.飘花落叶言子世哲兰楪苏, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1235(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, int, androidx.compose.foundation.gestures.飘花落叶言子世哲兰楪苏, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Removed duplicated region for block: B:23:0x00c5  */
@@ -59,12 +59,12 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1226(androidx.compose.ui.input.pointer.InterfaceC1633 r18, long r19, androidx.compose.foundation.text.selection.C0897 r21, kotlin.coroutines.jvm.internal.BaseContinuationImpl r22) {
+    public static final java.lang.Object m1236(androidx.compose.ui.input.pointer.InterfaceC1633 r18, long r19, androidx.compose.foundation.text.selection.C0897 r21, kotlin.coroutines.jvm.internal.BaseContinuationImpl r22) {
         /*
             Method dump skipped, instruction units count: 410
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1226(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, androidx.compose.foundation.text.selection.飘花落叶言子世楪苏兰哲, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1236(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, androidx.compose.foundation.text.selection.飘花落叶言子世楪苏兰哲, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -78,7 +78,7 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1227(androidx.compose.ui.input.pointer.InterfaceC1633 r9, long r10, kotlin.coroutines.jvm.internal.BaseContinuationImpl r12) {
+    public static final java.lang.Object m1237(androidx.compose.ui.input.pointer.InterfaceC1633 r9, long r10, kotlin.coroutines.jvm.internal.BaseContinuationImpl r12) {
         /*
             boolean r0 = r12 instanceof androidx.compose.foundation.gestures.DragGestureDetectorKt$awaitLongPressOrCancellation$1
             if (r0 == 0) goto L13
@@ -108,26 +108,26 @@ public abstract class AbstractC0468 {
             kotlin.jvm.internal.Ref$ObjectRef r10 = (kotlin.jvm.internal.Ref$ObjectRef) r10
             java.lang.Object r11 = r0.L$0
             androidx.compose.ui.input.pointer.飘花落叶言子楪哲兰世苏 r11 = (androidx.compose.ui.input.pointer.C1643) r11
-            kotlin.AbstractC5184.m10206(r12)     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
+            kotlin.AbstractC5185.m10210(r12)     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
             goto La3
         L35:
             java.lang.String r9 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r9)
             return r4
         L3b:
-            kotlin.AbstractC5184.m10206(r12)
+            kotlin.AbstractC5185.m10210(r12)
             r12 = r9
             androidx.compose.ui.input.pointer.飘花落叶言子世楪兰哲苏 r12 = (androidx.compose.ui.input.pointer.C1621) r12
-            androidx.compose.ui.input.pointer.飘花落叶言子世苏楪兰哲 r12 = r12.f4740
-            androidx.compose.ui.input.pointer.飘花落叶言子楪苏哲兰世 r12 = r12.f4756
-            boolean r12 = m1237(r12, r10)
+            androidx.compose.ui.input.pointer.飘花落叶言子世苏楪兰哲 r12 = r12.f4741
+            androidx.compose.ui.input.pointer.飘花落叶言子楪苏哲兰世 r12 = r12.f4757
+            boolean r12 = m1247(r12, r10)
             if (r12 == 0) goto L4c
             goto Laf
         L4c:
             androidx.compose.ui.input.pointer.飘花落叶言子世楪兰哲苏 r9 = (androidx.compose.ui.input.pointer.C1621) r9
-            androidx.compose.ui.input.pointer.飘花落叶言子世苏楪兰哲 r12 = r9.f4740
-            androidx.compose.ui.input.pointer.飘花落叶言子楪苏哲兰世 r12 = r12.f4756
-            java.util.List r12 = r12.f4851
+            androidx.compose.ui.input.pointer.飘花落叶言子世苏楪兰哲 r12 = r9.f4741
+            androidx.compose.ui.input.pointer.飘花落叶言子楪苏哲兰世 r12 = r12.f4757
+            java.util.List r12 = r12.f4852
             int r2 = r12.size()
             r5 = 0
         L59:
@@ -135,8 +135,8 @@ public abstract class AbstractC0468 {
             java.lang.Object r6 = r12.get(r5)
             r7 = r6
             androidx.compose.ui.input.pointer.飘花落叶言子楪哲兰世苏 r7 = (androidx.compose.ui.input.pointer.C1643) r7
-            long r7 = r7.f4808
-            boolean r7 = androidx.compose.ui.input.pointer.AbstractC1646.m3016(r7, r10)
+            long r7 = r7.f4809
+            boolean r7 = androidx.compose.ui.input.pointer.AbstractC1646.m3026(r7, r10)
             if (r7 == 0) goto L6b
             goto L6f
         L6b:
@@ -155,8 +155,8 @@ public abstract class AbstractC0468 {
             kotlin.jvm.internal.Ref$ObjectRef r12 = new kotlin.jvm.internal.Ref$ObjectRef
             r12.<init>()
             r12.element = r11
-            androidx.compose.ui.platform.飘花落叶言子哲兰苏世楪 r2 = r9.m2987()
-            long r5 = r2.mo3270()
+            androidx.compose.ui.platform.飘花落叶言子哲兰苏世楪 r2 = r9.m2997()
+            long r5 = r2.mo3280()
             kotlin.jvm.internal.Ref$BooleanRef r2 = new kotlin.jvm.internal.Ref$BooleanRef     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
             r2.<init>()     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
             androidx.compose.foundation.gestures.DragGestureDetectorKt$awaitLongPressOrCancellation$2 r7 = new androidx.compose.foundation.gestures.DragGestureDetectorKt$awaitLongPressOrCancellation$2     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
@@ -165,7 +165,7 @@ public abstract class AbstractC0468 {
             r0.L$1 = r10     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
             r0.L$2 = r2     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
             r0.label = r3     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
-            java.lang.Object r9 = r9.m2991(r5, r7, r0)     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
+            java.lang.Object r9 = r9.m3001(r5, r7, r0)     // Catch: androidx.compose.ui.input.pointer.PointerEventTimeoutCancellationException -> Lb0
             if (r9 != r1) goto La2
             return r1
         La2:
@@ -191,7 +191,7 @@ public abstract class AbstractC0468 {
         Lb8:
             return r11
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1227(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1237(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Removed duplicated region for block: B:24:0x00cc  */
@@ -208,17 +208,17 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1228(androidx.compose.ui.input.pointer.InterfaceC1633 r18, long r19, int r21, androidx.compose.foundation.gestures.C0467 r22, kotlin.coroutines.jvm.internal.BaseContinuationImpl r23) {
+    public static final java.lang.Object m1238(androidx.compose.ui.input.pointer.InterfaceC1633 r18, long r19, int r21, androidx.compose.foundation.gestures.C0467 r22, kotlin.coroutines.jvm.internal.BaseContinuationImpl r23) {
         /*
             Method dump skipped, instruction units count: 425
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1228(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, int, androidx.compose.foundation.gestures.飘花落叶言子世哲兰楪苏, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1238(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, int, androidx.compose.foundation.gestures.飘花落叶言子世哲兰楪苏, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:46:0x00c7, code lost:
     
-        if (p112.C7328.m12501(androidx.compose.ui.input.pointer.AbstractC1646.m3021(r11, true), 0) == false) goto L47;
+        if (p112.C7329.m12528(androidx.compose.ui.input.pointer.AbstractC1646.m3031(r11, true), 0) == false) goto L47;
      */
     /* JADX WARN: Removed duplicated region for block: B:20:0x0067 A[RETURN] */
     /* JADX WARN: Removed duplicated region for block: B:21:0x0068  */
@@ -233,12 +233,12 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1229(androidx.compose.ui.input.pointer.InterfaceC1633 r17, long r18, kotlin.coroutines.jvm.internal.ContinuationImpl r20) {
+    public static final java.lang.Object m1239(androidx.compose.ui.input.pointer.InterfaceC1633 r17, long r18, kotlin.coroutines.jvm.internal.ContinuationImpl r20) {
         /*
             Method dump skipped, instruction units count: 213
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1229(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1239(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -261,12 +261,12 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1230(androidx.compose.ui.input.pointer.InterfaceC1633 r17, androidx.compose.ui.input.pointer.C1643 r18, androidx.compose.ui.input.pointer.PointerEventPass r19, kotlin.coroutines.jvm.internal.BaseContinuationImpl r20) {
+    public static final java.lang.Object m1240(androidx.compose.ui.input.pointer.InterfaceC1633 r17, androidx.compose.ui.input.pointer.C1643 r18, androidx.compose.ui.input.pointer.PointerEventPass r19, kotlin.coroutines.jvm.internal.BaseContinuationImpl r20) {
         /*
             Method dump skipped, instruction units count: 314
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1230(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, androidx.compose.ui.input.pointer.飘花落叶言子楪哲兰世苏, androidx.compose.ui.input.pointer.PointerEventPass, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1240(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, androidx.compose.ui.input.pointer.飘花落叶言子楪哲兰世苏, androidx.compose.ui.input.pointer.PointerEventPass, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:56:0x0107, code lost:
@@ -289,12 +289,12 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1231(androidx.compose.ui.input.pointer.InterfaceC1633 r17, long r18, androidx.compose.foundation.gestures.C0471 r20, kotlin.coroutines.jvm.internal.BaseContinuationImpl r21) {
+    public static final java.lang.Object m1241(androidx.compose.ui.input.pointer.InterfaceC1633 r17, long r18, androidx.compose.foundation.gestures.C0471 r20, kotlin.coroutines.jvm.internal.BaseContinuationImpl r21) {
         /*
             Method dump skipped, instruction units count: 315
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1231(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, androidx.compose.foundation.gestures.飘花落叶言子世哲苏兰楪, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1241(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, androidx.compose.foundation.gestures.飘花落叶言子世哲苏兰楪, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Removed duplicated region for block: B:17:0x0047 A[RETURN] */
@@ -307,7 +307,7 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1232(androidx.compose.ui.input.pointer.InterfaceC1633 r4, long r5, p052.InterfaceC6557 r7, kotlin.coroutines.jvm.internal.BaseContinuationImpl r8) {
+    public static final java.lang.Object m1242(androidx.compose.ui.input.pointer.InterfaceC1633 r4, long r5, p052.InterfaceC6558 r7, kotlin.coroutines.jvm.internal.BaseContinuationImpl r8) {
         /*
             boolean r0 = r8 instanceof androidx.compose.foundation.gestures.DragGestureDetectorKt$drag$1
             if (r0 == 0) goto L13
@@ -331,25 +331,25 @@ public abstract class AbstractC0468 {
             if (r2 == 0) goto L38
             if (r2 != r3) goto L31
             java.lang.Object r4 = r0.L$1
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6557) r4
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6558) r4
             java.lang.Object r5 = r0.L$0
             androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲 r5 = (androidx.compose.ui.input.pointer.InterfaceC1633) r5
-            kotlin.AbstractC5184.m10206(r8)
+            kotlin.AbstractC5185.m10210(r8)
             r7 = r4
             r4 = r5
             goto L48
         L31:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r4)
             r4 = 0
             return r4
         L38:
-            kotlin.AbstractC5184.m10206(r8)
+            kotlin.AbstractC5185.m10210(r8)
         L3b:
             r0.L$0 = r4
             r0.L$1 = r7
             r0.label = r3
-            java.lang.Object r8 = m1229(r4, r5, r0)
+            java.lang.Object r8 = m1239(r4, r5, r0)
             if (r8 != r1) goto L48
             return r1
         L48:
@@ -358,38 +358,38 @@ public abstract class AbstractC0468 {
             java.lang.Boolean r4 = java.lang.Boolean.FALSE
             return r4
         L4f:
-            boolean r5 = androidx.compose.ui.input.pointer.AbstractC1646.m3017(r8)
+            boolean r5 = androidx.compose.ui.input.pointer.AbstractC1646.m3027(r8)
             if (r5 == 0) goto L58
             java.lang.Boolean r4 = java.lang.Boolean.TRUE
             return r4
         L58:
             r7.invoke(r8)
-            long r5 = r8.f4808
+            long r5 = r8.f4809
             goto L3b
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1232(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1242(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final Object m1233(InterfaceC1635 interfaceC1635, final InterfaceC6557 interfaceC6557, InterfaceC6542 interfaceC6542, InterfaceC6542 interfaceC65422, InterfaceC6553 interfaceC6553, ContinuationImpl continuationImpl) {
-        Object objM1301 = AbstractC0521.m1301(interfaceC1635, new DragGestureDetectorKt$detectDragGestures$13(new C0518(1), null, new InterfaceC6550() { // from class: androidx.compose.foundation.gestures.飘花落叶言子世哲苏楪兰
-            @Override // p052.InterfaceC6550
+    public static final Object m1243(InterfaceC1635 interfaceC1635, final InterfaceC6558 interfaceC6558, InterfaceC6543 interfaceC6543, InterfaceC6543 interfaceC65432, InterfaceC6554 interfaceC6554, ContinuationImpl continuationImpl) {
+        Object objM1311 = AbstractC0521.m1311(interfaceC1635, new DragGestureDetectorKt$detectDragGestures$13(new C0518(1), null, new InterfaceC6551() { // from class: androidx.compose.foundation.gestures.飘花落叶言子世哲苏楪兰
+            @Override // p052.InterfaceC6551
             public final Object invoke(Object obj, Object obj2, Object obj3) {
-                interfaceC6557.invoke(new C7328(((C1643) obj2).f4806));
-                return C5175.f14739;
+                interfaceC6558.invoke(new C7329(((C1643) obj2).f4807));
+                return C5176.f14739;
             }
-        }, interfaceC6553, interfaceC65422, new C0510(interfaceC6542, 1), null), continuationImpl);
+        }, interfaceC6554, interfaceC65432, new C0510(interfaceC6543, 1), null), continuationImpl);
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
-        C5175 c5175 = C5175.f14739;
-        if (objM1301 != coroutineSingletons) {
-            objM1301 = c5175;
+        C5176 c5176 = C5176.f14739;
+        if (objM1311 != coroutineSingletons) {
+            objM1311 = c5176;
         }
-        return objM1301 == coroutineSingletons ? objM1301 : c5175;
+        return objM1311 == coroutineSingletons ? objM1311 : c5176;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final float m1234(InterfaceC1863 interfaceC1863, int i) {
-        return i == 2 ? interfaceC1863.mo3268() * f1429 : interfaceC1863.mo3268();
+    public static final float m1244(InterfaceC1863 interfaceC1863, int i) {
+        return i == 2 ? interfaceC1863.mo3278() * f1430 : interfaceC1863.mo3278();
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:170:0x05e1, code lost:
@@ -398,7 +398,7 @@ public abstract class AbstractC0468 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:200:0x0682, code lost:
     
-        if (p112.C7328.m12500(androidx.compose.ui.input.pointer.AbstractC1646.m3021(r11, true)) == 0.0f) goto L201;
+        if (p112.C7329.m12527(androidx.compose.ui.input.pointer.AbstractC1646.m3031(r11, true)) == 0.0f) goto L201;
      */
     /* JADX WARN: Path cross not found for [B:199:0x0676, B:188:0x0651], limit reached: 228 */
     /* JADX WARN: Removed duplicated region for block: B:108:0x042d  */
@@ -448,12 +448,12 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1235(androidx.compose.ui.input.pointer.InterfaceC1633 r25, androidx.compose.ui.input.pointer.C1643 r26, p052.InterfaceC6542 r27, androidx.compose.foundation.gestures.Orientation r28, p052.InterfaceC6550 r29, p052.InterfaceC6553 r30, p052.InterfaceC6542 r31, p052.InterfaceC6557 r32, kotlin.coroutines.jvm.internal.BaseContinuationImpl r33) {
+    public static final java.lang.Object m1245(androidx.compose.ui.input.pointer.InterfaceC1633 r25, androidx.compose.ui.input.pointer.C1643 r26, p052.InterfaceC6543 r27, androidx.compose.foundation.gestures.Orientation r28, p052.InterfaceC6551 r29, p052.InterfaceC6554 r30, p052.InterfaceC6543 r31, p052.InterfaceC6558 r32, kotlin.coroutines.jvm.internal.BaseContinuationImpl r33) {
         /*
             Method dump skipped, instruction units count: 1754
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1235(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, androidx.compose.ui.input.pointer.飘花落叶言子楪哲兰世苏, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰, androidx.compose.foundation.gestures.Orientation, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲兰世苏, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1245(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, androidx.compose.ui.input.pointer.飘花落叶言子楪哲兰世苏, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰, androidx.compose.foundation.gestures.Orientation, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲兰世苏, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:56:0x0107, code lost:
@@ -476,18 +476,18 @@ public abstract class AbstractC0468 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1236(androidx.compose.ui.input.pointer.InterfaceC1633 r17, long r18, androidx.compose.foundation.gestures.C0471 r20, kotlin.coroutines.jvm.internal.BaseContinuationImpl r21) {
+    public static final java.lang.Object m1246(androidx.compose.ui.input.pointer.InterfaceC1633 r17, long r18, androidx.compose.foundation.gestures.C0471 r20, kotlin.coroutines.jvm.internal.BaseContinuationImpl r21) {
         /*
             Method dump skipped, instruction units count: 315
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1236(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, androidx.compose.foundation.gestures.飘花落叶言子世哲苏兰楪, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.AbstractC0468.m1246(androidx.compose.ui.input.pointer.飘花落叶言子楪世苏兰哲, long, androidx.compose.foundation.gestures.飘花落叶言子世哲苏兰楪, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static final boolean m1237(C1652 c1652, long j) {
+    public static final boolean m1247(C1652 c1652, long j) {
         Object obj;
-        List list = c1652.f4851;
+        List list = c1652.f4852;
         int size = list.size();
         boolean z = false;
         int i = 0;
@@ -497,13 +497,13 @@ public abstract class AbstractC0468 {
                 break;
             }
             obj = list.get(i);
-            if (AbstractC1646.m3016(((C1643) obj).f4808, j)) {
+            if (AbstractC1646.m3026(((C1643) obj).f4809, j)) {
                 break;
             }
             i++;
         }
         C1643 c1643 = (C1643) obj;
-        if (c1643 != null && c1643.f4805) {
+        if (c1643 != null && c1643.f4806) {
             z = true;
         }
         return true ^ z;

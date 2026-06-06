@@ -1,16 +1,49 @@
 package p056;
 
-import p089.InterfaceC7183;
+import androidx.activity.AbstractC0053;
+import p087.AbstractC7144;
+import p089.InterfaceC7181;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪世兰哲子苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6730 {
+@InterfaceC7181
+public final class C6730 implements InterfaceC6727 {
+    public static final C6729 Companion = new C6729();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ C6730 f18163 = new C6730();
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final int f18157;
 
-    public final InterfaceC7183 serializer() {
-        return C6845.f18289;
+    public /* synthetic */ C6730(int i, int i2) {
+        if (1 == (i & 1)) {
+            this.f18157 = i2;
+        } else {
+            AbstractC7144.m12420(i, 1, C6725.f18154.getDescriptor());
+            throw null;
+        }
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C6730) && this.f18157 == ((C6730) obj).f18157;
+    }
+
+    @Override // p056.InterfaceC6727
+    public final int getCode() {
+        return this.f18157;
+    }
+
+    public final int hashCode() {
+        return Integer.hashCode(this.f18157);
+    }
+
+    public final String toString() {
+        return AbstractC0053.m156(new StringBuilder("Unknown(code="), this.f18157, ')');
+    }
+
+    public C6730(int i) {
+        this.f18157 = i;
     }
 }

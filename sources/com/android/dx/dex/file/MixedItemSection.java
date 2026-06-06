@@ -1,6 +1,6 @@
 package com.android.dx.dex.file;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
@@ -14,7 +14,7 @@ import java.util.Map;
 import java.util.NoSuchElementException;
 import java.util.TreeMap;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MixedItemSection extends Section {
     private static final Comparator<OffsettedItem> TYPE_SORTER = new Comparator<OffsettedItem>() { // from class: com.android.dx.dex.file.MixedItemSection.1
@@ -28,7 +28,7 @@ public final class MixedItemSection extends Section {
     private final SortType sort;
     private int writeSize;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum SortType {
         NONE,
         TYPE,
@@ -51,7 +51,7 @@ public final class MixedItemSection extends Section {
             }
             this.items.add(offsettedItem);
         } catch (NullPointerException unused) {
-            C2632.m5298("item == null");
+            C2633.m5343("item == null");
         }
     }
 
@@ -134,7 +134,7 @@ public final class MixedItemSection extends Section {
         throwIfNotPrepared();
         int i = this.writeSize;
         if (i == -1) {
-            C2632.m5294("write size not yet set");
+            C2633.m5339("write size not yet set");
             return;
         }
         int fileOffset = i == 0 ? 0 : getFileOffset();
@@ -202,6 +202,6 @@ public final class MixedItemSection extends Section {
         if (iWriteSize == this.writeSize) {
             return;
         }
-        C2632.m5294("output size mismatch");
+        C2633.m5339("output size mismatch");
     }
 }

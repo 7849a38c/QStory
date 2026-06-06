@@ -1,13 +1,13 @@
 package androidx.compose.animation.core;
 
-import kotlin.C5175;
-import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6542;
+import kotlin.C5176;
+import kotlinx.coroutines.InterfaceC5401;
+import p052.InterfaceC6543;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0370 implements InterfaceC6542 {
+public final /* synthetic */ class C0370 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ Object f1265;
@@ -20,20 +20,20 @@ public final /* synthetic */ class C0370 implements InterfaceC6542 {
         this.f1265 = obj;
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public final Object invoke() {
         int i = this.f1266;
-        C5175 c5175 = C5175.f14739;
+        C5176 c5176 = C5176.f14739;
         Object obj = this.f1265;
         switch (i) {
             case 0:
                 ((C0350) obj).f1198 = false;
-                return c5175;
+                return c5176;
             case 1:
                 ((C0350) obj).f1198 = false;
-                return c5175;
+                return c5176;
             default:
-                return Float.valueOf(InfiniteTransition$run$1$1.invokeSuspend$lambda$1((InterfaceC5400) obj));
+                return Float.valueOf(InfiniteTransition$run$1$1.invokeSuspend$lambda$1((InterfaceC5401) obj));
         }
     }
 }

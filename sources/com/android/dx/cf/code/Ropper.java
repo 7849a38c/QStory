@@ -1,7 +1,7 @@
 package com.android.dx.cf.code;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.code.ByteCatchList;
 import com.android.dx.cf.code.LocalVariableList;
 import com.android.dx.cf.iface.MethodList;
@@ -35,9 +35,9 @@ import java.util.Collection;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Ropper {
     private static final int PARAM_ASSIGNMENT = -1;
@@ -63,7 +63,7 @@ public final class Ropper {
     private final Subroutine[] subroutines;
     private boolean synchNeedsExceptionHandler;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class CatchInfo {
         private final Map<Type, ExceptionHandlerSetup> setups;
 
@@ -86,7 +86,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ExceptionHandlerSetup {
         private Type caughtType;
         private int label;
@@ -105,7 +105,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class ExceptionSetupLabelAllocator extends LabelAllocator {
         int maxSetupLabel;
 
@@ -125,7 +125,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class LabelAllocator {
         int nextAvailableLabel;
 
@@ -140,7 +140,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class SubroutineInliner {
         private final LabelAllocator labelAllocator;
         private final ArrayList<IntList> labelToSubroutines;
@@ -183,7 +183,7 @@ public final class Ropper {
                         StringBuilder sb = new StringBuilder("ret instruction returns to label ");
                         sb.append(Hex.u2(subroutineSubroutineFromRetBlock.startBlock));
                         sb.append(" expected: ");
-                        C2632.m5294(AbstractC2442.m4550(sb, this.subroutineStart));
+                        C2633.m5339(AbstractC2442.m4560(sb, this.subroutineStart));
                         return;
                     }
                     intListMakeImmutable = IntList.makeImmutable(this.subroutineSuccessor);
@@ -243,11 +243,11 @@ public final class Ropper {
 
     private Ropper(ConcreteMethod concreteMethod, TranslationAdvice translationAdvice, MethodList methodList, DexOptions dexOptions) {
         if (concreteMethod == null) {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
             throw null;
         }
         if (translationAdvice == null) {
-            C2632.m5298("advice == null");
+            C2633.m5343("advice == null");
             throw null;
         }
         this.method = concreteMethod;
@@ -274,7 +274,7 @@ public final class Ropper {
     /* JADX INFO: Access modifiers changed from: private */
     public void addBlock(BasicBlock basicBlock, IntList intList) {
         if (basicBlock == null) {
-            C2632.m5298("block == null");
+            C2633.m5343("block == null");
             return;
         }
         this.result.add(basicBlock);
@@ -305,7 +305,7 @@ public final class Ropper {
     private boolean addOrReplaceBlock(BasicBlock basicBlock, IntList intList) {
         boolean z = false;
         if (basicBlock == null) {
-            C2632.m5298("block == null");
+            C2633.m5343("block == null");
             return false;
         }
         int iLabelToResultIndex = labelToResultIndex(basicBlock.getLabel());
@@ -323,7 +323,7 @@ public final class Ropper {
     public boolean addOrReplaceBlockNoDelete(BasicBlock basicBlock, IntList intList) {
         boolean z = false;
         if (basicBlock == null) {
-            C2632.m5298("block == null");
+            C2633.m5343("block == null");
             return false;
         }
         int iLabelToResultIndex = labelToResultIndex(basicBlock.getLabel());
@@ -638,7 +638,7 @@ public final class Ropper {
         if (iLabelToResultIndex >= 0) {
             return this.result.get(iLabelToResultIndex);
         }
-        C5919.m11249(AbstractC2442.m4550(new StringBuilder("no such label "), i));
+        C5925.m11310(AbstractC2442.m4560(new StringBuilder("no such label "), i));
         return null;
     }
 
@@ -866,7 +866,7 @@ public final class Ropper {
             if (i3 >= minimumUnreservedLabel) {
                 int iLabelToResultIndex = labelToResultIndex(i3);
                 if (iLabelToResultIndex < 0) {
-                    C2632.m5294(AbstractC2442.m4550(new StringBuilder("Invalid label "), i3));
+                    C2633.m5339(AbstractC2442.m4560(new StringBuilder("Invalid label "), i3));
                     return;
                 }
                 removeBlockAndSpecialSuccessors(iLabelToResultIndex);
@@ -895,7 +895,7 @@ public final class Ropper {
         return isSynchronized() ? normalRegCount + 1 : normalRegCount;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class Subroutine {
         private BitSet callerBlocks;
         private BitSet retBlocks;

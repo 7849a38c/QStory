@@ -11,11 +11,11 @@ import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.FilterableList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface FieldList<T extends FieldDescription> extends FilterableList<T, FieldList<T>> {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase<S extends FieldDescription> extends FilterableList.AbstractBase<S, FieldList<S>> implements FieldList<S> {
         @Override // net.bytebuddy.description.field.FieldList
         public FieldList<FieldDescription.InDefinedShape> asDefined() {
@@ -43,7 +43,7 @@ public interface FieldList<T extends FieldDescription> extends FilterableList<T,
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeSubstituting extends AbstractBase<FieldDescription.InGenericShape> {
         private final TypeDescription.Generic declaringType;
         private final List<? extends FieldDescription> fieldDescriptions;
@@ -70,7 +70,7 @@ public interface FieldList<T extends FieldDescription> extends FilterableList<T,
 
     ByteCodeElement.Token.TokenList<FieldDescription.Token> asTokenList(ElementMatcher<? super TypeDescription> elementMatcher);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Explicit<S extends FieldDescription> extends AbstractBase<S> {
         private final List<? extends S> fieldDescriptions;
 
@@ -93,7 +93,7 @@ public interface FieldList<T extends FieldDescription> extends FilterableList<T,
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForLoadedFields extends AbstractBase<FieldDescription.InDefinedShape> {
         private final List<? extends Field> fields;
 
@@ -116,7 +116,7 @@ public interface FieldList<T extends FieldDescription> extends FilterableList<T,
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForTokens extends AbstractBase<FieldDescription.InDefinedShape> {
         private final TypeDescription declaringType;
         private final List<? extends FieldDescription.Token> tokens;
@@ -141,7 +141,7 @@ public interface FieldList<T extends FieldDescription> extends FilterableList<T,
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Empty<S extends FieldDescription> extends FilterableList.Empty<S, FieldList<S>> implements FieldList<S> {
         @Override // net.bytebuddy.description.field.FieldList
         public ByteCodeElement.Token.TokenList<FieldDescription.Token> asTokenList(ElementMatcher<? super TypeDescription> elementMatcher) {

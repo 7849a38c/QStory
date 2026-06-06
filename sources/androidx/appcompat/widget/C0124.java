@@ -10,10 +10,10 @@ import android.util.AttributeSet;
 import androidx.appcompat.app.C0108;
 import androidx.core.view.AbstractC2270;
 import com.davemorrissey.labs.subscaleview.R;
-import p188.AbstractC7772;
+import p188.AbstractC7773;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0124 extends C0133 {
 
@@ -45,7 +45,7 @@ public final class C0124 extends C0133 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m529() {
+    public final void m530() {
         Drawable drawable = this.f551;
         if (drawable != null) {
             if (this.f555 || this.f556) {
@@ -66,47 +66,47 @@ public final class C0124 extends C0133 {
 
     @Override // androidx.appcompat.widget.C0133
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo530(AttributeSet attributeSet, int i) {
-        super.mo530(attributeSet, R.attr.seekBarStyle);
+    public final void mo531(AttributeSet attributeSet, int i) {
+        super.mo531(attributeSet, R.attr.seekBarStyle);
         C0125 c0125 = this.f552;
         Context context = c0125.getContext();
-        int[] iArr = AbstractC7772.f21106;
-        C0108 c0108M353 = C0108.m353(R.attr.seekBarStyle, 0, context, attributeSet, iArr);
-        TypedArray typedArray = (TypedArray) c0108M353.f320;
-        AbstractC2270.m4233(c0125, c0125.getContext(), iArr, attributeSet, (TypedArray) c0108M353.f320, R.attr.seekBarStyle);
-        Drawable drawableM386 = c0108M353.m386(0);
-        if (drawableM386 != null) {
-            c0125.setThumb(drawableM386);
+        int[] iArr = AbstractC7773.f21103;
+        C0108 c0108M354 = C0108.m354(R.attr.seekBarStyle, 0, context, attributeSet, iArr);
+        TypedArray typedArray = (TypedArray) c0108M354.f320;
+        AbstractC2270.m4243(c0125, c0125.getContext(), iArr, attributeSet, (TypedArray) c0108M354.f320, R.attr.seekBarStyle);
+        Drawable drawableM387 = c0108M354.m387(0);
+        if (drawableM387 != null) {
+            c0125.setThumb(drawableM387);
         }
-        Drawable drawableM389 = c0108M353.m389(1);
+        Drawable drawableM390 = c0108M354.m390(1);
         Drawable drawable = this.f551;
         if (drawable != null) {
             drawable.setCallback(null);
         }
-        this.f551 = drawableM389;
-        if (drawableM389 != null) {
-            drawableM389.setCallback(c0125);
-            drawableM389.setLayoutDirection(c0125.getLayoutDirection());
-            if (drawableM389.isStateful()) {
-                drawableM389.setState(c0125.getDrawableState());
+        this.f551 = drawableM390;
+        if (drawableM390 != null) {
+            drawableM390.setCallback(c0125);
+            drawableM390.setLayoutDirection(c0125.getLayoutDirection());
+            if (drawableM390.isStateful()) {
+                drawableM390.setState(c0125.getDrawableState());
             }
-            m529();
+            m530();
         }
         c0125.invalidate();
         if (typedArray.hasValue(3)) {
-            this.f553 = AbstractC0216.m721(typedArray.getInt(3, -1), this.f553);
+            this.f553 = AbstractC0216.m722(typedArray.getInt(3, -1), this.f553);
             this.f556 = true;
         }
         if (typedArray.hasValue(2)) {
-            this.f554 = c0108M353.m384(2);
+            this.f554 = c0108M354.m385(2);
             this.f555 = true;
         }
-        c0108M353.m362();
-        m529();
+        c0108M354.m363();
+        m530();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m531(Canvas canvas) {
+    public final void m532(Canvas canvas) {
         if (this.f551 != null) {
             int max = this.f552.getMax();
             if (max > 1) {

@@ -5,14 +5,14 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.Set;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4381;
+import kotlin.jvm.internal.AbstractC4382;
 import net.bytebuddy.description.method.MethodDescription;
-import p054.InterfaceC6566;
+import p054.InterfaceC6567;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000F\n\u0002\u0018\u0002\n\u0002\u0010\"\n\u0002\u0010\u0001\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0002\b\b\n\u0002\u0010\u001e\n\u0000\n\u0002\u0010(\n\u0002\b\u0002\bÀ\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u00012\u00060\u0003j\u0002`\u0004B\t\bB¢\u0006\u0004\b\u0005\u0010\u0006J\u0014\u0010\t\u001a\u00020\n2\b\u0010\u000b\u001a\u0004\u0018\u00010\fH\u0096\u0082\u0004J\n\u0010\r\u001a\u00020\u000eH\u0096\u0080\u0004J\n\u0010\u000f\u001a\u00020\u0010H\u0096\u0080\u0004J\n\u0010\u0014\u001a\u00020\nH\u0096\u0080\u0004J\u0012\u0010\u0015\u001a\u00020\n2\u0006\u0010\u0016\u001a\u00020\u0002H\u0096\u0082\u0004J\u0018\u0010\u0017\u001a\u00020\n2\f\u0010\u0018\u001a\b\u0012\u0004\u0012\u00020\u00020\u0019H\u0096\u0080\u0004J\u0010\u0010\u001a\u001a\b\u0012\u0004\u0012\u00020\u00020\u001bH\u0096\u0082\u0004J\n\u0010\u001c\u001a\u00020\fH\u0082\u0080\u0004R\u000f\u0010\u0007\u001a\u00020\bX\u0082Ô\b¢\u0006\u0002\n\u0000R\u0015\u0010\u0011\u001a\u00020\u000e8VX\u0096\u0084\b¢\u0006\u0006\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u001d"}, d2 = {"Lkotlin/collections/EmptySet;", "", "", "Ljava/io/Serializable;", "Lkotlin/io/Serializable;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "serialVersionUID", "", "equals", "", "other", "", "hashCode", "", "toString", "", "size", "getSize", "()I", "isEmpty", "contains", "element", "containsAll", "elements", "", "iterator", "", "readResolve", "kotlin-stdlib"}, k = 1, mv = {2, 3, 0}, xi = 48)
-public final class EmptySet implements Set, Serializable, InterfaceC6566 {
+public final class EmptySet implements Set, Serializable, InterfaceC6567 {
     public static final EmptySet INSTANCE = new EmptySet();
     private static final long serialVersionUID = 3406603774387020532L;
 
@@ -73,7 +73,7 @@ public final class EmptySet implements Set, Serializable, InterfaceC6566 {
 
     @Override // java.util.Set, java.util.Collection, java.lang.Iterable
     public Iterator iterator() {
-        return C4339.f12918;
+        return C4340.f12922;
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -99,7 +99,7 @@ public final class EmptySet implements Set, Serializable, InterfaceC6566 {
     @Override // java.util.Set, java.util.Collection
     public <T> T[] toArray(T[] tArr) {
         tArr.getClass();
-        return (T[]) AbstractC4381.m8884(this, tArr);
+        return (T[]) AbstractC4382.m8874(this, tArr);
     }
 
     public String toString() {
@@ -112,7 +112,7 @@ public final class EmptySet implements Set, Serializable, InterfaceC6566 {
 
     @Override // java.util.Set, java.util.Collection
     public Object[] toArray() {
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     public boolean contains(Void element) {

@@ -1,6 +1,6 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHTypedVariableDeclaration extends SimpleNode {
     private static final long serialVersionUID = 1;
@@ -17,13 +17,13 @@ class BSHTypedVariableDeclaration extends SimpleNode {
     }
 
     private boolean isValType(BSHType bSHType) {
-        InterfaceC2618 typeNode = bSHType.getTypeNode();
+        InterfaceC2619 typeNode = bSHType.getTypeNode();
         return (typeNode instanceof BSHAmbiguousName) && "val".equals(((BSHAmbiguousName) typeNode).text);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:47:0x00c9 A[Catch: UtilEvalError -> 0x0054, EvalError -> 0x00db, TRY_LEAVE, TryCatch #2 {UtilEvalError -> 0x0054, blocks: (B:12:0x0039, B:14:0x003d, B:17:0x0043, B:18:0x004f, B:23:0x0058, B:31:0x0077, B:33:0x007b, B:45:0x00c5, B:47:0x00c9, B:35:0x008f, B:37:0x0095, B:39:0x0099, B:41:0x00a2, B:42:0x00ac, B:44:0x00b7, B:24:0x005d, B:25:0x0069, B:28:0x006f), top: B:61:0x0039, outer: #1 }] */
     /* JADX WARN: Removed duplicated region for block: B:49:0x00d0  */
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

@@ -1,151 +1,122 @@
 package com.alibaba.fastjson2.util;
 
 import androidx.collection.C0276;
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.reader.InterfaceC2787;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.InterfaceC2912;
+import com.alibaba.fastjson2.JSONWriter$Feature;
 import java.lang.reflect.Type;
-import java.util.function.BiFunction;
-import p293.AbstractC8575;
+import java.util.function.Function;
+import p291.InterfaceC8523;
+import p293.AbstractC8567;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2847 implements InterfaceC2787 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final BiFunction f8873;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Type f8874;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Type f8875;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final long f8872 = AbstractC2859.m5729("left");
+public final class C2847 implements InterfaceC8523 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final long f8871 = AbstractC2859.m5729("right");
+    public byte[] f8868;
 
-    public C2847(Class cls, Type type, Type type2) {
-        this.f8875 = type;
-        this.f8874 = type2;
-        try {
-            this.f8873 = AbstractC8575.m14122(cls.getMethod("of", Object.class, Object.class));
-        } catch (NoSuchMethodException e) {
-            C0276.m842("Pair.of method not found", e);
-            throw null;
-        }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public Function f8869;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public Function f8870;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final long f8871;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final String f8872;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public static final byte[] f8867 = InterfaceC2912.m6355("left");
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public static final byte[] f8866 = InterfaceC2912.m6355("right");
+
+    public C2847(Class cls) {
+        String name = cls.getName();
+        this.f8872 = name;
+        this.f8871 = AbstractC2860.m5774(name);
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        Object objMo6093;
-        Object objMo60932;
-        if (abstractC2898.mo6087()) {
-            return null;
-        }
-        boolean zMo6102 = abstractC2898.mo6102();
-        Type type2 = this.f8875;
-        Type type3 = this.f8874;
-        if (zMo6102) {
-            objMo6093 = null;
-            objMo60932 = null;
-            for (int i = 0; i < 100 && !abstractC2898.mo6106(); i++) {
-                if (abstractC2898.mo6133()) {
-                    long jMo6083 = abstractC2898.mo6083();
-                    if (jMo6083 == f8872) {
-                        objMo6093 = abstractC2898.mo6093(type2);
-                    } else if (jMo6083 == f8871) {
-                        objMo60932 = abstractC2898.mo6093(type3);
-                    } else if (i == 0) {
-                        objMo6093 = abstractC2898.mo6058();
-                        abstractC2898.mo6098(':');
-                        objMo60932 = abstractC2898.mo6093(type3);
-                    } else {
-                        abstractC2898.mo6188();
-                    }
-                } else {
-                    if (i != 0) {
-                        C0276.m849(abstractC2898.mo6124("not support input"));
-                        return null;
-                    }
-                    objMo6093 = abstractC2898.mo6093(type2);
-                    abstractC2898.mo6098(':');
-                    objMo60932 = abstractC2898.mo6093(type3);
-                }
-            }
-        } else {
-            if (!abstractC2898.mo6095()) {
-                C0276.m849(abstractC2898.mo6124("not support input"));
-                return null;
-            }
-            objMo6093 = abstractC2898.mo6093(type2);
-            objMo60932 = abstractC2898.mo6093(type3);
-            if (!abstractC2898.mo6096()) {
-                C0276.m849(abstractC2898.mo6124("not support input"));
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Object m5680(Object obj) {
+        Class<?> cls = obj.getClass();
+        if (this.f8869 == null) {
+            try {
+                this.f8869 = AbstractC8567.m14139(cls.getMethod("getRight", null));
+            } catch (NoSuchMethodException e) {
+                C0276.m843("getRight method not found", e);
                 return null;
             }
         }
-        return this.f8873.apply(objMo6093, objMo60932);
+        return this.f8869.apply(obj);
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        Object objMo6093;
-        Object objMo60932;
-        if (abstractC2898.mo6087()) {
-            return null;
-        }
-        if (abstractC2898.mo6097((byte) -110)) {
-            long jMo6194 = abstractC2898.mo6194();
-            if (jMo6194 != 4645080105124911238L && jMo6194 != -2802985644706367574L && jMo6194 != 8310287657375596772L) {
-                C0276.m840(abstractC2898.mo6055(), "not support inputType : ");
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Object m5681(Object obj) {
+        Class<?> cls = obj.getClass();
+        if (this.f8870 == null) {
+            try {
+                this.f8870 = AbstractC8567.m14139(cls.getMethod("getLeft", null));
+            } catch (NoSuchMethodException e) {
+                C0276.m843("getLeft method not found", e);
                 return null;
             }
         }
-        boolean zMo6102 = abstractC2898.mo6102();
-        Type type2 = this.f8875;
-        Type type3 = this.f8874;
-        if (zMo6102) {
-            objMo6093 = null;
-            objMo60932 = null;
-            for (int i = 0; i < 100 && !abstractC2898.mo6106(); i++) {
-                if (abstractC2898.mo6133()) {
-                    long jMo6083 = abstractC2898.mo6083();
-                    if (jMo6083 == f8872) {
-                        objMo6093 = abstractC2898.mo6093(type2);
-                    } else if (jMo6083 == f8871) {
-                        objMo60932 = abstractC2898.mo6093(type3);
-                    } else if (i == 0) {
-                        objMo6093 = abstractC2898.mo6058();
-                        objMo60932 = abstractC2898.mo6093(type3);
-                    } else {
-                        abstractC2898.mo6188();
-                    }
-                } else {
-                    if (i != 0) {
-                        C0276.m849(abstractC2898.mo6124("not support input"));
-                        return null;
-                    }
-                    objMo6093 = abstractC2898.mo6093(type2);
-                    objMo60932 = abstractC2898.mo6093(type3);
-                }
+        return this.f8870.apply(obj);
+    }
+
+    @Override // p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    public final void mo5678(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        if (obj == null) {
+            abstractC2897.mo5967();
+            return;
+        }
+        if ((abstractC2897.m6078(j) & JSONWriter$Feature.WriteClassName.mask) != 0) {
+            if (this.f8868 == null) {
+                this.f8868 = InterfaceC2912.m6355(this.f8872);
             }
+            abstractC2897.mo6043(this.f8871, this.f8868);
+        }
+        abstractC2897.mo5997();
+        Object objM5681 = m5681(obj);
+        Object objM5680 = m5680(obj);
+        abstractC2897.mo6033(C2848.f8874, f8867);
+        abstractC2897.mo6037(objM5681);
+        abstractC2897.mo6033(C2848.f8873, f8866);
+        abstractC2897.mo6037(objM5680);
+        abstractC2897.mo5994();
+    }
+
+    @Override // p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        if (obj == null) {
+            abstractC2897.mo5967();
+            return;
+        }
+        Object objM5681 = m5681(obj);
+        Object objM5680 = m5680(obj);
+        abstractC2897.mo5997();
+        if ((abstractC2897.m6078(j) & JSONWriter$Feature.WritePairAsJavaBean.mask) != 0) {
+            abstractC2897.mo6031("left");
+            abstractC2897.mo5979();
+            abstractC2897.mo6037(objM5681);
+            abstractC2897.mo6031("right");
         } else {
-            if (!abstractC2898.mo6123()) {
-                C0276.m849(abstractC2898.mo6124("not support input"));
-                return null;
+            if (abstractC2897.f9172) {
+                abstractC2897.f9172 = false;
+            } else {
+                abstractC2897.mo5982();
             }
-            if (abstractC2898.mo6187() != 2) {
-                C0276.m849(abstractC2898.mo6124("not support input"));
-                return null;
-            }
-            objMo6093 = abstractC2898.mo6093(type2);
-            objMo60932 = abstractC2898.mo6093(type3);
+            abstractC2897.mo6037(objM5681);
         }
-        return this.f8873.apply(objMo6093, objMo60932);
+        abstractC2897.mo5979();
+        abstractC2897.mo6037(objM5680);
+        abstractC2897.mo5994();
     }
 }

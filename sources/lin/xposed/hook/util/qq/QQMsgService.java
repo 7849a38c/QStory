@@ -1,29 +1,29 @@
 package lin.xposed.hook.util.qq;
 
-import bsh.C2660;
-import com.alibaba.fastjson2.util.C2844;
-import com.bumptech.glide.AbstractC3056;
+import bsh.C2661;
+import com.alibaba.fastjson2.util.C2845;
 import de.robv.android.xposed.XposedHelpers;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
 import java.util.ArrayList;
-import p007.AbstractC6136;
-import p032.AbstractC6314;
-import p032.AbstractC6318;
-import p392.C9125;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p033.AbstractC6333;
+import p033.AbstractC6337;
+import p287.AbstractC8405;
+import p389.C9092;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class QQMsgService {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface IGetMultiMsgCallback {
         void onResult(int i, String str, ArrayList<Object> arrayList);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface IMsgOperateCallback {
         void onResult(int i, String str, ArrayList arrayList);
     }
@@ -32,7 +32,7 @@ public class QQMsgService {
         if (obj == null || arrayList == null) {
             return;
         }
-        XposedHelpers.callMethod(AbstractC6136.m11554(-3937654484101236135L), AbstractC3056.m6668(-3937615734906291623L), new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L)), ArrayList.class, AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, new Object[]{obj, arrayList, Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQMsgService.1
+        XposedHelpers.callMethod(AbstractC6183.m11587(965), AbstractC8405.m13972(632), new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(133)), ArrayList.class, AbstractC6337.m11866(AbstractC8405.m13972(136))}, new Object[]{obj, arrayList, Proxy.newProxyInstance(AbstractC6337.f17460, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(136))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQMsgService.1
             @Override // java.lang.reflect.InvocationHandler
             public Object invoke(Object obj2, Method method, Object[] objArr) {
                 return null;
@@ -42,21 +42,21 @@ public class QQMsgService {
 
     public static void getMsgsByMsgId(Object obj, ArrayList<Long> arrayList, IMsgOperateCallback iMsgOperateCallback) {
         try {
-            AbstractC6314.m11819(AbstractC6136.m11554(-3937654484101236135L), AbstractC3056.m6668(-3937654097554179495L), Void.TYPE, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L)), ArrayList.class, AbstractC6318.m11838(AbstractC3056.m6668(-3937654024539735463L))}, obj, arrayList, Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937654024539735463L))}, new C2660(iMsgOperateCallback, 1)));
+            AbstractC6333.m11847(AbstractC6183.m11587(965), AbstractC8405.m13972(968), Void.TYPE, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(133)), ArrayList.class, AbstractC6337.m11866(AbstractC8405.m13972(969))}, obj, arrayList, Proxy.newProxyInstance(AbstractC6337.f17460, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(969))}, new C2661(iMsgOperateCallback, 1)));
         } catch (Exception e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
         }
     }
 
     public static void getMultiMsg(Object obj, int i, int i2, final IGetMultiMsgCallback iGetMultiMsgCallback) {
         Object msgServiceOfKernel = QQServiceTool.getMsgServiceOfKernel();
-        C9125 c9125M14679 = C9125.m14679(msgServiceOfKernel);
-        c9125M14679.f25504 = AbstractC3056.m6668(-3937654333777380775L);
-        Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L));
-        Class clsM118382 = AbstractC6318.m11838(AbstractC3056.m6668(-3937654282237773223L));
+        C9092 c9092M14671 = C9092.m14671(msgServiceOfKernel);
+        c9092M14671.f25481 = AbstractC8405.m13972(966);
+        Class clsM11866 = AbstractC6337.m11866(AbstractC8405.m13972(133));
+        Class clsM118662 = AbstractC6337.m11866(AbstractC8405.m13972(967));
         Class cls = Integer.TYPE;
-        c9125M14679.m14683(clsM11838, cls, cls, clsM118382);
-        c9125M14679.m14684(msgServiceOfKernel, obj, Integer.valueOf(i), Integer.valueOf(i2), Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937654282237773223L))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQMsgService.3
+        c9092M14671.m14675(clsM11866, cls, cls, clsM118662);
+        c9092M14671.m14676(msgServiceOfKernel, obj, Integer.valueOf(i), Integer.valueOf(i2), Proxy.newProxyInstance(AbstractC6337.f17460, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(967))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQMsgService.3
             @Override // java.lang.reflect.InvocationHandler
             public Object invoke(Object obj2, Method method, Object[] objArr) {
                 iGetMultiMsgCallback.onResult(((Integer) objArr[0]).intValue(), (String) objArr[1], (ArrayList) objArr[2]);
@@ -73,7 +73,7 @@ public class QQMsgService {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static void lambda$recallMsg$0(Object obj, Object obj2, Long l) {
-        XposedHelpers.callMethod(obj, AbstractC3056.m6668(-3937653766841697703L), new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L)), Long.TYPE, AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, new Object[]{obj2, l, Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQMsgService.2
+        XposedHelpers.callMethod(obj, AbstractC8405.m13972(970), new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(133)), Long.TYPE, AbstractC6337.m11866(AbstractC8405.m13972(136))}, new Object[]{obj2, l, Proxy.newProxyInstance(AbstractC6337.f17460, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(136))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQMsgService.2
             @Override // java.lang.reflect.InvocationHandler
             public Object invoke(Object obj3, Method method, Object[] objArr) {
                 return null;
@@ -85,7 +85,7 @@ public class QQMsgService {
         if (obj == null || arrayList == null) {
             return;
         }
-        arrayList.forEach(new C2844(AbstractC6136.m11554(-3937654484101236135L), 4, obj));
+        arrayList.forEach(new C2845(AbstractC6183.m11587(965), 4, obj));
     }
 
     public static void recallMsg(Object obj, long j) {

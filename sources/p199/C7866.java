@@ -1,520 +1,239 @@
 package p199;
 
-import android.content.Context;
-import android.content.res.TypedArray;
-import android.util.AttributeSet;
-import android.util.Log;
-import android.util.SparseIntArray;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.constraintlayout.core.widgets.ConstraintWidget$DimensionBehaviour;
+import androidx.constraintlayout.core.widgets.analyzer.C2149;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import p203.AbstractC7887;
+import p203.C7878;
+import p203.C7879;
+import p203.C7881;
+import p203.C7884;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7866 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子苏兰楪哲世, reason: contains not printable characters */
-    public static final SparseIntArray f21551;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-    public float f21552;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-    public int f21553;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public int f21554;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-    public int f21555;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-    public float f21556;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public int f21557;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public int f21558;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public int f21559;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-    public int f21560;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public int f21561;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public int f21562;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public int f21563;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public int f21564;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public int f21565;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public float f21566;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public int f21567;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public int f21568;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public String f21569;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public int f21570;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public int f21571;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public int f21572;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public int f21573;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public int f21574;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public int f21575;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public float f21576;
+    public int f21540;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public int f21577;
+    public int f21541;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public int f21578;
+    public int f21542;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f21579;
+    public int f21543;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f21580;
+    public int f21544;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public boolean f21581;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public int f21582;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public int f21583;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public float f21584;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public float f21585;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public int f21586;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public int f21587;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public int f21588;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public int f21589;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public int f21590;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public int f21591;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public int f21592;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int f21593;
+    public final ConstraintLayout f21545;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public int f21594;
+    public final /* synthetic */ ConstraintLayout f21546;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public boolean f21595;
+    public int f21547;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public int f21596;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public int f21597;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public int f21598;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public int f21599;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
-    public int f21600;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
-    public int f21601;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏世哲兰楪, reason: contains not printable characters */
-    public int f21602;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-    public float f21603;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-    public float f21604;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-    public int f21605;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
-    public int f21606;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
-    public boolean f21607;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
-    public String f21608;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏哲兰世楪, reason: contains not printable characters */
-    public boolean f21609;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
-    public boolean f21610;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-    public int[] f21611;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-    public String f21612;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-    public int f21613;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-    public int f21614;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-    public int f21615;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-    public int f21616;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-    public int f21617;
-
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-    public int f21618;
-
-    static {
-        SparseIntArray sparseIntArray = new SparseIntArray();
-        f21551 = sparseIntArray;
-        sparseIntArray.append(43, 24);
-        sparseIntArray.append(44, 25);
-        sparseIntArray.append(46, 28);
-        sparseIntArray.append(47, 29);
-        sparseIntArray.append(52, 35);
-        sparseIntArray.append(51, 34);
-        sparseIntArray.append(24, 4);
-        sparseIntArray.append(23, 3);
-        sparseIntArray.append(19, 1);
-        sparseIntArray.append(61, 6);
-        sparseIntArray.append(62, 7);
-        sparseIntArray.append(31, 17);
-        sparseIntArray.append(32, 18);
-        sparseIntArray.append(33, 19);
-        sparseIntArray.append(15, 90);
-        sparseIntArray.append(0, 26);
-        sparseIntArray.append(48, 31);
-        sparseIntArray.append(49, 32);
-        sparseIntArray.append(30, 10);
-        sparseIntArray.append(29, 9);
-        sparseIntArray.append(66, 13);
-        sparseIntArray.append(69, 16);
-        sparseIntArray.append(67, 14);
-        sparseIntArray.append(64, 11);
-        sparseIntArray.append(68, 15);
-        sparseIntArray.append(65, 12);
-        sparseIntArray.append(55, 38);
-        sparseIntArray.append(41, 37);
-        sparseIntArray.append(40, 39);
-        sparseIntArray.append(54, 40);
-        sparseIntArray.append(39, 20);
-        sparseIntArray.append(53, 36);
-        sparseIntArray.append(28, 5);
-        sparseIntArray.append(42, 91);
-        sparseIntArray.append(50, 91);
-        sparseIntArray.append(45, 91);
-        sparseIntArray.append(22, 91);
-        sparseIntArray.append(18, 91);
-        sparseIntArray.append(3, 23);
-        sparseIntArray.append(5, 27);
-        sparseIntArray.append(7, 30);
-        sparseIntArray.append(8, 8);
-        sparseIntArray.append(4, 33);
-        sparseIntArray.append(6, 2);
-        sparseIntArray.append(1, 22);
-        sparseIntArray.append(2, 21);
-        sparseIntArray.append(56, 41);
-        sparseIntArray.append(34, 42);
-        sparseIntArray.append(17, 87);
-        sparseIntArray.append(16, 88);
-        sparseIntArray.append(71, 76);
-        sparseIntArray.append(25, 61);
-        sparseIntArray.append(27, 62);
-        sparseIntArray.append(26, 63);
-        sparseIntArray.append(60, 69);
-        sparseIntArray.append(38, 70);
-        sparseIntArray.append(12, 71);
-        sparseIntArray.append(10, 72);
-        sparseIntArray.append(11, 73);
-        sparseIntArray.append(13, 74);
-        sparseIntArray.append(9, 75);
-        sparseIntArray.append(58, 84);
-        sparseIntArray.append(59, 86);
-        sparseIntArray.append(58, 83);
-        sparseIntArray.append(37, 85);
-        sparseIntArray.append(56, 87);
-        sparseIntArray.append(34, 88);
-        sparseIntArray.append(91, 89);
-        sparseIntArray.append(15, 90);
+    public C7866(ConstraintLayout constraintLayout, ConstraintLayout constraintLayout2) {
+        this.f21546 = constraintLayout;
+        this.f21545 = constraintLayout2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m13197(Context context, AttributeSet attributeSet) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7861.f21523);
-        int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
-        for (int i = 0; i < indexCount; i++) {
-            int index = typedArrayObtainStyledAttributes.getIndex(i);
-            SparseIntArray sparseIntArray = f21551;
-            int i2 = sparseIntArray.get(index);
-            switch (i2) {
-                case 1:
-                    this.f21593 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21593);
-                    break;
-                case 2:
-                    this.f21571 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21571);
-                    break;
-                case 3:
-                    this.f21592 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21592);
-                    break;
-                case 4:
-                    this.f21588 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21588);
-                    break;
-                case 5:
-                    this.f21569 = typedArrayObtainStyledAttributes.getString(index);
-                    break;
-                case 6:
-                    this.f21565 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f21565);
-                    break;
-                case 7:
-                    this.f21564 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f21564);
-                    break;
-                case 8:
-                    this.f21570 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21570);
-                    break;
-                case 9:
-                    this.f21587 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21587);
-                    break;
-                case 10:
-                    this.f21586 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21586);
-                    break;
-                case 11:
-                    this.f21559 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21559);
-                    break;
-                case 12:
-                    this.f21555 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21555);
-                    break;
-                case 13:
-                    this.f21563 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21563);
-                    break;
-                case 14:
-                    this.f21558 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21558);
-                    break;
-                case 15:
-                    this.f21554 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21554);
-                    break;
-                case 16:
-                    this.f21562 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21562);
-                    break;
-                case 17:
-                    this.f21578 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f21578);
-                    break;
-                case 18:
-                    this.f21577 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f21577);
-                    break;
-                case 19:
-                    this.f21576 = typedArrayObtainStyledAttributes.getFloat(index, this.f21576);
-                    break;
-                case 20:
-                    this.f21584 = typedArrayObtainStyledAttributes.getFloat(index, this.f21584);
-                    break;
-                case 21:
-                    this.f21579 = typedArrayObtainStyledAttributes.getLayoutDimension(index, this.f21579);
-                    break;
-                case 22:
-                    this.f21580 = typedArrayObtainStyledAttributes.getLayoutDimension(index, this.f21580);
-                    break;
-                case 23:
-                    this.f21574 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21574);
-                    break;
-                case 24:
-                    this.f21594 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21594);
-                    break;
-                case 25:
-                    this.f21598 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21598);
-                    break;
-                case 26:
-                    this.f21575 = typedArrayObtainStyledAttributes.getInt(index, this.f21575);
-                    break;
-                case 27:
-                    this.f21573 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21573);
-                    break;
-                case 28:
-                    this.f21599 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21599);
-                    break;
-                case 29:
-                    this.f21596 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21596);
-                    break;
-                case 30:
-                    this.f21561 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21561);
-                    break;
-                case 31:
-                    this.f21583 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21583);
-                    break;
-                case 32:
-                    this.f21582 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21582);
-                    break;
-                case 33:
-                    this.f21572 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21572);
-                    break;
-                case 34:
-                    this.f21589 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21589);
-                    break;
-                case 35:
-                    this.f21597 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21597);
-                    break;
-                case 36:
-                    this.f21585 = typedArrayObtainStyledAttributes.getFloat(index, this.f21585);
-                    break;
-                case 37:
-                    this.f21552 = typedArrayObtainStyledAttributes.getFloat(index, this.f21552);
-                    break;
-                case 38:
-                    this.f21556 = typedArrayObtainStyledAttributes.getFloat(index, this.f21556);
-                    break;
-                case 39:
-                    this.f21553 = typedArrayObtainStyledAttributes.getInt(index, this.f21553);
-                    break;
-                case 40:
-                    this.f21614 = typedArrayObtainStyledAttributes.getInt(index, this.f21614);
-                    break;
-                case 41:
-                    C7862.m13191(this, typedArrayObtainStyledAttributes, index, 0);
-                    break;
-                case 42:
-                    C7862.m13191(this, typedArrayObtainStyledAttributes, index, 1);
-                    break;
-                default:
-                    switch (i2) {
-                        case 61:
-                            this.f21568 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21568);
-                            break;
-                        case 62:
-                            this.f21567 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21567);
-                            break;
-                        case 63:
-                            this.f21566 = typedArrayObtainStyledAttributes.getFloat(index, this.f21566);
-                            break;
-                        default:
-                            switch (i2) {
-                                case 69:
-                                    this.f21604 = typedArrayObtainStyledAttributes.getFloat(index, 1.0f);
-                                    break;
-                                case 70:
-                                    this.f21603 = typedArrayObtainStyledAttributes.getFloat(index, 1.0f);
-                                    break;
-                                case 71:
-                                    Log.e("ConstraintSet", "CURRENTLY UNSUPPORTED");
-                                    break;
-                                case 72:
-                                    this.f21602 = typedArrayObtainStyledAttributes.getInt(index, this.f21602);
-                                    break;
-                                case 73:
-                                    this.f21601 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21601);
-                                    break;
-                                case 74:
-                                    this.f21612 = typedArrayObtainStyledAttributes.getString(index);
-                                    break;
-                                case 75:
-                                    this.f21609 = typedArrayObtainStyledAttributes.getBoolean(index, this.f21609);
-                                    break;
-                                case 76:
-                                    this.f21606 = typedArrayObtainStyledAttributes.getInt(index, this.f21606);
-                                    break;
-                                case 77:
-                                    this.f21590 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21590);
-                                    break;
-                                case 78:
-                                    this.f21591 = C7862.m13187(typedArrayObtainStyledAttributes, index, this.f21591);
-                                    break;
-                                case 79:
-                                    this.f21557 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21557);
-                                    break;
-                                case 80:
-                                    this.f21560 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21560);
-                                    break;
-                                case 81:
-                                    this.f21613 = typedArrayObtainStyledAttributes.getInt(index, this.f21613);
-                                    break;
-                                case 82:
-                                    this.f21617 = typedArrayObtainStyledAttributes.getInt(index, this.f21617);
-                                    break;
-                                case 83:
-                                    this.f21615 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21615);
-                                    break;
-                                case 84:
-                                    this.f21618 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21618);
-                                    break;
-                                case 85:
-                                    this.f21605 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21605);
-                                    break;
-                                case 86:
-                                    this.f21616 = typedArrayObtainStyledAttributes.getDimensionPixelSize(index, this.f21616);
-                                    break;
-                                case 87:
-                                    this.f21607 = typedArrayObtainStyledAttributes.getBoolean(index, this.f21607);
-                                    break;
-                                case 88:
-                                    this.f21610 = typedArrayObtainStyledAttributes.getBoolean(index, this.f21610);
-                                    break;
-                                case 89:
-                                    this.f21608 = typedArrayObtainStyledAttributes.getString(index);
-                                    break;
-                                case 90:
-                                    this.f21595 = typedArrayObtainStyledAttributes.getBoolean(index, this.f21595);
-                                    break;
-                                case 91:
-                                    Log.w("ConstraintSet", "unused attribute 0x" + Integer.toHexString(index) + "   " + sparseIntArray.get(index));
-                                    break;
-                                default:
-                                    Log.w("ConstraintSet", "Unknown attribute 0x" + Integer.toHexString(index) + "   " + sparseIntArray.get(index));
-                                    break;
-                            }
-                            break;
+    public static boolean m13223(int i, int i2, int i3) {
+        if (i == i2) {
+            return true;
+        }
+        int mode = View.MeasureSpec.getMode(i);
+        int mode2 = View.MeasureSpec.getMode(i2);
+        int size = View.MeasureSpec.getSize(i2);
+        if (mode2 == 1073741824) {
+            return (mode == Integer.MIN_VALUE || mode == 0) && i3 == size;
+        }
+        return false;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m13224(C7879 c7879, C2149 c2149) {
+        int iMakeMeasureSpec;
+        int iMakeMeasureSpec2;
+        int baseline;
+        int iMax;
+        int iMax2;
+        boolean z;
+        int i;
+        int childMeasureSpec;
+        if (c7879 == null) {
+            return;
+        }
+        C7881 c7881 = c7879.f21700;
+        C7881 c78812 = c7879.f21710;
+        if (c7879.f21739 == 8) {
+            c2149.f6344 = 0;
+            c2149.f6343 = 0;
+            c2149.f6350 = 0;
+            return;
+        }
+        if (c7879.f21691 == null) {
+            return;
+        }
+        C7858 c7858 = ConstraintLayout.f6381;
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour = c2149.f6348;
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour2 = c2149.f6347;
+        int i2 = c2149.f6346;
+        int i3 = c2149.f6345;
+        int i4 = this.f21544 + this.f21543;
+        int i5 = this.f21542;
+        View view = c7879.f21740;
+        int[] iArr = AbstractC7853.f21481;
+        int i6 = iArr[constraintWidget$DimensionBehaviour.ordinal()];
+        if (i6 != 1) {
+            if (i6 == 2) {
+                childMeasureSpec = ViewGroup.getChildMeasureSpec(this.f21540, i5, -2);
+            } else if (i6 == 3) {
+                int i7 = this.f21540;
+                int i8 = c78812 != null ? c78812.f21767 : 0;
+                if (c7881 != null) {
+                    i8 += c7881.f21767;
+                }
+                childMeasureSpec = ViewGroup.getChildMeasureSpec(i7, i5 + i8, -1);
+            } else if (i6 != 4) {
+                iMakeMeasureSpec = 0;
+            } else {
+                iMakeMeasureSpec = ViewGroup.getChildMeasureSpec(this.f21540, i5, -2);
+                boolean z2 = c7879.f21730 == 1;
+                int i9 = c2149.f6352;
+                if (i9 == 1 || i9 == 2) {
+                    boolean z3 = view.getMeasuredHeight() == c7879.m13279();
+                    if (c2149.f6352 == 2 || !z2 || ((z2 && z3) || c7879.mo13256())) {
+                        childMeasureSpec = View.MeasureSpec.makeMeasureSpec(c7879.m13275(), 1073741824);
                     }
-                    break;
+                }
+            }
+            iMakeMeasureSpec = childMeasureSpec;
+        } else {
+            iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(i2, 1073741824);
+        }
+        int i10 = iArr[constraintWidget$DimensionBehaviour2.ordinal()];
+        if (i10 == 1) {
+            iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(i3, 1073741824);
+        } else if (i10 == 2) {
+            iMakeMeasureSpec2 = ViewGroup.getChildMeasureSpec(this.f21547, i4, -2);
+        } else if (i10 == 3) {
+            int i11 = this.f21547;
+            int i12 = c78812 != null ? c7879.f21709.f21767 : 0;
+            if (c7881 != null) {
+                i12 += c7879.f21699.f21767;
+            }
+            iMakeMeasureSpec2 = ViewGroup.getChildMeasureSpec(i11, i4 + i12, -1);
+        } else if (i10 != 4) {
+            iMakeMeasureSpec2 = 0;
+        } else {
+            iMakeMeasureSpec2 = ViewGroup.getChildMeasureSpec(this.f21547, i4, -2);
+            boolean z4 = c7879.f21722 == 1;
+            int i13 = c2149.f6352;
+            if (i13 == 1 || i13 == 2) {
+                boolean z5 = view.getMeasuredWidth() == c7879.m13275();
+                if (c2149.f6352 == 2 || !z4 || ((z4 && z5) || c7879.mo13255())) {
+                    iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(c7879.m13279(), 1073741824);
+                }
             }
         }
-        typedArrayObtainStyledAttributes.recycle();
+        C7878 c7878 = (C7878) c7879.f21691;
+        ConstraintLayout constraintLayout = this.f21546;
+        if (c7878 != null && AbstractC7887.m13308(constraintLayout.f6391, 256) && view.getMeasuredWidth() == c7879.m13275() && view.getMeasuredWidth() < c7878.m13275() && view.getMeasuredHeight() == c7879.m13279() && view.getMeasuredHeight() < c7878.m13279() && view.getBaseline() == c7879.f21756 && !c7879.m13257() && m13223(c7879.f21712, iMakeMeasureSpec, c7879.m13275()) && m13223(c7879.f21711, iMakeMeasureSpec2, c7879.m13279())) {
+            c2149.f6344 = c7879.m13275();
+            c2149.f6343 = c7879.m13279();
+            c2149.f6350 = c7879.f21756;
+            return;
+        }
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour3 = ConstraintWidget$DimensionBehaviour.MATCH_CONSTRAINT;
+        boolean z6 = constraintWidget$DimensionBehaviour == constraintWidget$DimensionBehaviour3;
+        boolean z7 = constraintWidget$DimensionBehaviour2 == constraintWidget$DimensionBehaviour3;
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour4 = ConstraintWidget$DimensionBehaviour.MATCH_PARENT;
+        boolean z8 = constraintWidget$DimensionBehaviour2 == constraintWidget$DimensionBehaviour4 || constraintWidget$DimensionBehaviour2 == ConstraintWidget$DimensionBehaviour.FIXED;
+        boolean z9 = constraintWidget$DimensionBehaviour == constraintWidget$DimensionBehaviour4 || constraintWidget$DimensionBehaviour == ConstraintWidget$DimensionBehaviour.FIXED;
+        boolean z10 = z6 && c7879.f21753 > 0.0f;
+        boolean z11 = z7 && c7879.f21753 > 0.0f;
+        if (view == null) {
+            return;
+        }
+        C7851 c7851 = (C7851) view.getLayoutParams();
+        int i14 = c2149.f6352;
+        if (i14 != 1 && i14 != 2 && z6 && c7879.f21730 == 0 && z7 && c7879.f21722 == 0) {
+            i = -1;
+            z = false;
+            baseline = 0;
+            iMax = 0;
+            iMax2 = 0;
+        } else {
+            if ((view instanceof AbstractC7857) && (c7879 instanceof C7884)) {
+                ((AbstractC7857) view).mo3922((C7884) c7879, iMakeMeasureSpec, iMakeMeasureSpec2);
+            } else {
+                view.measure(iMakeMeasureSpec, iMakeMeasureSpec2);
+            }
+            c7879.f21712 = iMakeMeasureSpec;
+            c7879.f21711 = iMakeMeasureSpec2;
+            c7879.f21734 = false;
+            int measuredWidth = view.getMeasuredWidth();
+            int measuredHeight = view.getMeasuredHeight();
+            baseline = view.getBaseline();
+            int i15 = c7879.f21725;
+            iMax = i15 > 0 ? Math.max(i15, measuredWidth) : measuredWidth;
+            int i16 = c7879.f21726;
+            if (i16 > 0) {
+                iMax = Math.min(i16, iMax);
+            }
+            int i17 = c7879.f21724;
+            iMax2 = i17 > 0 ? Math.max(i17, measuredHeight) : measuredHeight;
+            int i18 = iMakeMeasureSpec2;
+            int i19 = c7879.f21708;
+            if (i19 > 0) {
+                iMax2 = Math.min(i19, iMax2);
+            }
+            if (!AbstractC7887.m13308(constraintLayout.f6391, 1)) {
+                if (z10 && z8) {
+                    iMax = (int) ((iMax2 * c7879.f21753) + 0.5f);
+                } else if (z11 && z9) {
+                    iMax2 = (int) ((iMax / c7879.f21753) + 0.5f);
+                }
+            }
+            if (measuredWidth == iMax && measuredHeight == iMax2) {
+                i = -1;
+                z = false;
+            } else {
+                if (measuredWidth != iMax) {
+                    iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(iMax, 1073741824);
+                }
+                int iMakeMeasureSpec3 = measuredHeight != iMax2 ? View.MeasureSpec.makeMeasureSpec(iMax2, 1073741824) : i18;
+                view.measure(iMakeMeasureSpec, iMakeMeasureSpec3);
+                c7879.f21712 = iMakeMeasureSpec;
+                c7879.f21711 = iMakeMeasureSpec3;
+                z = false;
+                c7879.f21734 = false;
+                iMax = view.getMeasuredWidth();
+                iMax2 = view.getMeasuredHeight();
+                baseline = view.getBaseline();
+                i = -1;
+            }
+        }
+        boolean z12 = baseline != i ? true : z;
+        c2149.f6351 = (iMax == c2149.f6346 && iMax2 == c2149.f6345) ? z : true;
+        if (c7851.f21465) {
+            z12 = true;
+        }
+        if (z12 && baseline != -1 && c7879.f21756 != baseline) {
+            c2149.f6351 = true;
+        }
+        c2149.f6344 = iMax;
+        c2149.f6343 = iMax2;
+        c2149.f6349 = z12;
+        c2149.f6350 = baseline;
     }
 }

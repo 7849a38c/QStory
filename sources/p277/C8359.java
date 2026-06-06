@@ -1,39 +1,43 @@
 package p277;
 
+import android.app.Activity;
 import com.davemorrissey.labs.subscaleview.R;
-import com.kongzue.dialogx.interfaces.DialogXStyle$PopTipSettings$ALIGN;
-import kotlin.reflect.jvm.internal.types.AbstractC4921;
+import com.kongzue.dialogx.util.views.C3762;
+import kotlin.reflect.jvm.internal.AbstractC5062;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲苏子世兰.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲苏子世兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8359 extends AbstractC4921 {
+public final class C8359 extends AbstractC5062 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final /* synthetic */ int f23042;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f23040;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public /* synthetic */ C8359(int i) {
-        super(3);
-        this.f23042 = i;
+        this.f23040 = i;
     }
 
-    @Override // kotlin.reflect.jvm.internal.types.AbstractC4921
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰 */
-    public final int mo9909(boolean z) {
-        switch (this.f23042) {
+    @Override // kotlin.reflect.jvm.internal.AbstractC5062
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
+    public final C3762 mo10057(Activity activity) {
+        switch (this.f23040) {
+        }
+        return new C3762(activity);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.AbstractC5062
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲 */
+    public final int mo10058(boolean z) {
+        switch (this.f23040) {
             case 0:
-                return z ? R.layout.layout_dialogx_poptip_material : R.layout.layout_dialogx_poptip_material_dark;
+                if (z) {
+                }
+                break;
             default:
-                return z ? R.layout.layout_dialogx_poptip_material_you : R.layout.layout_dialogx_poptip_material_you_dark;
+                if (z) {
+                }
+                break;
         }
-    }
-
-    @Override // kotlin.reflect.jvm.internal.types.AbstractC4921
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final DialogXStyle$PopTipSettings$ALIGN mo9910() {
-        switch (this.f23042) {
-        }
-        return DialogXStyle$PopTipSettings$ALIGN.BOTTOM;
+        return R.color.black;
     }
 }

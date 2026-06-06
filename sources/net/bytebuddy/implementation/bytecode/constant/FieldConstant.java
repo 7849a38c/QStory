@@ -10,14 +10,14 @@ import net.bytebuddy.implementation.bytecode.member.FieldAccess;
 import net.bytebuddy.implementation.bytecode.member.MethodInvocation;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
+import p336.C8791;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FieldConstant extends StackManipulation.AbstractBase {
     private final FieldDescription.InDefinedShape fieldDescription;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Cached implements StackManipulation {
         private final StackManipulation fieldConstant;
 
@@ -59,7 +59,7 @@ public class FieldConstant extends StackManipulation.AbstractBase {
         try {
             return new StackManipulation.Compound(ClassConstant.of(this.fieldDescription.getDeclaringType()), new TextConstant(this.fieldDescription.getInternalName()), MethodInvocation.invoke((MethodDescription.InDefinedShape) new MethodDescription.ForLoadedMethod(Class.class.getMethod("getDeclaredField", String.class)))).apply(methodVisitor, context);
         } catch (NoSuchMethodException e) {
-            C8796.m14449("Cannot locate Class::getDeclaredField", e);
+            C8791.m14473("Cannot locate Class::getDeclaredField", e);
             return null;
         }
     }

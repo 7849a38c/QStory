@@ -1,89 +1,162 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.InterfaceC2912;
 import com.alibaba.fastjson2.JSONWriter$Feature;
-import com.alibaba.fastjson2.util.AbstractC2866;
+import com.alibaba.fastjson2.util.AbstractC2860;
+import com.alibaba.fastjson2.util.AbstractC2867;
+import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
-import java.util.List;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashSet;
+import java.util.LinkedHashSet;
+import java.util.Set;
+import java.util.SortedSet;
+import java.util.TreeSet;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子兰苏楪世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子哲兰世楪苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8471 extends AbstractC8459 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final long f23453;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Class f23454;
+public final class C8471 extends AbstractC8451 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Class f23455;
+    public static final C8471 f23501 = new C8471();
 
-    public C8471(Class cls, Class cls2, long j) {
-        this.f23455 = cls;
-        this.f23454 = cls2;
-        this.f23453 = j;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final byte[] f23500 = InterfaceC2912.m6355(AbstractC2867.m5943(LinkedHashSet.class));
 
-    @Override // p291.InterfaceC8531
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final long f23499 = AbstractC2860.m5774(AbstractC2867.m5943(LinkedHashSet.class));
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final byte[] f23498 = InterfaceC2912.m6355(AbstractC2867.m5943(TreeSet.class));
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final long f23497 = AbstractC2860.m5774(AbstractC2867.m5943(TreeSet.class));
+
+    @Override // p291.InterfaceC8523
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo5633(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        AbstractC2896 abstractC28962;
+    public final void mo5678(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        Class cls;
+        Type type2;
+        InterfaceC8523 interfaceC8523;
+        String strM6081;
         if (obj == null) {
-            abstractC2896.mo5922();
+            abstractC2897.mo5967();
             return;
         }
-        Class<?> cls = obj.getClass();
-        if (abstractC2896.m6015(obj) && this.f23455 != cls) {
-            abstractC2896.mo5997(AbstractC2866.m5898(cls));
+        Class<?> cls2 = null;
+        if (type instanceof Class) {
+            cls = (Class) type;
+            type2 = null;
+        } else if (type instanceof ParameterizedType) {
+            ParameterizedType parameterizedType = (ParameterizedType) type;
+            Type[] actualTypeArguments = parameterizedType.getActualTypeArguments();
+            Type type3 = actualTypeArguments.length == 1 ? actualTypeArguments[0] : null;
+            Type rawType = parameterizedType.getRawType();
+            cls = rawType instanceof Class ? (Class) rawType : null;
+            type2 = type3;
+        } else {
+            cls = null;
+            type2 = null;
         }
-        List list = (List) obj;
-        int size = list.size();
-        abstractC2896.mo5995(size);
-        boolean zM6030 = abstractC2896.m6030(JSONWriter$Feature.WriteEnumUsingToString);
-        int i = 0;
-        while (i < size) {
-            Enum r4 = (Enum) list.get(i);
-            if (r4 == null) {
-                abstractC2896.mo5922();
-                abstractC28962 = abstractC2896;
+        Collection collection = (Collection) obj;
+        Class<?> cls3 = obj.getClass();
+        boolean zM6062 = abstractC2897.m6062(cls, obj);
+        if (zM6062 && ((cls == Set.class && cls3 == HashSet.class) || (type == Collection.class && cls3 == ArrayList.class))) {
+            zM6062 = false;
+        }
+        if (zM6062) {
+            if (cls3 == LinkedHashSet.class) {
+                abstractC2897.mo6043(f23499, f23500);
+            } else if (cls3 == TreeSet.class) {
+                abstractC2897.mo6043(f23497, f23498);
             } else {
-                Class<?> cls2 = r4.getClass();
-                if (cls2 != this.f23454) {
-                    abstractC28962 = abstractC2896;
-                    abstractC2896.m6031(cls2).mo5633(abstractC28962, r4, null, this.f23454, this.f23453 | j);
-                } else {
-                    abstractC28962 = abstractC2896;
-                    abstractC28962.mo5972(zM6030 ? r4.toString() : r4.name());
+                abstractC2897.mo6042(AbstractC2867.m5943(cls3));
+            }
+        }
+        boolean zM6072 = abstractC2897.m6072();
+        if (collection.size() > 1 && !(collection instanceof SortedSet) && !(collection instanceof LinkedHashSet)) {
+            zM6072 = false;
+        }
+        abstractC2897.mo6040(collection.size());
+        InterfaceC8523 interfaceC8523M6077 = null;
+        int i = 0;
+        for (Object obj3 : collection) {
+            if (obj3 == null) {
+                abstractC2897.mo5967();
+            } else {
+                Class<?> cls4 = obj3.getClass();
+                if (cls4 != cls2) {
+                    interfaceC8523M6077 = abstractC2897.m6077(cls4);
+                    cls2 = cls4;
                 }
+                boolean z = zM6072 && !C8539.m14105(cls4);
+                if (!z || (strM6081 = abstractC2897.m6081(i, obj3)) == null) {
+                    interfaceC8523 = interfaceC8523M6077;
+                    interfaceC8523.mo5678(abstractC2897, obj3, Integer.valueOf(i), type2, j);
+                    if (z) {
+                        abstractC2897.m6083(obj3);
+                    }
+                } else {
+                    abstractC2897.mo6020(strM6081);
+                    abstractC2897.m6083(obj3);
+                    interfaceC8523 = interfaceC8523M6077;
+                }
+                interfaceC8523M6077 = interfaceC8523;
             }
             i++;
-            abstractC2896 = abstractC28962;
         }
-        abstractC2896.mo5950();
     }
 
-    @Override // p291.InterfaceC8531
+    @Override // p291.InterfaceC8523
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        if (obj == null) {
-            abstractC2896.mo5922();
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        InterfaceC8523 interfaceC8523M6077;
+        Class<?> cls;
+        if (abstractC2897.f9171) {
+            mo5678(abstractC2897, obj, obj2, type, j);
             return;
         }
-        List list = (List) obj;
-        abstractC2896.mo5954();
-        for (int i = 0; i < list.size(); i++) {
-            if (i != 0) {
-                abstractC2896.mo5937();
-            }
-            String str = (String) list.get(i);
-            if (str == null) {
-                abstractC2896.mo5922();
-            } else {
-                abstractC2896.mo5972(str);
+        if (obj == null) {
+            abstractC2897.mo5967();
+            return;
+        }
+        if (obj instanceof Set) {
+            long jM6078 = abstractC2897.m6078(j);
+            if (abstractC2897.m6060(obj, jM6078) && (jM6078 & JSONWriter$Feature.NotWriteSetClassName.mask) == 0) {
+                abstractC2897.mo6009("Set");
             }
         }
-        abstractC2896.mo5950();
+        abstractC2897.mo5999();
+        Class<?> cls2 = null;
+        int i = 0;
+        InterfaceC8523 interfaceC8523 = null;
+        for (Object obj3 : (Iterable) obj) {
+            InterfaceC8523 interfaceC85232 = interfaceC8523;
+            if (i != 0) {
+                abstractC2897.mo5982();
+            }
+            if (obj3 == null) {
+                abstractC2897.mo5967();
+                i++;
+                interfaceC8523 = interfaceC85232;
+            } else {
+                Class<?> cls3 = obj3.getClass();
+                if (cls3 == cls2) {
+                    cls = cls2;
+                    interfaceC8523M6077 = interfaceC85232;
+                } else {
+                    interfaceC8523M6077 = abstractC2897.m6077(cls3);
+                    cls = cls3;
+                }
+                interfaceC8523M6077.mo5679(abstractC2897, obj3, Integer.valueOf(i), null, 0L);
+                i++;
+                interfaceC8523 = interfaceC8523M6077;
+                cls2 = cls;
+            }
+        }
+        abstractC2897.mo5995();
     }
 }

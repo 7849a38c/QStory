@@ -2,82 +2,31 @@ package com.google.gson;
 
 import com.google.gson.stream.JsonToken;
 import java.io.IOException;
-import p259.C8243;
 import p259.C8244;
+import p259.C8245;
 
-/* JADX INFO: renamed from: com.google.gson.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.gson.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3243 extends AbstractC3250 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f10909;
-
-    public /* synthetic */ C3243(int i) {
-        this.f10909 = i;
-    }
-
-    public String toString() {
-        switch (this.f10909) {
-            case 2:
-                return "AnonymousOrNonStaticLocalClassAdapter";
-            default:
-                return super.toString();
-        }
-    }
-
-    @Override // com.google.gson.AbstractC3250
+public class C3243 extends AbstractC3251 {
+    @Override // com.google.gson.AbstractC3251
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7335(C8243 c8243, Object obj) throws IOException {
-        switch (this.f10909) {
-            case 0:
-                Number number = (Number) obj;
-                if (number != null) {
-                    double dDoubleValue = number.doubleValue();
-                    C3252.m7349(dDoubleValue);
-                    c8243.m13760(dDoubleValue);
-                } else {
-                    c8243.m13762();
-                }
-                break;
-            case 1:
-                Number numberValueOf = (Number) obj;
-                if (numberValueOf != null) {
-                    float fFloatValue = numberValueOf.floatValue();
-                    C3252.m7349(fFloatValue);
-                    if (!(numberValueOf instanceof Float)) {
-                        numberValueOf = Float.valueOf(fFloatValue);
-                    }
-                    c8243.m13751(numberValueOf);
-                } else {
-                    c8243.m13762();
-                }
-                break;
-            default:
-                c8243.m13762();
-                break;
+    public final void mo7322(C8244 c8244, Object obj) throws IOException {
+        Number number = (Number) obj;
+        if (number == null) {
+            c8244.m13778();
+        } else {
+            c8244.m13771(number.toString());
         }
     }
 
-    @Override // com.google.gson.AbstractC3250
+    @Override // com.google.gson.AbstractC3251
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7336(C8244 c8244) throws IOException {
-        switch (this.f10909) {
-            case 0:
-                if (c8244.m13770() != JsonToken.NULL) {
-                    return Double.valueOf(c8244.m13781());
-                }
-                c8244.m13775();
-                return null;
-            case 1:
-                if (c8244.m13770() != JsonToken.NULL) {
-                    return Float.valueOf((float) c8244.m13781());
-                }
-                c8244.m13775();
-                return null;
-            default:
-                c8244.m13793();
-                return null;
+    public final Object mo7323(C8245 c8245) {
+        if (c8245.m13787() != JsonToken.NULL) {
+            return Long.valueOf(c8245.m13792());
         }
+        c8245.m13793();
+        return null;
     }
 }

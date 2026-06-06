@@ -1,579 +1,460 @@
 package kotlinx.serialization.json.internal;
 
-import androidx.compose.foundation.C1067;
+import androidx.appcompat.widget.C0191;
 import androidx.compose.runtime.internal.C1245;
-import java.util.ArrayList;
-import java.util.LinkedHashMap;
-import kotlin.collections.AbstractC4343;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import kotlinx.serialization.SerializationException;
-import p052.InterfaceC6557;
-import p087.C7087;
-import p087.C7126;
-import p088.AbstractC7158;
-import p088.AbstractC7167;
-import p088.AbstractC7175;
-import p088.C7151;
-import p088.C7156;
-import p088.C7160;
-import p088.C7162;
-import p088.C7176;
-import p088.InterfaceC7168;
-import p089.InterfaceC7183;
-import p090.InterfaceC7185;
+import androidx.compose.ui.graphics.C1609;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4485;
+import p009.AbstractC6183;
+import p034.AbstractC6347;
+import p088.AbstractC7159;
+import p088.AbstractC7176;
+import p088.C7177;
+import p088.InterfaceC7178;
+import p089.InterfaceC7184;
 import p090.InterfaceC7187;
-import p091.C7191;
-import p091.C7192;
-import p091.C7195;
-import p091.C7197;
-import p091.InterfaceC7190;
-import p253.AbstractC8189;
-import top.suzhelan.qstory.hook.item.C5919;
+import p090.InterfaceC7189;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: kotlinx.serialization.json.internal.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlinx.serialization.json.internal.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class C5498 implements InterfaceC7168, InterfaceC7185, InterfaceC7187 {
+public final class C5498 extends AbstractC6347 implements InterfaceC7178 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public final C5510 f15197;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public String f15205;
+    public final C0191 f15198;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final C7176 f15206;
+    public final WriteMode f15199;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public Object f15207;
+    public C4485 f15200;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final C7177 f15201;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public String f15208;
+    public final C1245 f15202;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final /* synthetic */ int f15209;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AbstractC7158 f15210;
+    public int f15203;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final InterfaceC6557 f15211;
+    public final AbstractC7159 f15204;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final ArrayList f15212;
-
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public C5498(AbstractC7158 abstractC7158, InterfaceC6557 interfaceC6557, int i) {
-        this(abstractC7158, interfaceC6557, (char) 0);
-        this.f15209 = i;
-        abstractC7158.getClass();
-        interfaceC6557.getClass();
-        switch (i) {
-            case 1:
-                this(abstractC7158, interfaceC6557, (char) 0);
-                this.f15207 = new LinkedHashMap();
-                break;
-            case 2:
-                this(abstractC7158, interfaceC6557, (char) 0);
-                this.f15207 = new ArrayList();
-                break;
-            default:
-                this.f15212.add("primitive");
-                break;
-        }
+    public C5498(AbstractC7159 abstractC7159, WriteMode writeMode, C0191 c0191, InterfaceC7191 interfaceC7191, C4485 c4485) {
+        writeMode.getClass();
+        interfaceC7191.getClass();
+        this.f15204 = abstractC7159;
+        this.f15199 = writeMode;
+        this.f15198 = c0191;
+        this.f15202 = abstractC7159.f19127;
+        this.f15203 = -1;
+        this.f15200 = c4485;
+        C7177 c7177 = abstractC7159.f19128;
+        this.f15201 = c7177;
+        this.f15197 = c7177.f19153 ? null : new C5510(interfaceC7191);
     }
 
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏 */
-    public final void mo6790(int i) {
-        String str = (String) m10675();
-        str.getClass();
-        mo10676(str, AbstractC7167.m12406(Integer.valueOf(i)));
+    @Override // p088.InterfaceC7178
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲 */
+    public final AbstractC7159 mo10656() {
+        return this.f15204;
     }
 
+    /* JADX WARN: Removed duplicated region for block: B:48:0x0154  */
+    /* JADX WARN: Removed duplicated region for block: B:49:0x0155  */
     @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏 */
-    public final void mo6791(InterfaceC7190 interfaceC7190, int i, InterfaceC7183 interfaceC7183, Object obj) {
-        interfaceC7190.getClass();
-        interfaceC7183.getClass();
-        this.f15212.add(m10677(interfaceC7190, i));
-        mo10670(interfaceC7183, obj);
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:25:0x0069  */
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰 */
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void mo10670(p089.InterfaceC7183 r5, java.lang.Object r6) {
+    public final java.lang.Object mo10657(p089.InterfaceC7184 r19) {
         /*
-            r4 = this;
-            r5.getClass()
-            java.util.ArrayList r0 = r4.f15212
-            java.lang.Object r0 = kotlin.collections.AbstractC4343.m8810(r0)
-            飘花落叶言世苏兰哲楪子.飘花落叶言子楪世苏兰哲 r1 = r4.f15210
-            if (r0 != 0) goto L33
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲 r0 = r5.getDescriptor()
-            androidx.compose.runtime.internal.飘花落叶言子楪世苏兰哲 r2 = r1.f19132
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲 r0 = kotlinx.serialization.json.internal.AbstractC5506.m10683(r0, r2)
-            kotlin.reflect.jvm.internal.types.飘花落叶言子楪世兰苏哲 r2 = r0.getKind()
-            boolean r2 = r2 instanceof p091.C7191
-            if (r2 != 0) goto L27
-            kotlin.reflect.jvm.internal.types.飘花落叶言子楪世兰苏哲 r0 = r0.getKind()
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪苏世兰哲 r2 = p091.C7195.f19210
-            if (r0 != r2) goto L33
-        L27:
-            kotlinx.serialization.json.internal.飘花落叶言子楪哲世兰苏 r0 = new kotlinx.serialization.json.internal.飘花落叶言子楪哲世兰苏
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = r4.f15211
-            r2 = 0
-            r0.<init>(r1, r4, r2)
-            r0.mo10670(r5, r6)
-            return
-        L33:
-            飘花落叶言世苏兰哲楪子.飘花落叶言子楪苏哲世兰 r0 = r1.f19133
-            boolean r2 = r5 instanceof p089.C7181
-            kotlinx.serialization.json.ClassDiscriminatorMode r0 = r0.f19165
-            if (r2 == 0) goto L40
-            kotlinx.serialization.json.ClassDiscriminatorMode r3 = kotlinx.serialization.json.ClassDiscriminatorMode.NONE
-            if (r0 == r3) goto L76
-            goto L69
-        L40:
-            int[] r3 = kotlinx.serialization.json.internal.AbstractC5492.f15182
-            int r0 = r0.ordinal()
-            r0 = r3[r0]
-            r3 = 1
-            if (r0 == r3) goto L76
-            r3 = 2
-            if (r0 == r3) goto L76
-            r3 = 3
-            if (r0 != r3) goto L72
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲 r0 = r5.getDescriptor()
-            kotlin.reflect.jvm.internal.types.飘花落叶言子楪世兰苏哲 r0 = r0.getKind()
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪苏哲世兰 r3 = p091.C7197.f19213
-            boolean r3 = kotlin.jvm.internal.AbstractC4394.m8917(r0, r3)
-            if (r3 != 0) goto L69
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪苏哲世兰 r3 = p091.C7197.f19214
-            boolean r0 = kotlin.jvm.internal.AbstractC4394.m8917(r0, r3)
-            if (r0 == 0) goto L76
-        L69:
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲 r0 = r5.getDescriptor()
-            java.lang.String r0 = kotlinx.serialization.json.internal.AbstractC5506.m10696(r1, r0)
-            goto L77
-        L72:
-            io.ktor.util.C4210.m8621()
-            return
-        L76:
-            r0 = 0
-        L77:
-            if (r2 == 0) goto L8f
-            r2 = r5
-            飘花落叶言世苏兰子楪哲.飘花落叶言子楪世哲苏兰 r2 = (p089.C7181) r2
-            if (r6 == 0) goto L83
-            飘花落叶言世苏兰子楪哲.飘花落叶言子楪世苏哲兰 r2 = com.alibaba.fastjson2.AbstractC2904.m6258(r2, r4, r6)
-            goto L90
-        L83:
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲 r4 = r2.getDescriptor()
-            java.lang.String r5 = " should always be non-null. Please report issue to the kotlinx.serialization tracker."
-            java.lang.String r6 = "Value for serializer "
-            androidx.collection.C0276.m848(r4, r6, r5)
-            return
-        L8f:
-            r2 = r5
-        L90:
-            if (r0 == 0) goto Lac
-            kotlinx.serialization.json.internal.AbstractC5506.m10684(r1, r5, r2, r0)
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲 r5 = r2.getDescriptor()
-            kotlin.reflect.jvm.internal.types.飘花落叶言子楪世兰苏哲 r5 = r5.getKind()
-            kotlinx.serialization.json.internal.AbstractC5506.m10697(r5)
-            飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲 r5 = r2.getDescriptor()
-            java.lang.String r5 = r5.mo12355()
-            r4.f15205 = r0
-            r4.f15208 = r5
-        Lac:
-            r2.serialize(r4, r6)
-            return
+            Method dump skipped, instruction units count: 374
+            To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: kotlinx.serialization.json.internal.C5498.mo10670(飘花落叶言世苏兰子楪哲.飘花落叶言子楪世苏哲兰, java.lang.Object):void");
+        throw new UnsupportedOperationException("Method not decompiled: kotlinx.serialization.json.internal.C5498.mo10657(飘花落叶言世苏兰子楪哲.飘花落叶言子楪世苏哲兰):java.lang.Object");
     }
 
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰 */
-    public final void mo6792(C7126 c7126, int i, char c) {
-        c7126.getClass();
-        mo10676(m10677(c7126, i), AbstractC7167.m12405(String.valueOf(c)));
+    /* JADX WARN: Removed duplicated region for block: B:25:0x0052 A[RETURN] */
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏 */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final boolean mo10658() {
+        /*
+            r9 = this;
+            r0 = 0
+            kotlinx.serialization.json.internal.飘花落叶言子楪苏哲兰世 r1 = r9.f15197
+            if (r1 == 0) goto L8
+            boolean r1 = r1.f15235
+            goto L9
+        L8:
+            r1 = r0
+        L9:
+            if (r1 != 0) goto L53
+            androidx.appcompat.widget.飘花落叶言子楪兰世哲苏 r9 = r9.f15198
+            int r1 = r9.m660()
+            int r1 = r9.m669(r1)
+            java.lang.Object r2 = r9.f752
+            java.lang.String r2 = (java.lang.String) r2
+            int r3 = r2.length()
+            int r3 = r3 - r1
+            r4 = 1
+            r5 = 4
+            if (r3 < r5) goto L4f
+            r6 = -1
+            if (r1 != r6) goto L26
+            goto L4f
+        L26:
+            r6 = r0
+        L27:
+            if (r6 >= r5) goto L3b
+            java.lang.String r7 = "null"
+            char r7 = r7.charAt(r6)
+            int r8 = r1 + r6
+            char r8 = r2.charAt(r8)
+            if (r7 == r8) goto L38
+            goto L4f
+        L38:
+            int r6 = r6 + 1
+            goto L27
+        L3b:
+            if (r3 <= r5) goto L4a
+            int r3 = r1 + 4
+            char r2 = r2.charAt(r3)
+            byte r2 = kotlinx.serialization.json.internal.AbstractC5507.m10739(r2)
+            if (r2 != 0) goto L4a
+            goto L4f
+        L4a:
+            int r1 = r1 + r5
+            r9.f750 = r1
+            r9 = r4
+            goto L50
+        L4f:
+            r9 = r0
+        L50:
+            if (r9 != 0) goto L53
+            return r4
+        L53:
+            return r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: kotlinx.serialization.json.internal.C5498.mo10658():boolean");
     }
 
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
-    public final void mo6793(C7126 c7126, int i, byte b) {
-        c7126.getClass();
-        mo10676(m10677(c7126, i), AbstractC7167.m12406(Byte.valueOf(b)));
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲 */
+    public final String mo10662() {
+        boolean z = this.f15201.f19155;
+        C0191 c0191 = this.f15198;
+        return z ? c0191.m685() : c0191.m693();
     }
 
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏 */
-    public final void mo6794(InterfaceC7190 interfaceC7190, int i) {
-        interfaceC7190.getClass();
-        String str = (String) m10675();
-        str.getClass();
-        mo10676(str, AbstractC7167.m12405(interfaceC7190.mo12352(i)));
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
-    public final void mo6795(char c) {
-        String str = (String) m10675();
-        str.getClass();
-        mo10676(str, AbstractC7167.m12405(String.valueOf(c)));
-    }
-
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪 */
-    public final void mo6796(InterfaceC7190 interfaceC7190, int i, long j) {
-        interfaceC7190.getClass();
-        mo10676(m10677(interfaceC7190, i), AbstractC7167.m12406(Long.valueOf(j)));
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final void mo6799() {
-        String str = (String) AbstractC4343.m8810(this.f15212);
-        if (str == null) {
-            this.f15211.invoke(C7162.INSTANCE);
-        } else {
-            mo10676(str, C7162.INSTANCE);
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
+    public final int mo10665() {
+        C0191 c0191 = this.f15198;
+        long jM695 = c0191.m695();
+        int i = (int) jM695;
+        if (jM695 == i) {
+            return i;
         }
+        C0191.m652(c0191, "Failed to parse int for input '" + jM695 + '\'', 0, null, 6);
+        throw null;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m10673(Object obj, double d) {
-        String str = (String) obj;
-        str.getClass();
-        mo10676(str, AbstractC7167.m12406(Double.valueOf(d)));
-        this.f15206.getClass();
-        if (Math.abs(d) > Double.MAX_VALUE) {
-            throw AbstractC5506.m10687(Double.valueOf(d), str);
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲 */
+    public final long mo10668() {
+        return this.f15198.m695();
+    }
+
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰 */
+    public final int mo10672(InterfaceC7191 interfaceC7191) {
+        interfaceC7191.getClass();
+        return AbstractC5507.m10756(interfaceC7191, this.f15204, mo10662(), " at path ".concat(((C1609) this.f15198.f748).m2963()));
+    }
+
+    @Override // p034.AbstractC6347, p090.InterfaceC7189
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final Object mo10674(InterfaceC7191 interfaceC7191, int i, InterfaceC7184 interfaceC7184, Object obj) {
+        C1609 c1609 = (C1609) this.f15198.f748;
+        interfaceC7191.getClass();
+        interfaceC7184.getClass();
+        boolean z = this.f15199 == WriteMode.MAP && (i & 1) == 0;
+        if (z) {
+            int[] iArr = (int[]) c1609.f4714;
+            int i2 = c1609.f4717;
+            if (iArr[i2] == -2) {
+                ((Object[]) c1609.f4715)[i2] = C5508.f15231;
+            }
         }
+        Object objMo10657 = mo10657(interfaceC7184);
+        if (z) {
+            int[] iArr2 = (int[]) c1609.f4714;
+            int i3 = c1609.f4717;
+            if (iArr2[i3] != -2) {
+                int i4 = i3 + 1;
+                c1609.f4717 = i4;
+                if (i4 == ((Object[]) c1609.f4715).length) {
+                    c1609.m2960();
+                }
+            }
+            Object[] objArr = (Object[]) c1609.f4715;
+            int i5 = c1609.f4717;
+            objArr[i5] = ((C7177) c1609.f4716).f19161 ? objMo10657 : C5508.f15232;
+            ((int[]) c1609.f4714)[i5] = -2;
+        }
+        return objMo10657;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m10674(InterfaceC7190 interfaceC7190, int i, InterfaceC7183 interfaceC7183, Object obj) {
-        interfaceC7190.getClass();
-        interfaceC7183.getClass();
-        this.f15212.add(m10677(interfaceC7190, i));
-        m12409(interfaceC7183, obj);
-    }
-
-    @Override // p090.InterfaceC7185
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final InterfaceC7187 mo6800(InterfaceC7190 interfaceC7190) {
-        C5498 c5498;
-        interfaceC7190.getClass();
-        InterfaceC6557 c1067 = AbstractC4343.m8810(this.f15212) == null ? this.f15211 : new C1067(this, 25);
-        AbstractC4921 kind = interfaceC7190.getKind();
-        boolean zM8917 = AbstractC4394.m8917(kind, C7197.f19212);
-        AbstractC7158 abstractC7158 = this.f15210;
-        if (zM8917 || (kind instanceof C7192)) {
-            c5498 = new C5498(abstractC7158, c1067, 2);
-        } else if (AbstractC4394.m8917(kind, C7197.f19215)) {
-            InterfaceC7190 interfaceC7190M10683 = AbstractC5506.m10683(interfaceC7190.mo12356(0), abstractC7158.f19132);
-            AbstractC4921 kind2 = interfaceC7190M10683.getKind();
-            if (!(kind2 instanceof C7191) && !AbstractC4394.m8917(kind2, C7195.f19210)) {
-                throw AbstractC5506.m10686(interfaceC7190M10683);
-            }
-            c1067.getClass();
-            C5501 c5501 = new C5501(abstractC7158, c1067, 1);
-            c5501.f15218 = true;
-            c5498 = c5501;
-        } else {
-            c5498 = new C5498(abstractC7158, c1067, 1);
+    public final InterfaceC7189 mo10676(InterfaceC7191 interfaceC7191) {
+        interfaceC7191.getClass();
+        AbstractC7159 abstractC7159 = this.f15204;
+        WriteMode writeModeM10746 = AbstractC5507.m10746(abstractC7159, interfaceC7191);
+        C0191 c0191 = this.f15198;
+        C1609 c1609 = (C1609) c0191.f748;
+        c1609.getClass();
+        int i = c1609.f4717 + 1;
+        c1609.f4717 = i;
+        if (i == ((Object[]) c1609.f4715).length) {
+            c1609.m2960();
         }
-        String str = this.f15205;
-        if (str != null) {
-            if (c5498 instanceof C5501) {
-                C5501 c55012 = (C5501) c5498;
-                c55012.mo10676("key", AbstractC7167.m12405(str));
-                String strMo12355 = this.f15208;
-                if (strMo12355 == null) {
-                    strMo12355 = interfaceC7190.mo12355();
-                }
-                c55012.mo10676("value", AbstractC7167.m12405(strMo12355));
-            } else {
-                String strMo123552 = this.f15208;
-                if (strMo123552 == null) {
-                    strMo123552 = interfaceC7190.mo12355();
-                }
-                c5498.mo10676(str, AbstractC7167.m12405(strMo123552));
-            }
-            this.f15205 = null;
-            this.f15208 = null;
+        ((Object[]) c1609.f4715)[i] = interfaceC7191;
+        c0191.m694(writeModeM10746.begin);
+        if (c0191.m673() != 4) {
+            int i2 = AbstractC5497.f15196[writeModeM10746.ordinal()];
+            return (i2 == 1 || i2 == 2 || i2 == 3) ? new C5498(abstractC7159, writeModeM10746, c0191, interfaceC7191, this.f15200) : (this.f15199 == writeModeM10746 && abstractC7159.f19128.f19153) ? this : new C5498(abstractC7159, writeModeM10746, c0191, interfaceC7191, this.f15200);
         }
-        return c5498;
+        C0191.m652(c0191, "Unexpected leading comma", 0, null, 6);
+        throw null;
     }
 
-    @Override // p090.InterfaceC7185
+    @Override // p090.InterfaceC7189
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final C1245 mo10641() {
-        return this.f15210.f19132;
+    public final C1245 mo10677() {
+        return this.f15202;
     }
 
-    @Override // p090.InterfaceC7187
+    @Override // p034.AbstractC6347, p090.InterfaceC7189
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo6801(InterfaceC7190 interfaceC7190) {
-        interfaceC7190.getClass();
-        if (!this.f15212.isEmpty()) {
-            m10675();
+    public final void mo10678(InterfaceC7191 interfaceC7191) {
+        interfaceC7191.getClass();
+        if (interfaceC7191.mo12380() == 0 && AbstractC5507.m10748(this.f15204, interfaceC7191)) {
+            while (mo10718(interfaceC7191) != -1) {
+            }
         }
-        this.f15211.invoke(mo10678());
+        C0191 c0191 = this.f15198;
+        if (c0191.m657()) {
+            AbstractC5507.m10747(c0191, "");
+            throw null;
+        }
+        c0191.m694(this.f15199.end);
+        C1609 c1609 = (C1609) c0191.f748;
+        int i = c1609.f4717;
+        int[] iArr = (int[]) c1609.f4714;
+        if (iArr[i] == -2) {
+            iArr[i] = -1;
+            c1609.f4717 = i - 1;
+        }
+        int i2 = c1609.f4717;
+        if (i2 != -1) {
+            c1609.f4717 = i2 - 1;
+        }
     }
 
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
-    public final void mo6802(C7126 c7126, int i, short s) {
-        c7126.getClass();
-        mo10676(m10677(c7126, i), AbstractC7167.m12406(Short.valueOf(s)));
-    }
-
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
-    public final void mo6803(C7126 c7126, int i, float f) {
-        c7126.getClass();
-        m10680(m10677(c7126, i), f);
-    }
-
+    /* JADX WARN: Code restructure failed: missing block: B:38:0x0093, code lost:
+    
+        r0 = r3.f4717;
+        r1 = (int[]) r3.f4714;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:39:0x009c, code lost:
+    
+        if (r1[r0] != (-2)) goto L41;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:40:0x009e, code lost:
+    
+        r1[r0] = -1;
+        r3.f4717 = r0 - 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:41:0x00a3, code lost:
+    
+        r0 = r3.f4717;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:42:0x00a5, code lost:
+    
+        if (r0 == (-1)) goto L44;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:43:0x00a7, code lost:
+    
+        r3.f4717 = r0 - 1;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:44:0x00aa, code lost:
+    
+        r2.m680(kotlin.text.AbstractC5144.m10169(0, 6, ((java.lang.String) r2.f752).subSequence(0, r2.f750).toString(), r4), p009.AbstractC6183.m11590('\'', "Encountered an unknown key '", r4), "Use 'ignoreUnknownKeys = true' in 'Json {}' builder or '@JsonIgnoreUnknownKeys' annotation to ignore unknown keys.");
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:45:0x00c9, code lost:
+    
+        throw null;
+     */
+    @Override // p090.InterfaceC7189
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final Object m10675() {
-        ArrayList arrayList = this.f15212;
-        if (arrayList.isEmpty()) {
-            throw new SerializationException("No tag in stack for requested element");
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final int mo10718(p091.InterfaceC7191 r18) throws java.lang.NoSuchMethodException {
+        /*
+            Method dump skipped, instruction units count: 428
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: kotlinx.serialization.json.internal.C5498.mo10718(飘花落叶言世苏兰楪子哲.飘花落叶言子楪世兰苏哲):int");
+    }
+
+    @Override // p088.InterfaceC7178
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
+    public final AbstractC7176 mo10681() {
+        return new C5494(this.f15204.f19128, this.f15198).m10704();
+    }
+
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
+    public final InterfaceC7187 mo10689(InterfaceC7191 interfaceC7191) {
+        interfaceC7191.getClass();
+        return AbstractC5486.m10643(interfaceC7191) ? new C5509(this.f15198, this.f15204) : this;
+    }
+
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final char mo10690() {
+        C0191 c0191 = this.f15198;
+        String strM686 = c0191.m686();
+        if (strM686.length() == 1) {
+            return strM686.charAt(0);
         }
-        return arrayList.remove(AbstractC8189.m13673(arrayList));
+        C0191.m652(c0191, AbstractC6183.m11590('\'', "Expected single char, but got '", strM686), 0, null, 6);
+        throw null;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public void mo10676(String str, AbstractC7175 abstractC7175) {
-        int i = this.f15209;
-        str.getClass();
-        abstractC7175.getClass();
-        switch (i) {
-            case 0:
-                if (str != "primitive") {
-                    C5919.m11249("This output can only consume primitives with 'primitive' tag");
-                } else if (((AbstractC7175) this.f15207) != null) {
-                    C5919.m11249("Primitive element was already recorded. Does call to .encodeXxx happen more than once?");
-                } else {
-                    this.f15207 = abstractC7175;
-                    this.f15211.invoke(abstractC7175);
-                }
-                break;
-            case 1:
-                ((LinkedHashMap) this.f15207).put(str, abstractC7175);
-                break;
-            default:
-                ((ArrayList) this.f15207).add(Integer.parseInt(str), abstractC7175);
-                break;
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final boolean mo10691() {
+        boolean z;
+        boolean z2;
+        C0191 c0191 = this.f15198;
+        int iM660 = c0191.m660();
+        String str = (String) c0191.f752;
+        if (iM660 == str.length()) {
+            C0191.m652(c0191, "EOF", 0, null, 6);
+            throw null;
         }
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo6804(float f) {
-        m10680(m10675(), f);
-    }
-
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-    public final boolean mo10671(InterfaceC7190 interfaceC7190) {
-        interfaceC7190.getClass();
-        return this.f15206.f19162;
-    }
-
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-    public final void mo6805(int i, int i2, InterfaceC7190 interfaceC7190) {
-        interfaceC7190.getClass();
-        mo10676(m10677(interfaceC7190, i), AbstractC7167.m12406(Integer.valueOf(i2)));
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public final void mo6806(boolean z) {
-        String str = (String) m10675();
-        str.getClass();
-        Boolean boolValueOf = Boolean.valueOf(z);
-        C7087 c7087 = AbstractC7167.f19142;
-        mo10676(str, new C7160(boolValueOf, false, null));
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final String m10677(InterfaceC7190 interfaceC7190, int i) {
-        String strValueOf;
-        interfaceC7190.getClass();
-        int i2 = this.f15209;
-        interfaceC7190.getClass();
-        switch (i2) {
-            case 2:
-                strValueOf = String.valueOf(i);
-                break;
-            default:
-                AbstractC7158 abstractC7158 = this.f15210;
-                abstractC7158.getClass();
-                AbstractC5506.m10695(abstractC7158, interfaceC7190);
-                strValueOf = interfaceC7190.mo12352(i);
-                break;
+        if (str.charAt(iM660) == '\"') {
+            iM660++;
+            z = true;
+        } else {
+            z = false;
         }
-        strValueOf.getClass();
-        return strValueOf;
+        int iM669 = c0191.m669(iM660);
+        if (iM669 >= str.length() || iM669 == -1) {
+            C0191.m652(c0191, "EOF", 0, null, 6);
+            throw null;
+        }
+        int i = iM669 + 1;
+        int iCharAt = str.charAt(iM669) | ' ';
+        if (iCharAt == 102) {
+            c0191.m675(i, "alse");
+            z2 = false;
+        } else {
+            if (iCharAt != 116) {
+                C0191.m652(c0191, "Expected valid boolean literal prefix, but had '" + c0191.m686() + '\'', 0, null, 6);
+                throw null;
+            }
+            c0191.m675(i, "rue");
+            z2 = true;
+        }
+        if (!z) {
+            return z2;
+        }
+        if (c0191.f750 == str.length()) {
+            C0191.m652(c0191, "EOF", 0, null, 6);
+            throw null;
+        }
+        if (str.charAt(c0191.f750) == '\"') {
+            c0191.f750++;
+            return z2;
+        }
+        C0191.m652(c0191, "Expected closing quotation mark", 0, null, 6);
+        throw null;
     }
 
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世 */
-    public void mo6807(InterfaceC7190 interfaceC7190, int i, InterfaceC7183 interfaceC7183, Object obj) {
-        switch (this.f15209) {
-            case 1:
-                interfaceC7190.getClass();
-                interfaceC7183.getClass();
-                if (obj != null || this.f15206.f19158) {
-                    m10674(interfaceC7190, i, interfaceC7183, obj);
-                }
-                break;
-            default:
-                m10674(interfaceC7190, i, interfaceC7183, obj);
-                break;
-        }
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final InterfaceC7185 mo6808(InterfaceC7190 interfaceC7190) {
-        interfaceC7190.getClass();
-        if (AbstractC4343.m8810(this.f15212) == null) {
-            return new C5498(this.f15210, this.f15211, 0).mo6808(interfaceC7190);
-        }
-        if (this.f15205 != null) {
-            this.f15208 = interfaceC7190.mo12355();
-        }
-        return m10679(m10675(), interfaceC7190);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public AbstractC7175 mo10678() {
-        switch (this.f15209) {
-            case 0:
-                AbstractC7175 abstractC7175 = (AbstractC7175) this.f15207;
-                if (abstractC7175 != null) {
-                    return abstractC7175;
-                }
-                C5919.m11249("Primitive element has not been recorded. Is call to .encodeXxx is missing in serializer?");
-                return null;
-            case 1:
-                return new C7151((LinkedHashMap) this.f15207);
-            default:
-                return new C7156((ArrayList) this.f15207);
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲 */
+    public final double mo10696() {
+        C0191 c0191 = this.f15198;
+        String strM686 = c0191.m686();
+        try {
+            double d = Double.parseDouble(strM686);
+            if (Math.abs(d) <= Double.MAX_VALUE) {
+                return d;
+            }
+            C0191.m652(c0191, AbstractC5507.m10749(Double.valueOf(d), null), 0, "It is possible to deserialize them using 'JsonBuilder.allowSpecialFloatingPointValues = true'", 2);
+            throw null;
+        } catch (IllegalArgumentException unused) {
+            C0191.m652(c0191, AbstractC6183.m11590('\'', "Failed to parse type 'double' for input '", strM686), 0, null, 6);
+            throw null;
         }
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final InterfaceC7185 m10679(Object obj, InterfaceC7190 interfaceC7190) {
-        String str = (String) obj;
-        str.getClass();
-        interfaceC7190.getClass();
-        if (AbstractC5485.m10639(interfaceC7190)) {
-            return new C5490(this, str);
-        }
-        if (interfaceC7190.isInline() && interfaceC7190.equals(AbstractC7167.f19142)) {
-            return new C5490(this, str, interfaceC7190);
-        }
-        this.f15212.add(str);
-        return this;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m10680(Object obj, float f) {
-        String str = (String) obj;
-        str.getClass();
-        mo10676(str, AbstractC7167.m12406(Float.valueOf(f)));
-        this.f15206.getClass();
-        if (Math.abs(f) > Float.MAX_VALUE) {
-            throw AbstractC5506.m10687(Float.valueOf(f), str);
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子苏世哲楪兰 */
+    public final float mo10697() {
+        C0191 c0191 = this.f15198;
+        String strM686 = c0191.m686();
+        try {
+            float f = Float.parseFloat(strM686);
+            if (Math.abs(f) <= Float.MAX_VALUE) {
+                return f;
+            }
+            C0191.m652(c0191, AbstractC5507.m10749(Float.valueOf(f), null), 0, "It is possible to deserialize them using 'JsonBuilder.allowSpecialFloatingPointValues = true'", 2);
+            throw null;
+        } catch (IllegalArgumentException unused) {
+            C0191.m652(c0191, AbstractC6183.m11590('\'', "Failed to parse type 'float' for input '", strM686), 0, null, 6);
+            throw null;
         }
     }
 
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final InterfaceC7185 mo6809(C7126 c7126, int i) {
-        c7126.getClass();
-        return m10679(m10677(c7126, i), c7126.mo12356(i));
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲 */
+    public final short mo10698() {
+        C0191 c0191 = this.f15198;
+        long jM695 = c0191.m695();
+        short s = (short) jM695;
+        if (jM695 == s) {
+            return s;
+        }
+        C0191.m652(c0191, "Failed to parse short for input '" + jM695 + '\'', 0, null, 6);
+        throw null;
     }
 
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
-    public final void mo6810(byte b) {
-        String str = (String) m10675();
-        str.getClass();
-        mo10676(str, AbstractC7167.m12406(Byte.valueOf(b)));
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final void mo6811(double d) {
-        m10673(m10675(), d);
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final void mo6812(short s) {
-        String str = (String) m10675();
-        str.getClass();
-        mo10676(str, AbstractC7167.m12406(Short.valueOf(s)));
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子苏世哲兰楪 */
-    public final void mo6813(String str) {
-        str.getClass();
-        String str2 = (String) m10675();
-        str2.getClass();
-        mo10676(str2, AbstractC7167.m12405(str));
-    }
-
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
-    public final void mo6814(InterfaceC7190 interfaceC7190, int i, String str) {
-        interfaceC7190.getClass();
-        str.getClass();
-        mo10676(m10677(interfaceC7190, i), AbstractC7167.m12405(str));
-    }
-
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰 */
-    public final void mo6815(C7126 c7126, int i, double d) {
-        c7126.getClass();
-        m10673(m10677(c7126, i), d);
-    }
-
-    @Override // p090.InterfaceC7187
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世 */
-    public final void mo6816(InterfaceC7190 interfaceC7190, int i, boolean z) {
-        interfaceC7190.getClass();
-        String strM10677 = m10677(interfaceC7190, i);
-        Boolean boolValueOf = Boolean.valueOf(z);
-        C7087 c7087 = AbstractC7167.f19142;
-        mo10676(strM10677, new C7160(boolValueOf, false, null));
-    }
-
-    @Override // p090.InterfaceC7185
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰 */
-    public final void mo6817(long j) {
-        String str = (String) m10675();
-        str.getClass();
-        mo10676(str, AbstractC7167.m12406(Long.valueOf(j)));
-    }
-
-    public C5498(AbstractC7158 abstractC7158, InterfaceC6557 interfaceC6557, char c) {
-        this.f15212 = new ArrayList();
-        this.f15210 = abstractC7158;
-        this.f15211 = interfaceC6557;
-        this.f15206 = abstractC7158.f19133;
+    @Override // p034.AbstractC6347, p090.InterfaceC7187
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世 */
+    public final byte mo10700() {
+        C0191 c0191 = this.f15198;
+        long jM695 = c0191.m695();
+        byte b = (byte) jM695;
+        if (jM695 == b) {
+            return b;
+        }
+        C0191.m652(c0191, "Failed to parse byte for input '" + jM695 + '\'', 0, null, 6);
+        throw null;
     }
 }

@@ -1,31 +1,40 @@
 package kotlin.reflect.jvm.internal.impl.km;
 
-import java.util.ArrayList;
+import androidx.activity.AbstractC0053;
+import kotlin.jvm.internal.AbstractC4395;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4539 extends AbstractC4547 {
+public final class C4539 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public String f13243;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final ArrayList f13241;
-
-    public C4539(ArrayList arrayList) {
-        this.f13241 = arrayList;
-    }
+    public C4534 f13244;
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof C4539) && this.f13241.equals(((C4539) obj).f13241);
+        if (!(obj instanceof C4539)) {
+            return false;
+        }
+        C4539 c4539 = (C4539) obj;
+        return this.f13244.equals(c4539.f13244) && AbstractC4395.m8907(this.f13243, c4539.f13243);
     }
 
     public final int hashCode() {
-        return this.f13241.hashCode();
+        int iHashCode = this.f13244.hashCode() * 31;
+        String str = this.f13243;
+        return iHashCode + (str == null ? 0 : str.hashCode());
     }
 
     public final String toString() {
-        return "ArrayValue(" + this.f13241 + ')';
+        StringBuilder sb = new StringBuilder("KmFlexibleTypeUpperBound(type=");
+        sb.append(this.f13244);
+        sb.append(", typeFlexibilityId=");
+        return AbstractC0053.m148(sb, this.f13243, ')');
     }
 }

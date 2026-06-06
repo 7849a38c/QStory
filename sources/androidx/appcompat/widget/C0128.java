@@ -31,14 +31,14 @@ import androidx.core.view.InterfaceC2245;
 import androidx.core.widget.ActionModeCallbackC2299;
 import androidx.core.widget.C2300;
 import androidx.fragment.app.C2358;
-import com.bumptech.glide.AbstractC3054;
+import androidx.window.area.AbstractC2567;
 import com.davemorrissey.labs.subscaleview.R;
-import p154.C7605;
-import p251.AbstractC8174;
-import p316.C8675;
+import kotlin.reflect.jvm.internal.AbstractC5062;
+import p053.AbstractC6561;
+import p154.C7606;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0128 extends EditText implements InterfaceC2204 {
 
@@ -63,22 +63,22 @@ public class C0128 extends EditText implements InterfaceC2204 {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public C0128(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.editTextStyle);
-        AbstractC0141.m596(context);
-        AbstractC0152.m606(getContext(), this);
+        AbstractC0141.m597(context);
+        AbstractC0152.m607(getContext(), this);
         C0191 c0191 = new C0191(this);
         this.f568 = c0191;
-        c0191.m665(attributeSet, R.attr.editTextStyle);
+        c0191.m666(attributeSet, R.attr.editTextStyle);
         C0212 c0212 = new C0212(this);
         this.f566 = c0212;
-        c0212.m706(attributeSet, R.attr.editTextStyle);
-        c0212.m709();
+        c0212.m707(attributeSet, R.attr.editTextStyle);
+        c0212.m710();
         C0133 c0133 = new C0133();
         c0133.f585 = this;
         this.f567 = c0133;
         this.f564 = new C2300();
         C0133 c01332 = new C0133(this);
         this.f563 = c01332;
-        c01332.mo530(attributeSet, R.attr.editTextStyle);
+        c01332.mo531(attributeSet, R.attr.editTextStyle);
         KeyListener keyListener = getKeyListener();
         if (keyListener instanceof NumberKeyListener) {
             return;
@@ -87,11 +87,11 @@ public class C0128 extends EditText implements InterfaceC2204 {
         boolean zIsClickable = super.isClickable();
         boolean zIsLongClickable = super.isLongClickable();
         int inputType = super.getInputType();
-        KeyListener keyListenerM558 = c01332.m558(keyListener);
-        if (keyListenerM558 == keyListener) {
+        KeyListener keyListenerM559 = c01332.m559(keyListener);
+        if (keyListenerM559 == keyListener) {
             return;
         }
-        super.setKeyListener(keyListenerM558);
+        super.setKeyListener(keyListenerM559);
         super.setRawInputType(inputType);
         super.setFocusable(zIsFocusable);
         super.setClickable(zIsClickable);
@@ -110,29 +110,21 @@ public class C0128 extends EditText implements InterfaceC2204 {
         super.drawableStateChanged();
         C0191 c0191 = this.f568;
         if (c0191 != null) {
-            c0191.m677();
+            c0191.m678();
         }
         C0212 c0212 = this.f566;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
         ActionMode.Callback customSelectionActionModeCallback = super.getCustomSelectionActionModeCallback();
-        return customSelectionActionModeCallback instanceof ActionModeCallbackC2299 ? ((ActionModeCallbackC2299) customSelectionActionModeCallback).f6696 : customSelectionActionModeCallback;
+        return customSelectionActionModeCallback instanceof ActionModeCallbackC2299 ? ((ActionModeCallbackC2299) customSelectionActionModeCallback).f6697 : customSelectionActionModeCallback;
     }
 
     public ColorStateList getSupportBackgroundTintList() {
-        C0191 c0191 = this.f568;
-        if (c0191 != null) {
-            return c0191.m680();
-        }
-        return null;
-    }
-
-    public PorterDuff.Mode getSupportBackgroundTintMode() {
         C0191 c0191 = this.f568;
         if (c0191 != null) {
             return c0191.m681();
@@ -140,12 +132,20 @@ public class C0128 extends EditText implements InterfaceC2204 {
         return null;
     }
 
+    public PorterDuff.Mode getSupportBackgroundTintMode() {
+        C0191 c0191 = this.f568;
+        if (c0191 != null) {
+            return c0191.m682();
+        }
+        return null;
+    }
+
     public ColorStateList getSupportCompoundDrawablesTintList() {
-        return this.f566.m708();
+        return this.f566.m709();
     }
 
     public PorterDuff.Mode getSupportCompoundDrawablesTintMode() {
-        return this.f566.m707();
+        return this.f566.m708();
     }
 
     @Override // android.widget.EditText, android.widget.TextView
@@ -160,24 +160,24 @@ public class C0128 extends EditText implements InterfaceC2204 {
             return super.getTextClassifier();
         }
         TextClassifier textClassifier = (TextClassifier) c0133.f584;
-        return textClassifier == null ? AbstractC0231.m733((TextView) c0133.f585) : textClassifier;
+        return textClassifier == null ? AbstractC0231.m734((TextView) c0133.f585) : textClassifier;
     }
 
     @Override // android.widget.TextView, android.view.View
     public InputConnection onCreateInputConnection(EditorInfo editorInfo) {
-        String[] strArrM4235;
+        String[] strArrM4245;
         InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
         this.f566.getClass();
         int i = Build.VERSION.SDK_INT;
         if (i < 30 && inputConnectionOnCreateInputConnection != null) {
-            AbstractC3054.m6593(editorInfo, getText());
+            AbstractC5062.m10020(editorInfo, getText());
         }
-        C8675.m14348(editorInfo, inputConnectionOnCreateInputConnection, this);
-        if (inputConnectionOnCreateInputConnection != null && i <= 30 && (strArrM4235 = AbstractC2270.m4235(this)) != null) {
-            editorInfo.contentMimeTypes = strArrM4235;
-            inputConnectionOnCreateInputConnection = new C7605(inputConnectionOnCreateInputConnection, new C2358(this, 22));
+        AbstractC2567.m5063(editorInfo, inputConnectionOnCreateInputConnection, this);
+        if (inputConnectionOnCreateInputConnection != null && i <= 30 && (strArrM4245 = AbstractC2270.m4245(this)) != null) {
+            editorInfo.contentMimeTypes = strArrM4245;
+            inputConnectionOnCreateInputConnection = new C7606(inputConnectionOnCreateInputConnection, new C2358(this, 22));
         }
-        return this.f563.m557(inputConnectionOnCreateInputConnection, editorInfo);
+        return this.f563.m558(inputConnectionOnCreateInputConnection, editorInfo);
     }
 
     @Override // android.view.View
@@ -193,8 +193,8 @@ public class C0128 extends EditText implements InterfaceC2204 {
     @Override // android.widget.TextView, android.view.View
     public final boolean onDragEvent(DragEvent dragEvent) {
         Activity activity;
-        boolean zM528 = false;
-        if (Build.VERSION.SDK_INT < 31 && dragEvent.getLocalState() == null && AbstractC2270.m4235(this) != null) {
+        boolean zM529 = false;
+        if (Build.VERSION.SDK_INT < 31 && dragEvent.getLocalState() == null && AbstractC2270.m4245(this) != null) {
             Context context = getContext();
             while (true) {
                 if (!(context instanceof ContextWrapper)) {
@@ -210,10 +210,10 @@ public class C0128 extends EditText implements InterfaceC2204 {
             if (activity == null) {
                 Log.i("ReceiveContent", "Can't handle drop: no activity: view=" + this);
             } else if (dragEvent.getAction() != 1 && dragEvent.getAction() == 3) {
-                zM528 = AbstractC0122.m528(dragEvent, this, activity);
+                zM529 = AbstractC0122.m529(dragEvent, this, activity);
             }
         }
-        if (zM528) {
+        if (zM529) {
             return true;
         }
         return super.onDragEvent(dragEvent);
@@ -223,7 +223,7 @@ public class C0128 extends EditText implements InterfaceC2204 {
     public final boolean onTextContextMenuItem(int i) {
         InterfaceC2245 c0113;
         int i2 = Build.VERSION.SDK_INT;
-        if (i2 >= 31 || AbstractC2270.m4235(this) == null || !(i == 16908322 || i == 16908337)) {
+        if (i2 >= 31 || AbstractC2270.m4245(this) == null || !(i == 16908322 || i == 16908337)) {
             return super.onTextContextMenuItem(i);
         }
         ClipboardManager clipboardManager = (ClipboardManager) getContext().getSystemService("clipboard");
@@ -233,12 +233,12 @@ public class C0128 extends EditText implements InterfaceC2204 {
                 c0113 = new C0113(primaryClip, 1);
             } else {
                 C2244 c2244 = new C2244();
-                c2244.f6541 = primaryClip;
-                c2244.f6542 = 1;
+                c2244.f6542 = primaryClip;
+                c2244.f6543 = 1;
                 c0113 = c2244;
             }
-            c0113.mo448(i == 16908322 ? 0 : 1);
-            AbstractC2270.m4237(this, c0113.build());
+            c0113.mo449(i == 16908322 ? 0 : 1);
+            AbstractC2270.m4247(this, c0113.build());
         }
         return true;
     }
@@ -248,7 +248,7 @@ public class C0128 extends EditText implements InterfaceC2204 {
         super.setBackgroundDrawable(drawable);
         C0191 c0191 = this.f568;
         if (c0191 != null) {
-            c0191.m663();
+            c0191.m664();
         }
     }
 
@@ -257,7 +257,7 @@ public class C0128 extends EditText implements InterfaceC2204 {
         super.setBackgroundResource(i);
         C0191 c0191 = this.f568;
         if (c0191 != null) {
-            c0191.m662(i);
+            c0191.m663(i);
         }
     }
 
@@ -266,7 +266,7 @@ public class C0128 extends EditText implements InterfaceC2204 {
         super.setCompoundDrawables(drawable, drawable2, drawable3, drawable4);
         C0212 c0212 = this.f566;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
@@ -275,48 +275,48 @@ public class C0128 extends EditText implements InterfaceC2204 {
         super.setCompoundDrawablesRelative(drawable, drawable2, drawable3, drawable4);
         C0212 c0212 = this.f566;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(AbstractC8174.m13594(callback, this));
+        super.setCustomSelectionActionModeCallback(AbstractC6561.m12060(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
-        this.f563.m556(z);
+        this.f563.m557(z);
     }
 
     @Override // android.widget.TextView
     public void setKeyListener(KeyListener keyListener) {
-        super.setKeyListener(this.f563.m558(keyListener));
+        super.setKeyListener(this.f563.m559(keyListener));
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
         C0191 c0191 = this.f568;
         if (c0191 != null) {
-            c0191.m657(colorStateList);
+            c0191.m658(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
         C0191 c0191 = this.f568;
         if (c0191 != null) {
-            c0191.m660(mode);
+            c0191.m661(mode);
         }
     }
 
     public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
         C0212 c0212 = this.f566;
-        c0212.m711(colorStateList);
-        c0212.m709();
+        c0212.m712(colorStateList);
+        c0212.m710();
     }
 
     public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
         C0212 c0212 = this.f566;
-        c0212.m713(mode);
-        c0212.m709();
+        c0212.m714(mode);
+        c0212.m710();
     }
 
     @Override // android.widget.TextView
@@ -324,7 +324,7 @@ public class C0128 extends EditText implements InterfaceC2204 {
         super.setTextAppearance(context, i);
         C0212 c0212 = this.f566;
         if (c0212 != null) {
-            c0212.m712(context, i);
+            c0212.m713(context, i);
         }
     }
 
@@ -340,8 +340,8 @@ public class C0128 extends EditText implements InterfaceC2204 {
 
     @Override // androidx.core.view.InterfaceC2204
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C2260 mo535(C2260 c2260) {
+    public final C2260 mo536(C2260 c2260) {
         this.f564.getClass();
-        return C2300.m4313(this, c2260);
+        return C2300.m4323(this, c2260);
     }
 }

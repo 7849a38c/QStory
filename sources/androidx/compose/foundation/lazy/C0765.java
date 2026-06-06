@@ -3,30 +3,30 @@ package androidx.compose.foundation.lazy;
 import androidx.compose.runtime.AbstractC1367;
 import androidx.compose.runtime.C1324;
 import androidx.compose.runtime.InterfaceC1373;
-import kotlin.C5175;
-import p052.InterfaceC6553;
+import kotlin.C5176;
+import p052.InterfaceC6554;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0765 implements InterfaceC6553 {
+public final /* synthetic */ class C0765 implements InterfaceC6554 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final /* synthetic */ Object f2234;
+    public final /* synthetic */ Object f2235;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ C0762 f2235;
+    public final /* synthetic */ C0762 f2236;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ int f2236;
+    public final /* synthetic */ int f2237;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f2237 = 1;
+    public final /* synthetic */ int f2238 = 1;
 
     public /* synthetic */ C0765(int i, C0762 c0762, Object obj) {
-        this.f2235 = c0762;
-        this.f2236 = i;
-        this.f2234 = obj;
+        this.f2236 = c0762;
+        this.f2237 = i;
+        this.f2235 = obj;
     }
 
     /* JADX WARN: Type inference fix 'apply assigned field type' failed
@@ -39,36 +39,36 @@ public final /* synthetic */ class C0765 implements InterfaceC6553 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p052.InterfaceC6553
+    @Override // p052.InterfaceC6554
     public final Object invoke(Object obj, Object obj2) {
-        int i = this.f2237;
-        C5175 c5175 = C5175.f14739;
-        Object obj3 = this.f2234;
-        int i2 = this.f2236;
-        C0762 c0762 = this.f2235;
+        int i = this.f2238;
+        C5176 c5176 = C5176.f14739;
+        Object obj3 = this.f2235;
+        int i2 = this.f2237;
+        C0762 c0762 = this.f2236;
         InterfaceC1373 interfaceC1373 = (InterfaceC1373) obj;
         Integer num = (Integer) obj2;
         switch (i) {
             case 0:
                 num.getClass();
-                c0762.m1563(i2, obj3, interfaceC1373, AbstractC1367.m2460(1));
+                c0762.m1573(i2, obj3, interfaceC1373, AbstractC1367.m2471(1));
                 break;
             default:
                 int iIntValue = num.intValue();
                 C1324 c1324 = (C1324) interfaceC1373;
-                if (!c1324.m2333(iIntValue & 1, (iIntValue & 3) != 2)) {
-                    c1324.m2329();
+                if (!c1324.m2343(iIntValue & 1, (iIntValue & 3) != 2)) {
+                    c1324.m2339();
                 } else {
-                    c0762.m1563(i2, obj3, c1324, 0);
+                    c0762.m1573(i2, obj3, c1324, 0);
                 }
                 break;
         }
-        return c5175;
+        return c5176;
     }
 
     public /* synthetic */ C0765(C0762 c0762, int i, Object obj, int i2) {
-        this.f2235 = c0762;
-        this.f2236 = i;
-        this.f2234 = obj;
+        this.f2236 = c0762;
+        this.f2237 = i;
+        this.f2235 = obj;
     }
 }

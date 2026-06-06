@@ -1,25 +1,49 @@
 package top.suzhelan.qstory.hook.item.chat;
 
-import androidx.compose.runtime.internal.C1245;
-import com.bumptech.glide.AbstractC3056;
-import kotlin.Metadata;
-import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6293;
-import p032.C6316;
+import android.app.Activity;
+import android.content.Intent;
+import de.robv.android.xposed.XC_MethodHook;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/chat/飘花落叶言子楪兰哲世苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5850 extends AbstractC6293 {
-    @Override // p026.AbstractC6296
-    public final void loadHook(ClassLoader classLoader) {
-        AbstractC3056.m6668(-3937693744397288871L);
-        classLoader.getClass();
-        C6316 c6316M11825 = C6316.m11825(AbstractC3056.m6668(-3937785433359123879L));
-        C1245 c1245 = c6316M11825.f17409;
-        c1245.f3616 = Boolean.TYPE;
-        c1245.f3618 = new Class[]{String.class};
-        m11803(c6316M11825.m11827(), new C5864(3));
+public final class C5850 extends XC_MethodHook {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ C5849 f16010;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f16011;
+
+    public /* synthetic */ C5850(C5849 c5849, int i) {
+        this.f16011 = i;
+        this.f16010 = c5849;
+    }
+
+    public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        Intent intent;
+        int i = this.f16011;
+        C5849 c5849 = this.f16010;
+        AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜喵喵喵~喵喵喵喵呜喵喵呜~喵喵喵喵呜喵喵喵");
+        methodHookParam.getClass();
+        switch (i) {
+            case 0:
+                if (c5849.f17425.booleanValue()) {
+                    methodHookParam.setResult(Boolean.TRUE);
+                    break;
+                }
+                break;
+            default:
+                if (c5849.f17425.booleanValue()) {
+                    Object obj = methodHookParam.thisObject;
+                    Activity activity = obj instanceof Activity ? (Activity) obj : null;
+                    if (activity != null && (intent = activity.getIntent()) != null) {
+                        intent.putExtra(AbstractC8405.m13972(2136), true);
+                        break;
+                    }
+                }
+                break;
+        }
     }
 }

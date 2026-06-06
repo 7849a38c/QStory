@@ -6,13 +6,12 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
-import p024.AbstractC6291;
-import p026.AbstractC6296;
-import p331.C8799;
-import p336.AbstractC8805;
-import p342.C8821;
+import p024.AbstractC6309;
+import p026.AbstractC6314;
+import p287.AbstractC8405;
+import p337.AbstractC8803;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ItemUiInfoManager {
     public static final List<Object> rootContainer = new ArrayList();
@@ -59,64 +58,52 @@ public class ItemUiInfoManager {
         if (isInit.getAndSet(true)) {
             return;
         }
-        Iterator it = AbstractC6291.f17375.entrySet().iterator();
+        Iterator it = AbstractC6309.f17424.entrySet().iterator();
         while (it.hasNext()) {
-            AbstractC6296 abstractC6296 = (AbstractC6296) ((Map.Entry) it.next()).getValue();
-            if (abstractC6296 instanceof AbstractC8805) {
-                AbstractC8805 abstractC8805 = (AbstractC8805) abstractC6296;
-                C8799 c8799 = new C8799();
-                c8799.f24761 = AbstractC3056.m6668(-3937561652678100391L);
-                c8799.f24760 = AbstractC3056.m6668(-3937706809687803303L);
-                c8799.f24759 = 0;
-                c8799.f24758 = AbstractC3056.m6668(-3937706809687803303L);
-                C8799 c87992 = (C8799) new C8821().m14466(C8799.class, AbstractC3056.m6668(-3937706766738130343L));
-                if (c87992 != null) {
-                    c8799 = c87992;
-                }
-                if (!abstractC8805.mo11255(c8799)) {
-                }
-            }
-            if (!abstractC6296.getItemPath().equals(AbstractC3056.m6668(-3937662781978052007L))) {
-                String[] strArrSplit = abstractC6296.getItemPath().split(AbstractC3056.m6668(-3937561854541563303L));
-                ItemUiInfo itemUiInfo = new ItemUiInfo(strArrSplit);
-                itemUiInfo.item = abstractC6296;
-                int length = strArrSplit.length;
-                if (length == 3) {
-                    List<Object> list = rootContainer;
-                    if (!isContainsGroup(list, strArrSplit[0])) {
-                        ItemUiInfoGroupWrapper itemUiInfoGroupWrapper = new ItemUiInfoGroupWrapper();
-                        itemUiInfoGroupWrapper.setGroupName(strArrSplit[0]);
-                        list.add(itemUiInfoGroupWrapper);
-                    }
-                    if (!isContainsDir(strArrSplit[0], strArrSplit[1])) {
-                        addDirUiInfo(strArrSplit[0], new DirectoryUiInfo(strArrSplit));
-                    }
-                    int[] iArrFindInfoIndex = findInfoIndex(strArrSplit[0], strArrSplit[1]);
-                    if (iArrFindInfoIndex != null) {
-                        ((DirectoryUiInfo) ((ItemUiInfoGroupWrapper) list.get(iArrFindInfoIndex[0])).getDirectoryUIInfoList().get(iArrFindInfoIndex[1])).addItemUiInfo(itemUiInfo);
-                    }
-                } else if (length == 4) {
-                    List<Object> list2 = rootContainer;
-                    if (!isContainsGroup(list2, strArrSplit[0])) {
-                        ItemUiInfoGroupWrapper itemUiInfoGroupWrapper2 = new ItemUiInfoGroupWrapper();
-                        itemUiInfoGroupWrapper2.setGroupName(strArrSplit[0]);
-                        list2.add(itemUiInfoGroupWrapper2);
-                    }
-                    if (!isContainsDir(strArrSplit[0], strArrSplit[1])) {
-                        addDirUiInfo(strArrSplit[0], new DirectoryUiInfo(strArrSplit));
-                    }
-                    int[] iArrFindInfoIndex2 = findInfoIndex(strArrSplit[0], strArrSplit[1]);
-                    if (iArrFindInfoIndex2 != null) {
-                        DirectoryUiInfo directoryUiInfo = (DirectoryUiInfo) ((ItemUiInfoGroupWrapper) list2.get(iArrFindInfoIndex2[0])).getDirectoryUIInfoList().get(iArrFindInfoIndex2[1]);
-                        List<ItemUiInfoGroupWrapper> list3 = directoryUiInfo.groupWrapperList;
-                        if (!isContainsGroup(list3, strArrSplit[2])) {
-                            ItemUiInfoGroupWrapper itemUiInfoGroupWrapper3 = new ItemUiInfoGroupWrapper();
-                            itemUiInfoGroupWrapper3.setGroupName(strArrSplit[2]);
-                            directoryUiInfo.addGroupWrapper(itemUiInfoGroupWrapper3);
+            AbstractC6314 abstractC6314 = (AbstractC6314) ((Map.Entry) it.next()).getValue();
+            if (!(abstractC6314 instanceof AbstractC8803) || ((AbstractC8803) abstractC6314).mo11251(AbstractC3056.m6708())) {
+                if (!abstractC6314.getItemPath().equals(AbstractC8405.m13973("喵喵呜呜呜呜喵呜~喵喵呜呜呜喵呜喵~喵喵呜喵喵呜喵呜~喵喵呜呜呜喵喵喵~喵喵呜喵喵呜喵喵~喵喵呜呜呜喵喵喵~喵喵呜喵呜喵喵呜"))) {
+                    String[] strArrSplit = abstractC6314.getItemPath().split(AbstractC8405.m13973("喵呜喵呜呜呜喵喵"));
+                    ItemUiInfo itemUiInfo = new ItemUiInfo(strArrSplit);
+                    itemUiInfo.item = abstractC6314;
+                    int length = strArrSplit.length;
+                    if (length == 3) {
+                        List<Object> list = rootContainer;
+                        if (!isContainsGroup(list, strArrSplit[0])) {
+                            ItemUiInfoGroupWrapper itemUiInfoGroupWrapper = new ItemUiInfoGroupWrapper();
+                            itemUiInfoGroupWrapper.setGroupName(strArrSplit[0]);
+                            list.add(itemUiInfoGroupWrapper);
                         }
-                        for (ItemUiInfoGroupWrapper itemUiInfoGroupWrapper4 : list3) {
-                            if (itemUiInfoGroupWrapper4.getGroupName().equals(strArrSplit[2])) {
-                                itemUiInfoGroupWrapper4.getDirectoryUIInfoList().add(itemUiInfo);
+                        if (!isContainsDir(strArrSplit[0], strArrSplit[1])) {
+                            addDirUiInfo(strArrSplit[0], new DirectoryUiInfo(strArrSplit));
+                        }
+                        int[] iArrFindInfoIndex = findInfoIndex(strArrSplit[0], strArrSplit[1]);
+                        if (iArrFindInfoIndex != null) {
+                            ((DirectoryUiInfo) ((ItemUiInfoGroupWrapper) list.get(iArrFindInfoIndex[0])).getDirectoryUIInfoList().get(iArrFindInfoIndex[1])).addItemUiInfo(itemUiInfo);
+                        }
+                    } else if (length == 4) {
+                        List<Object> list2 = rootContainer;
+                        if (!isContainsGroup(list2, strArrSplit[0])) {
+                            ItemUiInfoGroupWrapper itemUiInfoGroupWrapper2 = new ItemUiInfoGroupWrapper();
+                            itemUiInfoGroupWrapper2.setGroupName(strArrSplit[0]);
+                            list2.add(itemUiInfoGroupWrapper2);
+                        }
+                        if (!isContainsDir(strArrSplit[0], strArrSplit[1])) {
+                            addDirUiInfo(strArrSplit[0], new DirectoryUiInfo(strArrSplit));
+                        }
+                        int[] iArrFindInfoIndex2 = findInfoIndex(strArrSplit[0], strArrSplit[1]);
+                        if (iArrFindInfoIndex2 != null) {
+                            DirectoryUiInfo directoryUiInfo = (DirectoryUiInfo) ((ItemUiInfoGroupWrapper) list2.get(iArrFindInfoIndex2[0])).getDirectoryUIInfoList().get(iArrFindInfoIndex2[1]);
+                            List<ItemUiInfoGroupWrapper> list3 = directoryUiInfo.groupWrapperList;
+                            if (!isContainsGroup(list3, strArrSplit[2])) {
+                                ItemUiInfoGroupWrapper itemUiInfoGroupWrapper3 = new ItemUiInfoGroupWrapper();
+                                itemUiInfoGroupWrapper3.setGroupName(strArrSplit[2]);
+                                directoryUiInfo.addGroupWrapper(itemUiInfoGroupWrapper3);
+                            }
+                            for (ItemUiInfoGroupWrapper itemUiInfoGroupWrapper4 : list3) {
+                                if (itemUiInfoGroupWrapper4.getGroupName().equals(strArrSplit[2])) {
+                                    itemUiInfoGroupWrapper4.getDirectoryUIInfoList().add(itemUiInfo);
+                                }
                             }
                         }
                     }

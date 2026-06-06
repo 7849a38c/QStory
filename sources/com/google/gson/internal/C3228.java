@@ -1,14 +1,12 @@
 package com.google.gson.internal;
 
-import java.lang.reflect.AccessibleObject;
-
-/* JADX INFO: renamed from: com.google.gson.internal.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.gson.internal.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3228 extends AbstractC3232 {
-    @Override // com.google.gson.internal.AbstractC3232
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean mo7338(Object obj, AccessibleObject accessibleObject) {
-        return true;
+public final class C3228 extends AbstractC3227 {
+    @Override // com.google.gson.internal.AbstractC3227
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final Object mo7324(Class cls) {
+        throw new UnsupportedOperationException("Cannot allocate " + cls + ". Usage of JDK sun.misc.Unsafe is enabled, but it could not be used. Make sure your runtime is configured correctly.");
     }
 }

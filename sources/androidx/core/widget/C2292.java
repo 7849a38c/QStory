@@ -5,77 +5,77 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.ScrollView;
 import androidx.core.view.C2246;
-import p150.AbstractC7582;
-import p155.C7606;
-import p155.C7609;
+import p150.AbstractC7583;
+import p155.C7607;
+import p155.C7610;
 
 /* JADX INFO: renamed from: androidx.core.widget.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2292 extends C2246 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final /* synthetic */ int f6663;
+    public final /* synthetic */ int f6664;
 
-    public C2292(AbstractC7582 abstractC7582) {
-        this.f6663 = 5;
+    public C2292(AbstractC7583 abstractC7583) {
+        this.f6664 = 5;
     }
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo3581(View view, C7606 c7606) {
+    public final void mo3591(View view, C7607 c7607) {
         int scrollRange;
-        int i = this.f6663;
-        View.AccessibilityDelegate accessibilityDelegate = this.f6546;
+        int i = this.f6664;
+        View.AccessibilityDelegate accessibilityDelegate = this.f6547;
         switch (i) {
             case 0:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7607.f20630);
                 NestedScrollView nestedScrollView = (NestedScrollView) view;
-                c7606.m12814(ScrollView.class.getName());
+                c7607.m12843(ScrollView.class.getName());
                 if (nestedScrollView.isEnabled() && (scrollRange = nestedScrollView.getScrollRange()) > 0) {
-                    c7606.m12808(true);
+                    c7607.m12837(true);
                     if (nestedScrollView.getScrollY() > 0) {
-                        c7606.m12805(C7609.f20647);
-                        c7606.m12805(C7609.f20639);
+                        c7607.m12834(C7610.f20642);
+                        c7607.m12834(C7610.f20634);
                     }
                     if (nestedScrollView.getScrollY() < scrollRange) {
-                        c7606.m12805(C7609.f20643);
-                        c7606.m12805(C7609.f20641);
+                        c7607.m12834(C7610.f20638);
+                        c7607.m12834(C7610.f20636);
                     }
                     break;
                 }
                 break;
             case 1:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
-                c7606.m12811(null);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7607.f20630);
+                c7607.m12840(null);
                 break;
             case 2:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
-                c7606.m12808(false);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7607.f20630);
+                c7607.m12837(false);
                 break;
             case 3:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
-                c7606.m12811(null);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7607.f20630);
+                c7607.m12840(null);
                 break;
             case 4:
-                AccessibilityNodeInfo accessibilityNodeInfo = c7606.f20635;
+                AccessibilityNodeInfo accessibilityNodeInfo = c7607.f20630;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
                 accessibilityNodeInfo.setVisibleToUser(false);
                 break;
             default:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
-                c7606.m12814(AbstractC7582.class.getName());
-                c7606.m12808(false);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7607.f20630);
+                c7607.m12843(AbstractC7583.class.getName());
+                c7607.m12837(false);
                 break;
         }
     }
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public void mo4187(View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.f6663) {
+    public void mo4197(View view, AccessibilityEvent accessibilityEvent) {
+        switch (this.f6664) {
             case 0:
-                super.mo4187(view, accessibilityEvent);
+                super.mo4197(view, accessibilityEvent);
                 NestedScrollView nestedScrollView = (NestedScrollView) view;
                 accessibilityEvent.setClassName(ScrollView.class.getName());
                 accessibilityEvent.setScrollable(nestedScrollView.getScrollRange() > 0);
@@ -85,13 +85,13 @@ public final class C2292 extends C2246 {
                 accessibilityEvent.setMaxScrollY(nestedScrollView.getScrollRange());
                 break;
             case 5:
-                super.mo4187(view, accessibilityEvent);
-                accessibilityEvent.setClassName(AbstractC7582.class.getName());
+                super.mo4197(view, accessibilityEvent);
+                accessibilityEvent.setClassName(AbstractC7583.class.getName());
                 accessibilityEvent.setScrollable(false);
                 accessibilityEvent.getEventType();
                 break;
             default:
-                super.mo4187(view, accessibilityEvent);
+                super.mo4197(view, accessibilityEvent);
                 break;
         }
     }
@@ -103,10 +103,10 @@ public final class C2292 extends C2246 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public boolean mo4190(android.view.View r4, int r5, android.os.Bundle r6) {
+    public boolean mo4200(android.view.View r4, int r5, android.os.Bundle r6) {
         /*
             r3 = this;
-            int r0 = r3.f6663
+            int r0 = r3.f6664
             r1 = 1
             r2 = 0
             switch(r0) {
@@ -115,13 +115,13 @@ public final class C2292 extends C2246 {
                 default: goto L7;
             }
         L7:
-            boolean r3 = super.mo4190(r4, r5, r6)
+            boolean r3 = super.mo4200(r4, r5, r6)
             return r3
         Lc:
-            boolean r3 = super.mo4190(r4, r5, r6)
+            boolean r3 = super.mo4200(r4, r5, r6)
             return r3
         L11:
-            boolean r3 = super.mo4190(r4, r5, r6)
+            boolean r3 = super.mo4200(r4, r5, r6)
             if (r3 == 0) goto L19
             goto La6
         L19:
@@ -163,7 +163,7 @@ public final class C2292 extends C2246 {
             int r2 = r2 - r5
             int r5 = r4.getScrollY()
             int r3 = r3 - r5
-            r4.m4283(r2, r3, r1)
+            r4.m4293(r2, r3, r1)
             goto La6
         L7a:
             int r5 = r4.getPaddingBottom()
@@ -180,17 +180,17 @@ public final class C2292 extends C2246 {
             int r2 = r2 - r5
             int r5 = r4.getScrollY()
             int r3 = r3 - r5
-            r4.m4283(r2, r3, r1)
+            r4.m4293(r2, r3, r1)
             goto La6
         La5:
             r1 = r2
         La6:
             return r1
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.C2292.mo4190(android.view.View, int, android.os.Bundle):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.C2292.mo4200(android.view.View, int, android.os.Bundle):boolean");
     }
 
     public /* synthetic */ C2292(int i) {
-        this.f6663 = i;
+        this.f6664 = i;
     }
 }

@@ -1,6 +1,6 @@
 package com.esotericsoftware.kryo.io;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.esotericsoftware.kryo.KryoException;
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import java.io.IOException;
@@ -8,10 +8,10 @@ import java.io.InputStream;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ByteBufferInput extends Input {
     private static final ByteOrder nativeOrder = ByteOrder.nativeOrder();
@@ -20,7 +20,7 @@ public class ByteBufferInput extends Input {
 
     public ByteBufferInput(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5919.m11249("bytes cannot be null.");
+            C5925.m11310("bytes cannot be null.");
             throw null;
         }
         ByteBuffer byteBufferAllocateDirect = ByteBuffer.allocateDirect(bArr.length);
@@ -492,7 +492,7 @@ public class ByteBufferInput extends Input {
     @Override // com.esotericsoftware.kryo.io.Input, java.io.InputStream
     public int read(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5919.m11249("bytes cannot be null.");
+            C5925.m11310("bytes cannot be null.");
             return 0;
         }
         int iMin = Math.min(this.limit - this.position, i2);
@@ -564,7 +564,7 @@ public class ByteBufferInput extends Input {
     @Override // com.esotericsoftware.kryo.io.Input
     public void readBytes(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5919.m11249("bytes cannot be null.");
+            C5925.m11310("bytes cannot be null.");
             return;
         }
         int iMin = Math.min(this.limit - this.position, i2);
@@ -672,7 +672,7 @@ public class ByteBufferInput extends Input {
         int i2;
         byte b;
         if (i < 0 || i > 4) {
-            C5919.m11249(AbstractC6136.m11556(i, "count must be >= 0 and <= 4: "));
+            C5925.m11310(AbstractC6183.m11588(i, "count must be >= 0 and <= 4: "));
             return 0;
         }
         require(i);
@@ -689,7 +689,7 @@ public class ByteBufferInput extends Input {
             b = byteBuffer.get();
         } else {
             if (i != 4) {
-                C2632.m5296();
+                C2633.m5341();
                 return 0;
             }
             i2 = (byteBuffer.get() << 24) | ((byteBuffer.get() & DefaultClassResolver.NAME) << 16) | ((byteBuffer.get() & DefaultClassResolver.NAME) << 8);
@@ -966,7 +966,7 @@ public class ByteBufferInput extends Input {
 
     public void setBuffer(ByteBuffer byteBuffer) {
         if (byteBuffer == null) {
-            C5919.m11249("buffer cannot be null.");
+            C5925.m11310("buffer cannot be null.");
             return;
         }
         this.byteBuffer = byteBuffer;
@@ -1034,7 +1034,7 @@ public class ByteBufferInput extends Input {
         if (inputStream != null) {
             this.inputStream = inputStream;
         } else {
-            C5919.m11249("inputStream cannot be null.");
+            C5925.m11310("inputStream cannot be null.");
             throw null;
         }
     }
@@ -1049,7 +1049,7 @@ public class ByteBufferInput extends Input {
         if (inputStream != null) {
             this.inputStream = inputStream;
         } else {
-            C5919.m11249("inputStream cannot be null.");
+            C5925.m11310("inputStream cannot be null.");
             throw null;
         }
     }

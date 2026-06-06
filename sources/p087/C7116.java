@@ -1,16 +1,34 @@
 package p087;
 
-import java.lang.ref.SoftReference;
+import p089.InterfaceC7184;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p091.C7192;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7116 extends ClassValue {
-    @Override // java.lang.ClassValue
-    public final Object computeValue(Class cls) {
-        cls.getClass();
-        C7068 c7068 = new C7068();
-        c7068.f18976 = new SoftReference(null);
-        return c7068;
+public final class C7116 implements InterfaceC7184 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final C7116 f19053 = new C7116();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C7125 f19052 = new C7125("kotlin.Char", C7192.f19186);
+
+    @Override // p089.InterfaceC7184
+    public final Object deserialize(InterfaceC7187 interfaceC7187) {
+        return Character.valueOf(interfaceC7187.mo10690());
+    }
+
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        return f19052;
+    }
+
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 interfaceC7186, Object obj) {
+        interfaceC7186.mo10707(((Character) obj).charValue());
     }
 }

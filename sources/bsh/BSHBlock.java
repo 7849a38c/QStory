@@ -2,7 +2,7 @@ package bsh;
 
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHBlock extends SimpleNode {
     final int blockId;
@@ -39,7 +39,7 @@ class BSHBlock extends SimpleNode {
     /* JADX WARN: Type inference failed for: r5v2, types: [int] */
     /* JADX WARN: Type inference failed for: r5v7 */
     /* JADX WARN: Type inference failed for: r8v0, types: [bsh.BSHBlock, bsh.SimpleNode] */
-    public Object evalBlock(CallStack callStack, Interpreter interpreter, Boolean bool, InterfaceC2642 interfaceC2642) {
+    public Object evalBlock(CallStack callStack, Interpreter interpreter, Boolean bool, InterfaceC2643 interfaceC2643) {
         Object objEval = Primitive.VOID;
         ArrayList arrayList = null;
         NameSpace nameSpaceSwap = bool == null ? callStack.swap(BlockNameSpace.getInstance(callStack.top(), this.blockId)) : !bool.booleanValue() ? callStack.swap(new BlockNameSpace(callStack.top(), this.blockId)) : null;
@@ -48,33 +48,33 @@ class BSHBlock extends SimpleNode {
         try {
             if (this.isFirst || this.hasClassDeclaration) {
                 for (?? r5 = r2; r5 < iJjtGetNumChildren; r5++) {
-                    InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(r5);
-                    if ((interfaceC2642 == null || ((C2651) interfaceC2642).m5313(interfaceC2618JjtGetChild)) && (interfaceC2618JjtGetChild instanceof BSHClassDeclaration)) {
+                    InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(r5);
+                    if ((interfaceC2643 == null || ((C2652) interfaceC2643).m5358(interfaceC2619JjtGetChild)) && (interfaceC2619JjtGetChild instanceof BSHClassDeclaration)) {
                         this.hasClassDeclaration = true;
-                        interfaceC2618JjtGetChild.eval(callStack, interpreter);
+                        interfaceC2619JjtGetChild.eval(callStack, interpreter);
                     }
                 }
             }
             while (r2 < iJjtGetNumChildren) {
-                InterfaceC2618 interfaceC2618JjtGetChild2 = jjtGetChild(r2);
-                if (!(interfaceC2618JjtGetChild2 instanceof BSHClassDeclaration) && (interfaceC2642 == null || ((C2651) interfaceC2642).m5313(interfaceC2618JjtGetChild2))) {
-                    if (!(interfaceC2618JjtGetChild2 instanceof BSHEnumConstant)) {
-                        objEval = interfaceC2618JjtGetChild2.eval(callStack, interpreter);
-                        if (objEval instanceof C2667) {
+                InterfaceC2619 interfaceC2619JjtGetChild2 = jjtGetChild(r2);
+                if (!(interfaceC2619JjtGetChild2 instanceof BSHClassDeclaration) && (interfaceC2643 == null || ((C2652) interfaceC2643).m5358(interfaceC2619JjtGetChild2))) {
+                    if (!(interfaceC2619JjtGetChild2 instanceof BSHEnumConstant)) {
+                        objEval = interfaceC2619JjtGetChild2.eval(callStack, interpreter);
+                        if (objEval instanceof C2668) {
                             break;
                         }
                     } else {
                         if (arrayList == null) {
                             arrayList = new ArrayList();
                         }
-                        arrayList.add(interfaceC2618JjtGetChild2);
+                        arrayList.add(interfaceC2619JjtGetChild2);
                     }
                 }
                 r2++;
             }
             if (arrayList != null) {
                 while (!arrayList.isEmpty()) {
-                    ((InterfaceC2618) arrayList.remove(0)).eval(callStack, interpreter);
+                    ((InterfaceC2619) arrayList.remove(0)).eval(callStack, interpreter);
                 }
             }
             this.isFirst = false;
@@ -96,7 +96,7 @@ class BSHBlock extends SimpleNode {
         return super.toString() + ": static=" + this.isStatic + ", synchronized=" + this.isSynchronized;
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) {
         return eval(callStack, interpreter, Boolean.FALSE);
     }

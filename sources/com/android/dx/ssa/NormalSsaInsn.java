@@ -1,13 +1,13 @@
 package com.android.dx.ssa;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.Rop;
 import com.android.dx.ssa.SsaInsn;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class NormalSsaInsn extends SsaInsn implements Cloneable {
     private Insn insn;
@@ -50,8 +50,8 @@ public final class NormalSsaInsn extends SsaInsn implements Cloneable {
 
     @Override // com.android.dx.ssa.SsaInsn
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public NormalSsaInsn mo6367clone() {
-        return (NormalSsaInsn) super.mo6367clone();
+    public NormalSsaInsn mo6425clone() {
+        return (NormalSsaInsn) super.mo6425clone();
     }
 
     @Override // com.android.dx.ssa.SsaInsn
@@ -121,7 +121,7 @@ public final class NormalSsaInsn extends SsaInsn implements Cloneable {
         if (this.insn.getSources().size() == registerSpecList.size()) {
             this.insn = this.insn.withNewRegisters(getResult(), registerSpecList);
         } else {
-            C2632.m5294("Sources counts don't match");
+            C2633.m5339("Sources counts don't match");
         }
     }
 

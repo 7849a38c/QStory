@@ -5,14 +5,14 @@ import com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer;
 import com.esotericsoftware.kryo.serializers.FieldSerializer;
 import com.esotericsoftware.kryo.serializers.TaggedFieldSerializer;
 import com.esotericsoftware.kryo.serializers.VersionFieldSerializer;
-import com.esotericsoftware.kryo.util.C3075;
+import com.esotericsoftware.kryo.util.C3076;
 import com.esotericsoftware.kryo.util.Util;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface SerializerFactory<T extends Serializer> {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class BaseSerializerFactory<T extends Serializer> implements SerializerFactory<T> {
         @Override // com.esotericsoftware.kryo.SerializerFactory
         public boolean isSupported(Class cls) {
@@ -20,7 +20,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SingletonSerializerFactory<T extends Serializer> extends BaseSerializerFactory<T> {
         private final T serializer;
 
@@ -38,7 +38,7 @@ public interface SerializerFactory<T extends Serializer> {
 
     T newSerializer(Kryo kryo, Class cls);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CompatibleFieldSerializerFactory extends BaseSerializerFactory<CompatibleFieldSerializer> {
         private final CompatibleFieldSerializer.CompatibleFieldSerializerConfig config;
 
@@ -52,7 +52,7 @@ public interface SerializerFactory<T extends Serializer> {
 
         @Override // com.esotericsoftware.kryo.SerializerFactory
         public CompatibleFieldSerializer newSerializer(Kryo kryo, Class cls) {
-            return new CompatibleFieldSerializer(kryo, cls, this.config.mo6906clone());
+            return new CompatibleFieldSerializer(kryo, cls, this.config.mo6893clone());
         }
 
         public CompatibleFieldSerializerFactory(CompatibleFieldSerializer.CompatibleFieldSerializerConfig compatibleFieldSerializerConfig) {
@@ -60,7 +60,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class FieldSerializerFactory extends BaseSerializerFactory<FieldSerializer> {
         private final FieldSerializer.FieldSerializerConfig config;
 
@@ -74,7 +74,7 @@ public interface SerializerFactory<T extends Serializer> {
 
         @Override // com.esotericsoftware.kryo.SerializerFactory
         public FieldSerializer newSerializer(Kryo kryo, Class cls) {
-            return new FieldSerializer(kryo, cls, this.config.mo6906clone());
+            return new FieldSerializer(kryo, cls, this.config.mo6893clone());
         }
 
         public FieldSerializerFactory(FieldSerializer.FieldSerializerConfig fieldSerializerConfig) {
@@ -82,7 +82,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TaggedFieldSerializerFactory extends BaseSerializerFactory<TaggedFieldSerializer> {
         private final TaggedFieldSerializer.TaggedFieldSerializerConfig config;
 
@@ -96,7 +96,7 @@ public interface SerializerFactory<T extends Serializer> {
 
         @Override // com.esotericsoftware.kryo.SerializerFactory
         public TaggedFieldSerializer newSerializer(Kryo kryo, Class cls) {
-            return new TaggedFieldSerializer(kryo, cls, this.config.mo6906clone());
+            return new TaggedFieldSerializer(kryo, cls, this.config.mo6893clone());
         }
 
         public TaggedFieldSerializerFactory(TaggedFieldSerializer.TaggedFieldSerializerConfig taggedFieldSerializerConfig) {
@@ -104,7 +104,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class VersionFieldSerializerFactory extends BaseSerializerFactory<VersionFieldSerializer> {
         private final VersionFieldSerializer.VersionFieldSerializerConfig config;
 
@@ -118,7 +118,7 @@ public interface SerializerFactory<T extends Serializer> {
 
         @Override // com.esotericsoftware.kryo.SerializerFactory
         public VersionFieldSerializer newSerializer(Kryo kryo, Class cls) {
-            return new VersionFieldSerializer(kryo, cls, this.config.mo6906clone());
+            return new VersionFieldSerializer(kryo, cls, this.config.mo6893clone());
         }
 
         public VersionFieldSerializerFactory(VersionFieldSerializer.VersionFieldSerializerConfig versionFieldSerializerConfig) {
@@ -126,7 +126,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ReflectionSerializerFactory<T extends Serializer> extends BaseSerializerFactory<T> {
         private final Class<T> serializerClass;
 
@@ -150,7 +150,7 @@ public interface SerializerFactory<T extends Serializer> {
                     return cls.newInstance();
                 }
             } catch (Exception e) {
-                C3075.m6913("Unable to create serializer \"", cls.getName(), "\" for class: ", Util.className(cls2), e);
+                C3076.m6900("Unable to create serializer \"", cls.getName(), "\" for class: ", Util.className(cls2), e);
                 return null;
             }
         }

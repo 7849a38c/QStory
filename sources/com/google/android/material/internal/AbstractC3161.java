@@ -1,173 +1,181 @@
 package com.google.android.material.internal;
 
-import android.view.View;
-import android.view.ViewGroup;
-import com.davemorrissey.labs.subscaleview.R;
-import p301.AbstractC8615;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.graphics.Canvas;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import android.util.AttributeSet;
+import android.view.Gravity;
+import androidx.appcompat.widget.AbstractC0166;
+import p314.AbstractC8661;
 
-/* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3161 extends ViewGroup {
+public abstract class AbstractC3161 extends AbstractC0166 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public int f10517;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
+    public boolean f10516;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
+    public final boolean f10517;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
     public int f10518;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public boolean f10519;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+    public final Rect f10519;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int f10520;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+    public final Rect f10520;
 
-    public int getItemSpacing() {
-        return this.f10518;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public Drawable f10521;
 
-    public int getLineSpacing() {
-        return this.f10520;
-    }
-
-    public int getRowCount() {
-        return this.f10517;
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        int marginEnd;
-        int marginStart;
-        boolean z2;
-        int i5 = 0;
-        if (getChildCount() == 0) {
-            this.f10517 = 0;
-            return;
+    public AbstractC3161(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet, 0);
+        this.f10520 = new Rect();
+        this.f10519 = new Rect();
+        this.f10518 = 119;
+        this.f10517 = true;
+        this.f10516 = false;
+        AbstractC3160.m7186(context, attributeSet, 0, 0);
+        int[] iArr = AbstractC8661.f24443;
+        AbstractC3160.m7185(context, attributeSet, iArr, 0, 0, new int[0]);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, 0, 0);
+        this.f10518 = typedArrayObtainStyledAttributes.getInt(1, this.f10518);
+        Drawable drawable = typedArrayObtainStyledAttributes.getDrawable(0);
+        if (drawable != null) {
+            setForeground(drawable);
         }
-        boolean z3 = true;
-        this.f10517 = 1;
-        boolean z4 = getLayoutDirection() == 1;
-        int paddingRight = z4 ? getPaddingRight() : getPaddingLeft();
-        int paddingLeft = z4 ? getPaddingLeft() : getPaddingRight();
-        int paddingTop = getPaddingTop();
-        int i6 = 0;
-        int measuredWidth = paddingRight;
-        int i7 = paddingTop;
-        while (i6 < getChildCount()) {
-            View childAt = getChildAt(i6);
-            if (childAt.getVisibility() == 8) {
-                childAt.setTag(R.id.row_index_key, -1);
-                z2 = z3;
-            } else {
-                ViewGroup.LayoutParams layoutParams = childAt.getLayoutParams();
-                if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
-                    ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
-                    marginStart = marginLayoutParams.getMarginStart();
-                    marginEnd = marginLayoutParams.getMarginEnd();
+        this.f10517 = typedArrayObtainStyledAttributes.getBoolean(2, true);
+        typedArrayObtainStyledAttributes.recycle();
+    }
+
+    @Override // android.view.View
+    public final void draw(Canvas canvas) {
+        super.draw(canvas);
+        Drawable drawable = this.f10521;
+        if (drawable != null) {
+            if (this.f10516) {
+                this.f10516 = false;
+                int right = getRight() - getLeft();
+                int bottom = getBottom() - getTop();
+                boolean z = this.f10517;
+                Rect rect = this.f10520;
+                if (z) {
+                    rect.set(0, 0, right, bottom);
                 } else {
-                    marginEnd = i5;
-                    marginStart = marginEnd;
+                    rect.set(getPaddingLeft(), getPaddingTop(), right - getPaddingRight(), bottom - getPaddingBottom());
                 }
-                int measuredWidth2 = childAt.getMeasuredWidth() + measuredWidth + marginStart;
-                int i8 = i3 - i;
-                z2 = z3;
-                int i9 = i8 - paddingLeft;
-                if (!this.f10519 && measuredWidth2 > i9) {
-                    measuredWidth2 = childAt.getMeasuredWidth() + paddingRight + marginStart;
-                    i7 = paddingTop + this.f10520;
-                    this.f10517++;
-                    measuredWidth = paddingRight;
-                }
-                childAt.setTag(R.id.row_index_key, Integer.valueOf(this.f10517 - 1));
-                int measuredHeight = childAt.getMeasuredHeight() + i7;
-                if (z4) {
-                    childAt.layout(i8 - measuredWidth2, i7, (i8 - measuredWidth) - marginStart, measuredHeight);
-                } else {
-                    childAt.layout(measuredWidth + marginStart, i7, measuredWidth2, measuredHeight);
-                }
-                measuredWidth += childAt.getMeasuredWidth() + marginStart + marginEnd + this.f10518;
-                paddingTop = measuredHeight;
+                int i = this.f10518;
+                int intrinsicWidth = drawable.getIntrinsicWidth();
+                int intrinsicHeight = drawable.getIntrinsicHeight();
+                Rect rect2 = this.f10519;
+                Gravity.apply(i, intrinsicWidth, intrinsicHeight, rect, rect2);
+                drawable.setBounds(rect2);
             }
-            i6++;
-            z3 = z2;
-            i5 = 0;
+            drawable.draw(canvas);
         }
     }
 
     @Override // android.view.View
-    public void onMeasure(int i, int i2) {
-        int i3;
-        int i4;
-        int i5;
-        int size = View.MeasureSpec.getSize(i);
-        int mode = View.MeasureSpec.getMode(i);
-        int size2 = View.MeasureSpec.getSize(i2);
-        int mode2 = View.MeasureSpec.getMode(i2);
-        int i6 = (mode == Integer.MIN_VALUE || mode == 1073741824) ? size : Integer.MAX_VALUE;
-        int paddingLeft = getPaddingLeft();
-        int paddingTop = getPaddingTop();
-        int paddingRight = i6 - getPaddingRight();
-        int i7 = paddingTop;
-        int i8 = 0;
-        for (int i9 = 0; i9 < getChildCount(); i9++) {
-            View childAt = getChildAt(i9);
-            if (childAt.getVisibility() != 8) {
-                measureChild(childAt, i, i2);
-                ViewGroup.LayoutParams layoutParams = childAt.getLayoutParams();
-                if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
-                    ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
-                    i5 = marginLayoutParams.leftMargin;
-                    i4 = marginLayoutParams.rightMargin;
-                } else {
-                    i4 = 0;
-                    i5 = 0;
-                }
-                int i10 = i4;
-                if (childAt.getMeasuredWidth() + paddingLeft + i5 > paddingRight && !((AbstractC8615) this).f10519) {
-                    paddingLeft = getPaddingLeft();
-                    i7 = paddingTop + this.f10520;
-                }
-                int measuredWidth = childAt.getMeasuredWidth() + paddingLeft + i5;
-                int measuredHeight = childAt.getMeasuredHeight() + i7;
-                if (measuredWidth > i8) {
-                    i8 = measuredWidth;
-                }
-                int measuredWidth2 = childAt.getMeasuredWidth() + i5 + i10 + this.f10518 + paddingLeft;
-                if (i9 == getChildCount() - 1) {
-                    i8 += i10;
-                }
-                paddingLeft = measuredWidth2;
-                paddingTop = measuredHeight;
+    public final void drawableHotspotChanged(float f, float f2) {
+        super.drawableHotspotChanged(f, f2);
+        Drawable drawable = this.f10521;
+        if (drawable != null) {
+            drawable.setHotspot(f, f2);
+        }
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void drawableStateChanged() {
+        super.drawableStateChanged();
+        Drawable drawable = this.f10521;
+        if (drawable == null || !drawable.isStateful()) {
+            return;
+        }
+        this.f10521.setState(getDrawableState());
+    }
+
+    @Override // android.view.View
+    public Drawable getForeground() {
+        return this.f10521;
+    }
+
+    @Override // android.view.View
+    public int getForegroundGravity() {
+        return this.f10518;
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public final void jumpDrawablesToCurrentState() {
+        super.jumpDrawablesToCurrentState();
+        Drawable drawable = this.f10521;
+        if (drawable != null) {
+            drawable.jumpToCurrentState();
+        }
+    }
+
+    @Override // androidx.appcompat.widget.AbstractC0166, android.view.ViewGroup, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        this.f10516 = z | this.f10516;
+    }
+
+    @Override // android.view.View
+    public final void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        this.f10516 = true;
+    }
+
+    @Override // android.view.View
+    public void setForeground(Drawable drawable) {
+        Drawable drawable2 = this.f10521;
+        if (drawable2 != drawable) {
+            if (drawable2 != null) {
+                drawable2.setCallback(null);
+                unscheduleDrawable(this.f10521);
             }
-        }
-        int paddingRight2 = getPaddingRight() + i8;
-        int paddingBottom = getPaddingBottom() + paddingTop;
-        if (mode != Integer.MIN_VALUE) {
-            i3 = 1073741824;
-            if (mode != 1073741824) {
-                size = paddingRight2;
+            this.f10521 = drawable;
+            this.f10516 = true;
+            if (drawable != null) {
+                setWillNotDraw(false);
+                drawable.setCallback(this);
+                if (drawable.isStateful()) {
+                    drawable.setState(getDrawableState());
+                }
+                if (this.f10518 == 119) {
+                    drawable.getPadding(new Rect());
+                }
+            } else {
+                setWillNotDraw(true);
             }
-        } else {
-            i3 = 1073741824;
-            size = Math.min(paddingRight2, size);
+            requestLayout();
+            invalidate();
         }
-        if (mode2 == Integer.MIN_VALUE) {
-            size2 = Math.min(paddingBottom, size2);
-        } else if (mode2 != i3) {
-            size2 = paddingBottom;
+    }
+
+    @Override // android.view.View
+    public void setForegroundGravity(int i) {
+        if (this.f10518 != i) {
+            if ((8388615 & i) == 0) {
+                i |= 8388611;
+            }
+            if ((i & 112) == 0) {
+                i |= 48;
+            }
+            this.f10518 = i;
+            if (i == 119 && this.f10521 != null) {
+                this.f10521.getPadding(new Rect());
+            }
+            requestLayout();
         }
-        setMeasuredDimension(size, size2);
     }
 
-    public void setItemSpacing(int i) {
-        this.f10518 = i;
-    }
-
-    public void setLineSpacing(int i) {
-        this.f10520 = i;
-    }
-
-    public void setSingleLine(boolean z) {
-        this.f10519 = z;
+    @Override // android.view.View
+    public final boolean verifyDrawable(Drawable drawable) {
+        return super.verifyDrawable(drawable) || drawable == this.f10521;
     }
 }

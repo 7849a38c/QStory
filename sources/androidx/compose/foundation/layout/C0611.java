@@ -7,7 +7,7 @@ import androidx.compose.ui.node.AbstractC1736;
 import kotlin.Metadata;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0001\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/foundation/layout/飘花落叶言子哲世苏兰楪;", "Landroidx/compose/ui/node/飘花落叶言子世兰哲楪苏;", "Landroidx/compose/foundation/layout/飘花落叶言子哲世兰楪苏;", "foundation-layout"}, k = 1, mv = {2, 1, 0}, xi = 48)
 public final class C0611 extends AbstractC1736 {
@@ -28,7 +28,7 @@ public final class C0611 extends AbstractC1736 {
         if ((obj instanceof C0611 ? (C0611) obj : null) == null) {
             return false;
         }
-        C2115 c2115 = C2119.f6260;
+        C2115 c2115 = C2119.f6261;
         return c2115.equals(c2115);
     }
 
@@ -38,16 +38,16 @@ public final class C0611 extends AbstractC1736 {
 
     @Override // androidx.compose.ui.node.AbstractC1736
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo1095(AbstractC2128 abstractC2128) {
-        ((C0607) abstractC2128).f1699 = C2119.f6260;
+    public final void mo1096(AbstractC2128 abstractC2128) {
+        ((C0607) abstractC2128).f1700 = C2119.f6261;
     }
 
     @Override // androidx.compose.ui.node.AbstractC1736
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final AbstractC2128 mo1096() {
-        C2115 c2115 = C2119.f6260;
+    public final AbstractC2128 mo1097() {
+        C2115 c2115 = C2119.f6261;
         C0607 c0607 = new C0607();
-        c0607.f1699 = c2115;
+        c0607.f1700 = c2115;
         return c0607;
     }
 }

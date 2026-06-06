@@ -6,13 +6,13 @@ import android.view.GestureDetector;
 import android.view.MotionEvent;
 import android.view.View;
 import android.widget.Checkable;
-import com.kongzue.dialogx.interfaces.AbstractC3737;
+import com.kongzue.dialogx.interfaces.AbstractC3738;
 import com.kongzue.dialogx.util.DialogXFloatingWindowActivity;
 import java.lang.ref.WeakReference;
-import p257.C8211;
+import p257.C8212;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲苏世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnTouchListenerC0179 implements View.OnTouchListener {
 
@@ -60,20 +60,20 @@ public final class ViewOnTouchListenerC0179 implements View.OnTouchListener {
                 return dialogXFloatingWindowActivity.getFromActivity().dispatchTouchEvent(motionEvent);
             default:
                 Activity activity = (Activity) obj;
-                for (int size = AbstractC3737.m8046().size() - 1; size >= 0; size--) {
-                    AbstractC3737 abstractC3737 = (AbstractC3737) AbstractC3737.m8046().get(size);
-                    if (!(abstractC3737 instanceof C8211) && abstractC3737.m8071() == activity) {
-                        if (abstractC3737.m8068() == null) {
+                for (int size = AbstractC3738.m8033().size() - 1; size >= 0; size--) {
+                    AbstractC3738 abstractC3738 = (AbstractC3738) AbstractC3738.m8033().get(size);
+                    if (!(abstractC3738 instanceof C8212) && abstractC3738.m8058() == activity) {
+                        if (abstractC3738.m8055() == null) {
                             return false;
                         }
-                        if (abstractC3737.m8068() != null) {
-                            return abstractC3737.m8068().dispatchTouchEvent(motionEvent);
+                        if (abstractC3738.m8055() != null) {
+                            return abstractC3738.m8055().dispatchTouchEvent(motionEvent);
                         }
-                        WeakReference weakReference = abstractC3737.f11595;
+                        WeakReference weakReference = abstractC3738.f11600;
                         if (weakReference == null || weakReference.get() == null) {
                             return false;
                         }
-                        return ((Activity) abstractC3737.f11595.get()).dispatchTouchEvent(motionEvent);
+                        return ((Activity) abstractC3738.f11600.get()).dispatchTouchEvent(motionEvent);
                     }
                 }
                 return activity.dispatchTouchEvent(motionEvent);

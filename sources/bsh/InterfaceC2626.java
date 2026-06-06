@@ -3,13 +3,21 @@ package bsh;
 import java.io.PrintStream;
 import java.io.Reader;
 
-/* JADX INFO: renamed from: bsh.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: bsh.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public interface InterfaceC2626 extends InterfaceC2625 {
-    void setErr(PrintStream printStream);
+public interface InterfaceC2626 {
+    void error(Object obj);
 
-    void setIn(Reader reader);
+    PrintStream getErr();
 
-    void setOut(PrintStream printStream);
+    Reader getIn();
+
+    PrintStream getOut();
+
+    void print(Object obj);
+
+    void println(Object obj);
+
+    void prompt(String str);
 }

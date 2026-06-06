@@ -1,15 +1,15 @@
 package androidx.appcompat.app;
 
-import p192.AbstractC7809;
-import p192.InterfaceC7810;
+import p192.AbstractC7810;
+import p192.InterfaceC7811;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC0096 {
-    void onSupportActionModeFinished(AbstractC7809 abstractC7809);
+    void onSupportActionModeFinished(AbstractC7810 abstractC7810);
 
-    void onSupportActionModeStarted(AbstractC7809 abstractC7809);
+    void onSupportActionModeStarted(AbstractC7810 abstractC7810);
 
-    AbstractC7809 onWindowStartingSupportActionMode(InterfaceC7810 interfaceC7810);
+    AbstractC7810 onWindowStartingSupportActionMode(InterfaceC7811 interfaceC7811);
 }

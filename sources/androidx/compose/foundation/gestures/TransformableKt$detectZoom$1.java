@@ -1,13 +1,13 @@
 package androidx.compose.foundation.gestures;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.gestures.TransformableKt", f = "Transformable.kt", l = {461, 463, 521}, m = "detectZoom", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.gestures.TransformableKt", f = "Transformable.kt", l = {461, 463, 521}, m = "detectZoom", v = 1)
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
 final class TransformableKt$detectZoom$1 extends ContinuationImpl {
     float F$0;
@@ -25,8 +25,8 @@ final class TransformableKt$detectZoom$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public TransformableKt$detectZoom$1(InterfaceC4356<? super TransformableKt$detectZoom$1> interfaceC4356) {
-        super(interfaceC4356);
+    public TransformableKt$detectZoom$1(InterfaceC4357<? super TransformableKt$detectZoom$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:108:0x02b7, code lost:
@@ -39,7 +39,7 @@ final class TransformableKt$detectZoom$1 extends ContinuationImpl {
      */
     /* JADX WARN: Code restructure failed: missing block: B:28:0x0104, code lost:
     
-        r1 = r14.f4846;
+        r1 = r14.f4847;
      */
     /* JADX WARN: Code restructure failed: missing block: B:29:0x0108, code lost:
     

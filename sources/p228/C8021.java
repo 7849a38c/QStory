@@ -1,52 +1,97 @@
 package p228;
 
+import android.util.Log;
+import com.bumptech.glide.Priority;
+import com.bumptech.glide.load.DataSource;
+import com.bumptech.glide.load.data.InterfaceC2962;
+import com.bumptech.glide.load.data.InterfaceC2963;
 import java.io.File;
-import p221.C7975;
-import p286.C8396;
+import java.io.IOException;
+import java.nio.ByteBuffer;
+import p222.AbstractC7984;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8021 implements InterfaceC8032 {
+public final class C8021 implements InterfaceC2962 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object f22155;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Object f22150;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f22156;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f22151;
 
     public /* synthetic */ C8021(Object obj, int i) {
-        this.f22156 = i;
-        this.f22155 = obj;
+        this.f22151 = i;
+        this.f22150 = obj;
     }
 
-    @Override // p228.InterfaceC8032
+    @Override // com.bumptech.glide.load.data.InterfaceC2962
+    public final void cancel() {
+        int i = this.f22151;
+    }
+
+    @Override // com.bumptech.glide.load.data.InterfaceC2962
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final void mo6430(Priority priority, InterfaceC2963 interfaceC2963) {
+        int i = this.f22151;
+        Object obj = this.f22150;
+        switch (i) {
+            case 0:
+                try {
+                    interfaceC2963.mo6434(AbstractC7984.m13466((File) obj));
+                } catch (IOException e) {
+                    if (Log.isLoggable("ByteBufferFileLoader", 3)) {
+                        Log.d("ByteBufferFileLoader", "Failed to obtain ByteBuffer for file", e);
+                    }
+                    interfaceC2963.mo6435(e);
+                    return;
+                }
+                break;
+            default:
+                interfaceC2963.mo6434(obj);
+                break;
+        }
+    }
+
+    @Override // com.bumptech.glide.load.data.InterfaceC2962
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final DataSource mo6431() {
+        switch (this.f22151) {
+        }
+        return DataSource.LOCAL;
+    }
+
+    @Override // com.bumptech.glide.load.data.InterfaceC2962
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final boolean mo13473(Object obj) {
-        switch (this.f22156) {
+    public final void mo6432() {
+        int i = this.f22151;
+    }
+
+    @Override // com.bumptech.glide.load.data.InterfaceC2962
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final Class mo6433() {
+        switch (this.f22151) {
             case 0:
-                return true;
-            case 1:
-                return obj.toString().startsWith("data:image");
+                return ByteBuffer.class;
             default:
-                return true;
+                return this.f22150.getClass();
         }
     }
 
-    @Override // p228.InterfaceC8032
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final C8035 mo13474(Object obj, int i, int i2, C8396 c8396) {
-        int i3 = this.f22156;
-        Object obj2 = this.f22155;
-        switch (i3) {
-            case 0:
-                byte[] bArr = (byte[]) obj;
-                return new C8035(new C7975(bArr), new C8031(bArr, 1, (C8017) obj2));
-            case 1:
-                return new C8035(new C7975(obj), new C8031(obj.toString(), (C8017) obj2));
-            default:
-                File file = (File) obj;
-                return new C8035(new C7975(file), new C8037(file, (C8017) obj2, 0));
-        }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    private final void m13506() {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    private final void m13507() {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    private final void m13508() {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    private final void m13509() {
     }
 }

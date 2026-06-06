@@ -8,20 +8,20 @@ import android.view.inputmethod.InputMethodManager;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2208 extends C2242 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public View f6488;
+    public View f6489;
 
     @Override // androidx.core.view.C2242
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public final void mo4001() {
-        View view = this.f6488;
+    public final void mo4011() {
+        View view = this.f6489;
         WindowInsetsController windowInsetsController = view != null ? view.getWindowInsetsController() : null;
         if (windowInsetsController == null) {
-            super.mo4001();
+            super.mo4011();
             return;
         }
         AtomicBoolean atomicBoolean = new AtomicBoolean(false);
@@ -36,8 +36,8 @@ public final class C2208 extends C2242 {
 
     @Override // androidx.core.view.C2242
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-    public final void mo4002() {
-        View view = this.f6488;
+    public final void mo4012() {
+        View view = this.f6489;
         if (view != null && Build.VERSION.SDK_INT < 33) {
             ((InputMethodManager) view.getContext().getSystemService("input_method")).isActive();
         }
@@ -45,6 +45,6 @@ public final class C2208 extends C2242 {
         if (windowInsetsController != null) {
             windowInsetsController.show(WindowInsets.Type.ime());
         }
-        super.mo4002();
+        super.mo4012();
     }
 }

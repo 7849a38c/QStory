@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstNat;
 import com.android.dx.rop.cst.CstString;
@@ -10,9 +10,9 @@ import com.android.dx.util.Hex;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.TreeMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class StringIdsSection extends UniformItemSection {
     private final TreeMap<CstString, StringIdItem> strings;
@@ -25,7 +25,7 @@ public final class StringIdsSection extends UniformItemSection {
     @Override // com.android.dx.dex.file.UniformItemSection
     public IndexedItem get(Constant constant) {
         if (constant == null) {
-            C2632.m5298("cst == null");
+            C2633.m5343("cst == null");
             return null;
         }
         throwIfNotPrepared();
@@ -33,13 +33,13 @@ public final class StringIdsSection extends UniformItemSection {
         if (stringIdItem != null) {
             return stringIdItem;
         }
-        C5919.m11249("not found");
+        C5925.m11310("not found");
         return null;
     }
 
     public int indexOf(CstString cstString) {
         if (cstString == null) {
-            C2632.m5298("string == null");
+            C2633.m5343("string == null");
             return 0;
         }
         throwIfNotPrepared();
@@ -47,7 +47,7 @@ public final class StringIdsSection extends UniformItemSection {
         if (stringIdItem != null) {
             return stringIdItem.getIndex();
         }
-        C5919.m11249("not found");
+        C5925.m11310("not found");
         return 0;
     }
 
@@ -86,7 +86,7 @@ public final class StringIdsSection extends UniformItemSection {
         int fileOffset = size == 0 ? 0 : getFileOffset();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(4, "string_ids_size: " + Hex.u4(size));
-            AbstractC2442.m4552(fileOffset, new StringBuilder("string_ids_off:  "), annotatedOutput, 4);
+            AbstractC2442.m4563(fileOffset, new StringBuilder("string_ids_off:  "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(size);
         annotatedOutput.writeInt(fileOffset);

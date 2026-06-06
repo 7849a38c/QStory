@@ -1,6 +1,6 @@
 package com.android.dx.ssa;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.BasicBlockList;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.code.PlainInsn;
@@ -21,7 +21,7 @@ import java.util.List;
 import java.util.Set;
 import java.util.Stack;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SsaMethod {
     private boolean backMode = false;
@@ -58,7 +58,7 @@ public final class SsaMethod {
 
     private void buildUseList() {
         if (this.backMode) {
-            C2632.m5294("No use list in back mode");
+            C2633.m5339("No use list in back mode");
             return;
         }
         this.useList = new ArrayList[this.registerCount];
@@ -131,7 +131,7 @@ public final class SsaMethod {
         int size = registerSpecList.size();
         for (int i = 0; i < size; i++) {
             if (!this.useList[registerSpecList.get(i).getReg()].remove(ssaInsn)) {
-                C2632.m5294("use not found");
+                C2633.m5339("use not found");
                 return;
             }
         }
@@ -261,7 +261,7 @@ public final class SsaMethod {
 
     public SsaInsn getDefinitionForRegister(int i) {
         if (this.backMode) {
-            C2632.m5294("No def list in back mode");
+            C2633.m5339("No def list in back mode");
             return null;
         }
         SsaInsn[] ssaInsnArr = this.definitionList;
@@ -360,7 +360,7 @@ public final class SsaMethod {
 
     public void makeExitBlock() {
         if (this.exitBlockIndex >= 0) {
-            C2632.m5294("must be called at most once");
+            C2633.m5339("must be called at most once");
             return;
         }
         this.exitBlockIndex = this.blocks.size();
@@ -495,7 +495,7 @@ public final class SsaMethod {
             if (ssaInsnArr[reg] == null) {
                 ssaInsnArr[result.getReg()] = ssaInsn;
             } else {
-                C2632.m5294("Duplicate add of insn");
+                C2633.m5339("Duplicate add of insn");
             }
         }
     }

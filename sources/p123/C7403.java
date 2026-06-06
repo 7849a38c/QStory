@@ -1,31 +1,24 @@
 package p123;
 
-import androidx.collection.C0265;
+import androidx.compose.ui.graphics.vector.C1541;
 
-/* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7403 extends AbstractC7407 {
+public final class C7403 extends AbstractC7408 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final /* synthetic */ int f20079;
+    public final C1541 f20073;
+
+    public C7403(C1541 c1541) {
+        this.f20073 = c1541;
+    }
 
     @Override // java.util.Iterator
     public final Object next() {
-        switch (this.f20079) {
-            case 0:
-                int i = this.f20087;
-                this.f20087 = i + 2;
-                Object[] objArr = this.f20088;
-                return new C0265(objArr[i], 1, objArr[i + 1]);
-            case 1:
-                int i2 = this.f20087;
-                this.f20087 = i2 + 2;
-                return this.f20088[i2];
-            default:
-                int i3 = this.f20087;
-                this.f20087 = i3 + 2;
-                return this.f20088[i3 + 1];
-        }
+        int i = this.f20082;
+        this.f20082 = i + 2;
+        Object[] objArr = this.f20083;
+        return new C7402(this.f20073, objArr[i], objArr[i + 1]);
     }
 }

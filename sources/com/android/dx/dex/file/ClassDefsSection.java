@@ -1,22 +1,22 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
-import com.google.protobuf.C3682;
-import io.ktor.util.C4210;
+import com.google.protobuf.C3683;
+import io.ktor.util.C4211;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.TreeMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ClassDefsSection extends UniformItemSection {
     private final TreeMap<Type, ClassDefItem> classDefs;
@@ -34,7 +34,7 @@ public final class ClassDefsSection extends UniformItemSection {
             return i;
         }
         if (i2 < 0) {
-            C3682.m7938(type, "class circularity with ");
+            C3683.m7925(type, "class circularity with ");
             return 0;
         }
         int i3 = i2 - 1;
@@ -59,17 +59,17 @@ public final class ClassDefsSection extends UniformItemSection {
             if (this.classDefs.get(classType) == null) {
                 this.classDefs.put(classType, classDefItem);
             } else {
-                C4210.m8614(classType, "already added: ");
+                C4211.m8604(classType, "already added: ");
             }
         } catch (NullPointerException unused) {
-            C2632.m5298("clazz == null");
+            C2633.m5343("clazz == null");
         }
     }
 
     @Override // com.android.dx.dex.file.UniformItemSection
     public IndexedItem get(Constant constant) {
         if (constant == null) {
-            C2632.m5298("cst == null");
+            C2633.m5343("cst == null");
             return null;
         }
         throwIfNotPrepared();
@@ -77,7 +77,7 @@ public final class ClassDefsSection extends UniformItemSection {
         if (classDefItem != null) {
             return classDefItem;
         }
-        C5919.m11249("not found");
+        C5925.m11310("not found");
         return null;
     }
 
@@ -104,7 +104,7 @@ public final class ClassDefsSection extends UniformItemSection {
         int fileOffset = size == 0 ? 0 : getFileOffset();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(4, "class_defs_size: " + Hex.u4(size));
-            AbstractC2442.m4552(fileOffset, new StringBuilder("class_defs_off:  "), annotatedOutput, 4);
+            AbstractC2442.m4563(fileOffset, new StringBuilder("class_defs_off:  "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(size);
         annotatedOutput.writeInt(fileOffset);

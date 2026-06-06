@@ -1,10 +1,10 @@
 package org.apache.commons.lang3.mutable;
 
-import p369.InterfaceC8961;
+import p369.InterfaceC8957;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class MutableByte extends Number implements Comparable<MutableByte>, InterfaceC8961 {
+public class MutableByte extends Number implements Comparable<MutableByte>, InterfaceC8957 {
     private static final long serialVersionUID = -1585823265;
     private byte value;
 
@@ -74,7 +74,7 @@ public class MutableByte extends Number implements Comparable<MutableByte>, Inte
         return b;
     }
 
-    @Override // p369.InterfaceC8961
+    @Override // p369.InterfaceC8957
     @Deprecated
     public Byte getValue() {
         return Byte.valueOf(this.value);

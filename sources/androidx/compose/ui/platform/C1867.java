@@ -8,22 +8,22 @@ import androidx.lifecycle.AbstractC2425;
 import androidx.lifecycle.C2411;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子哲楪兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1867 extends AbstractC2425 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C0246 f5368;
+    public final C0246 f5369;
 
     public C1867() {
         C0246 c0246 = AbstractC0273.f978;
-        this.f5368 = new C0246();
+        this.f5369 = new C0246();
     }
 
     @Override // androidx.lifecycle.AbstractC2425
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo3475() {
-        C0246 c0246 = this.f5368;
+    public final void mo3485() {
+        C0246 c0246 = this.f5369;
         int[] iArr = c0246.f973;
         Object[] objArr = c0246.f972;
         long[] jArr = c0246.f974;
@@ -45,15 +45,15 @@ public final class C1867 extends AbstractC2425 {
                         int i6 = c0244.f1004;
                         for (int i7 = 0; i7 < i6; i7++) {
                             C1870 c1870 = (C1870) objArr2[i7];
-                            InterfaceC1352 interfaceC1352 = c1870.f5373;
+                            InterfaceC1352 interfaceC1352 = c1870.f5374;
                             if (interfaceC1352 != null) {
                                 interfaceC1352.cancel();
                             }
-                            c1870.f5373 = null;
-                            C2411 c2411 = (C2411) c1870.f5376.f357;
-                            c2411.f7048 = true;
-                            c2411.f7050 = false;
-                            c2411.m4504();
+                            c1870.f5374 = null;
+                            C2411 c2411 = (C2411) c1870.f5377.f357;
+                            c2411.f7049 = true;
+                            c2411.f7051 = false;
+                            c2411.m4514();
                         }
                     }
                     j >>= 8;

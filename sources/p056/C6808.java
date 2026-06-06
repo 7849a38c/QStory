@@ -1,16 +1,13 @@
 package p056;
 
-import p089.InterfaceC7183;
+import io.modelcontextprotocol.kotlin.sdk.LoggingLevel;
+import p089.InterfaceC7184;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪子兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪子世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C6808 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ C6808 f18252 = new C6808();
-
-    public final InterfaceC7183 serializer() {
-        return C6813.f18259;
+    public final InterfaceC7184 serializer() {
+        return (InterfaceC7184) LoggingLevel.$cachedSerializer$delegate.getValue();
     }
 }

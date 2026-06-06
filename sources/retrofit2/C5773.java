@@ -1,85 +1,51 @@
 package retrofit2;
 
-import androidx.activity.AbstractC0053;
-import java.io.IOException;
 import java.lang.reflect.Method;
-import java.util.Map;
-import p015.AbstractC6206;
-import p015.C6224;
-import p251.AbstractC8174;
+import java.util.Objects;
 
-/* JADX INFO: renamed from: retrofit2.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5773 extends AbstractC5784 {
+public final class C5773 extends AbstractC5785 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int f15849;
+    public final String f15844;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Method f15850;
+    public final int f15845;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ int f15851 = 1;
+    public final Method f15846;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final Object f15852;
+    public final boolean f15847;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final InterfaceC5788 f15853;
+    public final C5781 f15848;
 
-    public C5773(Method method, int i, InterfaceC5788 interfaceC5788, String str) {
-        this.f15850 = method;
-        this.f15849 = i;
-        this.f15853 = interfaceC5788;
-        this.f15852 = str;
+    public C5773(Method method, int i, String str, boolean z) {
+        C5781 c5781 = C5781.f15866;
+        this.f15846 = method;
+        this.f15845 = i;
+        Objects.requireNonNull(str, "name == null");
+        this.f15844 = str;
+        this.f15848 = c5781;
+        this.f15847 = z;
     }
 
-    @Override // retrofit2.AbstractC5784
+    /* JADX WARN: Removed duplicated region for block: B:52:0x00f1  */
+    /* JADX WARN: Removed duplicated region for block: B:54:0x00f4  */
+    @Override // retrofit2.AbstractC5785
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo11094(C5758 c5758, Object obj) {
-        int i = this.f15851;
-        InterfaceC5788 interfaceC5788 = this.f15853;
-        Object obj2 = this.f15852;
-        Method method = this.f15850;
-        int i2 = this.f15849;
-        switch (i) {
-            case 0:
-                if (obj == null) {
-                    return;
-                }
-                try {
-                    c5758.m11088((C6224) obj2, (AbstractC6206) interfaceC5788.mo4149(obj));
-                    return;
-                } catch (IOException e) {
-                    throw AbstractC5784.m11124(method, i2, "Unable to convert " + obj + " to RequestBody", e);
-                }
-            default:
-                Map map = (Map) obj;
-                if (map == null) {
-                    throw AbstractC5784.m11124(method, i2, "Part map was null.", new Object[0]);
-                }
-                for (Map.Entry entry : map.entrySet()) {
-                    String str = (String) entry.getKey();
-                    if (str == null) {
-                        throw AbstractC5784.m11124(method, i2, "Part map contained null key.", new Object[0]);
-                    }
-                    Object value = entry.getValue();
-                    if (value == null) {
-                        throw AbstractC5784.m11124(method, i2, AbstractC0053.m156("Part map contained null value for key '", str, "'."), new Object[0]);
-                    }
-                    String[] strArr = {"Content-Disposition", AbstractC0053.m156("form-data; name=\"", str, "\""), "Content-Transfer-Encoding", (String) obj2};
-                    C6224 c6224 = C6224.f17131;
-                    c5758.m11088(AbstractC8174.m13611(strArr), (AbstractC6206) interfaceC5788.mo4149(value));
-                }
-                return;
-        }
-    }
-
-    public C5773(Method method, int i, C6224 c6224, InterfaceC5788 interfaceC5788) {
-        this.f15850 = method;
-        this.f15849 = i;
-        this.f15852 = c6224;
-        this.f15853 = interfaceC5788;
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void mo11151(retrofit2.C5759 r21, java.lang.Object r22) throws java.io.EOFException {
+        /*
+            Method dump skipped, instruction units count: 277
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: retrofit2.C5773.mo11151(retrofit2.飘花落叶言子世哲兰楪苏, java.lang.Object):void");
     }
 }

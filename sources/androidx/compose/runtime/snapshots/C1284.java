@@ -2,29 +2,29 @@ package androidx.compose.runtime.snapshots;
 
 import java.util.Collection;
 import java.util.List;
-import p052.InterfaceC6557;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C1284 implements InterfaceC6557 {
+public final /* synthetic */ class C1284 implements InterfaceC6558 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ Collection f3756;
+    public final /* synthetic */ Collection f3757;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f3757;
+    public final /* synthetic */ int f3758;
 
     public /* synthetic */ C1284(Collection collection, int i) {
-        this.f3757 = i;
-        this.f3756 = collection;
+        this.f3758 = i;
+        this.f3757 = collection;
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public final Object invoke(Object obj) {
         boolean zRetainAll;
-        int i = this.f3757;
-        Collection<?> collection = this.f3756;
+        int i = this.f3758;
+        Collection<?> collection = this.f3757;
         switch (i) {
             case 0:
                 zRetainAll = ((List) obj).retainAll(collection);

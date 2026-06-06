@@ -6,9 +6,9 @@ import java.io.InputStream;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class UnsafeByteBufferInput extends ByteBufferInput {
     private long bufferAddress;
@@ -214,7 +214,7 @@ public class UnsafeByteBufferInput extends ByteBufferInput {
 
     @Override // com.esotericsoftware.kryo.io.ByteBufferInput
     public void setBuffer(ByteBuffer byteBuffer) {
-        C5919.m11249("buffer must be direct.");
+        C5925.m11310("buffer must be direct.");
     }
 
     public UnsafeByteBufferInput(int i) {

@@ -18,10 +18,10 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.Map;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class CachedFields implements Comparator<FieldSerializer.CachedField> {
     static final FieldSerializer.CachedField[] emptyCachedFields = new FieldSerializer.CachedField[0];
@@ -52,7 +52,7 @@ class CachedFields implements Comparator<FieldSerializer.CachedField> {
         Field field = cachedField.field;
         if (field.isAnnotationPresent(FieldSerializer.Bind.class)) {
             if (cachedField.serializer != null) {
-                C3073.m6910(cachedField.field.getDeclaringClass().getName(), "@Bind applied to a field that already has a serializer: ", cachedField.field.getName());
+                C3074.m6897(cachedField.field.getDeclaringClass().getName(), "@Bind applied to a field that already has a serializer: ", cachedField.field.getName());
                 return;
             }
             FieldSerializer.Bind bind = (FieldSerializer.Bind) field.getAnnotation(FieldSerializer.Bind.class);
@@ -73,7 +73,7 @@ class CachedFields implements Comparator<FieldSerializer.CachedField> {
         }
         if (field.isAnnotationPresent(CollectionSerializer.BindCollection.class)) {
             if (cachedField.serializer != null) {
-                C3073.m6910(cachedField.field.getDeclaringClass().getName(), "@BindCollection applied to a field that already has a serializer: ", cachedField.field.getName());
+                C3074.m6897(cachedField.field.getDeclaringClass().getName(), "@BindCollection applied to a field that already has a serializer: ", cachedField.field.getName());
                 return;
             }
             if (!Collection.class.isAssignableFrom(field.getType())) {
@@ -97,7 +97,7 @@ class CachedFields implements Comparator<FieldSerializer.CachedField> {
         }
         if (field.isAnnotationPresent(MapSerializer.BindMap.class)) {
             if (cachedField.serializer != null) {
-                C3073.m6910(cachedField.field.getDeclaringClass().getName(), "@BindMap applied to a field that already has a serializer: ", cachedField.field.getName());
+                C3074.m6897(cachedField.field.getDeclaringClass().getName(), "@BindMap applied to a field that already has a serializer: ", cachedField.field.getName());
                 return;
             }
             if (!Map.class.isAssignableFrom(field.getType())) {
@@ -314,7 +314,7 @@ class CachedFields implements Comparator<FieldSerializer.CachedField> {
         if (z) {
             return;
         }
-        C5919.m11249(AbstractC6136.m11549(this.serializer.type, AbstractC6136.m11550("Field \"", str, "\" not found on class: ")));
+        C5925.m11310(AbstractC6183.m11589(this.serializer.type, AbstractC6183.m11585("Field \"", str, "\" not found on class: ")));
     }
 
     @Override // java.util.Comparator
@@ -371,6 +371,6 @@ class CachedFields implements Comparator<FieldSerializer.CachedField> {
         StringBuilder sb = new StringBuilder("Field \"");
         sb.append(cachedField);
         sb.append("\" not found on class: ");
-        C5919.m11249(AbstractC6136.m11549(this.serializer.type, sb));
+        C5925.m11310(AbstractC6183.m11589(this.serializer.type, sb));
     }
 }

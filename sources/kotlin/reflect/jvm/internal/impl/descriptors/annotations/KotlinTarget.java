@@ -6,26 +6,26 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import kotlin.Pair;
-import kotlin.collections.AbstractC4338;
-import kotlin.collections.AbstractC4343;
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
-import kotlin.jvm.internal.AbstractC4384;
-import p046.C6479;
-import p253.AbstractC8189;
+import kotlin.collections.AbstractC4339;
+import kotlin.collections.AbstractC4344;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
+import kotlin.jvm.internal.AbstractC4385;
+import p034.AbstractC6347;
+import p046.C6480;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class KotlinTarget {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ KotlinTarget[] $VALUES;
     private static final Set<KotlinTarget> ALL_TARGET_SET;
     private static final List<KotlinTarget> ANNOTATION_CLASS_LIST;
     private static final List<KotlinTarget> CLASS_LIST;
     private static final List<KotlinTarget> COMPANION_OBJECT_LIST;
-    public static final C6479 Companion;
+    public static final C6480 Companion;
     private static final Set<KotlinTarget> DEFAULT_TARGET_SET;
     private static final List<KotlinTarget> ENUM_ENTRY_LIST;
     private static final List<KotlinTarget> ENUM_LIST;
@@ -91,53 +91,53 @@ public final class KotlinTarget {
     static {
         KotlinTarget[] kotlinTargetArr$values = $values();
         $VALUES = kotlinTargetArr$values;
-        $ENTRIES = AbstractC4363.m8876(kotlinTargetArr$values);
-        Companion = new C6479();
+        $ENTRIES = AbstractC4364.m8866(kotlinTargetArr$values);
+        Companion = new C6480();
         map = new HashMap<>();
         for (KotlinTarget kotlinTarget : getEntries()) {
             map.put(kotlinTarget.name(), kotlinTarget);
         }
-        InterfaceC4364 entries = getEntries();
+        InterfaceC4365 entries = getEntries();
         ArrayList arrayList = new ArrayList();
         for (Object obj : entries) {
             if (((KotlinTarget) obj).isDefault) {
                 arrayList.add(obj);
             }
         }
-        DEFAULT_TARGET_SET = AbstractC4343.m8800(arrayList);
-        ALL_TARGET_SET = AbstractC4343.m8800(getEntries());
+        DEFAULT_TARGET_SET = AbstractC4344.m8788(arrayList);
+        ALL_TARGET_SET = AbstractC4344.m8788(getEntries());
         KotlinTarget kotlinTarget2 = ANNOTATION_CLASS;
         KotlinTarget kotlinTarget3 = CLASS;
-        ANNOTATION_CLASS_LIST = AbstractC8189.m13659(kotlinTarget2, kotlinTarget3);
-        LOCAL_CLASS_LIST = AbstractC8189.m13659(LOCAL_CLASS, kotlinTarget3);
-        CLASS_LIST = AbstractC8189.m13659(CLASS_ONLY, kotlinTarget3);
+        ANNOTATION_CLASS_LIST = AbstractC6347.m11931(kotlinTarget2, kotlinTarget3);
+        LOCAL_CLASS_LIST = AbstractC6347.m11931(LOCAL_CLASS, kotlinTarget3);
+        CLASS_LIST = AbstractC6347.m11931(CLASS_ONLY, kotlinTarget3);
         KotlinTarget kotlinTarget4 = COMPANION_OBJECT;
         KotlinTarget kotlinTarget5 = OBJECT;
-        COMPANION_OBJECT_LIST = AbstractC8189.m13659(kotlinTarget4, kotlinTarget5, kotlinTarget3);
-        OBJECT_LIST = AbstractC8189.m13659(STANDALONE_OBJECT, kotlinTarget5, kotlinTarget3);
-        INTERFACE_LIST = AbstractC8189.m13659(INTERFACE, kotlinTarget3);
-        ENUM_LIST = AbstractC8189.m13659(ENUM_CLASS, kotlinTarget3);
+        COMPANION_OBJECT_LIST = AbstractC6347.m11931(kotlinTarget4, kotlinTarget5, kotlinTarget3);
+        OBJECT_LIST = AbstractC6347.m11931(STANDALONE_OBJECT, kotlinTarget5, kotlinTarget3);
+        INTERFACE_LIST = AbstractC6347.m11931(INTERFACE, kotlinTarget3);
+        ENUM_LIST = AbstractC6347.m11931(ENUM_CLASS, kotlinTarget3);
         KotlinTarget kotlinTarget6 = ENUM_ENTRY;
         KotlinTarget kotlinTarget7 = PROPERTY;
         KotlinTarget kotlinTarget8 = FIELD;
-        ENUM_ENTRY_LIST = AbstractC8189.m13659(kotlinTarget6, kotlinTarget7, kotlinTarget8);
+        ENUM_ENTRY_LIST = AbstractC6347.m11931(kotlinTarget6, kotlinTarget7, kotlinTarget8);
         KotlinTarget kotlinTarget9 = PROPERTY_SETTER;
-        PROPERTY_SETTER_LIST = AbstractC8189.m13660(kotlinTarget9);
+        PROPERTY_SETTER_LIST = AbstractC6347.m11928(kotlinTarget9);
         KotlinTarget kotlinTarget10 = PROPERTY_GETTER;
-        PROPERTY_GETTER_LIST = AbstractC8189.m13660(kotlinTarget10);
-        FUNCTION_LIST = AbstractC8189.m13660(FUNCTION);
+        PROPERTY_GETTER_LIST = AbstractC6347.m11928(kotlinTarget10);
+        FUNCTION_LIST = AbstractC6347.m11928(FUNCTION);
         KotlinTarget kotlinTarget11 = FILE;
-        FILE_LIST = AbstractC8189.m13660(kotlinTarget11);
+        FILE_LIST = AbstractC6347.m11928(kotlinTarget11);
         AnnotationUseSiteTarget annotationUseSiteTarget = AnnotationUseSiteTarget.CONSTRUCTOR_PARAMETER;
         KotlinTarget kotlinTarget12 = VALUE_PARAMETER;
-        USE_SITE_MAPPING = AbstractC4338.m8777(new Pair(annotationUseSiteTarget, kotlinTarget12), new Pair(AnnotationUseSiteTarget.FIELD, kotlinTarget8), new Pair(AnnotationUseSiteTarget.PROPERTY, kotlinTarget7), new Pair(AnnotationUseSiteTarget.FILE, kotlinTarget11), new Pair(AnnotationUseSiteTarget.PROPERTY_GETTER, kotlinTarget10), new Pair(AnnotationUseSiteTarget.PROPERTY_SETTER, kotlinTarget9), new Pair(AnnotationUseSiteTarget.RECEIVER, kotlinTarget12), new Pair(AnnotationUseSiteTarget.SETTER_PARAMETER, kotlinTarget12), new Pair(AnnotationUseSiteTarget.PROPERTY_DELEGATE_FIELD, kotlinTarget8));
+        USE_SITE_MAPPING = AbstractC4339.m8774(new Pair(annotationUseSiteTarget, kotlinTarget12), new Pair(AnnotationUseSiteTarget.FIELD, kotlinTarget8), new Pair(AnnotationUseSiteTarget.PROPERTY, kotlinTarget7), new Pair(AnnotationUseSiteTarget.FILE, kotlinTarget11), new Pair(AnnotationUseSiteTarget.PROPERTY_GETTER, kotlinTarget10), new Pair(AnnotationUseSiteTarget.PROPERTY_SETTER, kotlinTarget9), new Pair(AnnotationUseSiteTarget.RECEIVER, kotlinTarget12), new Pair(AnnotationUseSiteTarget.SETTER_PARAMETER, kotlinTarget12), new Pair(AnnotationUseSiteTarget.PROPERTY_DELEGATE_FIELD, kotlinTarget8));
     }
 
-    public /* synthetic */ KotlinTarget(String str, int i, String str2, boolean z, int i2, AbstractC4384 abstractC4384) {
+    public /* synthetic */ KotlinTarget(String str, int i, String str2, boolean z, int i2, AbstractC4385 abstractC4385) {
         this(str, i, str2, (i2 & 2) != 0 ? true : z);
     }
 
-    public static InterfaceC4364 getEntries() {
+    public static InterfaceC4365 getEntries() {
         return $ENTRIES;
     }
 

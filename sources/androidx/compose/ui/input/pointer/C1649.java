@@ -3,10 +3,10 @@ package androidx.compose.ui.input.pointer;
 import androidx.compose.ui.AbstractC2128;
 import androidx.compose.ui.node.AbstractC1736;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0081\b\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪苏兰世哲;", "Landroidx/compose/ui/node/飘花落叶言子世兰哲楪苏;", "Landroidx/compose/ui/input/pointer/飘花落叶言子楪苏兰哲世;", "ui"}, k = 1, mv = {2, 1, 0}, xi = 48)
 public final /* data */ class C1649 extends AbstractC1736 {
@@ -27,7 +27,7 @@ public final /* data */ class C1649 extends AbstractC1736 {
         if (!(obj instanceof C1649)) {
             return false;
         }
-        C1634 c1634 = AbstractC1646.f4824;
+        C1634 c1634 = AbstractC1646.f4825;
         return c1634.equals(c1634);
     }
 
@@ -36,26 +36,26 @@ public final /* data */ class C1649 extends AbstractC1736 {
     }
 
     public final String toString() {
-        return "PointerHoverIconModifierElement(icon=" + AbstractC1646.f4824 + ", overrideDescendants=false)";
+        return "PointerHoverIconModifierElement(icon=" + AbstractC1646.f4825 + ", overrideDescendants=false)";
     }
 
     @Override // androidx.compose.ui.node.AbstractC1736
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo1095(AbstractC2128 abstractC2128) {
+    public final void mo1096(AbstractC2128 abstractC2128) {
         C1650 c1650 = (C1650) abstractC2128;
-        C1634 c1634 = AbstractC1646.f4824;
-        if (AbstractC4394.m8917(c1650.f4764, c1634)) {
+        C1634 c1634 = AbstractC1646.f4825;
+        if (AbstractC4395.m8907(c1650.f4765, c1634)) {
             return;
         }
-        c1650.f4764 = c1634;
-        if (c1650.f4763) {
-            c1650.m3001();
+        c1650.f4765 = c1634;
+        if (c1650.f4764) {
+            c1650.m3011();
         }
     }
 
     @Override // androidx.compose.ui.node.AbstractC1736
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final AbstractC2128 mo1096() {
-        return new C1650(AbstractC1646.f4824, null);
+    public final AbstractC2128 mo1097() {
+        return new C1650(AbstractC1646.f4825, null);
     }
 }

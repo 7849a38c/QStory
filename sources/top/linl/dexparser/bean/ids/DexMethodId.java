@@ -2,12 +2,12 @@ package top.linl.dexparser.bean.ids;
 
 import java.util.ArrayList;
 import java.util.List;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 import top.linl.dexparser.DexParser;
 import top.linl.dexparser.util.ConversionUtils;
 import top.linl.dexparser.util.Utils;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DexMethodId extends BaseId {
     public short class_ids;
@@ -30,7 +30,7 @@ public class DexMethodId extends BaseId {
         int iByteToUnsignedInt = ConversionUtils.byteToUnsignedInt(Utils.copyArrays(dexParser.dexData, i, 4));
         DexTypeId[] dexTypeIdArr = new DexTypeId[iByteToUnsignedInt];
         for (int i2 = 0; i2 < iByteToUnsignedInt; i2++) {
-            dexTypeIdArr[i2] = dexParser.dexTypeIdsList[ConversionUtils.bytesToUnsignedShort(Utils.copyArrays(dexParser.dexData, AbstractC6136.m11541(i2, 2, dexProtoId.parameters_off, 4), 2))];
+            dexTypeIdArr[i2] = dexParser.dexTypeIdsList[ConversionUtils.bytesToUnsignedShort(Utils.copyArrays(dexParser.dexData, AbstractC6183.m11574(i2, 2, dexProtoId.parameters_off, 4), 2))];
         }
         return dexTypeIdArr;
     }

@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.dex.code.DalvCode;
 import com.android.dx.dex.code.DalvInsnList;
@@ -15,7 +15,7 @@ import com.android.dx.util.Hex;
 import java.io.PrintWriter;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CodeItem extends OffsettedItem {
     private static final int ALIGNMENT = 4;
@@ -30,15 +30,15 @@ public final class CodeItem extends OffsettedItem {
     public CodeItem(CstMethodRef cstMethodRef, DalvCode dalvCode, boolean z, TypeList typeList) {
         super(4, -1);
         if (cstMethodRef == null) {
-            C2632.m5298("ref == null");
+            C2633.m5343("ref == null");
             throw null;
         }
         if (dalvCode == null) {
-            C2632.m5298("code == null");
+            C2633.m5343("code == null");
             throw null;
         }
         if (typeList == null) {
-            C2632.m5298("throwsList == null");
+            C2633.m5343("throwsList == null");
             throw null;
         }
         this.ref = cstMethodRef;
@@ -185,7 +185,7 @@ public final class CodeItem extends OffsettedItem {
             annotatedOutput.annotate(2, "  outs_size:      " + Hex.u2(outsSize));
             annotatedOutput.annotate(2, "  tries_size:     " + Hex.u2(iTriesSize));
             annotatedOutput.annotate(4, "  debug_off:      " + Hex.u4(absoluteOffset));
-            AbstractC2442.m4552(iCodeSize, new StringBuilder("  insns_size:     "), annotatedOutput, 4);
+            AbstractC2442.m4563(iCodeSize, new StringBuilder("  insns_size:     "), annotatedOutput, 4);
             if (this.throwsList.size() != 0) {
                 annotatedOutput.annotate(0, "  throws " + StdTypeList.toHuman(this.throwsList));
             }

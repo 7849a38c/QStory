@@ -1,71 +1,77 @@
 package p098;
 
-import java.util.Arrays;
-import java.util.Collection;
 import java.util.List;
 import kotlin.collections.EmptyList;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4476;
-import kotlin.reflect.jvm.internal.impl.types.InterfaceC4872;
-import kotlin.reflect.jvm.internal.impl.types.error.ErrorEntity;
+import kotlin.reflect.jvm.internal.impl.descriptors.AbstractC4489;
+import kotlin.reflect.jvm.internal.impl.descriptors.CallableMemberDescriptor$Kind;
+import kotlin.reflect.jvm.internal.impl.descriptors.ClassKind;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4462;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4500;
+import kotlin.reflect.jvm.internal.impl.descriptors.Modality;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
+import kotlin.reflect.jvm.internal.impl.storage.C4845;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4916;
+import kotlin.reflect.jvm.internal.impl.types.C4919;
+import kotlin.reflect.jvm.internal.impl.types.checker.AbstractC4861;
+import kotlin.reflect.jvm.internal.impl.types.error.ErrorScopeKind;
 import kotlin.reflect.jvm.internal.impl.types.error.ErrorTypeKind;
-import p049.AbstractC6529;
-import p049.C6520;
+import p046.C6482;
+import p079.AbstractC6989;
+import p079.C7016;
+import p079.C7018;
+import p101.InterfaceC7254;
+import p175.AbstractC7739;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏子哲兰楪.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏子哲兰楪.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7237 implements InterfaceC4872 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final String[] f19281;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final String f19282;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final ErrorTypeKind f19283;
-
-    public C7237(ErrorTypeKind errorTypeKind, String... strArr) {
-        errorTypeKind.getClass();
-        this.f19283 = errorTypeKind;
-        this.f19281 = strArr;
-        String debugText = ErrorEntity.ERROR_TYPE.getDebugText();
-        String debugMessage = errorTypeKind.getDebugMessage();
-        Object[] objArrCopyOf = Arrays.copyOf(strArr, strArr.length);
-        this.f19282 = String.format(debugText, Arrays.copyOf(new Object[]{String.format(debugMessage, Arrays.copyOf(objArrCopyOf, objArrCopyOf.length))}, 1));
+public final class C7237 extends C7016 {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C7237(C4691 c4691) {
+        C7240 c7240 = C7240.f19291;
+        C7234 c7234 = C7240.f19290;
+        Modality modality = Modality.OPEN;
+        ClassKind classKind = ClassKind.CLASS;
+        List list = EmptyList.INSTANCE;
+        super(c7234, c4691, modality, classKind, list, C4845.f14123);
+        C7018 c7018 = new C7018(this, null, C6482.f17768, true, CallableMemberDescriptor$Kind.DECLARATION, InterfaceC4462.f13091);
+        c7018.m12362(list, AbstractC4489.f13116);
+        ErrorScopeKind errorScopeKind = ErrorScopeKind.SCOPE_FOR_ERROR_CLASS;
+        String str = c7018.getName().f13705;
+        str.getClass();
+        C7232 c7232M12471 = C7240.m12471(errorScopeKind, str, "");
+        ErrorTypeKind errorTypeKind = ErrorTypeKind.ERROR_CLASS;
+        c7018.f18785 = new C7239(C7240.m12469(errorTypeKind, new String[0]), c7232M12471, errorTypeKind, list, false, new String[0]);
+        m12357(c7232M12471, AbstractC7739.m13055(c7018), c7018);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.types.InterfaceC4872
-    public final List getParameters() {
-        return EmptyList.INSTANCE;
-    }
-
+    @Override // p079.C7016
     public final String toString() {
-        return this.f19282;
+        String strM9335 = getName().m9335();
+        strM9335.getClass();
+        return strM9335;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.types.InterfaceC4872
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final AbstractC6529 mo9503() {
-        return (C6520) C6520.f17834.getValue();
+    @Override // p079.AbstractC7000, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4464
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final InterfaceC4500 mo9005(C4919 c4919) {
+        c4919.getClass();
+        return this;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.types.InterfaceC4872
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public final InterfaceC4476 mo9221() {
-        C7239.f19296.getClass();
-        return C7239.f19294;
+    @Override // p079.AbstractC7000, p079.AbstractC6989
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
+    public final InterfaceC7254 mo12308(AbstractC4916 abstractC4916, AbstractC4861 abstractC4861) {
+        ErrorScopeKind errorScopeKind = ErrorScopeKind.SCOPE_FOR_ERROR_CLASS;
+        String str = getName().f13705;
+        str.getClass();
+        return C7240.m12471(errorScopeKind, str, abstractC4916.toString());
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.types.InterfaceC4872
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
-    public final boolean mo9222() {
-        return false;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.types.InterfaceC4872
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final Collection mo9504() {
-        return EmptyList.INSTANCE;
+    @Override // p079.AbstractC7000
+    /* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲 */
+    public final AbstractC6989 mo9005(C4919 c4919) {
+        c4919.getClass();
+        return this;
     }
 }

@@ -1,17 +1,17 @@
 package io.ktor.client.plugins;
 
-import io.ktor.client.call.C3867;
-import kotlin.AbstractC5184;
+import io.ktor.client.call.C3868;
+import kotlin.AbstractC5185;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "io.ktor.client.plugins.HttpRedirectKt", f = "HttpRedirect.kt", l = {91}, m = "HttpRedirect$lambda$2$handleCall")
+@InterfaceC6862(c = "io.ktor.client.plugins.HttpRedirectKt", f = "HttpRedirect.kt", l = {91}, m = "HttpRedirect$lambda$2$handleCall")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class HttpRedirectKt$HttpRedirect$2$handleCall$1 extends ContinuationImpl {
     Object L$0;
@@ -26,8 +26,8 @@ final class HttpRedirectKt$HttpRedirect$2$handleCall$1 extends ContinuationImpl 
     int label;
     /* synthetic */ Object result;
 
-    public HttpRedirectKt$HttpRedirect$2$handleCall$1(InterfaceC4356<? super HttpRedirectKt$HttpRedirect$2$handleCall$1> interfaceC4356) {
-        super(interfaceC4356);
+    public HttpRedirectKt$HttpRedirect$2$handleCall$1(InterfaceC4357<? super HttpRedirectKt$HttpRedirect$2$handleCall$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -37,7 +37,7 @@ final class HttpRedirectKt$HttpRedirect$2$handleCall$1 extends ContinuationImpl 
         this.result = obj;
         int i = this.label | Integer.MIN_VALUE;
         this.label = i;
-        int i2 = AbstractC3933.f12147;
+        int i2 = AbstractC3934.f12151;
         if ((i & Integer.MIN_VALUE) != 0) {
             this.label = i - Integer.MIN_VALUE;
         } else {
@@ -47,7 +47,7 @@ final class HttpRedirectKt$HttpRedirect$2$handleCall$1 extends ContinuationImpl 
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         int i3 = this.label;
         if (i3 == 0) {
-            AbstractC5184.m10206(r5);
+            AbstractC5185.m10210(r5);
             throw null;
         }
         if (i3 != 1) {
@@ -61,9 +61,9 @@ final class HttpRedirectKt$HttpRedirect$2$handleCall$1 extends ContinuationImpl 
         if (this.L$0 != null) {
             throw new ClassCastException();
         }
-        AbstractC5184.m10206(r5);
+        AbstractC5185.m10210(r5);
         ref$ObjectRef.element = r5;
-        ((C3867) ref$ObjectRef2.element).m8263();
+        ((C3868) ref$ObjectRef2.element).m8250();
         throw null;
     }
 }

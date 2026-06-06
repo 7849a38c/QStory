@@ -1,6 +1,6 @@
 package com.android.dx.ssa.back;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.ssa.PhiInsn;
@@ -11,7 +11,7 @@ import java.util.BitSet;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LivenessAnalyzer {
     private SsaBasicBlock blockN;
@@ -23,7 +23,7 @@ public class LivenessAnalyzer {
     private int statementIndex;
     private final BitSet visitedBlocks;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum NextFunction {
         LIVE_IN_AT_STATEMENT,
         LIVE_OUT_AT_STATEMENT,
@@ -146,7 +146,7 @@ public class LivenessAnalyzer {
                 int iIndexOf = block.getInsns().indexOf(ssaInsn);
                 this.statementIndex = iIndexOf;
                 if (iIndexOf < 0) {
-                    C2632.m5294("insn not found in it's own block");
+                    C2633.m5339("insn not found in it's own block");
                     return;
                 } else {
                     this.nextFunction = NextFunction.LIVE_IN_AT_STATEMENT;

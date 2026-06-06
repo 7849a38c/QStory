@@ -1,6 +1,6 @@
 package com.android.dx.ssa.back;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.CstInsn;
 import com.android.dx.rop.code.LocalItem;
 import com.android.dx.rop.code.RegisterSpec;
@@ -21,9 +21,9 @@ import java.util.BitSet;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.TreeMap;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class FirstFitLocalCombiningAllocator extends RegisterAllocator {
     private static final boolean DEBUG = false;
@@ -38,7 +38,7 @@ public class FirstFitLocalCombiningAllocator extends RegisterAllocator {
     private final BitSet ssaRegsMapped;
     private final BitSet usedRopRegs;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Alignment {
         EVEN { // from class: com.android.dx.ssa.back.FirstFitLocalCombiningAllocator.Alignment.1
             @Override // com.android.dx.ssa.back.FirstFitLocalCombiningAllocator.Alignment
@@ -70,7 +70,7 @@ public class FirstFitLocalCombiningAllocator extends RegisterAllocator {
         public abstract int nextClearBit(BitSet bitSet, int i);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Multiset {
         private final int[] count;
         private final int[] reg;
@@ -149,7 +149,7 @@ public class FirstFitLocalCombiningAllocator extends RegisterAllocator {
     private void addMapping(RegisterSpec registerSpec, int i) {
         int reg = registerSpec.getReg();
         if (this.ssaRegsMapped.get(reg) || !canMapReg(registerSpec, i)) {
-            C2632.m5294("attempt to add invalid register mapping");
+            C2633.m5339("attempt to add invalid register mapping");
             return;
         }
         int category = registerSpec.getCategory();
@@ -451,7 +451,7 @@ public class FirstFitLocalCombiningAllocator extends RegisterAllocator {
             int reg = result.getReg();
             BitSet predecessors = normalSsaInsn.getBlock().getPredecessors();
             if (predecessors.cardinality() == 1) {
-                SsaInsn ssaInsn = (SsaInsn) AbstractC6136.m11555(1, this.ssaMeth.getBlocks().get(predecessors.nextSetBit(0)).getInsns());
+                SsaInsn ssaInsn = (SsaInsn) AbstractC6183.m11586(1, this.ssaMeth.getBlocks().get(predecessors.nextSetBit(0)).getInsns());
                 if (ssaInsn.getOpcode().getOpcode() == 43) {
                     RegisterSpec registerSpec = ssaInsn.getSources().get(0);
                     int reg2 = registerSpec.getReg();

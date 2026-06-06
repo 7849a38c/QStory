@@ -1,15 +1,15 @@
 package com.android.dx.rop.annotation;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.MutabilityControl;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.TreeMap;
-import p144.C7546;
+import p144.C7547;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Annotations extends MutabilityControl implements Comparable<Annotations> {
     public static final Annotations EMPTY;
@@ -32,12 +32,12 @@ public final class Annotations extends MutabilityControl implements Comparable<A
     public void add(Annotation annotation) {
         throwIfImmutable();
         if (annotation == null) {
-            C2632.m5298("annotation == null");
+            C2633.m5343("annotation == null");
             return;
         }
         CstType type = annotation.getType();
         if (this.annotations.containsKey(type)) {
-            C7546.m12735(type.toHuman(), "duplicate type: ");
+            C7547.m12764(type.toHuman(), "duplicate type: ");
         } else {
             this.annotations.put(type, annotation);
         }
@@ -46,7 +46,7 @@ public final class Annotations extends MutabilityControl implements Comparable<A
     public void addAll(Annotations annotations) {
         throwIfImmutable();
         if (annotations == null) {
-            C2632.m5298("toAdd == null");
+            C2633.m5343("toAdd == null");
             return;
         }
         Iterator<Annotation> it = annotations.annotations.values().iterator();

@@ -20,11 +20,11 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.GetSystemPropertyAction;
-import p007.AbstractC6136;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class StackAwareMethodVisitor extends MethodVisitor {
     private static final boolean ACCESS_CONTROLLER;
@@ -36,7 +36,7 @@ public class StackAwareMethodVisitor extends MethodVisitor {
     private final Map<Label, List<StackSize>> sizes;
 
     /* JADX INFO: renamed from: net.bytebuddy.utility.visitor.StackAwareMethodVisitor$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$net$bytebuddy$implementation$bytecode$StackSize;
 
@@ -91,7 +91,7 @@ public class StackAwareMethodVisitor extends MethodVisitor {
 
     private void adjustStack(int i, int i2) {
         if (i > 2) {
-            C5919.m11250(AbstractC6136.m11556(i, "Cannot push multiple values onto the operand stack: "));
+            C5925.m11311(AbstractC6183.m11588(i, "Cannot push multiple values onto the operand stack: "));
             return;
         }
         if (i > 0) {
@@ -104,12 +104,12 @@ public class StackAwareMethodVisitor extends MethodVisitor {
                 this.current.add(size, StackSize.of(i));
                 return;
             } else {
-                C5919.m11250(AbstractC6136.m11556(i2, "Unexpected offset underflow: "));
+                C5925.m11311(AbstractC6183.m11588(i2, "Unexpected offset underflow: "));
                 return;
             }
         }
         if (i2 != 0) {
-            C5919.m11250(AbstractC6136.m11559(i2, i, "Cannot specify non-zero offset ", " for non-incrementing value: "));
+            C5925.m11311(AbstractC6183.m11591(i2, i, "Cannot specify non-zero offset ", " for non-incrementing value: "));
             return;
         }
         while (i < 0) {
@@ -125,7 +125,7 @@ public class StackAwareMethodVisitor extends MethodVisitor {
             if (i == 0) {
                 return;
             }
-            C5919.m11250(AbstractC6136.m11556(i, "Unexpected remainder on the operand stack: "));
+            C5925.m11311(AbstractC6183.m11588(i, "Unexpected remainder on the operand stack: "));
         }
     }
 
@@ -138,7 +138,7 @@ public class StackAwareMethodVisitor extends MethodVisitor {
                 super.visitInsn(87);
             } else {
                 if (i != 2) {
-                    C7546.m12745(stackSizePrevious, "Unexpected stack size: ");
+                    C7547.m12774(stackSizePrevious, "Unexpected stack size: ");
                     return;
                 }
                 super.visitInsn(88);
@@ -168,7 +168,7 @@ public class StackAwareMethodVisitor extends MethodVisitor {
         if (size == 1) {
             super.visitInsn(87);
         } else if (size != 0) {
-            C5919.m11250(AbstractC6136.m11556(size, "Unexpected remainder on the operand stack: "));
+            C5925.m11311(AbstractC6183.m11588(size, "Unexpected remainder on the operand stack: "));
             return 0;
         }
         List<StackSize> list2 = this.current;
@@ -199,7 +199,7 @@ public class StackAwareMethodVisitor extends MethodVisitor {
                 adjustStack((-size) - 1);
                 break;
             default:
-                C5919.m11250(AbstractC6136.m11556(i, "Unexpected opcode: "));
+                C5925.m11311(AbstractC6183.m11588(i, "Unexpected opcode: "));
                 return;
         }
         super.visitFieldInsn(i, str, str2, str3);
@@ -221,7 +221,7 @@ public class StackAwareMethodVisitor extends MethodVisitor {
             this.current.clear();
         } else {
             if (i != 4) {
-                C5919.m11250(AbstractC6136.m11556(i, "Unknown frame type: "));
+                C5925.m11311(AbstractC6183.m11588(i, "Unknown frame type: "));
                 return;
             }
             this.current.clear();

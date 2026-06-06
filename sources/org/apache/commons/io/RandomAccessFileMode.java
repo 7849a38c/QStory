@@ -5,12 +5,12 @@ import java.io.IOException;
 import java.io.RandomAccessFile;
 import java.nio.file.Path;
 import java.util.Objects;
-import p358.InterfaceC8917;
-import p358.InterfaceC8918;
-import p377.C8986;
-import top.suzhelan.qstory.hook.item.C5919;
+import p358.InterfaceC8907;
+import p358.InterfaceC8908;
+import p376.C8986;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum RandomAccessFileMode {
     READ_ONLY(R, 1),
@@ -54,7 +54,7 @@ public enum RandomAccessFileMode {
             r3 = r5[r2]
             boolean r4 = r3 instanceof java.nio.file.StandardOpenOption
             if (r4 == 0) goto L3c
-            int[] r4 = p377.AbstractC8987.f25238
+            int[] r4 = p376.AbstractC8987.f25217
             java.nio.file.StandardOpenOption r3 = (java.nio.file.StandardOpenOption) r3
             int r3 = r3.ordinal()
             r3 = r4[r3]
@@ -103,15 +103,15 @@ public enum RandomAccessFileMode {
             case "rws":
                 return READ_WRITE_SYNC_ALL;
             default:
-                C5919.m11249(str);
+                C5925.m11310(str);
                 return null;
         }
     }
 
-    public void accept(Path path, InterfaceC8918 interfaceC8918) throws IOException {
+    public void accept(Path path, InterfaceC8908 interfaceC8908) throws IOException {
         RandomAccessFile randomAccessFileCreate = create(path);
         try {
-            interfaceC8918.accept(randomAccessFileCreate);
+            interfaceC8908.accept(randomAccessFileCreate);
             if (randomAccessFileCreate != null) {
                 randomAccessFileCreate.close();
             }
@@ -127,10 +127,10 @@ public enum RandomAccessFileMode {
         }
     }
 
-    public <T> T apply(Path path, InterfaceC8917 interfaceC8917) throws IOException {
+    public <T> T apply(Path path, InterfaceC8907 interfaceC8907) throws IOException {
         RandomAccessFile randomAccessFileCreate = create(path);
         try {
-            T t = (T) interfaceC8917.mo14445(randomAccessFileCreate);
+            T t = (T) interfaceC8907.mo14474(randomAccessFileCreate);
             if (randomAccessFileCreate != null) {
                 randomAccessFileCreate.close();
             }

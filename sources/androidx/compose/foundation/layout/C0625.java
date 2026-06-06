@@ -18,183 +18,183 @@ import androidx.core.view.C2238;
 import androidx.core.view.C2254;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.WeakHashMap;
-import p164.C7664;
+import p164.C7665;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子哲苏楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0625 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public static final WeakHashMap f1739 = new WeakHashMap();
+    public static final WeakHashMap f1740 = new WeakHashMap();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final C0631 f1740;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final C0631 f1741;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final C0631 f1742;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final C0631 f1743;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final C0631 f1744;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final C0631 f1745;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C0631 f1746;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public int f1746;
+    public int f1747;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final boolean f1747;
+    public final boolean f1748;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final RunnableC0670 f1748;
+    public final RunnableC0670 f1749;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final C0612 f1749;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public final C0612 f1750;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public final C0612 f1751;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C0612 f1752;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final C0612 f1753;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
     public final C0612 f1754;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final C0631 f1755;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final C0612 f1755;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final C0631 f1756;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final C0631 f1757;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final InterfaceC1395 f1757;
+    public final InterfaceC1395 f1758;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final C0612 f1758;
+    public final C0612 f1759;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final C0631 f1759;
+    public final C0631 f1760;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final C0612 f1760;
+    public final C0612 f1761;
 
     public C0625(View view) {
-        C0631 c0631M1448 = C0646.m1448(4, "captionBar");
-        this.f1745 = c0631M1448;
-        C0631 c0631M14482 = C0646.m1448(128, "displayCutout");
-        this.f1744 = c0631M14482;
-        C0631 c0631M14483 = C0646.m1448(8, "ime");
-        this.f1743 = c0631M14483;
-        C0631 c0631M14484 = C0646.m1448(32, "mandatorySystemGestures");
-        this.f1742 = c0631M14484;
-        C0631 c0631M14485 = C0646.m1448(2, "navigationBars");
-        this.f1741 = c0631M14485;
-        C0631 c0631M14486 = C0646.m1448(1, "statusBars");
-        this.f1740 = c0631M14486;
-        C0631 c0631M14487 = C0646.m1448(519, "systemBars");
-        this.f1756 = c0631M14487;
-        C0631 c0631M14488 = C0646.m1448(16, "systemGestures");
-        this.f1755 = c0631M14488;
-        C0631 c0631M14489 = C0646.m1448(64, "tappableElement");
-        this.f1759 = c0631M14489;
+        C0631 c0631M1458 = C0646.m1458(4, "captionBar");
+        this.f1746 = c0631M1458;
+        C0631 c0631M14582 = C0646.m1458(128, "displayCutout");
+        this.f1745 = c0631M14582;
+        C0631 c0631M14583 = C0646.m1458(8, "ime");
+        this.f1744 = c0631M14583;
+        C0631 c0631M14584 = C0646.m1458(32, "mandatorySystemGestures");
+        this.f1743 = c0631M14584;
+        C0631 c0631M14585 = C0646.m1458(2, "navigationBars");
+        this.f1742 = c0631M14585;
+        C0631 c0631M14586 = C0646.m1458(1, "statusBars");
+        this.f1741 = c0631M14586;
+        C0631 c0631M14587 = C0646.m1458(519, "systemBars");
+        this.f1757 = c0631M14587;
+        C0631 c0631M14588 = C0646.m1458(16, "systemGestures");
+        this.f1756 = c0631M14588;
+        C0631 c0631M14589 = C0646.m1458(64, "tappableElement");
+        this.f1760 = c0631M14589;
         C0612 c0612 = new C0612(new C0671(0, 0, 0, 0), "waterfall");
-        this.f1760 = c0612;
-        this.f1757 = AbstractC1367.m2465(null);
-        new C0609(new C0609(new C0609(c0631M14487, c0631M14483), c0631M14482), new C0609(new C0609(new C0609(c0631M14489, c0631M14484), c0631M14488), c0612));
-        this.f1758 = C0646.m1447(4, "captionBarIgnoringVisibility");
-        this.f1750 = C0646.m1447(2, "navigationBarsIgnoringVisibility");
-        this.f1749 = C0646.m1447(1, "statusBarsIgnoringVisibility");
-        this.f1753 = C0646.m1447(519, "systemBarsIgnoringVisibility");
-        this.f1754 = C0646.m1447(64, "tappableElementIgnoringVisibility");
-        this.f1751 = new C0612(new C0671(0, 0, 0, 0), "imeAnimationTarget");
-        this.f1752 = new C0612(new C0671(0, 0, 0, 0), "imeAnimationSource");
+        this.f1761 = c0612;
+        this.f1758 = AbstractC1367.m2474(null);
+        new C0609(new C0609(new C0609(c0631M14587, c0631M14583), c0631M14582), new C0609(new C0609(new C0609(c0631M14589, c0631M14584), c0631M14588), c0612));
+        this.f1759 = C0646.m1457(4, "captionBarIgnoringVisibility");
+        this.f1751 = C0646.m1457(2, "navigationBarsIgnoringVisibility");
+        this.f1750 = C0646.m1457(1, "statusBarsIgnoringVisibility");
+        this.f1754 = C0646.m1457(519, "systemBarsIgnoringVisibility");
+        this.f1755 = C0646.m1457(64, "tappableElementIgnoringVisibility");
+        this.f1752 = new C0612(new C0671(0, 0, 0, 0), "imeAnimationTarget");
+        this.f1753 = new C0612(new C0671(0, 0, 0, 0), "imeAnimationSource");
         Object parent = view.getParent();
         View view2 = parent instanceof View ? (View) parent : null;
         Object tag = view2 != null ? view2.getTag(R.id.consume_window_insets_tag) : null;
         Boolean bool = tag instanceof Boolean ? (Boolean) tag : null;
-        this.f1747 = bool != null ? bool.booleanValue() : false;
-        this.f1748 = new RunnableC0670(this);
-        WeakHashMap weakHashMap = AbstractC2270.f6593;
-        C2225 c2225M3983 = AbstractC2189.m3983(view);
-        if (c2225M3983 != null) {
-            C2238 c2238 = c2225M3983.f6520;
-            c0631M1448.m1436(c2238.mo4035(4));
-            c0631M14482.m1436(c2238.mo4035(128));
-            c0631M14483.m1436(c2238.mo4035(8));
-            c0631M14484.m1436(c2238.mo4035(32));
-            c0631M14485.m1436(c2238.mo4035(2));
-            c0631M14486.m1436(c2238.mo4035(1));
-            c0631M14487.m1436(c2238.mo4035(519));
-            c0631M14488.m1436(c2238.mo4035(16));
-            c0631M14489.m1436(c2238.mo4035(64));
+        this.f1748 = bool != null ? bool.booleanValue() : false;
+        this.f1749 = new RunnableC0670(this);
+        WeakHashMap weakHashMap = AbstractC2270.f6594;
+        C2225 c2225M3993 = AbstractC2189.m3993(view);
+        if (c2225M3993 != null) {
+            C2238 c2238 = c2225M3993.f6521;
+            c0631M1458.m1446(c2238.mo4045(4));
+            c0631M14582.m1446(c2238.mo4045(128));
+            c0631M14583.m1446(c2238.mo4045(8));
+            c0631M14584.m1446(c2238.mo4045(32));
+            c0631M14585.m1446(c2238.mo4045(2));
+            c0631M14586.m1446(c2238.mo4045(1));
+            c0631M14587.m1446(c2238.mo4045(519));
+            c0631M14588.m1446(c2238.mo4045(16));
+            c0631M14589.m1446(c2238.mo4045(64));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m1379(C0625 c0625, C2225 c2225) {
+    public static void m1389(C0625 c0625, C2225 c2225) {
         boolean z = false;
-        c0625.f1745.m1438(c2225, 0);
-        c0625.f1743.m1438(c2225, 0);
-        c0625.f1744.m1438(c2225, 0);
-        c0625.f1741.m1438(c2225, 0);
-        c0625.f1740.m1438(c2225, 0);
-        c0625.f1756.m1438(c2225, 0);
-        c0625.f1755.m1438(c2225, 0);
-        c0625.f1759.m1438(c2225, 0);
-        c0625.f1742.m1438(c2225, 0);
-        c0625.f1758.m1367(AbstractC0628.m1417(c2225.f6520.mo4043(4)));
-        c0625.f1750.m1367(AbstractC0628.m1417(c2225.f6520.mo4043(2)));
-        c0625.f1749.m1367(AbstractC0628.m1417(c2225.f6520.mo4043(1)));
-        c0625.f1753.m1367(AbstractC0628.m1417(c2225.f6520.mo4043(519)));
-        c0625.f1754.m1367(AbstractC0628.m1417(c2225.f6520.mo4043(64)));
-        C2254 c2254Mo4012 = c2225.f6520.mo4012();
-        c0625.f1760.m1367(AbstractC0628.m1417(c2254Mo4012 != null ? c2254Mo4012.m4202() : C7664.f20811));
+        c0625.f1746.m1448(c2225, 0);
+        c0625.f1744.m1448(c2225, 0);
+        c0625.f1745.m1448(c2225, 0);
+        c0625.f1742.m1448(c2225, 0);
+        c0625.f1741.m1448(c2225, 0);
+        c0625.f1757.m1448(c2225, 0);
+        c0625.f1756.m1448(c2225, 0);
+        c0625.f1760.m1448(c2225, 0);
+        c0625.f1743.m1448(c2225, 0);
+        c0625.f1759.m1377(AbstractC0628.m1427(c2225.f6521.mo4053(4)));
+        c0625.f1751.m1377(AbstractC0628.m1427(c2225.f6521.mo4053(2)));
+        c0625.f1750.m1377(AbstractC0628.m1427(c2225.f6521.mo4053(1)));
+        c0625.f1754.m1377(AbstractC0628.m1427(c2225.f6521.mo4053(519)));
+        c0625.f1755.m1377(AbstractC0628.m1427(c2225.f6521.mo4053(64)));
+        C2254 c2254Mo4022 = c2225.f6521.mo4022();
+        c0625.f1761.m1377(AbstractC0628.m1427(c2254Mo4022 != null ? c2254Mo4022.m4212() : C7665.f20806));
         C1614 c1614 = null;
-        if (c2254Mo4012 != null) {
-            Path pathM4203 = Build.VERSION.SDK_INT >= 31 ? AbstractC2255.m4203(c2254Mo4012.f6560) : null;
-            if (pathM4203 != null) {
-                c1614 = new C1614(pathM4203);
+        if (c2254Mo4022 != null) {
+            Path pathM4213 = Build.VERSION.SDK_INT >= 31 ? AbstractC2255.m4213(c2254Mo4022.f6561) : null;
+            if (pathM4213 != null) {
+                c1614 = new C1614(pathM4213);
             }
         }
-        ((AbstractC1347) c0625.f1757).setValue(c1614);
-        synchronized (AbstractC1280.f3744) {
-            C0235 c0235 = AbstractC1280.f3751.f3696;
+        ((AbstractC1347) c0625.f1758).setValue(c1614);
+        synchronized (AbstractC1280.f3745) {
+            C0235 c0235 = AbstractC1280.f3752.f3697;
             if (c0235 != null) {
-                if (c0235.m871()) {
+                if (c0235.m872()) {
                     z = true;
                 }
             }
         }
         if (z) {
-            AbstractC1280.m2253();
+            AbstractC1280.m2263();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m1380(View view) {
-        if (this.f1746 == 0) {
-            WeakHashMap weakHashMap = AbstractC2270.f6593;
-            RunnableC0670 runnableC0670 = this.f1748;
-            AbstractC2193.m3994(view, runnableC0670);
+    public final void m1390(View view) {
+        if (this.f1747 == 0) {
+            WeakHashMap weakHashMap = AbstractC2270.f6594;
+            RunnableC0670 runnableC0670 = this.f1749;
+            AbstractC2193.m4004(view, runnableC0670);
             if (view.isAttachedToWindow()) {
                 view.requestApplyInsets();
             }
             view.addOnAttachStateChangeListener(runnableC0670);
-            AbstractC2270.m4232(view, runnableC0670);
+            AbstractC2270.m4242(view, runnableC0670);
         }
-        this.f1746++;
+        this.f1747++;
     }
 }

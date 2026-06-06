@@ -8,9 +8,9 @@ import android.widget.FrameLayout;
 import androidx.appcompat.app.C0092;
 import androidx.appcompat.app.LayoutInflaterFactory2C0068;
 import androidx.core.view.C2282;
-import p190.MenuC7801;
+import p190.MenuC7802;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ContentFrameLayout extends FrameLayout {
 
@@ -103,13 +103,13 @@ public class ContentFrameLayout extends FrameLayout {
             LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = ((C0092) interfaceC0219).f263;
             ActionBarOverlayLayout actionBarOverlayLayout = layoutInflaterFactory2C0068.f174;
             if (actionBarOverlayLayout != null) {
-                actionBarOverlayLayout.m477();
+                actionBarOverlayLayout.m478();
                 ActionMenuView actionMenuView = ((C0146) actionBarOverlayLayout.f440).f612.f511;
                 if (actionMenuView != null && (c0197 = actionMenuView.f457) != null) {
-                    c0197.m703();
+                    c0197.m704();
                     C0203 c0203 = c0197.f783;
-                    if (c0203 != null && c0203.m13117()) {
-                        c0203.f21198.dismiss();
+                    if (c0203 != null && c0203.m13145()) {
+                        c0203.f21195.dismiss();
                     }
                 }
             }
@@ -125,11 +125,11 @@ public class ContentFrameLayout extends FrameLayout {
             }
             C2282 c2282 = layoutInflaterFactory2C0068.f163;
             if (c2282 != null) {
-                c2282.m4261();
+                c2282.m4271();
             }
-            MenuC7801 menuC7801 = layoutInflaterFactory2C0068.m217(0).f213;
-            if (menuC7801 != null) {
-                menuC7801.m13126(true);
+            MenuC7802 menuC7802 = layoutInflaterFactory2C0068.m218(0).f213;
+            if (menuC7802 != null) {
+                menuC7802.m13154(true);
             }
         }
     }

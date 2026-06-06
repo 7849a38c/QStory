@@ -5,9 +5,9 @@ import com.android.dx.rop.cst.CstString;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
-import com.bumptech.glide.AbstractC3065;
+import com.bumptech.glide.AbstractC3055;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class StringDataItem extends OffsettedItem {
     private final CstString value;
@@ -18,7 +18,7 @@ public final class StringDataItem extends OffsettedItem {
     }
 
     private static int writeSize(CstString cstString) {
-        return cstString.getUtf8Size() + AbstractC3065.m6847(cstString.getUtf16Size()) + 1;
+        return cstString.getUtf8Size() + AbstractC3055.m6637(cstString.getUtf16Size()) + 1;
     }
 
     @Override // com.android.dx.dex.file.OffsettedItem
@@ -41,7 +41,7 @@ public final class StringDataItem extends OffsettedItem {
         ByteArray bytes = this.value.getBytes();
         int utf16Size = this.value.getUtf16Size();
         if (annotatedOutput.annotates()) {
-            annotatedOutput.annotate(AbstractC3065.m6847(utf16Size), "utf16_size: " + Hex.u4(utf16Size));
+            annotatedOutput.annotate(AbstractC3055.m6637(utf16Size), "utf16_size: " + Hex.u4(utf16Size));
             annotatedOutput.annotate(bytes.size() + 1, this.value.toQuoted());
         }
         annotatedOutput.writeUleb128(utf16Size);

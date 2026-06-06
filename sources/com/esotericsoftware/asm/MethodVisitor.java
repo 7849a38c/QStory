@@ -1,6 +1,6 @@
 package com.esotericsoftware.asm;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class MethodVisitor {
@@ -9,7 +9,7 @@ public abstract class MethodVisitor {
 
     public MethodVisitor(int i, MethodVisitor methodVisitor) {
         if (i != 262144 && i != 327680) {
-            C5919.m11245();
+            C5925.m11306();
             throw null;
         }
         this.api = i;
@@ -172,7 +172,7 @@ public abstract class MethodVisitor {
                 visitMethodInsn(i, str, str2, str3);
                 return;
             } else {
-                C5919.m11249("INVOKESPECIAL/STATIC on interfaces require ASM 5");
+                C5925.m11310("INVOKESPECIAL/STATIC on interfaces require ASM 5");
                 return;
             }
         }

@@ -1,5 +1,6 @@
 package com.android.dx.cf.code;
 
+import androidx.activity.AbstractC0053;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstDouble;
 import com.android.dx.rop.cst.CstFloat;
@@ -10,10 +11,9 @@ import com.android.dx.rop.cst.CstProtoRef;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.FixedSizeList;
-import p383.AbstractC9032;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BootstrapMethodArgumentsList extends FixedSizeList {
     public BootstrapMethodArgumentsList(int i) {
@@ -28,7 +28,7 @@ public class BootstrapMethodArgumentsList extends FixedSizeList {
         if ((constant instanceof CstString) || (constant instanceof CstType) || (constant instanceof CstInteger) || (constant instanceof CstLong) || (constant instanceof CstFloat) || (constant instanceof CstDouble) || (constant instanceof CstMethodHandle) || (constant instanceof CstProtoRef)) {
             set0(i, constant);
         } else {
-            C5919.m11249(AbstractC9032.m14590(constant.getClass(), "bad type for bootstrap argument: "));
+            C5925.m11310(AbstractC0053.m154(constant.getClass(), "bad type for bootstrap argument: "));
         }
     }
 }

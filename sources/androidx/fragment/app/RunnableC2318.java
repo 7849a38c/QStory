@@ -8,69 +8,69 @@ import android.view.animation.Transformation;
 import androidx.core.view.ViewTreeObserverOnPreDrawListenerC2203;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC2318 extends AnimationSet implements Runnable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public boolean f6810;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public boolean f6811;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public boolean f6812;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final View f6812;
+    public final View f6813;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public boolean f6813;
+    public boolean f6814;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final ViewGroup f6814;
+    public final ViewGroup f6815;
 
     public RunnableC2318(Animation animation, ViewGroup viewGroup, View view) {
         super(false);
-        this.f6810 = true;
-        this.f6814 = viewGroup;
-        this.f6812 = view;
+        this.f6811 = true;
+        this.f6815 = viewGroup;
+        this.f6813 = view;
         addAnimation(animation);
         viewGroup.post(this);
     }
 
     @Override // android.view.animation.AnimationSet, android.view.animation.Animation
     public final boolean getTransformation(long j, Transformation transformation) {
-        this.f6810 = true;
-        if (this.f6813) {
-            return !this.f6811;
+        this.f6811 = true;
+        if (this.f6814) {
+            return !this.f6812;
         }
         if (!super.getTransformation(j, transformation)) {
-            this.f6813 = true;
-            ViewTreeObserverOnPreDrawListenerC2203.m4000(this.f6814, this);
+            this.f6814 = true;
+            ViewTreeObserverOnPreDrawListenerC2203.m4010(this.f6815, this);
         }
         return true;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        boolean z = this.f6813;
-        ViewGroup viewGroup = this.f6814;
-        if (z || !this.f6810) {
-            viewGroup.endViewTransition(this.f6812);
-            this.f6811 = true;
+        boolean z = this.f6814;
+        ViewGroup viewGroup = this.f6815;
+        if (z || !this.f6811) {
+            viewGroup.endViewTransition(this.f6813);
+            this.f6812 = true;
         } else {
-            this.f6810 = false;
+            this.f6811 = false;
             viewGroup.post(this);
         }
     }
 
     @Override // android.view.animation.Animation
     public final boolean getTransformation(long j, Transformation transformation, float f) {
-        this.f6810 = true;
-        if (this.f6813) {
-            return !this.f6811;
+        this.f6811 = true;
+        if (this.f6814) {
+            return !this.f6812;
         }
         if (!super.getTransformation(j, transformation, f)) {
-            this.f6813 = true;
-            ViewTreeObserverOnPreDrawListenerC2203.m4000(this.f6814, this);
+            this.f6814 = true;
+            ViewTreeObserverOnPreDrawListenerC2203.m4010(this.f6815, this);
         }
         return true;
     }

@@ -1,12 +1,12 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.util.AnnotatedOutput;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class StringIdItem extends IndexedItem implements Comparable<StringIdItem> {
     private StringDataItem data;
@@ -14,7 +14,7 @@ public final class StringIdItem extends IndexedItem implements Comparable<String
 
     public StringIdItem(CstString cstString) {
         if (cstString == null) {
-            C2632.m5298("value == null");
+            C2633.m5343("value == null");
             throw null;
         }
         this.value = cstString;
@@ -70,7 +70,7 @@ public final class StringIdItem extends IndexedItem implements Comparable<String
         int absoluteOffset = this.data.getAbsoluteOffset();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(0, indexString() + ' ' + this.value.toQuoted(100));
-            AbstractC2442.m4552(absoluteOffset, new StringBuilder("  string_data_off: "), annotatedOutput, 4);
+            AbstractC2442.m4563(absoluteOffset, new StringBuilder("  string_data_off: "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(absoluteOffset);
     }

@@ -1,41 +1,41 @@
 package androidx.compose.ui.platform;
 
 import android.os.Bundle;
-import p007.AbstractC6136;
-import p155.C7606;
-import top.suzhelan.qstory.hook.item.C5919;
-import top.suzhelan.qstory.hook.item.chat.C5851;
+import p009.AbstractC6183;
+import p155.C7607;
+import top.suzhelan.qstory.hook.item.C5925;
+import top.suzhelan.qstory.hook.item.chat.C5856;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1883 extends C5851 {
+public final class C1883 extends C5856 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ ViewOnAttachStateChangeListenerC1885 f5410;
+    public final /* synthetic */ ViewOnAttachStateChangeListenerC1885 f5411;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public C1883(ViewOnAttachStateChangeListenerC1885 viewOnAttachStateChangeListenerC1885) {
         super(15);
-        this.f5410 = viewOnAttachStateChangeListenerC1885;
+        this.f5411 = viewOnAttachStateChangeListenerC1885;
     }
 
-    @Override // top.suzhelan.qstory.hook.item.chat.C5851
+    @Override // top.suzhelan.qstory.hook.item.chat.C5856
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final C7606 mo3495(int i) {
-        ViewOnAttachStateChangeListenerC1885 viewOnAttachStateChangeListenerC1885 = this.f5410;
+    public final C7607 mo3505(int i) {
+        ViewOnAttachStateChangeListenerC1885 viewOnAttachStateChangeListenerC1885 = this.f5411;
         if (i != 1) {
             if (i == 2) {
-                return mo3496(viewOnAttachStateChangeListenerC1885.f5522);
+                return mo3506(viewOnAttachStateChangeListenerC1885.f5523);
             }
-            C5919.m11249(AbstractC6136.m11556(i, "Unknown focus type: "));
+            C5925.m11310(AbstractC6183.m11588(i, "Unknown focus type: "));
             return null;
         }
-        int i2 = viewOnAttachStateChangeListenerC1885.f5521;
+        int i2 = viewOnAttachStateChangeListenerC1885.f5522;
         if (i2 == Integer.MIN_VALUE) {
             return null;
         }
-        return mo3496(i2);
+        return mo3506(i2);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -127,18 +127,18 @@ public final class C1883 extends C5851 {
     /* JADX WARN: Type inference failed for: r8v84 */
     /* JADX WARN: Type inference failed for: r8v87, types: [飘花落叶言子哲世苏楪兰.飘花落叶言子楪世兰哲苏] */
     /* JADX WARN: Type inference failed for: r8v92 */
-    @Override // top.suzhelan.qstory.hook.item.chat.C5851
+    @Override // top.suzhelan.qstory.hook.item.chat.C5856
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final p155.C7606 mo3496(int r48) {
+    public final p155.C7607 mo3506(int r48) {
         /*
             Method dump skipped, instruction units count: 3253
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.platform.C1883.mo3496(int):飘花落叶言子哲世苏楪兰.飘花落叶言子楪世兰哲苏");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.platform.C1883.mo3506(int):飘花落叶言子哲世苏楪兰.飘花落叶言子楪世兰哲苏");
     }
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
@@ -161,23 +161,23 @@ public final class C1883 extends C5851 {
     /* JADX WARN: Removed duplicated region for block: B:412:0x06cf  */
     /* JADX WARN: Removed duplicated region for block: B:437:0x0767  */
     /* JADX WARN: Removed duplicated region for block: B:72:0x011a  */
-    @Override // top.suzhelan.qstory.hook.item.chat.C5851
+    @Override // top.suzhelan.qstory.hook.item.chat.C5856
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean mo3497(int r25, int r26, android.os.Bundle r27) {
+    public final boolean mo3507(int r25, int r26, android.os.Bundle r27) {
         /*
             Method dump skipped, instruction units count: 2150
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.platform.C1883.mo3497(int, int, android.os.Bundle):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.platform.C1883.mo3507(int, int, android.os.Bundle):boolean");
     }
 
-    @Override // top.suzhelan.qstory.hook.item.chat.C5851
+    @Override // top.suzhelan.qstory.hook.item.chat.C5856
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public final void mo3498(int i, C7606 c7606, String str, Bundle bundle) {
-        this.f5410.m3579(i, c7606, str, bundle);
+    public final void mo3508(int i, C7607 c7607, String str, Bundle bundle) {
+        this.f5411.m3589(i, c7607, str, bundle);
     }
 }

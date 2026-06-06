@@ -1,6 +1,6 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHMethodDeclaration extends SimpleNode {
     BSHBlock blockNode;
@@ -48,7 +48,7 @@ class BSHMethodDeclaration extends SimpleNode {
         }
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalException {
         this.returnType = evalReturnType(callStack, interpreter);
         this.receiverType = evalReceiverType(callStack, interpreter);
@@ -57,9 +57,9 @@ class BSHMethodDeclaration extends SimpleNode {
         BshMethod bshMethod = new BshMethod(this, pVar, this.modifiers, this.isScriptedObject);
         boolean z = pVar.isMethod;
         if (!z && !pVar.isClass) {
-            interpreter.getClassManager().mo5090(bshMethod);
+            interpreter.getClassManager().mo5135(bshMethod);
         } else if (z && !this.paramsNode.isListener()) {
-            interpreter.getClassManager().mo5090(this.paramsNode);
+            interpreter.getClassManager().mo5135(this.paramsNode);
             this.paramsNode.setListener(true);
         }
         pVar.setMethod(bshMethod);
@@ -110,16 +110,16 @@ class BSHMethodDeclaration extends SimpleNode {
             if (this.paramsNode != null) {
                 return;
             }
-            InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
-            if (interfaceC2618JjtGetChild instanceof BSHReturnType) {
-                this.returnTypeNode = (BSHReturnType) interfaceC2618JjtGetChild;
-                interfaceC2618JjtGetChild = jjtGetChild(1);
+            InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
+            if (interfaceC2619JjtGetChild instanceof BSHReturnType) {
+                this.returnTypeNode = (BSHReturnType) interfaceC2619JjtGetChild;
+                interfaceC2619JjtGetChild = jjtGetChild(1);
                 i = 1;
             } else {
                 i = 0;
             }
-            if (interfaceC2618JjtGetChild instanceof BSHAmbiguousName) {
-                String str = ((BSHAmbiguousName) interfaceC2618JjtGetChild).text;
+            if (interfaceC2619JjtGetChild instanceof BSHAmbiguousName) {
+                String str = ((BSHAmbiguousName) interfaceC2619JjtGetChild).text;
                 int iLastIndexOf = str.lastIndexOf(46);
                 if (iLastIndexOf >= 0) {
                     this.isExtension = true;
@@ -143,12 +143,12 @@ class BSHMethodDeclaration extends SimpleNode {
             BSHBlock bSHBlock = this.blockNode;
             if (bSHBlock != null && bSHBlock.jjtGetNumChildren() > 0) {
                 BSHBlock bSHBlock2 = this.blockNode;
-                InterfaceC2618 interfaceC2618JjtGetChild2 = bSHBlock2.jjtGetChild(bSHBlock2.jjtGetNumChildren() - 1);
-                if (interfaceC2618JjtGetChild2 instanceof BSHReturnStatement) {
-                    while (interfaceC2618JjtGetChild2.hasNext()) {
-                        interfaceC2618JjtGetChild2 = (InterfaceC2618) interfaceC2618JjtGetChild2.next();
-                        if (interfaceC2618JjtGetChild2 instanceof BSHAmbiguousName) {
-                            this.isScriptedObject = ((BSHAmbiguousName) interfaceC2618JjtGetChild2).text.startsWith("this");
+                InterfaceC2619 interfaceC2619JjtGetChild2 = bSHBlock2.jjtGetChild(bSHBlock2.jjtGetNumChildren() - 1);
+                if (interfaceC2619JjtGetChild2 instanceof BSHReturnStatement) {
+                    while (interfaceC2619JjtGetChild2.hasNext()) {
+                        interfaceC2619JjtGetChild2 = (InterfaceC2619) interfaceC2619JjtGetChild2.next();
+                        if (interfaceC2619JjtGetChild2 instanceof BSHAmbiguousName) {
+                            this.isScriptedObject = ((BSHAmbiguousName) interfaceC2619JjtGetChild2).text.startsWith("this");
                         }
                     }
                 }

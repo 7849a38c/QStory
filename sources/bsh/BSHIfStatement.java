@@ -1,6 +1,6 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHIfStatement extends SimpleNode {
     boolean isClosed;
@@ -9,16 +9,16 @@ class BSHIfStatement extends SimpleNode {
         super(i);
     }
 
-    public static boolean evaluateCondition(InterfaceC2618 interfaceC2618, CallStack callStack, Interpreter interpreter) throws EvalException {
-        Object objEval = interfaceC2618.eval(callStack, interpreter);
+    public static boolean evaluateCondition(InterfaceC2619 interfaceC2619, CallStack callStack, Interpreter interpreter) throws EvalException {
+        Object objEval = interfaceC2619.eval(callStack, interpreter);
         if (objEval != Primitive.VOID) {
             return ((Boolean) Primitive.castWrapper(Boolean.TYPE, objEval)).booleanValue();
         }
-        throw new EvalException("Condition evaluates to void type", interfaceC2618, callStack);
+        throw new EvalException("Condition evaluates to void type", interfaceC2619, callStack);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:13:0x0036  */
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -52,7 +52,7 @@ class BSHIfStatement extends SimpleNode {
         L36:
             r3 = 0
         L37:
-            boolean r4 = r3 instanceof bsh.C2667
+            boolean r4 = r3 instanceof bsh.C2668
             if (r4 == 0) goto L3c
             return r3
         L3c:

@@ -1,23 +1,23 @@
 package androidx.compose.runtime.collection;
 
 import androidx.collection.AbstractC0286;
-import com.alibaba.fastjson2.AbstractC2904;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.Set;
-import kotlin.jvm.internal.AbstractC4381;
-import p054.InterfaceC6566;
+import kotlin.jvm.internal.AbstractC4382;
+import p053.AbstractC6561;
+import p054.InterfaceC6567;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.collection.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1222 implements Set, InterfaceC6566 {
+public final class C1222 implements Set, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final AbstractC0286 f3517;
+    public final AbstractC0286 f3518;
 
     public C1222(AbstractC0286 abstractC0286) {
-        this.f3517 = abstractC0286;
+        this.f3518 = abstractC0286;
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -37,7 +37,7 @@ public final class C1222 implements Set, InterfaceC6566 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean contains(Object obj) {
-        return this.f3517.m873(obj);
+        return this.f3518.m874(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -48,7 +48,7 @@ public final class C1222 implements Set, InterfaceC6566 {
         }
         Iterator it = collection2.iterator();
         while (it.hasNext()) {
-            if (!this.f3517.m873(it.next())) {
+            if (!this.f3518.m874(it.next())) {
                 return false;
             }
         }
@@ -57,12 +57,12 @@ public final class C1222 implements Set, InterfaceC6566 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean isEmpty() {
-        return this.f3517.m872();
+        return this.f3518.m873();
     }
 
     @Override // java.util.Set, java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        return AbstractC2904.m6249(new ScatterSetWrapper$iterator$1(this, null));
+        return AbstractC6561.m12045(new ScatterSetWrapper$iterator$1(this, null));
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -82,16 +82,16 @@ public final class C1222 implements Set, InterfaceC6566 {
 
     @Override // java.util.Set, java.util.Collection
     public final int size() {
-        return this.f3517.f998;
+        return this.f3518.f998;
     }
 
     @Override // java.util.Set, java.util.Collection
     public final Object[] toArray() {
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     @Override // java.util.Set, java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        return AbstractC4381.m8884(this, objArr);
+        return AbstractC4382.m8874(this, objArr);
     }
 }

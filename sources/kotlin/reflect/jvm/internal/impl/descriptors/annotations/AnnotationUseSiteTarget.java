@@ -1,17 +1,17 @@
 package kotlin.reflect.jvm.internal.impl.descriptors.annotations;
 
-import com.bumptech.glide.AbstractC3056;
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
-import kotlin.jvm.internal.AbstractC4384;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
+import kotlin.jvm.internal.AbstractC4385;
+import kotlin.reflect.jvm.internal.AbstractC5062;
 import net.bytebuddy.implementation.MethodDelegation;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class AnnotationUseSiteTarget {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ AnnotationUseSiteTarget[] $VALUES;
     private final String renderName;
     public static final AnnotationUseSiteTarget ALL = new AnnotationUseSiteTarget("ALL", 0, null, 1, null);
@@ -32,11 +32,11 @@ public final class AnnotationUseSiteTarget {
     static {
         AnnotationUseSiteTarget[] annotationUseSiteTargetArr$values = $values();
         $VALUES = annotationUseSiteTargetArr$values;
-        $ENTRIES = AbstractC4363.m8876(annotationUseSiteTargetArr$values);
+        $ENTRIES = AbstractC4364.m8866(annotationUseSiteTargetArr$values);
     }
 
     private AnnotationUseSiteTarget(String str, int i, String str2) {
-        this.renderName = str2 == null ? AbstractC3056.m6707(name()) : str2;
+        this.renderName = str2 == null ? AbstractC5062.m10015(name()) : str2;
     }
 
     public static AnnotationUseSiteTarget valueOf(String str) {
@@ -51,7 +51,7 @@ public final class AnnotationUseSiteTarget {
         return this.renderName;
     }
 
-    public /* synthetic */ AnnotationUseSiteTarget(String str, int i, String str2, int i2, AbstractC4384 abstractC4384) {
+    public /* synthetic */ AnnotationUseSiteTarget(String str, int i, String str2, int i2, AbstractC4385 abstractC4385) {
         this(str, i, (i2 & 1) != 0 ? null : str2);
     }
 }

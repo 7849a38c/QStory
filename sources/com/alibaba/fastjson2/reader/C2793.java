@@ -1,74 +1,74 @@
 package com.alibaba.fastjson2.reader;
 
-import androidx.collection.C0276;
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.schema.JSONSchema;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.C2943;
+import com.alibaba.fastjson2.util.C2850;
 import java.lang.reflect.Type;
+import java.time.Instant;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.LocalTime;
+import java.time.ZonedDateTime;
+import java.time.format.DateTimeFormatter;
+import p278.AbstractC8364;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言楪子世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言楪子世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2793 implements InterfaceC2787 {
+public final class C2793 extends AbstractC8364 implements InterfaceC2788 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Object f8635;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public static final C2793 f8635 = new C2793(null, null);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final JSONSchema f8636;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public C2850 f8636;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ int f8637;
-
-    public /* synthetic */ C2793(JSONSchema jSONSchema, Object obj, int i) {
-        this.f8637 = i;
-        this.f8636 = jSONSchema;
-        this.f8635 = obj;
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        int i = this.f8637;
-        Object obj2 = this.f8635;
-        JSONSchema jSONSchema = this.f8636;
-        switch (i) {
-            case 0:
-                if (!abstractC2898.mo6105()) {
-                    int iMo6167 = abstractC2898.mo6167();
-                    if (jSONSchema != null) {
-                        jSONSchema.mo5607(iMo6167);
-                    }
-                    try {
-                    } catch (Exception e) {
-                        C0276.m842(abstractC2898.mo6124("create object error"), e);
-                        return null;
-                    }
-                    break;
+    public final Object mo5463(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        ZonedDateTime zonedDateTimeMo6241;
+        C2943 c2943 = abstractC2899.f9201;
+        boolean zMo6181 = abstractC2899.mo6181();
+        boolean z = this.f23069;
+        if (zMo6181) {
+            long jMo6209 = abstractC2899.mo6209();
+            if (z) {
+                jMo6209 *= 1000;
+            }
+            zonedDateTimeMo6241 = ZonedDateTime.ofInstant(Instant.ofEpochMilli(jMo6209), c2943.m6409());
+        } else if (abstractC2899.mo6119()) {
+            zonedDateTimeMo6241 = null;
+        } else if (this.f23070 == null || this.f23080 || this.f23067) {
+            zonedDateTimeMo6241 = abstractC2899.mo6241();
+        } else {
+            String strMo6184 = abstractC2899.mo6184();
+            if (this.f23068 || z) {
+                long j2 = Long.parseLong(strMo6184);
+                if (z) {
+                    j2 *= 1000;
                 }
-                break;
-            default:
-                if (!abstractC2898.mo6105()) {
-                    String strMo6139 = abstractC2898.mo6139();
-                    if (jSONSchema != null) {
-                        jSONSchema.mo5603(strMo6139);
-                    }
-                    try {
-                    } catch (Exception e2) {
-                        C0276.m842(abstractC2898.mo6124("create object error"), e2);
-                        return null;
-                    }
-                    break;
-                }
-                break;
+                zonedDateTimeMo6241 = ZonedDateTime.ofInstant(Instant.ofEpochMilli(j2), c2943.m6409());
+            } else {
+                abstractC2899.m6107();
+                DateTimeFormatter dateTimeFormatterM13868 = m13868();
+                zonedDateTimeMo6241 = !this.f23076 ? ZonedDateTime.of(LocalDate.parse(strMo6184, dateTimeFormatterM13868), LocalTime.MIN, c2943.m6409()) : !this.f23066 ? ZonedDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6184, dateTimeFormatterM13868), c2943.m6409()) : ZonedDateTime.of(LocalDateTime.parse(strMo6184, dateTimeFormatterM13868), c2943.m6409());
+            }
         }
-        return null;
+        C2850 c2850 = this.f8636;
+        return (c2850 == null || zonedDateTimeMo6241 == null) ? zonedDateTimeMo6241 : c2850.apply(zonedDateTimeMo6241);
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Class mo5498() {
+        return ZonedDateTime.class;
+    }
+
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        switch (this.f8637) {
-        }
-        return mo5418(abstractC2898, type, obj, j);
+    public final Object mo5467(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        ZonedDateTime zonedDateTimeMo6241 = abstractC2899.mo6241();
+        C2850 c2850 = this.f8636;
+        return (c2850 == null || zonedDateTimeMo6241 == null) ? zonedDateTimeMo6241 : c2850.apply(zonedDateTimeMo6241);
     }
 }

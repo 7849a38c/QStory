@@ -1,26 +1,70 @@
 package p271;
 
-import com.google.gson.AbstractC3250;
-import com.google.gson.C3252;
-import com.google.gson.InterfaceC3248;
-import com.google.gson.internal.AbstractC3220;
-import java.lang.reflect.GenericArrayType;
-import java.lang.reflect.Type;
-import p260.C8245;
+import com.google.gson.AbstractC3251;
+import com.google.gson.C3253;
+import com.google.gson.stream.JsonToken;
+import java.io.IOException;
+import java.lang.reflect.Array;
+import java.util.ArrayList;
+import p259.C8244;
+import p259.C8245;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C8307 implements InterfaceC3248 {
-    @Override // com.google.gson.InterfaceC3248
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final AbstractC3250 mo7334(C3252 c3252, C8245 c8245) {
-        Type type = c8245.f22815;
-        boolean z = type instanceof GenericArrayType;
-        if (!z && (!(type instanceof Class) || !((Class) type).isArray())) {
+public final class C8307 extends AbstractC3251 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C8308 f22919 = new C8308();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C8319 f22920;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Class f22921;
+
+    public C8307(C3253 c3253, AbstractC3251 abstractC3251, Class cls) {
+        this.f22920 = new C8319(c3253, abstractC3251, cls);
+        this.f22921 = cls;
+    }
+
+    @Override // com.google.gson.AbstractC3251
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final void mo7322(C8244 c8244, Object obj) throws IOException {
+        if (obj == null) {
+            c8244.m13778();
+            return;
+        }
+        c8244.m13773();
+        int length = Array.getLength(obj);
+        for (int i = 0; i < length; i++) {
+            this.f22920.mo7322(c8244, Array.get(obj, i));
+        }
+        c8244.m13781();
+    }
+
+    @Override // com.google.gson.AbstractC3251
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Object mo7323(C8245 c8245) throws IOException {
+        if (c8245.m13787() == JsonToken.NULL) {
+            c8245.m13793();
             return null;
         }
-        Type genericComponentType = z ? ((GenericArrayType) type).getGenericComponentType() : ((Class) type).getComponentType();
-        return new C8306(c3252, c3252.m7353(new C8245(genericComponentType)), AbstractC3220.m7327(genericComponentType));
+        ArrayList arrayList = new ArrayList();
+        c8245.m13797();
+        while (c8245.m13801()) {
+            arrayList.add(this.f22920.f22946.mo7323(c8245));
+        }
+        c8245.m13804();
+        int size = arrayList.size();
+        Class cls = this.f22921;
+        if (!cls.isPrimitive()) {
+            return arrayList.toArray((Object[]) Array.newInstance((Class<?>) cls, size));
+        }
+        Object objNewInstance = Array.newInstance((Class<?>) cls, size);
+        for (int i = 0; i < size; i++) {
+            Array.set(objNewInstance, i, arrayList.get(i));
+        }
+        return objNewInstance;
     }
 }

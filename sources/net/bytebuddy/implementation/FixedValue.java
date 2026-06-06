@@ -2,7 +2,7 @@ package net.bytebuddy.implementation;
 
 import androidx.collection.C0276;
 import androidx.profileinstaller.AbstractC2442;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.field.FieldDescription;
 import net.bytebuddy.description.method.MethodDescription;
@@ -24,17 +24,17 @@ import net.bytebuddy.utility.ConstantValue;
 import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public abstract class FixedValue implements Implementation {
     protected final Assigner assigner;
     protected final Assigner.Typing typing;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface AssignerConfigurable extends Implementation {
         Implementation withAssigner(Assigner assigner, Assigner.Typing typing);
     }
@@ -48,7 +48,7 @@ public abstract class FixedValue implements Implementation {
         if (i >= 0) {
             return new ForArgument(i);
         }
-        C5919.m11249(AbstractC6136.m11556(i, "Argument index cannot be negative: "));
+        C5925.m11310(AbstractC6183.m11588(i, "Argument index cannot be negative: "));
         return null;
     }
 
@@ -78,7 +78,7 @@ public abstract class FixedValue implements Implementation {
         if (stackManipulationAssign.isValid()) {
             return new ByteCodeAppender.Size(new StackManipulation.Compound(stackManipulation, stackManipulationAssign, MethodReturn.of(methodDescription.getReturnType())).apply(methodVisitor, context).getMaximalSize(), methodDescription.getStackSize());
         }
-        C5553.m10817("Cannot return value of type ", generic, " for ", methodDescription);
+        C5554.m10874("Cannot return value of type ", generic, " for ", methodDescription);
         return null;
     }
 
@@ -94,10 +94,10 @@ public abstract class FixedValue implements Implementation {
     }
 
     public int hashCode() {
-        return this.typing.hashCode() + AbstractC2442.m4579(this.assigner, getClass().hashCode() * 31, 31);
+        return this.typing.hashCode() + AbstractC2442.m4589(this.assigner, getClass().hashCode() * 31, 31);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForArgument extends FixedValue implements AssignerConfigurable, ByteCodeAppender {
         private final int index;
@@ -111,7 +111,7 @@ public abstract class FixedValue implements Implementation {
             if (methodDescription.getParameters().size() <= this.index) {
                 StringBuilder sb = new StringBuilder();
                 sb.append(methodDescription);
-                C5553.m10829(sb, " does not define a parameter with index ", this.index);
+                C5554.m10886(sb, " does not define a parameter with index ", this.index);
                 return null;
             }
             ParameterDescription parameterDescription = (ParameterDescription) methodDescription.getParameters().get(this.index);
@@ -119,7 +119,7 @@ public abstract class FixedValue implements Implementation {
             if (compound.isValid()) {
                 return new ByteCodeAppender.Size(compound.apply(methodVisitor, context).getMaximalSize(), methodDescription.getStackSize());
             }
-            C0276.m846("Cannot assign ", methodDescription.getReturnType(), " to ", parameterDescription);
+            C0276.m847("Cannot assign ", methodDescription.getReturnType(), " to ", parameterDescription);
             return null;
         }
 
@@ -160,7 +160,7 @@ public abstract class FixedValue implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForConstantValue extends FixedValue implements AssignerConfigurable, ByteCodeAppender {
         private final TypeDescription loadedType;
@@ -192,7 +192,7 @@ public abstract class FixedValue implements Implementation {
 
         @Override // net.bytebuddy.implementation.FixedValue
         public int hashCode() {
-            return this.loadedType.hashCode() + AbstractC2442.m4578(this.valueLoadInstruction, super.hashCode() * 31, 31);
+            return this.loadedType.hashCode() + AbstractC2442.m4588(this.valueLoadInstruction, super.hashCode() * 31, 31);
         }
 
         @Override // net.bytebuddy.implementation.FixedValue.AssignerConfigurable
@@ -221,10 +221,10 @@ public abstract class FixedValue implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForOriginType extends FixedValue implements AssignerConfigurable {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Appender implements ByteCodeAppender {
             private final TypeDescription originType;
@@ -250,7 +250,7 @@ public abstract class FixedValue implements Implementation {
             }
 
             public int hashCode() {
-                return ForOriginType.this.hashCode() + AbstractC2442.m4574(this.originType, getClass().hashCode() * 31, 31);
+                return ForOriginType.this.hashCode() + AbstractC2442.m4584(this.originType, getClass().hashCode() * 31, 31);
             }
         }
 
@@ -278,10 +278,10 @@ public abstract class FixedValue implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForThisValue extends FixedValue implements AssignerConfigurable {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Appender implements ByteCodeAppender {
             private final TypeDescription instrumentedType;
@@ -295,7 +295,7 @@ public abstract class FixedValue implements Implementation {
                 if (!methodDescription.isStatic() && this.instrumentedType.isAssignableTo(methodDescription.getReturnType().asErasure())) {
                     return new ByteCodeAppender.Simple(MethodVariableAccess.loadThis(), MethodReturn.REFERENCE).apply(methodVisitor, context, methodDescription);
                 }
-                C5919.m11250(AbstractC2442.m4562("Cannot return 'this' from ", methodDescription));
+                C5925.m11311(AbstractC2442.m4573("Cannot return 'this' from ", methodDescription));
                 return null;
             }
 
@@ -335,14 +335,14 @@ public abstract class FixedValue implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForValue extends FixedValue implements AssignerConfigurable {
         private static final String PREFIX = "value";
         private final String name;
         private final Object value;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public class StaticFieldByteCodeAppender implements ByteCodeAppender {
             private final StackManipulation fieldGetAccess;
@@ -395,7 +395,7 @@ public abstract class FixedValue implements Implementation {
 
         @Override // net.bytebuddy.implementation.FixedValue
         public int hashCode() {
-            return this.value.hashCode() + AbstractC6136.m11539(super.hashCode() * 31, 31, this.name);
+            return this.value.hashCode() + AbstractC6183.m11572(super.hashCode() * 31, 31, this.name);
         }
 
         @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -431,7 +431,7 @@ public abstract class FixedValue implements Implementation {
         return value((ConstantValue) javaConstant);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum ForNullValue implements Implementation, ByteCodeAppender {
         INSTANCE;
 
@@ -440,7 +440,7 @@ public abstract class FixedValue implements Implementation {
             if (!methodDescription.getReturnType().isPrimitive()) {
                 return new ByteCodeAppender.Simple(NullConstant.INSTANCE, MethodReturn.REFERENCE).apply(methodVisitor, context, methodDescription);
             }
-            C5919.m11250(AbstractC2442.m4562("Cannot return null from ", methodDescription));
+            C5925.m11311(AbstractC2442.m4573("Cannot return null from ", methodDescription));
             return null;
         }
 

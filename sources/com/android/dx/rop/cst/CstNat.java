@@ -1,10 +1,10 @@
 package com.android.dx.rop.cst;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.type.Type;
 import net.bytebuddy.description.method.MethodDescription;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CstNat extends Constant {
     public static final CstNat PRIMITIVE_TYPE_NAT = new CstNat(new CstString("TYPE"), new CstString("Ljava/lang/Class;"));
@@ -13,11 +13,11 @@ public final class CstNat extends Constant {
 
     public CstNat(CstString cstString, CstString cstString2) {
         if (cstString == null) {
-            C2632.m5298("name == null");
+            C2633.m5343("name == null");
             throw null;
         }
         if (cstString2 == null) {
-            C2632.m5298("descriptor == null");
+            C2633.m5343("descriptor == null");
             throw null;
         }
         this.name = cstString;

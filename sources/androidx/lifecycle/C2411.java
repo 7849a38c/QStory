@@ -2,34 +2,34 @@ package androidx.lifecycle;
 
 import androidx.collection.C0236;
 import java.util.ArrayDeque;
-import p114.InterfaceC7332;
+import p114.InterfaceC7333;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2411 implements InterfaceC7332 {
+public final class C2411 implements InterfaceC7333 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final Object f7047;
+    public final Object f7048;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public boolean f7048;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public boolean f7049;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public boolean f7050;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public boolean f7051;
 
     public C2411(int i) {
         switch (i) {
             case 1:
-                this.f7050 = true;
-                this.f7047 = new C0236();
+                this.f7051 = true;
+                this.f7048 = new C0236();
                 break;
             default:
-                this.f7050 = true;
-                this.f7047 = new ArrayDeque();
+                this.f7051 = true;
+                this.f7048 = new ArrayDeque();
                 break;
         }
     }
@@ -40,10 +40,10 @@ public final class C2411 implements InterfaceC7332 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public void m4504() {
+    public void m4514() {
         /*
             r14 = this;
-            java.lang.Object r14 = r14.f7047
+            java.lang.Object r14 = r14.f7048
             androidx.collection.飘花落叶言子世兰楪苏哲 r14 = (androidx.collection.C0236) r14
             java.lang.Object[] r0 = r14.f879
             long[] r1 = r14.f881
@@ -100,22 +100,22 @@ public final class C2411 implements InterfaceC7332 {
             int r4 = r4 + 1
             goto Lf
         L56:
-            r14.m753()
+            r14.m754()
             return
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.lifecycle.C2411.m4504():void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.lifecycle.C2411.m4514():void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public void m4505() {
-        ArrayDeque arrayDeque = (ArrayDeque) this.f7047;
-        if (this.f7049) {
+    public void m4515() {
+        ArrayDeque arrayDeque = (ArrayDeque) this.f7048;
+        if (this.f7050) {
             return;
         }
         try {
-            this.f7049 = true;
+            this.f7050 = true;
             while (!arrayDeque.isEmpty()) {
-                if (!(this.f7048 || !this.f7050)) {
+                if (!(this.f7049 || !this.f7051)) {
                     break;
                 }
                 Runnable runnable = (Runnable) arrayDeque.poll();
@@ -124,7 +124,7 @@ public final class C2411 implements InterfaceC7332 {
                 }
             }
         } finally {
-            this.f7049 = false;
+            this.f7050 = false;
         }
     }
 }

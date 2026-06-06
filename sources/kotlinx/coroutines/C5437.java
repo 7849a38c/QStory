@@ -1,32 +1,35 @@
 package kotlinx.coroutines;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlinx.coroutines.internal.C5349;
 
-/* JADX INFO: renamed from: kotlinx.coroutines.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlinx.coroutines.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5437 extends C5459 implements InterfaceC5440 {
-    public C5437(InterfaceC5451 interfaceC5451) {
-        super(true);
-        m10577(interfaceC5451);
+public final class C5437 extends AbstractC5450 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final C5444 f15085;
+
+    public C5437(C5444 c5444) {
+        this.f15085 = c5444;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子哲世楪苏兰, reason: contains not printable characters */
-    public final boolean m10525(Throwable th) {
-        return m10585(new C5429(th, false));
+    @Override // kotlinx.coroutines.AbstractC5450
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
+    public final void mo10468(Throwable th) throws DispatchException {
+        C5460 c5460M10553 = m10553();
+        C5444 c5444 = this.f15085;
+        Throwable thMo10549 = c5444.mo10549(c5460M10553);
+        if (!c5444.m10535() ? false : ((C5349) c5444.f15096).m10346(thMo10549)) {
+            return;
+        }
+        c5444.mo10435(thMo10549);
+        c5444.m10545();
     }
 
-    @Override // kotlinx.coroutines.InterfaceC5407
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public final Object mo10506() throws Throwable {
-        Object objM10578 = m10578();
-        if (objM10578 instanceof InterfaceC5469) {
-            C5919.m11250("This job has not completed yet");
-            return null;
-        }
-        if (objM10578 instanceof C5429) {
-            throw ((C5429) objM10578).f15075;
-        }
-        return AbstractC5398.m10476(objM10578);
+    @Override // kotlinx.coroutines.AbstractC5450
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世 */
+    public final boolean mo10469() {
+        return true;
     }
 }

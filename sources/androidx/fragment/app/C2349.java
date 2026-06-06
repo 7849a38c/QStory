@@ -18,42 +18,42 @@ import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.ListIterator;
 import java.util.WeakHashMap;
-import kotlin.collections.AbstractC4343;
-import kotlin.jvm.internal.AbstractC4394;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.collections.AbstractC4344;
+import kotlin.jvm.internal.AbstractC4395;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2349 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public boolean f6952;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public boolean f6953;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final ArrayList f6954;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public boolean f6954;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final ArrayList f6955;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final ArrayList f6956;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final ViewGroup f6956;
+    public final ViewGroup f6957;
 
     public C2349(ViewGroup viewGroup) {
         viewGroup.getClass();
-        this.f6956 = viewGroup;
+        this.f6957 = viewGroup;
+        this.f6956 = new ArrayList();
         this.f6955 = new ArrayList();
-        this.f6954 = new ArrayList();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C2349 m4457(ViewGroup viewGroup, AbstractC2313 abstractC2313) {
+    public static final C2349 m4467(ViewGroup viewGroup, AbstractC2313 abstractC2313) {
         viewGroup.getClass();
         abstractC2313.getClass();
-        abstractC2313.m4372().getClass();
+        abstractC2313.m4382().getClass();
         Object tag = viewGroup.getTag(R.id.special_effects_controller_view_tag);
         if (tag instanceof C2349) {
             return (C2349) tag;
@@ -64,31 +64,31 @@ public final class C2349 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m4458() {
-        if (AbstractC2313.m4352(2)) {
+    public final void m4468() {
+        if (AbstractC2313.m4362(2)) {
             Log.v("FragmentManager", "SpecialEffectsController: Forcing all operations to complete");
         }
-        ViewGroup viewGroup = this.f6956;
-        WeakHashMap weakHashMap = AbstractC2270.f6593;
+        ViewGroup viewGroup = this.f6957;
+        WeakHashMap weakHashMap = AbstractC2270.f6594;
         boolean zIsAttachedToWindow = viewGroup.isAttachedToWindow();
-        synchronized (this.f6955) {
+        synchronized (this.f6956) {
             try {
-                m4463();
-                Iterator it = this.f6955.iterator();
+                m4473();
+                Iterator it = this.f6956.iterator();
                 while (it.hasNext()) {
-                    ((C2357) it.next()).m4468();
+                    ((C2357) it.next()).m4478();
                 }
-                for (C2357 c2357 : AbstractC4343.m8799(this.f6954)) {
-                    if (AbstractC2313.m4352(2)) {
-                        Log.v("FragmentManager", "SpecialEffectsController: " + (zIsAttachedToWindow ? "" : "Container " + this.f6956 + " is not attached to window. ") + "Cancelling running operation " + c2357);
+                for (C2357 c2357 : AbstractC4344.m8786(this.f6955)) {
+                    if (AbstractC2313.m4362(2)) {
+                        Log.v("FragmentManager", "SpecialEffectsController: " + (zIsAttachedToWindow ? "" : "Container " + this.f6957 + " is not attached to window. ") + "Cancelling running operation " + c2357);
                     }
-                    c2357.m4471();
+                    c2357.m4481();
                 }
-                for (C2357 c23572 : AbstractC4343.m8799(this.f6955)) {
-                    if (AbstractC2313.m4352(2)) {
-                        Log.v("FragmentManager", "SpecialEffectsController: " + (zIsAttachedToWindow ? "" : "Container " + this.f6956 + " is not attached to window. ") + "Cancelling pending operation " + c23572);
+                for (C2357 c23572 : AbstractC4344.m8786(this.f6956)) {
+                    if (AbstractC2313.m4362(2)) {
+                        Log.v("FragmentManager", "SpecialEffectsController: " + (zIsAttachedToWindow ? "" : "Container " + this.f6957 + " is not attached to window. ") + "Cancelling pending operation " + c23572);
                     }
-                    c23572.m4471();
+                    c23572.m4481();
                 }
             } catch (Throwable th) {
                 throw th;
@@ -97,9 +97,9 @@ public final class C2349 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C2357 m4459(AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
+    public final C2357 m4469(AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
         Object next;
-        Iterator it = this.f6955.iterator();
+        Iterator it = this.f6956.iterator();
         while (true) {
             if (!it.hasNext()) {
                 next = null;
@@ -107,7 +107,7 @@ public final class C2349 {
             }
             next = it.next();
             C2357 c2357 = (C2357) next;
-            if (AbstractC4394.m8917(c2357.f6980, abstractComponentCallbacksC2338) && !c2357.f6977) {
+            if (AbstractC4395.m8907(c2357.f6981, abstractComponentCallbacksC2338) && !c2357.f6978) {
                 break;
             }
         }
@@ -115,45 +115,45 @@ public final class C2349 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m4460() {
-        if (this.f6952) {
+    public final void m4470() {
+        if (this.f6953) {
             return;
         }
-        ViewGroup viewGroup = this.f6956;
-        WeakHashMap weakHashMap = AbstractC2270.f6593;
+        ViewGroup viewGroup = this.f6957;
+        WeakHashMap weakHashMap = AbstractC2270.f6594;
         if (!viewGroup.isAttachedToWindow()) {
-            m4458();
-            this.f6953 = false;
+            m4468();
+            this.f6954 = false;
             return;
         }
-        synchronized (this.f6955) {
+        synchronized (this.f6956) {
             try {
-                if (!this.f6955.isEmpty()) {
-                    ArrayList<C2357> arrayListM8799 = AbstractC4343.m8799(this.f6954);
-                    this.f6954.clear();
-                    for (C2357 c2357 : arrayListM8799) {
-                        if (AbstractC2313.m4352(2)) {
+                if (!this.f6956.isEmpty()) {
+                    ArrayList<C2357> arrayListM8786 = AbstractC4344.m8786(this.f6955);
+                    this.f6955.clear();
+                    for (C2357 c2357 : arrayListM8786) {
+                        if (AbstractC2313.m4362(2)) {
                             Log.v("FragmentManager", "SpecialEffectsController: Cancelling operation " + c2357);
                         }
-                        c2357.m4471();
-                        if (!c2357.f6984) {
-                            this.f6954.add(c2357);
+                        c2357.m4481();
+                        if (!c2357.f6985) {
+                            this.f6955.add(c2357);
                         }
                     }
-                    m4463();
-                    ArrayList arrayListM87992 = AbstractC4343.m8799(this.f6955);
-                    this.f6955.clear();
-                    this.f6954.addAll(arrayListM87992);
-                    if (AbstractC2313.m4352(2)) {
+                    m4473();
+                    ArrayList arrayListM87862 = AbstractC4344.m8786(this.f6956);
+                    this.f6956.clear();
+                    this.f6955.addAll(arrayListM87862);
+                    if (AbstractC2313.m4362(2)) {
                         Log.v("FragmentManager", "SpecialEffectsController: Executing pending operations");
                     }
-                    Iterator it = arrayListM87992.iterator();
+                    Iterator it = arrayListM87862.iterator();
                     while (it.hasNext()) {
-                        ((C2357) it.next()).m4468();
+                        ((C2357) it.next()).m4478();
                     }
-                    m4461(arrayListM87992, this.f6953);
-                    this.f6953 = false;
-                    if (AbstractC2313.m4352(2)) {
+                    m4471(arrayListM87862, this.f6954);
+                    this.f6954 = false;
+                    if (AbstractC2313.m4362(2)) {
                         Log.v("FragmentManager", "SpecialEffectsController: Finished executing pending operations");
                     }
                 }
@@ -164,7 +164,7 @@ public final class C2349 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m4461(ArrayList arrayList, boolean z) {
+    public final void m4471(ArrayList arrayList, boolean z) {
         Object obj;
         Object next;
         ArrayList arrayList2;
@@ -182,12 +182,12 @@ public final class C2349 {
             next = it.next();
             C2357 c2357 = (C2357) next;
             C2354 c2354 = SpecialEffectsController$Operation$State.Companion;
-            View view = c2357.f6980.f6880;
+            View view = c2357.f6981.f6881;
             view.getClass();
             c2354.getClass();
-            SpecialEffectsController$Operation$State specialEffectsController$Operation$StateM4465 = C2354.m4465(view);
+            SpecialEffectsController$Operation$State specialEffectsController$Operation$StateM4475 = C2354.m4475(view);
             SpecialEffectsController$Operation$State specialEffectsController$Operation$State = SpecialEffectsController$Operation$State.VISIBLE;
-            if (specialEffectsController$Operation$StateM4465 == specialEffectsController$Operation$State && c2357.f6982 != specialEffectsController$Operation$State) {
+            if (specialEffectsController$Operation$StateM4475 == specialEffectsController$Operation$State && c2357.f6983 != specialEffectsController$Operation$State) {
                 break;
             }
         }
@@ -200,85 +200,85 @@ public final class C2349 {
             Object objPrevious = listIterator.previous();
             C2357 c23573 = (C2357) objPrevious;
             C2354 c23542 = SpecialEffectsController$Operation$State.Companion;
-            View view2 = c23573.f6980.f6880;
+            View view2 = c23573.f6981.f6881;
             view2.getClass();
             c23542.getClass();
-            SpecialEffectsController$Operation$State specialEffectsController$Operation$StateM44652 = C2354.m4465(view2);
+            SpecialEffectsController$Operation$State specialEffectsController$Operation$StateM44752 = C2354.m4475(view2);
             SpecialEffectsController$Operation$State specialEffectsController$Operation$State2 = SpecialEffectsController$Operation$State.VISIBLE;
-            if (specialEffectsController$Operation$StateM44652 != specialEffectsController$Operation$State2 && c23573.f6982 == specialEffectsController$Operation$State2) {
+            if (specialEffectsController$Operation$StateM44752 != specialEffectsController$Operation$State2 && c23573.f6983 == specialEffectsController$Operation$State2) {
                 obj = objPrevious;
                 break;
             }
         }
         C2357 c23574 = (C2357) obj;
         int i = 2;
-        if (AbstractC2313.m4352(2)) {
+        if (AbstractC2313.m4362(2)) {
             Log.v("FragmentManager", "Executing operations from " + c23572 + " to " + c23574);
         }
         ArrayList<C2329> arrayList3 = new ArrayList();
         ArrayList<C2328> arrayList4 = new ArrayList();
         ArrayList arrayList5 = new ArrayList(arrayList);
-        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = ((C2357) AbstractC4343.m8811(arrayList)).f6980;
+        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = ((C2357) AbstractC4344.m8808(arrayList)).f6981;
         Iterator it2 = arrayList.iterator();
         while (it2.hasNext()) {
-            C2334 c2334 = ((C2357) it2.next()).f6980.f6916;
-            C2334 c23342 = abstractComponentCallbacksC2338.f6916;
+            C2334 c2334 = ((C2357) it2.next()).f6981.f6917;
+            C2334 c23342 = abstractComponentCallbacksC2338.f6917;
+            c2334.f6865 = c23342.f6865;
             c2334.f6864 = c23342.f6864;
             c2334.f6863 = c23342.f6863;
             c2334.f6862 = c23342.f6862;
-            c2334.f6861 = c23342.f6861;
         }
         Iterator it3 = arrayList.iterator();
         while (it3.hasNext()) {
             C2357 c23575 = (C2357) it3.next();
             C2169 c2169 = new C2169();
-            c23575.m4468();
-            LinkedHashSet linkedHashSet = c23575.f6978;
+            c23575.m4478();
+            LinkedHashSet linkedHashSet = c23575.f6979;
             linkedHashSet.add(c2169);
             arrayList3.add(new C2329(c23575, c2169, z));
             C2169 c21692 = new C2169();
-            c23575.m4468();
+            c23575.m4478();
             linkedHashSet.add(c21692);
             boolean z4 = !z ? c23575 != c23574 : c23575 != c23572;
-            AbstractComponentCallbacksC2338 abstractComponentCallbacksC23382 = c23575.f6980;
+            AbstractComponentCallbacksC2338 abstractComponentCallbacksC23382 = c23575.f6981;
             C2328 c2328 = new C2328(c23575, i, c21692);
-            SpecialEffectsController$Operation$State specialEffectsController$Operation$State3 = c23575.f6982;
+            SpecialEffectsController$Operation$State specialEffectsController$Operation$State3 = c23575.f6983;
             int i2 = i;
             SpecialEffectsController$Operation$State specialEffectsController$Operation$State4 = SpecialEffectsController$Operation$State.VISIBLE;
             if (specialEffectsController$Operation$State3 == specialEffectsController$Operation$State4) {
                 if (z) {
-                    C2334 c23343 = abstractComponentCallbacksC23382.f6916;
+                    C2334 c23343 = abstractComponentCallbacksC23382.f6917;
                 } else {
                     abstractComponentCallbacksC23382.getClass();
                 }
             } else if (z) {
-                C2334 c23344 = abstractComponentCallbacksC23382.f6916;
+                C2334 c23344 = abstractComponentCallbacksC23382.f6917;
             } else {
                 abstractComponentCallbacksC23382.getClass();
             }
-            if (c23575.f6982 == specialEffectsController$Operation$State4) {
+            if (c23575.f6983 == specialEffectsController$Operation$State4) {
                 if (z) {
-                    C2334 c23345 = abstractComponentCallbacksC23382.f6916;
+                    C2334 c23345 = abstractComponentCallbacksC23382.f6917;
                 } else {
-                    C2334 c23346 = abstractComponentCallbacksC23382.f6916;
+                    C2334 c23346 = abstractComponentCallbacksC23382.f6917;
                 }
             }
             if (z4) {
                 if (z) {
-                    C2334 c23347 = abstractComponentCallbacksC23382.f6916;
+                    C2334 c23347 = abstractComponentCallbacksC23382.f6917;
                 } else {
                     abstractComponentCallbacksC23382.getClass();
                 }
             }
             arrayList4.add(c2328);
-            c23575.f6979.add(new RunnableC0099(arrayList5, c23575, c2349));
+            c23575.f6980.add(new RunnableC0099(arrayList5, c23575, c2349));
             i = i2;
         }
         int i3 = i;
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         ArrayList arrayList6 = new ArrayList();
         for (Object obj2 : arrayList4) {
-            if (!((C2328) obj2).m312()) {
+            if (!((C2328) obj2).m313()) {
                 arrayList6.add(obj2);
             }
         }
@@ -293,40 +293,40 @@ public final class C2349 {
         }
         for (C2328 c23282 : arrayList4) {
             linkedHashMap.put((C2357) c23282.f231, Boolean.FALSE);
-            c23282.m305();
+            c23282.m306();
         }
         boolean zContainsValue = linkedHashMap.containsValue(Boolean.TRUE);
-        ViewGroup viewGroup = c2349.f6956;
+        ViewGroup viewGroup = c2349.f6957;
         Context context = viewGroup.getContext();
         ArrayList<C2329> arrayList8 = new ArrayList();
         boolean z5 = false;
         for (C2329 c2329 : arrayList3) {
-            if (c2329.m312()) {
-                c2329.m305();
+            if (c2329.m313()) {
+                c2329.m306();
             } else {
                 context.getClass();
-                C0076 c0076M4415 = c2329.m4415(context);
-                if (c0076M4415 == null) {
-                    c2329.m305();
+                C0076 c0076M4425 = c2329.m4425(context);
+                if (c0076M4425 == null) {
+                    c2329.m306();
                 } else {
-                    Animator animator2 = (Animator) c0076M4415.f228;
+                    Animator animator2 = (Animator) c0076M4425.f228;
                     if (animator2 == null) {
                         arrayList8.add(c2329);
                     } else {
                         C2357 c23576 = (C2357) c2329.f231;
                         arrayList2 = arrayList8;
-                        AbstractComponentCallbacksC2338 abstractComponentCallbacksC23383 = c23576.f6980;
+                        AbstractComponentCallbacksC2338 abstractComponentCallbacksC23383 = c23576.f6981;
                         z2 = z5;
-                        if (AbstractC4394.m8917(linkedHashMap.get(c23576), Boolean.TRUE)) {
-                            if (AbstractC2313.m4352(i3)) {
+                        if (AbstractC4395.m8907(linkedHashMap.get(c23576), Boolean.TRUE)) {
+                            if (AbstractC2313.m4362(i3)) {
                                 Log.v("FragmentManager", "Ignoring Animator set on " + abstractComponentCallbacksC23383 + " as this Fragment was involved in a Transition.");
                             }
-                            c2329.m305();
+                            c2329.m306();
                             c2349 = this;
                             arrayList8 = arrayList2;
                             z5 = z2;
                         } else {
-                            if (c23576.f6982 == SpecialEffectsController$Operation$State.GONE) {
+                            if (c23576.f6983 == SpecialEffectsController$Operation$State.GONE) {
                                 animator = animator2;
                                 z3 = true;
                             } else {
@@ -336,7 +336,7 @@ public final class C2349 {
                             if (z3) {
                                 arrayList5.remove(c23576);
                             }
-                            View view3 = abstractComponentCallbacksC23383.f6880;
+                            View view3 = abstractComponentCallbacksC23383.f6881;
                             viewGroup.startViewTransition(view3);
                             ArrayList arrayList9 = arrayList5;
                             LinkedHashMap linkedHashMap2 = linkedHashMap;
@@ -345,7 +345,7 @@ public final class C2349 {
                             animator3.addListener(new C2327(c2349, view3, z3, c23576, c2329));
                             animator3.setTarget(view3);
                             animator3.start();
-                            if (AbstractC2313.m4352(i3)) {
+                            if (AbstractC2313.m4362(i3)) {
                                 Log.v("FragmentManager", "Animator from operation " + c23576 + " has started.");
                             }
                             ((C2169) c2329.f232).setOnCancelListener(new C0679(animator3, 1, c23576));
@@ -367,39 +367,39 @@ public final class C2349 {
         ArrayList<C2357> arrayList10 = arrayList5;
         for (C2329 c23292 : arrayList8) {
             C2357 c23577 = (C2357) c23292.f231;
-            AbstractComponentCallbacksC2338 abstractComponentCallbacksC23384 = c23577.f6980;
+            AbstractComponentCallbacksC2338 abstractComponentCallbacksC23384 = c23577.f6981;
             if (zContainsValue) {
-                if (AbstractC2313.m4352(i3)) {
+                if (AbstractC2313.m4362(i3)) {
                     Log.v("FragmentManager", "Ignoring Animation set on " + abstractComponentCallbacksC23384 + " as Animations cannot run alongside Transitions.");
                 }
-                c23292.m305();
+                c23292.m306();
             } else if (z6) {
-                if (AbstractC2313.m4352(i3)) {
+                if (AbstractC2313.m4362(i3)) {
                     Log.v("FragmentManager", "Ignoring Animation set on " + abstractComponentCallbacksC23384 + " as Animations cannot run alongside Animators.");
                 }
-                c23292.m305();
+                c23292.m306();
             } else {
-                View view4 = abstractComponentCallbacksC23384.f6880;
+                View view4 = abstractComponentCallbacksC23384.f6881;
                 context.getClass();
-                C0076 c0076M44152 = c23292.m4415(context);
-                if (c0076M44152 == null) {
-                    C5919.m11250("Required value was null.");
+                C0076 c0076M44252 = c23292.m4425(context);
+                if (c0076M44252 == null) {
+                    C5925.m11311("Required value was null.");
                     return;
                 }
-                Animation animation = (Animation) c0076M44152.f227;
+                Animation animation = (Animation) c0076M44252.f227;
                 if (animation == null) {
-                    C5919.m11250("Required value was null.");
+                    C5925.m11311("Required value was null.");
                     return;
                 }
-                if (c23577.f6982 != SpecialEffectsController$Operation$State.REMOVED) {
+                if (c23577.f6983 != SpecialEffectsController$Operation$State.REMOVED) {
                     view4.startAnimation(animation);
-                    c23292.m305();
+                    c23292.m306();
                 } else {
                     viewGroup.startViewTransition(view4);
                     RunnableC2318 runnableC2318 = new RunnableC2318(animation, viewGroup, view4);
                     runnableC2318.setAnimationListener(new AnimationAnimationListenerC2345(c23577, c2349, view4, c23292));
                     view4.startAnimation(runnableC2318);
-                    if (AbstractC2313.m4352(i3)) {
+                    if (AbstractC2313.m4362(i3)) {
                         Log.v("FragmentManager", "Animation from operation " + c23577 + " has started.");
                     }
                 }
@@ -407,88 +407,88 @@ public final class C2349 {
             }
         }
         for (C2357 c23578 : arrayList10) {
-            View view5 = c23578.f6980.f6880;
-            SpecialEffectsController$Operation$State specialEffectsController$Operation$State5 = c23578.f6982;
+            View view5 = c23578.f6981.f6881;
+            SpecialEffectsController$Operation$State specialEffectsController$Operation$State5 = c23578.f6983;
             view5.getClass();
             specialEffectsController$Operation$State5.applyState(view5);
         }
         arrayList10.clear();
-        if (AbstractC2313.m4352(i3)) {
+        if (AbstractC2313.m4362(i3)) {
             Log.v("FragmentManager", "Completed executing operations from " + c23572 + " to " + c23574);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m4462(SpecialEffectsController$Operation$State specialEffectsController$Operation$State, SpecialEffectsController$Operation$LifecycleImpact specialEffectsController$Operation$LifecycleImpact, C2304 c2304) {
-        synchronized (this.f6955) {
+    public final void m4472(SpecialEffectsController$Operation$State specialEffectsController$Operation$State, SpecialEffectsController$Operation$LifecycleImpact specialEffectsController$Operation$LifecycleImpact, C2304 c2304) {
+        synchronized (this.f6956) {
             C2169 c2169 = new C2169();
-            AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = c2304.f6753;
+            AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = c2304.f6754;
             abstractComponentCallbacksC2338.getClass();
-            C2357 c2357M4459 = m4459(abstractComponentCallbacksC2338);
-            if (c2357M4459 != null) {
-                c2357M4459.m4469(specialEffectsController$Operation$State, specialEffectsController$Operation$LifecycleImpact);
+            C2357 c2357M4469 = m4469(abstractComponentCallbacksC2338);
+            if (c2357M4469 != null) {
+                c2357M4469.m4479(specialEffectsController$Operation$State, specialEffectsController$Operation$LifecycleImpact);
                 return;
             }
             final C2357 c2357 = new C2357(specialEffectsController$Operation$State, specialEffectsController$Operation$LifecycleImpact, c2304, c2169);
-            this.f6955.add(c2357);
+            this.f6956.add(c2357);
             final int i = 0;
-            c2357.f6979.add(new Runnable(this) { // from class: androidx.fragment.app.飘花落叶言子苏楪哲兰世
+            c2357.f6980.add(new Runnable(this) { // from class: androidx.fragment.app.飘花落叶言子苏楪哲兰世
 
                 /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ C2349 f6989;
+                public final /* synthetic */ C2349 f6990;
 
                 {
-                    this.f6989 = this;
+                    this.f6990 = this;
                 }
 
                 @Override // java.lang.Runnable
                 public final void run() {
                     int i2 = i;
                     C2357 c23572 = c2357;
-                    C2349 c2349 = this.f6989;
+                    C2349 c2349 = this.f6990;
                     switch (i2) {
                         case 0:
-                            if (c2349.f6955.contains(c23572)) {
-                                SpecialEffectsController$Operation$State specialEffectsController$Operation$State2 = c23572.f6982;
-                                View view = c23572.f6980.f6880;
+                            if (c2349.f6956.contains(c23572)) {
+                                SpecialEffectsController$Operation$State specialEffectsController$Operation$State2 = c23572.f6983;
+                                View view = c23572.f6981.f6881;
                                 view.getClass();
                                 specialEffectsController$Operation$State2.applyState(view);
                             }
                             break;
                         default:
+                            c2349.f6956.remove(c23572);
                             c2349.f6955.remove(c23572);
-                            c2349.f6954.remove(c23572);
                             break;
                     }
                 }
             });
             final int i2 = 1;
-            c2357.f6979.add(new Runnable(this) { // from class: androidx.fragment.app.飘花落叶言子苏楪哲兰世
+            c2357.f6980.add(new Runnable(this) { // from class: androidx.fragment.app.飘花落叶言子苏楪哲兰世
 
                 /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ C2349 f6989;
+                public final /* synthetic */ C2349 f6990;
 
                 {
-                    this.f6989 = this;
+                    this.f6990 = this;
                 }
 
                 @Override // java.lang.Runnable
                 public final void run() {
                     int i22 = i2;
                     C2357 c23572 = c2357;
-                    C2349 c2349 = this.f6989;
+                    C2349 c2349 = this.f6990;
                     switch (i22) {
                         case 0:
-                            if (c2349.f6955.contains(c23572)) {
-                                SpecialEffectsController$Operation$State specialEffectsController$Operation$State2 = c23572.f6982;
-                                View view = c23572.f6980.f6880;
+                            if (c2349.f6956.contains(c23572)) {
+                                SpecialEffectsController$Operation$State specialEffectsController$Operation$State2 = c23572.f6983;
+                                View view = c23572.f6981.f6881;
                                 view.getClass();
                                 specialEffectsController$Operation$State2.applyState(view);
                             }
                             break;
                         default:
+                            c2349.f6956.remove(c23572);
                             c2349.f6955.remove(c23572);
-                            c2349.f6954.remove(c23572);
                             break;
                     }
                 }
@@ -497,14 +497,14 @@ public final class C2349 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m4463() {
-        for (C2357 c2357 : this.f6955) {
-            if (c2357.f6981 == SpecialEffectsController$Operation$LifecycleImpact.ADDING) {
-                View viewM4424 = c2357.f6980.m4424();
+    public final void m4473() {
+        for (C2357 c2357 : this.f6956) {
+            if (c2357.f6982 == SpecialEffectsController$Operation$LifecycleImpact.ADDING) {
+                View viewM4434 = c2357.f6981.m4434();
                 C2354 c2354 = SpecialEffectsController$Operation$State.Companion;
-                int visibility = viewM4424.getVisibility();
+                int visibility = viewM4434.getVisibility();
                 c2354.getClass();
-                c2357.m4469(C2354.m4464(visibility), SpecialEffectsController$Operation$LifecycleImpact.NONE);
+                c2357.m4479(C2354.m4474(visibility), SpecialEffectsController$Operation$LifecycleImpact.NONE);
             }
         }
     }

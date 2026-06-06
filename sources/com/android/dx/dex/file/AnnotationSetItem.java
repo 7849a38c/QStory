@@ -1,14 +1,14 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.annotation.Annotation;
 import com.android.dx.rop.annotation.Annotations;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AnnotationSetItem extends OffsettedItem {
     private static final int ALIGNMENT = 4;
@@ -32,7 +32,7 @@ public final class AnnotationSetItem extends OffsettedItem {
         try {
             return (annotations.size() * 4) + 4;
         } catch (NullPointerException unused) {
-            C2632.m5298("list == null");
+            C2633.m5343("list == null");
             return 0;
         }
     }
@@ -81,7 +81,7 @@ public final class AnnotationSetItem extends OffsettedItem {
         int length = this.items.length;
         if (zAnnotates) {
             annotatedOutput.annotate(0, offsetString() + " annotation set");
-            AbstractC2442.m4552(length, new StringBuilder("  size: "), annotatedOutput, 4);
+            AbstractC2442.m4563(length, new StringBuilder("  size: "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(length);
         for (int i = 0; i < length; i++) {

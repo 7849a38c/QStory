@@ -1,20 +1,20 @@
 package lin.xposed.hook.util.qq;
 
 import android.content.Context;
-import com.bumptech.glide.AbstractC3056;
 import de.robv.android.xposed.XposedHelpers;
 import java.lang.reflect.InvocationTargetException;
 import java.util.HashMap;
-import p007.AbstractC6136;
-import p032.AbstractC6314;
-import p032.AbstractC6318;
-import p035.AbstractC6340;
-import p392.AbstractC9121;
-import p392.C9117;
-import p392.C9125;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p033.AbstractC6333;
+import p033.AbstractC6337;
+import p036.AbstractC6358;
+import p287.AbstractC8405;
+import p389.AbstractC9090;
+import p389.C9086;
+import p389.C9092;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class QQEnvTool {
     public static boolean checkQQ(String str) {
@@ -31,21 +31,21 @@ public class QQEnvTool {
     }
 
     public static int findResId(String str) {
-        return AbstractC6340.f17460.getResources().getIdentifier(str, AbstractC3056.m6668(-3937592030981784999L), AbstractC6340.f17465);
+        return AbstractC6358.f17507.getResources().getIdentifier(str, AbstractC8405.m13973("喵喵喵呜呜喵呜喵~喵喵喵呜喵喵喵呜"), AbstractC6358.f17512);
     }
 
     public static Context getAppInterfaceContext() {
         Object objWaitAppInterface = waitAppInterface();
-        C9125 c9125M14679 = C9125.m14679(objWaitAppInterface);
-        c9125M14679.f25504 = AbstractC3056.m6668(-3937656880692987303L);
-        return (Context) c9125M14679.m14682(objWaitAppInterface, new Object[0]);
+        C9092 c9092M14671 = C9092.m14671(objWaitAppInterface);
+        c9092M14671.f25481 = AbstractC8405.m13973("喵喵喵呜喵呜喵喵~喵喵喵呜喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵呜喵喵呜~喵喵喵呜喵呜喵呜~喵喵喵呜呜呜喵喵");
+        return (Context) c9092M14671.m14674(objWaitAppInterface, new Object[0]);
     }
 
     public static Object getAppRuntime() {
         try {
-            return AbstractC6314.m11819(AbstractC6314.m11815(AbstractC6318.m11838(AbstractC3056.m6668(-3937554308284024231L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937554308284024231L)), AbstractC3056.m6668(-3937643720913192359L), new Class[0]).invoke(null, null), AbstractC3056.m6668(-3937643647898748327L), AbstractC6318.m11838(AbstractC3056.m6668(-3937566896833168807L)), new Class[0], new Object[0]);
+            return AbstractC6333.m11847(AbstractC6333.m11843(AbstractC6337.m11866(AbstractC8405.m13972(72)), AbstractC6337.m11866(AbstractC8405.m13972(72)), AbstractC8405.m13972(897), new Class[0]).invoke(null, null), AbstractC8405.m13972(898), AbstractC6337.m11866(AbstractC8405.m13972(118)), new Class[0], new Object[0]);
         } catch (Exception e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
             return null;
         }
     }
@@ -56,8 +56,8 @@ public class QQEnvTool {
             if (appRuntime == null) {
                 return null;
             }
-            HashMap map = AbstractC6314.f17407;
-            return (String) AbstractC6314.m11815(appRuntime.getClass(), String.class, AbstractC3056.m6668(-3937657009542006183L), new Class[0]).invoke(appRuntime, null);
+            HashMap map = AbstractC6333.f17456;
+            return (String) AbstractC6333.m11843(appRuntime.getClass(), String.class, AbstractC8405.m13972(941), new Class[0]).invoke(appRuntime, null);
         } catch (Exception unused) {
             return null;
         }
@@ -69,8 +69,8 @@ public class QQEnvTool {
             if (appRuntime == null) {
                 return null;
             }
-            HashMap map = AbstractC6314.f17407;
-            return (String) AbstractC6314.m11815(appRuntime.getClass(), String.class, AbstractC3056.m6668(-3937642973588882855L), new Class[0]).invoke(appRuntime, null);
+            HashMap map = AbstractC6333.f17456;
+            return (String) AbstractC6333.m11843(appRuntime.getClass(), String.class, AbstractC8405.m13972(905), new Class[0]).invoke(appRuntime, null);
         } catch (Exception unused) {
             return null;
         }
@@ -91,9 +91,9 @@ public class QQEnvTool {
             if (appRuntime == null) {
                 return 0L;
             }
-            String strM6668 = AbstractC3056.m6668(-3937657258650109351L);
-            HashMap map = AbstractC6314.f17407;
-            return ((Long) AbstractC6314.m11815(appRuntime.getClass(), Long.TYPE, strM6668, new Class[0]).invoke(appRuntime, null)).longValue();
+            String strM13972 = AbstractC8405.m13972(939);
+            HashMap map = AbstractC6333.f17456;
+            return ((Long) AbstractC6333.m11843(appRuntime.getClass(), Long.TYPE, strM13972, new Class[0]).invoke(appRuntime, null)).longValue();
         } catch (Exception unused) {
             return 0L;
         }
@@ -105,12 +105,12 @@ public class QQEnvTool {
             if (appRuntime == null) {
                 return null;
             }
-            String strM6668 = AbstractC3056.m6668(-3937642849034831271L);
-            Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937657095441352103L));
+            String strM13972 = AbstractC8405.m13972(907);
+            Class clsM11866 = AbstractC6337.m11866(AbstractC8405.m13972(940));
             Class[] clsArr = {Integer.TYPE};
             Object[] objArr = {Integer.valueOf(i)};
-            HashMap map = AbstractC6314.f17407;
-            return AbstractC6314.m11815(appRuntime.getClass(), clsM11838, strM6668, clsArr).invoke(appRuntime, objArr);
+            HashMap map = AbstractC6333.f17456;
+            return AbstractC6333.m11843(appRuntime.getClass(), clsM11866, strM13972, clsArr).invoke(appRuntime, objArr);
         } catch (Exception unused) {
             return null;
         }
@@ -118,29 +118,29 @@ public class QQEnvTool {
 
     public static String getPSkey(String str) {
         try {
-            return (String) AbstractC6314.m11819(getManager(2), AbstractC3056.m6668(-3937632326364956071L), String.class, new Class[]{String.class, String.class}, getCurrentUin(), str);
+            return (String) AbstractC6333.m11847(getManager(2), AbstractC8405.m13972(649), String.class, new Class[]{String.class, String.class}, getCurrentUin(), str);
         } catch (Exception unused) {
             return null;
         }
     }
 
     public static Object getQRouteApi(Class<?> cls) {
-        String strM6668 = AbstractC3056.m6668(-3937657366024291751L);
-        HashMap map = AbstractC6314.f17407;
+        String strM13972 = AbstractC8405.m13972(938);
+        HashMap map = AbstractC6333.f17456;
         try {
-            return AbstractC6314.m11821(AbstractC6318.m11838(strM6668), AbstractC3056.m6668(-3937657275829978535L), new Class[]{Class.class}).invoke(null, cls);
+            return AbstractC6333.m11849(AbstractC6337.m11866(strM13972), AbstractC8405.m13973("喵喵喵呜喵喵呜喵~喵喵喵喵喵呜喵呜~喵喵喵呜喵喵呜呜"), new Class[]{Class.class}).invoke(null, cls);
         } catch (IllegalAccessException e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
             return null;
         } catch (InvocationTargetException e2) {
-            C5919.m11252(e2);
+            C5925.m11313(e2);
             return null;
         }
     }
 
     public static String getRealSkey() {
         try {
-            return (String) AbstractC6314.m11819(getManager(2), AbstractC3056.m6668(-3937632343544825255L), String.class, new Class[]{String.class}, getCurrentUin());
+            return (String) AbstractC6333.m11847(getManager(2), AbstractC8405.m13972(648), String.class, new Class[]{String.class}, getCurrentUin());
         } catch (Exception unused) {
             return null;
         }
@@ -148,7 +148,7 @@ public class QQEnvTool {
 
     public static Object getRunningService(Class<?> cls, String str) {
         try {
-            return AbstractC6314.m11817(getAppRuntime(), AbstractC3056.m6668(-3937657503463245223L), new Class[]{Class.class, String.class}, cls, str);
+            return AbstractC6333.m11845(getAppRuntime(), AbstractC8405.m13972(936), new Class[]{Class.class, String.class}, cls, str);
         } catch (Exception unused) {
             return null;
         }
@@ -156,30 +156,30 @@ public class QQEnvTool {
 
     public static Object getRuntimeService(Class<?> cls, String str) {
         try {
-            return AbstractC6314.m11817(peekAppRuntimeOrNull(), AbstractC3056.m6668(-3937657503463245223L), new Class[]{Class.class, String.class}, cls, str);
+            return AbstractC6333.m11845(peekAppRuntimeOrNull(), AbstractC8405.m13972(936), new Class[]{Class.class, String.class}, cls, str);
         } catch (Exception unused) {
             return null;
         }
     }
 
     public static String getUidFromUin(String str) {
-        return (String) XposedHelpers.callMethod(AbstractC6136.m11554(-3937595179192812967L), AbstractC3056.m6668(-3937657477693441447L), new Object[]{str});
+        return (String) XposedHelpers.callMethod(AbstractC6183.m11587(316), AbstractC8405.m13972(937), new Object[]{str});
     }
 
     public static String getUinFromUid(String str) {
-        return (String) XposedHelpers.callMethod(AbstractC6136.m11554(-3937595179192812967L), AbstractC3056.m6668(-3937594917199807911L), new Object[]{str});
+        return (String) XposedHelpers.callMethod(AbstractC6183.m11587(316), AbstractC8405.m13972(318), new Object[]{str});
     }
 
     public static Object peekAppRuntimeOrNull() {
         try {
-            String strM6668 = AbstractC3056.m6668(-3937593001644393895L);
-            int i = C9117.f25488;
-            C9117 c9117M14648 = C9117.m14648(AbstractC9121.m14657(strM6668));
-            c9117M14648.f25490 = AbstractC3056.m6668(-3937601501384672679L);
-            Object objM14653 = c9117M14648.m14653(null);
-            C9125 c9125M14679 = C9125.m14679(objM14653);
-            c9125M14679.f25504 = AbstractC3056.m6668(-3937656953707431335L);
-            return c9125M14679.m14682(objM14653, new Object[0]);
+            String strM13972 = AbstractC8405.m13972(332);
+            int i = C9086.f25468;
+            C9086 c9086M14662 = C9086.m14662(AbstractC9090.m14669(strM13972));
+            c9086M14662.f25470 = AbstractC8405.m13972(402);
+            Object objM14665 = c9086M14662.m14665(null);
+            C9092 c9092M14671 = C9092.m14671(objM14665);
+            c9092M14671.f25481 = AbstractC8405.m13972(942);
+            return c9092M14671.m14674(objM14665, new Object[0]);
         } catch (Exception unused) {
             return null;
         }

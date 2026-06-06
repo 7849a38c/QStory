@@ -1,71 +1,30 @@
 package top.suzhelan.qstory.hook.item;
 
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedBridge;
-import java.lang.reflect.Method;
-import java.util.ArrayList;
-import java.util.Iterator;
+import android.app.Activity;
+import de.robv.android.xposed.XposedHelpers;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4394;
 import net.bytebuddy.description.method.MethodDescription;
-import org.xmlpull.v1.XmlPullParser;
-import p026.AbstractC6293;
-import p035.AbstractC6340;
-import p053.AbstractC6560;
-import p253.AbstractC8189;
-import top.suzhelan.qstory.hook.api.C5811;
+import p026.AbstractC6311;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世楪哲兰苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5885 extends AbstractC6293 {
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static Method m11226(Class cls) {
-        try {
-            Method[] declaredMethods = cls.getDeclaredMethods();
-            AbstractC3056.m6668(-3937714304405734823L);
-            declaredMethods.getClass();
-            for (Method method : declaredMethods) {
-                if (AbstractC4394.m8917(method.getReturnType(), ArrayList.class) && method.getParameterTypes().length == 1 && AbstractC4394.m8917(method.getParameterTypes()[0], XmlPullParser.class)) {
-                    return method;
-                }
-            }
-        } catch (Exception unused) {
-        }
-        try {
-            return cls.getDeclaredMethod(AbstractC3056.m6668(-3937755433012561319L), XmlPullParser.class);
-        } catch (NoSuchMethodException unused2) {
-            Iterator it = AbstractC8189.m13659(AbstractC3056.m6668(-3937755454487397799L), AbstractC3056.m6668(-3937755398652822951L), AbstractC3056.m6668(-3937755312753477031L)).iterator();
-            while (it.hasNext()) {
-                try {
-                    return cls.getDeclaredMethod((String) it.next(), XmlPullParser.class);
-                } catch (NoSuchMethodException unused3) {
-                }
-            }
-            return null;
-        }
-    }
-
-    @Override // p026.AbstractC6296
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世哲楪苏兰;", "L飘花落叶言世哲兰苏子楪/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5885 extends AbstractC6311 {
+    @Override // p026.AbstractC6314
     public final void loadHook(ClassLoader classLoader) {
-        AbstractC3056.m6668(-3937615941064721831L);
+        AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵呜呜呜呜喵");
         classLoader.getClass();
         try {
-            int i = AbstractC6340.f17461;
-            Class<?> clsLoadClass = classLoader.loadClass(i >= 6458 ? AbstractC3056.m6668(-3937738850143831463L) : i >= 5626 ? AbstractC3056.m6668(-3937738583855859111L) : AbstractC6560.m12011() ? AbstractC3056.m6668(-3937738489366578599L) : AbstractC3056.m6668(-3937755707890468263L));
-            clsLoadClass.getClass();
-            Method methodM11226 = m11226(clsLoadClass);
-            if (methodM11226 != null) {
-                XposedBridge.hookMethod(methodM11226, new C5811(this, 3));
-            }
+            XposedHelpers.findAndHookMethod(Activity.class, AbstractC8405.m13972(1877), new Object[]{new C5930(this)});
         } catch (Exception unused) {
         }
     }
 
-    @Override // p026.AbstractC6293
+    @Override // p026.AbstractC6311
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11178() {
-        return AbstractC3056.m6668(-3937738863028733351L);
+    public final String mo11235() {
+        return AbstractC8405.m13972(1876);
     }
 }

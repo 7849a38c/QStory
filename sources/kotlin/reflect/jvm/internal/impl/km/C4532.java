@@ -1,34 +1,34 @@
 package kotlin.reflect.jvm.internal.impl.km;
 
 import androidx.activity.AbstractC0053;
-import kotlin.jvm.internal.AbstractC4394;
-import p000.AbstractC6087;
+import com.bumptech.glide.AbstractC3066;
+import kotlin.jvm.internal.AbstractC4395;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4532 extends AbstractC6087 {
+public final class C4532 extends AbstractC3066 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final String f13198;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f13201;
 
     public C4532(String str) {
         str.getClass();
-        this.f13198 = str;
+        this.f13201 = str;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof C4532) && AbstractC4394.m8917(this.f13198, ((C4532) obj).f13198);
+        return (obj instanceof C4532) && AbstractC4395.m8907(this.f13201, ((C4532) obj).f13201);
     }
 
     public final int hashCode() {
-        return this.f13198.hashCode();
+        return this.f13201.hashCode();
     }
 
     public final String toString() {
-        return AbstractC0053.m155(new StringBuilder("Class(name="), this.f13198, ')');
+        return AbstractC0053.m148(new StringBuilder("TypeAlias(name="), this.f13201, ')');
     }
 }

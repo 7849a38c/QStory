@@ -1,41 +1,57 @@
 package com.google.protobuf;
 
+import java.util.Iterator;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世子兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世子兰苏哲楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3387 implements Map.Entry {
+public final class C3387 implements Iterator {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public Iterator f11044;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public Map.Entry f11041;
+    public final /* synthetic */ int f11045 = 1;
 
-    @Override // java.util.Map.Entry
-    public final Object getKey() {
-        return this.f11041.getKey();
+    public C3387(Iterator it) {
+        this.f11044 = it;
     }
 
-    @Override // java.util.Map.Entry
-    public final Object getValue() {
-        C3382 c3382 = (C3382) this.f11041.getValue();
-        if (c3382 == null) {
-            return null;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        switch (this.f11045) {
         }
-        return c3382.m7501();
+        return this.f11044.hasNext();
     }
 
-    @Override // java.util.Map.Entry
-    public final Object setValue(Object obj) {
-        if (!(obj instanceof InterfaceC3440)) {
-            C5919.m11249("LazyField now only used for MessageSet, and the value of MessageSet must be an instance of MessageLite");
-            return null;
+    @Override // java.util.Iterator
+    public final Object next() {
+        switch (this.f11045) {
+            case 0:
+                Map.Entry entry = (Map.Entry) this.f11044.next();
+                if (!(entry.getValue() instanceof C3383)) {
+                    return entry;
+                }
+                C3388 c3388 = new C3388();
+                c3388.f11046 = entry;
+                return c3388;
+            default:
+                return (String) this.f11044.next();
         }
-        C3382 c3382 = (C3382) this.f11041.getValue();
-        InterfaceC3440 interfaceC3440 = c3382.f11029;
-        c3382.f11031 = null;
-        c3382.f11028 = null;
-        c3382.f11029 = (InterfaceC3440) obj;
-        return interfaceC3440;
+    }
+
+    @Override // java.util.Iterator
+    public final void remove() {
+        switch (this.f11045) {
+            case 0:
+                this.f11044.remove();
+                return;
+            default:
+                throw new UnsupportedOperationException();
+        }
+    }
+
+    public /* synthetic */ C3387() {
     }
 }

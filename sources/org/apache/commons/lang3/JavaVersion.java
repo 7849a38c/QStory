@@ -2,7 +2,7 @@ package org.apache.commons.lang3;
 
 import net.bytebuddy.pool.TypePool;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum JavaVersion {
     JAVA_0_9(1.5f, "0.9"),
@@ -118,9 +118,9 @@ public enum JavaVersion {
     private static float maxVersion() {
         String str = "99.0";
         try {
-            if (!AbstractC5694.m11002("java.specification.version")) {
+            if (!AbstractC5695.m11059("java.specification.version")) {
                 String property = System.getProperty("java.specification.version");
-                if (!AbstractC5694.m11002(property)) {
+                if (!AbstractC5695.m11059(property)) {
                     str = property;
                 }
             }

@@ -1,28 +1,27 @@
 package top.suzhelan.qstory;
 
 import android.app.Application;
-import com.bumptech.glide.AbstractC3056;
 import com.kongzue.dialogx.DialogX$THEME;
-import com.kongzue.dialogx.interfaces.AbstractC3737;
+import com.kongzue.dialogx.interfaces.AbstractC3738;
 import kotlin.Metadata;
+import kotlin.reflect.jvm.internal.types.AbstractC4922;
 import net.bytebuddy.description.method.MethodDescription;
-import p033.AbstractC6325;
-import p261.AbstractC8247;
-import p342.C8821;
+import p230.C8049;
+import p261.AbstractC8248;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/FixApplication;", "Landroid/app/Application;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
 public final class FixApplication extends Application {
     @Override // android.app.Application
     public final void onCreate() {
         super.onCreate();
-        String str = C8821.f24811;
-        String str2 = getDataDir().getAbsolutePath() + AbstractC3056.m6668(-3937707737400739239L);
-        AbstractC3056.m6668(-3937816627706594727L);
-        C8821.f24811 = str2;
-        AbstractC6325 abstractC6325 = AbstractC8247.f22824;
-        AbstractC3737.m8047(this);
-        AbstractC8247.f22823 = DialogX$THEME.AUTO;
+        String str = getDataDir().getAbsolutePath() + AbstractC8405.m13973("喵呜喵呜呜呜喵喵~喵喵喵呜喵呜呜喵~喵喵喵呜喵呜喵呜~喵喵喵喵喵呜呜喵~喵喵喵喵喵喵呜呜~喵喵喵喵喵呜喵呜~喵喵喵喵喵呜呜喵");
+        AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜呜喵~喵喵喵喵喵喵喵喵");
+        C8049.f22218 = str;
+        AbstractC4922 abstractC4922 = AbstractC8248.f22823;
+        AbstractC3738.m8034(this);
+        AbstractC8248.f22822 = DialogX$THEME.AUTO;
     }
 }

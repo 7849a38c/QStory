@@ -1,14 +1,14 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.SourcePosition;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import com.android.dx.util.IntList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SwitchData extends VariableSizeInsn {
     private final IntList cases;
@@ -19,24 +19,24 @@ public final class SwitchData extends VariableSizeInsn {
     public SwitchData(SourcePosition sourcePosition, CodeAddress codeAddress, IntList intList, CodeAddress[] codeAddressArr) {
         super(sourcePosition, RegisterSpecList.EMPTY);
         if (codeAddress == null) {
-            C2632.m5298("user == null");
+            C2633.m5343("user == null");
             throw null;
         }
         if (intList == null) {
-            C2632.m5298("cases == null");
+            C2633.m5343("cases == null");
             throw null;
         }
         if (codeAddressArr == null) {
-            C2632.m5298("targets == null");
+            C2633.m5343("targets == null");
             throw null;
         }
         int size = intList.size();
         if (size != codeAddressArr.length) {
-            C5919.m11249("cases / targets mismatch");
+            C5925.m11310("cases / targets mismatch");
             throw null;
         }
         if (size > 65535) {
-            C5919.m11249("too many cases");
+            C5925.m11310("too many cases");
             throw null;
         }
         this.user = codeAddress;

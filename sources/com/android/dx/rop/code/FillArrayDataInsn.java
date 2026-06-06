@@ -1,6 +1,6 @@
 package com.android.dx.rop.code;
 
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.type.StdTypeList;
@@ -8,7 +8,7 @@ import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeList;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class FillArrayDataInsn extends Insn {
     private final Constant arrayType;
@@ -17,7 +17,7 @@ public final class FillArrayDataInsn extends Insn {
     public FillArrayDataInsn(Rop rop, SourcePosition sourcePosition, RegisterSpecList registerSpecList, ArrayList<Constant> arrayList, Constant constant) {
         super(rop, sourcePosition, null, registerSpecList);
         if (rop.getBranchingness() != 1) {
-            C2941.m6334(rop.getBranchingness(), "opcode with invalid branchingness: ");
+            C2942.m6392(rop.getBranchingness(), "opcode with invalid branchingness: ");
             throw null;
         }
         this.initValues = arrayList;

@@ -1,10 +1,8 @@
 package lin.xposed.hook.javaplugin.controller;
 
-import androidx.compose.foundation.draganddrop.AbstractC0455;
 import bsh.BshMethod;
 import bsh.Interpreter;
 import bsh.NameSpace;
-import com.bumptech.glide.AbstractC3056;
 import de.robv.android.xposed.XposedBridge;
 import java.io.File;
 import java.io.IOException;
@@ -17,14 +15,16 @@ import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import kotlin.reflect.jvm.internal.AbstractC5062;
 import lin.xposed.hook.javaplugin.api.QQNTPluginMethod;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.util.qq.QQEnvTool;
-import p032.AbstractC6318;
-import p035.AbstractC6340;
-import top.suzhelan.qstory.hook.item.C5919;
+import p033.AbstractC6337;
+import p036.AbstractC6358;
+import p287.AbstractC8405;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginLoader {
     private final PluginInfo pluginInfo;
@@ -41,96 +41,96 @@ public class PluginLoader {
     }
 
     private void registerDataStorageMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615399898842535L), String.class, String.class, String.class), qQNTPluginMethod));
-        String strM6668 = AbstractC3056.m6668(-3937615305409562023L);
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(638), String.class, String.class, String.class), qQNTPluginMethod));
+        String strM13973 = AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵喵喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵喵喵喵呜~喵喵喵喵呜喵呜呜~喵喵喵呜呜喵喵喵");
         Class cls = Integer.TYPE;
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM6668, String.class, String.class, cls), qQNTPluginMethod));
-        String strM66682 = AbstractC3056.m6668(-3937615335474333095L);
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM13973, String.class, String.class, cls), qQNTPluginMethod));
+        String strM13972 = AbstractC8405.m13972(639);
         Class cls2 = Boolean.TYPE;
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM66682, String.class, String.class, cls2), qQNTPluginMethod));
-        String strM66683 = AbstractC3056.m6668(-3937615279639758247L);
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM13972, String.class, String.class, cls2), qQNTPluginMethod));
+        String strM139732 = AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵喵喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵喵呜喵喵~喵喵喵喵呜喵呜喵~喵喵喵喵喵喵呜喵~喵喵喵喵喵呜呜喵");
         Class cls3 = Long.TYPE;
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM66683, String.class, String.class, cls3), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615176560543143L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615176560543143L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615219510216103L), String.class, String.class, cls), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615112136033703L), String.class, String.class, cls2), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615125020935591L), String.class, String.class, cls3), qQNTPluginMethod));
-        String strM66684 = AbstractC3056.m6668(-3937615021941720487L);
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM139732, String.class, String.class, cls3), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(640), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(640), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵呜喵喵~喵喵喵呜喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵喵喵喵呜~喵喵喵喵呜喵呜呜~喵喵喵呜呜喵喵喵"), String.class, String.class, cls), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(641), String.class, String.class, cls2), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵呜喵喵~喵喵喵呜喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵喵呜喵喵~喵喵喵喵呜喵呜喵~喵喵喵喵喵喵呜喵~喵喵喵喵喵呜呜喵"), String.class, String.class, cls3), qQNTPluginMethod));
+        String strM139722 = AbstractC8405.m13972(642);
         Class cls4 = Float.TYPE;
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM66684, String.class, String.class, cls4), qQNTPluginMethod));
-        String strM66685 = AbstractC3056.m6668(-3937615060596426151L);
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM139722, String.class, String.class, cls4), qQNTPluginMethod));
+        String strM139723 = AbstractC8405.m13972(643);
         Class cls5 = Double.TYPE;
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM66685, String.class, String.class, cls5), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632558293190055L), String.class, String.class, cls4), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632493868680615L), String.class, String.class, cls5), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM139723, String.class, String.class, cls5), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(644), String.class, String.class, cls4), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(645), String.class, String.class, cls5), qQNTPluginMethod));
     }
 
     private void registerFileMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937630982040192423L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631003515028903L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937630934795552167L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937630788766664103L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937630711457252775L), String.class, byte[].class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(668), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(669), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(670), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(671), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(672), String.class, byte[].class), qQNTPluginMethod));
     }
 
     private static void registerGetInfoMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937617117885760935L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937617074936087975L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616958971970983L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616877367592359L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616834417919399L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616744223606183L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937609185081165223L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616679799096743L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616662619227559L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616572424914343L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616529475241383L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616396331255207L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616331906745767L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937616267482236327L), String.class, String.class, Integer.TYPE), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(613), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(614), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(615), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(616), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(617), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(618), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(511), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(619), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(620), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(621), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(622), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(623), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(624), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(625), String.class, String.class, Integer.TYPE), qQNTPluginMethod));
     }
 
     private void registerHttpMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632115911558567L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632115911558567L), String.class, Map.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632012832343463L), String.class, Map.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632012832343463L), String.class, Map.class, Map.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632051487049127L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632051487049127L), String.class, Map.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631935522932135L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631935522932135L), String.class, String.class, Map.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵喵呜喵喵喵呜喵~喵喵喵喵呜喵喵呜~喵喵喵呜喵呜喵呜"), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜喵喵喵~喵喵呜喵喵喵呜喵~喵喵喵喵呜喵喵呜~喵喵喵呜喵呜喵呜"), String.class, Map.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(652), String.class, Map.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(652), String.class, Map.class, Map.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(653), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(653), String.class, Map.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(654), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(654), String.class, String.class, Map.class), qQNTPluginMethod));
     }
 
     private void registerMenuMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615704841520551L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615704841520551L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615601762305447L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615502978057639L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615502978057639L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615550222697895L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615382718973351L), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵喵呜喵~喵喵喵呜喵喵喵呜~喵喵喵呜呜呜呜喵~喵喵呜喵喵喵喵呜~喵喵喵呜喵喵喵呜~喵喵喵喵呜喵喵呜~喵喵喵喵呜呜喵喵"), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵喵呜喵~喵喵喵呜喵喵喵呜~喵喵喵呜呜呜呜喵~喵喵呜喵喵喵喵呜~喵喵喵呜喵喵喵呜~喵喵喵喵呜喵喵呜~喵喵喵喵呜呜喵喵"), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(634), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(635), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(635), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(636), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(637), String.class, String.class), qQNTPluginMethod));
     }
 
     private void registerOcrMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937630647032743335L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937630569723332007L), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(673), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(674), String.class), qQNTPluginMethod));
     }
 
     private void registerOtherMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631282687903143L), Object.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937570908332623271L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631171018753447L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631226853328295L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631123774113191L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631158133851559L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631055054636455L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631042169734567L), Throwable.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631067939538343L), Object.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵喵喵呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵呜呜喵呜呜~喵喵喵呜喵喵喵呜"), Object.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(82), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜呜喵喵"), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜呜喵喵~喵喵呜喵喵喵喵呜~喵喵喵喵呜喵喵呜~喵喵喵呜呜喵喵呜"), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜呜喵喵~喵喵呜喵呜呜呜呜~喵喵喵喵呜呜喵呜~喵喵喵呜喵喵呜呜"), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜呜喵喵~喵喵呜喵喵呜喵喵~喵喵喵喵呜呜喵呜~喵喵喵呜喵喵呜呜"), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵呜呜喵~喵喵喵喵喵喵呜呜~喵喵喵呜呜喵呜呜~喵喵喵喵喵呜喵喵"), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵呜呜喵~喵喵喵喵喵呜呜呜~喵喵喵喵呜喵喵喵~喵喵喵喵喵呜呜呜~喵喵喵呜喵呜呜呜"), Throwable.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜呜喵呜"), Object.class), qQNTPluginMethod));
     }
 
     private void registerPluginImports() {
-        this.pluginInfo.getInterpreter().getNameSpace().importPackage(AbstractC3056.m6668(-3937630483823986087L));
+        this.pluginInfo.getInterpreter().getNameSpace().importPackage(AbstractC8405.m13972(675));
     }
 
     private void registerPluginInterfaces() {
@@ -150,56 +150,56 @@ public class PluginLoader {
 
     private void registerPluginVariables() {
         NameSpace nameSpace = this.pluginInfo.getInterpreter().getNameSpace();
-        nameSpace.setVariable(AbstractC3056.m6668(-3937616005489231271L), AbstractC6340.f17460);
-        nameSpace.setVariable(AbstractC3056.m6668(-3937616039848969639L), this.pluginInfo.getPluginID());
-        nameSpace.setVariable(AbstractC3056.m6668(-3937615941064721831L), AbstractC6340.f17460.getClassLoader());
-        nameSpace.setVariable(AbstractC3056.m6668(-3937615971129492903L), this.pluginInfo.getPluginLocalPath());
-        nameSpace.setVariable(AbstractC3056.m6668(-3937615868050277799L), QQEnvTool.getCurrentUin());
+        nameSpace.setVariable(AbstractC8405.m13973("喵喵喵呜喵喵喵喵~喵喵喵呜呜喵呜喵~喵喵喵呜喵呜喵喵~喵喵喵呜呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵呜喵呜喵呜"), AbstractC6358.f17507);
+        nameSpace.setVariable(AbstractC8405.m13972(629), this.pluginInfo.getPluginID());
+        nameSpace.setVariable(AbstractC8405.m13973("喵喵喵呜呜呜呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜呜喵呜呜~喵喵喵喵呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵呜呜呜呜喵"), AbstractC6358.f17507.getClassLoader());
+        nameSpace.setVariable(AbstractC8405.m13973("喵喵喵呜喵喵呜喵~喵喵喵喵喵呜喵呜~喵喵喵喵呜喵呜喵~喵喵呜呜呜喵喵喵~喵喵喵喵喵呜喵喵~喵喵喵呜呜喵喵喵~喵喵喵喵呜喵喵呜"), this.pluginInfo.getPluginLocalPath());
+        nameSpace.setVariable(AbstractC8405.m13973("喵喵喵呜呜呜呜喵~喵喵喵喵呜呜喵喵~喵喵呜喵呜呜呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜喵呜呜"), QQEnvTool.getCurrentUin());
     }
 
     private void registerSKeyMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632536818353575L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632420854236583L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632343544825255L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632292005217703L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632326364956071L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632227580708263L), null), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632244760577447L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632193220969895L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937632085846787495L), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(646), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(647), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(648), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵呜喵喵~喵喵喵呜喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜呜呜喵呜呜~喵喵喵喵呜呜呜喵~喵喵喵喵呜喵喵呜~喵喵喵呜呜喵喵喵"), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(649), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(650), null), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(651), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵呜喵喵~喵喵喵呜喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵呜喵呜喵~喵喵呜喵呜呜呜喵~喵喵呜喵喵喵呜喵"), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜喵呜喵喵~喵喵喵呜喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵呜呜呜呜~喵喵呜呜喵喵喵呜~喵喵呜喵喵呜呜呜"), String.class), qQNTPluginMethod));
     }
 
     private void registerSendMsgMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937579786030024103L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631888278291879L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631922638030247L), String.class, String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631802378945959L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631737954436519L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631776609142183L), String.class), qQNTPluginMethod));
-        String strM6668 = AbstractC3056.m6668(-3937631776609142183L);
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜喵喵~喵喵呜喵呜喵喵喵~喵喵喵呜呜呜呜呜~喵喵喵喵喵呜呜喵"), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜喵喵~喵喵呜呜喵呜喵呜~喵喵喵喵喵呜喵呜~喵喵喵喵喵喵呜喵"), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(655), String.class, String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(656), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(657), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(658), String.class), qQNTPluginMethod));
+        String strM13972 = AbstractC8405.m13972(658);
         Class cls = Integer.TYPE;
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM6668, String.class, cls), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631677824894375L), String.class, Object.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631686414828967L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631583335613863L), Object.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631583335613863L), Object.class, cls, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631630580254119L), String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631570450711975L), String.class, String.class, Object.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631445896660391L), String.class, String.class, cls), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631493141300647L), String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631433011758503L), String.class, String.class, cls), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631334227510695L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631342817445287L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937631248328164775L), Object.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(strM13972, String.class, cls), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(659), String.class, Object.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜喵喵~喵喵呜呜喵呜喵呜~喵喵喵喵呜呜喵呜~喵喵喵喵呜喵喵喵"), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(660), Object.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(660), Object.class, cls, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(661), String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(662), String.class, String.class, Object.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(663), String.class, String.class, cls), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(664), String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(665), String.class, String.class, cls), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(666), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(667), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜喵喵~喵喵呜呜喵喵喵呜~喵喵喵喵喵呜喵呜~喵喵喵呜喵喵喵呜"), Object.class, String.class), qQNTPluginMethod));
     }
 
     private void registerTroopMethod(NameSpace nameSpace, QQNTPluginMethod qQNTPluginMethod) {
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615859460343207L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615893820081575L), String.class, String.class, String.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615829395572135L), Object.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615734906291623L), Object.class), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615743496226215L), String.class, String.class, Integer.TYPE), qQNTPluginMethod));
-        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC3056.m6668(-3937615649006945703L), String.class, String.class, Boolean.TYPE), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜喵喵喵喵~喵喵喵喵呜呜呜喵~喵喵呜喵呜喵呜呜~喵喵喵喵喵呜喵喵~喵喵喵呜呜呜呜喵~喵喵喵喵喵呜喵呜"), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(630), String.class, String.class, String.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(631), Object.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(632), Object.class), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13972(633), String.class, String.class, Integer.TYPE), qQNTPluginMethod));
+        nameSpace.setMethod(new BshMethod(QQNTPluginMethod.class.getMethod(AbstractC8405.m13973("喵喵喵呜呜喵喵喵~喵喵喵呜呜呜喵喵~喵喵喵呜呜喵喵呜~喵喵喵喵喵喵呜呜"), String.class, String.class, Boolean.TYPE), qQNTPluginMethod));
     }
 
     public synchronized void addClassLoader(ClassLoader classLoader) {
@@ -218,9 +218,9 @@ public class PluginLoader {
     }
 
     public void loadPlugin() throws IOException {
-        String str = this.pluginInfo.getPluginLocalPath() + AbstractC3056.m6668(-3937616194467792295L);
+        String str = this.pluginInfo.getPluginLocalPath() + AbstractC8405.m13972(626);
         if (!new File(str).exists()) {
-            C5919.m11246(AbstractC3056.m6668(-3937616138633217447L));
+            C5925.m11307(AbstractC8405.m13972(627));
             return;
         }
         registerPluginVariables();
@@ -232,25 +232,25 @@ public class PluginLoader {
 
     public synchronized void loadPluginByPath(String str) {
         try {
-            this.pluginInfo.getInterpreter().eval(AbstractC0455.m1142(str));
+            this.pluginInfo.getInterpreter().eval(AbstractC5062.m10028(str));
         } finally {
         }
     }
 
     public void onLoad() {
-        PluginManager.invokeToPluginMethod(this, AbstractC3056.m6668(-3937616074208708007L), new Object[0]);
+        PluginManager.invokeToPluginMethod(this, AbstractC8405.m13973("喵喵喵呜呜呜喵喵~喵喵喵呜呜喵呜呜~喵喵呜呜喵呜呜喵~喵喵喵喵喵呜呜呜~喵喵喵喵喵呜喵喵~喵喵喵喵呜喵喵喵"), new Object[0]);
     }
 
     public void stopPlugin() {
-        PluginManager.invokeToPluginMethod(this, AbstractC3056.m6668(-3937616104273479079L), new Object[0]);
+        PluginManager.invokeToPluginMethod(this, AbstractC8405.m13972(628), new Object[0]);
         this.pluginInfo.getInterpreter().getNameSpace().clear();
     }
 
     public String toString() {
-        return AbstractC3056.m6668(-3937630346385032615L) + this.pluginInfo + AbstractC3056.m6668(-3937630316320261543L) + this.dialogItemMap + '}';
+        return AbstractC8405.m13972(676) + this.pluginInfo + AbstractC8405.m13972(677) + this.dialogItemMap + '}';
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class FixClassLoader extends ClassLoader {
         private final List<ClassLoader> loaders;
 
@@ -258,8 +258,8 @@ public class PluginLoader {
             super(ClassLoader.getSystemClassLoader());
             ArrayList arrayList = new ArrayList();
             this.loaders = arrayList;
-            arrayList.add(AbstractC6318.f17411);
-            arrayList.add(AbstractC6318.f17412);
+            arrayList.add(AbstractC6337.f17460);
+            arrayList.add(AbstractC6337.f17461);
             arrayList.add(XposedBridge.class.getClassLoader());
         }
 

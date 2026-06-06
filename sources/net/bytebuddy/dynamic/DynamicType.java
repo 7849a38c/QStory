@@ -1,7 +1,7 @@
 package net.bytebuddy.dynamic;
 
 import androidx.profileinstaller.AbstractC2442;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -86,15 +86,15 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.FileSystem;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.visitor.ContextClassVisitor;
-import p007.AbstractC6136;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface DynamicType extends ClassFileLocator {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Loaded<T> extends DynamicType {
         Map<TypeDescription, Class<?>> getAllLoaded();
 
@@ -103,7 +103,7 @@ public interface DynamicType extends ClassFileLocator {
         Map<TypeDescription, Class<?>> getLoadedAuxiliaryTypes();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Unloaded<T> extends DynamicType {
         Unloaded<T> include(List<? extends DynamicType> list);
 
@@ -147,13 +147,13 @@ public interface DynamicType extends ClassFileLocator {
 
     File toJar(File file, Manifest manifest);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Builder<T> {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface InnerTypeDefinition<S> extends Builder<S> {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface ForType<U> extends InnerTypeDefinition<U> {
                 Builder<U> asMemberType();
             }
@@ -371,13 +371,13 @@ public interface DynamicType extends ClassFileLocator {
 
         ContextClassVisitor wrap(ClassVisitor classVisitor, TypePool typePool, int i, int i2);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface MethodDefinition<S> extends Builder<S> {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface ImplementationDefinition<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase<V> implements ImplementationDefinition<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ImplementationDefinition
                     public <W> ReceiverTypeDefinition<V> defaultValue(W w, Class<? extends W> cls) {
@@ -385,7 +385,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Optional<V> extends ImplementationDefinition<V>, Builder<V> {
                 }
 
@@ -398,10 +398,10 @@ public interface DynamicType extends ClassFileLocator {
                 ReceiverTypeDefinition<U> withoutCode();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface ReceiverTypeDefinition<U> extends MethodDefinition<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase<V> extends AbstractBase<V> implements ReceiverTypeDefinition<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ReceiverTypeDefinition
                     public MethodDefinition<V> receiverType(AnnotatedElement annotatedElement) {
@@ -434,7 +434,7 @@ public interface DynamicType extends ClassFileLocator {
 
             MethodDefinition<S> transform(Transformer<MethodDescription> transformer);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface ParameterDefinition<U> extends ExceptionDefinition<U> {
                 Annotatable<U> withParameter(Type type, String str, int i);
 
@@ -448,10 +448,10 @@ public interface DynamicType extends ClassFileLocator {
 
                 Annotatable<U> withParameter(TypeDefinition typeDefinition, String str, ModifierContributor.ForParameter... forParameterArr);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Simple<V> extends ExceptionDefinition<V> {
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static abstract class AbstractBase<W> extends ExceptionDefinition.AbstractBase<W> implements Simple<W> {
                         @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ParameterDefinition.Simple
                         public Annotatable<W> withParameter(Type type) {
@@ -463,7 +463,7 @@ public interface DynamicType extends ClassFileLocator {
 
                     Annotatable<V> withParameter(TypeDefinition typeDefinition);
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface Annotatable<V> extends Simple<V> {
                         Annotatable<V> annotateParameter(Collection<? extends AnnotationDescription> collection);
 
@@ -473,14 +473,14 @@ public interface DynamicType extends ClassFileLocator {
 
                         Annotatable<V> annotateParameter(AnnotationDescription... annotationDescriptionArr);
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static abstract class AbstractBase<W> extends AbstractBase<W> implements Annotatable<W> {
                             @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ParameterDefinition.Simple.Annotatable
                             public Annotatable<W> annotateParameter(List<? extends Annotation> list) {
                                 return annotateParameter((Collection<? extends AnnotationDescription>) new AnnotationList.ForLoadedAnnotations(list));
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public static abstract class Adapter<X> extends AbstractBase<X> {
                                 @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ImplementationDefinition
                                 public ReceiverTypeDefinition<X> defaultValue(AnnotationValue<?, ?> annotationValue) {
@@ -534,7 +534,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Annotatable<V> extends ParameterDefinition<V> {
                     Annotatable<V> annotateParameter(Collection<? extends AnnotationDescription> collection);
 
@@ -544,14 +544,14 @@ public interface DynamicType extends ClassFileLocator {
 
                     Annotatable<V> annotateParameter(AnnotationDescription... annotationDescriptionArr);
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static abstract class AbstractBase<W> extends AbstractBase<W> implements Annotatable<W> {
                         @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ParameterDefinition.Annotatable
                         public Annotatable<W> annotateParameter(List<? extends Annotation> list) {
                             return annotateParameter((Collection<? extends AnnotationDescription>) new AnnotationList.ForLoadedAnnotations(list));
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static abstract class Adapter<X> extends AbstractBase<X> {
                             @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ImplementationDefinition
                             public ReceiverTypeDefinition<X> defaultValue(AnnotationValue<?, ?> annotationValue) {
@@ -604,7 +604,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase<V> extends ExceptionDefinition.AbstractBase<V> implements ParameterDefinition<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ParameterDefinition
                     public Annotatable<V> withParameter(Type type, String str, Collection<? extends ModifierContributor.ForParameter> collection) {
@@ -632,7 +632,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Initial<V> extends ParameterDefinition<V>, Simple<V> {
                     ExceptionDefinition<V> withParameters(Collection<? extends TypeDefinition> collection);
 
@@ -642,7 +642,7 @@ public interface DynamicType extends ClassFileLocator {
 
                     ExceptionDefinition<V> withParameters(TypeDefinition... typeDefinitionArr);
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static abstract class AbstractBase<W> extends AbstractBase<W> implements Initial<W> {
                         @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ParameterDefinition.Simple
                         public Simple.Annotatable<W> withParameter(Type type) {
@@ -676,7 +676,7 @@ public interface DynamicType extends ClassFileLocator {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface TypeVariableDefinition<U> extends ImplementationDefinition<U> {
                 Annotatable<U> typeVariable(String str);
 
@@ -688,7 +688,7 @@ public interface DynamicType extends ClassFileLocator {
 
                 Annotatable<U> typeVariable(String str, TypeDefinition... typeDefinitionArr);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Annotatable<V> extends TypeVariableDefinition<V> {
                     Annotatable<V> annotateTypeVariable(Collection<? extends AnnotationDescription> collection);
 
@@ -698,14 +698,14 @@ public interface DynamicType extends ClassFileLocator {
 
                     Annotatable<V> annotateTypeVariable(AnnotationDescription... annotationDescriptionArr);
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static abstract class AbstractBase<W> extends AbstractBase<W> implements Annotatable<W> {
                         @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.TypeVariableDefinition.Annotatable
                         public Annotatable<W> annotateTypeVariable(List<? extends Annotation> list) {
                             return annotateTypeVariable((Collection<? extends AnnotationDescription>) new AnnotationList.ForLoadedAnnotations(list));
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static abstract class Adapter<X> extends AbstractBase<X> {
                             @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ImplementationDefinition
                             public ReceiverTypeDefinition<X> defaultValue(AnnotationValue<?, ?> annotationValue) {
@@ -748,7 +748,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase<V> extends ImplementationDefinition.AbstractBase<V> implements TypeVariableDefinition<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.TypeVariableDefinition
                     public Annotatable<V> typeVariable(String str) {
@@ -772,7 +772,7 @@ public interface DynamicType extends ClassFileLocator {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface ExceptionDefinition<U> extends TypeVariableDefinition<U> {
                 ExceptionDefinition<U> throwing(Collection<? extends TypeDefinition> collection);
 
@@ -782,7 +782,7 @@ public interface DynamicType extends ClassFileLocator {
 
                 ExceptionDefinition<U> throwing(TypeDefinition... typeDefinitionArr);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase<V> extends TypeVariableDefinition.AbstractBase<V> implements ExceptionDefinition<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.MethodDefinition.ExceptionDefinition
                     public ExceptionDefinition<V> throwing(List<? extends Type> list) {
@@ -801,10 +801,10 @@ public interface DynamicType extends ClassFileLocator {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class AbstractBase<U> extends AbstractBase.Delegator<U> implements MethodDefinition<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static abstract class Adapter<V> extends ReceiverTypeDefinition.AbstractBase<V> {
                     protected final MethodRegistry.Handler handler;
@@ -877,7 +877,7 @@ public interface DynamicType extends ClassFileLocator {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase<S> implements Builder<S> {
             @Override // net.bytebuddy.dynamic.DynamicType.Builder
             public ModuleDefinition<S> adjustModule(ModifierContributor.ForModule... forModuleArr) {
@@ -946,12 +946,12 @@ public interface DynamicType extends ClassFileLocator {
             public FieldDefinition.Optional<S> defineProperty(String str, TypeDefinition typeDefinition, boolean z) {
                 FieldManifestation fieldManifestation;
                 if (str.length() == 0) {
-                    C5919.m11249("A bean property cannot have an empty name");
+                    C5925.m11310("A bean property cannot have an empty name");
                     return null;
                 }
                 Class cls = Void.TYPE;
                 if (typeDefinition.represents(cls)) {
-                    C5919.m11249("A bean property cannot have a void type");
+                    C5925.m11310("A bean property cannot have a void type");
                     return null;
                 }
                 if (z) {
@@ -1082,7 +1082,7 @@ public interface DynamicType extends ClassFileLocator {
                 return wrap(classVisitor, typePool, 0, 0);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Adapter<U> extends UsingTypeWriter<U> {
                 protected final AnnotationRetention annotationRetention;
@@ -1104,7 +1104,7 @@ public interface DynamicType extends ClassFileLocator {
                 protected final TypeValidation typeValidation;
                 protected final VisibilityBridgeStrategy visibilityBridgeStrategy;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class InnerTypeDefinitionForMethodAdapter extends Delegator<U> implements InnerTypeDefinition<U> {
                     private final MethodDescription.InDefinedShape methodDescription;
@@ -1133,7 +1133,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
 
                     public int hashCode() {
-                        return Adapter.this.hashCode() + AbstractC2442.m4558(this.methodDescription, getClass().hashCode() * 31, 31);
+                        return Adapter.this.hashCode() + AbstractC2442.m4568(this.methodDescription, getClass().hashCode() * 31, 31);
                     }
 
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.AbstractBase.Delegator
@@ -1145,7 +1145,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class InnerTypeDefinitionForTypeAdapter extends Delegator<U> implements InnerTypeDefinition.ForType<U> {
                     private final TypeDescription typeDescription;
@@ -1182,7 +1182,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
 
                     public int hashCode() {
-                        return Adapter.this.hashCode() + AbstractC2442.m4574(this.typeDescription, getClass().hashCode() * 31, 31);
+                        return Adapter.this.hashCode() + AbstractC2442.m4584(this.typeDescription, getClass().hashCode() * 31, 31);
                     }
 
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.AbstractBase.Delegator
@@ -1194,7 +1194,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class TypeVariableDefinitionAdapter extends TypeVariableDefinition.AbstractBase<U> {
                     private final TypeVariableToken token;
@@ -1259,7 +1259,7 @@ public interface DynamicType extends ClassFileLocator {
                     if (moduleDescription != null) {
                         return new ModuleDefinitionAdapter(moduleDescription.getActualName(), ModifierContributor.Resolver.of(collection).resolve(moduleDescription.getModifiers()), moduleDescription.getVersion(), moduleDescription.getMainClass(), moduleDescription.getPackages(), moduleDescription.getRequires(), moduleDescription.getExports(), moduleDescription.getOpens(), moduleDescription.getUses(), moduleDescription.getProvides());
                     }
-                    C4210.m8615(this.instrumentedType, "Expected previous module description for ");
+                    C4211.m8605(this.instrumentedType, "Expected previous module description for ");
                     return null;
                 }
 
@@ -1428,12 +1428,12 @@ public interface DynamicType extends ClassFileLocator {
                     return materialize(this.instrumentedType, this.fieldRegistry, this.methodRegistry, this.recordComponentRegistry, this.typeAttributeAppender, new AsmVisitorWrapper.Compound(this.asmVisitorWrapper, asmVisitorWrapper), this.classFileVersion, this.auxiliaryTypeNamingStrategy, this.annotationValueFilterFactory, this.annotationRetention, this.implementationContextFactory, this.methodGraphCompiler, this.typeValidation, this.visibilityBridgeStrategy, this.classReaderFactory, this.classWriterFactory, this.ignoredMethods, this.auxiliaryTypes);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class MethodDefinitionAdapter extends MethodDefinition.ParameterDefinition.Initial.AbstractBase<U> {
                     private final MethodDescription.Token token;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class ParameterAnnotationAdapter extends MethodDefinition.ParameterDefinition.Annotatable.AbstractBase.Adapter<U> {
                         private final ParameterDescription.Token token;
@@ -1469,7 +1469,7 @@ public interface DynamicType extends ClassFileLocator {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class SimpleParameterAnnotationAdapter extends MethodDefinition.ParameterDefinition.Simple.Annotatable.AbstractBase.Adapter<U> {
                         private final ParameterDescription.Token token;
@@ -1505,7 +1505,7 @@ public interface DynamicType extends ClassFileLocator {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class TypeVariableAnnotationAdapter extends MethodDefinition.TypeVariableDefinition.Annotatable.AbstractBase.Adapter<U> {
                         private final TypeVariableToken token;
@@ -1594,7 +1594,7 @@ public interface DynamicType extends ClassFileLocator {
                         return new MethodDefinitionAdapter(new MethodDescription.Token(this.token.getName(), (this.token.getModifiers() & 256) == 0 ? ModifierContributor.Resolver.of(MethodManifestation.ABSTRACT).resolve(this.token.getModifiers()) : this.token.getModifiers(), this.token.getTypeVariableTokens(), this.token.getReturnType(), this.token.getParameterTokens(), this.token.getExceptionTypes(), this.token.getAnnotations(), this.token.getDefaultValue(), this.token.getReceiverType())).materialize(MethodRegistry.Handler.ForAbstractMethod.INSTANCE);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class AnnotationAdapter extends MethodDefinition.AbstractBase.Adapter<U> {
                         public AnnotationAdapter(MethodDefinitionAdapter methodDefinitionAdapter, MethodRegistry.Handler handler) {
@@ -1666,7 +1666,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class MethodMatchAdapter extends MethodDefinition.ImplementationDefinition.AbstractBase<U> {
                     private final LatentMatcher<? super MethodDescription> matcher;
@@ -1709,7 +1709,7 @@ public interface DynamicType extends ClassFileLocator {
                         return materialize(MethodRegistry.Handler.ForAbstractMethod.INSTANCE);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class AnnotationAdapter extends MethodDefinition.AbstractBase.Adapter<U> {
                         public AnnotationAdapter(MethodMatchAdapter methodMatchAdapter, MethodRegistry.Handler handler) {
@@ -1769,7 +1769,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class OptionalMethodMatchAdapter extends Delegator<U> implements MethodDefinition.ImplementationDefinition.Optional<U> {
                     private final TypeList.Generic interfaces;
@@ -1832,7 +1832,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class ModuleDefinitionAdapter extends ModuleDefinition.AbstractBase<U> {
                     private final Map<String, ModuleDescription.Exports> exports;
@@ -1977,17 +1977,17 @@ public interface DynamicType extends ClassFileLocator {
                     }
 
                     public int hashCode() {
-                        int iM11539 = (AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31;
+                        int iM11572 = (AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name) + this.modifiers) * 31;
                         String str = this.version;
                         if (str != null) {
-                            iM11539 += str.hashCode();
+                            iM11572 += str.hashCode();
                         }
-                        int iHashCode = iM11539 * 31;
+                        int iHashCode = iM11572 * 31;
                         String str2 = this.mainClass;
                         if (str2 != null) {
                             iHashCode += str2.hashCode();
                         }
-                        return Adapter.this.hashCode() + AbstractC6136.m11538(this.provides, (this.uses.hashCode() + AbstractC6136.m11538(this.opens, AbstractC6136.m11538(this.exports, AbstractC6136.m11538(this.requires, (this.packages.hashCode() + (iHashCode * 31)) * 31, 31), 31), 31)) * 31, 31);
+                        return Adapter.this.hashCode() + AbstractC6183.m11571(this.provides, (this.uses.hashCode() + AbstractC6183.m11571(this.opens, AbstractC6183.m11571(this.exports, AbstractC6183.m11571(this.requires, (this.packages.hashCode() + (iHashCode * 31)) * 31, 31), 31), 31)) * 31, 31);
                     }
 
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition
@@ -2040,7 +2040,7 @@ public interface DynamicType extends ClassFileLocator {
                         return new ModuleDefinitionAdapter(this.name, this.modifiers, str, this.mainClass, this.packages, this.requires, this.exports, this.opens, this.uses, this.provides);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class ExportsDefinitionAdapter extends ModuleDefinition.ExportsDefinition.Delegator<U> {
                         private final String aPackage;
@@ -2065,7 +2065,7 @@ public interface DynamicType extends ClassFileLocator {
                         }
 
                         public int hashCode() {
-                            return ModuleDefinitionAdapter.this.hashCode() + ((this.targets.hashCode() + ((AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.aPackage) + this.modifiers) * 31)) * 31);
+                            return ModuleDefinitionAdapter.this.hashCode() + ((this.targets.hashCode() + ((AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.aPackage) + this.modifiers) * 31)) * 31);
                         }
 
                         @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition.AbstractBase.Delegator, net.bytebuddy.dynamic.DynamicType.Builder.AbstractBase.Delegator
@@ -2088,7 +2088,7 @@ public interface DynamicType extends ClassFileLocator {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class OpensDefinitionAdapter extends ModuleDefinition.OpensDefinition.Delegator<U> {
                         private final String aPackage;
@@ -2113,7 +2113,7 @@ public interface DynamicType extends ClassFileLocator {
                         }
 
                         public int hashCode() {
-                            return ModuleDefinitionAdapter.this.hashCode() + ((this.targets.hashCode() + ((AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.aPackage) + this.modifiers) * 31)) * 31);
+                            return ModuleDefinitionAdapter.this.hashCode() + ((this.targets.hashCode() + ((AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.aPackage) + this.modifiers) * 31)) * 31);
                         }
 
                         @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition.AbstractBase.Delegator, net.bytebuddy.dynamic.DynamicType.Builder.AbstractBase.Delegator
@@ -2136,7 +2136,7 @@ public interface DynamicType extends ClassFileLocator {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class RequiresDefinitionAdapter extends ModuleDefinition.RequiresDefinition.Delegator<U> {
                         private final int modifiers;
@@ -2212,12 +2212,12 @@ public interface DynamicType extends ClassFileLocator {
                         }
 
                         public int hashCode() {
-                            int iM11539 = (AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.module) + this.modifiers) * 31;
+                            int iM11572 = (AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.module) + this.modifiers) * 31;
                             String str = this.version;
                             if (str != null) {
-                                iM11539 += str.hashCode();
+                                iM11572 += str.hashCode();
                             }
-                            return ModuleDefinitionAdapter.this.hashCode() + (iM11539 * 31);
+                            return ModuleDefinitionAdapter.this.hashCode() + (iM11572 * 31);
                         }
 
                         @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition.AbstractBase.Delegator, net.bytebuddy.dynamic.DynamicType.Builder.AbstractBase.Delegator
@@ -2252,7 +2252,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class RecordComponentDefinitionAdapter extends RecordComponentDefinition.Optional.AbstractBase<U> {
                     private final RecordComponentAttributeAppender.Factory recordComponentAttributeAppenderFactory;
@@ -2312,7 +2312,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class RecordComponentMatchAdapter extends RecordComponentDefinition.Optional.AbstractBase<U> {
                     private final LatentMatcher<? super RecordComponentDescription> matcher;
                     private final RecordComponentAttributeAppender.Factory recordComponentAttributeAppenderFactory;
@@ -2355,7 +2355,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class FieldDefinitionAdapter extends FieldDefinition.Optional.Valuable.AbstractBase.Adapter<U> {
                     private final FieldDescription.Token token;
@@ -2409,7 +2409,7 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class FieldMatchAdapter extends FieldDefinition.Optional.Valuable.AbstractBase.Adapter<U> {
                     private final LatentMatcher<? super FieldDescription> matcher;
@@ -2479,7 +2479,7 @@ public interface DynamicType extends ClassFileLocator {
                 return make(TypeResolutionStrategy.Passive.INSTANCE);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class Delegator<U> extends AbstractBase<U> {
                 @Override // net.bytebuddy.dynamic.DynamicType.Builder.AbstractBase, net.bytebuddy.dynamic.DynamicType.Builder
                 public ModuleDefinition<U> adjustModule(ModifierContributor.ForModule... forModuleArr) {
@@ -2694,7 +2694,7 @@ public interface DynamicType extends ClassFileLocator {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class UsingTypeWriter<U> extends AbstractBase<U> {
                 @Override // net.bytebuddy.dynamic.DynamicType.Builder
                 public Unloaded<U> make(TypeResolutionStrategy typeResolutionStrategy) {
@@ -2902,10 +2902,10 @@ public interface DynamicType extends ClassFileLocator {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface FieldDefinition<S> {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Valuable<U> extends FieldDefinition<U> {
                 Optional<U> value(double d);
 
@@ -2932,10 +2932,10 @@ public interface DynamicType extends ClassFileLocator {
 
             Optional<S> transform(Transformer<FieldDescription> transformer);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Optional<U> extends FieldDefinition<U>, Builder<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase<U> extends AbstractBase.Delegator<U> implements Optional<U> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.FieldDefinition
                     public Optional<U> annotateField(List<? extends Annotation> list) {
@@ -2953,13 +2953,13 @@ public interface DynamicType extends ClassFileLocator {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Valuable<V> extends Valuable<V>, Optional<V> {
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static abstract class AbstractBase<U> extends AbstractBase<U> implements Valuable<U> {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static abstract class Adapter<V> extends AbstractBase<V> {
 
@@ -3057,7 +3057,7 @@ public interface DynamicType extends ClassFileLocator {
                             if (str != null) {
                                 return defaultValue(str);
                             }
-                            C5919.m11249("Cannot define 'null' as constant value");
+                            C5925.m11310("Cannot define 'null' as constant value");
                             return null;
                         }
 
@@ -3090,7 +3090,7 @@ public interface DynamicType extends ClassFileLocator {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface RecordComponentDefinition<S> {
             Optional<S> annotateRecordComponent(Collection<? extends AnnotationDescription> collection);
 
@@ -3104,10 +3104,10 @@ public interface DynamicType extends ClassFileLocator {
 
             Optional<S> transform(Transformer<RecordComponentDescription> transformer);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Optional<U> extends RecordComponentDefinition<U>, Builder<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class AbstractBase<U> extends AbstractBase.Delegator<U> implements Optional<U> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.RecordComponentDefinition
                     public Optional<U> annotateRecordComponent(List<? extends Annotation> list) {
@@ -3127,7 +3127,7 @@ public interface DynamicType extends ClassFileLocator {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface TypeVariableDefinition<S> extends Builder<S> {
             TypeVariableDefinition<S> annotateTypeVariable(Collection<? extends AnnotationDescription> collection);
 
@@ -3137,7 +3137,7 @@ public interface DynamicType extends ClassFileLocator {
 
             TypeVariableDefinition<S> annotateTypeVariable(AnnotationDescription... annotationDescriptionArr);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class AbstractBase<U> extends AbstractBase.Delegator<U> implements TypeVariableDefinition<U> {
                 @Override // net.bytebuddy.dynamic.DynamicType.Builder.TypeVariableDefinition
                 public TypeVariableDefinition<U> annotateTypeVariable(List<? extends Annotation> list) {
@@ -3156,13 +3156,13 @@ public interface DynamicType extends ClassFileLocator {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ModuleDefinition<S> extends Builder<S> {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface ExportsDefinition<U> extends ModuleDefinition<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class Delegator<V> extends AbstractBase.Delegator<V> implements ExportsDefinition<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition.ExportsDefinition
                     public ExportsDefinition<V> to(String... strArr) {
@@ -3175,10 +3175,10 @@ public interface DynamicType extends ClassFileLocator {
                 ExportsDefinition<U> to(String... strArr);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface OpensDefinition<S> extends ModuleDefinition<S> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class Delegator<V> extends AbstractBase.Delegator<V> implements OpensDefinition<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition.OpensDefinition
                     public OpensDefinition<V> to(String... strArr) {
@@ -3191,10 +3191,10 @@ public interface DynamicType extends ClassFileLocator {
                 OpensDefinition<S> to(String... strArr);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface RequiresDefinition<U> extends ModuleDefinition<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class Delegator<V> extends AbstractBase.Delegator<V> implements RequiresDefinition<V> {
                 }
 
@@ -3263,10 +3263,10 @@ public interface DynamicType extends ClassFileLocator {
 
             ModuleDefinition<S> version(@MaybeNull String str);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class AbstractBase<U> extends AbstractBase.Delegator<U> implements ModuleDefinition<U> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static abstract class Delegator<V> extends AbstractBase<V> {
                     @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition
                     public ModuleDefinition<V> export(String str, int i) {
@@ -3316,7 +3316,7 @@ public interface DynamicType extends ClassFileLocator {
                     ArrayList arrayList = new ArrayList(list.size());
                     for (TypeDescription typeDescription : list) {
                         if (typeDescription.isArray() || typeDescription.isPrimitive()) {
-                            C5919.m11249(AbstractC2442.m4566("A service can only be provided by a regular class: ", typeDescription));
+                            C5925.m11310(AbstractC2442.m4572("A service can only be provided by a regular class: ", typeDescription));
                             return null;
                         }
                         arrayList.add(typeDescription.getName());
@@ -3343,7 +3343,7 @@ public interface DynamicType extends ClassFileLocator {
                     if (typeDescription == null || !(typeDescription.isArray() || typeDescription.isPrimitive())) {
                         return mainClass(typeDescription != null ? typeDescription.getName() : null);
                     }
-                    C5919.m11249(AbstractC2442.m4566("Cannot use primitive types for main class: ", typeDescription));
+                    C5925.m11310(AbstractC2442.m4572("Cannot use primitive types for main class: ", typeDescription));
                     return null;
                 }
 
@@ -3369,13 +3369,13 @@ public interface DynamicType extends ClassFileLocator {
                 @Override // net.bytebuddy.dynamic.DynamicType.Builder.ModuleDefinition
                 public ModuleDefinition<U> provides(TypeDescription typeDescription, Collection<TypeDescription> collection) {
                     if (typeDescription.isArray() || typeDescription.isPrimitive()) {
-                        C5919.m11249(AbstractC2442.m4566("Service must be a regular class: ", typeDescription));
+                        C5925.m11310(AbstractC2442.m4572("Service must be a regular class: ", typeDescription));
                         return null;
                     }
                     ArrayList arrayList = new ArrayList(collection.size());
                     for (TypeDescription typeDescription2 : collection) {
                         if (typeDescription2.isArray() || typeDescription2.isPrimitive() || typeDescription2.isAbstract()) {
-                            C5919.m11249(AbstractC2442.m4566("Service implementation must be a regular, non-abstract class: ", typeDescription2));
+                            C5925.m11310(AbstractC2442.m4572("Service implementation must be a regular, non-abstract class: ", typeDescription2));
                             return null;
                         }
                         arrayList.add(typeDescription2.getName());
@@ -3470,7 +3470,7 @@ public interface DynamicType extends ClassFileLocator {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Default extends AbstractBase {
         protected final List<? extends DynamicType> auxiliaryTypes;
@@ -3478,7 +3478,7 @@ public interface DynamicType extends ClassFileLocator {
         protected final LoadedTypeInitializer loadedTypeInitializer;
         protected final TypeDescription typeDescription;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Loaded<T> extends Default implements Loaded<T> {
             private final Map<TypeDescription, Class<?>> loadedTypes;
@@ -3570,10 +3570,10 @@ public interface DynamicType extends ClassFileLocator {
 
         @Override // net.bytebuddy.dynamic.DynamicType.AbstractBase
         public int hashCode() {
-            return this.auxiliaryTypes.hashCode() + ((this.loadedTypeInitializer.hashCode() + ((Arrays.hashCode(this.binaryRepresentation) + AbstractC2442.m4574(this.typeDescription, super.hashCode() * 31, 31)) * 31)) * 31);
+            return this.auxiliaryTypes.hashCode() + ((this.loadedTypeInitializer.hashCode() + ((Arrays.hashCode(this.binaryRepresentation) + AbstractC2442.m4584(this.typeDescription, super.hashCode() * 31, 31)) * 31)) * 31);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Unloaded<T> extends Default implements Unloaded<T> {
             private final TypeResolutionStrategy.Resolved typeResolutionStrategy;
@@ -3627,7 +3627,7 @@ public interface DynamicType extends ClassFileLocator {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class AbstractBase implements DynamicType {
         private static final String MANIFEST_VERSION = "1.0";
@@ -3796,7 +3796,7 @@ public interface DynamicType extends ClassFileLocator {
             HashMap map = new HashMap();
             File file2 = new File(file, getTypeDescription().getName().replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, File.separatorChar) + ClassFileLocator.CLASS_FILE_EXTENSION);
             if (file2.getParentFile() != null && !file2.getParentFile().isDirectory() && !file2.getParentFile().mkdirs()) {
-                C7546.m12735(file2.getParentFile(), "Could not create directory: ");
+                C7547.m12764(file2.getParentFile(), "Could not create directory: ");
                 return null;
             }
             FileOutputStream fileOutputStream = new FileOutputStream(file2);
@@ -3818,7 +3818,7 @@ public interface DynamicType extends ClassFileLocator {
         @Override // net.bytebuddy.dynamic.DynamicType
         public File toJar(File file, Manifest manifest) throws IOException {
             if (!file.isFile() && !file.createNewFile()) {
-                C4210.m8614(file, "Could not create file: ");
+                C4211.m8604(file, "Could not create file: ");
                 return null;
             }
             FileOutputStream fileOutputStream = new FileOutputStream(file);

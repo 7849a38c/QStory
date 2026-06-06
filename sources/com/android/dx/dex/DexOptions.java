@@ -1,9 +1,9 @@
 package com.android.dx.dex;
 
-import com.bumptech.glide.AbstractC3055;
+import com.bumptech.glide.AbstractC3057;
 import java.io.PrintStream;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DexOptions {
     public static final boolean ALIGN_64BIT_REGS_SUPPORT = true;
@@ -26,7 +26,7 @@ public final class DexOptions {
     }
 
     public String getMagic() {
-        return AbstractC3055.m6632(this.minSdkVersion);
+        return AbstractC3057.m6743(this.minSdkVersion);
     }
 
     public DexOptions(PrintStream printStream) {

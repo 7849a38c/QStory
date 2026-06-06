@@ -11,11 +11,11 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
 import androidx.core.widget.ActionModeCallbackC2299;
-import p053.AbstractC6560;
-import p251.AbstractC8174;
+import p053.AbstractC6561;
+import p253.AbstractC8190;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0195 extends Button {
 
@@ -31,16 +31,16 @@ public class C0195 extends Button {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public C0195(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        AbstractC0141.m596(context);
-        AbstractC0152.m606(getContext(), this);
+        AbstractC0141.m597(context);
+        AbstractC0152.m607(getContext(), this);
         C0191 c0191 = new C0191(this);
         this.f769 = c0191;
-        c0191.m665(attributeSet, i);
+        c0191.m666(attributeSet, i);
         C0212 c0212 = new C0212(this);
         this.f767 = c0212;
-        c0212.m706(attributeSet, i);
-        c0212.m709();
-        getEmojiTextViewHelper().m534(attributeSet, i);
+        c0212.m707(attributeSet, i);
+        c0212.m710();
+        getEmojiTextViewHelper().m535(attributeSet, i);
     }
 
     private C0127 getEmojiTextViewHelper() {
@@ -55,11 +55,11 @@ public class C0195 extends Button {
         super.drawableStateChanged();
         C0191 c0191 = this.f769;
         if (c0191 != null) {
-            c0191.m677();
+            c0191.m678();
         }
         C0212 c0212 = this.f767;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
@@ -91,18 +91,10 @@ public class C0195 extends Button {
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
         ActionMode.Callback customSelectionActionModeCallback = super.getCustomSelectionActionModeCallback();
-        return customSelectionActionModeCallback instanceof ActionModeCallbackC2299 ? ((ActionModeCallbackC2299) customSelectionActionModeCallback).f6696 : customSelectionActionModeCallback;
+        return customSelectionActionModeCallback instanceof ActionModeCallbackC2299 ? ((ActionModeCallbackC2299) customSelectionActionModeCallback).f6697 : customSelectionActionModeCallback;
     }
 
     public ColorStateList getSupportBackgroundTintList() {
-        C0191 c0191 = this.f769;
-        if (c0191 != null) {
-            return c0191.m680();
-        }
-        return null;
-    }
-
-    public PorterDuff.Mode getSupportBackgroundTintMode() {
         C0191 c0191 = this.f769;
         if (c0191 != null) {
             return c0191.m681();
@@ -110,12 +102,20 @@ public class C0195 extends Button {
         return null;
     }
 
+    public PorterDuff.Mode getSupportBackgroundTintMode() {
+        C0191 c0191 = this.f769;
+        if (c0191 != null) {
+            return c0191.m682();
+        }
+        return null;
+    }
+
     public ColorStateList getSupportCompoundDrawablesTintList() {
-        return this.f767.m708();
+        return this.f767.m709();
     }
 
     public PorterDuff.Mode getSupportCompoundDrawablesTintMode() {
-        return this.f767.m707();
+        return this.f767.m708();
     }
 
     @Override // android.view.View
@@ -147,7 +147,7 @@ public class C0195 extends Button {
     @Override // android.widget.TextView
     public void setAllCaps(boolean z) {
         super.setAllCaps(z);
-        getEmojiTextViewHelper().m533(z);
+        getEmojiTextViewHelper().m534(z);
     }
 
     @Override // android.widget.TextView
@@ -160,7 +160,7 @@ public class C0195 extends Button {
         super.setBackgroundDrawable(drawable);
         C0191 c0191 = this.f769;
         if (c0191 != null) {
-            c0191.m663();
+            c0191.m664();
         }
     }
 
@@ -169,22 +169,22 @@ public class C0195 extends Button {
         super.setBackgroundResource(i);
         C0191 c0191 = this.f769;
         if (c0191 != null) {
-            c0191.m662(i);
+            c0191.m663(i);
         }
     }
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(AbstractC8174.m13594(callback, this));
+        super.setCustomSelectionActionModeCallback(AbstractC6561.m12060(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
-        getEmojiTextViewHelper().m532(z);
+        getEmojiTextViewHelper().m533(z);
     }
 
     @Override // android.widget.TextView
     public void setFilters(InputFilter[] inputFilterArr) {
-        super.setFilters(((AbstractC6560) getEmojiTextViewHelper().f561.f16007).mo12045(inputFilterArr));
+        super.setFilters(((AbstractC8190) getEmojiTextViewHelper().f561.f16014).mo12989(inputFilterArr));
     }
 
     public void setSupportAllCaps(boolean z) {
@@ -197,27 +197,27 @@ public class C0195 extends Button {
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
         C0191 c0191 = this.f769;
         if (c0191 != null) {
-            c0191.m657(colorStateList);
+            c0191.m658(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
         C0191 c0191 = this.f769;
         if (c0191 != null) {
-            c0191.m660(mode);
+            c0191.m661(mode);
         }
     }
 
     public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
         C0212 c0212 = this.f767;
-        c0212.m711(colorStateList);
-        c0212.m709();
+        c0212.m712(colorStateList);
+        c0212.m710();
     }
 
     public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
         C0212 c0212 = this.f767;
-        c0212.m713(mode);
-        c0212.m709();
+        c0212.m714(mode);
+        c0212.m710();
     }
 
     @Override // android.widget.TextView
@@ -225,7 +225,7 @@ public class C0195 extends Button {
         super.setTextAppearance(context, i);
         C0212 c0212 = this.f767;
         if (c0212 != null) {
-            c0212.m712(context, i);
+            c0212.m713(context, i);
         }
     }
 }

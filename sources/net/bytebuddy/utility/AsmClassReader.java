@@ -15,18 +15,18 @@ import net.bytebuddy.jar.asm.ClassVisitor;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.GetSystemPropertyAction;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface AsmClassReader {
     public static final Attribute[] NO_ATTRIBUTES = new Attribute[0];
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Factory {
 
         /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class Default implements Factory {
             private static final /* synthetic */ Default[] $VALUES;
             private static final boolean ACCESS_CONTROLLER;
@@ -120,7 +120,7 @@ public interface AsmClassReader {
         AsmClassReader make(byte[] bArr, boolean z);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForAsm implements AsmClassReader {
         private final ClassReader classReader;
 
@@ -164,14 +164,14 @@ public interface AsmClassReader {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForClassFileApi implements AsmClassReader {
         private static final boolean ACCESS_CONTROLLER;
         protected static final JdkClassReader DISPATCHER;
         private final Object classReader;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("net.bytebuddy.jar.asmjdkbridge.JdkClassReader")
         public interface JdkClassReader {
             @JavaDispatcher.Proxied("accept")
@@ -218,7 +218,7 @@ public interface AsmClassReader {
             if (DISPATCHER.isInstance(obj)) {
                 this.classReader = obj;
             } else {
-                C5919.m11245();
+                C5925.m11306();
                 throw null;
             }
         }

@@ -1,150 +1,134 @@
 package com.google.protobuf;
 
-import com.esotericsoftware.kryo.util.DefaultClassResolver;
-import com.google.protobuf.ByteString;
-import java.io.InputStream;
+import com.google.protobuf.GeneratedMessage;
+import java.nio.charset.Charset;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世兰子楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世兰子哲苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3342 extends InputStream {
+public final class C3342 implements InterfaceC3532 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public int f10967;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public int f10968;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public int f10969;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final /* synthetic */ RopeByteString f10970;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public ByteString.LeafByteString f10971;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public int f10972;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public C3343 f10973;
-
-    public C3342(RopeByteString ropeByteString) {
-        this.f10970 = ropeByteString;
-        C3343 c3343 = new C3343(ropeByteString);
-        this.f10973 = c3343;
-        ByteString.LeafByteString leafByteStringM7403 = c3343.next();
-        this.f10971 = leafByteStringM7403;
-        this.f10972 = leafByteStringM7403.size();
-        this.f10968 = 0;
-        this.f10967 = 0;
-    }
-
-    @Override // java.io.InputStream
-    public final int available() {
-        return this.f10970.size() - (this.f10967 + this.f10968);
-    }
-
-    @Override // java.io.InputStream
-    public final void mark(int i) {
-        this.f10969 = this.f10967 + this.f10968;
-    }
-
-    @Override // java.io.InputStream
-    public final boolean markSupported() {
-        return true;
-    }
-
-    @Override // java.io.InputStream
-    public final int read(byte[] bArr, int i, int i2) {
-        bArr.getClass();
-        if (i < 0 || i2 < 0 || i2 > bArr.length - i) {
-            throw new IndexOutOfBoundsException();
-        }
-        int iM7401 = m7401(i, bArr, i2);
-        if (iM7401 == 0) {
-            if (i2 > 0) {
-                return -1;
-            }
-            if (this.f10970.size() - (this.f10967 + this.f10968) == 0) {
-                return -1;
-            }
-        }
-        return iM7401;
-    }
-
-    @Override // java.io.InputStream
-    public final synchronized void reset() {
-        C3343 c3343 = new C3343(this.f10970);
-        this.f10973 = c3343;
-        ByteString.LeafByteString leafByteStringM7403 = c3343.next();
-        this.f10971 = leafByteStringM7403;
-        this.f10972 = leafByteStringM7403.size();
-        this.f10968 = 0;
-        this.f10967 = 0;
-        m7401(0, null, this.f10969);
-    }
-
-    @Override // java.io.InputStream
-    public final long skip(long j) {
-        if (j < 0) {
-            throw new IndexOutOfBoundsException();
-        }
-        if (j > 2147483647L) {
-            j = 2147483647L;
-        }
-        return m7401(0, null, (int) j);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public boolean f10968;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int m7401(int i, byte[] bArr, int i2) {
-        int i3 = i2;
-        while (i3 > 0) {
-            m7402();
-            if (this.f10971 == null) {
-                break;
-            }
-            int iMin = Math.min(this.f10972 - this.f10968, i3);
-            if (bArr != null) {
-                this.f10971.copyTo(bArr, this.f10968, i, iMin);
-                i += iMin;
-            }
-            this.f10968 += iMin;
-            i3 -= iMin;
+    public GeneratedMessage f10969;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public GeneratedMessage.AbstractC3305 f10970;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public InterfaceC3532 f10971;
+
+    public C3342(GeneratedMessage generatedMessage, InterfaceC3532 interfaceC3532, boolean z) {
+        Charset charset = AbstractC3402.f11059;
+        generatedMessage.getClass();
+        this.f10969 = generatedMessage;
+        this.f10971 = interfaceC3532;
+        this.f10968 = z;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final InterfaceC3442 m7379() {
+        GeneratedMessage.AbstractC3305 abstractC3305 = this.f10970;
+        return abstractC3305 != null ? abstractC3305 : this.f10969;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final GeneratedMessage m7380() {
+        if (this.f10969 == null) {
+            this.f10969 = (GeneratedMessage) this.f10970.buildPartial();
         }
-        return i2 - i3;
+        return this.f10969;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final GeneratedMessage.AbstractC3305 m7381() {
+        GeneratedMessage.AbstractC3305 abstractC3305 = this.f10970;
+        if (abstractC3305 != null) {
+            return abstractC3305;
+        }
+        GeneratedMessage.AbstractC3305 abstractC33052 = (GeneratedMessage.AbstractC3305) this.f10969.newBuilderForType(this);
+        this.f10970 = abstractC33052;
+        abstractC33052.mergeFrom((InterfaceC3453) this.f10969);
+        abstractC33052.markClean();
+        return abstractC33052;
+    }
+
+    @Override // com.google.protobuf.InterfaceC3532
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final void mo7382() {
+        m7385();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m7402() {
-        if (this.f10971 != null) {
-            int i = this.f10968;
-            int i2 = this.f10972;
-            if (i == i2) {
-                this.f10967 += i2;
-                this.f10968 = 0;
-                if (!this.f10973.hasNext()) {
-                    this.f10971 = null;
-                    this.f10972 = 0;
-                } else {
-                    ByteString.LeafByteString leafByteStringM7403 = this.f10973.next();
-                    this.f10971 = leafByteStringM7403;
-                    this.f10972 = leafByteStringM7403.size();
-                }
-            }
+    public final void m7383() {
+        GeneratedMessage generatedMessage = this.f10969;
+        this.f10969 = (GeneratedMessage) (generatedMessage != null ? generatedMessage.getDefaultInstanceForType() : this.f10970.getDefaultInstanceForType());
+        GeneratedMessage.AbstractC3305 abstractC3305 = this.f10970;
+        if (abstractC3305 != null) {
+            abstractC3305.dispose();
+            this.f10970 = null;
         }
+        m7385();
+        this.f10968 = true;
     }
 
-    @Override // java.io.InputStream
-    public final int read() {
-        m7402();
-        ByteString.LeafByteString leafByteString = this.f10971;
-        if (leafByteString == null) {
-            return -1;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final GeneratedMessage m7384() {
+        this.f10968 = true;
+        return m7380();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final void m7385() {
+        InterfaceC3532 interfaceC3532;
+        if (this.f10970 != null) {
+            this.f10969 = null;
         }
-        int i = this.f10968;
-        this.f10968 = i + 1;
-        return leafByteString.byteAt(i) & DefaultClassResolver.NAME;
+        if (!this.f10968 || (interfaceC3532 = this.f10971) == null) {
+            return;
+        }
+        interfaceC3532.mo7382();
+        this.f10968 = false;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:7:0x000f  */
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void m7386(com.google.protobuf.GeneratedMessage r3) {
+        /*
+            r2 = this;
+            com.google.protobuf.GeneratedMessage$飘花落叶言子楪世苏哲兰 r0 = r2.f10970
+            if (r0 != 0) goto Lf
+            com.google.protobuf.GeneratedMessage r0 = r2.f10969
+            com.google.protobuf.飘花落叶言世苏楪哲子兰 r1 = r0.getDefaultInstanceForType()
+            if (r0 != r1) goto Lf
+            r2.f10969 = r3
+            goto L16
+        Lf:
+            com.google.protobuf.GeneratedMessage$飘花落叶言子楪世苏哲兰 r0 = r2.m7381()
+            r0.mergeFrom(r3)
+        L16:
+            r2.m7385()
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.protobuf.C3342.m7386(com.google.protobuf.GeneratedMessage):void");
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final void m7387(GeneratedMessage generatedMessage) {
+        Charset charset = AbstractC3402.f11059;
+        generatedMessage.getClass();
+        this.f10969 = generatedMessage;
+        GeneratedMessage.AbstractC3305 abstractC3305 = this.f10970;
+        if (abstractC3305 != null) {
+            abstractC3305.dispose();
+            this.f10970 = null;
+        }
+        m7385();
     }
 }

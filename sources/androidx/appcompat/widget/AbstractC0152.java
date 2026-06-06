@@ -9,12 +9,12 @@ import android.util.AttributeSet;
 import android.util.Log;
 import android.util.TypedValue;
 import android.view.View;
-import p162.AbstractC7652;
-import p164.AbstractC7666;
-import p188.AbstractC7772;
+import p162.AbstractC7653;
+import p164.AbstractC7667;
+import p188.AbstractC7773;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子兰楪哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0152 {
 
@@ -40,14 +40,14 @@ public abstract class AbstractC0152 {
     public static final int[] f636 = new int[1];
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static ColorStateList m603(Context context, int i) {
+    public static ColorStateList m604(Context context, int i) {
         ColorStateList colorStateList;
         int resourceId;
         int[] iArr = f636;
         iArr[0] = i;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes((AttributeSet) null, iArr);
         try {
-            if (!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0 || (colorStateList = AbstractC7652.m12890(context, resourceId)) == null) {
+            if (!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0 || (colorStateList = AbstractC7653.m12919(context, resourceId)) == null) {
                 colorStateList = typedArrayObtainStyledAttributes.getColorStateList(0);
             }
             return colorStateList;
@@ -57,7 +57,7 @@ public abstract class AbstractC0152 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static int m604(Context context, int i) {
+    public static int m605(Context context, int i) {
         int[] iArr = f636;
         iArr[0] = i;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes((AttributeSet) null, iArr);
@@ -69,10 +69,10 @@ public abstract class AbstractC0152 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static int m605(Context context, int i) {
-        ColorStateList colorStateListM603 = m603(context, i);
-        if (colorStateListM603 != null && colorStateListM603.isStateful()) {
-            return colorStateListM603.getColorForState(f634, colorStateListM603.getDefaultColor());
+    public static int m606(Context context, int i) {
+        ColorStateList colorStateListM604 = m604(context, i);
+        if (colorStateListM604 != null && colorStateListM604.isStateful()) {
+            return colorStateListM604.getColorForState(f634, colorStateListM604.getDefaultColor());
         }
         ThreadLocal threadLocal = f635;
         TypedValue typedValue = (TypedValue) threadLocal.get();
@@ -82,12 +82,12 @@ public abstract class AbstractC0152 {
         }
         context.getTheme().resolveAttribute(R.attr.disabledAlpha, typedValue, true);
         float f = typedValue.getFloat();
-        return AbstractC7666.m12944(m604(context, i), Math.round(Color.alpha(r4) * f));
+        return AbstractC7667.m12973(m605(context, i), Math.round(Color.alpha(r4) * f));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m606(Context context, View view) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC7772.f21110);
+    public static void m607(Context context, View view) {
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC7773.f21107);
         try {
             if (!typedArrayObtainStyledAttributes.hasValue(117)) {
                 Log.e("ThemeUtils", "View " + view.getClass() + " is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).");

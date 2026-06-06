@@ -5,21 +5,21 @@ import android.content.pm.PackageManager;
 import android.os.Build;
 import androidx.concurrent.futures.AbstractFutureC2143;
 import androidx.concurrent.futures.C2142;
-import p305.C8631;
+import p305.C8623;
 
 /* JADX INFO: renamed from: androidx.profileinstaller.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2449 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C2142 f7139 = new C2142();
+    public static final C2142 f7140 = new C2142();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final Object f7138 = new Object();
+    public static final Object f7139 = new Object();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static C8631 f7137 = null;
+    public static C8623 f7138 = null;
 
     /* JADX WARN: Removed duplicated region for block: B:101:0x00f4 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     /* JADX WARN: Removed duplicated region for block: B:109:0x00a8 A[EXC_TOP_SPLITTER, SYNTHETIC] */
@@ -36,29 +36,29 @@ public abstract class AbstractC2449 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static void m4587(android.content.Context r19, boolean r20) {
+    public static void m4597(android.content.Context r19, boolean r20) {
         /*
             Method dump skipped, instruction units count: 264
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.profileinstaller.AbstractC2449.m4587(android.content.Context, boolean):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.profileinstaller.AbstractC2449.m4597(android.content.Context, boolean):void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static C8631 m4588() {
-        C8631 c8631 = new C8631(12);
-        f7137 = c8631;
-        C2142 c2142 = f7139;
+    public static C8623 m4598() {
+        C8623 c8623 = new C8623(12);
+        f7138 = c8623;
+        C2142 c2142 = f7140;
         c2142.getClass();
-        if (AbstractFutureC2143.f6315.mo3862(c2142, null, c8631)) {
-            AbstractFutureC2143.m3865(c2142);
+        if (AbstractFutureC2143.f6316.mo3871(c2142, null, c8623)) {
+            AbstractFutureC2143.m3875(c2142);
         }
-        return f7137;
+        return f7138;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static long m4589(Context context) {
+    public static long m4599(Context context) {
         PackageManager packageManager = context.getApplicationContext().getPackageManager();
-        return Build.VERSION.SDK_INT >= 33 ? AbstractC2445.m4584(packageManager, context).lastUpdateTime : packageManager.getPackageInfo(context.getPackageName(), 0).lastUpdateTime;
+        return Build.VERSION.SDK_INT >= 33 ? AbstractC2445.m4594(packageManager, context).lastUpdateTime : packageManager.getPackageInfo(context.getPackageName(), 0).lastUpdateTime;
     }
 }

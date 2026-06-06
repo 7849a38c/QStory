@@ -16,7 +16,7 @@ import com.davemorrissey.labs.subscaleview.R;
 import java.lang.reflect.InvocationTargetException;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲楪苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0177 extends ListView {
 
@@ -214,16 +214,16 @@ public class C0177 extends ListView {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m640(android.view.MotionEvent r18, int r19) {
+    public final boolean m641(android.view.MotionEvent r18, int r19) {
         /*
             Method dump skipped, instruction units count: 390
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.C0177.m640(android.view.MotionEvent, int):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.C0177.m641(android.view.MotionEvent, int):boolean");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int m641(int i, int i2) {
+    public final int m642(int i, int i2) {
         int listPaddingTop = getListPaddingTop();
         int listPaddingBottom = getListPaddingBottom();
         int dividerHeight = getDividerHeight();

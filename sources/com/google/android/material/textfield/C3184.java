@@ -1,316 +1,83 @@
 package com.google.android.material.textfield;
 
-import android.animation.Animator;
-import android.animation.AnimatorSet;
-import android.animation.ObjectAnimator;
-import android.animation.TimeInterpolator;
-import android.animation.ValueAnimator;
+import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
-import android.graphics.Typeface;
-import android.text.TextUtils;
-import android.util.Property;
+import android.graphics.drawable.ColorDrawable;
+import android.graphics.drawable.Drawable;
+import android.graphics.drawable.RippleDrawable;
 import android.view.View;
-import android.view.animation.LinearInterpolator;
-import android.widget.EditText;
-import android.widget.FrameLayout;
-import android.widget.LinearLayout;
+import android.view.ViewGroup;
+import android.widget.ArrayAdapter;
 import android.widget.TextView;
-import androidx.appcompat.widget.C0225;
-import com.android.dx.io.Opcodes;
-import com.davemorrissey.labs.subscaleview.R;
-import java.util.ArrayList;
-import p175.AbstractC7738;
-import p253.AbstractC8189;
-import p317.AbstractC8680;
+import com.google.android.material.focus.FocusRingDrawable;
+import p164.AbstractC7667;
 
-/* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3184 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public Typeface f10688;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public ColorStateList f10689;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public int f10690;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public C0225 f10691;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final TimeInterpolator f10692;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final TimeInterpolator f10693;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final TimeInterpolator f10694;
+public final class C3184 extends ArrayAdapter {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int f10695;
+    public final /* synthetic */ C3188 f10690;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int f10696;
+    public ColorStateList f10691;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f10697;
+    public ColorStateList f10692;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public int f10698;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public CharSequence f10699;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public CharSequence f10700;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public boolean f10701;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public int f10702;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public ColorStateList f10703;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public int f10704;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final float f10705;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public boolean f10706;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public C0225 f10707;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public int f10708;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public CharSequence f10709;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final TextInputLayout f10710;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final Context f10711;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public FrameLayout f10712;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public AnimatorSet f10713;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public LinearLayout f10714;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public int f10715;
-
-    public C3184(TextInputLayout textInputLayout) {
-        Context context = textInputLayout.getContext();
-        this.f10711 = context;
-        this.f10710 = textInputLayout;
-        this.f10705 = context.getResources().getDimensionPixelSize(R.dimen.design_textinput_caption_translate_y);
-        this.f10697 = AbstractC7738.m13024(context, R.attr.motionDurationShort4, Opcodes.RSUB_INT_LIT8);
-        this.f10696 = AbstractC7738.m13024(context, R.attr.motionDurationMedium4, 167);
-        this.f10695 = AbstractC7738.m13024(context, R.attr.motionDurationShort4, 167);
-        this.f10694 = AbstractC7738.m13027(context, R.attr.motionEasingEmphasizedDecelerateInterpolator, AbstractC8680.f24473);
-        LinearInterpolator linearInterpolator = AbstractC8680.f24476;
-        this.f10693 = AbstractC7738.m13027(context, R.attr.motionEasingEmphasizedDecelerateInterpolator, linearInterpolator);
-        this.f10692 = AbstractC7738.m13027(context, R.attr.motionEasingLinearInterpolator, linearInterpolator);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C3184(C3188 c3188, Context context, int i, String[] strArr) {
+        super(context, i, strArr);
+        this.f10690 = c3188;
+        m7231();
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m7245() {
-        this.f10709 = null;
-        m7248();
-        if (this.f10704 == 1) {
-            if (!this.f10701 || TextUtils.isEmpty(this.f10700)) {
-                this.f10708 = 0;
-            } else {
-                this.f10708 = 2;
-            }
-        }
-        m7253(this.f10704, this.f10708, m7251(this.f10707, ""));
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final TextView m7246(int i) {
-        if (i == 1) {
-            return this.f10707;
-        }
-        if (i != 2) {
-            return null;
-        }
-        return this.f10691;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m7247(ArrayList arrayList, boolean z, C0225 c0225, int i, int i2, int i3) {
-        if (c0225 == null || !z) {
-            return;
-        }
-        if (i == i3 || i == i2) {
-            boolean z2 = i3 == i;
-            ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(c0225, (Property<C0225, Float>) View.ALPHA, z2 ? 1.0f : 0.0f);
-            int i4 = this.f10695;
-            objectAnimatorOfFloat.setDuration(z2 ? this.f10696 : i4);
-            objectAnimatorOfFloat.setInterpolator(z2 ? this.f10693 : this.f10692);
-            if (i == i3 && i2 != 0) {
-                objectAnimatorOfFloat.setStartDelay(i4);
-            }
-            arrayList.add(objectAnimatorOfFloat);
-            if (i3 != i || i2 == 0) {
-                return;
-            }
-            ObjectAnimator objectAnimatorOfFloat2 = ObjectAnimator.ofFloat(c0225, (Property<C0225, Float>) View.TRANSLATION_Y, -this.f10705, 0.0f);
-            objectAnimatorOfFloat2.setDuration(this.f10697);
-            objectAnimatorOfFloat2.setInterpolator(this.f10694);
-            objectAnimatorOfFloat2.setStartDelay(i4);
-            arrayList.add(objectAnimatorOfFloat2);
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m7248() {
-        AnimatorSet animatorSet = this.f10713;
-        if (animatorSet != null) {
-            animatorSet.cancel();
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m7249() {
-        if (this.f10714 != null) {
-            TextInputLayout textInputLayout = this.f10710;
-            if (textInputLayout.getEditText() != null) {
-                EditText editText = textInputLayout.getEditText();
-                Context context = this.f10711;
-                boolean zM13674 = AbstractC8189.m13674(context);
-                LinearLayout linearLayout = this.f10714;
-                int paddingStart = editText.getPaddingStart();
-                if (zM13674) {
-                    paddingStart = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_font_1_3_padding_horizontal);
+    @Override // android.widget.ArrayAdapter, android.widget.Adapter
+    public final View getView(int i, View view, ViewGroup viewGroup) {
+        View view2 = super.getView(i, view, viewGroup);
+        if (view2 instanceof TextView) {
+            TextView textView = (TextView) view2;
+            C3188 c3188 = this.f10690;
+            Drawable drawable = null;
+            if (c3188.getText().toString().contentEquals(textView.getText()) && c3188.f10735 != 0) {
+                ColorDrawable colorDrawable = new ColorDrawable(c3188.f10735);
+                if (this.f10691 != null) {
+                    colorDrawable.setTintList(this.f10692);
+                    RippleDrawable rippleDrawable = new RippleDrawable(this.f10691, colorDrawable, null);
+                    FocusRingDrawable focusRingDrawableM7149 = FocusRingDrawable.m7149(getContext(), rippleDrawable, null);
+                    if (focusRingDrawableM7149 != null) {
+                        focusRingDrawableM7149.f10395.f24362 = c3188.f10742;
+                    }
+                    drawable = rippleDrawable;
+                } else {
+                    drawable = colorDrawable;
                 }
-                int dimensionPixelSize = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_default_padding_top);
-                if (zM13674) {
-                    dimensionPixelSize = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_font_1_3_padding_top);
-                }
-                int paddingEnd = editText.getPaddingEnd();
-                if (zM13674) {
-                    paddingEnd = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_font_1_3_padding_horizontal);
-                }
-                linearLayout.setPaddingRelative(paddingStart, dimensionPixelSize, paddingEnd, 0);
             }
+            textView.setBackground(drawable);
         }
+        return view2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m7250(C0225 c0225, int i) {
-        if (this.f10714 == null && this.f10712 == null) {
-            Context context = this.f10711;
-            LinearLayout linearLayout = new LinearLayout(context);
-            this.f10714 = linearLayout;
-            linearLayout.setOrientation(0);
-            LinearLayout linearLayout2 = this.f10714;
-            TextInputLayout textInputLayout = this.f10710;
-            textInputLayout.addView(linearLayout2, -1, -2);
-            this.f10712 = new FrameLayout(context);
-            this.f10714.addView(this.f10712, new LinearLayout.LayoutParams(0, -2, 1.0f));
-            if (textInputLayout.getEditText() != null) {
-                m7249();
-            }
-        }
-        if (i == 0 || i == 1) {
-            this.f10712.setVisibility(0);
-            this.f10712.addView(c0225);
+    public final void m7231() {
+        ColorStateList colorStateList;
+        C3188 c3188 = this.f10690;
+        ColorStateList colorStateList2 = c3188.f10734;
+        ColorStateList colorStateList3 = null;
+        if (colorStateList2 != null) {
+            int[] iArr = {R.attr.state_pressed};
+            colorStateList = new ColorStateList(new int[][]{iArr, new int[0]}, new int[]{colorStateList2.getColorForState(iArr, 0), 0});
         } else {
-            this.f10714.addView(c0225, new LinearLayout.LayoutParams(-2, -2));
+            colorStateList = null;
         }
-        this.f10714.setVisibility(0);
-        this.f10715++;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final boolean m7251(C0225 c0225, CharSequence charSequence) {
-        TextInputLayout textInputLayout = this.f10710;
-        if (textInputLayout.isLaidOut() && textInputLayout.isEnabled()) {
-            return (this.f10708 == this.f10704 && c0225 != null && TextUtils.equals(c0225.getText(), charSequence)) ? false : true;
+        this.f10691 = colorStateList;
+        if (c3188.f10735 != 0 && c3188.f10734 != null) {
+            int[] iArr2 = {R.attr.state_hovered, -16842919};
+            int[] iArr3 = {R.attr.state_selected, -16842919};
+            colorStateList3 = new ColorStateList(new int[][]{iArr3, iArr2, new int[0]}, new int[]{AbstractC7667.m12975(c3188.f10734.getColorForState(iArr3, 0), c3188.f10735), AbstractC7667.m12975(c3188.f10734.getColorForState(iArr2, 0), c3188.f10735), c3188.f10735});
         }
-        return false;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m7252(C0225 c0225, int i) {
-        FrameLayout frameLayout;
-        LinearLayout linearLayout = this.f10714;
-        if (linearLayout == null) {
-            return;
-        }
-        if ((i == 0 || i == 1) && (frameLayout = this.f10712) != null) {
-            frameLayout.removeView(c0225);
-        } else {
-            linearLayout.removeView(c0225);
-        }
-        int i2 = this.f10715 - 1;
-        this.f10715 = i2;
-        LinearLayout linearLayout2 = this.f10714;
-        if (i2 == 0) {
-            linearLayout2.setVisibility(8);
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final void m7253(int i, int i2, boolean z) {
-        TextView textViewM7246;
-        TextView textViewM72462;
-        C3184 c3184 = this;
-        if (i == i2) {
-            return;
-        }
-        if (z) {
-            AnimatorSet animatorSet = new AnimatorSet();
-            c3184.f10713 = animatorSet;
-            ArrayList arrayList = new ArrayList();
-            c3184.m7247(arrayList, c3184.f10701, c3184.f10691, 2, i, i2);
-            c3184.m7247(arrayList, c3184.f10706, c3184.f10707, 1, i, i2);
-            int size = arrayList.size();
-            long jMax = 0;
-            for (int i3 = 0; i3 < size; i3++) {
-                Animator animator = (Animator) arrayList.get(i3);
-                jMax = Math.max(jMax, animator.getDuration() + animator.getStartDelay());
-            }
-            ValueAnimator valueAnimatorOfInt = ValueAnimator.ofInt(0, 0);
-            valueAnimatorOfInt.setDuration(jMax);
-            arrayList.add(0, valueAnimatorOfInt);
-            animatorSet.playTogether(arrayList);
-            C3192 c3192 = new C3192(this, i2, m7246(i), i, c3184.m7246(i2));
-            c3184 = this;
-            animatorSet.addListener(c3192);
-            animatorSet.start();
-        } else if (i != i2) {
-            if (i2 != 0 && (textViewM72462 = c3184.m7246(i2)) != null) {
-                textViewM72462.setVisibility(0);
-                textViewM72462.setAlpha(1.0f);
-            }
-            if (i != 0 && (textViewM7246 = m7246(i)) != null) {
-                textViewM7246.setVisibility(4);
-                if (i == 1) {
-                    textViewM7246.setText((CharSequence) null);
-                }
-            }
-            c3184.f10704 = i2;
-        }
-        TextInputLayout textInputLayout = c3184.f10710;
-        textInputLayout.m7215();
-        textInputLayout.m7217(z, false);
-        textInputLayout.m7207();
+        this.f10692 = colorStateList3;
     }
 }

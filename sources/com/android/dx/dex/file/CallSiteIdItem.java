@@ -6,7 +6,7 @@ import com.android.dx.rop.cst.CstCallSite;
 import com.android.dx.rop.cst.CstCallSiteRef;
 import com.android.dx.util.AnnotatedOutput;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CallSiteIdItem extends IndexedItem implements Comparable<CallSiteIdItem> {
     private static final int ITEM_SIZE = 4;
@@ -51,7 +51,7 @@ public final class CallSiteIdItem extends IndexedItem implements Comparable<Call
         int absoluteOffset = this.data.getAbsoluteOffset();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(0, indexString() + ' ' + this.invokeDynamicRef.toString());
-            AbstractC2442.m4552(absoluteOffset, new StringBuilder("call_site_off: "), annotatedOutput, 4);
+            AbstractC2442.m4563(absoluteOffset, new StringBuilder("call_site_off: "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(absoluteOffset);
     }

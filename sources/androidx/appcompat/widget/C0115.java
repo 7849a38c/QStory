@@ -9,7 +9,7 @@ import android.widget.ListAdapter;
 import com.davemorrissey.labs.subscaleview.R;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0115 extends C0182 implements InterfaceC0228 {
 
@@ -41,25 +41,25 @@ public final class C0115 extends C0182 implements InterfaceC0228 {
 
     @Override // androidx.appcompat.widget.InterfaceC0228
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void mo511(CharSequence charSequence) {
+    public final void mo512(CharSequence charSequence) {
         this.f535 = charSequence;
     }
 
     @Override // androidx.appcompat.widget.InterfaceC0228
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final CharSequence mo512() {
+    public final CharSequence mo513() {
         return this.f535;
     }
 
     @Override // androidx.appcompat.widget.C0182, androidx.appcompat.widget.InterfaceC0228
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void mo513(ListAdapter listAdapter) {
-        super.mo513(listAdapter);
+    public final void mo514(ListAdapter listAdapter) {
+        super.mo514(listAdapter);
         this.f537 = (C0119) listAdapter;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final void m514() {
+    public final void m515() {
         int i;
         C0134 c0134 = this.f709;
         Drawable background = c0134.getBackground();
@@ -78,27 +78,27 @@ public final class C0115 extends C0182 implements InterfaceC0228 {
         int width = c0227.getWidth();
         int i2 = c0227.f856;
         if (i2 == -2) {
-            int iM730 = c0227.m730(this.f537, c0134.getBackground());
+            int iM731 = c0227.m731(this.f537, c0134.getBackground());
             int i3 = (c0227.getContext().getResources().getDisplayMetrics().widthPixels - rect.left) - rect.right;
-            if (iM730 > i3) {
-                iM730 = i3;
+            if (iM731 > i3) {
+                iM731 = i3;
             }
-            m646(Math.max(iM730, (width - paddingLeft) - paddingRight));
+            m647(Math.max(iM731, (width - paddingLeft) - paddingRight));
         } else if (i2 == -1) {
-            m646((width - paddingLeft) - paddingRight);
+            m647((width - paddingLeft) - paddingRight);
         } else {
-            m646(i2);
+            m647(i2);
         }
         this.f730 = c0227.getLayoutDirection() == 1 ? (((width - paddingRight) - this.f726) - this.f533) + i : paddingLeft + this.f533 + i;
     }
 
     @Override // androidx.appcompat.widget.InterfaceC0228
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final void mo515(int i, int i2) {
+    public final void mo516(int i, int i2) {
         ViewTreeObserver viewTreeObserver;
         C0134 c0134 = this.f709;
         boolean zIsShowing = c0134.isShowing();
-        m514();
+        m515();
         c0134.setInputMethodMode(2);
         show();
         C0177 c0177 = this.f733;
@@ -125,7 +125,7 @@ public final class C0115 extends C0182 implements InterfaceC0228 {
 
     @Override // androidx.appcompat.widget.InterfaceC0228
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final void mo516(int i) {
+    public final void mo517(int i) {
         this.f533 = i;
     }
 }

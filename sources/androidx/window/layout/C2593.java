@@ -1,21 +1,13 @@
 package androidx.window.layout;
 
-import android.os.Build;
-import p134.C7507;
-import p134.C7510;
-import p134.InterfaceC7508;
-import p253.AbstractC8189;
-
-/* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2593 implements InterfaceC2591 {
+public final class C2593 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final /* synthetic */ C2593 f7775 = new C2593();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC7508 f7774;
-
-    public C2593() {
-        this.f7774 = Build.VERSION.SDK_INT >= 34 ? C7507.f20381 : C7510.f20384;
-        AbstractC8189.m13670(1, 2, 4, 8, 16, 32, 64, 128);
-    }
+    public static final C2594 f7774 = new C2594();
 }

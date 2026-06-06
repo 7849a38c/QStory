@@ -1,36 +1,89 @@
 package org.luckypray.dexkit.query.matchers;
 
-import com.bumptech.glide.AbstractC3055;
-import com.google.flatbuffers.C3218;
-import org.luckypray.dexkit.query.enums.UsingType;
-import top.suzhelan.qstory.hook.item.C5919;
+import androidx.compose.foundation.draganddrop.AbstractC0455;
+import com.google.flatbuffers.C3219;
+import java.util.ArrayList;
+import kotlin.collections.AbstractC4344;
+import kotlin.collections.AbstractC4345;
+import org.luckypray.dexkit.query.enums.StringMatchType;
+import p362.C8926;
+import p362.C8929;
 
-/* JADX INFO: renamed from: org.luckypray.dexkit.query.matchers.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: org.luckypray.dexkit.query.matchers.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5709 extends AbstractC3055 {
+public final class C5709 extends AbstractC0455 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public C5717 f15647;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public C5717 f15648;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public C5709 f15649;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public C8929 f15650;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public UsingType f15654 = UsingType.Any;
+    public C8926 f15651;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public C5715 f15655;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public ArrayList f15652;
 
-    @Override // com.bumptech.glide.AbstractC3055
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final int mo6650(C3218 c3218) {
-        C5715 c5715 = this.f15655;
-        if (c5715 == null) {
-            C5919.m11249("UsingFieldMatcher matcher not set");
-            return 0;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public C5717 f15653;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
+    public final void m11121(String str, StringMatchType stringMatchType, boolean z) {
+        str.getClass();
+        stringMatchType.getClass();
+        this.f15651 = new C8926(str, stringMatchType, z);
+    }
+
+    @Override // androidx.compose.foundation.draganddrop.AbstractC0455
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
+    public final int mo1181(C3219 c3219) {
+        int iM7301;
+        C8926 c8926 = this.f15651;
+        int iMo1181 = c8926 != null ? c8926.mo1181(c3219) : 0;
+        C8929 c8929 = this.f15650;
+        int iMo11812 = c8929 != null ? c8929.mo1181(c3219) : 0;
+        C5709 c5709 = this.f15649;
+        int iMo11813 = c5709 != null ? c5709.mo1181(c3219) : 0;
+        C5717 c5717 = this.f15648;
+        int iMo11814 = c5717 != null ? c5717.mo1181(c3219) : 0;
+        C5717 c57172 = this.f15647;
+        int iMo11815 = c57172 != null ? c57172.mo1181(c3219) : 0;
+        C5717 c57173 = this.f15653;
+        int iMo11816 = c57173 != null ? c57173.mo1181(c3219) : 0;
+        ArrayList<C8926> arrayList = this.f15652;
+        if (arrayList != null) {
+            ArrayList arrayList2 = new ArrayList(AbstractC4345.m8822(arrayList, 10));
+            for (C8926 c89262 : arrayList) {
+                c89262.getClass();
+                arrayList2.add(Integer.valueOf(c89262.mo1181(c3219)));
+            }
+            iM7301 = c3219.m7301(AbstractC4344.m8798(arrayList2));
+        } else {
+            iM7301 = 0;
         }
-        int iMo6650 = c5715.mo6650(c3218);
-        byte value = this.f15654.getValue();
-        c3218.m7312(2);
-        c3218.m7305(0, iMo6650);
-        c3218.m7308(value, 1);
-        int iM7318 = c3218.m7318();
-        c3218.m7316(iM7318);
-        return iM7318;
+        c3219.m7299(12);
+        c3219.m7292(11, 0);
+        c3219.m7292(10, 0);
+        c3219.m7292(9, 0);
+        c3219.m7292(8, iM7301);
+        c3219.m7292(7, iMo11816);
+        c3219.m7292(6, iMo11815);
+        c3219.m7292(5, 0);
+        c3219.m7292(4, iMo11814);
+        c3219.m7292(3, iMo11813);
+        c3219.m7292(2, iMo11812);
+        c3219.m7292(1, iMo1181);
+        c3219.m7292(0, 0);
+        int iM7305 = c3219.m7305();
+        c3219.m7303(iM7305);
+        return iM7305;
     }
 }

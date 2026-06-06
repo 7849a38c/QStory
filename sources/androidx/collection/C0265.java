@@ -2,15 +2,15 @@ package androidx.collection;
 
 import java.util.List;
 import java.util.Map;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p054.InterfaceC6566;
-import p236.C8102;
+import p054.InterfaceC6567;
+import p236.C8103;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C0265 implements Map.Entry, InterfaceC6566 {
+public class C0265 implements Map.Entry, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final Object f953;
@@ -21,10 +21,10 @@ public class C0265 implements Map.Entry, InterfaceC6566 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f955;
 
-    public C0265(C8102 c8102) {
+    public C0265(C8103 c8103) {
         this.f955 = 2;
-        this.f953 = c8102.f22390;
-        this.f954 = c8102.f22389;
+        this.f953 = c8103.f22388;
+        this.f954 = c8103.f22387;
     }
 
     @Override // java.util.Map.Entry
@@ -34,13 +34,13 @@ public class C0265 implements Map.Entry, InterfaceC6566 {
         switch (i) {
             case 1:
                 Map.Entry entry = obj instanceof Map.Entry ? (Map.Entry) obj : null;
-                return entry != null && AbstractC4394.m8917(entry.getKey(), obj2) && AbstractC4394.m8917(entry.getValue(), getValue());
+                return entry != null && AbstractC4395.m8907(entry.getKey(), obj2) && AbstractC4395.m8907(entry.getValue(), getValue());
             case 2:
                 if (!(obj instanceof Map.Entry)) {
                     return false;
                 }
                 Map.Entry entry2 = (Map.Entry) obj;
-                return AbstractC4394.m8917(entry2.getKey(), (String) obj2) && AbstractC4394.m8917(entry2.getValue(), (List) this.f954);
+                return AbstractC4395.m8907(entry2.getKey(), (String) obj2) && AbstractC4395.m8907(entry2.getValue(), (List) this.f954);
             default:
                 return super.equals(obj);
         }

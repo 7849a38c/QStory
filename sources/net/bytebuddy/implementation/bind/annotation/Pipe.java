@@ -12,7 +12,7 @@ import java.lang.annotation.Target;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ByteBuddy;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
@@ -48,10 +48,10 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
@@ -59,7 +59,7 @@ import top.suzhelan.qstory.hook.item.C5919;
 public @interface Pipe {
     boolean serializableProxy() default false;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<Pipe> {
         private static final MethodDescription.InDefinedShape SERIALIZABLE_PROXY = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Pipe.class).getDeclaredMethods().filter(ElementMatchers.named("serializableProxy")).getOnly();
@@ -75,31 +75,31 @@ public @interface Pipe {
 
         private static MethodDescription onlyMethod(TypeDescription typeDescription) {
             if (!typeDescription.isInterface()) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not an interface"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " is not an interface"));
                 return null;
             }
             if (!typeDescription.getInterfaces().isEmpty()) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " must not extend other interfaces"));
                 return null;
             }
             if (!typeDescription.isPublic()) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " is mot public"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " is mot public"));
                 return null;
             }
             MethodList methodListFilter = typeDescription.getDeclaredMethods().filter(ElementMatchers.isAbstract());
             if (methodListFilter.size() != 1) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " must declare exactly one abstract method"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " must declare exactly one abstract method"));
                 return null;
             }
             MethodDescription methodDescription = (MethodDescription) methodListFilter.getOnly();
             if (!methodDescription.getReturnType().asErasure().represents(Object.class)) {
-                C0276.m837(methodDescription, " does not return an Object-type");
+                C0276.m838(methodDescription, " does not return an Object-type");
                 return null;
             }
             if (methodDescription.getParameters().size() == 1 && ((ParameterDescription) methodDescription.getParameters().getOnly()).getType().asErasure().represents(Object.class)) {
                 return methodDescription;
             }
-            C0276.m837(methodDescription, " does not take a single Object-typed argument");
+            C0276.m838(methodDescription, " does not take a single Object-typed argument");
             return null;
         }
 
@@ -110,7 +110,7 @@ public @interface Pipe {
             }
             StringBuilder sb = new StringBuilder("Illegal use of @Pipe for ");
             sb.append(parameterDescription);
-            C5553.m10824(sb, " which was installed for ", this.forwardingMethod.getDeclaringType());
+            C5554.m10881(sb, " which was installed for ", this.forwardingMethod.getDeclaringType());
             return null;
         }
 
@@ -134,7 +134,7 @@ public @interface Pipe {
             return install(TypeDescription.ForLoadedType.of(cls));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class RedirectionProxy extends StackManipulation.AbstractBase implements AuxiliaryType {
             private static final String FIELD_NAME_PREFIX = "argument";
@@ -163,7 +163,7 @@ public @interface Pipe {
             }
 
             private static String fieldName(int i) {
-                return AbstractC6136.m11556(i, FIELD_NAME_PREFIX);
+                return AbstractC6183.m11588(i, FIELD_NAME_PREFIX);
             }
 
             @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -193,7 +193,7 @@ public @interface Pipe {
             }
 
             public int hashCode() {
-                return AbstractC2442.m4579(this.assigner, AbstractC2442.m4557(this.sourceMethod, AbstractC2442.m4574(this.forwardingType, getClass().hashCode() * 31, 31), 31), 31) + (this.serializableProxy ? 1 : 0);
+                return AbstractC2442.m4589(this.assigner, AbstractC2442.m4567(this.sourceMethod, AbstractC2442.m4584(this.forwardingType, getClass().hashCode() * 31, 31), 31), 31) + (this.serializableProxy ? 1 : 0);
             }
 
             @Override // net.bytebuddy.implementation.auxiliary.AuxiliaryType
@@ -206,13 +206,13 @@ public @interface Pipe {
                 return builderIntercept.make();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ConstructorCall implements Implementation {
                 INSTANCE;
 
                 private final transient MethodDescription.InDefinedShape objectTypeDefaultConstructor = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Object.class).getDeclaredMethods().filter(ElementMatchers.isConstructor()).getOnly();
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Appender implements ByteCodeAppender {
                     private final TypeDescription instrumentedType;
@@ -260,13 +260,13 @@ public @interface Pipe {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class MethodCall implements Implementation {
                 private final Assigner assigner;
                 private final MethodDescription redirectedMethod;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class Appender implements ByteCodeAppender {
                     private final TypeDescription instrumentedType;
@@ -305,7 +305,7 @@ public @interface Pipe {
                     }
 
                     public int hashCode() {
-                        return MethodCall.this.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                        return MethodCall.this.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
                     }
                 }
 
@@ -319,7 +319,7 @@ public @interface Pipe {
                     if (this.redirectedMethod.isAccessibleTo(target.getInstrumentedType())) {
                         return new Appender(target.getInstrumentedType());
                     }
-                    C2308.m4344(this.redirectedMethod, "Cannot invoke ", " from outside of class via @Pipe proxy");
+                    C2308.m4354(this.redirectedMethod, "Cannot invoke ", " from outside of class via @Pipe proxy");
                     return null;
                 }
 
@@ -335,7 +335,7 @@ public @interface Pipe {
                 }
 
                 public int hashCode() {
-                    return this.assigner.hashCode() + AbstractC2442.m4557(this.redirectedMethod, getClass().hashCode() * 31, 31);
+                    return this.assigner.hashCode() + AbstractC2442.m4567(this.redirectedMethod, getClass().hashCode() * 31, 31);
                 }
 
                 @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable

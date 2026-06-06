@@ -2,180 +2,131 @@ package com.google.android.material.internal;
 
 import android.content.Context;
 import android.content.res.TypedArray;
-import android.graphics.Canvas;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
+import android.graphics.PorterDuff;
+import android.text.TextUtils;
 import android.util.AttributeSet;
-import android.view.Gravity;
-import androidx.appcompat.widget.AbstractC0166;
-import p314.AbstractC8669;
+import android.util.TypedValue;
+import android.view.View;
+import android.widget.TextView;
+import androidx.activity.AbstractC0053;
+import androidx.compose.animation.C0426;
+import com.davemorrissey.labs.subscaleview.R;
+import com.google.android.material.appbar.MaterialToolbar;
+import java.util.ArrayList;
+import p314.AbstractC8661;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3160 extends AbstractC0166 {
+public abstract class AbstractC3160 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public boolean f10511;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final int[] f10515 = {R.attr.colorPrimary};
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public final boolean f10512;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final int[] f10514 = {R.attr.colorPrimaryVariant};
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public int f10513;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C0426 f10513 = new C0426(1);
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public final Rect f10514;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public final Rect f10515;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public Drawable f10516;
-
-    public AbstractC3160(Context context, AttributeSet attributeSet) {
-        super(context, attributeSet, 0);
-        this.f10515 = new Rect();
-        this.f10514 = new Rect();
-        this.f10513 = 119;
-        this.f10512 = true;
-        this.f10511 = false;
-        AbstractC3159.m7199(context, attributeSet, 0, 0);
-        int[] iArr = AbstractC8669.f24452;
-        AbstractC3159.m7198(context, attributeSet, iArr, 0, 0, new int[0]);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, 0, 0);
-        this.f10513 = typedArrayObtainStyledAttributes.getInt(1, this.f10513);
-        Drawable drawable = typedArrayObtainStyledAttributes.getDrawable(0);
-        if (drawable != null) {
-            setForeground(drawable);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static PorterDuff.Mode m7181(int i, PorterDuff.Mode mode) {
+        if (i == 3) {
+            return PorterDuff.Mode.SRC_OVER;
         }
-        this.f10512 = typedArrayObtainStyledAttributes.getBoolean(2, true);
+        if (i == 5) {
+            return PorterDuff.Mode.SRC_IN;
+        }
+        if (i == 9) {
+            return PorterDuff.Mode.SRC_ATOP;
+        }
+        switch (i) {
+            case 14:
+                return PorterDuff.Mode.MULTIPLY;
+            case 15:
+                return PorterDuff.Mode.SCREEN;
+            case 16:
+                return PorterDuff.Mode.ADD;
+            default:
+                return mode;
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static TypedArray m7182(Context context, AttributeSet attributeSet, int[] iArr, int i, int i2, int... iArr2) {
+        m7186(context, attributeSet, i, i2);
+        m7185(context, attributeSet, iArr, i, i2, iArr2);
+        return context.obtainStyledAttributes(attributeSet, iArr, i, i2);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static ArrayList m7183(MaterialToolbar materialToolbar, CharSequence charSequence) {
+        ArrayList arrayList = new ArrayList();
+        for (int i = 0; i < materialToolbar.getChildCount(); i++) {
+            View childAt = materialToolbar.getChildAt(i);
+            if (childAt instanceof TextView) {
+                TextView textView = (TextView) childAt;
+                if (TextUtils.equals(textView.getText(), charSequence)) {
+                    arrayList.add(textView);
+                }
+            }
+        }
+        return arrayList;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static void m7184(Context context, int[] iArr, String str) {
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(iArr);
+        for (int i = 0; i < iArr.length; i++) {
+            if (!typedArrayObtainStyledAttributes.hasValue(i)) {
+                typedArrayObtainStyledAttributes.recycle();
+                C5925.m11310(AbstractC0053.m158("The style on this component requires your app theme to be ", str, " (or a descendant)."));
+                return;
+            }
+        }
         typedArrayObtainStyledAttributes.recycle();
     }
 
-    @Override // android.view.View
-    public final void draw(Canvas canvas) {
-        super.draw(canvas);
-        Drawable drawable = this.f10516;
-        if (drawable != null) {
-            if (this.f10511) {
-                this.f10511 = false;
-                int right = getRight() - getLeft();
-                int bottom = getBottom() - getTop();
-                boolean z = this.f10512;
-                Rect rect = this.f10515;
-                if (z) {
-                    rect.set(0, 0, right, bottom);
-                } else {
-                    rect.set(getPaddingLeft(), getPaddingTop(), right - getPaddingRight(), bottom - getPaddingBottom());
-                }
-                int i = this.f10513;
-                int intrinsicWidth = drawable.getIntrinsicWidth();
-                int intrinsicHeight = drawable.getIntrinsicHeight();
-                Rect rect2 = this.f10514;
-                Gravity.apply(i, intrinsicWidth, intrinsicHeight, rect, rect2);
-                drawable.setBounds(rect2);
-            }
-            drawable.draw(canvas);
-        }
-    }
-
-    @Override // android.view.View
-    public final void drawableHotspotChanged(float f, float f2) {
-        super.drawableHotspotChanged(f, f2);
-        Drawable drawable = this.f10516;
-        if (drawable != null) {
-            drawable.setHotspot(f, f2);
-        }
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void drawableStateChanged() {
-        super.drawableStateChanged();
-        Drawable drawable = this.f10516;
-        if (drawable == null || !drawable.isStateful()) {
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static void m7185(Context context, AttributeSet attributeSet, int[] iArr, int i, int i2, int... iArr2) {
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8661.f24417, i, i2);
+        boolean z = false;
+        if (!typedArrayObtainStyledAttributes.getBoolean(2, false)) {
+            typedArrayObtainStyledAttributes.recycle();
             return;
         }
-        this.f10516.setState(getDrawableState());
-    }
-
-    @Override // android.view.View
-    public Drawable getForeground() {
-        return this.f10516;
-    }
-
-    @Override // android.view.View
-    public int getForegroundGravity() {
-        return this.f10513;
-    }
-
-    @Override // android.view.ViewGroup, android.view.View
-    public final void jumpDrawablesToCurrentState() {
-        super.jumpDrawablesToCurrentState();
-        Drawable drawable = this.f10516;
-        if (drawable != null) {
-            drawable.jumpToCurrentState();
-        }
-    }
-
-    @Override // androidx.appcompat.widget.AbstractC0166, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        super.onLayout(z, i, i2, i3, i4);
-        this.f10511 = z | this.f10511;
-    }
-
-    @Override // android.view.View
-    public final void onSizeChanged(int i, int i2, int i3, int i4) {
-        super.onSizeChanged(i, i2, i3, i4);
-        this.f10511 = true;
-    }
-
-    @Override // android.view.View
-    public void setForeground(Drawable drawable) {
-        Drawable drawable2 = this.f10516;
-        if (drawable2 != drawable) {
-            if (drawable2 != null) {
-                drawable2.setCallback(null);
-                unscheduleDrawable(this.f10516);
-            }
-            this.f10516 = drawable;
-            this.f10511 = true;
-            if (drawable != null) {
-                setWillNotDraw(false);
-                drawable.setCallback(this);
-                if (drawable.isStateful()) {
-                    drawable.setState(getDrawableState());
+        if (iArr2.length != 0) {
+            TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, iArr, i, i2);
+            for (int i3 : iArr2) {
+                if (typedArrayObtainStyledAttributes2.getResourceId(i3, -1) == -1) {
+                    typedArrayObtainStyledAttributes2.recycle();
+                    break;
                 }
-                if (this.f10513 == 119) {
-                    drawable.getPadding(new Rect());
-                }
-            } else {
-                setWillNotDraw(true);
             }
-            requestLayout();
-            invalidate();
+            typedArrayObtainStyledAttributes2.recycle();
+            z = true;
+        } else if (typedArrayObtainStyledAttributes.getResourceId(0, -1) != -1) {
+            z = true;
         }
+        typedArrayObtainStyledAttributes.recycle();
+        if (z) {
+            return;
+        }
+        C5925.m11310("This component requires that you specify a valid TextAppearance attribute. Update your app theme to inherit from Theme.MaterialComponents (or a descendant).");
     }
 
-    @Override // android.view.View
-    public void setForegroundGravity(int i) {
-        if (this.f10513 != i) {
-            if ((8388615 & i) == 0) {
-                i |= 8388611;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static void m7186(Context context, AttributeSet attributeSet, int i, int i2) {
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8661.f24417, i, i2);
+        boolean z = typedArrayObtainStyledAttributes.getBoolean(1, false);
+        typedArrayObtainStyledAttributes.recycle();
+        if (z) {
+            TypedValue typedValue = new TypedValue();
+            if (!context.getTheme().resolveAttribute(R.attr.isMaterialTheme, typedValue, true) || (typedValue.type == 18 && typedValue.data == 0)) {
+                m7184(context, f10514, "Theme.MaterialComponents");
             }
-            if ((i & 112) == 0) {
-                i |= 48;
-            }
-            this.f10513 = i;
-            if (i == 119 && this.f10516 != null) {
-                this.f10516.getPadding(new Rect());
-            }
-            requestLayout();
         }
-    }
-
-    @Override // android.view.View
-    public final boolean verifyDrawable(Drawable drawable) {
-        return super.verifyDrawable(drawable) || drawable == this.f10516;
+        m7184(context, f10515, "Theme.AppCompat");
     }
 }

@@ -6,7 +6,7 @@ import java.util.Map;
 import java.util.Set;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0257 extends C0283 implements Map {
 
@@ -21,7 +21,7 @@ public class C0257 extends C0283 implements Map {
 
     public C0257(C0257 c0257) {
         super(0);
-        mo868(c0257);
+        mo869(c0257);
     }
 
     @Override // java.util.Map
@@ -48,7 +48,7 @@ public class C0257 extends C0283 implements Map {
 
     @Override // java.util.Map
     public final void putAll(Map map) {
-        m865(map.size() + this.f994);
+        m866(map.size() + this.f994);
         for (Map.Entry entry : map.entrySet()) {
             put(entry.getKey(), entry.getValue());
         }
@@ -66,7 +66,7 @@ public class C0257 extends C0283 implements Map {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final boolean m819(Collection collection) {
+    public final boolean m820(Collection collection) {
         Iterator it = collection.iterator();
         while (it.hasNext()) {
             if (!super.containsKey(it.next())) {
@@ -77,7 +77,7 @@ public class C0257 extends C0283 implements Map {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final boolean m820(Collection collection) {
+    public final boolean m821(Collection collection) {
         int i = this.f994;
         Iterator it = collection.iterator();
         while (it.hasNext()) {

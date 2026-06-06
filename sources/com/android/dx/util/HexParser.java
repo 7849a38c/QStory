@@ -1,10 +1,10 @@
 package com.android.dx.util;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class HexParser {
     private HexParser() {
@@ -33,7 +33,7 @@ public final class HexParser {
                 String strTrim = strSubstring.substring(i2, iIndexOf4).trim();
                 strSubstring = strSubstring.substring(iIndexOf4 + 1);
                 if (Integer.parseInt(strTrim, 16) != i4) {
-                    C2632.m5294(AbstractC0053.m152("bogus offset marker: ", strTrim));
+                    C2633.m5339(AbstractC0053.m157("bogus offset marker: ", strTrim));
                     return null;
                 }
             }
@@ -69,7 +69,7 @@ public final class HexParser {
                     }
                 } else {
                     if (i8 != -1) {
-                        C2941.m6344(Hex.u4(i4), "spare digit around offset ");
+                        C2942.m6402(Hex.u4(i4), "spare digit around offset ");
                         return null;
                     }
                     i7 = 1;
@@ -79,11 +79,11 @@ public final class HexParser {
                 c2 = c;
             }
             if (i8 != -1) {
-                C2941.m6344(Hex.u4(i4), "spare digit around offset ");
+                C2942.m6402(Hex.u4(i4), "spare digit around offset ");
                 return null;
             }
             if (i7 != 0) {
-                C2941.m6344(Hex.u4(i4), "unterminated quote around offset ");
+                C2942.m6402(Hex.u4(i4), "unterminated quote around offset ");
                 return null;
             }
             i3 = i5;

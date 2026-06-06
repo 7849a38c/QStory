@@ -1,166 +1,210 @@
 package p193;
 
-import android.text.Layout;
+import android.graphics.Paint;
 import android.text.TextPaint;
-import androidx.appcompat.app.C0108;
-import androidx.compose.runtime.InterfaceC1333;
-import androidx.compose.ui.text.C2031;
-import androidx.compose.ui.text.InterfaceC2063;
-import androidx.compose.ui.text.font.InterfaceC1996;
-import bsh.C2632;
-import java.text.BreakIterator;
-import java.util.Iterator;
-import java.util.List;
-import java.util.PriorityQueue;
-import p048.C6518;
-import p167.C7712;
-import p205.InterfaceC7895;
-import p212.AbstractC7947;
-import p212.C7940;
-import p212.C7944;
-import top.suzhelan.qstory.hook.item.chat.C5851;
+import androidx.compose.runtime.C1362;
+import androidx.compose.ui.graphics.AbstractC1581;
+import androidx.compose.ui.graphics.AbstractC1598;
+import androidx.compose.ui.graphics.C1570;
+import androidx.compose.ui.graphics.C1599;
+import androidx.compose.ui.graphics.C1609;
+import androidx.compose.ui.graphics.drawscope.AbstractC1505;
+import androidx.compose.ui.graphics.drawscope.C1509;
+import androidx.compose.ui.graphics.drawscope.C1510;
+import io.ktor.util.C4211;
+import kotlin.jvm.internal.AbstractC4395;
+import p112.C7326;
+import p209.C7931;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7820 implements InterfaceC2063 {
+public final class C7820 extends TextPaint {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final int f21351;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public AbstractC1598 f21339;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final boolean f21352;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public C1599 f21340;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public C0108 f21353;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public C1570 f21341;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final InterfaceC1996 f21354;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public int f21342;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final List f21355;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public C7931 f21343;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final CharSequence f21356;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public C1609 f21344;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public final C7940 f21357;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public C7326 f21345;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final InterfaceC7895 f21358;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public C1362 f21346;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final C7819 f21359;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public AbstractC1505 f21347;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C2031 f21360;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final void m13182(C1570 c1570) {
+        if (c1570 == null || AbstractC4395.m8907(this.f21341, c1570)) {
+            return;
+        }
+        this.f21341 = c1570;
+        if (c1570.equals(C1570.f4616)) {
+            clearShadowLayer();
+            return;
+        }
+        C1570 c15702 = this.f21341;
+        float f = c15702.f4617;
+        if (f == 0.0f) {
+            f = Float.MIN_VALUE;
+        }
+        setShadowLayer(f, Float.intBitsToFloat((int) (c15702.f4618 >> 32)), Float.intBitsToFloat((int) (this.f21341.f4618 & 4294967295L)), AbstractC1581.m2873(this.f21341.f4619));
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final List f21361;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final void m13183(AbstractC1505 abstractC1505) {
+        if (abstractC1505 == null || AbstractC4395.m8907(this.f21347, abstractC1505)) {
+            return;
+        }
+        this.f21347 = abstractC1505;
+        if (abstractC1505.equals(C1510.f4295)) {
+            setStyle(Paint.Style.FILL);
+            return;
+        }
+        if (!(abstractC1505 instanceof C1509)) {
+            C4211.m8611();
+            return;
+        }
+        m13187().m2968(1);
+        C1509 c1509 = (C1509) abstractC1505;
+        m13187().m2967(c1509.f4294);
+        C1609 c1609M13187 = m13187();
+        ((Paint) c1609M13187.f4716).setStrokeMiter(c1509.f4293);
+        m13187().m2965(c1509.f4291);
+        m13187().m2966(c1509.f4292);
+        m13187().m2971(null);
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final String f21362;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final void m13184(long j) {
+        C1599 c1599 = this.f21340;
+        if ((c1599 == null ? false : C1599.m2949(c1599.f4700, j)) || j == 16) {
+            return;
+        }
+        this.f21340 = new C1599(j);
+        setColor(AbstractC1581.m2873(j));
+        this.f21346 = null;
+        this.f21339 = null;
+        this.f21345 = null;
+        setShader(null);
+    }
 
-    /* JADX WARN: Removed duplicated region for block: B:15:0x0071  */
-    /* JADX WARN: Removed duplicated region for block: B:186:0x03b1  */
-    /* JADX WARN: Removed duplicated region for block: B:18:0x0076  */
-    /* JADX WARN: Removed duplicated region for block: B:232:0x046a  */
-    /* JADX WARN: Removed duplicated region for block: B:259:0x0518  */
-    /* JADX WARN: Removed duplicated region for block: B:283:0x0557  */
-    /* JADX WARN: Removed duplicated region for block: B:286:0x0591  */
-    /* JADX WARN: Removed duplicated region for block: B:293:0x05c6  */
-    /* JADX WARN: Removed duplicated region for block: B:323:0x0664  */
-    /* JADX WARN: Removed duplicated region for block: B:332:0x0684  */
-    /* JADX WARN: Removed duplicated region for block: B:384:0x07b5  */
-    /* JADX WARN: Removed duplicated region for block: B:395:0x07e0  */
-    /* JADX WARN: Removed duplicated region for block: B:409:0x083a  */
-    /* JADX WARN: Removed duplicated region for block: B:417:0x0864 A[LOOP:6: B:416:0x0862->B:417:0x0864, LOOP_END] */
-    /* JADX WARN: Removed duplicated region for block: B:420:0x0875  */
+    /* JADX WARN: Removed duplicated region for block: B:19:0x0037  */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public C7820(java.lang.String r42, androidx.compose.ui.text.C2031 r43, java.util.List r44, java.util.List r45, androidx.compose.ui.text.font.InterfaceC1996 r46, p205.InterfaceC7895 r47) {
+    public final void m13185(androidx.compose.ui.graphics.AbstractC1598 r4, long r5, float r7) {
         /*
-            Method dump skipped, instruction units count: 2234
-            To view this dump add '--comments-level debug' option
+            r3 = this;
+            r0 = 0
+            if (r4 != 0) goto Ld
+            r3.f21346 = r0
+            r3.f21339 = r0
+            r3.f21345 = r0
+            r3.setShader(r0)
+            return
+        Ld:
+            boolean r1 = r4 instanceof androidx.compose.ui.graphics.C1571
+            if (r1 == 0) goto L1d
+            androidx.compose.ui.graphics.飘花落叶言子世兰苏哲楪 r4 = (androidx.compose.ui.graphics.C1571) r4
+            long r4 = r4.f4620
+            long r4 = com.bumptech.glide.AbstractC3055.m6638(r7, r4)
+            r3.m13184(r4)
+            return
+        L1d:
+            boolean r1 = r4 instanceof androidx.compose.ui.graphics.AbstractC1574
+            if (r1 == 0) goto L6d
+            androidx.compose.ui.graphics.飘花落叶言子楪兰世苏哲 r1 = r3.f21339
+            boolean r1 = kotlin.jvm.internal.AbstractC4395.m8907(r1, r4)
+            if (r1 == 0) goto L37
+            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世兰苏哲 r1 = r3.f21345
+            if (r1 != 0) goto L2f
+            r1 = 0
+            goto L35
+        L2f:
+            long r1 = r1.f19527
+            boolean r1 = p112.C7326.m12515(r1, r5)
+        L35:
+            if (r1 != 0) goto L54
+        L37:
+            r1 = 9205357640488583168(0x7fc000007fc00000, double:2.247117487993712E307)
+            int r1 = (r5 > r1 ? 1 : (r5 == r1 ? 0 : -1))
+            if (r1 == 0) goto L54
+            r3.f21339 = r4
+            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世兰苏哲 r1 = new 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世兰苏哲
+            r1.<init>(r5)
+            r3.f21345 = r1
+            io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪世兰苏哲 r1 = new io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪世兰苏哲
+            r1.<init>(r4, r5)
+            androidx.compose.runtime.飘花落叶言子楪兰苏哲世 r4 = androidx.compose.runtime.AbstractC1367.m2496(r1)
+            r3.f21346 = r4
+        L54:
+            androidx.compose.ui.graphics.飘花落叶言子楪苏世兰哲 r4 = r3.m13187()
+            androidx.compose.runtime.飘花落叶言子楪兰苏哲世 r5 = r3.f21346
+            if (r5 == 0) goto L63
+            java.lang.Object r5 = r5.getValue()
+            android.graphics.Shader r5 = (android.graphics.Shader) r5
+            goto L64
+        L63:
+            r5 = r0
+        L64:
+            r4.m2972(r5)
+            r3.f21340 = r0
+            p193.AbstractC7830.m13193(r3, r7)
+            return
+        L6d:
+            io.ktor.util.C4211.m8611()
+            return
         */
-        throw new UnsupportedOperationException("Method not decompiled: p193.C7820.<init>(java.lang.String, androidx.compose.ui.text.飘花落叶言子世哲兰楪苏, java.util.List, java.util.List, androidx.compose.ui.text.font.飘花落叶言子楪苏哲兰世, 飘花落叶言子苏哲世楪兰.飘花落叶言子楪世哲苏兰):void");
+        throw new UnsupportedOperationException("Method not decompiled: p193.C7820.m13185(androidx.compose.ui.graphics.飘花落叶言子楪兰世苏哲, long, float):void");
     }
 
-    @Override // androidx.compose.ui.text.InterfaceC2063
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final float mo2143() {
-        return this.f21357.m13398();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m13186(int i) {
+        if (i == this.f21342) {
+            return;
+        }
+        m13187().m2970(i);
+        this.f21342 = i;
     }
 
-    @Override // androidx.compose.ui.text.InterfaceC2063
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final float mo2144() {
-        C7940 c7940 = this.f21357;
-        float f = c7940.f21980;
-        TextPaint textPaint = c7940.f21983;
-        if (!Float.isNaN(f)) {
-            return c7940.f21980;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C1609 m13187() {
+        C1609 c1609 = this.f21344;
+        if (c1609 != null) {
+            return c1609;
         }
-        BreakIterator lineInstance = BreakIterator.getLineInstance(textPaint.getTextLocale());
-        CharSequence charSequence = c7940.f21984;
-        lineInstance.setText(new C7944(charSequence, charSequence.length()));
-        PriorityQueue priorityQueue = new PriorityQueue(10, AbstractC7947.f22000);
-        int i = 0;
-        for (int next = lineInstance.next(); next != -1; next = lineInstance.next()) {
-            if (priorityQueue.size() < 10) {
-                priorityQueue.add(new C6518(i, next, 1));
-            } else {
-                C6518 c6518 = (C6518) priorityQueue.peek();
-                if (c6518 != null && c6518.f17820 - c6518.f17822 < next - i) {
-                    priorityQueue.poll();
-                    priorityQueue.add(new C6518(i, next, 1));
-                }
-            }
-            i = next;
-        }
-        float desiredWidth = 0.0f;
-        if (!priorityQueue.isEmpty()) {
-            Iterator it = priorityQueue.iterator();
-            if (!it.hasNext()) {
-                C2632.m5291();
-                return 0.0f;
-            }
-            C6518 c65182 = (C6518) it.next();
-            desiredWidth = Layout.getDesiredWidth(c7940.m13399(), c65182.f17822, c65182.f17820, textPaint);
-            while (it.hasNext()) {
-                C6518 c65183 = (C6518) it.next();
-                desiredWidth = Math.max(desiredWidth, Layout.getDesiredWidth(c7940.m13399(), c65183.f17822, c65183.f17820, textPaint));
-            }
-        }
-        c7940.f21980 = desiredWidth;
-        return desiredWidth;
+        C1609 c16092 = new C1609(this);
+        this.f21344 = c16092;
+        return c16092;
     }
 
-    @Override // androidx.compose.ui.text.InterfaceC2063
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final boolean mo2145() {
-        C0108 c0108 = this.f21353;
-        if (c0108 != null ? c0108.m375() : false) {
-            return true;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final void m13188(C7931 c7931) {
+        if (c7931 == null || AbstractC4395.m8907(this.f21343, c7931)) {
+            return;
         }
-        if (!this.f21352 && AbstractC7829.m13167(this.f21360)) {
-            C5851 c5851 = C7828.f21372;
-            C5851 c58512 = C7828.f21372;
-            InterfaceC1333 interfaceC1333M11196 = (InterfaceC1333) c58512.f16007;
-            if (interfaceC1333M11196 == null) {
-                if (C7712.m12979()) {
-                    interfaceC1333M11196 = c58512.m11196();
-                    c58512.f16007 = interfaceC1333M11196;
-                } else {
-                    interfaceC1333M11196 = AbstractC7829.f21373;
-                }
-            }
-            if (((Boolean) interfaceC1333M11196.getValue()).booleanValue()) {
-                return true;
-            }
-        }
-        return false;
+        this.f21343 = c7931;
+        int i = c7931.f21962;
+        setUnderlineText((i | 1) == i);
+        int i2 = this.f21343.f21962;
+        setStrikeThruText((i2 | 2) == i2);
     }
 }

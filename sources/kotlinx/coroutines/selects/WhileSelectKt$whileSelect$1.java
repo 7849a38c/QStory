@@ -1,13 +1,13 @@
 package kotlinx.coroutines.selects;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "kotlinx.coroutines.selects.WhileSelectKt", f = "WhileSelect.kt", l = {34}, m = "whileSelect", v = 1)
+@InterfaceC6862(c = "kotlinx.coroutines.selects.WhileSelectKt", f = "WhileSelect.kt", l = {34}, m = "whileSelect", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 176)
 final class WhileSelectKt$whileSelect$1 extends ContinuationImpl {
     int I$0;
@@ -18,8 +18,8 @@ final class WhileSelectKt$whileSelect$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public WhileSelectKt$whileSelect$1(InterfaceC4356<? super WhileSelectKt$whileSelect$1> interfaceC4356) {
-        super(interfaceC4356);
+    public WhileSelectKt$whileSelect$1(InterfaceC4357<? super WhileSelectKt$whileSelect$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:11:0x004a A[RETURN] */
@@ -53,17 +53,17 @@ final class WhileSelectKt$whileSelect$1 extends ContinuationImpl {
             if (r0 != r3) goto L21
             int r0 = r7.I$0
             java.lang.Object r5 = r7.L$1
-            kotlinx.coroutines.selects.飘花落叶言子楪世兰苏哲 r5 = (kotlinx.coroutines.selects.C5368) r5
+            kotlinx.coroutines.selects.飘花落叶言子楪世兰苏哲 r5 = (kotlinx.coroutines.selects.C5369) r5
             java.lang.Object r5 = r7.L$0
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r5 = (p052.InterfaceC6557) r5
-            kotlin.AbstractC5184.m10206(r8)
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r5 = (p052.InterfaceC6558) r5
+            kotlin.AbstractC5185.m10210(r8)
             goto L4b
         L21:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r7)
             return r2
         L27:
-            kotlin.AbstractC5184.m10206(r8)
+            kotlin.AbstractC5185.m10210(r8)
             r5 = r2
             r0 = r4
         L2c:
@@ -77,14 +77,14 @@ final class WhileSelectKt$whileSelect$1 extends ContinuationImpl {
             r7.I$1 = r4
             r7.I$2 = r4
             r7.label = r3
-            java.lang.Object r8 = r8.m10415(r7)
+            java.lang.Object r8 = r8.m10419(r7)
             if (r8 != r1) goto L4b
             return r1
         L4b:
             java.lang.Boolean r8 = (java.lang.Boolean) r8
             boolean r8 = r8.booleanValue()
             if (r8 != 0) goto L2c
-            kotlin.飘花落叶言子楪兰苏哲世 r7 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r7 = kotlin.C5176.f14739
             return r7
         */
         throw new UnsupportedOperationException("Method not decompiled: kotlinx.coroutines.selects.WhileSelectKt$whileSelect$1.invokeSuspend(java.lang.Object):java.lang.Object");

@@ -1,69 +1,66 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization;
 
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property;
-import kotlin.reflect.jvm.internal.impl.resolve.constants.AbstractC4767;
-import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.C4792;
-import kotlin.reflect.jvm.internal.impl.storage.C4842;
-import kotlin.reflect.jvm.internal.impl.storage.C4844;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p052.InterfaceC6542;
+import androidx.activity.AbstractC0053;
+import kotlin.jvm.internal.AbstractC4395;
+import p070.C6898;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4826 implements InterfaceC6542 {
+public final class C4826 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final C4792 f14073;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final String f14072;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C4822 f14074;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final C6898 f14073;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final ProtoBuf$Property f14075;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final Object f14074;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f14076;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Object f14075;
 
-    public /* synthetic */ C4826(C4822 c4822, ProtoBuf$Property protoBuf$Property, C4792 c4792, int i) {
-        this.f14076 = i;
-        this.f14074 = c4822;
-        this.f14075 = protoBuf$Property;
-        this.f14073 = c4792;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Object f14076;
+
+    public C4826(Object obj, Object obj2, C6898 c6898, C6898 c68982, String str) {
+        this.f14076 = obj;
+        this.f14075 = obj2;
+        this.f14074 = c6898;
+        this.f14073 = c68982;
+        this.f14072 = str;
     }
 
-    @Override // p052.InterfaceC6542
-    public final Object invoke() {
-        int i = this.f14076;
-        C4792 c4792 = this.f14073;
-        ProtoBuf$Property protoBuf$Property = this.f14075;
-        C4822 c4822 = this.f14074;
-        switch (i) {
-            case 0:
-                C4844 c4844 = c4822.f14052.f14058.f14088;
-                C4826 c4826 = new C4826(c4822, protoBuf$Property, c4792, 2);
-                c4844.getClass();
-                return new C4842(c4844, c4826);
-            case 1:
-                C4844 c48442 = c4822.f14052.f14058.f14088;
-                C4826 c48262 = new C4826(c4822, protoBuf$Property, c4792, 3);
-                c48442.getClass();
-                return new C4842(c48442, c48262);
-            case 2:
-                C4823 c4823 = c4822.f14052;
-                AbstractC4807 abstractC4807M9570 = c4822.m9570(c4823.f14056);
-                abstractC4807M9570.getClass();
-                InterfaceC4815 interfaceC4815 = c4823.f14058.f14084;
-                AbstractC4881 returnType = c4792.getReturnType();
-                returnType.getClass();
-                return (AbstractC4767) interfaceC4815.mo9259(abstractC4807M9570, protoBuf$Property, returnType);
-            default:
-                C4823 c48232 = c4822.f14052;
-                AbstractC4807 abstractC4807M95702 = c4822.m9570(c48232.f14056);
-                abstractC4807M95702.getClass();
-                InterfaceC4815 interfaceC48152 = c48232.f14058.f14084;
-                AbstractC4881 returnType2 = c4792.getReturnType();
-                returnType2.getClass();
-                return (AbstractC4767) interfaceC48152.mo9261(abstractC4807M95702, protoBuf$Property, returnType2);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof C4826)) {
+            return false;
+        }
+        C4826 c4826 = (C4826) obj;
+        return this.f14076.equals(c4826.f14076) && AbstractC4395.m8907(this.f14075, c4826.f14075) && AbstractC4395.m8907(this.f14074, c4826.f14074) && this.f14073.equals(c4826.f14073) && this.f14072.equals(c4826.f14072);
+    }
+
+    public final int hashCode() {
+        int iHashCode = this.f14076.hashCode() * 31;
+        Object obj = this.f14075;
+        int iHashCode2 = (iHashCode + (obj == null ? 0 : obj.hashCode())) * 31;
+        Object obj2 = this.f14074;
+        return this.f14072.hashCode() + ((this.f14073.hashCode() + ((iHashCode2 + (obj2 != null ? obj2.hashCode() : 0)) * 31)) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("IncompatibleVersionErrorData(actualVersion=");
+        sb.append(this.f14076);
+        sb.append(", compilerVersion=");
+        sb.append(this.f14075);
+        sb.append(", languageVersion=");
+        sb.append(this.f14074);
+        sb.append(", expectedVersion=");
+        sb.append(this.f14073);
+        sb.append(", filePath=");
+        return AbstractC0053.m148(sb, this.f14072, ')');
     }
 }

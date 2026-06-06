@@ -1,18 +1,18 @@
 package kotlin.reflect.jvm.internal.impl.metadata;
 
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
-import p305.C8631;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4723;
+import p305.C8623;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public enum ProtoBuf$MemberKind implements InterfaceC4721 {
+public enum ProtoBuf$MemberKind implements InterfaceC4722 {
     DECLARATION(0, 0),
     FAKE_OVERRIDE(1, 1),
     DELEGATION(2, 2),
     SYNTHESIZED(3, 3);
 
-    private static InterfaceC4722 internalValueMap = new C8631(29);
+    private static InterfaceC4723 internalValueMap = new C8623(29);
     private final int value;
 
     ProtoBuf$MemberKind(int i, int i2) {
@@ -35,7 +35,7 @@ public enum ProtoBuf$MemberKind implements InterfaceC4721 {
         return SYNTHESIZED;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722
     public final int getNumber() {
         return this.value;
     }

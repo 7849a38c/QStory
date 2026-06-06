@@ -7,7 +7,7 @@ import java.io.InputStream;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.io.Serializable;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.description.type.TypeDescription;
@@ -18,9 +18,9 @@ import net.bytebuddy.implementation.bytecode.TypeCreation;
 import net.bytebuddy.implementation.bytecode.member.MethodInvocation;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
+import p336.C8791;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class SerializedConstant extends StackManipulation.AbstractBase {
@@ -47,7 +47,7 @@ public class SerializedConstant extends StackManipulation.AbstractBase {
                 throw th;
             }
         } catch (IOException e) {
-            C5553.m10818("Cannot serialize ", serializable, e);
+            C5554.m10875("Cannot serialize ", serializable, e);
             return null;
         }
     }
@@ -66,7 +66,7 @@ public class SerializedConstant extends StackManipulation.AbstractBase {
             Duplication duplication = Duplication.SINGLE;
             return new StackManipulation.Compound(stackManipulationOf, duplication, stackManipulationOf2, duplication, textConstant, textConstant2, withImplicitInvocationTargetTypeInvoke, withImplicitInvocationTargetTypeInvoke2, withImplicitInvocationTargetTypeInvoke3, withImplicitInvocationTargetTypeInvoke4).apply(methodVisitor, context);
         } catch (NoSuchMethodException e) {
-            C8796.m14449("Could not locate Java API method", e);
+            C8791.m14473("Could not locate Java API method", e);
             return null;
         }
     }

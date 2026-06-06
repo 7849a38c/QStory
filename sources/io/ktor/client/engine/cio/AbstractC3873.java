@@ -1,7 +1,9 @@
 package io.ktor.client.engine.cio;
 
-/* JADX INFO: renamed from: io.ktor.client.engine.cio.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import kotlinx.coroutines.InterfaceC5401;
+
+/* JADX INFO: renamed from: io.ktor.client.engine.cio.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3873 {
+public abstract class AbstractC3873 implements InterfaceC5401 {
 }

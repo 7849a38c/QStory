@@ -6,20 +6,20 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.widget.ListView;
 import com.android.dx.io.Opcodes;
-import com.kongzue.dialogx.interfaces.AbstractC3747;
-import com.kongzue.dialogx.interfaces.InterfaceC3745;
-import p257.C8204;
-import p257.C8206;
+import com.kongzue.dialogx.interfaces.AbstractC3748;
+import com.kongzue.dialogx.interfaces.InterfaceC3746;
+import p257.C8205;
+import p257.C8207;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class DialogListView extends ListView implements InterfaceC3745 {
+public class DialogListView extends ListView implements InterfaceC3746 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public boolean f11615;
+    public boolean f11620;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public C8206 f11616;
+    public C8207 f11621;
 
     public DialogListView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
@@ -27,19 +27,19 @@ public class DialogListView extends ListView implements InterfaceC3745 {
 
     @Override // android.view.ViewGroup, android.view.View
     public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        C8206 c8206;
-        if ((motionEvent.getActionMasked() & Opcodes.CONST_METHOD_TYPE) == 0 && (c8206 = this.f11616) != null) {
-            C8204 c8204 = c8206.f22613;
-            c8204.f22603 = c8204.f22621.f22635.getY();
+        C8207 c8207;
+        if ((motionEvent.getActionMasked() & Opcodes.CONST_METHOD_TYPE) == 0 && (c8207 = this.f11621) != null) {
+            C8205 c8205 = c8207.f22612;
+            c8205.f22602 = c8205.f22620.f22634.getY();
         }
         return super.dispatchTouchEvent(motionEvent);
     }
 
-    public AbstractC3747 getBottomMenuListViewTouchEvent() {
-        return this.f11616;
+    public AbstractC3748 getBottomMenuListViewTouchEvent() {
+        return this.f11621;
     }
 
-    @Override // com.kongzue.dialogx.interfaces.InterfaceC3745
+    @Override // com.kongzue.dialogx.interfaces.InterfaceC3746
     public int getScrollDistance() {
         View childAt = getChildAt(0);
         if (childAt == null) {
@@ -51,21 +51,21 @@ public class DialogListView extends ListView implements InterfaceC3745 {
 
     @Override // android.widget.AbsListView, android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
-        if (this.f11615) {
+        if (this.f11620) {
             return false;
         }
         return super.onTouchEvent(motionEvent);
     }
 
-    @Override // com.kongzue.dialogx.interfaces.InterfaceC3745
+    @Override // com.kongzue.dialogx.interfaces.InterfaceC3746
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final boolean mo8077() {
+    public final boolean mo8064() {
         return true;
     }
 
-    @Override // com.kongzue.dialogx.interfaces.InterfaceC3745
+    @Override // com.kongzue.dialogx.interfaces.InterfaceC3746
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo8078(boolean z) {
-        this.f11615 = z;
+    public final void mo8065(boolean z) {
+        this.f11620 = z;
     }
 }

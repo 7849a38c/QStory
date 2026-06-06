@@ -1,17 +1,19 @@
 package io.ktor.util.pipeline;
 
-import p053.AbstractC6560;
+import kotlin.reflect.jvm.internal.types.AbstractC4922;
 
-/* JADX INFO: renamed from: io.ktor.util.pipeline.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.util.pipeline.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4198 extends AbstractC6560 {
+public final class C4198 extends AbstractC4922 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C4191 f12676;
+    public final C4192 f12679;
 
-    public C4198(C4191 c4191) {
-        c4191.getClass();
-        this.f12676 = c4191;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C4198(C4192 c4192) {
+        super(4);
+        c4192.getClass();
+        this.f12679 = c4192;
     }
 }

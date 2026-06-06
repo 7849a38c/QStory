@@ -1,76 +1,37 @@
 package kotlin.reflect.jvm.internal;
 
+import java.util.Arrays;
 import java.util.List;
-import kotlin.reflect.InterfaceC5086;
-import kotlin.reflect.InterfaceC5092;
-import kotlin.reflect.KParameter$Kind;
-import kotlin.reflect.full.AbstractC4405;
-import kotlin.reflect.jvm.internal.types.AbstractC4925;
+import kotlin.collections.AbstractC4344;
+import p018.AbstractC6253;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5040 extends AbstractC5059 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AbstractC4925 f14525;
+public final class C5040 extends AbstractC6253 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final InterfaceC5063 f14526;
+    public final List f14526;
 
-    public C5040(AbstractC5006 abstractC5006, InterfaceC5092 interfaceC5092) {
-        abstractC5006.getClass();
-        interfaceC5092.getClass();
-        this.f14526 = abstractC5006;
-        this.f14525 = AbstractC4405.m8942(interfaceC5092);
+    public C5040(Class cls) {
+        cls.getClass();
+        Object[] declaredMethods = cls.getDeclaredMethods();
+        declaredMethods.getClass();
+        C5032 c5032 = new C5032(2);
+        if (declaredMethods.length != 0) {
+            declaredMethods = Arrays.copyOf(declaredMethods, declaredMethods.length);
+            if (declaredMethods.length > 1) {
+                Arrays.sort(declaredMethods, c5032);
+            }
+        }
+        List listAsList = Arrays.asList(declaredMethods);
+        listAsList.getClass();
+        this.f14526 = listAsList;
     }
 
-    @Override // kotlin.reflect.InterfaceC5094
-    public final List getAnnotations() {
-        throw null;
-    }
-
-    @Override // kotlin.reflect.InterfaceC5107
-    public final int getIndex() {
-        return 0;
-    }
-
-    @Override // kotlin.reflect.InterfaceC5107
-    public final KParameter$Kind getKind() {
-        return KParameter$Kind.INSTANCE;
-    }
-
-    @Override // kotlin.reflect.InterfaceC5107
-    public final String getName() {
-        return null;
-    }
-
-    @Override // kotlin.reflect.InterfaceC5107
-    public final InterfaceC5086 getType() {
-        return this.f14525;
-    }
-
-    @Override // kotlin.reflect.InterfaceC5107
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
-    public final boolean mo9957() {
-        return false;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.AbstractC5059
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final InterfaceC5063 mo9958() {
-        return this.f14526;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.AbstractC5059
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public final boolean mo9959() {
-        return false;
-    }
-
-    @Override // kotlin.reflect.InterfaceC5107
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final boolean mo9961() {
-        return false;
+    @Override // p018.AbstractC6253
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final String mo9995() {
+        return AbstractC4344.m8810(this.f14526, "", "<init>(", ")V", C5016.f14468, 24);
     }
 }

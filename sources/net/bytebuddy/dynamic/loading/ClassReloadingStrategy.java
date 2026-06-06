@@ -1,6 +1,7 @@
 package net.bytebuddy.dynamic.loading;
 
-import io.ktor.util.C4210;
+import androidx.activity.AbstractC0053;
+import io.ktor.util.C4211;
 import java.io.File;
 import java.lang.instrument.ClassDefinition;
 import java.lang.instrument.ClassFileTransformer;
@@ -16,7 +17,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.agent.builder.AgentBuilder;
 import net.bytebuddy.build.AccessControllerPlugin;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
@@ -27,11 +28,10 @@ import net.bytebuddy.utility.JavaModule;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
-import p383.AbstractC9032;
-import top.suzhelan.qstory.hook.item.C5919;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader> {
@@ -42,10 +42,10 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
     private final Map<String, Class<?>> preregisteredTypes;
     private final Strategy strategy;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface BootstrapInjection {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Disabled implements BootstrapInjection {
             INSTANCE;
 
@@ -55,7 +55,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Enabled implements BootstrapInjection {
             private final File folder;
@@ -84,7 +84,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
         ClassInjector make(Instrumentation instrumentation);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @JavaDispatcher.Proxied("java.lang.instrument.Instrumentation")
     public interface Dispatcher {
         @JavaDispatcher.Proxied("addTransformer")
@@ -100,7 +100,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
         void retransformClasses(Instrumentation instrumentation, Class<?>[] clsArr);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Strategy {
         REDEFINITION(true) { // from class: net.bytebuddy.dynamic.loading.ClassReloadingStrategy.Strategy.1
             @Override // net.bytebuddy.dynamic.loading.ClassReloadingStrategy.Strategy
@@ -122,7 +122,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
                 if (instrumentation.isRedefineClassesSupported()) {
                     return this;
                 }
-                C4210.m8614(instrumentation, "Does not support redefinition: ");
+                C4211.m8604(instrumentation, "Does not support redefinition: ");
                 return null;
             }
         },
@@ -146,7 +146,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
             public void reset(Instrumentation instrumentation, ClassFileLocator classFileLocator, List<Class<?>> list) {
                 for (Class<?> cls : list) {
                     if (!ClassReloadingStrategy.DISPATCHER.isModifiableClass(instrumentation, cls)) {
-                        C5919.m11249(AbstractC9032.m14590(cls, "Cannot modify type: "));
+                        C5925.m11310(AbstractC0053.m154(cls, "Cannot modify type: "));
                         return;
                     }
                 }
@@ -167,7 +167,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
                 if (ClassReloadingStrategy.DISPATCHER.isRetransformClassesSupported(instrumentation)) {
                     return this;
                 }
-                C4210.m8614(instrumentation, "Does not support retransformation: ");
+                C4211.m8604(instrumentation, "Does not support retransformation: ");
                 return null;
             }
         };
@@ -178,7 +178,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
         private static final boolean REDEFINE_CLASSES = true;
         private final boolean redefinition;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ClassRedefinitionTransformer implements ClassFileTransformer {
             private final Map<Class<?>, ClassDefinition> redefinedClasses;
 
@@ -190,7 +190,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
                 if (this.redefinedClasses.isEmpty()) {
                     return;
                 }
-                C4210.m8615(this.redefinedClasses.keySet(), "Could not transform: ");
+                C4211.m8605(this.redefinedClasses.keySet(), "Could not transform: ");
             }
 
             @MaybeNull
@@ -203,7 +203,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ClassResettingTransformer implements ClassFileTransformer {
             INSTANCE;
 
@@ -265,7 +265,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
         if (instrumentation.isRedefineClassesSupported()) {
             return new ClassReloadingStrategy(instrumentation, Strategy.REDEFINITION);
         }
-        C4210.m8614(instrumentation, "Instrumentation does not support reloading of classes: ");
+        C4211.m8604(instrumentation, "Instrumentation does not support reloading of classes: ");
         return null;
     }
 
@@ -282,7 +282,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
         } catch (RuntimeException e) {
             throw e;
         } catch (Exception e2) {
-            C8796.m14449("The Byte Buddy agent is not installed or not accessible", e2);
+            C8791.m14473("The Byte Buddy agent is not installed or not accessible", e2);
             return null;
         }
     }
@@ -331,7 +331,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
             }
             return map3;
         } catch (UnmodifiableClassException e) {
-            C8796.m14449("Cannot redefine specified class", e);
+            C8791.m14473("Cannot redefine specified class", e);
             return null;
         } catch (ClassNotFoundException e2) {
             throw new IllegalArgumentException("Could not locate classes for redefinition", e2);
@@ -354,7 +354,7 @@ public class ClassReloadingStrategy implements ClassLoadingStrategy<ClassLoader>
             this.strategy.reset(this.instrumentation, classFileLocator, Arrays.asList(clsArr));
             return this;
         } catch (UnmodifiableClassException e) {
-            C5553.m10828("Cannot reset types ", Arrays.toString(clsArr), e);
+            C5554.m10885("Cannot reset types ", Arrays.toString(clsArr), e);
             return null;
         } catch (ClassNotFoundException e2) {
             throw new IllegalArgumentException("Cannot locate types " + Arrays.toString(clsArr), e2);

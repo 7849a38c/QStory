@@ -26,103 +26,103 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import p124.C7412;
-import p162.AbstractC7652;
-import p199.C7862;
-import p199.C7866;
-import p199.C7869;
-import p253.AbstractC8189;
-import p314.AbstractC8669;
+import p124.C7413;
+import p162.AbstractC7653;
+import p175.AbstractC7739;
+import p199.C7863;
+import p199.C7867;
+import p199.C7870;
+import p314.AbstractC8661;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
+class ClockFaceView extends AbstractC3216 implements InterfaceC3213 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-    public final String[] f10800;
+    public final String[] f10805;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-    public float f10801;
+    public float f10806;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public final int f10802;
+    public final int f10807;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-    public final int f10803;
+    public final int f10808;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-    public final int f10804;
+    public final int f10809;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public final int f10805;
+    public final int f10810;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public final int[] f10806;
+    public final int[] f10811;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public final float[] f10807;
+    public final float[] f10812;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-    public final Rect f10808;
+    public final Rect f10813;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public final RectF f10809;
+    public final RectF f10814;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public final C3206 f10810;
+    public final C3207 f10815;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public final SparseArray f10811;
+    public final SparseArray f10816;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public final Rect f10812;
+    public final Rect f10817;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public final ClockHandView f10813;
+    public final ClockHandView f10818;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-    public InterfaceC3204 f10814;
+    public InterfaceC3205 f10819;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-    public final ColorStateList f10815;
+    public final ColorStateList f10820;
 
     public ClockFaceView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f10812 = new Rect();
-        this.f10809 = new RectF();
-        this.f10808 = new Rect();
+        this.f10817 = new Rect();
+        this.f10814 = new RectF();
+        this.f10813 = new Rect();
         SparseArray sparseArray = new SparseArray();
-        this.f10811 = sparseArray;
-        this.f10807 = new float[]{0.0f, 0.9f, 1.0f};
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24433, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
+        this.f10816 = sparseArray;
+        this.f10812 = new float[]{0.0f, 0.9f, 1.0f};
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8661.f24424, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
         Resources resources = getResources();
         int i = 1;
-        ColorStateList colorStateListM13678 = AbstractC8189.m13678(context, typedArrayObtainStyledAttributes, 1);
-        this.f10815 = colorStateListM13678;
+        ColorStateList colorStateListM13073 = AbstractC7739.m13073(context, typedArrayObtainStyledAttributes, 1);
+        this.f10820 = colorStateListM13073;
         LayoutInflater.from(context).inflate(R.layout.material_clockface_view, (ViewGroup) this, true);
         ClockHandView clockHandView = (ClockHandView) findViewById(R.id.material_clock_hand);
-        this.f10813 = clockHandView;
-        this.f10803 = resources.getDimensionPixelSize(R.dimen.material_clock_hand_padding);
-        int colorForState = colorStateListM13678.getColorForState(new int[]{android.R.attr.state_selected}, colorStateListM13678.getDefaultColor());
-        this.f10806 = new int[]{colorForState, colorForState, colorStateListM13678.getDefaultColor()};
+        this.f10818 = clockHandView;
+        this.f10808 = resources.getDimensionPixelSize(R.dimen.material_clock_hand_padding);
+        int colorForState = colorStateListM13073.getColorForState(new int[]{android.R.attr.state_selected}, colorStateListM13073.getDefaultColor());
+        this.f10811 = new int[]{colorForState, colorForState, colorStateListM13073.getDefaultColor()};
         clockHandView.addOnRotateListener(this);
-        int defaultColor = AbstractC7652.m12890(context, R.color.material_timepicker_clockface).getDefaultColor();
-        ColorStateList colorStateListM136782 = AbstractC8189.m13678(context, typedArrayObtainStyledAttributes, 0);
-        setBackgroundColor(colorStateListM136782 != null ? colorStateListM136782.getDefaultColor() : defaultColor);
+        int defaultColor = AbstractC7653.m12919(context, R.color.material_timepicker_clockface).getDefaultColor();
+        ColorStateList colorStateListM130732 = AbstractC7739.m13073(context, typedArrayObtainStyledAttributes, 0);
+        setBackgroundColor(colorStateListM130732 != null ? colorStateListM130732.getDefaultColor() : defaultColor);
         typedArrayObtainStyledAttributes.recycle();
         setOutlineProvider(new C1521(4));
         setFocusable(true);
         setClipToOutline(true);
-        this.f10810 = new C3206(i, this);
+        this.f10815 = new C3207(i, this);
         String[] strArr = new String[12];
         Arrays.fill(strArr, "");
-        this.f10800 = strArr;
+        this.f10805 = strArr;
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(getContext());
         int size = sparseArray.size();
         boolean z = false;
-        for (int i2 = 0; i2 < Math.max(this.f10800.length, size); i2++) {
+        for (int i2 = 0; i2 < Math.max(this.f10805.length, size); i2++) {
             TextView textView = (TextView) sparseArray.get(i2);
-            if (i2 >= this.f10800.length) {
+            if (i2 >= this.f10805.length) {
                 removeView(textView);
                 sparseArray.remove(i2);
             } else {
@@ -131,30 +131,30 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
                     sparseArray.put(i2, textView);
                     addView(textView);
                 }
-                textView.setText(this.f10800[i2]);
+                textView.setText(this.f10805[i2]);
                 textView.setTag(R.id.material_value_index, Integer.valueOf(i2));
                 int i3 = (i2 / 12) + 1;
                 textView.setTag(R.id.material_clock_level, Integer.valueOf(i3));
                 z = i3 > 1 ? true : z;
-                AbstractC2270.m4234(textView, this.f10810);
-                textView.setTextColor(this.f10815);
+                AbstractC2270.m4244(textView, this.f10815);
+                textView.setTextColor(this.f10820);
             }
         }
-        ClockHandView clockHandView2 = this.f10813;
-        if (clockHandView2.f10827 && !z) {
-            clockHandView2.f10817 = 1;
+        ClockHandView clockHandView2 = this.f10818;
+        if (clockHandView2.f10832 && !z) {
+            clockHandView2.f10822 = 1;
         }
-        clockHandView2.f10827 = z;
+        clockHandView2.f10832 = z;
         clockHandView2.invalidate();
-        this.f10802 = resources.getDimensionPixelSize(R.dimen.material_time_picker_minimum_screen_height);
-        this.f10805 = resources.getDimensionPixelSize(R.dimen.material_time_picker_minimum_screen_width);
-        this.f10804 = resources.getDimensionPixelSize(R.dimen.material_clock_size);
+        this.f10807 = resources.getDimensionPixelSize(R.dimen.material_time_picker_minimum_screen_height);
+        this.f10810 = resources.getDimensionPixelSize(R.dimen.material_time_picker_minimum_screen_width);
+        this.f10809 = resources.getDimensionPixelSize(R.dimen.material_clock_size);
     }
 
     @Override // android.view.View
     public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7412.m12616(1, this.f10800.length, 1).f20104);
+        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7413.m12643(1, this.f10805.length, 1).f20099);
     }
 
     @Override // android.view.View, android.view.KeyEvent.Callback
@@ -163,7 +163,7 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
         int length;
         int i2 = 0;
         while (true) {
-            SparseArray sparseArray = this.f10811;
+            SparseArray sparseArray = this.f10816;
             if (i2 >= sparseArray.size()) {
                 iIntValue = -1;
                 break;
@@ -179,7 +179,7 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
             return super.onKeyDown(i, keyEvent);
         }
         if (i != 66) {
-            String[] strArr = this.f10800;
+            String[] strArr = this.f10805;
             switch (i) {
                 case 19:
                 case 22:
@@ -198,18 +198,18 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
                 return super.onKeyDown(i, keyEvent);
             }
             int i3 = (length / 12) + 1;
-            ClockHandView clockHandView = this.f10813;
-            if (i3 != clockHandView.f10817) {
-                clockHandView.f10817 = i3;
+            ClockHandView clockHandView = this.f10818;
+            if (i3 != clockHandView.f10822) {
+                clockHandView.f10822 = i3;
                 clockHandView.invalidate();
             }
-            clockHandView.m7296((length % 12) * 30.0f);
-            m7293();
+            clockHandView.m7283((length % 12) * 30.0f);
+            m7280();
             return true;
         }
-        InterfaceC3204 interfaceC3204 = this.f10814;
-        if (interfaceC3204 != null) {
-            ((C3214) interfaceC3204).f10842.f10836.isChecked();
+        InterfaceC3205 interfaceC3205 = this.f10819;
+        if (interfaceC3205 != null) {
+            ((C3215) interfaceC3205).f10847.f10841.isChecked();
         }
         return true;
     }
@@ -217,13 +217,13 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
     @Override // androidx.constraintlayout.widget.ConstraintLayout, android.view.ViewGroup, android.view.View
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
         super.onLayout(z, i, i2, i3, i4);
-        m7293();
+        m7280();
     }
 
     @Override // androidx.constraintlayout.widget.ConstraintLayout, android.view.View
     public final void onMeasure(int i, int i2) {
         DisplayMetrics displayMetrics = getResources().getDisplayMetrics();
-        int iMax = (int) (this.f10804 / Math.max(Math.max(this.f10802 / displayMetrics.heightPixels, this.f10805 / displayMetrics.widthPixels), 1.0f));
+        int iMax = (int) (this.f10809 / Math.max(Math.max(this.f10807 / displayMetrics.heightPixels, this.f10810 / displayMetrics.widthPixels), 1.0f));
         if (View.MeasureSpec.getMode(i) != 0) {
             iMax = Math.min(iMax, View.MeasureSpec.getSize(i));
         }
@@ -231,36 +231,36 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
             iMax = Math.min(iMax, View.MeasureSpec.getSize(i2));
         }
         int iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(iMax, 1073741824);
-        ClockHandView clockHandView = this.f10813;
-        int i3 = ((iMax / 2) - clockHandView.f10822) - this.f10803;
-        int i4 = this.f10844;
+        ClockHandView clockHandView = this.f10818;
+        int i3 = ((iMax / 2) - clockHandView.f10827) - this.f10808;
+        int i4 = this.f10849;
         if (i3 != i4 && i3 != i4) {
-            this.f10844 = i3;
-            mo7294();
-            clockHandView.f10818 = this.f10844;
+            this.f10849 = i3;
+            mo7281();
+            clockHandView.f10823 = this.f10849;
             clockHandView.invalidate();
         }
         super.onMeasure(iMakeMeasureSpec, iMakeMeasureSpec);
     }
 
-    public void setOnEnterKeyPressedListener(InterfaceC3204 interfaceC3204) {
-        this.f10814 = interfaceC3204;
+    public void setOnEnterKeyPressedListener(InterfaceC3205 interfaceC3205) {
+        this.f10819 = interfaceC3205;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final void m7293() {
+    public final void m7280() {
         SparseArray sparseArray;
         Rect rect;
         RectF rectF;
-        RectF rectF2 = this.f10813.f10826;
+        RectF rectF2 = this.f10818.f10831;
         float f = Float.MAX_VALUE;
         TextView textView = null;
         int i = 0;
         while (true) {
-            sparseArray = this.f10811;
+            sparseArray = this.f10816;
             int size = sparseArray.size();
-            rect = this.f10812;
-            rectF = this.f10809;
+            rect = this.f10817;
+            rectF = this.f10814;
             if (i >= size) {
                 break;
             }
@@ -283,19 +283,19 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
                 textView3.setSelected(textView3 == textView);
                 textView3.getHitRect(rect);
                 rectF.set(rect);
-                textView3.getLineBounds(0, this.f10808);
+                textView3.getLineBounds(0, this.f10813);
                 rectF.inset(r8.left, r8.top);
-                textView3.getPaint().setShader(!RectF.intersects(rectF2, rectF) ? null : new RadialGradient(rectF2.centerX() - rectF.left, rectF2.centerY() - rectF.top, 0.5f * rectF2.width(), this.f10806, this.f10807, Shader.TileMode.CLAMP));
+                textView3.getPaint().setShader(!RectF.intersects(rectF2, rectF) ? null : new RadialGradient(rectF2.centerX() - rectF.left, rectF2.centerY() - rectF.top, 0.5f * rectF2.width(), this.f10811, this.f10812, Shader.TileMode.CLAMP));
                 textView3.invalidate();
             }
         }
     }
 
-    @Override // com.google.android.material.timepicker.AbstractC3215
+    @Override // com.google.android.material.timepicker.AbstractC3216
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void mo7294() {
-        C7862 c7862 = new C7862();
-        c7862.m13193(this);
+    public final void mo7281() {
+        C7863 c7863 = new C7863();
+        c7863.m13221(this);
         HashMap map = new HashMap();
         for (int i = 0; i < getChildCount(); i++) {
             View childAt = getChildAt(i);
@@ -313,7 +313,7 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
         for (Map.Entry entry : map.entrySet()) {
             List list = (List) entry.getValue();
             int iIntValue = ((Integer) entry.getKey()).intValue();
-            int iRound = this.f10844;
+            int iRound = this.f10849;
             if (iIntValue == 2) {
                 iRound = Math.round(iRound * 0.66f);
             }
@@ -322,23 +322,23 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
             while (it.hasNext()) {
                 int id = ((View) it.next()).getId();
                 Integer numValueOf = Integer.valueOf(id);
-                HashMap map2 = c7862.f21535;
+                HashMap map2 = c7863.f21532;
                 if (!map2.containsKey(numValueOf)) {
-                    map2.put(Integer.valueOf(id), new C7869());
+                    map2.put(Integer.valueOf(id), new C7870());
                 }
-                C7866 c7866 = ((C7869) map2.get(Integer.valueOf(id))).f21643;
-                c7866.f21568 = R.id.circle_center;
-                c7866.f21567 = iRound;
-                c7866.f21566 = size;
+                C7867 c7867 = ((C7870) map2.get(Integer.valueOf(id))).f21640;
+                c7867.f21565 = R.id.circle_center;
+                c7867.f21564 = iRound;
+                c7867.f21563 = size;
                 size += 360.0f / list.size();
             }
         }
-        c7862.m13194(this);
+        c7863.m13222(this);
         setConstraintSet(null);
         requestLayout();
         int i3 = 0;
         while (true) {
-            SparseArray sparseArray = this.f10811;
+            SparseArray sparseArray = this.f10816;
             if (i3 >= sparseArray.size()) {
                 return;
             }

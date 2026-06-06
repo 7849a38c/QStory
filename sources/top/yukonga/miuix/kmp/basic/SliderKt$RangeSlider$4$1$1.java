@@ -3,19 +3,19 @@ package top.yukonga.miuix.kmp.basic;
 import androidx.compose.runtime.InterfaceC1333;
 import androidx.compose.runtime.InterfaceC1395;
 import androidx.compose.ui.input.pointer.InterfaceC1633;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import p048.InterfaceC6513;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import p048.InterfaceC6514;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "top.yukonga.miuix.kmp.basic.SliderKt$RangeSlider$4$1$1", f = "Slider.kt", l = {604}, m = "invokeSuspend", v = 2)
+@InterfaceC6862(c = "top.yukonga.miuix.kmp.basic.SliderKt$RangeSlider$4$1$1", f = "Slider.kt", l = {604}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 3, 0})
-final class SliderKt$RangeSlider$4$1$1 extends RestrictedSuspendLambda implements InterfaceC6553 {
+final class SliderKt$RangeSlider$4$1$1 extends RestrictedSuspendLambda implements InterfaceC6554 {
     final /* synthetic */ InterfaceC1333 $animatedEndValueState;
     final /* synthetic */ InterfaceC1333 $animatedStartValueState;
     final /* synthetic */ InterfaceC1333 $currentLayoutHeight$delegate;
@@ -23,15 +23,15 @@ final class SliderKt$RangeSlider$4$1$1 extends RestrictedSuspendLambda implement
     final /* synthetic */ InterfaceC1395 $isHoveringEndThumb$delegate;
     final /* synthetic */ InterfaceC1395 $isHoveringStartThumb$delegate;
     final /* synthetic */ boolean $isRtl;
-    final /* synthetic */ InterfaceC6513 $valueRange;
+    final /* synthetic */ InterfaceC6514 $valueRange;
     private /* synthetic */ Object L$0;
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public SliderKt$RangeSlider$4$1$1(InterfaceC1333 interfaceC1333, InterfaceC6513 interfaceC6513, InterfaceC1333 interfaceC13332, boolean z, InterfaceC1395 interfaceC1395, InterfaceC1395 interfaceC13952, InterfaceC1333 interfaceC13333, InterfaceC1333 interfaceC13334, InterfaceC4356<? super SliderKt$RangeSlider$4$1$1> interfaceC4356) {
-        super(2, interfaceC4356);
+    public SliderKt$RangeSlider$4$1$1(InterfaceC1333 interfaceC1333, InterfaceC6514 interfaceC6514, InterfaceC1333 interfaceC13332, boolean z, InterfaceC1395 interfaceC1395, InterfaceC1395 interfaceC13952, InterfaceC1333 interfaceC13333, InterfaceC1333 interfaceC13334, InterfaceC4357<? super SliderKt$RangeSlider$4$1$1> interfaceC4357) {
+        super(2, interfaceC4357);
         this.$animatedStartValueState = interfaceC1333;
-        this.$valueRange = interfaceC6513;
+        this.$valueRange = interfaceC6514;
         this.$animatedEndValueState = interfaceC13332;
         this.$isRtl = z;
         this.$isHoveringStartThumb$delegate = interfaceC1395;
@@ -41,15 +41,15 @@ final class SliderKt$RangeSlider$4$1$1 extends RestrictedSuspendLambda implement
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        SliderKt$RangeSlider$4$1$1 sliderKt$RangeSlider$4$1$1 = new SliderKt$RangeSlider$4$1$1(this.$animatedStartValueState, this.$valueRange, this.$animatedEndValueState, this.$isRtl, this.$isHoveringStartThumb$delegate, this.$isHoveringEndThumb$delegate, this.$currentLayoutHeight$delegate, this.$currentLayoutWidth$delegate, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        SliderKt$RangeSlider$4$1$1 sliderKt$RangeSlider$4$1$1 = new SliderKt$RangeSlider$4$1$1(this.$animatedStartValueState, this.$valueRange, this.$animatedEndValueState, this.$isRtl, this.$isHoveringStartThumb$delegate, this.$isHoveringEndThumb$delegate, this.$currentLayoutHeight$delegate, this.$currentLayoutWidth$delegate, interfaceC4357);
         sliderKt$RangeSlider$4$1$1.L$0 = obj;
         return sliderKt$RangeSlider$4$1$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((SliderKt$RangeSlider$4$1$1) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((SliderKt$RangeSlider$4$1$1) create(interfaceC1633, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Path cross not found for [B:41:0x0138, B:15:0x0037], limit reached: 40 */

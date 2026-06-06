@@ -1,95 +1,83 @@
 package p087;
 
-import p052.InterfaceC6553;
-import p091.InterfaceC7190;
+import androidx.activity.AbstractC0053;
+import kotlin.time.AbstractC5160;
+import kotlin.time.C5157;
+import kotlin.time.DurationUnit;
+import net.bytebuddy.jar.asm.signature.SignatureVisitor;
+import p089.InterfaceC7184;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p091.C7192;
+import p091.InterfaceC7191;
+import p305.C8623;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7110 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final long[] f19046 = new long[0];
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final long[] f19047;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public long f19048;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC6553 f19049;
+public final class C7110 implements InterfaceC7184 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC7190 f19050;
-
-    public C7110(InterfaceC7190 interfaceC7190, InterfaceC6553 interfaceC6553) {
-        interfaceC7190.getClass();
-        this.f19050 = interfaceC7190;
-        this.f19049 = interfaceC6553;
-        int iMo12353 = interfaceC7190.mo12353();
-        if (iMo12353 <= 64) {
-            this.f19048 = iMo12353 != 64 ? (-1) << iMo12353 : 0L;
-            this.f19047 = f19046;
-            return;
-        }
-        this.f19048 = 0L;
-        int i = (iMo12353 - 1) >>> 6;
-        long[] jArr = new long[i];
-        if ((iMo12353 & 63) != 0) {
-            jArr[i - 1] = (-1) << iMo12353;
-        }
-        this.f19047 = jArr;
-    }
+    public static final C7110 f19040 = new C7110();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m12376() {
-        InterfaceC6553 interfaceC6553;
-        int iNumberOfTrailingZeros;
-        InterfaceC7190 interfaceC7190 = this.f19050;
-        int iMo12353 = interfaceC7190.mo12353();
-        do {
-            long j = this.f19048;
-            interfaceC6553 = this.f19049;
-            if (j == -1) {
-                if (iMo12353 <= 64) {
-                    return -1;
-                }
-                long[] jArr = this.f19047;
-                int length = jArr.length;
-                int i = 0;
-                while (i < length) {
-                    int i2 = i + 1;
-                    int i3 = i2 * 64;
-                    long j2 = jArr[i];
-                    while (j2 != -1) {
-                        int iNumberOfTrailingZeros2 = Long.numberOfTrailingZeros(~j2);
-                        j2 |= 1 << iNumberOfTrailingZeros2;
-                        int i4 = iNumberOfTrailingZeros2 + i3;
-                        if (((Boolean) interfaceC6553.invoke(interfaceC7190, Integer.valueOf(i4))).booleanValue()) {
-                            jArr[i] = j2;
-                            return i4;
-                        }
-                    }
-                    jArr[i] = j2;
-                    i = i2;
-                }
-                return -1;
+    public static final C7125 f19039 = new C7125("kotlin.time.Duration", C7192.f19184);
+
+    @Override // p089.InterfaceC7184
+    public final Object deserialize(InterfaceC7187 interfaceC7187) {
+        C8623 c8623 = C5157.f14712;
+        String strMo10662 = interfaceC7187.mo10662();
+        strMo10662.getClass();
+        try {
+            long jM10198 = AbstractC5160.m10198(strMo10662);
+            if (jM10198 == C5157.f14710) {
+                throw new IllegalStateException("invariant failed");
             }
-            iNumberOfTrailingZeros = Long.numberOfTrailingZeros(~j);
-            this.f19048 |= 1 << iNumberOfTrailingZeros;
-        } while (!((Boolean) interfaceC6553.invoke(interfaceC7190, Integer.valueOf(iNumberOfTrailingZeros))).booleanValue());
-        return iNumberOfTrailingZeros;
+            return new C5157(jM10198);
+        } catch (IllegalArgumentException e) {
+            throw new IllegalArgumentException(AbstractC0053.m158("Invalid ISO duration string format: '", strMo10662, "'."), e);
+        }
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m12377(int i) {
-        if (i < 64) {
-            this.f19048 = (1 << i) | this.f19048;
-        } else {
-            int i2 = (i >>> 6) - 1;
-            long[] jArr = this.f19047;
-            jArr[i2] = (1 << (i & 63)) | jArr[i2];
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        return f19039;
+    }
+
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 interfaceC7186, Object obj) {
+        long j = ((C5157) obj).f14714;
+        C8623 c8623 = C5157.f14712;
+        StringBuilder sb = new StringBuilder();
+        if (j < 0) {
+            sb.append(SignatureVisitor.SUPER);
         }
+        sb.append("PT");
+        long jM10193 = j < 0 ? C5157.m10193(j) : j;
+        long jM10196 = C5157.m10196(jM10193, DurationUnit.HOURS);
+        boolean z = false;
+        int iM10196 = C5157.m10187(jM10193) ? 0 : (int) (C5157.m10196(jM10193, DurationUnit.MINUTES) % 60);
+        int iM101962 = C5157.m10187(jM10193) ? 0 : (int) (C5157.m10196(jM10193, DurationUnit.SECONDS) % 60);
+        int iM10188 = C5157.m10188(jM10193);
+        if (C5157.m10187(j)) {
+            jM10196 = 9999999999999L;
+        }
+        boolean z2 = jM10196 != 0;
+        boolean z3 = (iM101962 == 0 && iM10188 == 0) ? false : true;
+        if (iM10196 != 0 || (z3 && z2)) {
+            z = true;
+        }
+        if (z2) {
+            sb.append(jM10196);
+            sb.append('H');
+        }
+        if (z) {
+            sb.append(iM10196);
+            sb.append('M');
+        }
+        if (z3 || (!z2 && !z)) {
+            C5157.m10191(sb, iM101962, iM10188, 9, "S", true);
+        }
+        interfaceC7186.mo10649(sb.toString());
     }
 }

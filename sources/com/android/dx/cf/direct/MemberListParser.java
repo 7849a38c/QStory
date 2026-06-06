@@ -1,6 +1,6 @@
 package com.android.dx.cf.direct;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.iface.AttributeList;
 import com.android.dx.cf.iface.Member;
 import com.android.dx.cf.iface.ParseException;
@@ -12,9 +12,9 @@ import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 abstract class MemberListParser {
     private final AttributeFactory attributeFactory;
@@ -26,15 +26,15 @@ abstract class MemberListParser {
 
     public MemberListParser(DirectClassFile directClassFile, CstType cstType, int i, AttributeFactory attributeFactory) {
         if (directClassFile == null) {
-            C2632.m5298("cf == null");
+            C2633.m5343("cf == null");
             throw null;
         }
         if (i < 0) {
-            C5919.m11249("offset < 0");
+            C5925.m11310("offset < 0");
             throw null;
         }
         if (attributeFactory == null) {
-            C2632.m5298("attributeFactory == null");
+            C2633.m5343("attributeFactory == null");
             throw null;
         }
         this.cf = directClassFile;

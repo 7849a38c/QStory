@@ -2,7 +2,7 @@ package org.apache.commons.compress.archivers.zip;
 
 import java.util.zip.ZipException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Zip64RequiredException extends ZipException {
     static final String ARCHIVE_TOO_BIG_MESSAGE = "Archive's size exceeds the limit of 4GByte.";
@@ -17,7 +17,7 @@ public class Zip64RequiredException extends ZipException {
         super(str);
     }
 
-    public static String getEntryTooBigMessage(C5584 c5584) {
-        return c5584.getName() + "'s size exceeds the limit of 4GByte.";
+    public static String getEntryTooBigMessage(C5585 c5585) {
+        return c5585.getName() + "'s size exceeds the limit of 4GByte.";
     }
 }

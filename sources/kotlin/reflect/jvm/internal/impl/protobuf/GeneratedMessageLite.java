@@ -9,12 +9,12 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class GeneratedMessageLite extends AbstractC4712 implements Serializable {
+public abstract class GeneratedMessageLite extends AbstractC4713 implements Serializable {
     public GeneratedMessageLite() {
     }
 
@@ -25,7 +25,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
             String name = cls.getName();
             String strValueOf = String.valueOf(str);
             StringBuilder sb = new StringBuilder(strValueOf.length() + name.length() + 45);
-            AbstractC6136.m11530(sb, "Generated message class \"", name, "\" missing method \"", strValueOf);
+            AbstractC6183.m11577(sb, "Generated message class \"", name, "\" missing method \"", strValueOf);
             sb.append("\".");
             throw new RuntimeException(sb.toString(), e);
         }
@@ -35,7 +35,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
         try {
             return method.invoke(obj, objArr);
         } catch (IllegalAccessException e) {
-            C0276.m847("Couldn't use Java reflection to implement protocol message reflection.", e);
+            C0276.m848("Couldn't use Java reflection to implement protocol message reflection.", e);
             return null;
         } catch (InvocationTargetException e2) {
             Throwable cause = e2.getCause();
@@ -45,17 +45,17 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
             if (cause instanceof Error) {
                 throw ((Error) cause);
             }
-            C0276.m847("Unexpected exception thrown by generated accessor method.", cause);
+            C0276.m848("Unexpected exception thrown by generated accessor method.", cause);
             return null;
         }
     }
 
-    public static <ContainingType extends InterfaceC4700, Type> C4724 newRepeatedGeneratedExtension(ContainingType containingtype, InterfaceC4700 interfaceC4700, InterfaceC4722 interfaceC4722, int i, WireFormat$FieldType wireFormat$FieldType, boolean z, Class cls) {
-        return new C4724(containingtype, Collections.EMPTY_LIST, interfaceC4700, new C4723(interfaceC4722, i, wireFormat$FieldType, true, z), cls);
+    public static <ContainingType extends InterfaceC4701, Type> C4725 newRepeatedGeneratedExtension(ContainingType containingtype, InterfaceC4701 interfaceC4701, InterfaceC4723 interfaceC4723, int i, WireFormat$FieldType wireFormat$FieldType, boolean z, Class cls) {
+        return new C4725(containingtype, Collections.EMPTY_LIST, interfaceC4701, new C4724(interfaceC4723, i, wireFormat$FieldType, true, z), cls);
     }
 
-    public static <ContainingType extends InterfaceC4700, Type> C4724 newSingularGeneratedExtension(ContainingType containingtype, Type type, InterfaceC4700 interfaceC4700, InterfaceC4722 interfaceC4722, int i, WireFormat$FieldType wireFormat$FieldType, Class cls) {
-        return new C4724(containingtype, type, interfaceC4700, new C4723(interfaceC4722, i, wireFormat$FieldType, false, false), cls);
+    public static <ContainingType extends InterfaceC4701, Type> C4725 newSingularGeneratedExtension(ContainingType containingtype, Type type, InterfaceC4701 interfaceC4701, InterfaceC4723 interfaceC4723, int i, WireFormat$FieldType wireFormat$FieldType, Class cls) {
+        return new C4725(containingtype, type, interfaceC4701, new C4724(interfaceC4723, i, wireFormat$FieldType, false, false), cls);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -64,7 +64,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static <MessageType extends kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700> boolean parseUnknownField(kotlin.reflect.jvm.internal.impl.protobuf.C4730 r7, MessageType r8, kotlin.reflect.jvm.internal.impl.protobuf.C4708 r9, kotlin.reflect.jvm.internal.impl.protobuf.C4707 r10, kotlin.reflect.jvm.internal.impl.protobuf.C4725 r11, int r12) throws java.io.IOException {
+    public static <MessageType extends kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701> boolean parseUnknownField(kotlin.reflect.jvm.internal.impl.protobuf.C4731 r7, MessageType r8, kotlin.reflect.jvm.internal.impl.protobuf.C4709 r9, kotlin.reflect.jvm.internal.impl.protobuf.C4708 r10, kotlin.reflect.jvm.internal.impl.protobuf.C4726 r11, int r12) throws java.io.IOException {
         /*
             Method dump skipped, instruction units count: 313
             To view this dump add '--comments-level debug' option
@@ -72,60 +72,60 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
         throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.parseUnknownField(kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪苏哲兰世, kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪苏哲兰, kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世兰苏哲, kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世兰哲苏, kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪苏世兰哲, int):boolean");
     }
 
-    public abstract /* synthetic */ InterfaceC4700 getDefaultInstanceForType();
+    public abstract /* synthetic */ InterfaceC4701 getDefaultInstanceForType();
 
-    public InterfaceC4698 getParserForType() {
+    public InterfaceC4699 getParserForType() {
         throw new UnsupportedOperationException("This is supposed to be overridden by subclasses.");
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
     public abstract /* synthetic */ int getSerializedSize();
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
     public abstract /* synthetic */ boolean isInitialized();
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public abstract /* synthetic */ InterfaceC4716 newBuilderForType();
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public abstract /* synthetic */ InterfaceC4717 newBuilderForType();
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public abstract /* synthetic */ InterfaceC4716 toBuilder();
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public abstract /* synthetic */ InterfaceC4717 toBuilder();
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public abstract /* synthetic */ void writeTo(C4707 c4707);
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public abstract /* synthetic */ void writeTo(C4708 c4708);
 
-    public GeneratedMessageLite(AbstractC4728 abstractC4728) {
+    public GeneratedMessageLite(AbstractC4729 abstractC4729) {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static abstract class ExtendableMessage<MessageType extends ExtendableMessage<MessageType>> extends GeneratedMessageLite implements InterfaceC4699 {
-        private final C4730 extensions;
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static abstract class ExtendableMessage<MessageType extends ExtendableMessage<MessageType>> extends GeneratedMessageLite implements InterfaceC4700 {
+        private final C4731 extensions;
 
-        public ExtendableMessage(AbstractC4720 abstractC4720) {
-            abstractC4720.f13787.m9431();
-            abstractC4720.f13788 = false;
-            this.extensions = abstractC4720.f13787;
+        public ExtendableMessage(AbstractC4721 abstractC4721) {
+            abstractC4721.f13791.m9421();
+            abstractC4721.f13792 = false;
+            this.extensions = abstractC4721.f13791;
         }
 
-        private void verifyExtensionContainingType(C4724 c4724) {
-            if (c4724.f13798 == getDefaultInstanceForType()) {
+        private void verifyExtensionContainingType(C4725 c4725) {
+            if (c4725.f13802 == getDefaultInstanceForType()) {
                 return;
             }
-            C5919.m11249("This extension is for a different message type.  Please make sure that you are not suppressing any generics type warnings.");
+            C5925.m11310("This extension is for a different message type.  Please make sure that you are not suppressing any generics type warnings.");
         }
 
         public boolean extensionsAreInitialized() {
-            C4695 c4695 = this.extensions.f13809;
+            C4696 c4696 = this.extensions.f13813;
             int i = 0;
             while (true) {
-                if (i >= c4695.f13740.size()) {
-                    Iterator it = c4695.m9353().iterator();
+                if (i >= c4696.f13744.size()) {
+                    Iterator it = c4696.m9343().iterator();
                     while (it.hasNext()) {
-                        if (!C4730.m9425((Map.Entry) it.next())) {
+                        if (!C4731.m9415((Map.Entry) it.next())) {
                         }
                     }
                     return true;
                 }
-                if (!C4730.m9425((Map.Entry) c4695.f13740.get(i))) {
+                if (!C4731.m9415((Map.Entry) c4696.f13744.get(i))) {
                     break;
                 }
                 i++;
@@ -134,118 +134,118 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
         }
 
         public int extensionsSerializedSize() {
-            C4695 c4695 = this.extensions.f13809;
-            int iM9426 = 0;
-            for (int i = 0; i < c4695.f13740.size(); i++) {
-                Map.Entry entry = (Map.Entry) c4695.f13740.get(i);
-                iM9426 += C4730.m9426((C4723) entry.getKey(), entry.getValue());
+            C4696 c4696 = this.extensions.f13813;
+            int iM9416 = 0;
+            for (int i = 0; i < c4696.f13744.size(); i++) {
+                Map.Entry entry = (Map.Entry) c4696.f13744.get(i);
+                iM9416 += C4731.m9416((C4724) entry.getKey(), entry.getValue());
             }
-            for (Map.Entry entry2 : c4695.m9353()) {
-                iM9426 += C4730.m9426((C4723) entry2.getKey(), entry2.getValue());
+            for (Map.Entry entry2 : c4696.m9343()) {
+                iM9416 += C4731.m9416((C4724) entry2.getKey(), entry2.getValue());
             }
-            return iM9426;
+            return iM9416;
         }
 
         @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
-        public abstract /* synthetic */ InterfaceC4700 getDefaultInstanceForType();
+        public abstract /* synthetic */ InterfaceC4701 getDefaultInstanceForType();
 
         /* JADX WARN: Type inference failed for: r0v4, types: [Type, java.util.ArrayList] */
-        public final <Type> Type getExtension(C4724 c4724) {
-            verifyExtensionContainingType(c4724);
-            C4730 c4730 = this.extensions;
-            Type type = (Type) c4730.f13809.get(c4724.f13795);
+        public final <Type> Type getExtension(C4725 c4725) {
+            verifyExtensionContainingType(c4725);
+            C4731 c4731 = this.extensions;
+            Type type = (Type) c4731.f13813.get(c4725.f13799);
             if (type == null) {
-                return (Type) c4724.f13797;
+                return (Type) c4725.f13801;
             }
-            C4723 c4723 = c4724.f13795;
-            if (!c4723.f13790) {
-                return (Type) c4724.m9423(type);
+            C4724 c4724 = c4725.f13799;
+            if (!c4724.f13794) {
+                return (Type) c4725.m9413(type);
             }
-            if (c4723.f13792.getJavaType() != WireFormat$JavaType.ENUM) {
+            if (c4724.f13796.getJavaType() != WireFormat$JavaType.ENUM) {
                 return type;
             }
             ?? r0 = (Type) new ArrayList();
             Iterator it = ((List) type).iterator();
             while (it.hasNext()) {
-                r0.add(c4724.m9423(it.next()));
+                r0.add(c4725.m9413(it.next()));
             }
             return r0;
         }
 
-        public final <Type> int getExtensionCount(C4724 c4724) {
-            verifyExtensionContainingType(c4724);
-            C4730 c4730 = this.extensions;
-            C4723 c4723 = c4724.f13795;
-            c4730.getClass();
-            if (!c4723.f13790) {
-                C5919.m11249("getRepeatedField() can only be called on repeated fields.");
+        public final <Type> int getExtensionCount(C4725 c4725) {
+            verifyExtensionContainingType(c4725);
+            C4731 c4731 = this.extensions;
+            C4724 c4724 = c4725.f13799;
+            c4731.getClass();
+            if (!c4724.f13794) {
+                C5925.m11310("getRepeatedField() can only be called on repeated fields.");
                 return 0;
             }
-            Object obj = c4730.f13809.get(c4723);
+            Object obj = c4731.f13813.get(c4724);
             if (obj == null) {
                 return 0;
             }
             return ((List) obj).size();
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
         public abstract /* synthetic */ int getSerializedSize();
 
-        public final <Type> boolean hasExtension(C4724 c4724) {
-            verifyExtensionContainingType(c4724);
-            C4730 c4730 = this.extensions;
-            C4723 c4723 = c4724.f13795;
-            c4730.getClass();
-            if (!c4723.f13790) {
-                return c4730.f13809.get(c4723) != null;
+        public final <Type> boolean hasExtension(C4725 c4725) {
+            verifyExtensionContainingType(c4725);
+            C4731 c4731 = this.extensions;
+            C4724 c4724 = c4725.f13799;
+            c4731.getClass();
+            if (!c4724.f13794) {
+                return c4731.f13813.get(c4724) != null;
             }
-            C5919.m11249("hasField() can only be called on non-repeated fields.");
+            C5925.m11310("hasField() can only be called on non-repeated fields.");
             return false;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
         public abstract /* synthetic */ boolean isInitialized();
 
         @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
         public void makeExtensionsImmutable() {
-            this.extensions.m9431();
+            this.extensions.m9421();
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-        public abstract /* synthetic */ InterfaceC4716 newBuilderForType();
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+        public abstract /* synthetic */ InterfaceC4717 newBuilderForType();
 
-        public C4719 newExtensionWriter() {
-            return new C4719(this);
+        public C4720 newExtensionWriter() {
+            return new C4720(this);
         }
 
         @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
-        public boolean parseUnknownField(C4708 c4708, C4707 c4707, C4725 c4725, int i) {
-            return GeneratedMessageLite.parseUnknownField(this.extensions, getDefaultInstanceForType(), c4708, c4707, c4725, i);
+        public boolean parseUnknownField(C4709 c4709, C4708 c4708, C4726 c4726, int i) {
+            return GeneratedMessageLite.parseUnknownField(this.extensions, getDefaultInstanceForType(), c4709, c4708, c4726, i);
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-        public abstract /* synthetic */ InterfaceC4716 toBuilder();
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+        public abstract /* synthetic */ InterfaceC4717 toBuilder();
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-        public abstract /* synthetic */ void writeTo(C4707 c4707);
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+        public abstract /* synthetic */ void writeTo(C4708 c4708);
 
         public ExtendableMessage() {
-            this.extensions = new C4730();
+            this.extensions = new C4731();
         }
 
-        public final <Type> Type getExtension(C4724 c4724, int i) {
-            verifyExtensionContainingType(c4724);
-            C4730 c4730 = this.extensions;
-            C4723 c4723 = c4724.f13795;
-            c4730.getClass();
-            if (c4723.f13790) {
-                Object obj = c4730.f13809.get(c4723);
+        public final <Type> Type getExtension(C4725 c4725, int i) {
+            verifyExtensionContainingType(c4725);
+            C4731 c4731 = this.extensions;
+            C4724 c4724 = c4725.f13799;
+            c4731.getClass();
+            if (c4724.f13794) {
+                Object obj = c4731.f13813.get(c4724);
                 if (obj != null) {
-                    return (Type) c4724.m9423(((List) obj).get(i));
+                    return (Type) c4725.m9413(((List) obj).get(i));
                 }
                 throw new IndexOutOfBoundsException();
             }
-            C5919.m11249("getRepeatedField() can only be called on repeated fields.");
+            C5925.m11310("getRepeatedField() can only be called on repeated fields.");
             return null;
         }
     }
@@ -253,7 +253,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
     public void makeExtensionsImmutable() {
     }
 
-    public boolean parseUnknownField(C4708 c4708, C4707 c4707, C4725 c4725, int i) {
-        return c4708.m9401(i, c4707);
+    public boolean parseUnknownField(C4709 c4709, C4708 c4708, C4726 c4726, int i) {
+        return c4709.m9391(i, c4708);
     }
 }

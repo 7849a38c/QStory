@@ -1,34 +1,55 @@
 package p143;
 
-import androidx.collection.C0282;
-import androidx.lifecycle.AbstractC2425;
-import com.alibaba.fastjson2.C2941;
+import androidx.compose.animation.core.C0325;
+import androidx.lifecycle.C2423;
+import androidx.lifecycle.InterfaceC2388;
+import kotlin.jvm.internal.AbstractC4396;
+import kotlin.reflect.InterfaceC5093;
+import p160.C7637;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰楪苏世哲.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子兰楪苏世哲.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C7543 extends AbstractC2425 {
+public final class C7543 extends AbstractC7546 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C7544 f20430 = new C7544();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final InterfaceC2388 f20424;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C0282 f20431 = new C0282(0);
-
-    @Override // androidx.lifecycle.AbstractC2425
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo3475() {
-        C0282 c0282 = this.f20431;
-        int i = c0282.f991;
-        if (i > 0) {
-            c0282.m856(0).getClass();
-            C2941.m6336();
-            return;
+    public C7543(InterfaceC2388 interfaceC2388, C2423 c2423) {
+        this.f20424 = interfaceC2388;
+        c2423.getClass();
+        C7637 c7637 = C7637.f20725;
+        c7637.getClass();
+        C0325 c0325 = new C0325(c2423, C7544.f20425, c7637);
+        InterfaceC5093 interfaceC5093Mo8917 = AbstractC4396.f12975.mo8917(C7544.class);
+        String strMo8885 = interfaceC5093Mo8917.mo8885();
+        if (strMo8885 != null) {
+        } else {
+            C5925.m11310("Local and anonymous classes can not be ViewModels");
+            throw null;
         }
-        Object[] objArr = c0282.f990;
-        for (int i2 = 0; i2 < i; i2++) {
-            objArr[i2] = null;
+    }
+
+    public final String toString() {
+        int iLastIndexOf;
+        StringBuilder sb = new StringBuilder(128);
+        sb.append("LoaderManager{");
+        sb.append(Integer.toHexString(System.identityHashCode(this)));
+        sb.append(" in ");
+        InterfaceC2388 interfaceC2388 = this.f20424;
+        if (interfaceC2388 == null) {
+            sb.append("null");
+        } else {
+            String simpleName = interfaceC2388.getClass().getSimpleName();
+            if (simpleName.length() <= 0 && (iLastIndexOf = (simpleName = interfaceC2388.getClass().getName()).lastIndexOf(46)) > 0) {
+                simpleName = simpleName.substring(iLastIndexOf + 1);
+            }
+            sb.append(simpleName);
+            sb.append('{');
+            sb.append(Integer.toHexString(System.identityHashCode(interfaceC2388)));
         }
-        c0282.f991 = 0;
+        sb.append("}}");
+        return sb.toString();
     }
 }

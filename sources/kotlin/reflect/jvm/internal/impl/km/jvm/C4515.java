@@ -1,42 +1,28 @@
 package kotlin.reflect.jvm.internal.impl.km.jvm;
 
-import kotlin.jvm.internal.AbstractC4394;
-import p033.AbstractC6325;
+import com.bumptech.glide.AbstractC3057;
+import kotlin.Metadata;
+import kotlin.Pair;
+import kotlin.reflect.jvm.internal.AbstractC5062;
+import kotlin.reflect.jvm.internal.impl.km.C4549;
+import kotlin.reflect.jvm.internal.impl.km.internal.AbstractC4508;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Class;
+import p067.C6885;
+import p067.C6893;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.jvm.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.jvm.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4515 extends AbstractC6325 {
+public final class C4515 extends AbstractC5062 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final String f13156;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C4549 f13159;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f13157;
-
-    public C4515(String str, String str2) {
-        str.getClass();
-        str2.getClass();
-        this.f13157 = str;
-        this.f13156 = str2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C4515)) {
-            return false;
-        }
-        C4515 c4515 = (C4515) obj;
-        return AbstractC4394.m8917(this.f13157, c4515.f13157) && AbstractC4394.m8917(this.f13156, c4515.f13156);
-    }
-
-    public final int hashCode() {
-        return this.f13156.hashCode() + (this.f13157.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return this.f13157 + this.f13156;
+    public C4515(Metadata metadata) {
+        Pair pairM12166 = C6893.m12166(AbstractC3057.m6736(metadata), metadata.d2());
+        C4549 c4549M9104 = AbstractC4508.m9104((ProtoBuf$Class) pairM12166.component2(), (C6885) pairM12166.component1(), new C4517(metadata.mv()).compareTo(new C4517(1, 4, 0)) < 0, 4);
+        new C4517(metadata.mv());
+        metadata.xi();
+        this.f13159 = c4549M9104;
     }
 }

@@ -1,19 +1,14 @@
 package kotlin.reflect.jvm.internal;
 
-import kotlin.reflect.InterfaceC5110;
-import kotlin.reflect.InterfaceC5111;
+import kotlin.reflect.InterfaceC5113;
+import kotlin.reflect.InterfaceC5114;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰哲楪苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰哲楪世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4972 extends C4970 implements InterfaceC5111 {
-    @Override // kotlin.reflect.InterfaceC5106
-    public final InterfaceC5110 getSetter() {
-        return ((InterfaceC5111) m9966()).getSetter();
-    }
-
-    @Override // kotlin.reflect.InterfaceC5111
-    public final void set(Object obj, Object obj2) {
-        ((InterfaceC5111) m9966()).set(obj, obj2);
+public final class C4972 extends C4970 implements InterfaceC5114 {
+    @Override // kotlin.reflect.InterfaceC5107
+    public final InterfaceC5113 getSetter() {
+        return ((InterfaceC5114) m9963()).getSetter();
     }
 }

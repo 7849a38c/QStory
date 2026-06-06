@@ -3,25 +3,25 @@ package kotlin.text;
 import androidx.window.area.C2558;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
 import kotlin.Metadata;
-import kotlin.collections.AbstractC4338;
-import kotlin.collections.AbstractC4344;
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
+import kotlin.collections.AbstractC4339;
+import kotlin.collections.AbstractC4345;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
 import net.bytebuddy.description.method.MethodDescription;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\u0010\b\n\u0002\b\u001d\b\u0086\u0081\u0002\u0018\u0000 \t2\b\u0012\u0004\u0012\u00020\u00000\u0001:\u0001\nB\u0011\b\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005R\u0017\u0010\u0003\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\u0003\u0010\u0006\u001a\u0004\b\u0007\u0010\bj\u0002\b\u000bj\u0002\b\fj\u0002\b\rj\u0002\b\u000ej\u0002\b\u000fj\u0002\b\u0010j\u0002\b\u0011j\u0002\b\u0012j\u0002\b\u0013j\u0002\b\u0014j\u0002\b\u0015j\u0002\b\u0016j\u0002\b\u0017j\u0002\b\u0018j\u0002\b\u0019j\u0002\b\u001aj\u0002\b\u001bj\u0002\b\u001cj\u0002\b\u001dj\u0002\b\u001e¨\u0006\u001f"}, d2 = {"Lkotlin/text/CharDirectionality;", "", "", "value", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;II)V", "I", "getValue", "()I", "Companion", "kotlin/text/飘花落叶言子楪世苏兰哲", "UNDEFINED", "LEFT_TO_RIGHT", "RIGHT_TO_LEFT", "RIGHT_TO_LEFT_ARABIC", "EUROPEAN_NUMBER", "EUROPEAN_NUMBER_SEPARATOR", "EUROPEAN_NUMBER_TERMINATOR", "ARABIC_NUMBER", "COMMON_NUMBER_SEPARATOR", "NONSPACING_MARK", "BOUNDARY_NEUTRAL", "PARAGRAPH_SEPARATOR", "SEGMENT_SEPARATOR", "WHITESPACE", "OTHER_NEUTRALS", "LEFT_TO_RIGHT_EMBEDDING", "LEFT_TO_RIGHT_OVERRIDE", "RIGHT_TO_LEFT_EMBEDDING", "RIGHT_TO_LEFT_OVERRIDE", "POP_DIRECTIONAL_FORMAT", "kotlin-stdlib"}, k = 1, mv = {2, 3, 0}, xi = 48)
 public final class CharDirectionality {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ CharDirectionality[] $VALUES;
-    public static final C5132 Companion;
-    private static final InterfaceC5183 directionalityMap$delegate;
+    public static final C5133 Companion;
+    private static final InterfaceC5184 directionalityMap$delegate;
     private final int value;
     public static final CharDirectionality UNDEFINED = new CharDirectionality("UNDEFINED", 0, -1);
     public static final CharDirectionality LEFT_TO_RIGHT = new CharDirectionality("LEFT_TO_RIGHT", 1, 0);
@@ -51,9 +51,9 @@ public final class CharDirectionality {
     static {
         CharDirectionality[] charDirectionalityArr$values = $values();
         $VALUES = charDirectionalityArr$values;
-        $ENTRIES = AbstractC4363.m8876(charDirectionalityArr$values);
-        Companion = new C5132();
-        directionalityMap$delegate = AbstractC5186.m10210(new C2558(16));
+        $ENTRIES = AbstractC4364.m8866(charDirectionalityArr$values);
+        Companion = new C5133();
+        directionalityMap$delegate = AbstractC5187.m10214(new C2558(16));
     }
 
     private CharDirectionality(String str, int i, int i2) {
@@ -62,19 +62,19 @@ public final class CharDirectionality {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final Map directionalityMap_delegate$lambda$0() {
-        InterfaceC4364 entries = getEntries();
-        int iM8779 = AbstractC4338.m8779(AbstractC4344.m8832(entries, 10));
-        if (iM8779 < 16) {
-            iM8779 = 16;
+        InterfaceC4365 entries = getEntries();
+        int iM8772 = AbstractC4339.m8772(AbstractC4345.m8822(entries, 10));
+        if (iM8772 < 16) {
+            iM8772 = 16;
         }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(iM8779);
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iM8772);
         for (Object obj : entries) {
             linkedHashMap.put(Integer.valueOf(((CharDirectionality) obj).value), obj);
         }
         return linkedHashMap;
     }
 
-    public static InterfaceC4364 getEntries() {
+    public static InterfaceC4365 getEntries() {
         return $ENTRIES;
     }
 

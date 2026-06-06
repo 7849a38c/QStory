@@ -1,13 +1,13 @@
 package kotlinx.coroutines.channels;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt", f = "Deprecated.kt", l = {127, 130}, m = "last", v = 1)
+@InterfaceC6862(c = "kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt", f = "Deprecated.kt", l = {127, 130}, m = "last", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final class ChannelsKt__DeprecatedKt$last$1<E> extends ContinuationImpl {
     int I$0;
@@ -20,8 +20,8 @@ final class ChannelsKt__DeprecatedKt$last$1<E> extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public ChannelsKt__DeprecatedKt$last$1(InterfaceC4356<? super ChannelsKt__DeprecatedKt$last$1> interfaceC4356) {
-        super(interfaceC4356);
+    public ChannelsKt__DeprecatedKt$last$1(InterfaceC4357<? super ChannelsKt__DeprecatedKt$last$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:25:0x0087 A[RETURN] */
@@ -64,14 +64,14 @@ final class ChannelsKt__DeprecatedKt$last$1<E> extends ContinuationImpl {
             int r4 = r9.I$0
             java.lang.Object r5 = r9.L$4
             java.lang.Object r6 = r9.L$3
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r6 = (kotlinx.coroutines.channels.InterfaceC5211) r6
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r6 = (kotlinx.coroutines.channels.InterfaceC5212) r6
             java.lang.Object r7 = r9.L$2
-            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r7 = (kotlinx.coroutines.channels.InterfaceC5198) r7
+            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r7 = (kotlinx.coroutines.channels.InterfaceC5199) r7
             java.lang.Object r7 = r9.L$1
-            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r7 = (kotlinx.coroutines.channels.InterfaceC5198) r7
+            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r7 = (kotlinx.coroutines.channels.InterfaceC5199) r7
             java.lang.Object r8 = r9.L$0
-            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r8 = (kotlinx.coroutines.channels.InterfaceC5198) r8
-            kotlin.AbstractC5184.m10206(r10)     // Catch: java.lang.Throwable -> L40
+            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r8 = (kotlinx.coroutines.channels.InterfaceC5199) r8
+            kotlin.AbstractC5185.m10210(r10)     // Catch: java.lang.Throwable -> L40
             goto L88
         L40:
             r9 = move-exception
@@ -79,25 +79,25 @@ final class ChannelsKt__DeprecatedKt$last$1<E> extends ContinuationImpl {
             goto Lac
         L43:
             java.lang.String r9 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r9)
             return r2
         L49:
             int r1 = r9.I$1
             int r4 = r9.I$0
             java.lang.Object r5 = r9.L$3
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r5 = (kotlinx.coroutines.channels.InterfaceC5211) r5
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r5 = (kotlinx.coroutines.channels.InterfaceC5212) r5
             java.lang.Object r6 = r9.L$2
-            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r6 = (kotlinx.coroutines.channels.InterfaceC5198) r6
+            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r6 = (kotlinx.coroutines.channels.InterfaceC5199) r6
             java.lang.Object r6 = r9.L$1
-            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r6 = (kotlinx.coroutines.channels.InterfaceC5198) r6
+            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r6 = (kotlinx.coroutines.channels.InterfaceC5199) r6
             java.lang.Object r7 = r9.L$0
-            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r7 = (kotlinx.coroutines.channels.InterfaceC5198) r7
-            kotlin.AbstractC5184.m10206(r10)     // Catch: java.lang.Throwable -> La5
+            kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r7 = (kotlinx.coroutines.channels.InterfaceC5199) r7
+            kotlin.AbstractC5185.m10210(r10)     // Catch: java.lang.Throwable -> La5
             java.lang.Boolean r10 = (java.lang.Boolean) r10     // Catch: java.lang.Throwable -> La5
             boolean r10 = r10.booleanValue()     // Catch: java.lang.Throwable -> La5
             if (r10 == 0) goto L9d
-            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r5 = (kotlinx.coroutines.channels.C5190) r5     // Catch: java.lang.Throwable -> La5
-            java.lang.Object r10 = r5.m10258()     // Catch: java.lang.Throwable -> La5
+            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r5 = (kotlinx.coroutines.channels.C5191) r5     // Catch: java.lang.Throwable -> La5
+            java.lang.Object r10 = r5.m10262()     // Catch: java.lang.Throwable -> La5
             r7 = r6
             r6 = r5
             r5 = r10
@@ -110,18 +110,18 @@ final class ChannelsKt__DeprecatedKt$last$1<E> extends ContinuationImpl {
             r9.I$0 = r4     // Catch: java.lang.Throwable -> L40
             r9.I$1 = r1     // Catch: java.lang.Throwable -> L40
             r9.label = r3     // Catch: java.lang.Throwable -> L40
-            java.lang.Object r10 = r6.m10260(r9)     // Catch: java.lang.Throwable -> L40
+            java.lang.Object r10 = r6.m10264(r9)     // Catch: java.lang.Throwable -> L40
             if (r10 != r0) goto L88
             return r0
         L88:
             java.lang.Boolean r10 = (java.lang.Boolean) r10     // Catch: java.lang.Throwable -> L40
             boolean r10 = r10.booleanValue()     // Catch: java.lang.Throwable -> L40
             if (r10 == 0) goto L97
-            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r6 = (kotlinx.coroutines.channels.C5190) r6     // Catch: java.lang.Throwable -> L40
-            java.lang.Object r5 = r6.m10258()     // Catch: java.lang.Throwable -> L40
+            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r6 = (kotlinx.coroutines.channels.C5191) r6     // Catch: java.lang.Throwable -> L40
+            java.lang.Object r5 = r6.m10262()     // Catch: java.lang.Throwable -> L40
             goto L71
         L97:
-            r7.mo10252(r2)
+            r7.mo10256(r2)
             return r5
         L9b:
             r2 = r6
@@ -135,7 +135,7 @@ final class ChannelsKt__DeprecatedKt$last$1<E> extends ContinuationImpl {
             r9 = move-exception
             goto L9b
         La7:
-            kotlin.AbstractC5184.m10206(r10)
+            kotlin.AbstractC5185.m10210(r10)
             throw r2     // Catch: java.lang.Throwable -> Lab
         Lab:
             r9 = move-exception
@@ -143,7 +143,7 @@ final class ChannelsKt__DeprecatedKt$last$1<E> extends ContinuationImpl {
             throw r9     // Catch: java.lang.Throwable -> Lad
         Lad:
             r10 = move-exception
-            kotlinx.coroutines.channels.AbstractC5204.m10274(r2, r9)
+            kotlinx.coroutines.channels.AbstractC5205.m10278(r2, r9)
             throw r10
         */
         throw new UnsupportedOperationException("Method not decompiled: kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt$last$1.invokeSuspend(java.lang.Object):java.lang.Object");

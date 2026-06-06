@@ -1,13 +1,13 @@
 package androidx.collection;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.util.Iterator;
 import java.util.Map;
-import kotlin.jvm.internal.AbstractC4394;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.jvm.internal.AbstractC4395;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0259 implements Iterator, Map.Entry {
 
@@ -31,7 +31,7 @@ public final class C0259 implements Iterator, Map.Entry {
     @Override // java.util.Map.Entry
     public final boolean equals(Object obj) {
         if (!this.f938) {
-            C5919.m11250("This container does not support retaining Map.Entry objects");
+            C5925.m11311("This container does not support retaining Map.Entry objects");
             return false;
         }
         if (obj instanceof Map.Entry) {
@@ -39,7 +39,7 @@ public final class C0259 implements Iterator, Map.Entry {
             Object key = entry.getKey();
             int i = this.f937;
             C0257 c0257 = this.f936;
-            if (AbstractC4394.m8917(key, c0257.m861(i)) && AbstractC4394.m8917(entry.getValue(), c0257.m870(this.f937))) {
+            if (AbstractC4395.m8907(key, c0257.m862(i)) && AbstractC4395.m8907(entry.getValue(), c0257.m871(this.f937))) {
                 return true;
             }
         }
@@ -49,18 +49,18 @@ public final class C0259 implements Iterator, Map.Entry {
     @Override // java.util.Map.Entry
     public final Object getKey() {
         if (this.f938) {
-            return this.f936.m861(this.f937);
+            return this.f936.m862(this.f937);
         }
-        C5919.m11250("This container does not support retaining Map.Entry objects");
+        C5925.m11311("This container does not support retaining Map.Entry objects");
         return null;
     }
 
     @Override // java.util.Map.Entry
     public final Object getValue() {
         if (this.f938) {
-            return this.f936.m870(this.f937);
+            return this.f936.m871(this.f937);
         }
-        C5919.m11250("This container does not support retaining Map.Entry objects");
+        C5925.m11311("This container does not support retaining Map.Entry objects");
         return null;
     }
 
@@ -72,20 +72,20 @@ public final class C0259 implements Iterator, Map.Entry {
     @Override // java.util.Map.Entry
     public final int hashCode() {
         if (!this.f938) {
-            C5919.m11250("This container does not support retaining Map.Entry objects");
+            C5925.m11311("This container does not support retaining Map.Entry objects");
             return 0;
         }
         int i = this.f937;
         C0257 c0257 = this.f936;
-        Object objM861 = c0257.m861(i);
-        Object objM870 = c0257.m870(this.f937);
-        return (objM861 == null ? 0 : objM861.hashCode()) ^ (objM870 != null ? objM870.hashCode() : 0);
+        Object objM862 = c0257.m862(i);
+        Object objM871 = c0257.m871(this.f937);
+        return (objM862 == null ? 0 : objM862.hashCode()) ^ (objM871 != null ? objM871.hashCode() : 0);
     }
 
     @Override // java.util.Iterator
     public final Object next() {
         if (!hasNext()) {
-            C2632.m5291();
+            C2633.m5336();
             return null;
         }
         this.f937++;
@@ -96,10 +96,10 @@ public final class C0259 implements Iterator, Map.Entry {
     @Override // java.util.Iterator
     public final void remove() {
         if (!this.f938) {
-            C2632.m5296();
+            C2633.m5341();
             return;
         }
-        this.f936.mo867(this.f937);
+        this.f936.mo868(this.f937);
         this.f937--;
         this.f939--;
         this.f938 = false;
@@ -108,9 +108,9 @@ public final class C0259 implements Iterator, Map.Entry {
     @Override // java.util.Map.Entry
     public final Object setValue(Object obj) {
         if (this.f938) {
-            return this.f936.mo869(this.f937, obj);
+            return this.f936.mo870(this.f937, obj);
         }
-        C5919.m11250("This container does not support retaining Map.Entry objects");
+        C5925.m11311("This container does not support retaining Map.Entry objects");
         return null;
     }
 

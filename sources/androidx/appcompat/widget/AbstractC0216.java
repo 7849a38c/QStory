@@ -7,7 +7,7 @@ import android.graphics.drawable.Drawable;
 import android.os.Build;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子苏兰世楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0216 {
 
@@ -22,7 +22,7 @@ public abstract class AbstractC0216 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static PorterDuff.Mode m721(int i, PorterDuff.Mode mode) {
+    public static PorterDuff.Mode m722(int i, PorterDuff.Mode mode) {
         if (i == 3) {
             return PorterDuff.Mode.SRC_OVER;
         }
@@ -45,7 +45,7 @@ public abstract class AbstractC0216 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m722(Drawable drawable) {
+    public static void m723(Drawable drawable) {
         String name = drawable.getClass().getName();
         int i = Build.VERSION.SDK_INT;
         if (i < 29 || i >= 31 || !"android.graphics.drawable.ColorStateListDrawable".equals(name)) {

@@ -16,14 +16,14 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BeanSerializer<T> extends Serializer<T> {
     static final Object[] noArgs = new Object[0];
     Object access;
     private CachedProperty[] properties;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class CachedProperty<X> {
         Method getMethod;
         int getterAccessIndex;
@@ -113,7 +113,7 @@ public class BeanSerializer<T> extends Serializer<T> {
             } catch (Exception e2) {
                 StringBuilder sb = new StringBuilder("Error copying bean property: ");
                 sb.append(cachedProperty);
-                C3073.m6908(sb, t2.getClass().getName(), e2);
+                C3074.m6895(sb, t2.getClass().getName(), e2);
                 return null;
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
@@ -143,12 +143,12 @@ public class BeanSerializer<T> extends Serializer<T> {
             } catch (IllegalAccessException e2) {
                 StringBuilder sb = new StringBuilder("Error accessing setter method: ");
                 sb.append(cachedProperty);
-                C3073.m6908(sb, t.getClass().getName(), e2);
+                C3074.m6895(sb, t.getClass().getName(), e2);
                 return null;
             } catch (InvocationTargetException e3) {
                 StringBuilder sb2 = new StringBuilder("Error invoking setter method: ");
                 sb2.append(cachedProperty);
-                C3073.m6908(sb2, t.getClass().getName(), e3);
+                C3074.m6895(sb2, t.getClass().getName(), e3);
                 return null;
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
@@ -182,12 +182,12 @@ public class BeanSerializer<T> extends Serializer<T> {
             } catch (IllegalAccessException e2) {
                 StringBuilder sb = new StringBuilder("Error accessing getter method: ");
                 sb.append(cachedProperty);
-                C3073.m6908(sb, cls.getName(), e2);
+                C3074.m6895(sb, cls.getName(), e2);
                 return;
             } catch (InvocationTargetException e3) {
                 StringBuilder sb2 = new StringBuilder("Error invoking getter method: ");
                 sb2.append(cachedProperty);
-                C3073.m6908(sb2, cls.getName(), e3);
+                C3074.m6895(sb2, cls.getName(), e3);
                 return;
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);

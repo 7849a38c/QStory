@@ -1,10 +1,10 @@
 package lin.xposed.hook.javaplugin.bean;
 
 import androidx.activity.AbstractC0053;
-import com.bumptech.glide.AbstractC3056;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class GroupMemberInfo {
     public boolean IsAdmin;
@@ -19,21 +19,23 @@ public class GroupMemberInfo {
 
     public String toString() {
         StringBuilder sb = new StringBuilder();
-        sb.append(AbstractC3056.m6668(-3937617659051640231L));
+        sb.append(AbstractC8405.m13972(604));
         sb.append(this.UserUin);
         sb.append('\'');
-        sb.append(AbstractC3056.m6668(-3937617598922098087L));
+        sb.append(AbstractC8405.m13972(605));
         sb.append(this.UserName);
         sb.append('\'');
-        sb.append(AbstractC3056.m6668(-3937617551677457831L));
+        sb.append(AbstractC8405.m13972(606));
         sb.append(this.NickName);
         sb.append('\'');
-        sb.append(AbstractC3056.m6668(-3937617435713340839L));
-        AbstractC6136.m11533(sb, this.UserLevel, -3937617388468700583L);
-        AbstractC6136.m11532(sb, this.Join_Time, -3937617306864321959L);
-        AbstractC6136.m11532(sb, this.Last_AvtivityTime, -3937617225259943335L);
+        sb.append(AbstractC8405.m13972(607));
+        AbstractC6183.m11578(sb, this.UserLevel, 608);
+        sb.append(this.Join_Time);
+        sb.append(AbstractC8405.m13972(609));
+        sb.append(this.Last_AvtivityTime);
+        sb.append(AbstractC8405.m13972(610));
         sb.append(this.IsOwner);
-        sb.append(AbstractC3056.m6668(-3937617169425368487L));
-        return AbstractC0053.m150(sb, this.IsAdmin, '}');
+        sb.append(AbstractC8405.m13972(611));
+        return AbstractC0053.m152(sb, this.IsAdmin, '}');
     }
 }

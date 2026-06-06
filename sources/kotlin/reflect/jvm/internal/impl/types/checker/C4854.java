@@ -1,39 +1,38 @@
 package kotlin.reflect.jvm.internal.impl.types.checker;
 
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4913;
-import kotlin.reflect.jvm.internal.impl.types.C4871;
-import kotlin.reflect.jvm.internal.impl.types.C4890;
-import p066.C6876;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4877;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4878;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4882;
+import kotlin.reflect.jvm.internal.impl.types.C4872;
+import kotlin.reflect.jvm.internal.impl.types.C4919;
+import kotlin.reflect.jvm.internal.impl.types.Variance;
+import p097.InterfaceC7219;
+import p097.InterfaceC7220;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.checker.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.checker.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4854 implements InterfaceC4855 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C4849 f14133 = C4849.f14128;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C6876 f14132 = new C6876(C6876.f18324);
+public final class C4854 extends AbstractC4877 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m9608(AbstractC4881 abstractC4881, AbstractC4881 abstractC48812) {
-        abstractC4881.getClass();
-        abstractC48812.getClass();
-        C4871 c4871M9719 = AbstractC4859.m9719(true, null, this.f14133, 6);
-        AbstractC4913 abstractC4913Mo9778 = abstractC4881.mo9778();
-        AbstractC4913 abstractC4913Mo97782 = abstractC48812.mo9778();
-        if (abstractC4913Mo9778 == abstractC4913Mo97782) {
-            return true;
-        }
-        return C4890.f14207.m9799(c4871M9719, c4871M9719.f14166, abstractC4913Mo9778, abstractC4913Mo97782);
-    }
+    public final /* synthetic */ C4919 f14134;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean m9609(AbstractC4881 abstractC4881, AbstractC4881 abstractC48812) {
-        abstractC4881.getClass();
-        abstractC48812.getClass();
-        return C4890.m9796(AbstractC4859.m9719(false, null, this.f14133, 6), abstractC4881.mo9778(), abstractC48812.mo9778());
+    public final /* synthetic */ InterfaceC4853 f14135;
+
+    public C4854(InterfaceC4853 interfaceC4853, C4919 c4919) {
+        this.f14135 = interfaceC4853;
+        this.f14134 = c4919;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4893
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public final InterfaceC7219 mo9597(C4872 c4872, InterfaceC7220 interfaceC7220) {
+        c4872.getClass();
+        interfaceC7220.getClass();
+        InterfaceC4853 interfaceC4853 = this.f14135;
+        AbstractC4878 abstractC4878Mo9591 = interfaceC4853.mo9591(this.f14134.m9861((AbstractC4882) interfaceC4853.mo9605(interfaceC7220), Variance.INVARIANT));
+        abstractC4878Mo9591.getClass();
+        return abstractC4878Mo9591;
     }
 }

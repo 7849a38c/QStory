@@ -1,11 +1,11 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.type.Type;
 import java.util.HashSet;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DalvCode {
     private CatchTable catches;
@@ -16,18 +16,18 @@ public final class DalvCode {
     private CatchBuilder unprocessedCatches;
     private OutputFinisher unprocessedInsns;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface AssignIndicesCallback {
         int getIndex(Constant constant);
     }
 
     public DalvCode(int i, OutputFinisher outputFinisher, CatchBuilder catchBuilder) {
         if (outputFinisher == null) {
-            C2632.m5298("unprocessedInsns == null");
+            C2633.m5343("unprocessedInsns == null");
             throw null;
         }
         if (catchBuilder == null) {
-            C2632.m5298("unprocessedCatches == null");
+            C2633.m5343("unprocessedCatches == null");
             throw null;
         }
         this.positionInfo = i;

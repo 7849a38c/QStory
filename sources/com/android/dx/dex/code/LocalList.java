@@ -1,7 +1,7 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecSet;
 import com.android.dx.rop.cst.CstString;
@@ -11,15 +11,15 @@ import com.android.dx.util.FixedSizeList;
 import java.io.PrintStream;
 import java.util.ArrayList;
 import java.util.Arrays;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class LocalList extends FixedSizeList {
     private static final boolean DEBUG = false;
     public static final LocalList EMPTY = new LocalList(0);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Disposition {
         START,
         END_SIMPLY,
@@ -59,7 +59,7 @@ public final class LocalList extends FixedSizeList {
                 entryArr[register] = entry;
             } else {
                 if (entryArr[register] == null) {
-                    C2941.m6344(Integer.toHexString(entry.getAddress()), "redundant end at ");
+                    C2942.m6402(Integer.toHexString(entry.getAddress()), "redundant end at ");
                     return;
                 }
                 int address = entry.getAddress();
@@ -71,11 +71,11 @@ public final class LocalList extends FixedSizeList {
                     }
                     if (entry3.getRegisterSpec().getReg() == register) {
                         if (!entry3.isStart()) {
-                            C2941.m6344(Integer.toHexString(address), "redundant end at ");
+                            C2942.m6402(Integer.toHexString(address), "redundant end at ");
                             return;
                         } else {
                             if (entry.getDisposition() != Disposition.END_REPLACED) {
-                                C2941.m6344(Integer.toHexString(address), "improperly marked end at ");
+                                C2942.m6402(Integer.toHexString(address), "improperly marked end at ");
                                 return;
                             }
                             z = true;
@@ -83,7 +83,7 @@ public final class LocalList extends FixedSizeList {
                     }
                 }
                 if (!z && entry.getDisposition() == Disposition.END_REPLACED) {
-                    C2941.m6344(Integer.toHexString(address), "improper end replacement claim at ");
+                    C2942.m6402(Integer.toHexString(address), "improper end replacement claim at ");
                     return;
                 }
                 entryArr[register] = null;
@@ -121,7 +121,7 @@ public final class LocalList extends FixedSizeList {
         set0(i, entry);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Entry implements Comparable<Entry> {
         private final int address;
         private final Disposition disposition;
@@ -130,11 +130,11 @@ public final class LocalList extends FixedSizeList {
 
         public Entry(int i, Disposition disposition, RegisterSpec registerSpec) {
             if (i < 0) {
-                C5919.m11249("address < 0");
+                C5925.m11310("address < 0");
                 throw null;
             }
             if (disposition == null) {
-                C2632.m5298("disposition == null");
+                C2633.m5343("disposition == null");
                 throw null;
             }
             try {
@@ -146,7 +146,7 @@ public final class LocalList extends FixedSizeList {
                 this.spec = registerSpec;
                 this.type = CstType.intern(registerSpec.getType());
             } catch (NullPointerException unused) {
-                C2632.m5298("spec == null");
+                C2633.m5343("spec == null");
                 throw null;
             }
         }
@@ -218,7 +218,7 @@ public final class LocalList extends FixedSizeList {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class MakeState {
         private final ArrayList<Entry> result;
         private int nullResultCount = 0;
@@ -236,7 +236,7 @@ public final class LocalList extends FixedSizeList {
             int i3 = this.lastAddress;
             if (i != i3 || z) {
                 if (i < i3) {
-                    C2632.m5294("shouldn't happen");
+                    C2633.m5339("shouldn't happen");
                     return;
                 }
                 if (z || i2 >= iArr.length) {
@@ -271,7 +271,7 @@ public final class LocalList extends FixedSizeList {
 
         private void addOrUpdateEnd(int i, Disposition disposition, RegisterSpec registerSpec) {
             if (disposition == Disposition.START) {
-                C2632.m5294("shouldn't happen");
+                C2633.m5339("shouldn't happen");
                 return;
             }
             int i2 = this.endIndices[registerSpec.getReg()];

@@ -6,9 +6,9 @@ import java.util.Comparator;
 import java.util.List;
 import org.apache.commons.io.IOCase;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class PathFileComparator extends AbstractC5627 implements Serializable {
+public class PathFileComparator extends AbstractC5628 implements Serializable {
     public static final Comparator<File> PATH_COMPARATOR;
     public static final Comparator<File> PATH_INSENSITIVE_COMPARATOR;
     public static final Comparator<File> PATH_INSENSITIVE_REVERSE;
@@ -39,17 +39,17 @@ public class PathFileComparator extends AbstractC5627 implements Serializable {
         return this.ioCase.checkCompareTo(file.getPath(), file2.getPath());
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public /* bridge */ /* synthetic */ List sort(List list) {
         return super.sort((List<File>) list);
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public String toString() {
         return super.toString() + "[ioCase=" + this.ioCase + "]";
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public /* bridge */ /* synthetic */ File[] sort(File[] fileArr) {
         return super.sort(fileArr);
     }

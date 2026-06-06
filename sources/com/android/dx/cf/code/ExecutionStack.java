@@ -1,16 +1,16 @@
 package com.android.dx.cf.code;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import com.android.dx.util.Hex;
 import com.android.dx.util.MutabilityControl;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ExecutionStack extends MutabilityControl {
     private final boolean[] local;
@@ -29,16 +29,16 @@ public final class ExecutionStack extends MutabilityControl {
     }
 
     private static TypeBearer throwSimException(String str) {
-        throw new SimException(AbstractC0053.m152("stack: ", str));
+        throw new SimException(AbstractC0053.m157("stack: ", str));
     }
 
     public void annotate(ExceptionWithContext exceptionWithContext) {
         int i = this.stackPtr - 1;
         int i2 = 0;
         while (i2 <= i) {
-            StringBuilder sbM11550 = AbstractC6136.m11550("stack[", i2 == i ? "top0" : Hex.u2(i - i2), "]: ");
-            sbM11550.append(stackElementString(this.stack[i2]));
-            exceptionWithContext.addContext(sbM11550.toString());
+            StringBuilder sbM11585 = AbstractC6183.m11585("stack[", i2 == i ? "top0" : Hex.u2(i - i2), "]: ");
+            sbM11585.append(stackElementString(this.stack[i2]));
+            exceptionWithContext.addContext(sbM11585.toString());
             i2++;
         }
     }
@@ -54,7 +54,7 @@ public final class ExecutionStack extends MutabilityControl {
             }
             this.stack[i2] = frameType;
         } catch (NullPointerException unused) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
         }
     }
 
@@ -111,13 +111,13 @@ public final class ExecutionStack extends MutabilityControl {
         if (i >= 0) {
             return i >= this.stackPtr ? throwSimException("underflow") : this.stack[(r0 - i) - 1];
         }
-        C5919.m11249("n < 0");
+        C5925.m11310("n < 0");
         return null;
     }
 
     public boolean peekLocal(int i) {
         if (i < 0) {
-            C5919.m11249("n < 0");
+            C5925.m11310("n < 0");
             return false;
         }
         if (i < this.stackPtr) {
@@ -161,7 +161,7 @@ public final class ExecutionStack extends MutabilityControl {
             typeBearerArr[i3] = frameType;
             this.stackPtr = i3 + 1;
         } catch (NullPointerException unused) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
         }
     }
 

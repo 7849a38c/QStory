@@ -2,16 +2,16 @@ package com.typesafe.config.impl;
 
 import com.typesafe.config.ConfigValueType;
 import java.io.Serializable;
-import p250.InterfaceC8160;
+import p250.InterfaceC8161;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class ConfigInt extends ConfigNumber implements Serializable {
     private static final long serialVersionUID = 2;
     private final int value;
 
-    public ConfigInt(InterfaceC8160 interfaceC8160, int i, String str) {
-        super(interfaceC8160, str);
+    public ConfigInt(InterfaceC8161 interfaceC8161, int i, String str) {
+        super(interfaceC8161, str);
         this.value = i;
     }
 
@@ -29,23 +29,23 @@ final class ConfigInt extends ConfigNumber implements Serializable {
         return this.value;
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
-    public ConfigInt newCopy(InterfaceC8160 interfaceC8160) {
-        return new ConfigInt(interfaceC8160, this.value, this.originalText);
+    @Override // com.typesafe.config.impl.AbstractC3843
+    public ConfigInt newCopy(InterfaceC8161 interfaceC8161) {
+        return new ConfigInt(interfaceC8161, this.value, this.originalText);
     }
 
-    @Override // com.typesafe.config.impl.ConfigNumber, com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.ConfigNumber, com.typesafe.config.impl.AbstractC3843
     public String transformToString() {
         String strTransformToString = super.transformToString();
         return strTransformToString == null ? Integer.toString(this.value) : strTransformToString;
     }
 
-    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8166
+    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8167
     public Integer unwrapped() {
         return Integer.valueOf(this.value);
     }
 
-    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8166
+    @Override // com.typesafe.config.impl.ConfigNumber, p250.InterfaceC8167
     public ConfigValueType valueType() {
         return ConfigValueType.NUMBER;
     }

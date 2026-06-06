@@ -1,11 +1,11 @@
 package lin.xposed.hook.javaplugin.online.bean;
 
-import com.alibaba.fastjson2.InterfaceC2915;
+import com.alibaba.fastjson2.InterfaceC2916;
 import java.io.Serializable;
 import java.util.Date;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginVO implements Serializable {
     private String app;
@@ -64,6 +64,6 @@ public class PluginVO implements Serializable {
     }
 
     public String toString() {
-        return InterfaceC2915.m6317(this);
+        return InterfaceC2916.m6375(this);
     }
 }

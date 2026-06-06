@@ -1,13 +1,13 @@
 package androidx.compose.foundation.gestures;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.gestures.ForEachGestureKt", f = "ForEachGesture.kt", l = {48, 51, 56}, m = "forEachGesture", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.gestures.ForEachGestureKt", f = "ForEachGesture.kt", l = {48, 51, 56}, m = "forEachGesture", v = 1)
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
 final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
     Object L$0;
@@ -16,8 +16,8 @@ final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public ForEachGestureKt$forEachGesture$1(InterfaceC4356<? super ForEachGestureKt$forEachGesture$1> interfaceC4356) {
-        super(interfaceC4356);
+    public ForEachGestureKt$forEachGesture$1(InterfaceC4357<? super ForEachGestureKt$forEachGesture$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:48:0x003f, code lost:
@@ -65,7 +65,7 @@ final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
             int r0 = r0 - r1
             r11.label = r0
             kotlin.coroutines.intrinsics.CoroutineSingletons r1 = kotlin.coroutines.intrinsics.CoroutineSingletons.COROUTINE_SUSPENDED
-            kotlin.飘花落叶言子楪兰苏哲世 r2 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r2 = kotlin.C5176.f14739
             r3 = 0
             r4 = 3
             r5 = 2
@@ -75,25 +75,25 @@ final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
             if (r0 == r5) goto L30
             if (r0 != r4) goto L2a
             java.lang.Object r0 = r11.L$2
-            kotlin.coroutines.飘花落叶言子楪苏世兰哲 r0 = (kotlin.coroutines.InterfaceC4359) r0
+            kotlin.coroutines.飘花落叶言子楪苏世兰哲 r0 = (kotlin.coroutines.InterfaceC4360) r0
             java.lang.Object r7 = r11.L$1
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6553) r7
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6554) r7
             java.lang.Object r8 = r11.L$0
             androidx.compose.ui.input.pointer.飘花落叶言子楪兰世哲苏 r8 = (androidx.compose.ui.input.pointer.InterfaceC1635) r8
-            kotlin.AbstractC5184.m10206(r12)
+            kotlin.AbstractC5185.m10210(r12)
             goto L3f
         L2a:
             java.lang.String r11 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r11)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r11)
             return r3
         L30:
             java.lang.Object r0 = r11.L$2
-            kotlin.coroutines.飘花落叶言子楪苏世兰哲 r0 = (kotlin.coroutines.InterfaceC4359) r0
+            kotlin.coroutines.飘花落叶言子楪苏世兰哲 r0 = (kotlin.coroutines.InterfaceC4360) r0
             java.lang.Object r7 = r11.L$1
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6553) r7
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6554) r7
             java.lang.Object r8 = r11.L$0
             androidx.compose.ui.input.pointer.飘花落叶言子楪兰世哲苏 r8 = (androidx.compose.ui.input.pointer.InterfaceC1635) r8
-            kotlin.AbstractC5184.m10206(r12)     // Catch: java.util.concurrent.CancellationException -> L43
+            kotlin.AbstractC5185.m10210(r12)     // Catch: java.util.concurrent.CancellationException -> L43
         L3f:
             r12 = r0
             r0 = r7
@@ -104,20 +104,20 @@ final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
             goto L99
         L45:
             java.lang.Object r0 = r11.L$2
-            kotlin.coroutines.飘花落叶言子楪苏世兰哲 r0 = (kotlin.coroutines.InterfaceC4359) r0
+            kotlin.coroutines.飘花落叶言子楪苏世兰哲 r0 = (kotlin.coroutines.InterfaceC4360) r0
             java.lang.Object r7 = r11.L$1
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6553) r7
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6554) r7
             java.lang.Object r8 = r11.L$0
             androidx.compose.ui.input.pointer.飘花落叶言子楪兰世哲苏 r8 = (androidx.compose.ui.input.pointer.InterfaceC1635) r8
-            kotlin.AbstractC5184.m10206(r12)     // Catch: java.util.concurrent.CancellationException -> L43
+            kotlin.AbstractC5185.m10210(r12)     // Catch: java.util.concurrent.CancellationException -> L43
             goto L76
         L55:
-            kotlin.AbstractC5184.m10206(r12)
+            kotlin.AbstractC5185.m10210(r12)
             kotlin.coroutines.飘花落叶言子楪苏世兰哲 r12 = r11.getContext()
             r0 = r3
             r7 = r0
         L5e:
-            boolean r8 = kotlinx.coroutines.AbstractC5398.m10490(r12)
+            boolean r8 = kotlinx.coroutines.AbstractC5399.m10494(r12)
             if (r8 == 0) goto Lbd
             r11.L$0 = r7     // Catch: java.util.concurrent.CancellationException -> L93
             r11.L$1 = r0     // Catch: java.util.concurrent.CancellationException -> L93
@@ -139,7 +139,7 @@ final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
             r12.<init>(r3)     // Catch: java.util.concurrent.CancellationException -> L43
             r9 = r8
             androidx.compose.ui.input.pointer.飘花落叶言子世苏楪兰哲 r9 = (androidx.compose.ui.input.pointer.C1627) r9     // Catch: java.util.concurrent.CancellationException -> L43
-            java.lang.Object r12 = r9.m2995(r12, r11)     // Catch: java.util.concurrent.CancellationException -> L43
+            java.lang.Object r12 = r9.m3005(r12, r11)     // Catch: java.util.concurrent.CancellationException -> L43
             kotlin.coroutines.intrinsics.CoroutineSingletons r9 = kotlin.coroutines.intrinsics.CoroutineSingletons.COROUTINE_SUSPENDED     // Catch: java.util.concurrent.CancellationException -> L43
             if (r12 != r9) goto L8f
             goto L90
@@ -156,7 +156,7 @@ final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
             r8 = r7
             r7 = r10
         L99:
-            boolean r9 = kotlinx.coroutines.AbstractC5398.m10490(r0)
+            boolean r9 = kotlinx.coroutines.AbstractC5399.m10494(r0)
             if (r9 == 0) goto Lbc
             r11.L$0 = r8
             r11.L$1 = r7
@@ -166,7 +166,7 @@ final class ForEachGestureKt$forEachGesture$1 extends ContinuationImpl {
             r12.<init>(r3)
             r9 = r8
             androidx.compose.ui.input.pointer.飘花落叶言子世苏楪兰哲 r9 = (androidx.compose.ui.input.pointer.C1627) r9
-            java.lang.Object r12 = r9.m2995(r12, r11)
+            java.lang.Object r12 = r9.m3005(r12, r11)
             kotlin.coroutines.intrinsics.CoroutineSingletons r9 = kotlin.coroutines.intrinsics.CoroutineSingletons.COROUTINE_SUSPENDED
             if (r12 != r9) goto Lb8
             goto Lb9

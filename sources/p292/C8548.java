@@ -1,66 +1,83 @@
 package p292;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰苏世.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰苏世.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8548 {
+public final class C8548 implements Comparable {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int f23800;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public static final C8548 f23848 = new C8548(null, C8558.f23884);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final int f23801;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final short[] f23849;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int f23802;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final C8558 f23850;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int f23803;
+    public C8548(C8558 c8558, short[] sArr) {
+        this.f23850 = c8558;
+        this.f23849 = sArr;
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int f23804;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C8566 f23805;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final int f23806;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final int f23807;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final int f23808;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final int f23809;
-
-    public C8548(C8566 c8566, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8, int i9) {
-        this.f23805 = c8566;
-        this.f23804 = i;
-        this.f23803 = i2;
-        this.f23802 = i3;
-        this.f23801 = i4;
-        this.f23800 = i5;
-        this.f23807 = i6;
-        this.f23806 = i7;
-        this.f23808 = i8;
-        this.f23809 = i9;
+    /* JADX WARN: Code restructure failed: missing block: B:19:0x002e, code lost:
+    
+        return androidx.window.area.AbstractC2567.m5093(r2.length, r6.f23849.length);
+     */
+    @Override // java.lang.Comparable
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final int compareTo(java.lang.Object r6) {
+        /*
+            r5 = this;
+            飘花落叶言楪子哲兰苏世.飘花落叶言子楪兰苏世哲 r6 = (p292.C8548) r6
+            r0 = 0
+            r1 = r0
+        L4:
+            short[] r2 = r5.f23849
+            int r3 = r2.length
+            if (r1 >= r3) goto L26
+            short[] r3 = r6.f23849
+            int r4 = r3.length
+            if (r1 >= r4) goto L26
+            short r2 = r2[r1]
+            short r3 = r3[r1]
+            if (r2 == r3) goto L23
+            if (r2 != r3) goto L17
+            return r0
+        L17:
+            r5 = 65535(0xffff, float:9.1834E-41)
+            r6 = r2 & r5
+            r5 = r5 & r3
+            if (r6 >= r5) goto L21
+            r5 = -1
+            return r5
+        L21:
+            r5 = 1
+            return r5
+        L23:
+            int r1 = r1 + 1
+            goto L4
+        L26:
+            int r5 = r2.length
+            short[] r6 = r6.f23849
+            int r6 = r6.length
+            int r5 = androidx.window.area.AbstractC2567.m5093(r5, r6)
+            return r5
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p292.C8548.compareTo(java.lang.Object):int");
     }
 
     public final String toString() {
-        int i = this.f23803;
-        int i2 = this.f23801;
-        C8566 c8566 = this.f23805;
-        if (c8566 == null) {
-            return i + " " + i2;
+        StringBuilder sb = new StringBuilder("(");
+        short[] sArr = this.f23849;
+        int length = sArr.length;
+        for (int i = 0; i < length; i++) {
+            C8558 c8558 = this.f23850;
+            sb.append(c8558 != null ? c8558.f23885.get(sArr[i]) : Short.valueOf(sArr[i]));
         }
-        StringBuilder sb = new StringBuilder();
-        sb.append((String) c8566.f23894.get(i));
-        if (i2 != -1) {
-            sb.append(" extends ");
-            sb.append((String) c8566.f23894.get(i2));
-        }
+        sb.append(")");
         return sb.toString();
     }
 }

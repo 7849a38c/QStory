@@ -3,13 +3,13 @@ package top.sacz.xphelper.activity;
 import android.os.Bundle;
 import android.view.Window;
 import androidx.fragment.app.FragmentActivity;
-import com.bumptech.glide.AbstractC3065;
-import p381.C8995;
+import com.bumptech.glide.AbstractC3056;
+import p382.C9001;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class BaseActivity extends FragmentActivity {
-    private final C8995 mLoader = new C8995(BaseActivity.class.getClassLoader());
+    private final C9001 mLoader = new C9001(BaseActivity.class.getClassLoader());
 
     @Override // android.content.ContextWrapper, android.content.Context
     public ClassLoader getClassLoader() {
@@ -19,7 +19,7 @@ public class BaseActivity extends FragmentActivity {
     @Override // androidx.fragment.app.FragmentActivity, androidx.activity.ComponentActivity, androidx.core.app.ComponentActivity, android.app.Activity
     public void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        AbstractC3065.m6858(this);
+        AbstractC3056.m6687(this);
     }
 
     @Override // android.app.Activity

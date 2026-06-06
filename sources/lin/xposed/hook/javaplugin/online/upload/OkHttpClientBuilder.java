@@ -1,6 +1,5 @@
 package lin.xposed.hook.javaplugin.online.upload;
 
-import com.bumptech.glide.AbstractC3056;
 import java.security.KeyManagementException;
 import java.security.NoSuchAlgorithmException;
 import java.security.SecureRandom;
@@ -11,33 +10,34 @@ import javax.net.ssl.SSLSession;
 import javax.net.ssl.SSLSocketFactory;
 import javax.net.ssl.TrustManager;
 import javax.net.ssl.X509TrustManager;
-import p015.C6200;
-import p015.C6216;
-import p019.AbstractC6241;
+import p007.C6127;
+import p007.C6143;
+import p017.AbstractC6238;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class OkHttpClientBuilder {
-    public static C6200 build() {
+    public static C6127 build() {
         X509TrustManager x509TrustManager = getX509TrustManager();
-        C6216 c6216M11646 = new C6200().m11646();
+        C6143 c6143M11517 = new C6127().m11517();
         SSLSocketFactory socketFactory = getSocketFactory(x509TrustManager);
         socketFactory.getClass();
         x509TrustManager.getClass();
-        if (!socketFactory.equals(c6216M11646.f17090) || !x509TrustManager.equals(c6216M11646.f17087)) {
-            c6216M11646.f17068 = null;
+        if (!socketFactory.equals(c6143M11517.f16851) || !x509TrustManager.equals(c6143M11517.f16848)) {
+            c6143M11517.f16829 = null;
         }
-        c6216M11646.f17090 = socketFactory;
-        AbstractC6241 abstractC6241 = AbstractC6241.f17194;
-        c6216M11646.f17084 = AbstractC6241.f17194.mo11718(x509TrustManager);
-        c6216M11646.f17087 = x509TrustManager;
+        c6143M11517.f16851 = socketFactory;
+        AbstractC6238 abstractC6238 = AbstractC6238.f17198;
+        c6143M11517.f16845 = AbstractC6238.f17198.mo11720(x509TrustManager);
+        c6143M11517.f16848 = x509TrustManager;
         HostnameVerifier hostnameVerifier = getHostnameVerifier();
         hostnameVerifier.getClass();
-        if (!hostnameVerifier.equals(c6216M11646.f17079)) {
-            c6216M11646.f17068 = null;
+        if (!hostnameVerifier.equals(c6143M11517.f16840)) {
+            c6143M11517.f16829 = null;
         }
-        c6216M11646.f17079 = hostnameVerifier;
-        return new C6200(c6216M11646);
+        c6143M11517.f16840 = hostnameVerifier;
+        return new C6127(c6143M11517);
     }
 
     public static HostnameVerifier getHostnameVerifier() {
@@ -51,7 +51,7 @@ public class OkHttpClientBuilder {
 
     public static SSLSocketFactory getSocketFactory(TrustManager trustManager) {
         try {
-            SSLContext sSLContext = SSLContext.getInstance(AbstractC3056.m6668(-3937626248986232231L));
+            SSLContext sSLContext = SSLContext.getInstance(AbstractC8405.m13973("喵喵呜喵喵喵喵喵~喵喵呜喵喵呜呜喵~喵喵呜呜喵呜呜喵"));
             sSLContext.init(null, new TrustManager[]{trustManager}, new SecureRandom());
             return sSLContext.getSocketFactory();
         } catch (KeyManagementException e) {

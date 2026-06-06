@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.type.Prototype;
 import com.android.dx.rop.type.StdTypeList;
@@ -9,7 +9,7 @@ import com.android.dx.rop.type.Type;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ProtoIdItem extends IndexedItem {
     private TypeListItem parameterTypes;
@@ -18,7 +18,7 @@ public final class ProtoIdItem extends IndexedItem {
 
     public ProtoIdItem(Prototype prototype) {
         if (prototype == null) {
-            C2632.m5298("prototype == null");
+            C2633.m5343("prototype == null");
             throw null;
         }
         this.prototype = prototype;
@@ -90,7 +90,7 @@ public final class ProtoIdItem extends IndexedItem {
             annotatedOutput.annotate(0, indexString() + ' ' + sb.toString());
             annotatedOutput.annotate(4, "  shorty_idx:      " + Hex.u4(iIndexOf) + " // " + this.shortForm.toQuoted());
             annotatedOutput.annotate(4, "  return_type_idx: " + Hex.u4(iIndexOf2) + " // " + this.prototype.getReturnType().toHuman());
-            AbstractC2442.m4552(absoluteOffsetOr0, new StringBuilder("  parameters_off:  "), annotatedOutput, 4);
+            AbstractC2442.m4563(absoluteOffsetOr0, new StringBuilder("  parameters_off:  "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(iIndexOf);
         annotatedOutput.writeInt(iIndexOf2);

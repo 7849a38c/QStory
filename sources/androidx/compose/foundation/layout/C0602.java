@@ -1,27 +1,27 @@
 package androidx.compose.foundation.layout;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0602 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int f1687;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final int f1688;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final int f1689;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final long f1689;
+    public final long f1690;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C0590 f1690;
+    public final C0590 f1691;
 
     public C0602(C0590 c0590, long j, int i, int i2) {
-        this.f1690 = c0590;
-        this.f1689 = j;
-        this.f1688 = i;
-        this.f1687 = i2;
+        this.f1691 = c0590;
+        this.f1690 = j;
+        this.f1689 = i;
+        this.f1688 = i2;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:21:0x0055, code lost:
@@ -33,12 +33,12 @@ public final class C0602 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final androidx.compose.foundation.layout.C0603 m1364(boolean r20, int r21, long r22, androidx.collection.C0277 r24, int r25, int r26, int r27, boolean r28, boolean r29) {
+    public final androidx.compose.foundation.layout.C0603 m1374(boolean r20, int r21, long r22, androidx.collection.C0277 r24, int r25, int r26, int r27, boolean r28, boolean r29) {
         /*
             Method dump skipped, instruction units count: 250
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.layout.C0602.m1364(boolean, int, long, androidx.collection.飘花落叶言子楪苏兰世哲, int, int, int, boolean, boolean):androidx.compose.foundation.layout.飘花落叶言子世苏哲兰楪");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.layout.C0602.m1374(boolean, int, long, androidx.collection.飘花落叶言子楪苏兰世哲, int, int, int, boolean, boolean):androidx.compose.foundation.layout.飘花落叶言子世苏哲兰楪");
     }
 
     /* JADX WARN: Removed duplicated region for block: B:25:0x003b  */
@@ -48,17 +48,17 @@ public final class C0602 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final androidx.compose.foundation.layout.C0604 m1365(androidx.compose.foundation.layout.C0603 r5, boolean r6, int r7, int r8, int r9, int r10) {
+    public final androidx.compose.foundation.layout.C0604 m1375(androidx.compose.foundation.layout.C0603 r5, boolean r6, int r7, int r8, int r9, int r10) {
         /*
             r4 = this;
-            boolean r5 = r5.f1691
+            boolean r5 = r5.f1692
             r0 = 0
             if (r5 != 0) goto L6
             goto L49
         L6:
-            androidx.compose.foundation.layout.飘花落叶言子世哲兰苏楪 r4 = r4.f1690
-            androidx.compose.foundation.layout.FlowLayoutOverflow$OverflowType r5 = r4.f1656
-            int[] r1 = androidx.compose.foundation.layout.AbstractC0589.f1650
+            androidx.compose.foundation.layout.飘花落叶言子世哲兰苏楪 r4 = r4.f1691
+            androidx.compose.foundation.layout.FlowLayoutOverflow$OverflowType r5 = r4.f1657
+            int[] r1 = androidx.compose.foundation.layout.AbstractC0589.f1651
             int r5 = r5.ordinal()
             r5 = r1[r5]
             r1 = 1
@@ -71,25 +71,25 @@ public final class C0602 {
             if (r5 != r2) goto L1f
             goto L23
         L1f:
-            io.ktor.util.C4210.m8621()
+            io.ktor.util.C4211.m8611()
             return r0
         L23:
             if (r6 == 0) goto L2c
-            androidx.compose.ui.layout.飘花落叶言子世兰楪哲苏 r5 = r4.f1655
-            androidx.collection.飘花落叶言子楪苏兰世哲 r6 = r4.f1651
-            androidx.compose.ui.layout.飘花落叶言子苏哲楪世兰 r4 = r4.f1654
+            androidx.compose.ui.layout.飘花落叶言子世兰楪哲苏 r5 = r4.f1656
+            androidx.collection.飘花落叶言子楪苏兰世哲 r6 = r4.f1652
+            androidx.compose.ui.layout.飘花落叶言子苏哲楪世兰 r4 = r4.f1655
             goto L39
         L2c:
             r5 = -1
             if (r7 < r5) goto L34
             if (r8 < 0) goto L34
-            androidx.compose.ui.layout.飘花落叶言子世兰楪哲苏 r5 = r4.f1653
+            androidx.compose.ui.layout.飘花落叶言子世兰楪哲苏 r5 = r4.f1654
             goto L35
         L34:
             r5 = r0
         L35:
-            androidx.collection.飘花落叶言子楪苏兰世哲 r6 = r4.f1657
-            androidx.compose.ui.layout.飘花落叶言子苏哲楪世兰 r4 = r4.f1652
+            androidx.collection.飘花落叶言子楪苏兰世哲 r6 = r4.f1658
+            androidx.compose.ui.layout.飘花落叶言子苏哲楪世兰 r4 = r4.f1653
         L39:
             if (r5 != 0) goto L3d
         L3b:
@@ -107,7 +107,7 @@ public final class C0602 {
         L4a:
             if (r7 < 0) goto L5d
             if (r10 == 0) goto L5e
-            long r4 = r8.f1694
+            long r4 = r8.f1695
             r6 = 32
             long r4 = r4 >> r6
             int r4 = (int) r4
@@ -119,9 +119,9 @@ public final class C0602 {
         L5d:
             r1 = 0
         L5e:
-            r8.f1693 = r1
+            r8.f1694 = r1
             return r8
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.layout.C0602.m1365(androidx.compose.foundation.layout.飘花落叶言子世苏哲兰楪, boolean, int, int, int, int):androidx.compose.foundation.layout.飘花落叶言子世苏哲楪兰");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.layout.C0602.m1375(androidx.compose.foundation.layout.飘花落叶言子世苏哲兰楪, boolean, int, int, int, int):androidx.compose.foundation.layout.飘花落叶言子世苏哲楪兰");
     }
 }

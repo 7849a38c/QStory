@@ -15,7 +15,7 @@ import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum MethodInvocation {
     VIRTUAL(182, 5, 182, 5),
@@ -31,7 +31,7 @@ public enum MethodInvocation {
     private final int legacyOpcode;
     private final int opcode;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class HandleInvocation extends StackManipulation.AbstractBase {
         private static final String METHOD_HANDLE = "java/lang/invoke/MethodHandle";
@@ -69,11 +69,11 @@ public enum MethodInvocation {
         }
 
         public int hashCode() {
-            return this.type.hashCode() + AbstractC2442.m4558(this.methodDescription, getClass().hashCode() * 31, 31);
+            return this.type.hashCode() + AbstractC2442.m4568(this.methodDescription, getClass().hashCode() * 31, 31);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum HandleType {
         EXACT("invokeExact"),
         REGULAR("invoke");
@@ -89,7 +89,7 @@ public enum MethodInvocation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum IllegalInvocation implements WithImplicitInvocationTargetType {
         INSTANCE;
 
@@ -124,7 +124,7 @@ public enum MethodInvocation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class OfGenericMethod implements WithImplicitInvocationTargetType {
         private final WithImplicitInvocationTargetType invocation;
@@ -161,7 +161,7 @@ public enum MethodInvocation {
         }
 
         public int hashCode() {
-            return this.invocation.hashCode() + AbstractC2442.m4574(this.targetType, getClass().hashCode() * 31, 31);
+            return this.invocation.hashCode() + AbstractC2442.m4584(this.targetType, getClass().hashCode() * 31, 31);
         }
 
         @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -185,7 +185,7 @@ public enum MethodInvocation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface WithImplicitInvocationTargetType extends StackManipulation {
         StackManipulation dynamic(String str, TypeDescription typeDescription, List<? extends TypeDescription> list, List<? extends JavaConstant> list2);
 
@@ -236,7 +236,7 @@ public enum MethodInvocation {
         return invoke((MethodDescription.InDefinedShape) new MethodDescription.Latent(JavaType.METHOD_HANDLES.getTypeStub(), new MethodDescription.Token("lookup", 9, JavaType.METHOD_HANDLES_LOOKUP.getTypeStub().asGenericType())));
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class Invocation extends StackManipulation.AbstractBase implements WithImplicitInvocationTargetType {
         private final MethodDescription.InDefinedShape methodDescription;
@@ -271,7 +271,7 @@ public enum MethodInvocation {
         }
 
         public int hashCode() {
-            return MethodInvocation.this.hashCode() + AbstractC2442.m4558(this.methodDescription, AbstractC2442.m4574(this.typeDescription, getClass().hashCode() * 31, 31), 31);
+            return MethodInvocation.this.hashCode() + AbstractC2442.m4568(this.methodDescription, AbstractC2442.m4584(this.typeDescription, getClass().hashCode() * 31, 31), 31);
         }
 
         @Override // net.bytebuddy.implementation.bytecode.member.MethodInvocation.WithImplicitInvocationTargetType

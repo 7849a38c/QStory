@@ -1,10 +1,10 @@
 package bsh.classpath;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
-import bsh.C2659;
+import bsh.C2633;
+import bsh.C2660;
 import bsh.ClassPathException;
-import bsh.InterfaceC2656;
+import bsh.InterfaceC2657;
 import bsh.Interpreter;
 import bsh.UtilEvalError;
 import java.io.PrintStream;
@@ -15,49 +15,49 @@ import java.net.URL;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.concurrent.ConcurrentHashMap;
-import p007.AbstractC6136;
-import p138.C7528;
+import p009.AbstractC6183;
+import p138.C7529;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class ClassManagerImpl extends C2659 {
+public class ClassManagerImpl extends C2660 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public C2606 f7785;
+    public C2607 f7787;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public C2609 f7788;
+    public C2610 f7790;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public C2609 f7790;
+    public C2610 f7792;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public boolean f7791;
+    public boolean f7793;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final ConcurrentHashMap.KeySetView f7789 = ConcurrentHashMap.newKeySet();
+    public final ConcurrentHashMap.KeySetView f7791 = ConcurrentHashMap.newKeySet();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final ReferenceQueue f7786 = new ReferenceQueue();
+    public final ReferenceQueue f7788 = new ReferenceQueue();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final ConcurrentHashMap f7787 = new ConcurrentHashMap();
+    public final ConcurrentHashMap f7789 = new ConcurrentHashMap();
 
     public ClassManagerImpl() {
-        mo5092();
+        mo5137();
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void mo5088() {
+    public final void mo5133() {
         ArrayList arrayList = new ArrayList();
-        ConcurrentHashMap.KeySetView<WeakReference> keySetView = this.f7789;
+        ConcurrentHashMap.KeySetView<WeakReference> keySetView = this.f7791;
         for (WeakReference weakReference : keySetView) {
-            InterfaceC2656 interfaceC2656 = (InterfaceC2656) weakReference.get();
-            if (interfaceC2656 == null) {
+            InterfaceC2657 interfaceC2657 = (InterfaceC2657) weakReference.get();
+            if (interfaceC2657 == null) {
                 arrayList.add(weakReference);
             } else {
-                interfaceC2656.classLoaderChanged();
+                interfaceC2657.classLoaderChanged();
             }
         }
         Iterator it = arrayList.iterator();
@@ -66,21 +66,21 @@ public class ClassManagerImpl extends C2659 {
         }
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Class mo5089(String str) {
+    public final Class mo5134(String str) {
         ClassLoader classLoader;
-        C2606 c2606;
-        Class<?> clsLoadClass = (Class) this.f7960.get(str);
+        C2607 c2607;
+        Class<?> clsLoadClass = (Class) this.f7962.get(str);
         if (clsLoadClass != null) {
             return clsLoadClass;
         }
-        if (this.f7959.contains(str)) {
+        if (this.f7961.contains(str)) {
             Interpreter.debug("absoluteNonClass list hit: ", str);
             return null;
         }
         Interpreter.debug("Trying to load class: ", str);
-        ClassLoader classLoader2 = (ClassLoader) this.f7787.get(str);
+        ClassLoader classLoader2 = (ClassLoader) this.f7789.get(str);
         if (classLoader2 != null) {
             try {
                 clsLoadClass = classLoader2.loadClass(str);
@@ -95,13 +95,13 @@ public class ClassManagerImpl extends C2659 {
             } catch (ClassNotFoundException | NoClassDefFoundError unused) {
             }
         }
-        if (clsLoadClass == null && (c2606 = this.f7785) != null) {
+        if (clsLoadClass == null && (c2607 = this.f7787) != null) {
             try {
-                clsLoadClass = c2606.loadClass(str);
+                clsLoadClass = c2607.loadClass(str);
             } catch (ClassNotFoundException unused2) {
             }
         }
-        if (clsLoadClass == null && (classLoader = this.f7963) != null) {
+        if (clsLoadClass == null && (classLoader = this.f7965) != null) {
             try {
                 clsLoadClass = classLoader.loadClass(str);
             } catch (ClassNotFoundException unused3) {
@@ -122,24 +122,24 @@ public class ClassManagerImpl extends C2659 {
             } catch (ClassNotFoundException unused5) {
             } catch (NoClassDefFoundError e2) {
                 PrintStream printStream = System.err;
-                StringBuilder sbM11550 = AbstractC6136.m11550("The class named '", str, "' could not be found, either because it no longer exists or it is not contained in the class file of the same name. Caused by: ");
-                sbM11550.append(e2.getMessage());
-                printStream.println(sbM11550.toString());
+                StringBuilder sbM11585 = AbstractC6183.m11585("The class named '", str, "' could not be found, either because it no longer exists or it is not contained in the class file of the same name. Caused by: ");
+                sbM11585.append(e2.getMessage());
+                printStream.println(sbM11585.toString());
             }
         }
         if (clsLoadClass == null) {
-            clsLoadClass = m5326(str);
+            clsLoadClass = m5371(str);
         }
-        m5325(clsLoadClass, str);
+        m5370(clsLoadClass, str);
         return clsLoadClass;
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void mo5090(InterfaceC2656 interfaceC2656) {
-        ReferenceQueue referenceQueue = this.f7786;
-        WeakReference weakReference = new WeakReference(interfaceC2656, referenceQueue);
-        ConcurrentHashMap.KeySetView keySetView = this.f7789;
+    public final void mo5135(InterfaceC2657 interfaceC2657) {
+        ReferenceQueue referenceQueue = this.f7788;
+        WeakReference weakReference = new WeakReference(interfaceC2657, referenceQueue);
+        ConcurrentHashMap.KeySetView keySetView = this.f7791;
         keySetView.add(weakReference);
         while (true) {
             Reference referencePoll = referenceQueue.poll();
@@ -153,136 +153,136 @@ public class ClassManagerImpl extends C2659 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final C2609 m5091() {
-        C2609 c2609 = this.f7788;
-        if (c2609 != null) {
-            return c2609;
+    public final C2610 m5136() {
+        C2610 c2610 = this.f7790;
+        if (c2610 != null) {
+            return c2610;
         }
-        C2609 c26092 = new C2609("BeanShell Full Class Path");
-        this.f7788 = c26092;
-        c26092.m5107(C2609.m5104());
+        C2610 c26102 = new C2610("BeanShell Full Class Path");
+        this.f7790 = c26102;
+        c26102.m5152(C2610.m5149());
         try {
-            this.f7788.m5107(C2609.m5101());
+            this.f7790.m5152(C2610.m5146());
         } catch (ClassPathException unused) {
             System.err.println("Warning: can't get boot class path");
         }
-        this.f7788.m5107(this.f7790);
-        return this.f7788;
+        this.f7790.m5152(this.f7792);
+        return this.f7790;
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void mo5092() {
-        this.f7790 = new C2609("baseClassPath");
-        this.f7785 = null;
-        this.f7787.clear();
-        ClassLoader classLoader = this.f7963;
+    public final void mo5137() {
+        this.f7792 = new C2610("baseClassPath");
+        this.f7787 = null;
+        this.f7789.clear();
+        ClassLoader classLoader = this.f7965;
         if (classLoader == null) {
             classLoader = getClass().getClassLoader();
         }
-        this.f7961 = new C7528(classLoader);
-        mo5088();
+        this.f7963 = new C7529(classLoader);
+        mo5133();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final void m5093(String[] strArr) throws ClassPathException {
-        m5324();
-        if (this.f7785 == null) {
-            C2609 c2609 = this.f7790;
-            c2609.getClass();
+    public final void m5138(String[] strArr) throws ClassPathException {
+        m5369();
+        if (this.f7787 == null) {
+            C2610 c2610 = this.f7792;
+            c2610.getClass();
             ArrayList arrayList = new ArrayList();
-            c2609.f7812.forEach(new C2605(arrayList, 3));
-            arrayList.addAll(c2609.f7813);
-            this.f7785 = new C2606(this, (URL[]) arrayList.toArray(new URL[0]));
+            c2610.f7814.forEach(new C2606(arrayList, 3));
+            arrayList.addAll(c2610.f7815);
+            this.f7787 = new C2607(this, (URL[]) arrayList.toArray(new URL[0]));
         }
         DiscreteFilesClassLoader$ClassSourceMap discreteFilesClassLoader$ClassSourceMap = new DiscreteFilesClassLoader$ClassSourceMap();
         for (String str : strArr) {
-            AbstractC2607 abstractC2607M5106 = this.f7790.m5106(str);
-            if (abstractC2607M5106 == null) {
-                C2609.m5104().m5108(true);
-                abstractC2607M5106 = C2609.m5104().m5106(str);
+            AbstractC2608 abstractC2608M5151 = this.f7792.m5151(str);
+            if (abstractC2608M5151 == null) {
+                C2610.m5149().m5153(true);
+                abstractC2608M5151 = C2610.m5149().m5151(str);
             }
-            if (abstractC2607M5106 == null) {
-                throw new ClassPathException(AbstractC0053.m152("Nothing known about class: ", str));
+            if (abstractC2608M5151 == null) {
+                throw new ClassPathException(AbstractC0053.m157("Nothing known about class: ", str));
             }
-            if (abstractC2607M5106 instanceof C2612) {
-                throw new ClassPathException("Cannot reload class: " + str + " from source: " + abstractC2607M5106);
+            if (abstractC2608M5151 instanceof C2613) {
+                throw new ClassPathException("Cannot reload class: " + str + " from source: " + abstractC2608M5151);
             }
-            discreteFilesClassLoader$ClassSourceMap.put(str, abstractC2607M5106);
+            discreteFilesClassLoader$ClassSourceMap.put(str, abstractC2608M5151);
         }
-        C2610 c2610 = new C2610(this, new URL[0]);
-        c2610.f7818 = discreteFilesClassLoader$ClassSourceMap;
-        C2610.f7817 = c2610;
+        C2611 c2611 = new C2611(this, new URL[0]);
+        c2611.f7820 = discreteFilesClassLoader$ClassSourceMap;
+        C2611.f7819 = c2611;
         Iterator<String> it = discreteFilesClassLoader$ClassSourceMap.keySet().iterator();
         while (it.hasNext()) {
-            this.f7787.put(it.next(), C2610.f7817);
+            this.f7789.put(it.next(), C2611.f7819);
         }
-        mo5088();
+        mo5133();
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void mo5094() throws UtilEvalError {
+    public final void mo5139() throws UtilEvalError {
         try {
-            m5091().m5108(true);
-            mo5097("");
-            this.f7791 = true;
+            m5136().m5153(true);
+            mo5142("");
+            this.f7793 = true;
         } catch (ClassPathException e) {
             throw new UtilEvalError("Error importing classpath " + e, e);
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final Class mo5095(String str, byte[] bArr) {
-        C2609 c2609 = this.f7790;
-        C2611 c2611 = new C2611(1);
-        c2611.f7800 = bArr;
-        c2609.f7810.put(str, c2611);
+    public final Class mo5140(String str, byte[] bArr) {
+        C2610 c2610 = this.f7792;
+        C2612 c2612 = new C2612(1);
+        c2612.f7802 = bArr;
+        c2610.f7812.put(str, c2612);
         try {
-            m5093(new String[]{str});
-            return mo5089(str);
+            m5138(new String[]{str});
+            return mo5134(str);
         } catch (ClassPathException e) {
-            C2632.m5293("defineClass: ", e);
+            C2633.m5338("defineClass: ", e);
             return null;
         }
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final boolean mo5096() {
-        return this.f7791;
+    public final boolean mo5141() {
+        return this.f7793;
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final String mo5097(String str) throws ClassPathException {
-        C2609 c2609M5091 = m5091();
+    public final String mo5142(String str) throws ClassPathException {
+        C2610 c2610M5136 = m5136();
         int i = 1;
-        c2609M5091.m5108(true);
-        if (c2609M5091.f7816 == null) {
+        c2610M5136.m5153(true);
+        if (c2610M5136.f7818 == null) {
             BshClassPath$UnqualifiedNameTable bshClassPath$UnqualifiedNameTable = new BshClassPath$UnqualifiedNameTable();
-            c2609M5091.f7812.forEach(new C2605(bshClassPath$UnqualifiedNameTable, i));
-            c2609M5091.f7810.keySet().forEach(new C2605(bshClassPath$UnqualifiedNameTable, 2));
-            c2609M5091.f7816 = bshClassPath$UnqualifiedNameTable;
+            c2610M5136.f7814.forEach(new C2606(bshClassPath$UnqualifiedNameTable, i));
+            c2610M5136.f7812.keySet().forEach(new C2606(bshClassPath$UnqualifiedNameTable, 2));
+            c2610M5136.f7818 = bshClassPath$UnqualifiedNameTable;
         }
-        C2608 c2608 = c2609M5091.f7816.get(str);
-        if (c2608 == null) {
+        C2609 c2609 = c2610M5136.f7818.get(str);
+        if (c2609 == null) {
             return null;
         }
-        ArrayList arrayList = c2608.f7801;
+        ArrayList arrayList = c2609.f7803;
         if (arrayList.size() == 1) {
             return (String) arrayList.get(0);
         }
         throw new ClassPathException("Ambiguous class names: " + arrayList);
     }
 
-    @Override // bsh.C2659
+    @Override // bsh.C2660
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final URL mo5098(String str) {
-        C2606 c2606 = this.f7785;
-        URL resource = c2606 != null ? c2606.getResource(str.substring(1)) : null;
-        return resource == null ? super.mo5098(str) : resource;
+    public final URL mo5143(String str) {
+        C2607 c2607 = this.f7787;
+        URL resource = c2607 != null ? c2607.getResource(str.substring(1)) : null;
+        return resource == null ? super.mo5143(str) : resource;
     }
 }

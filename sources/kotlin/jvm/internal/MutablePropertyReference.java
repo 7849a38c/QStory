@@ -1,20 +1,20 @@
 package kotlin.jvm.internal;
 
-import kotlin.reflect.InterfaceC5105;
 import kotlin.reflect.InterfaceC5106;
-import kotlin.reflect.InterfaceC5108;
+import kotlin.reflect.InterfaceC5107;
+import kotlin.reflect.InterfaceC5109;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class MutablePropertyReference extends PropertyReference implements InterfaceC5106 {
+public abstract class MutablePropertyReference extends PropertyReference implements InterfaceC5107 {
     public MutablePropertyReference() {
     }
 
-    @Override // kotlin.jvm.internal.PropertyReference, kotlin.reflect.InterfaceC5087
-    public abstract /* synthetic */ InterfaceC5105 getGetter();
+    @Override // kotlin.jvm.internal.PropertyReference, kotlin.reflect.InterfaceC5088
+    public abstract /* synthetic */ InterfaceC5106 getGetter();
 
-    @Override // kotlin.reflect.InterfaceC5106
-    public abstract /* synthetic */ InterfaceC5108 getSetter();
+    @Override // kotlin.reflect.InterfaceC5107
+    public abstract /* synthetic */ InterfaceC5109 getSetter();
 
     public MutablePropertyReference(Object obj) {
         super(obj);

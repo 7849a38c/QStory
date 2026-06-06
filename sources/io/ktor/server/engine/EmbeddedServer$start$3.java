@@ -1,43 +1,43 @@
 package io.ktor.server.engine;
 
-import io.ktor.server.cio.C4080;
+import io.ktor.server.cio.C4081;
 import java.util.Locale;
-import kotlin.AbstractC5184;
-import kotlin.C5175;
+import kotlin.AbstractC5185;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import kotlin.text.AbstractC5143;
-import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
-import p252.AbstractC8185;
-import p400.InterfaceC9156;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.text.AbstractC5144;
+import kotlinx.coroutines.InterfaceC5401;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
+import p252.AbstractC8186;
+import p398.InterfaceC9141;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.ktor.server.engine.EmbeddedServer$start$3", f = "EmbeddedServerJvm.kt", l = {285}, m = "invokeSuspend")
+@InterfaceC6862(c = "io.ktor.server.engine.EmbeddedServer$start$3", f = "EmbeddedServerJvm.kt", l = {285}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 0, 0})
-final class EmbeddedServer$start$3 extends SuspendLambda implements InterfaceC6553 {
+final class EmbeddedServer$start$3 extends SuspendLambda implements InterfaceC6554 {
     int label;
-    final /* synthetic */ C4101 this$0;
+    final /* synthetic */ C4102 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public EmbeddedServer$start$3(C4101 c4101, InterfaceC4356<? super EmbeddedServer$start$3> interfaceC4356) {
-        super(2, interfaceC4356);
-        this.this$0 = c4101;
+    public EmbeddedServer$start$3(C4102 c4102, InterfaceC4357<? super EmbeddedServer$start$3> interfaceC4357) {
+        super(2, interfaceC4357);
+        this.this$0 = c4102;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        return new EmbeddedServer$start$3(this.this$0, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        return new EmbeddedServer$start$3(this.this$0, interfaceC4357);
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((EmbeddedServer$start$3) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC5401 interfaceC5401, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((EmbeddedServer$start$3) create(interfaceC5401, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -45,39 +45,39 @@ final class EmbeddedServer$start$3 extends SuspendLambda implements InterfaceC65
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         int i = this.label;
         if (i == 0) {
-            AbstractC5184.m10206(obj);
-            C4080 c4080 = this.this$0.f12454;
+            AbstractC5185.m10210(obj);
+            C4081 c4081 = this.this$0.f12458;
             this.label = 1;
-            obj = c4080.f12424.m10570(this);
+            obj = c4081.f12428.m10573(this);
             if (obj == coroutineSingletons) {
                 return coroutineSingletons;
             }
         } else {
             if (i != 1) {
-                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
+                C5925.m11311("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
-            AbstractC5184.m10206(obj);
+            AbstractC5185.m10210(obj);
         }
-        C4101 c4101 = this.this$0;
-        for (InterfaceC4104 interfaceC4104 : (Iterable) obj) {
-            String strMo8510 = interfaceC4104.mo8510();
-            String str = AbstractC8185.f22558;
-            strMo8510.getClass();
-            if (AbstractC5143.m10171(AbstractC8185.f22558, "windows", false) && strMo8510.equals("0.0.0.0")) {
-                strMo8510 = "127.0.0.1";
+        C4102 c4102 = this.this$0;
+        for (InterfaceC4105 interfaceC4105 : (Iterable) obj) {
+            String strMo8500 = interfaceC4105.mo8500();
+            String str = AbstractC8186.f22557;
+            strMo8500.getClass();
+            if (AbstractC5144.m10176(AbstractC8186.f22557, "windows", false) && strMo8500.equals("0.0.0.0")) {
+                strMo8500 = "127.0.0.1";
             }
-            InterfaceC9156 interfaceC9156 = c4101.f12451.f12433;
+            InterfaceC9141 interfaceC9141 = c4102.f12455.f12437;
             StringBuilder sb = new StringBuilder("Responding at ");
-            String lowerCase = interfaceC4104.getType().f12473.toLowerCase(Locale.ROOT);
+            String lowerCase = interfaceC4105.getType().f12477.toLowerCase(Locale.ROOT);
             lowerCase.getClass();
             sb.append(lowerCase);
             sb.append("://");
-            sb.append(strMo8510);
+            sb.append(strMo8500);
             sb.append(':');
-            sb.append(interfaceC4104.mo8511());
-            interfaceC9156.info(sb.toString());
+            sb.append(interfaceC4105.mo8501());
+            interfaceC9141.info(sb.toString());
         }
-        return C5175.f14739;
+        return C5176.f14739;
     }
 }

@@ -1,93 +1,43 @@
 package com.google.android.flexbox;
 
-import androidx.activity.AbstractC0053;
-import androidx.recyclerview.widget.AbstractC2457;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.view.ViewGroup;
+import com.google.android.flexbox.FlexboxLayoutManager;
 
-/* JADX INFO: renamed from: com.google.android.flexbox.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.flexbox.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3083 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public boolean f9917;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public boolean f9918;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public int f9919 = 0;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f9920;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f9921;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public int f9922;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final /* synthetic */ FlexboxLayoutManager f9923;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public boolean f9924;
-
-    public C3083(FlexboxLayoutManager flexboxLayoutManager) {
-        this.f9923 = flexboxLayoutManager;
+public final class C3083 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final Object createFromParcel(Parcel parcel) {
+        FlexboxLayoutManager.LayoutParams layoutParams = new FlexboxLayoutManager.LayoutParams(-2, -2);
+        layoutParams.f9888 = 0.0f;
+        layoutParams.f9891 = 1.0f;
+        layoutParams.f9892 = -1;
+        layoutParams.f9889 = -1.0f;
+        layoutParams.f9886 = 16777215;
+        layoutParams.f9885 = 16777215;
+        layoutParams.f9888 = parcel.readFloat();
+        layoutParams.f9891 = parcel.readFloat();
+        layoutParams.f9892 = parcel.readInt();
+        layoutParams.f9889 = parcel.readFloat();
+        layoutParams.f9890 = parcel.readInt();
+        layoutParams.f9887 = parcel.readInt();
+        layoutParams.f9886 = parcel.readInt();
+        layoutParams.f9885 = parcel.readInt();
+        layoutParams.f9884 = parcel.readByte() != 0;
+        ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin = parcel.readInt();
+        ((ViewGroup.MarginLayoutParams) layoutParams).leftMargin = parcel.readInt();
+        ((ViewGroup.MarginLayoutParams) layoutParams).rightMargin = parcel.readInt();
+        ((ViewGroup.MarginLayoutParams) layoutParams).topMargin = parcel.readInt();
+        ((ViewGroup.MarginLayoutParams) layoutParams).height = parcel.readInt();
+        ((ViewGroup.MarginLayoutParams) layoutParams).width = parcel.readInt();
+        return layoutParams;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m6999(C3083 c3083) {
-        c3083.f9922 = -1;
-        c3083.f9921 = -1;
-        c3083.f9920 = Integer.MIN_VALUE;
-        c3083.f9917 = false;
-        c3083.f9924 = false;
-        FlexboxLayoutManager flexboxLayoutManager = c3083.f9923;
-        boolean zMo6952 = flexboxLayoutManager.mo6952();
-        int i = flexboxLayoutManager.f9871;
-        if (zMo6952) {
-            if (i == 0) {
-                c3083.f9918 = flexboxLayoutManager.f9872 == 1;
-                return;
-            } else {
-                c3083.f9918 = i == 2;
-                return;
-            }
-        }
-        if (i == 0) {
-            c3083.f9918 = flexboxLayoutManager.f9872 == 3;
-        } else {
-            c3083.f9918 = i == 2;
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m7000(C3083 c3083) {
-        FlexboxLayoutManager flexboxLayoutManager = c3083.f9923;
-        if (!flexboxLayoutManager.mo6952() && flexboxLayoutManager.f9868) {
-            c3083.f9920 = c3083.f9918 ? flexboxLayoutManager.f9858.mo4834() : flexboxLayoutManager.f7580 - flexboxLayoutManager.f9858.mo4835();
-            return;
-        }
-        boolean z = c3083.f9918;
-        AbstractC2457 abstractC2457 = flexboxLayoutManager.f9858;
-        c3083.f9920 = z ? abstractC2457.mo4834() : abstractC2457.mo4835();
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("AnchorInfo{mPosition=");
-        sb.append(this.f9922);
-        sb.append(", mFlexLinePosition=");
-        sb.append(this.f9921);
-        sb.append(", mCoordinate=");
-        sb.append(this.f9920);
-        sb.append(", mPerpendicularCoordinate=");
-        sb.append(this.f9919);
-        sb.append(", mLayoutFromEnd=");
-        sb.append(this.f9918);
-        sb.append(", mValid=");
-        sb.append(this.f9917);
-        sb.append(", mAssignedFromSavedState=");
-        return AbstractC0053.m150(sb, this.f9924, '}');
+    @Override // android.os.Parcelable.Creator
+    public final Object[] newArray(int i) {
+        return new FlexboxLayoutManager.LayoutParams[i];
     }
 }

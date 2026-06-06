@@ -1,7 +1,7 @@
 package com.android.dx.ssa;
 
 import androidx.collection.C0276;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.code.LocalItem;
 import com.android.dx.rop.code.RegisterSpec;
@@ -9,13 +9,13 @@ import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.Rop;
 import com.android.dx.util.ToHuman;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class SsaInsn implements ToHuman, Cloneable {
     private final SsaBasicBlock block;
     private RegisterSpec result;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Visitor {
         void visitMoveInsn(NormalSsaInsn normalSsaInsn);
 
@@ -26,7 +26,7 @@ public abstract class SsaInsn implements ToHuman, Cloneable {
 
     public SsaInsn(RegisterSpec registerSpec, SsaBasicBlock ssaBasicBlock) {
         if (ssaBasicBlock == null) {
-            C2632.m5298("block == null");
+            C2633.m5343("block == null");
             throw null;
         }
         this.block = ssaBasicBlock;
@@ -50,11 +50,11 @@ public abstract class SsaInsn implements ToHuman, Cloneable {
 
     @Override // 
     /* JADX INFO: renamed from: clone */
-    public SsaInsn mo6367clone() {
+    public SsaInsn mo6425clone() {
         try {
             return (SsaInsn) super.clone();
         } catch (CloneNotSupportedException e) {
-            C0276.m847("unexpected", e);
+            C0276.m848("unexpected", e);
             return null;
         }
     }
@@ -115,7 +115,7 @@ public abstract class SsaInsn implements ToHuman, Cloneable {
         if (registerSpec != null) {
             this.result = registerSpec;
         } else {
-            C2632.m5298("result == null");
+            C2633.m5343("result == null");
         }
     }
 

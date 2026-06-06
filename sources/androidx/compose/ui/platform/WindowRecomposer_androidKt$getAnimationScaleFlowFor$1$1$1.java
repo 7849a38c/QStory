@@ -3,23 +3,23 @@ package androidx.compose.ui.platform;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.net.Uri;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import kotlinx.coroutines.channels.InterfaceC5206;
-import kotlinx.coroutines.flow.InterfaceC5317;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import kotlinx.coroutines.channels.InterfaceC5207;
+import kotlinx.coroutines.flow.InterfaceC5318;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.ui.platform.WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1", f = "WindowRecomposer.android.kt", l = {119, 121}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.ui.platform.WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1", f = "WindowRecomposer.android.kt", l = {119, 121}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0010\u0007\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u0002*\b\u0012\u0004\u0012\u00020\u00010\u0000H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;", "", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends SuspendLambda implements InterfaceC6553 {
+final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends SuspendLambda implements InterfaceC6554 {
     final /* synthetic */ Uri $animationScaleUri;
     final /* synthetic */ Context $applicationContext;
-    final /* synthetic */ InterfaceC5206 $channel;
+    final /* synthetic */ InterfaceC5207 $channel;
     final /* synthetic */ C1842 $contentObserver;
     final /* synthetic */ ContentResolver $resolver;
     private /* synthetic */ Object L$0;
@@ -27,25 +27,25 @@ final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends Su
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1(ContentResolver contentResolver, Uri uri, C1842 c1842, InterfaceC5206 interfaceC5206, Context context, InterfaceC4356<? super WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1> interfaceC4356) {
-        super(2, interfaceC4356);
+    public WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1(ContentResolver contentResolver, Uri uri, C1842 c1842, InterfaceC5207 interfaceC5207, Context context, InterfaceC4357<? super WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1> interfaceC4357) {
+        super(2, interfaceC4357);
         this.$resolver = contentResolver;
         this.$animationScaleUri = uri;
         this.$contentObserver = c1842;
-        this.$channel = interfaceC5206;
+        this.$channel = interfaceC5207;
         this.$applicationContext = context;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 windowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 = new WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1(this.$resolver, this.$animationScaleUri, this.$contentObserver, this.$channel, this.$applicationContext, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 windowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 = new WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1(this.$resolver, this.$animationScaleUri, this.$contentObserver, this.$channel, this.$applicationContext, interfaceC4357);
         windowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1.L$0 = obj;
         return windowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC5317 interfaceC5317, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1) create(interfaceC5317, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC5318 interfaceC5318, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1) create(interfaceC5318, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:25:0x0084, code lost:
@@ -73,10 +73,10 @@ final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends Su
             if (r1 == r3) goto L23
             if (r1 != r2) goto L1c
             java.lang.Object r1 = r8.L$1
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r1 = (kotlinx.coroutines.channels.InterfaceC5211) r1
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r1 = (kotlinx.coroutines.channels.InterfaceC5212) r1
             java.lang.Object r4 = r8.L$0
-            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.flow.InterfaceC5317) r4
-            kotlin.AbstractC5184.m10206(r9)     // Catch: java.lang.Throwable -> L19
+            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.flow.InterfaceC5318) r4
+            kotlin.AbstractC5185.m10210(r9)     // Catch: java.lang.Throwable -> L19
         L17:
             r9 = r4
             goto L46
@@ -85,20 +85,20 @@ final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends Su
             goto L91
         L1c:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r8)
             r8 = 0
             return r8
         L23:
             java.lang.Object r1 = r8.L$1
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r1 = (kotlinx.coroutines.channels.InterfaceC5211) r1
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r1 = (kotlinx.coroutines.channels.InterfaceC5212) r1
             java.lang.Object r4 = r8.L$0
-            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.flow.InterfaceC5317) r4
-            kotlin.AbstractC5184.m10206(r9)     // Catch: java.lang.Throwable -> L19
+            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.flow.InterfaceC5318) r4
+            kotlin.AbstractC5185.m10210(r9)     // Catch: java.lang.Throwable -> L19
             goto L58
         L2f:
-            kotlin.AbstractC5184.m10206(r9)
+            kotlin.AbstractC5185.m10210(r9)
             java.lang.Object r9 = r8.L$0
-            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r9 = (kotlinx.coroutines.flow.InterfaceC5317) r9
+            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r9 = (kotlinx.coroutines.flow.InterfaceC5318) r9
             android.content.ContentResolver r1 = r8.$resolver
             android.net.Uri r4 = r8.$animationScaleUri
             r5 = 0
@@ -110,8 +110,8 @@ final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends Su
             r8.L$0 = r9     // Catch: java.lang.Throwable -> L19
             r8.L$1 = r1     // Catch: java.lang.Throwable -> L19
             r8.label = r3     // Catch: java.lang.Throwable -> L19
-            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r1 = (kotlinx.coroutines.channels.C5190) r1     // Catch: java.lang.Throwable -> L19
-            java.lang.Object r4 = r1.m10260(r8)     // Catch: java.lang.Throwable -> L19
+            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r1 = (kotlinx.coroutines.channels.C5191) r1     // Catch: java.lang.Throwable -> L19
+            java.lang.Object r4 = r1.m10264(r8)     // Catch: java.lang.Throwable -> L19
             if (r4 != r0) goto L55
             goto L86
         L55:
@@ -122,10 +122,10 @@ final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends Su
             java.lang.Boolean r9 = (java.lang.Boolean) r9     // Catch: java.lang.Throwable -> L19
             boolean r9 = r9.booleanValue()     // Catch: java.lang.Throwable -> L19
             if (r9 == 0) goto L87
-            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r1 = (kotlinx.coroutines.channels.C5190) r1     // Catch: java.lang.Throwable -> L19
-            r1.m10258()     // Catch: java.lang.Throwable -> L19
+            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r1 = (kotlinx.coroutines.channels.C5191) r1     // Catch: java.lang.Throwable -> L19
+            r1.m10262()     // Catch: java.lang.Throwable -> L19
             android.content.Context r9 = r8.$applicationContext     // Catch: java.lang.Throwable -> L19
-            androidx.collection.飘花落叶言子世兰楪苏哲 r5 = androidx.compose.ui.platform.AbstractC1838.f5339     // Catch: java.lang.Throwable -> L19
+            androidx.collection.飘花落叶言子世兰楪苏哲 r5 = androidx.compose.ui.platform.AbstractC1838.f5340     // Catch: java.lang.Throwable -> L19
             android.content.ContentResolver r9 = r9.getContentResolver()     // Catch: java.lang.Throwable -> L19
             java.lang.String r5 = "animator_duration_scale"
             r6 = 1065353216(0x3f800000, float:1.0)
@@ -143,7 +143,7 @@ final class WindowRecomposer_androidKt$getAnimationScaleFlowFor$1$1$1 extends Su
             android.content.ContentResolver r9 = r8.$resolver
             androidx.compose.ui.platform.飘花落叶言子兰世苏哲楪 r8 = r8.$contentObserver
             r9.unregisterContentObserver(r8)
-            kotlin.飘花落叶言子楪兰苏哲世 r8 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r8 = kotlin.C5176.f14739
             return r8
         L91:
             android.content.ContentResolver r0 = r8.$resolver

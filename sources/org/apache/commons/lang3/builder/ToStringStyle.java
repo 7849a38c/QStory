@@ -10,15 +10,15 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.WeakHashMap;
 import net.bytebuddy.pool.TypePool;
-import org.apache.commons.compress.archivers.zip.C5594;
-import org.apache.commons.lang3.AbstractC5691;
-import org.apache.commons.lang3.AbstractC5693;
+import org.apache.commons.compress.archivers.zip.C5595;
+import org.apache.commons.lang3.AbstractC5692;
 import org.apache.commons.lang3.AbstractC5694;
-import org.apache.commons.lang3.AbstractC5700;
+import org.apache.commons.lang3.AbstractC5695;
+import org.apache.commons.lang3.AbstractC5701;
 import org.apache.commons.lang3.ObjectUtils$Null;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ToStringStyle implements Serializable {
     private static final long serialVersionUID = -2587890625525655916L;
@@ -32,7 +32,7 @@ public abstract class ToStringStyle implements Serializable {
     public static final ToStringStyle SIMPLE_STYLE = new SimpleToStringStyle();
     public static final ToStringStyle NO_CLASS_NAME_STYLE = new NoClassNameToStringStyle();
     public static final ToStringStyle JSON_STYLE = new JsonToStringStyle();
-    private static final ThreadLocal<WeakHashMap<Object, Object>> REGISTRY = ThreadLocal.withInitial(new C5594(14));
+    private static final ThreadLocal<WeakHashMap<Object, Object>> REGISTRY = ThreadLocal.withInitial(new C5595(14));
     private boolean useFieldNames = true;
     private boolean useClassName = true;
     private boolean useIdentityHashCode = true;
@@ -51,7 +51,7 @@ public abstract class ToStringStyle implements Serializable {
     private String summaryObjectStartText = "<";
     private String summaryObjectEndText = ">";
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class DefaultToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -60,7 +60,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class MultiLineToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -76,7 +76,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class NoClassNameToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -90,7 +90,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class NoFieldNameToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -103,7 +103,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class ShortPrefixToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -117,7 +117,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class SimpleToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -191,7 +191,7 @@ public abstract class ToStringStyle implements Serializable {
     }
 
     public void appendCyclicObject(StringBuffer stringBuffer, String str, Object obj) {
-        ObjectUtils$Null objectUtils$Null = AbstractC5691.f15625;
+        ObjectUtils$Null objectUtils$Null = AbstractC5692.f15625;
         Objects.requireNonNull(obj, "object");
         String name = obj.getClass().getName();
         String hexString = Integer.toHexString(System.identityHashCode(obj));
@@ -242,7 +242,7 @@ public abstract class ToStringStyle implements Serializable {
         }
         register(obj);
         stringBuffer.append('@');
-        ObjectUtils$Null objectUtils$Null = AbstractC5691.f15625;
+        ObjectUtils$Null objectUtils$Null = AbstractC5692.f15625;
         stringBuffer.append(Integer.toHexString(System.identityHashCode(obj)));
     }
 
@@ -308,7 +308,7 @@ public abstract class ToStringStyle implements Serializable {
                     appendSummary(stringBuffer, str, (float[]) obj);
                 }
             } else if (!(obj instanceof boolean[])) {
-                ObjectUtils$Null objectUtils$Null = AbstractC5691.f15625;
+                ObjectUtils$Null objectUtils$Null = AbstractC5692.f15625;
                 if (obj != null && obj.getClass().isArray()) {
                     if (z) {
                         appendDetail(stringBuffer, str, (Object[]) obj);
@@ -411,12 +411,12 @@ public abstract class ToStringStyle implements Serializable {
     }
 
     public String getShortClassName(Class<?> cls) {
-        HashMap map = AbstractC5700.f15639;
+        HashMap map = AbstractC5701.f15639;
         if (cls == null) {
             return "";
         }
         String name = cls.getName();
-        if (AbstractC5694.m11002(name)) {
+        if (AbstractC5695.m11059(name)) {
             return "";
         }
         StringBuilder sb = new StringBuilder();
@@ -426,9 +426,9 @@ public abstract class ToStringStyle implements Serializable {
                 sb.append("[]");
             }
             if (name.charAt(0) == 'L' && name.charAt(name.length() - 1) == ';') {
-                name = AbstractC0053.m160(1, 1, name);
+                name = AbstractC0053.m161(1, 1, name);
             }
-            Map map2 = AbstractC5700.f15637;
+            Map map2 = AbstractC5701.f15637;
             if (map2.containsKey(name)) {
                 name = (String) map2.get(name);
             }
@@ -684,7 +684,7 @@ public abstract class ToStringStyle implements Serializable {
         this.useShortClassName = z;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class JsonToStringStyle extends ToStringStyle {
         private static final String FIELD_NAME_QUOTE = "\"";
         private static final long serialVersionUID = 1;
@@ -707,7 +707,7 @@ public abstract class ToStringStyle implements Serializable {
 
         private void appendValueAsString(StringBuffer stringBuffer, String str) {
             stringBuffer.append('\"');
-            stringBuffer.append(AbstractC5693.m11000(str));
+            stringBuffer.append(AbstractC5694.m11057(str));
             stringBuffer.append('\"');
         }
 
@@ -720,14 +720,14 @@ public abstract class ToStringStyle implements Serializable {
             if (str != null) {
                 return;
             }
-            C5919.m11247("Field names are mandatory when using JsonToStringStyle");
+            C5925.m11308("Field names are mandatory when using JsonToStringStyle");
         }
 
         private void checkIsFullDetail(Boolean bool) {
             if (isFullDetail(bool)) {
                 return;
             }
-            C5919.m11247("FullDetail must be true when using JsonToStringStyle");
+            C5925.m11308("FullDetail must be true when using JsonToStringStyle");
         }
 
         private boolean isJsonArray(String str) {
@@ -779,7 +779,7 @@ public abstract class ToStringStyle implements Serializable {
         @Override // org.apache.commons.lang3.builder.ToStringStyle
         public void appendFieldStart(StringBuffer stringBuffer, String str) {
             checkFieldName(str);
-            super.appendFieldStart(stringBuffer, FIELD_NAME_QUOTE + AbstractC5693.m11000(str) + FIELD_NAME_QUOTE);
+            super.appendFieldStart(stringBuffer, FIELD_NAME_QUOTE + AbstractC5694.m11057(str) + FIELD_NAME_QUOTE);
         }
 
         @Override // org.apache.commons.lang3.builder.ToStringStyle

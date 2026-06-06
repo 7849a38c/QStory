@@ -1,8 +1,8 @@
 package net.bytebuddy.jar.asm;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ByteVector {
     byte[] data;
@@ -16,7 +16,7 @@ public class ByteVector {
         int i2 = this.length;
         byte[] bArr = this.data;
         if (i2 > bArr.length) {
-            C5919.m11243("Internal error");
+            C5925.m11304("Internal error");
             return;
         }
         int length = bArr.length * 2;
@@ -39,7 +39,7 @@ public class ByteVector {
             i3++;
         }
         if (i4 > i2) {
-            C5919.m11249("UTF8 string too large");
+            C5925.m11310("UTF8 string too large");
             return null;
         }
         int i5 = this.length;
@@ -205,7 +205,7 @@ public class ByteVector {
     public ByteVector putUTF8(String str) {
         int length = str.length();
         if (length > 65535) {
-            C5919.m11249("UTF8 string too large");
+            C5925.m11310("UTF8 string too large");
             return null;
         }
         int i = this.length;

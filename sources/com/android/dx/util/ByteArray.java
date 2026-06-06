@@ -1,27 +1,27 @@
 package com.android.dx.util;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import java.io.DataInputStream;
 import java.io.InputStream;
 import java.util.Arrays;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ByteArray {
     private final byte[] bytes;
     private final int size;
     private final int start;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface GetCursor {
         int getCursor();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class MyDataInputStream extends DataInputStream {
         private final MyInputStream wrapped;
 
@@ -33,19 +33,19 @@ public final class ByteArray {
 
     public ByteArray(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C2632.m5298("bytes == null");
+            C2633.m5343("bytes == null");
             throw null;
         }
         if (i < 0) {
-            C5919.m11249("start < 0");
+            C5925.m11310("start < 0");
             throw null;
         }
         if (i2 < i) {
-            C5919.m11249("end < start");
+            C5925.m11310("end < start");
             throw null;
         }
         if (i2 > bArr.length) {
-            C5919.m11249("end > bytes.length");
+            C5925.m11310("end > bytes.length");
             throw null;
         }
         this.bytes = bArr;
@@ -55,7 +55,7 @@ public final class ByteArray {
 
     private void checkOffsets(int i, int i2) {
         if (i < 0 || i2 < i || i2 > this.size) {
-            C7546.m12747(AbstractC0053.m151(i, i2, "bad range: ", "..", "; actual size "), this.size);
+            C7547.m12776(AbstractC0053.m149(i, i2, "bad range: ", "..", "; actual size "), this.size);
         }
     }
 
@@ -79,7 +79,7 @@ public final class ByteArray {
         if (length >= i2) {
             System.arraycopy(this.bytes, this.start, bArr, i, i2);
         } else {
-            C7546.m12743("(out.length - offset) < size()");
+            C7547.m12772("(out.length - offset) < size()");
         }
     }
 
@@ -130,7 +130,7 @@ public final class ByteArray {
         return this.start + i;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class MyInputStream extends InputStream {
         private int cursor = 0;
         private int mark = 0;

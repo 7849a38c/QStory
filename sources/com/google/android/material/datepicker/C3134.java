@@ -1,59 +1,54 @@
 package com.google.android.material.datepicker;
 
-import androidx.fragment.app.AbstractComponentCallbacksC2338;
-import java.util.Iterator;
+import android.os.Parcel;
+import android.os.Parcelable;
 
-/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3134 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ AbstractComponentCallbacksC2338 f10321;
+public final class C3134 implements Parcelable.Creator {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f10322;
+    public final /* synthetic */ int f10325;
 
-    public /* synthetic */ C3134(int i, AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
-        this.f10322 = i;
-        this.f10321 = abstractComponentCallbacksC2338;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m7152(Object obj) {
-        int i = this.f10322;
-        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f10321;
-        switch (i) {
+    @Override // android.os.Parcelable.Creator
+    public final Object createFromParcel(Parcel parcel) {
+        switch (this.f10325) {
             case 0:
-                C3135 c3135 = (C3135) abstractComponentCallbacksC2338;
-                String strMo7113 = c3135.m7159().mo7113(c3135.m4431());
-                c3135.f10332.setContentDescription(c3135.m7159().mo7110(c3135.m4425()));
-                c3135.f10332.setText(strMo7113);
-                c3135.f10324.setEnabled(c3135.m7159().mo7108());
-                break;
+                return Month.m7115(parcel.readInt(), parcel.readInt());
+            case 1:
+                return new DateValidatorPointBackward(parcel.readLong());
+            case 2:
+                return new DateValidatorPointForward(parcel.readLong());
+            case 3:
+                RangeDateSelector rangeDateSelector = new RangeDateSelector();
+                rangeDateSelector.f10276 = null;
+                rangeDateSelector.f10277 = null;
+                rangeDateSelector.f10275 = null;
+                rangeDateSelector.f10274 = null;
+                rangeDateSelector.f10276 = (Long) parcel.readValue(Long.class.getClassLoader());
+                rangeDateSelector.f10277 = (Long) parcel.readValue(Long.class.getClassLoader());
+                return rangeDateSelector;
             default:
-                Iterator it = ((C3132) abstractComponentCallbacksC2338).f10276.iterator();
-                while (it.hasNext()) {
-                    ((C3134) it.next()).m7152(obj);
-                }
-                break;
+                SingleDateSelector singleDateSelector = new SingleDateSelector();
+                singleDateSelector.f10279 = (Long) parcel.readValue(Long.class.getClassLoader());
+                return singleDateSelector;
         }
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m7153() {
-        int i = this.f10322;
-        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f10321;
-        switch (i) {
+    @Override // android.os.Parcelable.Creator
+    public final Object[] newArray(int i) {
+        switch (this.f10325) {
             case 0:
-                ((C3135) abstractComponentCallbacksC2338).f10324.setEnabled(false);
-                break;
+                return new Month[i];
+            case 1:
+                return new DateValidatorPointBackward[i];
+            case 2:
+                return new DateValidatorPointForward[i];
+            case 3:
+                return new RangeDateSelector[i];
             default:
-                Iterator it = ((C3132) abstractComponentCallbacksC2338).f10276.iterator();
-                while (it.hasNext()) {
-                    ((C3134) it.next()).m7153();
-                }
-                break;
+                return new SingleDateSelector[i];
         }
     }
 }

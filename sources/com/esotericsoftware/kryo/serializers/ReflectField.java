@@ -12,13 +12,13 @@ import com.esotericsoftware.kryo.util.Generics;
 import com.esotericsoftware.kryo.util.Util;
 import java.lang.reflect.Field;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class ReflectField extends FieldSerializer.CachedField {
     final FieldSerializer fieldSerializer;
     final Generics.GenericType genericType;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class BooleanReflectField extends FieldSerializer.CachedField {
         public BooleanReflectField(Field field) {
             super(field);
@@ -31,7 +31,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setBoolean(obj2, field.getBoolean(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (boolean)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (boolean)", kryoException);
                 throw kryoException;
             }
         }
@@ -42,7 +42,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 this.field.setBoolean(obj, input.readBoolean());
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (boolean)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (boolean)", kryoException);
                 throw kryoException;
             }
         }
@@ -53,13 +53,13 @@ class ReflectField extends FieldSerializer.CachedField {
                 output.writeBoolean(this.field.getBoolean(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (boolean)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (boolean)", kryoException);
                 throw kryoException;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class ByteReflectField extends FieldSerializer.CachedField {
         public ByteReflectField(Field field) {
             super(field);
@@ -72,7 +72,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setByte(obj2, field.getByte(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (byte)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (byte)", kryoException);
                 throw kryoException;
             }
         }
@@ -83,7 +83,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 this.field.setByte(obj, input.readByte());
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (byte)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (byte)", kryoException);
                 throw kryoException;
             }
         }
@@ -94,13 +94,13 @@ class ReflectField extends FieldSerializer.CachedField {
                 output.writeByte(this.field.getByte(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (byte)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (byte)", kryoException);
                 throw kryoException;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class CharReflectField extends FieldSerializer.CachedField {
         public CharReflectField(Field field) {
             super(field);
@@ -113,7 +113,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setChar(obj2, field.getChar(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (char)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (char)", kryoException);
                 throw kryoException;
             }
         }
@@ -124,7 +124,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 this.field.setChar(obj, input.readChar());
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (char)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (char)", kryoException);
                 throw kryoException;
             }
         }
@@ -135,13 +135,13 @@ class ReflectField extends FieldSerializer.CachedField {
                 output.writeChar(this.field.getChar(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (char)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (char)", kryoException);
                 throw kryoException;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class DoubleReflectField extends FieldSerializer.CachedField {
         public DoubleReflectField(Field field) {
             super(field);
@@ -154,7 +154,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setDouble(obj2, field.getDouble(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (double)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (double)", kryoException);
                 throw kryoException;
             }
         }
@@ -165,7 +165,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 this.field.setDouble(obj, input.readDouble());
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (double)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (double)", kryoException);
                 throw kryoException;
             }
         }
@@ -176,13 +176,13 @@ class ReflectField extends FieldSerializer.CachedField {
                 output.writeDouble(this.field.getDouble(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (double)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (double)", kryoException);
                 throw kryoException;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class FloatReflectField extends FieldSerializer.CachedField {
         public FloatReflectField(Field field) {
             super(field);
@@ -195,7 +195,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setFloat(obj2, field.getFloat(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (float)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (float)", kryoException);
                 throw kryoException;
             }
         }
@@ -206,7 +206,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 this.field.setFloat(obj, input.readFloat());
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (float)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (float)", kryoException);
                 throw kryoException;
             }
         }
@@ -217,13 +217,13 @@ class ReflectField extends FieldSerializer.CachedField {
                 output.writeFloat(this.field.getFloat(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (float)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (float)", kryoException);
                 throw kryoException;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class IntReflectField extends FieldSerializer.CachedField {
         public IntReflectField(Field field) {
             super(field);
@@ -236,7 +236,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setInt(obj2, field.getInt(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (int)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (int)", kryoException);
                 throw kryoException;
             }
         }
@@ -253,7 +253,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 }
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (int)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (int)", kryoException);
                 throw kryoException;
             }
         }
@@ -270,13 +270,13 @@ class ReflectField extends FieldSerializer.CachedField {
                 }
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (int)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (int)", kryoException);
                 throw kryoException;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class LongReflectField extends FieldSerializer.CachedField {
         public LongReflectField(Field field) {
             super(field);
@@ -289,7 +289,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setLong(obj2, field.getLong(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (long)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (long)", kryoException);
                 throw kryoException;
             }
         }
@@ -306,7 +306,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 }
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (long)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (long)", kryoException);
                 throw kryoException;
             }
         }
@@ -323,13 +323,13 @@ class ReflectField extends FieldSerializer.CachedField {
                 }
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (long)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (long)", kryoException);
                 throw kryoException;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class ShortReflectField extends FieldSerializer.CachedField {
         public ShortReflectField(Field field) {
             super(field);
@@ -342,7 +342,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 field.setShort(obj2, field.getShort(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (short)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (short)", kryoException);
                 throw kryoException;
             }
         }
@@ -353,7 +353,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 this.field.setShort(obj, input.readShort());
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (short)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (short)", kryoException);
                 throw kryoException;
             }
         }
@@ -364,7 +364,7 @@ class ReflectField extends FieldSerializer.CachedField {
                 output.writeShort(this.field.getShort(obj));
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                AbstractC2442.m4551(new StringBuilder(), this.name, " (short)", kryoException);
+                AbstractC2442.m4561(new StringBuilder(), this.name, " (short)", kryoException);
                 throw kryoException;
             }
         }
@@ -384,7 +384,7 @@ class ReflectField extends FieldSerializer.CachedField {
             e.addTrace(this.name + " (" + this.fieldSerializer.type.getName() + ")");
             throw e;
         } catch (IllegalAccessException e2) {
-            C3073.m6911(this.name, this.fieldSerializer.type.getName(), e2);
+            C3074.m6898(this.name, this.fieldSerializer.type.getName(), e2);
         } catch (Throwable th) {
             KryoException kryoException = new KryoException(th);
             kryoException.addTrace(this.name + " (" + this.fieldSerializer.type.getName() + ")");
@@ -430,7 +430,7 @@ class ReflectField extends FieldSerializer.CachedField {
             e.addTrace(this.name + " (" + this.fieldSerializer.type.getName() + ")");
             throw e;
         } catch (IllegalAccessException e2) {
-            C3073.m6911(this.name, this.fieldSerializer.type.getName(), e2);
+            C3074.m6898(this.name, this.fieldSerializer.type.getName(), e2);
         } catch (Throwable th) {
             KryoException kryoException = new KryoException(th);
             kryoException.addTrace(this.name + " (" + this.fieldSerializer.type.getName() + ")");
@@ -487,7 +487,7 @@ class ReflectField extends FieldSerializer.CachedField {
             e.addTrace(this.name + " (" + obj.getClass().getName() + ")");
             throw e;
         } catch (IllegalAccessException e2) {
-            C3073.m6911(this.name, obj.getClass().getName(), e2);
+            C3074.m6898(this.name, obj.getClass().getName(), e2);
         } catch (StackOverflowError e3) {
             throw new KryoException("A StackOverflow occurred. The most likely cause is that your data has a circular reference resulting in infinite recursion. Try enabling references with Kryo.setReferences(true). If your data structure is really more than " + kryo.getDepth() + " levels deep then try increasing your Java stack size.", e3);
         } catch (Throwable th) {

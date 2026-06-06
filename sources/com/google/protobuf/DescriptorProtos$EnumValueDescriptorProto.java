@@ -1,20 +1,20 @@
 package com.google.protobuf;
 
 import androidx.profileinstaller.AbstractC2442;
-import com.google.protobuf.AbstractC3532;
+import com.google.protobuf.AbstractC3533;
 import com.google.protobuf.DescriptorProtos$EnumValueOptions;
 import com.google.protobuf.GeneratedMessage;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMessage implements InterfaceC3555 {
+public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMessage implements InterfaceC3556 {
     private static final DescriptorProtos$EnumValueDescriptorProto DEFAULT_INSTANCE;
     public static final int NAME_FIELD_NUMBER = 1;
     public static final int NUMBER_FIELD_NUMBER = 2;
     public static final int OPTIONS_FIELD_NUMBER = 3;
-    private static final InterfaceC3374 PARSER;
+    private static final InterfaceC3375 PARSER;
     private static final long serialVersionUID = 0;
     private int bitField0_;
     private byte memoizedIsInitialized;
@@ -23,9 +23,9 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
     private DescriptorProtos$EnumValueOptions options_;
 
     static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "EnumValueDescriptorProto");
+        AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "EnumValueDescriptorProto");
         DEFAULT_INSTANCE = new DescriptorProtos$EnumValueDescriptorProto();
-        PARSER = new C3556();
+        PARSER = new C3557();
     }
 
     private DescriptorProtos$EnumValueDescriptorProto() {
@@ -45,11 +45,11 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         return DEFAULT_INSTANCE;
     }
 
-    public static final C3662 getDescriptor() {
-        return AbstractC3669.f11430;
+    public static final C3663 getDescriptor() {
+        return AbstractC3670.f11435;
     }
 
-    public static C3267 newBuilder(DescriptorProtos$EnumValueDescriptorProto descriptorProtos$EnumValueDescriptorProto) {
+    public static C3268 newBuilder(DescriptorProtos$EnumValueDescriptorProto descriptorProtos$EnumValueDescriptorProto) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(descriptorProtos$EnumValueDescriptorProto);
     }
 
@@ -58,14 +58,14 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
     }
 
     public static DescriptorProtos$EnumValueDescriptorProto parseFrom(ByteBuffer byteBuffer) {
-        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
     }
 
-    public static InterfaceC3374 parser() {
+    public static InterfaceC3375 parser() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -86,12 +86,12 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         return false;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    public C3662 getDescriptorForType() {
-        return AbstractC3669.f11430;
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    public C3663 getDescriptorForType() {
+        return AbstractC3670.f11435;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
+    @Override // com.google.protobuf.InterfaceC3556
     public String getName() {
         Object obj = this.name_;
         if (obj instanceof String) {
@@ -105,7 +105,7 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         return stringUtf8;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
+    @Override // com.google.protobuf.InterfaceC3556
     public ByteString getNameBytes() {
         Object obj = this.name_;
         if (!(obj instanceof String)) {
@@ -116,29 +116,29 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         return byteStringCopyFromUtf8;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
+    @Override // com.google.protobuf.InterfaceC3556
     public int getNumber() {
         return this.number_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
+    @Override // com.google.protobuf.InterfaceC3556
     public DescriptorProtos$EnumValueOptions getOptions() {
         DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions = this.options_;
         return descriptorProtos$EnumValueOptions == null ? DescriptorProtos$EnumValueOptions.getDefaultInstance() : descriptorProtos$EnumValueOptions;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
-    public InterfaceC3553 getOptionsOrBuilder() {
+    @Override // com.google.protobuf.InterfaceC3556
+    public InterfaceC3554 getOptionsOrBuilder() {
         DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions = this.options_;
         return descriptorProtos$EnumValueOptions == null ? DescriptorProtos$EnumValueOptions.getDefaultInstance() : descriptorProtos$EnumValueOptions;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public InterfaceC3374 getParserForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public InterfaceC3375 getParserForType() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
     public int getSerializedSize() {
         int i = this.memoizedSize;
         if (i != -1) {
@@ -146,32 +146,32 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         }
         int iComputeStringSize = (this.bitField0_ & 1) != 0 ? GeneratedMessage.computeStringSize(1, this.name_) : 0;
         if ((this.bitField0_ & 2) != 0) {
-            iComputeStringSize += AbstractC3461.m7644(2, this.number_);
+            iComputeStringSize += AbstractC3462.m7631(2, this.number_);
         }
         if ((this.bitField0_ & 4) != 0) {
-            iComputeStringSize += AbstractC3461.m7652(3, getOptions());
+            iComputeStringSize += AbstractC3462.m7639(3, getOptions());
         }
         int serializedSize = getUnknownFields().getSerializedSize() + iComputeStringSize;
         this.memoizedSize = serializedSize;
         return serializedSize;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
+    @Override // com.google.protobuf.InterfaceC3556
     public boolean hasName() {
         return (this.bitField0_ & 1) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
+    @Override // com.google.protobuf.InterfaceC3556
     public boolean hasNumber() {
         return (this.bitField0_ & 2) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3555
+    @Override // com.google.protobuf.InterfaceC3556
     public boolean hasOptions() {
         return (this.bitField0_ & 4) != 0;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public int hashCode() {
         int i = this.memoizedHashCode;
         if (i != 0) {
@@ -179,13 +179,13 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         }
         int iHashCode = getDescriptor().hashCode() + 779;
         if (hasName()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 1, 53) + getName().hashCode();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 1, 53) + getName().hashCode();
         }
         if (hasNumber()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 2, 53) + getNumber();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 2, 53) + getNumber();
         }
         if (hasOptions()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 3, 53) + getOptions().hashCode();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 3, 53) + getOptions().hashCode();
         }
         int iHashCode2 = getUnknownFields().hashCode() + (iHashCode * 29);
         this.memoizedHashCode = iHashCode2;
@@ -193,13 +193,13 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
     }
 
     @Override // com.google.protobuf.GeneratedMessage
-    public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC3669.f11431;
-        c3618.m7840(DescriptorProtos$EnumValueDescriptorProto.class, C3267.class);
-        return c3618;
+    public C3619 internalGetFieldAccessorTable() {
+        C3619 c3619 = AbstractC3670.f11436;
+        c3619.m7827(DescriptorProtos$EnumValueDescriptorProto.class, C3268.class);
+        return c3619;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -216,40 +216,40 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         return false;
     }
 
-    @Override // com.google.protobuf.AbstractC3532
-    public C3267 newBuilderForType(InterfaceC3531 interfaceC3531) {
-        return new C3267(interfaceC3531);
+    @Override // com.google.protobuf.AbstractC3533
+    public C3268 newBuilderForType(InterfaceC3532 interfaceC3532) {
+        return new C3268(interfaceC3532);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3267 toBuilder() {
-        return this == DEFAULT_INSTANCE ? new C3267() : new C3267().mergeFrom(this);
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3268 toBuilder() {
+        return this == DEFAULT_INSTANCE ? new C3268() : new C3268().mergeFrom(this);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public void writeTo(AbstractC3461 abstractC3461) {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public void writeTo(AbstractC3462 abstractC3462) {
         if ((this.bitField0_ & 1) != 0) {
-            GeneratedMessage.writeString(abstractC3461, 1, this.name_);
+            GeneratedMessage.writeString(abstractC3462, 1, this.name_);
         }
         if ((this.bitField0_ & 2) != 0) {
-            abstractC3461.mo7664(2, this.number_);
+            abstractC3462.mo7651(2, this.number_);
         }
         if ((this.bitField0_ & 4) != 0) {
-            abstractC3461.mo7662(3, getOptions());
+            abstractC3462.mo7649(3, getOptions());
         }
-        getUnknownFields().writeTo(abstractC3461);
+        getUnknownFields().writeTo(abstractC3462);
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.DescriptorProtos$EnumValueDescriptorProto$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class C3267 extends GeneratedMessage.AbstractC3304 implements InterfaceC3555 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class C3268 extends GeneratedMessage.AbstractC3305 implements InterfaceC3556 {
         private int bitField0_;
         private Object name_;
         private int number_;
-        private C3341 optionsBuilder_;
+        private C3342 optionsBuilder_;
         private DescriptorProtos$EnumValueOptions options_;
 
-        private C3267() {
+        private C3268() {
             this.name_ = "";
             maybeForceBuilderInitialization();
         }
@@ -268,20 +268,20 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
                 i |= 2;
             }
             if ((i2 & 4) != 0) {
-                C3341 c3341 = this.optionsBuilder_;
-                descriptorProtos$EnumValueDescriptorProto.options_ = c3341 == null ? this.options_ : (DescriptorProtos$EnumValueOptions) c3341.m7397();
+                C3342 c3342 = this.optionsBuilder_;
+                descriptorProtos$EnumValueDescriptorProto.options_ = c3342 == null ? this.options_ : (DescriptorProtos$EnumValueOptions) c3342.m7384();
                 i |= 4;
             }
             DescriptorProtos$EnumValueDescriptorProto.access$13476(descriptorProtos$EnumValueDescriptorProto, i);
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3669.f11430;
+        public static final C3663 getDescriptor() {
+            return AbstractC3670.f11435;
         }
 
-        private C3341 internalGetOptionsFieldBuilder() {
+        private C3342 internalGetOptionsFieldBuilder() {
             if (this.optionsBuilder_ == null) {
-                this.optionsBuilder_ = new C3341(getOptions(), getParentForChildren(), isClean());
+                this.optionsBuilder_ = new C3342(getOptions(), getParentForChildren(), isClean());
                 this.options_ = null;
             }
             return this.optionsBuilder_;
@@ -293,16 +293,16 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             }
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public DescriptorProtos$EnumValueDescriptorProto build() {
             DescriptorProtos$EnumValueDescriptorProto descriptorProtos$EnumValueDescriptorProtoBuildPartial = buildPartial();
             if (descriptorProtos$EnumValueDescriptorProtoBuildPartial.isInitialized()) {
                 return descriptorProtos$EnumValueDescriptorProtoBuildPartial;
             }
-            throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) descriptorProtos$EnumValueDescriptorProtoBuildPartial);
+            throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) descriptorProtos$EnumValueDescriptorProtoBuildPartial);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public DescriptorProtos$EnumValueDescriptorProto buildPartial() {
             DescriptorProtos$EnumValueDescriptorProto descriptorProtos$EnumValueDescriptorProto = new DescriptorProtos$EnumValueDescriptorProto(this);
             if (this.bitField0_ != 0) {
@@ -312,54 +312,54 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             return descriptorProtos$EnumValueDescriptorProto;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
         /* JADX INFO: renamed from: clear */
-        public C3267 mo7355clear() {
-            super.mo7355clear();
+        public C3268 mo7342clear() {
+            super.mo7342clear();
             this.bitField0_ = 0;
             this.name_ = "";
             this.number_ = 0;
             this.options_ = null;
-            C3341 c3341 = this.optionsBuilder_;
-            if (c3341 != null) {
-                c3341.f10966 = null;
+            C3342 c3342 = this.optionsBuilder_;
+            if (c3342 != null) {
+                c3342.f10971 = null;
                 this.optionsBuilder_ = null;
             }
             return this;
         }
 
-        public C3267 clearName() {
+        public C3268 clearName() {
             this.name_ = DescriptorProtos$EnumValueDescriptorProto.getDefaultInstance().getName();
             this.bitField0_ &= -2;
             onChanged();
             return this;
         }
 
-        public C3267 clearNumber() {
+        public C3268 clearNumber() {
             this.bitField0_ &= -3;
             this.number_ = 0;
             onChanged();
             return this;
         }
 
-        public C3267 clearOptions() {
+        public C3268 clearOptions() {
             this.bitField0_ &= -5;
             this.options_ = null;
-            C3341 c3341 = this.optionsBuilder_;
-            if (c3341 != null) {
-                c3341.f10966 = null;
+            C3342 c3342 = this.optionsBuilder_;
+            if (c3342 != null) {
+                c3342.f10971 = null;
                 this.optionsBuilder_ = null;
             }
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3669.f11430;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3670.f11435;
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
+        @Override // com.google.protobuf.InterfaceC3556
         public String getName() {
             Object obj = this.name_;
             if (obj instanceof String) {
@@ -373,7 +373,7 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             return stringUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
+        @Override // com.google.protobuf.InterfaceC3556
         public ByteString getNameBytes() {
             Object obj = this.name_;
             if (!(obj instanceof String)) {
@@ -384,83 +384,83 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             return byteStringCopyFromUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
+        @Override // com.google.protobuf.InterfaceC3556
         public int getNumber() {
             return this.number_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
+        @Override // com.google.protobuf.InterfaceC3556
         public DescriptorProtos$EnumValueOptions getOptions() {
-            C3341 c3341 = this.optionsBuilder_;
-            if (c3341 != null) {
-                return (DescriptorProtos$EnumValueOptions) c3341.m7393();
+            C3342 c3342 = this.optionsBuilder_;
+            if (c3342 != null) {
+                return (DescriptorProtos$EnumValueOptions) c3342.m7380();
             }
             DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions = this.options_;
             return descriptorProtos$EnumValueOptions == null ? DescriptorProtos$EnumValueOptions.getDefaultInstance() : descriptorProtos$EnumValueOptions;
         }
 
-        public DescriptorProtos$EnumValueOptions.C3268 getOptionsBuilder() {
+        public DescriptorProtos$EnumValueOptions.C3269 getOptionsBuilder() {
             this.bitField0_ |= 4;
             onChanged();
-            return (DescriptorProtos$EnumValueOptions.C3268) internalGetOptionsFieldBuilder().m7394();
+            return (DescriptorProtos$EnumValueOptions.C3269) internalGetOptionsFieldBuilder().m7381();
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
-        public InterfaceC3553 getOptionsOrBuilder() {
-            C3341 c3341 = this.optionsBuilder_;
-            if (c3341 != null) {
-                return (InterfaceC3553) c3341.m7392();
+        @Override // com.google.protobuf.InterfaceC3556
+        public InterfaceC3554 getOptionsOrBuilder() {
+            C3342 c3342 = this.optionsBuilder_;
+            if (c3342 != null) {
+                return (InterfaceC3554) c3342.m7379();
             }
             DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions = this.options_;
             return descriptorProtos$EnumValueOptions == null ? DescriptorProtos$EnumValueOptions.getDefaultInstance() : descriptorProtos$EnumValueOptions;
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
+        @Override // com.google.protobuf.InterfaceC3556
         public boolean hasName() {
             return (this.bitField0_ & 1) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
+        @Override // com.google.protobuf.InterfaceC3556
         public boolean hasNumber() {
             return (this.bitField0_ & 2) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3555
+        @Override // com.google.protobuf.InterfaceC3556
         public boolean hasOptions() {
             return (this.bitField0_ & 4) != 0;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3669.f11431;
-            c3618.m7840(DescriptorProtos$EnumValueDescriptorProto.class, C3267.class);
-            return c3618;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3670.f11436;
+            c3619.m7827(DescriptorProtos$EnumValueDescriptorProto.class, C3268.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             return !hasOptions() || getOptions().isInitialized();
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-        public C3267 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            c3696.getClass();
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+        public C3268 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            c3697.getClass();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iMo7718 = abstractC3473.mo7718();
-                        if (iMo7718 != 0) {
-                            if (iMo7718 == 10) {
-                                this.name_ = abstractC3473.mo7732();
+                        int iMo7705 = abstractC3474.mo7705();
+                        if (iMo7705 != 0) {
+                            if (iMo7705 == 10) {
+                                this.name_ = abstractC3474.mo7719();
                                 this.bitField0_ |= 1;
-                            } else if (iMo7718 == 16) {
-                                this.number_ = abstractC3473.mo7730();
+                            } else if (iMo7705 == 16) {
+                                this.number_ = abstractC3474.mo7717();
                                 this.bitField0_ |= 2;
-                            } else if (iMo7718 == 26) {
-                                abstractC3473.mo7729(internalGetOptionsFieldBuilder().m7394(), c3696);
+                            } else if (iMo7705 == 26) {
+                                abstractC3474.mo7716(internalGetOptionsFieldBuilder().m7381(), c3697);
                                 this.bitField0_ |= 4;
-                            } else if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                            } else if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                             }
                         }
                         z = true;
@@ -476,11 +476,11 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             return this;
         }
 
-        public C3267 mergeOptions(DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions) {
+        public C3268 mergeOptions(DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions) {
             DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions2;
-            C3341 c3341 = this.optionsBuilder_;
-            if (c3341 != null) {
-                c3341.m7399(descriptorProtos$EnumValueOptions);
+            C3342 c3342 = this.optionsBuilder_;
+            if (c3342 != null) {
+                c3342.m7386(descriptorProtos$EnumValueOptions);
             } else if ((this.bitField0_ & 4) == 0 || (descriptorProtos$EnumValueOptions2 = this.options_) == null || descriptorProtos$EnumValueOptions2 == DescriptorProtos$EnumValueOptions.getDefaultInstance()) {
                 this.options_ = descriptorProtos$EnumValueOptions;
             } else {
@@ -493,7 +493,7 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             return this;
         }
 
-        public C3267 setName(String str) {
+        public C3268 setName(String str) {
             str.getClass();
             this.name_ = str;
             this.bitField0_ |= 1;
@@ -501,7 +501,7 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             return this;
         }
 
-        public C3267 setNameBytes(ByteString byteString) {
+        public C3268 setNameBytes(ByteString byteString) {
             byteString.getClass();
             this.name_ = byteString;
             this.bitField0_ |= 1;
@@ -509,59 +509,59 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
             return this;
         }
 
-        public C3267 setNumber(int i) {
+        public C3268 setNumber(int i) {
             this.number_ = i;
             this.bitField0_ |= 2;
             onChanged();
             return this;
         }
 
-        public C3267 setOptions(DescriptorProtos$EnumValueOptions.C3268 c3268) {
-            C3341 c3341 = this.optionsBuilder_;
-            if (c3341 == null) {
-                this.options_ = c3268.build();
+        public C3268 setOptions(DescriptorProtos$EnumValueOptions.C3269 c3269) {
+            C3342 c3342 = this.optionsBuilder_;
+            if (c3342 == null) {
+                this.options_ = c3269.build();
             } else {
-                c3341.m7400(c3268.build());
+                c3342.m7387(c3269.build());
             }
             this.bitField0_ |= 4;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public DescriptorProtos$EnumValueDescriptorProto getDefaultInstanceForType() {
             return DescriptorProtos$EnumValueDescriptorProto.getDefaultInstance();
         }
 
-        private C3267(InterfaceC3531 interfaceC3531) {
-            super(interfaceC3531);
+        private C3268(InterfaceC3532 interfaceC3532) {
+            super(interfaceC3532);
             this.name_ = "";
             maybeForceBuilderInitialization();
         }
 
-        public C3267 setOptions(DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions) {
-            C3341 c3341 = this.optionsBuilder_;
-            if (c3341 == null) {
+        public C3268 setOptions(DescriptorProtos$EnumValueOptions descriptorProtos$EnumValueOptions) {
+            C3342 c3342 = this.optionsBuilder_;
+            if (c3342 == null) {
                 descriptorProtos$EnumValueOptions.getClass();
                 this.options_ = descriptorProtos$EnumValueOptions;
             } else {
-                c3341.m7400(descriptorProtos$EnumValueOptions);
+                c3342.m7387(descriptorProtos$EnumValueOptions);
             }
             this.bitField0_ |= 4;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-        public C3267 mergeFrom(InterfaceC3452 interfaceC3452) {
-            if (interfaceC3452 instanceof DescriptorProtos$EnumValueDescriptorProto) {
-                return mergeFrom((DescriptorProtos$EnumValueDescriptorProto) interfaceC3452);
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+        public C3268 mergeFrom(InterfaceC3453 interfaceC3453) {
+            if (interfaceC3453 instanceof DescriptorProtos$EnumValueDescriptorProto) {
+                return mergeFrom((DescriptorProtos$EnumValueDescriptorProto) interfaceC3453);
             }
-            super.mergeFrom(interfaceC3452);
+            super.mergeFrom(interfaceC3453);
             return this;
         }
 
-        public C3267 mergeFrom(DescriptorProtos$EnumValueDescriptorProto descriptorProtos$EnumValueDescriptorProto) {
+        public C3268 mergeFrom(DescriptorProtos$EnumValueDescriptorProto descriptorProtos$EnumValueDescriptorProto) {
             if (descriptorProtos$EnumValueDescriptorProto == DescriptorProtos$EnumValueDescriptorProto.getDefaultInstance()) {
                 return this;
             }
@@ -582,64 +582,64 @@ public final class DescriptorProtos$EnumValueDescriptorProto extends GeneratedMe
         }
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
     public DescriptorProtos$EnumValueDescriptorProto getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
     }
 
-    public static DescriptorProtos$EnumValueDescriptorProto parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+    public static DescriptorProtos$EnumValueDescriptorProto parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3267 newBuilderForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3268 newBuilderForType() {
         return newBuilder();
     }
 
-    public static C3267 newBuilder() {
+    public static C3268 newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
     }
 
-    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
     }
 
-    private DescriptorProtos$EnumValueDescriptorProto(GeneratedMessage.AbstractC3304 abstractC3304) {
-        super(abstractC3304);
+    private DescriptorProtos$EnumValueDescriptorProto(GeneratedMessage.AbstractC3305 abstractC3305) {
+        super(abstractC3305);
         this.name_ = "";
         this.number_ = 0;
         this.memoizedIsInitialized = (byte) -1;
     }
 
     public static DescriptorProtos$EnumValueDescriptorProto parseFrom(ByteString byteString) {
-        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
     }
 
-    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(ByteString byteString, C3696 c3696) {
-        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(ByteString byteString, C3697 c3697) {
+        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3528) PARSER).m7754(byteString, c3697);
     }
 
     public static DescriptorProtos$EnumValueDescriptorProto parseFrom(byte[] bArr) {
-        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
     }
 
-    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(byte[] bArr, C3696 c3696) {
-        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(byte[] bArr, C3697 c3697) {
+        return (DescriptorProtos$EnumValueDescriptorProto) ((AbstractC3528) PARSER).m7752(bArr, c3697);
     }
 
     public static DescriptorProtos$EnumValueDescriptorProto parseFrom(InputStream inputStream) {
         return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseWithIOException(PARSER, inputStream);
     }
 
-    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(InputStream inputStream, C3696 c3696) {
-        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(InputStream inputStream, C3697 c3697) {
+        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
     }
 
-    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(AbstractC3473 abstractC3473) {
-        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(AbstractC3474 abstractC3474) {
+        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
     }
 
-    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+    public static DescriptorProtos$EnumValueDescriptorProto parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+        return (DescriptorProtos$EnumValueDescriptorProto) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
     }
 }

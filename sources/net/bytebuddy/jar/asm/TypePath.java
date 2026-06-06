@@ -1,11 +1,11 @@
 package net.bytebuddy.jar.asm;
 
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class TypePath {
     public static final int ARRAY_ELEMENT = 0;
@@ -39,7 +39,7 @@ public final class TypePath {
                 byteVector.put11(2, 0);
             } else {
                 if (cCharAt < '0' || cCharAt > '9') {
-                    C5919.m11245();
+                    C5925.m11306();
                     return null;
                 }
                 int i3 = cCharAt - '0';
@@ -51,7 +51,7 @@ public final class TypePath {
                         i2 = i4;
                     } else {
                         if (cCharAt2 != ';') {
-                            C5919.m11245();
+                            C5925.m11306();
                             return null;
                         }
                         i2 = i4;
@@ -82,11 +82,11 @@ public final class TypePath {
     }
 
     public int getStep(int i) {
-        return this.typePathContainer[AbstractC6136.m11541(i, 2, this.typePathOffset, 1)];
+        return this.typePathContainer[AbstractC6183.m11574(i, 2, this.typePathOffset, 1)];
     }
 
     public int getStepArgument(int i) {
-        return this.typePathContainer[AbstractC6136.m11541(i, 2, this.typePathOffset, 2)];
+        return this.typePathContainer[AbstractC6183.m11574(i, 2, this.typePathOffset, 2)];
     }
 
     public String toString() {
@@ -102,7 +102,7 @@ public final class TypePath {
                 sb.append(TypePool.Default.LazyTypeDescription.GenericTypeToken.WILDCARD_TYPE_PATH);
             } else {
                 if (step != 3) {
-                    C5553.m10813();
+                    C5554.m10870();
                     return null;
                 }
                 sb.append(getStepArgument(i));

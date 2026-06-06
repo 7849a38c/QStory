@@ -1,5 +1,6 @@
 package com.esotericsoftware.kryo.serializers;
 
+import androidx.activity.AbstractC0053;
 import com.esotericsoftware.kryo.Kryo;
 import com.esotericsoftware.kryo.KryoException;
 import com.esotericsoftware.kryo.KryoSerializable;
@@ -45,14 +46,13 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.atomic.AtomicReference;
 import java.util.regex.Pattern;
-import p383.AbstractC9032;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DefaultSerializers {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ArraysAsListSerializer extends CollectionSerializer<List> {
         @Override // com.esotericsoftware.kryo.serializers.CollectionSerializer
         public List copy(Kryo kryo, List list) {
@@ -80,7 +80,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class AtomicBooleanSerializer extends Serializer<AtomicBoolean> {
         @Override // com.esotericsoftware.kryo.Serializer
         public AtomicBoolean copy(Kryo kryo, AtomicBoolean atomicBoolean) {
@@ -98,7 +98,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class AtomicIntegerSerializer extends Serializer<AtomicInteger> {
         @Override // com.esotericsoftware.kryo.Serializer
         public AtomicInteger copy(Kryo kryo, AtomicInteger atomicInteger) {
@@ -116,7 +116,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class AtomicLongSerializer extends Serializer<AtomicLong> {
         @Override // com.esotericsoftware.kryo.Serializer
         public AtomicLong copy(Kryo kryo, AtomicLong atomicLong) {
@@ -134,7 +134,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class AtomicReferenceSerializer extends Serializer<AtomicReference> {
         @Override // com.esotericsoftware.kryo.Serializer
         public AtomicReference copy(Kryo kryo, AtomicReference atomicReference) {
@@ -152,7 +152,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class BitSetSerializer extends Serializer<BitSet> {
         @Override // com.esotericsoftware.kryo.Serializer
         public BitSet copy(Kryo kryo, BitSet bitSet) {
@@ -172,7 +172,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CollectionsSingletonListSerializer extends Serializer<List> {
         @Override // com.esotericsoftware.kryo.Serializer
         public List copy(Kryo kryo, List list) {
@@ -190,7 +190,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CollectionsSingletonMapSerializer extends Serializer<Map> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Map copy(Kryo kryo, Map map) {
@@ -211,7 +211,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CollectionsSingletonSetSerializer extends Serializer<Set> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Set copy(Kryo kryo, Set set) {
@@ -229,7 +229,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class DateSerializer extends Serializer<Date> {
         private Date create(Kryo kryo, Class<? extends Date> cls, long j) {
             if (cls == Date.class || cls == null) {
@@ -277,7 +277,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TimestampSerializer extends Serializer<Timestamp> {
         private Timestamp create(long j, int i) {
             Timestamp timestamp = new Timestamp(j);
@@ -306,7 +306,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CollectionsEmptyListSerializer extends ImmutableSerializer<Collection> {
         @Override // com.esotericsoftware.kryo.Serializer
         public /* bridge */ /* synthetic */ Object read(Kryo kryo, Input input, Class cls) {
@@ -323,7 +323,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CollectionsEmptyMapSerializer extends ImmutableSerializer<Map> {
         @Override // com.esotericsoftware.kryo.Serializer
         public /* bridge */ /* synthetic */ Object read(Kryo kryo, Input input, Class cls) {
@@ -340,7 +340,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CollectionsEmptySetSerializer extends ImmutableSerializer<Set> {
         @Override // com.esotericsoftware.kryo.Serializer
         public /* bridge */ /* synthetic */ Object read(Kryo kryo, Input input, Class cls) {
@@ -357,7 +357,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class StringBuilderSerializer extends Serializer<StringBuilder> {
         public StringBuilderSerializer() {
             setAcceptsNull(true);
@@ -379,7 +379,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class StringSerializer extends ImmutableSerializer<String> {
         public StringSerializer() {
             setAcceptsNull(true);
@@ -401,7 +401,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class KryoSerializableSerializer extends Serializer<KryoSerializable> {
         /* JADX WARN: Can't rename method to resolve collision */
         @Override // com.esotericsoftware.kryo.Serializer
@@ -418,7 +418,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CalendarSerializer extends Serializer<Calendar> {
         private static final long DEFAULT_GREGORIAN_CUTOVER = -12219292800000L;
         TimeZoneSerializer timeZoneSerializer = new TimeZoneSerializer();
@@ -457,7 +457,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class EnumSetSerializer extends Serializer<EnumSet> {
         @Override // com.esotericsoftware.kryo.Serializer
         public EnumSet read(Kryo kryo, Input input, Class<? extends EnumSet> cls) {
@@ -496,7 +496,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class StringBufferSerializer extends Serializer<StringBuffer> {
         public StringBufferSerializer() {
             setAcceptsNull(true);
@@ -522,7 +522,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class BooleanSerializer extends ImmutableSerializer<Boolean> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Boolean read(Kryo kryo, Input input, Class<? extends Boolean> cls) {
@@ -540,7 +540,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ByteSerializer extends ImmutableSerializer<Byte> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Byte read(Kryo kryo, Input input, Class<? extends Byte> cls) {
@@ -558,7 +558,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CharSerializer extends ImmutableSerializer<Character> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Character read(Kryo kryo, Input input, Class<? extends Character> cls) {
@@ -576,7 +576,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CharsetSerializer extends ImmutableSerializer<Charset> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Charset read(Kryo kryo, Input input, Class<? extends Charset> cls) {
@@ -594,7 +594,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class DoubleSerializer extends ImmutableSerializer<Double> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Double read(Kryo kryo, Input input, Class<? extends Double> cls) {
@@ -612,7 +612,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class FloatSerializer extends ImmutableSerializer<Float> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Float read(Kryo kryo, Input input, Class<? extends Float> cls) {
@@ -630,7 +630,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ShortSerializer extends ImmutableSerializer<Short> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Short read(Kryo kryo, Input input, Class<? extends Short> cls) {
@@ -648,7 +648,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TimeZoneSerializer extends ImmutableSerializer<TimeZone> {
         @Override // com.esotericsoftware.kryo.Serializer
         public TimeZone read(Kryo kryo, Input input, Class<? extends TimeZone> cls) {
@@ -666,7 +666,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class IntSerializer extends ImmutableSerializer<Integer> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Integer read(Kryo kryo, Input input, Class<? extends Integer> cls) {
@@ -684,7 +684,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class LongSerializer extends ImmutableSerializer<Long> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Long read(Kryo kryo, Input input, Class<? extends Long> cls) {
@@ -702,7 +702,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ConcurrentSkipListMapSerializer extends MapSerializer<ConcurrentSkipListMap> {
         private ConcurrentSkipListMap createConcurrentSkipListMap(Class<? extends ConcurrentSkipListMap> cls, Comparator comparator) {
             if (cls == ConcurrentSkipListMap.class || cls == null) {
@@ -744,7 +744,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class PriorityQueueSerializer extends CollectionSerializer<PriorityQueue> {
         private PriorityQueue createPriorityQueue(Class<? extends Collection> cls, int i, Comparator comparator) {
             int iMax = Math.max(i, 1);
@@ -787,7 +787,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TreeMapSerializer extends MapSerializer<TreeMap> {
         private TreeMap createTreeMap(Class<? extends TreeMap> cls, Comparator comparator) {
             if (cls == TreeMap.class || cls == null) {
@@ -829,7 +829,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TreeSetSerializer extends CollectionSerializer<TreeSet> {
         private TreeSet createTreeSet(Class<? extends Collection> cls, Comparator comparator) {
             if (cls == TreeSet.class || cls == null) {
@@ -871,7 +871,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CurrencySerializer extends ImmutableSerializer<Currency> {
         public CurrencySerializer() {
             setAcceptsNull(true);
@@ -897,7 +897,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class PatternSerializer extends ImmutableSerializer<Pattern> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Pattern read(Kryo kryo, Input input, Class<? extends Pattern> cls) {
@@ -916,7 +916,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class UUIDSerializer extends ImmutableSerializer<UUID> {
         @Override // com.esotericsoftware.kryo.Serializer
         public UUID read(Kryo kryo, Input input, Class<? extends UUID> cls) {
@@ -935,7 +935,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class LocaleSerializer extends ImmutableSerializer<Locale> {
         public static final Locale SPANISH = new Locale("es", "", "");
         public static final Locale SPAIN = new Locale("es", "ES", "");
@@ -1047,7 +1047,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class URISerializer extends ImmutableSerializer<URI> {
         @Override // com.esotericsoftware.kryo.Serializer
         public URI read(Kryo kryo, Input input, Class<? extends URI> cls) {
@@ -1069,7 +1069,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class URLSerializer extends ImmutableSerializer<URL> {
         @Override // com.esotericsoftware.kryo.Serializer
         public URL read(Kryo kryo, Input input, Class<? extends URL> cls) {
@@ -1091,7 +1091,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ClassSerializer extends ImmutableSerializer<Class> {
         public ClassSerializer() {
             setAcceptsNull(true);
@@ -1123,7 +1123,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class BigIntegerSerializer extends ImmutableSerializer<BigInteger> {
         public BigIntegerSerializer() {
             setAcceptsNull(true);
@@ -1191,7 +1191,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class EnumSerializer extends ImmutableSerializer<Enum> {
         private Object[] enumConstants;
 
@@ -1202,7 +1202,7 @@ public class DefaultSerializers {
             if (enumConstants != null || Enum.class.equals(cls)) {
                 return;
             }
-            C5919.m11249(AbstractC9032.m14590(cls, "The type must be an enum: "));
+            C5925.m11310(AbstractC0053.m154(cls, "The type must be an enum: "));
             throw null;
         }
 
@@ -1237,7 +1237,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class BigDecimalSerializer extends ImmutableSerializer<BigDecimal> {
         public BigDecimalSerializer() {
             setAcceptsNull(true);
@@ -1343,7 +1343,7 @@ public class DefaultSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class VoidSerializer extends ImmutableSerializer {
         @Override // com.esotericsoftware.kryo.Serializer
         public Object read(Kryo kryo, Input input, Class cls) {

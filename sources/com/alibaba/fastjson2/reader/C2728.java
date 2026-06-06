@@ -1,112 +1,123 @@
 package com.alibaba.fastjson2.reader;
 
+import androidx.activity.AbstractC0053;
 import androidx.collection.C0276;
-import androidx.profileinstaller.AbstractC2442;
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.AbstractC2932;
-import com.alibaba.fastjson2.util.AbstractC2859;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.JSONReader$Feature;
+import com.alibaba.fastjson2.util.AbstractC2860;
+import com.alibaba.fastjson2.util.AbstractC2867;
+import java.lang.reflect.Array;
+import java.lang.reflect.GenericArrayType;
 import java.lang.reflect.Type;
-import java.util.Arrays;
-import java.util.Collection;
-import java.util.function.Function;
+import java.util.ArrayList;
+import java.util.Base64;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子哲兰苏世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子哲兰楪苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2728 extends AbstractC2796 {
+public final class C2728 implements InterfaceC2788 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C2728 f8302 = new C2728(Integer[].class);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final long f8299;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final long f8301 = AbstractC2859.m5729("[Integer");
+    public InterfaceC2788 f8300;
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final Class f8301;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Type f8302;
+
+    public C2728(GenericArrayType genericArrayType) {
+        AbstractC2867.m5944(genericArrayType);
+        Type genericComponentType = genericArrayType.getGenericComponentType();
+        this.f8302 = genericComponentType;
+        Class clsM5942 = AbstractC2867.m5942(genericComponentType);
+        this.f8301 = clsM5942;
+        this.f8299 = AbstractC2860.m5774("[" + AbstractC2867.m5943(clsM5942));
+    }
+
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        if (!abstractC2898.mo6073()) {
-            if (abstractC2898.mo6095()) {
-                Integer[] numArr = new Integer[16];
-                int i = 0;
-                while (!abstractC2898.mo6096()) {
-                    if (abstractC2898.mo6119()) {
-                        C0276.m849(abstractC2898.mo6124("input end"));
-                        return null;
-                    }
-                    int i2 = i + 1;
-                    if (i2 - numArr.length > 0) {
-                        int length = numArr.length;
-                        int i3 = length + (length >> 1);
-                        if (i3 - i2 < 0) {
-                            i3 = i2;
+    public final Object mo5463(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        AbstractC2899 abstractC28992;
+        Object objMo6184;
+        InterfaceC2788 interfaceC2788 = this.f8300;
+        Type type2 = this.f8302;
+        if (interfaceC2788 == null) {
+            this.f8300 = abstractC2899.f9201.m6411(type2);
+        }
+        if (abstractC2899.f9199) {
+            return mo5467(abstractC2899, type, obj, 0L);
+        }
+        if (!abstractC2899.mo6119()) {
+            char c = abstractC2899.f9193;
+            if (c != '\"') {
+                ArrayList arrayList = new ArrayList();
+                if (c != '[') {
+                    C0276.m850(abstractC2899.mo6170(null));
+                    return null;
+                }
+                abstractC2899.mo6173();
+                while (!abstractC2899.mo6142()) {
+                    InterfaceC2788 interfaceC27882 = this.f8300;
+                    Type type3 = this.f8302;
+                    if (interfaceC27882 != null) {
+                        abstractC28992 = abstractC2899;
+                        objMo6184 = interfaceC27882.mo5463(abstractC28992, type3, null, 0L);
+                    } else {
+                        abstractC28992 = abstractC2899;
+                        if (type3 != String.class) {
+                            C0276.m850(abstractC28992.mo6170("TODO : " + type2));
+                            return null;
                         }
-                        numArr = (Integer[]) Arrays.copyOf(numArr, i3);
+                        objMo6184 = abstractC28992.mo6184();
                     }
-                    numArr[i] = abstractC2898.mo6168();
-                    i = i2;
+                    arrayList.add(objMo6184);
+                    abstractC28992.mo6145();
+                    abstractC2899 = abstractC28992;
                 }
-                abstractC2898.mo6099();
-                return Arrays.copyOf(numArr, i);
-            }
-            if (!abstractC2898.mo6133()) {
-                if (abstractC2898.mo6132()) {
-                    return new Integer[]{abstractC2898.mo6168()};
+                abstractC2899.mo6145();
+                Object objNewInstance = Array.newInstance((Class<?>) this.f8301, arrayList.size());
+                for (int i = 0; i < arrayList.size(); i++) {
+                    Array.set(objNewInstance, i, arrayList.get(i));
                 }
-                C0276.m849(abstractC2898.mo6124("TODO"));
-                return null;
+                return objNewInstance;
             }
-            String strMo6139 = abstractC2898.mo6139();
-            if (!strMo6139.isEmpty()) {
-                C0276.m849(abstractC2898.mo6124("not support input ".concat(strMo6139)));
+            if ((type instanceof GenericArrayType) && ((GenericArrayType) type).getGenericComponentType() == Byte.TYPE) {
+                if ((abstractC2899.m6157(j) & JSONReader$Feature.Base64StringAsByteArray.mask) == 0) {
+                    return abstractC2899.mo6113();
+                }
+                return Base64.getDecoder().decode(abstractC2899.mo6184());
+            }
+            if (!abstractC2899.mo6184().isEmpty()) {
+                C0276.m850(abstractC2899.mo6170(null));
                 return null;
             }
         }
         return null;
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final Object mo5424(Collection collection, long j) {
-        Integer[] numArr = new Integer[collection.size()];
-        int i = 0;
-        for (Object obj : collection) {
-            Integer numValueOf = null;
-            if (obj != null) {
-                if (obj instanceof Number) {
-                    numValueOf = Integer.valueOf(((Number) obj).intValue());
-                } else {
-                    Function functionM5586 = AbstractC2932.m6329().m5586(obj.getClass(), Integer.class);
-                    if (functionM5586 == null) {
-                        C0276.m849(AbstractC2442.m4571(obj, new StringBuilder("can not cast to Integer ")));
-                        return null;
-                    }
-                    numValueOf = (Integer) functionM5586.apply(obj);
-                }
-            }
-            numArr[i] = numValueOf;
-            i++;
-        }
-        return numArr;
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        if (abstractC2898.mo6097((byte) -110)) {
-            long jMo6194 = abstractC2898.mo6194();
-            if (jMo6194 != f8301 && jMo6194 != C2707.f8230) {
-                C0276.m849(abstractC2898.mo6124("not support type " + abstractC2898.mo6055()));
-                return null;
-            }
-        }
-        int iMo6187 = abstractC2898.mo6187();
-        if (iMo6187 == -1) {
+    public final Object mo5467(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        if (abstractC2899.mo6143((byte) -110) && abstractC2899.mo6239() != this.f8299) {
+            C0276.m850(AbstractC0053.m157("not support input typeName ", abstractC2899.mo6100()));
             return null;
         }
-        Integer[] numArr = new Integer[iMo6187];
-        for (int i = 0; i < iMo6187; i++) {
-            numArr[i] = abstractC2898.mo6168();
+        int iMo6232 = abstractC2899.mo6232();
+        if (iMo6232 > 0 && this.f8300 == null) {
+            this.f8300 = abstractC2899.f9201.m6411(this.f8302);
         }
-        return numArr;
+        Object objNewInstance = Array.newInstance((Class<?>) this.f8301, iMo6232);
+        int i = 0;
+        while (i < iMo6232) {
+            AbstractC2899 abstractC28992 = abstractC2899;
+            Array.set(objNewInstance, i, this.f8300.mo5467(abstractC28992, this.f8302, null, 0L));
+            i++;
+            abstractC2899 = abstractC28992;
+        }
+        return objNewInstance;
     }
 }

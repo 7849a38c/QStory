@@ -1,87 +1,77 @@
 package com.alibaba.fastjson2.util;
 
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.C2942;
-import com.alibaba.fastjson2.reader.C2740;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.C2895;
 import java.lang.reflect.Type;
 import java.sql.Timestamp;
-import java.time.Instant;
-import java.time.LocalDate;
-import java.time.LocalDateTime;
-import java.time.LocalTime;
+import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
+import p278.AbstractC8364;
+import p291.InterfaceC8523;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2833 extends C2740 {
-    @Override // com.alibaba.fastjson2.reader.C2740, com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        boolean zMo6135 = abstractC2898.mo6135();
-        C2942 c2942 = abstractC2898.f9199;
-        if (zMo6135) {
-            long jMo6164 = abstractC2898.mo6164();
-            if (this.f23070) {
-                jMo6164 *= 1000;
-            }
-            return new Timestamp(jMo6164);
+public final class C2833 extends AbstractC8364 implements InterfaceC8523 {
+    @Override // p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    public final void mo5678(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        if (obj == null) {
+            abstractC2897.mo5967();
+            return;
         }
-        if (abstractC2898.mo6105()) {
-            return null;
+        Timestamp timestamp = (Timestamp) obj;
+        if (this.f23070 != null) {
+            mo5679(abstractC2897, obj, obj2, type, j);
+        } else {
+            abstractC2897.mo5975(timestamp.toLocalDateTime());
         }
-        if (this.f23071 == null || this.f23068 || this.f23069) {
-            LocalDateTime localDateTimeMo6176 = abstractC2898.mo6176();
-            if (localDateTimeMo6176 != null) {
-                return Timestamp.valueOf(localDateTimeMo6176);
-            }
-            if (abstractC2898.f9194) {
-                return null;
-            }
-            long jM6159 = abstractC2898.m6159();
-            if (jM6159 == 0 && abstractC2898.f9194) {
-                return null;
-            }
-            return new Timestamp(jM6159);
-        }
-        String strMo6139 = abstractC2898.mo6139();
-        if (strMo6139.isEmpty()) {
-            return null;
-        }
-        DateTimeFormatter dateTimeFormatterM13852 = m13852();
-        Instant instant = !this.f23077 ? LocalDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13852), LocalTime.MIN).atZone(c2942.m6351()).toInstant() : LocalDateTime.parse(strMo6139, dateTimeFormatterM13852).atZone(c2942.m6351()).toInstant();
-        long epochMilli = instant.toEpochMilli();
-        int nano = instant.getNano();
-        Timestamp timestamp = new Timestamp(epochMilli);
-        if (nano != 0) {
-            timestamp.setNanos(nano);
-        }
-        return timestamp;
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2740, com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        if (abstractC2898.mo6135()) {
-            long jMo6164 = abstractC2898.mo6164();
-            if (this.f23070) {
-                jMo6164 *= 1000;
-            }
-            return new Timestamp(jMo6164);
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r10v4, types: [java.time.LocalDateTime] */
+    @Override // p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        if (obj == null) {
+            abstractC2897.mo5967();
+            return;
         }
-        if (abstractC2898.mo6073()) {
-            return null;
+        C2895 c2895 = abstractC2897.f9178;
+        Timestamp timestamp = (Timestamp) obj;
+        if (this.f23069) {
+            abstractC2897.mo5963(timestamp.getTime() / 1000);
+            return;
         }
-        if (abstractC2898.mo6138() != -88) {
-            return mo5418(abstractC2898, type, obj, j);
+        ZonedDateTime zonedDateTimeOfInstant = ZonedDateTime.ofInstant(timestamp.toInstant(), c2895.m6025());
+        int totalSeconds = zonedDateTimeOfInstant.getOffset().getTotalSeconds();
+        if (this.f23067 && zonedDateTimeOfInstant.getNano() % 1000000 == 0) {
+            abstractC2897.mo5978(zonedDateTimeOfInstant.getYear(), zonedDateTimeOfInstant.getMonthValue(), zonedDateTimeOfInstant.getDayOfMonth(), zonedDateTimeOfInstant.getHour(), zonedDateTimeOfInstant.getMinute(), zonedDateTimeOfInstant.getSecond(), zonedDateTimeOfInstant.getNano() / 1000000, totalSeconds, true);
+            return;
         }
-        Instant instant = abstractC2898.mo6176().atZone(abstractC2898.f9199.m6351()).toInstant();
-        long epochMilli = instant.toEpochMilli();
-        int nano = instant.getNano();
-        Timestamp timestamp = new Timestamp(epochMilli);
-        if (nano != 0) {
-            timestamp.setNanos(nano);
+        DateTimeFormatter dateTimeFormatterM13869 = m13869();
+        if (dateTimeFormatterM13869 == null) {
+            dateTimeFormatterM13869 = null;
         }
-        return timestamp;
+        if (dateTimeFormatterM13869 != null) {
+            abstractC2897.mo6017(dateTimeFormatterM13869.format(zonedDateTimeOfInstant));
+            return;
+        }
+        if (this.f23068) {
+            abstractC2897.mo5963(timestamp.getTime());
+            return;
+        }
+        int nanos = timestamp.getNanos();
+        int year = zonedDateTimeOfInstant.getYear();
+        int monthValue = zonedDateTimeOfInstant.getMonthValue();
+        int dayOfMonth = zonedDateTimeOfInstant.getDayOfMonth();
+        int hour = zonedDateTimeOfInstant.getHour();
+        int minute = zonedDateTimeOfInstant.getMinute();
+        int second = zonedDateTimeOfInstant.getSecond();
+        if (nanos % 1000000 == 0) {
+            abstractC2897.mo5978(year, monthValue, dayOfMonth, hour, minute, second, nanos / 1000000, totalSeconds, false);
+        } else {
+            abstractC2897.mo5975(zonedDateTimeOfInstant.toLocalDateTime());
+        }
     }
 }

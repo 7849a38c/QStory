@@ -1,55 +1,38 @@
 package kotlin.reflect.jvm.internal;
 
-import java.util.ArrayList;
-import java.util.List;
-import kotlin.collections.AbstractC4344;
-import kotlin.reflect.InterfaceC5086;
-import kotlin.reflect.KVariance;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4462;
-import p052.InterfaceC6542;
+import java.util.Comparator;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5032 implements InterfaceC6542 {
+public final class C5032 implements Comparator {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AbstractC5023 f14511;
+    public static final C5032 f14511 = new C5032(0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f14512;
 
-    public /* synthetic */ C5032(AbstractC5023 abstractC5023, int i) {
+    public /* synthetic */ C5032(int i) {
         this.f14512 = i;
-        this.f14511 = abstractC5023;
     }
 
-    @Override // p052.InterfaceC6542
-    public final Object invoke() {
-        int i = this.f14512;
-        AbstractC5023 abstractC5023 = this.f14511;
-        switch (i) {
-            case 0:
-                return AbstractC5066.m10059(abstractC5023.mo9945());
-            case 1:
-                return abstractC5023.m9994(true);
-            case 2:
-                return AbstractC5061.m10028(abstractC5023) ? abstractC5023.m9994(false) : abstractC5023.mo9964();
-            case 3:
-                InterfaceC5086 interfaceC5086 = abstractC5023.f14487.f14578.m9931(abstractC5023.mo9947(), KVariance.INVARIANT).f14637;
-                if (interfaceC5086 != null) {
-                    return interfaceC5086;
-                }
-                AbstractC5056.m10006(abstractC5023.getName());
-                throw null;
-            default:
-                List<InterfaceC4462> typeParameters = abstractC5023.mo9945().getTypeParameters();
-                typeParameters.getClass();
-                ArrayList arrayList = new ArrayList(AbstractC4344.m8832(typeParameters, 10));
-                for (InterfaceC4462 interfaceC4462 : typeParameters) {
-                    interfaceC4462.getClass();
-                    arrayList.add(new C4988(abstractC5023, interfaceC4462, abstractC5023.f14487.f14578));
-                }
-                return arrayList;
-        }
+    /* JADX WARN: Removed duplicated region for block: B:38:0x0094  */
+    /* JADX WARN: Removed duplicated region for block: B:39:0x0097  */
+    /* JADX WARN: Removed duplicated region for block: B:41:0x009a  */
+    /* JADX WARN: Removed duplicated region for block: B:48:0x00a8 A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:51:0x00ae A[ADDED_TO_REGION] */
+    /* JADX WARN: Removed duplicated region for block: B:59:? A[ADDED_TO_REGION, RETURN, SYNTHETIC] */
+    @Override // java.util.Comparator
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final int compare(java.lang.Object r5, java.lang.Object r6) {
+        /*
+            Method dump skipped, instruction units count: 204
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.C5032.compare(java.lang.Object, java.lang.Object):int");
     }
 }

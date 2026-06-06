@@ -1,61 +1,47 @@
 package org.apache.commons.compress.archivers.zip;
 
-import java.util.WeakHashMap;
-import java.util.function.Supplier;
+import java.io.InputStream;
 import java.util.zip.CRC32;
 
-/* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C5594 implements Supplier {
+public final class C5594 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f15409;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final CRC32 f15402;
 
-    public /* synthetic */ C5594(int i) {
-        this.f15409 = i;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public long f15403;
 
-    @Override // java.util.function.Supplier
-    public final Object get() {
-        switch (this.f15409) {
-            case 0:
-                C5598 c5598 = new C5598();
-                c5598.f15421 = "";
-                c5598.f15422 = new CRC32();
-                return c5598;
-            case 1:
-                return new C5586();
-            case 2:
-                return new C5600();
-            case 3:
-                return new C5604(C5604.f15450);
-            case 4:
-                return new C5605(C5605.f15451);
-            case 5:
-                return new C5602(C5602.f15447);
-            case 6:
-                return new C5603(C5603.f15448);
-            case 7:
-                return new C5587(C5587.f15377);
-            case 8:
-                return new C5607();
-            case 9:
-                return new X5455_ExtendedTimestamp();
-            case 10:
-                return new X7875_NewUnix();
-            case 11:
-                return new C5617();
-            case 12:
-                return new C5610();
-            case 13:
-                return new C5606();
-            case 14:
-                return new WeakHashMap();
-            case 15:
-                return new byte[8192];
-            default:
-                return new char[8192];
-        }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public long f15404;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public boolean f15405;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public boolean f15406;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C5585 f15407;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public InputStream f15408;
+
+    public C5594() {
+        C5585 c5585 = new C5585("");
+        c5585.f15371 = -1;
+        c5585.f15369 = -1L;
+        c5585.f15370 = 0;
+        c5585.f15368 = new C5617();
+        c5585.f15365 = -1L;
+        c5585.f15366 = -1L;
+        ZipArchiveEntry$NameSource zipArchiveEntry$NameSource = ZipArchiveEntry$NameSource.NAME;
+        ZipArchiveEntry$CommentSource zipArchiveEntry$CommentSource = ZipArchiveEntry$CommentSource.COMMENT;
+        c5585.f15361 = -1L;
+        c5585.m10953("");
+        this.f15407 = c5585;
+        this.f15402 = new CRC32();
     }
 }

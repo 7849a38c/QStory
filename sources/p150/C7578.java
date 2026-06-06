@@ -1,13 +1,15 @@
 package p150;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰苏楪哲世.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import android.view.ViewGroup;
+
+/* JADX INFO: renamed from: 飘花落叶言子兰苏楪哲世.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7578 {
+public final class C7578 extends ViewGroup.LayoutParams {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public float f20516;
+    public int f20509;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public int f20517;
+    public boolean f20510;
 }

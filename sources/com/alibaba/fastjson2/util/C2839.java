@@ -1,221 +1,160 @@
 package com.alibaba.fastjson2.util;
 
 import androidx.collection.C0276;
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.InterfaceC2911;
-import com.alibaba.fastjson2.reader.InterfaceC2787;
-import java.lang.reflect.Constructor;
+import com.alibaba.fastjson2.AbstractC2897;
 import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
 import java.lang.reflect.Type;
-import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.function.Function;
+import java.util.function.ToIntFunction;
+import p278.AbstractC8364;
+import p291.InterfaceC8523;
+import p293.AbstractC8567;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2839 implements InterfaceC2787 {
+public final class C2839 extends AbstractC8364 implements InterfaceC8523 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final Class f8843;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public final Object f8836;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Constructor f8844;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final ToIntFunction f8837;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Constructor f8845;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final Method f8838;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Class f8846;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final ToIntFunction f8839;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ int f8847;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final Function f8840;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final Object f8848;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final ToIntFunction f8841;
 
-    public C2839(Class cls, int i) {
-        this.f8847 = i;
-        switch (i) {
-            case 1:
-                this.f8846 = cls;
-                try {
-                    ClassLoader classLoader = cls.getClassLoader();
-                    Class<?> clsLoadClass = classLoader.loadClass("org.joda.time.Chronology");
-                    this.f8843 = clsLoadClass;
-                    Class cls2 = Integer.TYPE;
-                    this.f8845 = cls.getConstructor(cls2, cls2, cls2, cls2, cls2, cls2, cls2);
-                    this.f8844 = cls.getConstructor(cls2, cls2, cls2, cls2, cls2, cls2, cls2, clsLoadClass);
-                    this.f8848 = classLoader.loadClass("org.joda.time.chrono.ISOChronology").getMethod("getInstance", null).invoke(null, null);
-                    return;
-                } catch (ClassNotFoundException | IllegalAccessException | IllegalArgumentException | NoSuchMethodException | InvocationTargetException e) {
-                    C0276.m842("create LocalDateWriter error", e);
-                    throw null;
-                }
-            default:
-                this.f8846 = cls;
-                try {
-                    ClassLoader classLoader2 = cls.getClassLoader();
-                    Class<?> clsLoadClass2 = classLoader2.loadClass("org.joda.time.Chronology");
-                    this.f8843 = clsLoadClass2;
-                    Class cls3 = Integer.TYPE;
-                    this.f8845 = cls.getConstructor(cls3, cls3, cls3);
-                    this.f8844 = cls.getConstructor(cls3, cls3, cls3, clsLoadClass2);
-                    this.f8848 = classLoader2.loadClass("org.joda.time.chrono.ISOChronology").getMethod("getInstance", null).invoke(null, null);
-                    return;
-                } catch (ClassNotFoundException | IllegalAccessException | IllegalArgumentException | NoSuchMethodException | InvocationTargetException e2) {
-                    C0276.m842("create LocalDateWriter error", e2);
-                    throw null;
-                }
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final ToIntFunction f8842;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Method f8843;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final Method f8844;
+
+    public C2839(Class cls, String str) {
+        super(str, null);
+        try {
+            Class<?> clsLoadClass = cls.getClassLoader().loadClass("org.joda.time.chrono.ISOChronology");
+            this.f8836 = clsLoadClass.getMethod("withUTC", null).invoke(clsLoadClass.getMethod("getInstance", null).invoke(null, null), null);
+            this.f8843 = cls.getMethod("getYear", null);
+            this.f8844 = cls.getMethod("getMonthOfYear", null);
+            this.f8838 = cls.getMethod("getDayOfMonth", null);
+            this.f8837 = AbstractC8567.m14144(cls.getMethod("getHourOfDay", null));
+            this.f8841 = AbstractC8567.m14144(cls.getMethod("getMinuteOfHour", null));
+            this.f8842 = AbstractC8567.m14144(cls.getMethod("getSecondOfMinute", null));
+            this.f8839 = AbstractC8567.m14144(cls.getMethod("getMillisOfSecond", null));
+            this.f8840 = AbstractC8567.m14139(cls.getMethod("getChronology", null));
+        } catch (ClassNotFoundException | IllegalAccessException | IllegalArgumentException | NoSuchMethodException | InvocationTargetException e) {
+            C0276.m843("create LocalDateWriter error", e);
+            throw null;
         }
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        switch (this.f8847) {
-            case 0:
-                if (!abstractC2898.mo6087() && (r9 = abstractC2898.mo6181()) != null) {
-                    try {
-                    } catch (IllegalAccessException | InstantiationException | InvocationTargetException e) {
-                        C0276.m842(abstractC2898.mo6124("read org.joda.time.LocalDate error"), e);
-                        return null;
-                    }
-                }
-                break;
-            default:
-                if (!abstractC2898.mo6133() && !abstractC2898.mo6135()) {
-                    C0276.m849(abstractC2898.mo6124("not support"));
-                    break;
-                } else {
-                    LocalDateTime localDateTimeMo6176 = abstractC2898.mo6176();
-                    if (localDateTimeMo6176 != null) {
-                        try {
-                        } catch (IllegalAccessException | InstantiationException | InvocationTargetException e2) {
-                            C0276.m842(abstractC2898.mo6124("read org.joda.time.LocalDate error"), e2);
-                            return null;
-                        }
-                        break;
-                    }
-                }
-                break;
+    @Override // p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    public final void mo5678(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        try {
+            int iIntValue = ((Integer) this.f8843.invoke(obj, null)).intValue();
+            int iIntValue2 = ((Integer) this.f8844.invoke(obj, null)).intValue();
+            int iIntValue3 = ((Integer) this.f8838.invoke(obj, null)).intValue();
+            int iApplyAsInt = this.f8837.applyAsInt(obj);
+            int iApplyAsInt2 = this.f8841.applyAsInt(obj);
+            int iApplyAsInt3 = this.f8842.applyAsInt(obj);
+            int iApplyAsInt4 = this.f8839.applyAsInt(obj);
+            Object objApply = this.f8840.apply(obj);
+            if (abstractC2897.m6058(obj, type, j)) {
+                abstractC2897.mo6042(AbstractC2867.m5943(obj.getClass()));
+            }
+            if (objApply != this.f8836 && objApply != null) {
+                abstractC2897.mo5997();
+                abstractC2897.mo6031("year");
+                abstractC2897.mo5973(iIntValue);
+                abstractC2897.mo6031("month");
+                abstractC2897.mo5973(iIntValue2);
+                abstractC2897.mo6031("day");
+                abstractC2897.mo5973(iIntValue3);
+                abstractC2897.mo6031("hour");
+                abstractC2897.mo5973(iApplyAsInt);
+                abstractC2897.mo6031("minute");
+                abstractC2897.mo5973(iApplyAsInt2);
+                abstractC2897.mo6031("second");
+                abstractC2897.mo5973(iApplyAsInt3);
+                abstractC2897.mo6031("millis");
+                abstractC2897.mo5973(iApplyAsInt4);
+                abstractC2897.mo6031("chronology");
+                abstractC2897.mo6037(objApply);
+                abstractC2897.mo5994();
+                return;
+            }
+            abstractC2897.mo5975(LocalDateTime.of(iIntValue, iIntValue2, iIntValue3, iApplyAsInt, iApplyAsInt2, iApplyAsInt3, iApplyAsInt4 * 1000000));
+        } catch (IllegalAccessException | InvocationTargetException e) {
+            C0276.m843("write LocalDateWriter error", e);
         }
-        return null;
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Class mo5453() {
-        switch (this.f8847) {
+    @Override // p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        try {
+            DateTimeFormatter dateTimeFormatter = null;
+            int iIntValue = ((Integer) this.f8843.invoke(obj, null)).intValue();
+            int iIntValue2 = ((Integer) this.f8844.invoke(obj, null)).intValue();
+            int iIntValue3 = ((Integer) this.f8838.invoke(obj, null)).intValue();
+            int iApplyAsInt = this.f8837.applyAsInt(obj);
+            int iApplyAsInt2 = this.f8841.applyAsInt(obj);
+            int iApplyAsInt3 = this.f8842.applyAsInt(obj);
+            int iApplyAsInt4 = this.f8839.applyAsInt(obj);
+            Object objApply = this.f8840.apply(obj);
+            if (abstractC2897.m6058(obj, type, j)) {
+                abstractC2897.mo6042(AbstractC2867.m5943(obj.getClass()));
+            }
+            if (objApply != this.f8836 && objApply != null) {
+                abstractC2897.mo5997();
+                abstractC2897.mo6031("year");
+                abstractC2897.mo5973(iIntValue);
+                abstractC2897.mo6031("month");
+                abstractC2897.mo5973(iIntValue2);
+                abstractC2897.mo6031("day");
+                abstractC2897.mo5973(iIntValue3);
+                abstractC2897.mo6031("hour");
+                abstractC2897.mo5973(iApplyAsInt);
+                abstractC2897.mo6031("minute");
+                abstractC2897.mo5973(iApplyAsInt2);
+                abstractC2897.mo6031("second");
+                abstractC2897.mo5973(iApplyAsInt3);
+                abstractC2897.mo6031("millis");
+                abstractC2897.mo5973(iApplyAsInt4);
+                abstractC2897.mo6031("chronology");
+                abstractC2897.mo6037(objApply);
+                abstractC2897.mo5994();
+                return;
+            }
+            LocalDateTime localDateTimeOf = LocalDateTime.of(iIntValue, iIntValue2, iIntValue3, iApplyAsInt, iApplyAsInt2, iApplyAsInt3, iApplyAsInt4 * 1000000);
+            DateTimeFormatter dateTimeFormatterM13869 = m13869();
+            if (dateTimeFormatterM13869 != null) {
+                dateTimeFormatter = dateTimeFormatterM13869;
+            }
+            if (dateTimeFormatter == null) {
+                abstractC2897.mo5975(localDateTimeOf);
+            } else {
+                abstractC2897.mo6017(dateTimeFormatter.format(localDateTimeOf));
+            }
+        } catch (IllegalAccessException | InvocationTargetException e) {
+            C0276.m843("write LocalDateWriter error", e);
         }
-        return this.f8846;
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        int i = this.f8847;
-        Constructor constructor = this.f8844;
-        Class cls = this.f8843;
-        Constructor constructor2 = this.f8845;
-        switch (i) {
-            case 0:
-                byte bMo6138 = abstractC2898.mo6138();
-                if (bMo6138 == -87) {
-                    LocalDate localDateMo6181 = abstractC2898.mo6181();
-                    try {
-                    } catch (IllegalAccessException | InstantiationException | InvocationTargetException e) {
-                        C0276.m842(abstractC2898.mo6124("read org.joda.time.LocalDate error"), e);
-                        return null;
-                    }
-                } else if (!abstractC2898.mo6131()) {
-                    C0276.m849(abstractC2898.mo6124("not support " + InterfaceC2911.m6299(bMo6138)));
-                } else {
-                    abstractC2898.mo6102();
-                    Integer numValueOf = null;
-                    Integer numValueOf2 = null;
-                    Integer numValueOf3 = null;
-                    Object objMo6094 = null;
-                    while (!abstractC2898.mo6106()) {
-                        long jMo6083 = abstractC2898.mo6083();
-                        if (jMo6083 == AbstractC2836.f8825) {
-                            numValueOf = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo6083 == AbstractC2836.f8824) {
-                            numValueOf2 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo6083 == AbstractC2836.f8823) {
-                            numValueOf3 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo6083 != AbstractC2836.f8826) {
-                            C0276.m849(abstractC2898.mo6124("not support fieldName " + abstractC2898.mo6058()));
-                        } else {
-                            objMo6094 = abstractC2898.mo6094(cls);
-                        }
-                        break;
-                    }
-                    try {
-                    } catch (IllegalAccessException | InstantiationException | InvocationTargetException e2) {
-                        C0276.m842(abstractC2898.mo6124("read org.joda.time.LocalDate error"), e2);
-                        return null;
-                    }
-                }
-                break;
-            default:
-                byte bMo61382 = abstractC2898.mo6138();
-                if (bMo61382 == -87) {
-                    LocalDate localDateMo61812 = abstractC2898.mo6181();
-                    try {
-                    } catch (IllegalAccessException | InstantiationException | InvocationTargetException e3) {
-                        C0276.m842(abstractC2898.mo6124("read org.joda.time.LocalDate error"), e3);
-                        return null;
-                    }
-                } else if (bMo61382 == -88) {
-                    LocalDateTime localDateTimeMo6176 = abstractC2898.mo6176();
-                    try {
-                    } catch (IllegalAccessException | InstantiationException | InvocationTargetException e4) {
-                        C0276.m842(abstractC2898.mo6124("read org.joda.time.LocalDate error"), e4);
-                        return null;
-                    }
-                } else if (!abstractC2898.mo6131()) {
-                    C0276.m849(abstractC2898.mo6124("not support " + InterfaceC2911.m6299(bMo61382)));
-                } else {
-                    abstractC2898.mo6102();
-                    Integer numValueOf4 = null;
-                    Integer numValueOf5 = null;
-                    Integer numValueOf6 = null;
-                    Integer numValueOf7 = null;
-                    Integer numValueOf8 = null;
-                    Integer numValueOf9 = null;
-                    Integer numValueOf10 = null;
-                    Object objMo60942 = null;
-                    while (!abstractC2898.mo6106()) {
-                        long jMo60832 = abstractC2898.mo6083();
-                        if (jMo60832 == AbstractC2836.f8825) {
-                            numValueOf4 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo60832 == AbstractC2836.f8824) {
-                            numValueOf5 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo60832 == AbstractC2836.f8823) {
-                            numValueOf6 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo60832 == AbstractC2836.f8822) {
-                            numValueOf7 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo60832 == AbstractC2836.f8821) {
-                            numValueOf8 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo60832 == AbstractC2836.f8820) {
-                            numValueOf9 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo60832 == AbstractC2836.f8827) {
-                            numValueOf10 = Integer.valueOf(abstractC2898.mo6167());
-                        } else if (jMo60832 != AbstractC2836.f8826) {
-                            C0276.m849(abstractC2898.mo6124("not support fieldName " + abstractC2898.mo6058()));
-                        } else {
-                            objMo60942 = abstractC2898.mo6094(cls);
-                        }
-                        break;
-                    }
-                    try {
-                    } catch (IllegalAccessException | InstantiationException | InvocationTargetException e5) {
-                        C0276.m842(abstractC2898.mo6124("read org.joda.time.LocalDate error"), e5);
-                        return null;
-                    }
-                }
-                break;
-        }
-        return null;
     }
 }

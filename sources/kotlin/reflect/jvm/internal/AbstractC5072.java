@@ -1,56 +1,42 @@
 package kotlin.reflect.jvm.internal;
 
-import androidx.activity.AbstractC0053;
-import kotlin.Result;
+import java.io.Serializable;
+import java.util.Collections;
+import kotlin.C5176;
+import kotlin.collections.EmptyList;
+import kotlin.jvm.internal.AbstractC4396;
+import kotlin.jvm.internal.C4397;
+import kotlin.reflect.InterfaceC5087;
+import kotlin.reflect.InterfaceC5093;
+import kotlin.reflect.jvm.internal.types.C4927;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言楪子哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言楪子哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5072 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final C4927 f14615;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final InterfaceC5087 f14616;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final boolean f14620;
+    public static final InterfaceC5087 f14617;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final boolean f14621;
+    public static final InterfaceC5087 f14618;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final boolean f14622;
+    public static final InterfaceC5087 f14619 = AbstractC4396.m8912(Object.class);
 
     static {
-        Object objM162;
-        Object objM1622;
-        Object objM1623;
-        try {
-            objM162 = Result.m8755constructorimpl(System.getProperty("kotlin.reflect.jvm.useK1Implementation"));
-        } catch (Throwable th) {
-            objM162 = AbstractC0053.m162(th);
-        }
-        if (Result.m8761isFailureimpl(objM162)) {
-            objM162 = null;
-        }
-        String str = (String) objM162;
-        boolean z = false;
-        f14622 = str != null && Boolean.parseBoolean(str);
-        try {
-            objM1622 = Result.m8755constructorimpl(System.getProperty("kotlin.reflect.jvm.newFakeOverridesImplementation"));
-        } catch (Throwable th2) {
-            objM1622 = AbstractC0053.m162(th2);
-        }
-        if (Result.m8761isFailureimpl(objM1622)) {
-            objM1622 = null;
-        }
-        String str2 = (String) objM1622;
-        f14621 = str2 != null && Boolean.parseBoolean(str2);
-        try {
-            objM1623 = Result.m8755constructorimpl(System.getProperty("kotlin.reflect.jvm.loadMetadataDirectly"));
-        } catch (Throwable th3) {
-            objM1623 = AbstractC0053.m162(th3);
-        }
-        String str3 = (String) (Result.m8761isFailureimpl(objM1623) ? null : objM1623);
-        if (str3 != null && Boolean.parseBoolean(str3)) {
-            z = true;
-        }
-        f14620 = z;
+        C4397 c4397 = AbstractC4396.f12975;
+        f14618 = c4397.mo8919(c4397.mo8917(Object.class), Collections.EMPTY_LIST, true);
+        f14617 = AbstractC4396.m8912(Cloneable.class);
+        f14616 = AbstractC4396.m8912(Serializable.class);
+        InterfaceC5093 interfaceC5093Mo8917 = c4397.mo8917(C5176.class);
+        EmptyList emptyList = EmptyList.INSTANCE;
+        f14615 = new C4927(interfaceC5093Mo8917, emptyList, false, emptyList, null, false, false, false, null, C4961.f14343);
     }
 }

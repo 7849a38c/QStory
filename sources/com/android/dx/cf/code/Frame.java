@@ -1,13 +1,13 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.util.IntList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Frame {
     private final LocalsArray locals;
@@ -16,11 +16,11 @@ public final class Frame {
 
     private Frame(LocalsArray localsArray, ExecutionStack executionStack, IntList intList) {
         if (localsArray == null) {
-            C2632.m5298("locals == null");
+            C2633.m5343("locals == null");
             throw null;
         }
         if (executionStack == null) {
-            C2632.m5298("stack == null");
+            C2633.m5343("stack == null");
             throw null;
         }
         intList.throwIfMutable();
@@ -130,7 +130,7 @@ public final class Frame {
             int size4 = intList2.size();
             for (int i3 = size4 - 1; i3 >= 0; i3--) {
                 if (intList2.get(i3) != intListMutableCopy.get((size3 - size4) + i3)) {
-                    C2632.m5294("Incompatible merged subroutines");
+                    C2633.m5339("Incompatible merged subroutines");
                     return null;
                 }
             }
@@ -158,10 +158,10 @@ public final class Frame {
             }
             return new Frame(localsArraySubArrayForLabel, this.stack, intListMutableCopy);
         } catch (IndexOutOfBoundsException unused) {
-            C2632.m5294("returning from invalid subroutine");
+            C2633.m5339("returning from invalid subroutine");
             return null;
         } catch (NullPointerException unused2) {
-            C2632.m5298("can't return from non-subroutine");
+            C2633.m5343("can't return from non-subroutine");
             return null;
         }
     }

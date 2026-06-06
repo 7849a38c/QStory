@@ -1,16 +1,16 @@
 package com.android.dx.dex.file;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.AccessFlags;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstFieldRef;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
-import com.bumptech.glide.AbstractC3065;
+import com.bumptech.glide.AbstractC3055;
 import java.io.PrintWriter;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class EncodedField extends EncodedMember implements Comparable<EncodedField> {
     private final CstFieldRef field;
@@ -20,7 +20,7 @@ public final class EncodedField extends EncodedMember implements Comparable<Enco
         if (cstFieldRef != null) {
             this.field = cstFieldRef;
         } else {
-            C2632.m5298("field == null");
+            C2633.m5343("field == null");
             throw null;
         }
     }
@@ -47,8 +47,8 @@ public final class EncodedField extends EncodedMember implements Comparable<Enco
         int accessFlags = getAccessFlags();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(0, String.format("  [%x] %s", Integer.valueOf(i2), this.field.toHuman()));
-            annotatedOutput.annotate(AbstractC3065.m6847(i3), "    field_idx:    " + Hex.u4(iIndexOf));
-            annotatedOutput.annotate(AbstractC3065.m6847(accessFlags), "    access_flags: " + AccessFlags.fieldString(accessFlags));
+            annotatedOutput.annotate(AbstractC3055.m6637(i3), "    field_idx:    " + Hex.u4(iIndexOf));
+            annotatedOutput.annotate(AbstractC3055.m6637(accessFlags), "    access_flags: " + AccessFlags.fieldString(accessFlags));
         }
         annotatedOutput.writeUleb128(i3);
         annotatedOutput.writeUleb128(accessFlags);

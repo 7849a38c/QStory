@@ -1,56 +1,94 @@
 package p056;
 
-import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6136;
-import p087.AbstractC7143;
-import p088.C7151;
-import p089.InterfaceC7180;
+import io.modelcontextprotocol.kotlin.sdk.CreateMessageRequest$IncludeContext;
+import io.modelcontextprotocol.kotlin.sdk.ErrorCode$Defined;
+import io.modelcontextprotocol.kotlin.sdk.LoggingLevel;
+import io.modelcontextprotocol.kotlin.sdk.Method$Defined;
+import io.modelcontextprotocol.kotlin.sdk.Role;
+import java.lang.annotation.Annotation;
+import p052.InterfaceC6543;
+import p087.C7077;
+import p087.C7103;
+import p087.C7135;
+import p087.C7146;
+import p088.C7154;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7180
-public final class C6631 implements InterfaceC6795 {
-    public static final C6623 Companion = new C6623();
+public final /* synthetic */ class C6631 implements InterfaceC6543 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7151 f18023;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f18017;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6632 f18024;
-
-    public C6631(int i, C6632 c6632, C7151 c7151) {
-        if (1 != (i & 1)) {
-            AbstractC7143.m12393(i, 1, C6624.f18014.getDescriptor());
-            throw null;
-        }
-        this.f18024 = c6632;
-        if ((i & 2) == 0) {
-            this.f18023 = AbstractC6601.f17981;
-        } else {
-            this.f18023 = c7151;
-        }
+    public /* synthetic */ C6631(int i) {
+        this.f18017 = i;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // p052.InterfaceC6543
+    public final Object invoke() {
+        switch (this.f18017) {
+            case 0:
+                return CreateMessageRequest$IncludeContext.Companion.serializer();
+            case 1:
+                return new C7103(C7135.f19089, 0);
+            case 2:
+                return CreateMessageRequest$IncludeContext._init_$_anonymous_();
+            case 3:
+                return Role.Companion.serializer();
+            case 4:
+                return ErrorCode$Defined._init_$_anonymous_();
+            case 5:
+                C7135 c7135 = C7135.f19089;
+                return new C7077(c7135, c7135, 1);
+            case 6:
+                return new C7103(C6737.f18164, 0);
+            case 7:
+                return new C6835();
+            case 8:
+                return new C6835();
+            case 9:
+                return new C7103(C6753.f18181, 0);
+            case 10:
+                return new C7103(C6799.f18237, 0);
+            case 11:
+                return new C7103(C6794.f18234, 0);
+            case 12:
+                return new C7103(C6768.f18205, 0);
+            case 13:
+                return new C7103(C6579.f17951, 0);
+            case 14:
+                return LoggingLevel._init_$_anonymous_();
+            case 15:
+                return LoggingLevel.Companion.serializer();
+            case 16:
+                return LoggingLevel.Companion.serializer();
+            case 17:
+                return Method$Defined._init_$_anonymous_();
+            case 18:
+                return new C7103(C6815.f18255, 0);
+            case 19:
+                return new C6835();
+            case 20:
+                return new C7103(C6750.f18176, 0);
+            case 21:
+                return Role.Companion.serializer();
+            case 22:
+                return new C7103(C6779.f18215, 0);
+            case 23:
+                return Role._init_$_anonymous_();
+            case 24:
+                return Role.Companion.serializer();
+            case 25:
+                return new C7146("io.modelcontextprotocol.kotlin.sdk.StopReason.EndTurn", C6766.INSTANCE, new Annotation[0]);
+            case 26:
+                return new C7146("io.modelcontextprotocol.kotlin.sdk.StopReason.MaxTokens", C6765.INSTANCE, new Annotation[0]);
+            case 27:
+                return new C7146("io.modelcontextprotocol.kotlin.sdk.StopReason.StopSequence", C6583.INSTANCE, new Annotation[0]);
+            case 28:
+                return new C7103(C7135.f19089, 0);
+            default:
+                return C7154.f19117;
         }
-        if (!(obj instanceof C6631)) {
-            return false;
-        }
-        C6631 c6631 = (C6631) obj;
-        return AbstractC4394.m8917(this.f18024, c6631.f18024) && AbstractC4394.m8917(this.f18023, c6631.f18023);
-    }
-
-    public final int hashCode() {
-        return this.f18023.f19121.hashCode() + (this.f18024.hashCode() * 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("CompleteResult(completion=");
-        sb.append(this.f18024);
-        sb.append(", _meta=");
-        return AbstractC6136.m11552(sb, this.f18023, ')');
     }
 }

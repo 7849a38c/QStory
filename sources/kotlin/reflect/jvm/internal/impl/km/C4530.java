@@ -1,32 +1,44 @@
 package kotlin.reflect.jvm.internal.impl.km;
 
-import androidx.activity.AbstractC0053;
-import p000.AbstractC6087;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.collections.AbstractC4345;
+import p085.C7054;
+import p085.C7056;
+import p086.C7061;
+import p086.InterfaceC7060;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4530 extends AbstractC6087 {
+public final class C4530 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final ArrayList f13195;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public int f13199;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final ArrayList f13198 = new ArrayList();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final ArrayList f13197 = new ArrayList(0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int f13196;
+    public final ArrayList f13196 = new ArrayList(0);
 
     public C4530(int i) {
-        this.f13196 = i;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        this.f13199 = i;
+        InterfaceC7060.f18960.getClass();
+        List listM12378 = C7061.m12378();
+        ArrayList arrayList = new ArrayList(AbstractC4345.m8822(listM12378, 10));
+        Iterator it = listM12378.iterator();
+        while (it.hasNext()) {
+            ((C7054) ((InterfaceC7060) it.next())).getClass();
+            arrayList.add(new C7056());
         }
-        return (obj instanceof C4530) && this.f13196 == ((C4530) obj).f13196;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.f13196);
-    }
-
-    public final String toString() {
-        return AbstractC0053.m154(new StringBuilder("TypeParameter(id="), this.f13196, ')');
+        this.f13195 = arrayList;
     }
 }

@@ -6,10 +6,10 @@ import com.esotericsoftware.kryo.util.Pool;
 import com.esotericsoftware.kryo.util.Util;
 import java.io.IOException;
 import java.io.OutputStream;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Output extends OutputStream implements AutoCloseable, Pool.Poolable {
     protected byte[] buffer;
@@ -23,11 +23,11 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
     public Output(int i, int i2) {
         this.varEncoding = true;
         if (i > i2 && i2 != -1) {
-            C5919.m11249(AbstractC6136.m11559(i, i2, "bufferSize: ", " cannot be greater than maxBufferSize: "));
+            C5925.m11310(AbstractC6183.m11591(i, i2, "bufferSize: ", " cannot be greater than maxBufferSize: "));
             throw null;
         }
         if (i2 < -1) {
-            C5919.m11249(AbstractC6136.m11556(i2, "maxBufferSize cannot be < -1: "));
+            C5925.m11310(AbstractC6183.m11588(i2, "maxBufferSize cannot be < -1: "));
             throw null;
         }
         this.capacity = i;
@@ -224,7 +224,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
         if (i > i5 - i4) {
             int i6 = this.maxCapacity;
             if (i > i5) {
-                throw new KryoBufferOverflowException(AbstractC6136.m11559(i6, i, "Buffer overflow. Max capacity: ", ", required: "));
+                throw new KryoBufferOverflowException(AbstractC6183.m11591(i6, i, "Buffer overflow. Max capacity: ", ", required: "));
             }
             throw new KryoBufferOverflowException("Buffer overflow. Available: " + (i6 - this.position) + ", required: " + i);
         }
@@ -249,14 +249,14 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
 
     public void setBuffer(byte[] bArr, int i) {
         if (bArr == null) {
-            C5919.m11249("buffer cannot be null.");
+            C5925.m11310("buffer cannot be null.");
             return;
         }
         if (bArr.length > i && i != -1) {
             throw new IllegalArgumentException("buffer has length: " + bArr.length + " cannot be greater than maxBufferSize: " + i);
         }
         if (i < -1) {
-            C5919.m11249(AbstractC6136.m11556(i, "maxBufferSize cannot be < -1: "));
+            C5925.m11310(AbstractC6183.m11588(i, "maxBufferSize cannot be < -1: "));
             return;
         }
         this.buffer = bArr;
@@ -382,7 +382,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
 
     public void writeBytes(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5919.m11249("bytes cannot be null.");
+            C5925.m11310("bytes cannot be null.");
             return;
         }
         int iMin = Math.min(this.capacity - this.position, i2);
@@ -516,7 +516,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
 
     public void writeInt(int i, int i2) {
         if (i2 < 0 || i2 > 4) {
-            C5919.m11249(AbstractC6136.m11556(i2, "count must be >= 0 and <= 4: "));
+            C5925.m11310(AbstractC6183.m11588(i2, "count must be >= 0 and <= 4: "));
             return;
         }
         require(i2);
@@ -961,7 +961,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
         if (bArr != null) {
             writeBytes(bArr, 0, bArr.length);
         } else {
-            C5919.m11249("bytes cannot be null.");
+            C5925.m11310("bytes cannot be null.");
         }
     }
 
@@ -984,7 +984,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
         if (bArr != null) {
             writeBytes(bArr, 0, bArr.length);
         } else {
-            C5919.m11249("bytes cannot be null.");
+            C5925.m11310("bytes cannot be null.");
         }
     }
 
@@ -1005,7 +1005,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
         if (bArr != null) {
             setBuffer(bArr, i);
         } else {
-            C5919.m11249("buffer cannot be null.");
+            C5925.m11310("buffer cannot be null.");
             throw null;
         }
     }
@@ -1015,7 +1015,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
         if (outputStream != null) {
             this.outputStream = outputStream;
         } else {
-            C5919.m11249("outputStream cannot be null.");
+            C5925.m11310("outputStream cannot be null.");
             throw null;
         }
     }
@@ -1037,7 +1037,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
         if (outputStream != null) {
             this.outputStream = outputStream;
         } else {
-            C5919.m11249("outputStream cannot be null.");
+            C5925.m11310("outputStream cannot be null.");
             throw null;
         }
     }
@@ -1048,7 +1048,7 @@ public class Output extends OutputStream implements AutoCloseable, Pool.Poolable
 
     public void writeLong(long j, int i) {
         if (i < 0 || i > 8) {
-            C5919.m11249(AbstractC6136.m11556(i, "count must be >= 0 and <= 8: "));
+            C5925.m11310(AbstractC6183.m11588(i, "count must be >= 0 and <= 8: "));
         } else {
             if (i <= 4) {
                 writeInt((int) j, i);

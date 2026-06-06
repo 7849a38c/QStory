@@ -2,17 +2,17 @@ package android.support.v4.os;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import com.google.android.material.internal.C3162;
-import p174.BinderC7735;
-import p174.InterfaceC7736;
+import com.google.android.material.internal.C3163;
+import p174.BinderC7736;
+import p174.InterfaceC7737;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ResultReceiver implements Parcelable {
-    public static final Parcelable.Creator<ResultReceiver> CREATOR = new C3162(5);
+    public static final Parcelable.Creator<ResultReceiver> CREATOR = new C3163(5);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public InterfaceC7736 f0;
+    public InterfaceC7737 f0;
 
     @Override // android.os.Parcelable
     public final int describeContents() {
@@ -24,9 +24,9 @@ public class ResultReceiver implements Parcelable {
         synchronized (this) {
             try {
                 if (this.f0 == null) {
-                    BinderC7735 binderC7735 = new BinderC7735();
-                    binderC7735.attachInterface(binderC7735, InterfaceC7736.f21001);
-                    this.f0 = binderC7735;
+                    BinderC7736 binderC7736 = new BinderC7736();
+                    binderC7736.attachInterface(binderC7736, InterfaceC7737.f20996);
+                    this.f0 = binderC7736;
                 }
                 parcel.writeStrongBinder(this.f0.asBinder());
             } catch (Throwable th) {

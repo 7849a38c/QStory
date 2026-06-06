@@ -5,9 +5,9 @@ import java.security.PrivilegedAction;
 import java.util.Arrays;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class GetMethodAction implements PrivilegedAction<Method> {
@@ -33,7 +33,7 @@ public class GetMethodAction implements PrivilegedAction<Method> {
     }
 
     public int hashCode() {
-        return AbstractC6136.m11539(AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.type), 31, this.name) + Arrays.hashCode(this.parameter);
+        return AbstractC6183.m11572(AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.type), 31, this.name) + Arrays.hashCode(this.parameter);
     }
 
     @Override // java.security.PrivilegedAction

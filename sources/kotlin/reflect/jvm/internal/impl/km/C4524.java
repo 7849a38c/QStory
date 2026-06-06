@@ -3,38 +3,51 @@ package kotlin.reflect.jvm.internal.impl.km;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
-import p086.C7060;
-import p086.InterfaceC7059;
+import kotlin.collections.AbstractC4345;
+import p085.C7054;
+import p085.C7058;
+import p086.C7061;
+import p086.InterfaceC7060;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4524 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final ArrayList f13174;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final ArrayList f13175;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final ArrayList f13176;
+    public final KmVariance f13176;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final ArrayList f13177;
+    public final int f13177;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ArrayList f13178;
+    public final String f13178;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public int f13179;
 
-    public C4524(int i, String str) {
+    public C4524(int i, String str, int i2, KmVariance kmVariance) {
         str.getClass();
+        kmVariance.getClass();
         this.f13179 = i;
-        this.f13178 = new ArrayList(0);
-        this.f13177 = new ArrayList(0);
-        this.f13176 = new ArrayList(0);
-        InterfaceC7059.f18965.getClass();
-        List listM12351 = C7060.m12351();
-        new ArrayList();
-        Iterator it = listM12351.iterator();
+        this.f13178 = str;
+        this.f13177 = i2;
+        this.f13176 = kmVariance;
+        this.f13175 = new ArrayList(1);
+        InterfaceC7060.f18960.getClass();
+        List listM12378 = C7061.m12378();
+        ArrayList arrayList = new ArrayList(AbstractC4345.m8822(listM12378, 10));
+        Iterator it = listM12378.iterator();
         while (it.hasNext()) {
-            ((InterfaceC7059) it.next()).getClass();
+            ((C7054) ((InterfaceC7060) it.next())).getClass();
+            arrayList.add(new C7058());
         }
+        this.f13174 = arrayList;
     }
 }

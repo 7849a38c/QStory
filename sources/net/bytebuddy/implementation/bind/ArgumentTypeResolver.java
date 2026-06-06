@@ -7,14 +7,14 @@ import net.bytebuddy.description.method.ParameterList;
 import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.implementation.bind.MethodDelegationBinder;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum ArgumentTypeResolver implements MethodDelegationBinder.AmbiguityResolver {
     INSTANCE;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ParameterIndexToken {
         private final int parameterIndex;
 
@@ -34,7 +34,7 @@ public enum ArgumentTypeResolver implements MethodDelegationBinder.AmbiguityReso
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum PrimitiveTypePrecedence {
         BOOLEAN(0),
         BYTE(1),
@@ -76,7 +76,7 @@ public enum ArgumentTypeResolver implements MethodDelegationBinder.AmbiguityReso
             if (typeDescription.represents(Double.TYPE)) {
                 return DOUBLE;
             }
-            C5919.m11249(AbstractC2442.m4566("Not a non-void, primitive type ", typeDescription));
+            C5925.m11310(AbstractC2442.m4572("Not a non-void, primitive type ", typeDescription));
             return null;
         }
 

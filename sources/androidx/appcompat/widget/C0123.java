@@ -8,7 +8,7 @@ import android.widget.RatingBar;
 import com.davemorrissey.labs.subscaleview.R;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0123 extends RatingBar {
 
@@ -17,10 +17,10 @@ public final class C0123 extends RatingBar {
 
     public C0123(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.ratingBarStyle);
-        AbstractC0152.m606(getContext(), this);
+        AbstractC0152.m607(getContext(), this);
         C0133 c0133 = new C0133(this);
         this.f550 = c0133;
-        c0133.mo530(attributeSet, R.attr.ratingBarStyle);
+        c0133.mo531(attributeSet, R.attr.ratingBarStyle);
     }
 
     @Override // android.widget.RatingBar, android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View

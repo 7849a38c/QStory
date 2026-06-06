@@ -1,63 +1,127 @@
 package p046;
 
-import androidx.compose.runtime.C1322;
-import java.util.Map;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.LazyThreadSafetyMode;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4461;
-import kotlin.reflect.jvm.internal.impl.name.C4686;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p049.AbstractC6529;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.collections.AbstractC4344;
+import kotlin.collections.EmptyList;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4465;
+import kotlin.reflect.jvm.internal.impl.name.C4687;
+import kotlin.sequences.AbstractC5122;
+import kotlin.sequences.C5116;
+import p073.C6927;
+import p253.AbstractC8190;
 
-/* JADX INFO: renamed from: 飘花落叶言世子兰哲苏楪.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子兰哲苏楪.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6485 implements InterfaceC6477 {
+public final class C6485 implements InterfaceC6481 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC5183 f17778;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Object f17772;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Map f17779;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f17773;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C4686 f17780;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final AbstractC6529 f17781;
-
-    public C6485(AbstractC6529 abstractC6529, C4686 c4686, Map map) {
-        abstractC6529.getClass();
-        c4686.getClass();
-        this.f17781 = abstractC6529;
-        this.f17780 = c4686;
-        this.f17779 = map;
-        this.f17778 = AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C1322(this, 11));
+    public C6485(int i, List list) {
+        this.f17773 = i;
+        switch (i) {
+            case 1:
+                list.getClass();
+                this.f17772 = list;
+                break;
+            default:
+                this.f17772 = list;
+                break;
+        }
     }
 
-    @Override // p046.InterfaceC6477
-    public final AbstractC4881 getType() {
-        Object value = this.f17778.getValue();
-        value.getClass();
-        return (AbstractC4881) value;
+    @Override // p046.InterfaceC6481
+    public final boolean isEmpty() {
+        int i = this.f17773;
+        Object obj = this.f17772;
+        switch (i) {
+            case 0:
+                return ((List) obj).isEmpty();
+            case 1:
+                List list = (List) obj;
+                if (list == null || !list.isEmpty()) {
+                    Iterator it = list.iterator();
+                    while (it.hasNext()) {
+                        if (!((InterfaceC6481) it.next()).isEmpty()) {
+                            return false;
+                        }
+                    }
+                }
+                return true;
+            default:
+                return false;
+        }
     }
 
-    @Override // p046.InterfaceC6477
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final Map mo9186() {
-        return this.f17779;
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        int i = this.f17773;
+        Object obj = this.f17772;
+        switch (i) {
+            case 0:
+                return ((List) obj).iterator();
+            case 1:
+                return new C5116(AbstractC5122.m10114(AbstractC4344.m8803((List) obj), C6483.f17769));
+            default:
+                return EmptyList.INSTANCE.iterator();
+        }
     }
 
-    @Override // p046.InterfaceC6477
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC4461 mo9187() {
-        return InterfaceC4461.f13087;
+    public String toString() {
+        switch (this.f17773) {
+            case 0:
+                return ((List) this.f17772).toString();
+            default:
+                return super.toString();
+        }
     }
 
-    @Override // p046.InterfaceC6477
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final C4686 mo9188() {
-        return this.f17780;
+    @Override // p046.InterfaceC6481
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪 */
+    public final InterfaceC6478 mo9517(C4687 c4687) {
+        int i = this.f17773;
+        Object obj = this.f17772;
+        switch (i) {
+            case 0:
+                return AbstractC8190.m13684(this, c4687);
+            case 1:
+                c4687.getClass();
+                C5116 c5116 = new C5116(AbstractC5122.m10112(AbstractC4344.m8803((List) obj), new C4465(c4687, 1)));
+                return (InterfaceC6478) (c5116.hasNext() ? c5116.next() : null);
+            default:
+                c4687.getClass();
+                if (c4687.equals((C4687) obj)) {
+                    return C6927.f18481;
+                }
+                return null;
+        }
+    }
+
+    @Override // p046.InterfaceC6481
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰 */
+    public final boolean mo9518(C4687 c4687) {
+        switch (this.f17773) {
+            case 1:
+                c4687.getClass();
+                Iterator it = ((Iterable) AbstractC4344.m8803((List) this.f17772).f12928).iterator();
+                while (it.hasNext()) {
+                    if (((InterfaceC6481) it.next()).mo9518(c4687)) {
+                        break;
+                    }
+                }
+                break;
+        }
+        return AbstractC8190.m13700(this, c4687);
+    }
+
+    public C6485(C4687 c4687) {
+        this.f17773 = 2;
+        c4687.getClass();
+        this.f17772 = c4687;
     }
 }

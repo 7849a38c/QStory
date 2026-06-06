@@ -13,21 +13,21 @@ import androidx.appcompat.app.C0113;
 import androidx.appcompat.view.menu.ActionMenuItemView;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.ArrayList;
-import p190.AbstractC7793;
-import p190.ActionProviderVisibilityListenerC7791;
-import p190.C7799;
-import p190.InterfaceC7786;
+import p190.AbstractC7794;
+import p190.ActionProviderVisibilityListenerC7792;
+import p190.C7800;
 import p190.InterfaceC7787;
 import p190.InterfaceC7788;
 import p190.InterfaceC7789;
-import p190.MenuC7801;
-import p190.SubMenuC7774;
-import top.suzhelan.qstory.hook.item.C5919;
+import p190.InterfaceC7790;
+import p190.MenuC7802;
+import p190.SubMenuC7775;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0197 implements InterfaceC7789 {
+public final class C0197 implements InterfaceC7790 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
     public C0207 f775;
@@ -66,13 +66,13 @@ public final class C0197 implements InterfaceC7789 {
     public int f787;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public InterfaceC7788 f788;
+    public InterfaceC7789 f788;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final LayoutInflater f789;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public InterfaceC7787 f790;
+    public InterfaceC7788 f790;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
     public C0206 f791;
@@ -81,7 +81,7 @@ public final class C0197 implements InterfaceC7789 {
     public Context f794;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public MenuC7801 f795;
+    public MenuC7802 f795;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final Context f796;
@@ -103,21 +103,21 @@ public final class C0197 implements InterfaceC7789 {
         this.f789 = LayoutInflater.from(context);
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final boolean mo608() {
+    public final boolean mo609() {
         int size;
-        ArrayList arrayListM13139;
+        ArrayList arrayListM13167;
         int i;
         boolean z;
         C0197 c0197 = this;
-        MenuC7801 menuC7801 = c0197.f795;
-        if (menuC7801 != null) {
-            arrayListM13139 = menuC7801.m13139();
-            size = arrayListM13139.size();
+        MenuC7802 menuC7802 = c0197.f795;
+        if (menuC7802 != null) {
+            arrayListM13167 = menuC7802.m13167();
+            size = arrayListM13167.size();
         } else {
             size = 0;
-            arrayListM13139 = null;
+            arrayListM13167 = null;
         }
         int i2 = c0197.f787;
         int i3 = c0197.f776;
@@ -133,8 +133,8 @@ public final class C0197 implements InterfaceC7789 {
             if (i4 >= size) {
                 break;
             }
-            C7799 c7799 = (C7799) arrayListM13139.get(i4);
-            int i7 = c7799.f21225;
+            C7800 c7800 = (C7800) arrayListM13167.get(i4);
+            int i7 = c7800.f21222;
             if ((i7 & 2) == 2) {
                 i5++;
             } else if ((i7 & 1) == 1) {
@@ -142,7 +142,7 @@ public final class C0197 implements InterfaceC7789 {
             } else {
                 z2 = true;
             }
-            if (c0197.f786 && c7799.f21219) {
+            if (c0197.f786 && c7800.f21216) {
                 i2 = 0;
             }
             i4++;
@@ -156,14 +156,14 @@ public final class C0197 implements InterfaceC7789 {
         int i9 = 0;
         int i10 = 0;
         while (i9 < size) {
-            C7799 c77992 = (C7799) arrayListM13139.get(i9);
-            int i11 = c77992.f21225;
+            C7800 c78002 = (C7800) arrayListM13167.get(i9);
+            int i11 = c78002.f21222;
             boolean z3 = (i11 & 2) == i ? z : false;
-            int i12 = c77992.f21245;
+            int i12 = c78002.f21242;
             if (z3) {
-                View viewM699 = c0197.m699(c77992, null, viewGroup);
-                viewM699.measure(iMakeMeasureSpec, iMakeMeasureSpec);
-                int measuredWidth = viewM699.getMeasuredWidth();
+                View viewM700 = c0197.m700(c78002, null, viewGroup);
+                viewM700.measure(iMakeMeasureSpec, iMakeMeasureSpec);
+                int measuredWidth = viewM700.getMeasuredWidth();
                 i3 -= measuredWidth;
                 if (i10 == 0) {
                     i10 = measuredWidth;
@@ -171,14 +171,14 @@ public final class C0197 implements InterfaceC7789 {
                 if (i12 != 0) {
                     sparseBooleanArray.put(i12, z);
                 }
-                c77992.m13123(z);
+                c78002.m13151(z);
             } else if ((i11 & 1) == z) {
                 boolean z4 = sparseBooleanArray.get(i12);
                 boolean z5 = ((i8 > 0 || z4) && i3 > 0) ? z : false;
                 if (z5) {
-                    View viewM6992 = c0197.m699(c77992, null, viewGroup);
-                    viewM6992.measure(iMakeMeasureSpec, iMakeMeasureSpec);
-                    int measuredWidth2 = viewM6992.getMeasuredWidth();
+                    View viewM7002 = c0197.m700(c78002, null, viewGroup);
+                    viewM7002.measure(iMakeMeasureSpec, iMakeMeasureSpec);
+                    int measuredWidth2 = viewM7002.getMeasuredWidth();
                     i3 -= measuredWidth2;
                     if (i10 == 0) {
                         i10 = measuredWidth2;
@@ -190,21 +190,21 @@ public final class C0197 implements InterfaceC7789 {
                 } else if (z4) {
                     sparseBooleanArray.put(i12, false);
                     for (int i13 = 0; i13 < i9; i13++) {
-                        C7799 c77993 = (C7799) arrayListM13139.get(i13);
-                        if (c77993.f21245 == i12) {
-                            if ((c77993.f21226 & 32) == 32) {
+                        C7800 c78003 = (C7800) arrayListM13167.get(i13);
+                        if (c78003.f21242 == i12) {
+                            if ((c78003.f21223 & 32) == 32) {
                                 i8++;
                             }
-                            c77993.m13123(false);
+                            c78003.m13151(false);
                         }
                     }
                 }
                 if (z5) {
                     i8--;
                 }
-                c77992.m13123(z5);
+                c78002.m13151(z5);
             } else {
-                c77992.m13123(false);
+                c78002.m13151(false);
                 i9++;
                 i = 2;
                 c0197 = this;
@@ -218,18 +218,18 @@ public final class C0197 implements InterfaceC7789 {
         return z;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final boolean mo609(C7799 c7799) {
+    public final boolean mo610(C7800 c7800) {
         return false;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo610(Context context, MenuC7801 menuC7801) {
+    public final void mo611(Context context, MenuC7802 menuC7802) {
         this.f794 = context;
         LayoutInflater.from(context);
-        this.f795 = menuC7801;
+        this.f795 = menuC7802;
         Resources resources = context.getResources();
         if (!this.f778) {
             this.f779 = true;
@@ -269,20 +269,20 @@ public final class C0197 implements InterfaceC7789 {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final boolean mo611(SubMenuC7774 subMenuC7774) {
+    public final boolean mo612(SubMenuC7775 subMenuC7775) {
         boolean z;
-        if (subMenuC7774.hasVisibleItems()) {
-            SubMenuC7774 subMenuC77742 = subMenuC7774;
+        if (subMenuC7775.hasVisibleItems()) {
+            SubMenuC7775 subMenuC77752 = subMenuC7775;
             while (true) {
-                MenuC7801 menuC7801 = subMenuC77742.f21111;
-                if (menuC7801 == this.f795) {
+                MenuC7802 menuC7802 = subMenuC77752.f21108;
+                if (menuC7802 == this.f795) {
                     break;
                 }
-                subMenuC77742 = (SubMenuC7774) menuC7801;
+                subMenuC77752 = (SubMenuC7775) menuC7802;
             }
-            C7799 c7799 = subMenuC77742.f21112;
+            C7800 c7800 = subMenuC77752.f21109;
             ViewGroup viewGroup = (ViewGroup) this.f790;
             View view = null;
             view = null;
@@ -294,7 +294,7 @@ public final class C0197 implements InterfaceC7789 {
                         break;
                     }
                     View childAt = viewGroup.getChildAt(i);
-                    if ((childAt instanceof InterfaceC7786) && ((InterfaceC7786) childAt).getItemData() == c7799) {
+                    if ((childAt instanceof InterfaceC7787) && ((InterfaceC7787) childAt).getItemData() == c7800) {
                         view = childAt;
                         break;
                     }
@@ -302,39 +302,39 @@ public final class C0197 implements InterfaceC7789 {
                 }
             }
             if (view != null) {
-                subMenuC7774.f21112.getClass();
-                int size = subMenuC7774.f21268.size();
+                subMenuC7775.f21109.getClass();
+                int size = subMenuC7775.f21265.size();
                 int i2 = 0;
                 while (true) {
                     if (i2 >= size) {
                         z = false;
                         break;
                     }
-                    MenuItem item = subMenuC7774.getItem(i2);
+                    MenuItem item = subMenuC7775.getItem(i2);
                     if (item.isVisible() && item.getIcon() != null) {
                         z = true;
                         break;
                     }
                     i2++;
                 }
-                C0203 c0203 = new C0203(this, this.f794, subMenuC7774, view);
+                C0203 c0203 = new C0203(this, this.f794, subMenuC7775, view);
                 this.f783 = c0203;
-                c0203.f21193 = z;
-                AbstractC7793 abstractC7793 = c0203.f21198;
-                if (abstractC7793 != null) {
-                    abstractC7793.mo13105(z);
+                c0203.f21190 = z;
+                AbstractC7794 abstractC7794 = c0203.f21195;
+                if (abstractC7794 != null) {
+                    abstractC7794.mo13133(z);
                 }
                 C0203 c02032 = this.f783;
-                if (!c02032.m13117()) {
-                    if (c02032.f21187 == null) {
-                        C5919.m11250("MenuPopupHelper cannot be used without an anchor");
+                if (!c02032.m13145()) {
+                    if (c02032.f21184 == null) {
+                        C5925.m11311("MenuPopupHelper cannot be used without an anchor");
                         return false;
                     }
-                    c02032.m13116(0, 0, false, false);
+                    c02032.m13144(0, 0, false, false);
                 }
-                InterfaceC7788 interfaceC7788 = this.f788;
-                if (interfaceC7788 != null) {
-                    interfaceC7788.mo196(subMenuC7774);
+                InterfaceC7789 interfaceC7789 = this.f788;
+                if (interfaceC7789 != null) {
+                    interfaceC7789.mo197(subMenuC7775);
                 }
                 return true;
             }
@@ -342,75 +342,75 @@ public final class C0197 implements InterfaceC7789 {
         return false;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo612(MenuC7801 menuC7801, boolean z) {
-        m703();
+    public final void mo613(MenuC7802 menuC7802, boolean z) {
+        m704();
         C0203 c0203 = this.f783;
-        if (c0203 != null && c0203.m13117()) {
-            c0203.f21198.dismiss();
+        if (c0203 != null && c0203.m13145()) {
+            c0203.f21195.dismiss();
         }
-        InterfaceC7788 interfaceC7788 = this.f788;
-        if (interfaceC7788 != null) {
-            interfaceC7788.mo189(menuC7801, z);
+        InterfaceC7789 interfaceC7789 = this.f788;
+        if (interfaceC7789 != null) {
+            interfaceC7789.mo190(menuC7802, z);
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final View m699(C7799 c7799, View view, ViewGroup viewGroup) {
-        View actionView = c7799.getActionView();
-        if (actionView == null || c7799.m13124()) {
-            InterfaceC7786 interfaceC7786 = view instanceof InterfaceC7786 ? (InterfaceC7786) view : (InterfaceC7786) this.f789.inflate(this.f793, viewGroup, false);
-            interfaceC7786.mo453(c7799);
-            ActionMenuItemView actionMenuItemView = (ActionMenuItemView) interfaceC7786;
+    public final View m700(C7800 c7800, View view, ViewGroup viewGroup) {
+        View actionView = c7800.getActionView();
+        if (actionView == null || c7800.m13152()) {
+            InterfaceC7787 interfaceC7787 = view instanceof InterfaceC7787 ? (InterfaceC7787) view : (InterfaceC7787) this.f789.inflate(this.f793, viewGroup, false);
+            interfaceC7787.mo454(c7800);
+            ActionMenuItemView actionMenuItemView = (ActionMenuItemView) interfaceC7787;
             actionMenuItemView.setItemInvoker((ActionMenuView) this.f790);
             if (this.f775 == null) {
                 this.f775 = new C0207(this);
             }
             actionMenuItemView.setPopupCallback(this.f775);
-            actionView = (View) interfaceC7786;
+            actionView = (View) interfaceC7787;
         }
-        actionView.setVisibility(c7799.f21219 ? 8 : 0);
+        actionView.setVisibility(c7800.f21216 ? 8 : 0);
         ViewGroup.LayoutParams layoutParams = actionView.getLayoutParams();
         ((ActionMenuView) viewGroup).getClass();
         if (!(layoutParams instanceof C0199)) {
-            actionView.setLayoutParams(ActionMenuView.m481(layoutParams));
+            actionView.setLayoutParams(ActionMenuView.m482(layoutParams));
         }
         return actionView;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final void mo613() {
+    public final void mo614() {
         int i;
         ViewGroup viewGroup = (ViewGroup) this.f790;
         ArrayList arrayList = null;
         boolean z = false;
         if (viewGroup != null) {
-            MenuC7801 menuC7801 = this.f795;
-            if (menuC7801 != null) {
-                menuC7801.m13140();
-                ArrayList arrayListM13139 = this.f795.m13139();
-                int size = arrayListM13139.size();
+            MenuC7802 menuC7802 = this.f795;
+            if (menuC7802 != null) {
+                menuC7802.m13168();
+                ArrayList arrayListM13167 = this.f795.m13167();
+                int size = arrayListM13167.size();
                 i = 0;
                 for (int i2 = 0; i2 < size; i2++) {
-                    C7799 c7799 = (C7799) arrayListM13139.get(i2);
-                    if ((c7799.f21226 & 32) == 32) {
+                    C7800 c7800 = (C7800) arrayListM13167.get(i2);
+                    if ((c7800.f21223 & 32) == 32) {
                         View childAt = viewGroup.getChildAt(i);
-                        C7799 itemData = childAt instanceof InterfaceC7786 ? ((InterfaceC7786) childAt).getItemData() : null;
-                        View viewM699 = m699(c7799, childAt, viewGroup);
-                        if (c7799 != itemData) {
-                            viewM699.setPressed(false);
-                            viewM699.jumpDrawablesToCurrentState();
+                        C7800 itemData = childAt instanceof InterfaceC7787 ? ((InterfaceC7787) childAt).getItemData() : null;
+                        View viewM700 = m700(c7800, childAt, viewGroup);
+                        if (c7800 != itemData) {
+                            viewM700.setPressed(false);
+                            viewM700.jumpDrawablesToCurrentState();
                         }
-                        if (viewM699 != childAt) {
-                            ViewGroup viewGroup2 = (ViewGroup) viewM699.getParent();
+                        if (viewM700 != childAt) {
+                            ViewGroup viewGroup2 = (ViewGroup) viewM700.getParent();
                             if (viewGroup2 != null) {
-                                viewGroup2.removeView(viewM699);
+                                viewGroup2.removeView(viewM700);
                             }
-                            ((ViewGroup) this.f790).addView(viewM699, i);
+                            ((ViewGroup) this.f790).addView(viewM700, i);
                         }
                         i++;
                     }
@@ -427,24 +427,24 @@ public final class C0197 implements InterfaceC7789 {
             }
         }
         ((View) this.f790).requestLayout();
-        MenuC7801 menuC78012 = this.f795;
-        if (menuC78012 != null) {
-            menuC78012.m13140();
-            ArrayList arrayList2 = menuC78012.f21267;
+        MenuC7802 menuC78022 = this.f795;
+        if (menuC78022 != null) {
+            menuC78022.m13168();
+            ArrayList arrayList2 = menuC78022.f21264;
             int size2 = arrayList2.size();
             for (int i3 = 0; i3 < size2; i3++) {
-                ActionProviderVisibilityListenerC7791 actionProviderVisibilityListenerC7791 = ((C7799) arrayList2.get(i3)).f21222;
+                ActionProviderVisibilityListenerC7792 actionProviderVisibilityListenerC7792 = ((C7800) arrayList2.get(i3)).f21219;
             }
         }
-        MenuC7801 menuC78013 = this.f795;
-        if (menuC78013 != null) {
-            menuC78013.m13140();
-            arrayList = menuC78013.f21257;
+        MenuC7802 menuC78023 = this.f795;
+        if (menuC78023 != null) {
+            menuC78023.m13168();
+            arrayList = menuC78023.f21254;
         }
         if (this.f779 && arrayList != null) {
             int size3 = arrayList.size();
             if (size3 == 1) {
-                z = !((C7799) arrayList.get(0)).f21219;
+                z = !((C7800) arrayList.get(0)).f21216;
             } else if (size3 > 0) {
                 z = true;
             }
@@ -462,9 +462,9 @@ public final class C0197 implements InterfaceC7789 {
                 ActionMenuView actionMenuView = (ActionMenuView) this.f790;
                 C0206 c02062 = this.f791;
                 actionMenuView.getClass();
-                C0199 c0199M482 = ActionMenuView.m482();
-                c0199M482.f803 = true;
-                actionMenuView.addView(c02062, c0199M482);
+                C0199 c0199M483 = ActionMenuView.m483();
+                c0199M483.f803 = true;
+                actionMenuView.addView(c02062, c0199M483);
             }
         } else if (c0206 != null) {
             Object parent = c0206.getParent();
@@ -476,26 +476,26 @@ public final class C0197 implements InterfaceC7789 {
         ((ActionMenuView) this.f790).setOverflowReserved(this.f779);
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void mo700(InterfaceC7788 interfaceC7788) {
+    public final void mo701(InterfaceC7789 interfaceC7789) {
         throw null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final boolean m701() {
+    public final boolean m702() {
         C0203 c0203 = this.f784;
-        return c0203 != null && c0203.m13117();
+        return c0203 != null && c0203.m13145();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final boolean m702() {
-        MenuC7801 menuC7801;
-        if (!this.f779 || m701() || (menuC7801 = this.f795) == null || this.f790 == null || this.f782 != null) {
+    public final boolean m703() {
+        MenuC7802 menuC7802;
+        if (!this.f779 || m702() || (menuC7802 = this.f795) == null || this.f790 == null || this.f782 != null) {
             return false;
         }
-        menuC7801.m13140();
-        if (menuC7801.f21257.isEmpty()) {
+        menuC7802.m13168();
+        if (menuC7802.f21254.isEmpty()) {
             return false;
         }
         RunnableC0208 runnableC0208 = new RunnableC0208(this, new C0203(this, this.f794, this.f795, this.f791));
@@ -505,7 +505,7 @@ public final class C0197 implements InterfaceC7789 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final boolean m703() {
+    public final boolean m704() {
         Object obj;
         RunnableC0208 runnableC0208 = this.f782;
         if (runnableC0208 != null && (obj = this.f790) != null) {
@@ -517,15 +517,15 @@ public final class C0197 implements InterfaceC7789 {
         if (c0203 == null) {
             return false;
         }
-        if (c0203.m13117()) {
-            c0203.f21198.dismiss();
+        if (c0203.m13145()) {
+            c0203.f21195.dismiss();
         }
         return true;
     }
 
-    @Override // p190.InterfaceC7789
+    @Override // p190.InterfaceC7790
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final boolean mo614(C7799 c7799) {
+    public final boolean mo615(C7800 c7800) {
         return false;
     }
 }

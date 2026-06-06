@@ -4,38 +4,38 @@ import android.os.Trace;
 import android.view.Choreographer;
 import android.view.View;
 import androidx.appcompat.app.C0109;
+import com.bumptech.glide.AbstractC3057;
 import java.util.PriorityQueue;
 import java.util.concurrent.TimeUnit;
-import p316.C8675;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC0735, View.OnAttachStateChangeListener, Runnable, Choreographer.FrameCallback {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public static long f1986;
+    public static long f1987;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public boolean f1989;
+    public boolean f1990;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public long f1990;
+    public long f1991;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public boolean f1992;
+    public boolean f1993;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final View f1993;
+    public final View f1994;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final PriorityQueue f1991 = new PriorityQueue(11, new C0707(0));
+    public final PriorityQueue f1992 = new PriorityQueue(11, new C0707(0));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final Choreographer f1988 = Choreographer.getInstance();
+    public final Choreographer f1989 = Choreographer.getInstance();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final C0109 f1987 = new C0109();
+    public final C0109 f1988 = new C0109();
 
     /* JADX WARN: Removed duplicated region for block: B:10:0x0040  */
     /*
@@ -46,20 +46,20 @@ public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC073
         /*
             r4 = this;
             r4.<init>()
-            r4.f1993 = r5
+            r4.f1994 = r5
             java.util.PriorityQueue r0 = new java.util.PriorityQueue
             androidx.compose.foundation.lazy.layout.飘花落叶言子楪世苏哲兰 r1 = new androidx.compose.foundation.lazy.layout.飘花落叶言子楪世苏哲兰
             r2 = 0
             r1.<init>(r2)
             r2 = 11
             r0.<init>(r2, r1)
-            r4.f1991 = r0
+            r4.f1992 = r0
             android.view.Choreographer r0 = android.view.Choreographer.getInstance()
-            r4.f1988 = r0
+            r4.f1989 = r0
             androidx.appcompat.app.飘花落叶言子苏楪世哲兰 r0 = new androidx.appcompat.app.飘花落叶言子苏楪世哲兰
             r0.<init>()
-            r4.f1987 = r0
-            long r0 = androidx.compose.foundation.lazy.layout.ViewOnAttachStateChangeListenerC0706.f1986
+            r4.f1988 = r0
+            long r0 = androidx.compose.foundation.lazy.layout.ViewOnAttachStateChangeListenerC0706.f1987
             r2 = 0
             int r0 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
             if (r0 != 0) goto L49
@@ -78,13 +78,13 @@ public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC073
             r1 = 1315859240(0x4e6e6b28, float:1.0E9)
             float r1 = r1 / r0
             long r0 = (long) r1
-            androidx.compose.foundation.lazy.layout.ViewOnAttachStateChangeListenerC0706.f1986 = r0
+            androidx.compose.foundation.lazy.layout.ViewOnAttachStateChangeListenerC0706.f1987 = r0
         L49:
             r5.addOnAttachStateChangeListener(r4)
             boolean r5 = r5.isAttachedToWindow()
             if (r5 == 0) goto L55
             r5 = 1
-            r4.f1989 = r5
+            r4.f1990 = r5
         L55:
             return
         */
@@ -93,71 +93,71 @@ public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC073
 
     @Override // android.view.Choreographer.FrameCallback
     public final void doFrame(long j) {
-        if (this.f1989) {
-            this.f1990 = j;
-            this.f1993.post(this);
+        if (this.f1990) {
+            this.f1991 = j;
+            this.f1994.post(this);
         }
     }
 
     @Override // android.view.View.OnAttachStateChangeListener
     public final void onViewAttachedToWindow(View view) {
-        this.f1989 = true;
+        this.f1990 = true;
     }
 
     @Override // android.view.View.OnAttachStateChangeListener
     public final void onViewDetachedFromWindow(View view) {
-        this.f1989 = false;
-        this.f1993.removeCallbacks(this);
-        this.f1988.removeFrameCallback(this);
+        this.f1990 = false;
+        this.f1994.removeCallbacks(this);
+        this.f1989.removeFrameCallback(this);
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        PriorityQueue priorityQueue = this.f1991;
-        if (!priorityQueue.isEmpty() && this.f1992 && this.f1989) {
-            View view = this.f1993;
+        PriorityQueue priorityQueue = this.f1992;
+        if (!priorityQueue.isEmpty() && this.f1993 && this.f1990) {
+            View view = this.f1994;
             if (view.getWindowVisibility() == 0) {
                 long nanos = TimeUnit.MILLISECONDS.toNanos(view.getDrawingTime());
-                boolean z = System.nanoTime() > (2 * f1986) + nanos;
-                C0109 c0109 = this.f1987;
+                boolean z = System.nanoTime() > (2 * f1987) + nanos;
+                C0109 c0109 = this.f1988;
                 c0109.f323 = z;
-                c0109.f322 = Math.max(this.f1990, nanos) + f1986;
-                boolean zM1494 = false;
-                while (!priorityQueue.isEmpty() && !zM1494) {
+                c0109.f322 = Math.max(this.f1991, nanos) + f1987;
+                boolean zM1504 = false;
+                while (!priorityQueue.isEmpty() && !zM1504) {
                     if (c0109.f323) {
                         Trace.beginSection("compose:lazy:prefetch:idle_frame");
                         try {
-                            zM1494 = m1494();
+                            zM1504 = m1504();
                         } finally {
                             Trace.endSection();
                         }
                     } else {
-                        zM1494 = m1494();
+                        zM1504 = m1504();
                     }
                 }
-                if (zM1494) {
-                    this.f1988.postFrameCallback(this);
+                if (zM1504) {
+                    this.f1989.postFrameCallback(this);
                 } else {
-                    this.f1992 = false;
+                    this.f1993 = false;
                 }
-                C8675.m14343(0L, "compose:lazy:prefetch:available_time_nanos");
+                AbstractC3057.m6733(0L, "compose:lazy:prefetch:available_time_nanos");
                 return;
             }
         }
-        this.f1992 = false;
+        this.f1993 = false;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m1494() {
-        C0109 c0109 = this.f1987;
-        long jM404 = c0109.m404();
-        C8675.m14343(jM404, "compose:lazy:prefetch:available_time_nanos");
+    public final boolean m1504() {
+        C0109 c0109 = this.f1988;
+        long jM405 = c0109.m405();
+        AbstractC3057.m6733(jM405, "compose:lazy:prefetch:available_time_nanos");
         boolean z = true;
-        if (jM404 > 0) {
-            PriorityQueue priorityQueue = this.f1991;
+        if (jM405 > 0) {
+            PriorityQueue priorityQueue = this.f1992;
             Object objPeek = priorityQueue.peek();
             objPeek.getClass();
-            if (!((C0729) objPeek).f2041.m1522(c0109)) {
+            if (!((C0729) objPeek).f2042.m1532(c0109)) {
                 priorityQueue.poll();
                 z = false;
             }
@@ -168,12 +168,12 @@ public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC073
 
     @Override // androidx.compose.foundation.lazy.layout.InterfaceC0735
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void mo1495(C0730 c0730) {
-        this.f1991.add(new C0729(1, c0730));
-        if (this.f1992) {
+    public final void mo1505(C0730 c0730) {
+        this.f1992.add(new C0729(1, c0730));
+        if (this.f1993) {
             return;
         }
-        this.f1992 = true;
-        this.f1993.post(this);
+        this.f1993 = true;
+        this.f1994.post(this);
     }
 }

@@ -1,6 +1,6 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.io.Opcodes;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecList;
@@ -11,9 +11,9 @@ import com.android.dx.rop.cst.CstLiteralBits;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import java.util.BitSet;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class InsnFormat {
     public static final boolean ALLOW_EXTENDED_OPCODES = true;
@@ -23,7 +23,7 @@ public abstract class InsnFormat {
         if (value >= 0) {
             return value;
         }
-        C5919.m11249("bogus insn");
+        C5925.m11310("bogus insn");
         return 0;
     }
 
@@ -39,21 +39,21 @@ public abstract class InsnFormat {
 
     public static short codeUnit(int i, int i2, int i3, int i4) {
         if ((i & 15) != i) {
-            C5919.m11249("n0 out of range 0..15");
+            C5925.m11310("n0 out of range 0..15");
             return (short) 0;
         }
         if ((i2 & 15) != i2) {
-            C5919.m11249("n1 out of range 0..15");
+            C5925.m11310("n1 out of range 0..15");
             return (short) 0;
         }
         if ((i3 & 15) != i3) {
-            C5919.m11249("n2 out of range 0..15");
+            C5925.m11310("n2 out of range 0..15");
             return (short) 0;
         }
         if ((i4 & 15) == i4) {
             return (short) (i | (i2 << 4) | (i3 << 8) | (i4 << 12));
         }
-        C5919.m11249("n3 out of range 0..15");
+        C5925.m11310("n3 out of range 0..15");
         return (short) 0;
     }
 
@@ -87,7 +87,7 @@ public abstract class InsnFormat {
             sb.append(Hex.u4((int) longBits));
         } else {
             if (i != 64) {
-                C2632.m5294("shouldn't happen");
+                C2633.m5339("shouldn't happen");
                 return null;
             }
             sb.append(Hex.u8(longBits));
@@ -110,26 +110,26 @@ public abstract class InsnFormat {
 
     public static int makeByte(int i, int i2) {
         if ((i & 15) != i) {
-            C5919.m11249("low out of range 0..15");
+            C5925.m11310("low out of range 0..15");
             return 0;
         }
         if ((i2 & 15) == i2) {
             return i | (i2 << 4);
         }
-        C5919.m11249("high out of range 0..15");
+        C5925.m11310("high out of range 0..15");
         return 0;
     }
 
     public static short opcodeUnit(DalvInsn dalvInsn, int i) {
         if ((i & Opcodes.CONST_METHOD_TYPE) != i) {
-            C5919.m11249("arg out of range 0..255");
+            C5925.m11310("arg out of range 0..255");
             return (short) 0;
         }
         int opcode = dalvInsn.getOpcode().getOpcode();
         if ((opcode & Opcodes.CONST_METHOD_TYPE) == opcode) {
             return (short) (opcode | (i << 8));
         }
-        C5919.m11249("opcode out of range 0..255");
+        C5925.m11310("opcode out of range 0..255");
         return (short) 0;
     }
 
@@ -262,7 +262,7 @@ public abstract class InsnFormat {
         if (opcode >= 256 && opcode <= 65535) {
             return (short) opcode;
         }
-        C5919.m11249("opcode out of range 0..65535");
+        C5925.m11310("opcode out of range 0..65535");
         return (short) 0;
     }
 
@@ -284,13 +284,13 @@ public abstract class InsnFormat {
 
     public static short codeUnit(int i, int i2) {
         if ((i & Opcodes.CONST_METHOD_TYPE) != i) {
-            C5919.m11249("low out of range 0..255");
+            C5925.m11310("low out of range 0..255");
             return (short) 0;
         }
         if ((i2 & Opcodes.CONST_METHOD_TYPE) == i2) {
             return (short) (i | (i2 << 8));
         }
-        C5919.m11249("high out of range 0..255");
+        C5925.m11310("high out of range 0..255");
         return (short) 0;
     }
 }

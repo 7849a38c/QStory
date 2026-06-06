@@ -1,6 +1,6 @@
 package net.bytebuddy.implementation;
 
-import com.esotericsoftware.kryo.util.C3075;
+import com.esotericsoftware.kryo.util.C3076;
 import java.io.Serializable;
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
@@ -17,13 +17,13 @@ import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.utility.JavaModule;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.SetAccessibleAction;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface LoadedTypeInitializer {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForStaticField implements LoadedTypeInitializer, Serializable {
         private static final boolean ACCESS_CONTROLLER;
@@ -83,7 +83,7 @@ public interface LoadedTypeInitializer {
         }
 
         public int hashCode() {
-            return this.value.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.fieldName);
+            return this.value.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.fieldName);
         }
 
         @Override // net.bytebuddy.implementation.LoadedTypeInitializer
@@ -100,7 +100,7 @@ public interface LoadedTypeInitializer {
                 }
                 declaredField.set(null, this.value);
             } catch (IllegalAccessException e) {
-                C3075.m6913("Cannot access ", this.fieldName, " from ", cls, e);
+                C3076.m6900("Cannot access ", this.fieldName, " from ", cls, e);
             } catch (NoSuchFieldException e2) {
                 throw new IllegalStateException("There is no field " + this.fieldName + " defined on " + cls, e2);
             }
@@ -111,7 +111,7 @@ public interface LoadedTypeInitializer {
 
     void onLoad(Class<?> cls);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum NoOp implements LoadedTypeInitializer {
         INSTANCE;
 
@@ -125,7 +125,7 @@ public interface LoadedTypeInitializer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Compound implements LoadedTypeInitializer, Serializable {
         private static final long serialVersionUID = 1;

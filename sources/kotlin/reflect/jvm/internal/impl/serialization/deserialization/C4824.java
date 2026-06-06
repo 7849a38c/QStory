@@ -1,59 +1,72 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization;
 
-import java.util.ArrayList;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Type;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4877;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p079.AbstractC6988;
+import java.util.List;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4499;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4802;
+import p007.C6157;
+import p070.AbstractC6903;
+import p070.C6906;
+import p070.InterfaceC6908;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4824 implements InterfaceC4828, InterfaceC4827 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ int f14067;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C4824 f14065 = new C4824(0);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C4824 f14064 = new C4824(1);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final C4824 f14063 = new C4824(2);
+public final class C4824 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C4824 f14062 = new C4824(3);
+    public final AbstractC6903 f14057;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final C6906 f14058;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final C6157 f14059;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final InterfaceC4499 f14060;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final InterfaceC6908 f14061;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C4833 f14062;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final C4810 f14063;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C4824 f14066 = new C4824(4);
+    public final InterfaceC4802 f14064;
 
-    public /* synthetic */ C4824(int i) {
-        this.f14067 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final C4823 f14065;
+
+    public C4824(C4833 c4833, InterfaceC6908 interfaceC6908, InterfaceC4499 interfaceC4499, C6157 c6157, C6906 c6906, AbstractC6903 abstractC6903, InterfaceC4802 interfaceC4802, C4810 c4810, List list) {
+        interfaceC6908.getClass();
+        interfaceC4499.getClass();
+        c6906.getClass();
+        abstractC6903.getClass();
+        list.getClass();
+        this.f14062 = c4833;
+        this.f14061 = interfaceC6908;
+        this.f14060 = interfaceC4499;
+        this.f14059 = c6157;
+        this.f14058 = c6906;
+        this.f14057 = abstractC6903;
+        this.f14064 = interfaceC4802;
+        this.f14063 = new C4810(this, c4810, list, "Deserializer for \"" + interfaceC4499.getName() + '\"', interfaceC4802 != null ? interfaceC4802.mo9248() : "[container not found]");
+        this.f14065 = new C4823(this);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4828
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public AbstractC4881 mo9276(ProtoBuf$Type protoBuf$Type, String str, AbstractC4877 abstractC4877, AbstractC4877 abstractC48772) {
-        protoBuf$Type.getClass();
-        str.getClass();
-        abstractC4877.getClass();
-        abstractC48772.getClass();
-        throw new IllegalArgumentException("This method should not be used.");
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4827
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public void mo9575(InterfaceC4479 interfaceC4479) {
-        if (interfaceC4479 == null) {
-            throw new IllegalArgumentException(String.format("Argument for @NotNull parameter '%s' of %s.%s must not be null", "descriptor", "kotlin/reflect/jvm/internal/impl/serialization/deserialization/ErrorReporter$1", "reportCannotInferVisibility"));
-        }
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4827
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public void mo9576(AbstractC6988 abstractC6988, ArrayList arrayList) {
+    public final C4824 m9564(InterfaceC4499 interfaceC4499, List list, InterfaceC6908 interfaceC6908, C6157 c6157, C6906 c6906, AbstractC6903 abstractC6903) {
+        list.getClass();
+        interfaceC6908.getClass();
+        c6906.getClass();
+        abstractC6903.getClass();
+        int i = abstractC6903.f18410;
+        if ((i != 1 || abstractC6903.f18409 < 4) && i <= 1) {
+            c6906 = this.f14058;
+        }
+        return new C4824(this.f14062, interfaceC6908, interfaceC4499, c6157, c6906, abstractC6903, this.f14064, this.f14063, list);
     }
 }

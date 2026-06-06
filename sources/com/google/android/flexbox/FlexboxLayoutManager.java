@@ -24,115 +24,115 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC3081, InterfaceC2522 {
+public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC3082, InterfaceC2522 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-    public static final Rect f9854 = new Rect();
+    public static final Rect f9859 = new Rect();
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-    public int f9855;
+    public int f9860;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-    public int f9856;
+    public int f9861;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public AbstractC2457 f9857;
+    public AbstractC2457 f9862;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-    public AbstractC2457 f9858;
+    public AbstractC2457 f9863;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-    public int f9859;
+    public int f9864;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public SavedState f9860;
+    public SavedState f9865;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public C3085 f9861;
+    public C3086 f9866;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public final C3083 f9862;
+    public final C3084 f9867;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public C2525 f9865;
+    public C2525 f9870;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public C2531 f9866;
+    public C2531 f9871;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public boolean f9867;
+    public boolean f9872;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public boolean f9868;
+    public boolean f9873;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public final int f9870;
+    public final int f9875;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public final int f9871;
+    public final int f9876;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public int f9872;
+    public int f9877;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-    public final SparseArray f9873;
+    public final SparseArray f9878;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-    public int f9874;
+    public int f9879;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-    public int f9875;
+    public int f9880;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-    public final C3079 f9876;
+    public final C3080 f9881;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-    public final Context f9877;
+    public final Context f9882;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-    public View f9878;
+    public View f9883;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public final int f9869 = -1;
+    public final int f9874 = -1;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public List f9864 = new ArrayList();
+    public List f9869 = new ArrayList();
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-    public final C3077 f9863 = new C3077(this);
+    public final C3078 f9868 = new C3078(this);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class LayoutParams extends C2518 implements FlexItem {
-        public static final Parcelable.Creator<LayoutParams> CREATOR = new C3082();
+        public static final Parcelable.Creator<LayoutParams> CREATOR = new C3083();
 
         /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-        public boolean f9879;
+        public boolean f9884;
 
         /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-        public int f9880;
-
-        /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-        public int f9881;
-
-        /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-        public int f9882;
-
-        /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-        public float f9883;
-
-        /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-        public float f9884;
-
-        /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
         public int f9885;
 
+        /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+        public int f9886;
+
+        /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+        public int f9887;
+
+        /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+        public float f9888;
+
+        /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+        public float f9889;
+
+        /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+        public int f9890;
+
         /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-        public float f9886;
+        public float f9891;
 
         /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-        public int f9887;
+        public int f9892;
 
         @Override // android.os.Parcelable
         public final int describeContents() {
@@ -146,15 +146,15 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
 
         @Override // android.os.Parcelable
         public final void writeToParcel(Parcel parcel, int i) {
-            parcel.writeFloat(this.f9883);
-            parcel.writeFloat(this.f9886);
+            parcel.writeFloat(this.f9888);
+            parcel.writeFloat(this.f9891);
+            parcel.writeInt(this.f9892);
+            parcel.writeFloat(this.f9889);
+            parcel.writeInt(this.f9890);
             parcel.writeInt(this.f9887);
-            parcel.writeFloat(this.f9884);
+            parcel.writeInt(this.f9886);
             parcel.writeInt(this.f9885);
-            parcel.writeInt(this.f9882);
-            parcel.writeInt(this.f9881);
-            parcel.writeInt(this.f9880);
-            parcel.writeByte(this.f9879 ? (byte) 1 : (byte) 0);
+            parcel.writeByte(this.f9884 ? (byte) 1 : (byte) 0);
             parcel.writeInt(((ViewGroup.MarginLayoutParams) this).bottomMargin);
             parcel.writeInt(((ViewGroup.MarginLayoutParams) this).leftMargin);
             parcel.writeInt(((ViewGroup.MarginLayoutParams) this).rightMargin);
@@ -164,117 +164,117 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         }
 
         @Override // com.google.android.flexbox.FlexItem
-        /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲 */
-        public final int mo6915() {
-            return this.f9881;
-        }
-
-        @Override // com.google.android.flexbox.FlexItem
-        /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏 */
-        public final int mo6916() {
-            return this.f9880;
+        /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪 */
+        public final int mo6902() {
+            return this.f9886;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰 */
-        public final boolean mo6917() {
-            return this.f9879;
+        public final int mo6903() {
+            return this.f9885;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲 */
-        public final float mo6918() {
-            return this.f9884;
+        public final float mo6904() {
+            return this.f9889;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
-        public final float mo6919() {
-            return this.f9883;
+        public final float mo6905() {
+            return this.f9888;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪 */
-        public final int mo6920() {
-            return this.f9882;
+        public final boolean mo6906() {
+            return this.f9884;
         }
 
         @Override // com.google.android.flexbox.FlexItem
-        /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲 */
-        public final int mo6921() {
+        /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲 */
+        public final int mo6907() {
+            return this.f9887;
+        }
+
+        @Override // com.google.android.flexbox.FlexItem
+        /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰 */
+        public final int mo6908() {
             return ((ViewGroup.MarginLayoutParams) this).rightMargin;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-        public final int mo6922() {
+        public final int mo6909() {
             return ((ViewGroup.MarginLayoutParams) this).width;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-        public final int mo6923() {
+        public final int mo6910() {
             return ((ViewGroup.MarginLayoutParams) this).height;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
-        public final int mo6924() {
+        public final int mo6911() {
             return ((ViewGroup.MarginLayoutParams) this).leftMargin;
         }
 
         @Override // com.google.android.flexbox.FlexItem
-        /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-        public final void mo6925(int i) {
-            this.f9882 = i;
+        /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
+        public final void mo6912(int i) {
+            this.f9887 = i;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-        public final int mo6926() {
+        public final int mo6913() {
             return ((ViewGroup.MarginLayoutParams) this).topMargin;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-        public final int mo6927() {
-            return this.f9887;
+        public final int mo6914() {
+            return this.f9892;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
-        public final void mo6928(int i) {
-            this.f9885 = i;
+        public final void mo6915(int i) {
+            this.f9890 = i;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世 */
-        public final int mo6929() {
+        public final int mo6916() {
             return ((ViewGroup.MarginLayoutParams) this).bottomMargin;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-        public final float mo6930() {
-            return this.f9886;
+        public final float mo6917() {
+            return this.f9891;
         }
 
         @Override // com.google.android.flexbox.FlexItem
         /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-        public final int mo6931() {
-            return this.f9885;
+        public final int mo6918() {
+            return this.f9890;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SavedState implements Parcelable {
-        public static final Parcelable.Creator<SavedState> CREATOR = new C3086();
+        public static final Parcelable.Creator<SavedState> CREATOR = new C3087();
 
         /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-        public int f9888;
+        public int f9893;
 
         /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-        public int f9889;
+        public int f9894;
 
         @Override // android.os.Parcelable
         public final int describeContents() {
@@ -283,69 +283,69 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
 
         public final String toString() {
             StringBuilder sb = new StringBuilder("SavedState{mAnchorPosition=");
-            sb.append(this.f9889);
+            sb.append(this.f9894);
             sb.append(", mAnchorOffset=");
-            return AbstractC0053.m154(sb, this.f9888, '}');
+            return AbstractC0053.m156(sb, this.f9893, '}');
         }
 
         @Override // android.os.Parcelable
         public final void writeToParcel(Parcel parcel, int i) {
-            parcel.writeInt(this.f9889);
-            parcel.writeInt(this.f9888);
+            parcel.writeInt(this.f9894);
+            parcel.writeInt(this.f9893);
         }
     }
 
     public FlexboxLayoutManager(Context context, AttributeSet attributeSet, int i, int i2) {
-        C3083 c3083 = new C3083(this);
-        this.f9862 = c3083;
-        this.f9859 = -1;
-        this.f9855 = Integer.MIN_VALUE;
-        this.f9856 = Integer.MIN_VALUE;
-        this.f9874 = Integer.MIN_VALUE;
-        this.f9873 = new SparseArray();
-        this.f9875 = -1;
-        this.f9876 = new C3079();
-        C2520 c2520M4972 = AbstractC2519.m4972(context, attributeSet, i, i2);
-        int i3 = c2520M4972.f7597;
+        C3084 c3084 = new C3084(this);
+        this.f9867 = c3084;
+        this.f9864 = -1;
+        this.f9860 = Integer.MIN_VALUE;
+        this.f9861 = Integer.MIN_VALUE;
+        this.f9879 = Integer.MIN_VALUE;
+        this.f9878 = new SparseArray();
+        this.f9880 = -1;
+        this.f9881 = new C3080();
+        C2520 c2520M4982 = AbstractC2519.m4982(context, attributeSet, i, i2);
+        int i3 = c2520M4982.f7598;
         if (i3 != 0) {
             if (i3 == 1) {
-                if (c2520M4972.f7595) {
-                    m6972(3);
+                if (c2520M4982.f7596) {
+                    m6959(3);
                 } else {
-                    m6972(2);
+                    m6959(2);
                 }
             }
-        } else if (c2520M4972.f7595) {
-            m6972(1);
+        } else if (c2520M4982.f7596) {
+            m6959(1);
         } else {
-            m6972(0);
+            m6959(0);
         }
-        int i4 = this.f9871;
+        int i4 = this.f9876;
         if (i4 != 1) {
             if (i4 == 0) {
-                m4996();
-                this.f9864.clear();
-                C3083.m6999(c3083);
-                c3083.f9919 = 0;
+                m5006();
+                this.f9869.clear();
+                C3084.m6986(c3084);
+                c3084.f9924 = 0;
             }
-            this.f9871 = 1;
-            this.f9858 = null;
-            this.f9857 = null;
-            m4991();
+            this.f9876 = 1;
+            this.f9863 = null;
+            this.f9862 = null;
+            m5001();
         }
-        if (this.f9870 != 4) {
-            m4996();
-            this.f9864.clear();
-            C3083.m6999(c3083);
-            c3083.f9919 = 0;
-            this.f9870 = 4;
-            m4991();
+        if (this.f9875 != 4) {
+            m5006();
+            this.f9869.clear();
+            C3084.m6986(c3084);
+            c3084.f9924 = 0;
+            this.f9875 = 4;
+            m5001();
         }
-        this.f9877 = context;
+        this.f9882 = context;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-    public static boolean m6953(int i, int i2, int i3) {
+    public static boolean m6940(int i, int i2, int i3) {
         int mode = View.MeasureSpec.getMode(i2);
         int size = View.MeasureSpec.getSize(i2);
         if (i3 > 0 && i != i3) {
@@ -360,140 +360,140 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         return true;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getAlignContent() {
         return 5;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getAlignItems() {
-        return this.f9870;
+        return this.f9875;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getFlexDirection() {
-        return this.f9872;
+        return this.f9877;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getFlexItemCount() {
-        return this.f9865.m5015();
+        return this.f9870.m5025();
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final List getFlexLinesInternal() {
-        return this.f9864;
+        return this.f9869;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getFlexWrap() {
-        return this.f9871;
+        return this.f9876;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getLargestMainSize() {
-        if (this.f9864.size() == 0) {
+        if (this.f9869.size() == 0) {
             return 0;
         }
-        int size = this.f9864.size();
+        int size = this.f9869.size();
         int iMax = Integer.MIN_VALUE;
         for (int i = 0; i < size; i++) {
-            iMax = Math.max(iMax, ((C3080) this.f9864.get(i)).f9900);
+            iMax = Math.max(iMax, ((C3081) this.f9869.get(i)).f9905);
         }
         return iMax;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getMaxLine() {
-        return this.f9869;
+        return this.f9874;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final int getSumOfCrossSize() {
-        int size = this.f9864.size();
+        int size = this.f9869.size();
         int i = 0;
         for (int i2 = 0; i2 < size; i2++) {
-            i += ((C3080) this.f9864.get(i2)).f9912;
+            i += ((C3081) this.f9869.get(i2)).f9917;
         }
         return i;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     public final void setFlexLines(List list) {
-        this.f9864 = list;
+        this.f9869 = list;
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
-    public final C2518 mo4591() {
+    public final C2518 mo4601() {
         LayoutParams layoutParams = new LayoutParams(-2, -2);
-        layoutParams.f9883 = 0.0f;
-        layoutParams.f9886 = 1.0f;
-        layoutParams.f9887 = -1;
-        layoutParams.f9884 = -1.0f;
-        layoutParams.f9881 = 16777215;
-        layoutParams.f9880 = 16777215;
+        layoutParams.f9888 = 0.0f;
+        layoutParams.f9891 = 1.0f;
+        layoutParams.f9892 = -1;
+        layoutParams.f9889 = -1.0f;
+        layoutParams.f9886 = 16777215;
+        layoutParams.f9885 = 16777215;
         return layoutParams;
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
-    public final int mo4592(C2525 c2525) {
-        return m6967(c2525);
+    public final int mo4602(C2525 c2525) {
+        return m6954(c2525);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
-    public final int mo4593(C2525 c2525) {
-        return m6963(c2525);
+    public final int mo4603(C2525 c2525) {
+        return m6950(c2525);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
-    public final int mo4635(C2525 c2525) {
-        return m6964(c2525);
+    public final int mo4645(C2525 c2525) {
+        return m6951(c2525);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰 */
-    public final C2518 mo4596(Context context, AttributeSet attributeSet) {
+    public final C2518 mo4606(Context context, AttributeSet attributeSet) {
         LayoutParams layoutParams = new LayoutParams(context, attributeSet);
-        layoutParams.f9883 = 0.0f;
-        layoutParams.f9886 = 1.0f;
-        layoutParams.f9887 = -1;
-        layoutParams.f9884 = -1.0f;
-        layoutParams.f9881 = 16777215;
-        layoutParams.f9880 = 16777215;
+        layoutParams.f9888 = 0.0f;
+        layoutParams.f9891 = 1.0f;
+        layoutParams.f9892 = -1;
+        layoutParams.f9889 = -1.0f;
+        layoutParams.f9886 = 16777215;
+        layoutParams.f9885 = 16777215;
         return layoutParams;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰世哲楪苏, reason: contains not printable characters */
-    public final View m6954(int i, int i2, int i3) {
-        int iM4973;
-        m6968();
-        if (this.f9861 == null) {
-            C3085 c3085 = new C3085();
-            c3085.f9933 = 1;
-            this.f9861 = c3085;
+    public final View m6941(int i, int i2, int i3) {
+        int iM4983;
+        m6955();
+        if (this.f9866 == null) {
+            C3086 c3086 = new C3086();
+            c3086.f9938 = 1;
+            this.f9866 = c3086;
         }
-        int iMo4835 = this.f9858.mo4835();
-        int iMo4834 = this.f9858.mo4834();
+        int iMo4845 = this.f9863.mo4845();
+        int iMo4844 = this.f9863.mo4844();
         int i4 = i2 <= i ? -1 : 1;
         View view = null;
         View view2 = null;
         while (i != i2) {
-            View viewM4988 = m4988(i);
-            if (viewM4988 != null && (iM4973 = AbstractC2519.m4973(viewM4988)) >= 0 && iM4973 < i3) {
-                if (((C2518) viewM4988.getLayoutParams()).f7578.isRemoved()) {
+            View viewM4998 = m4998(i);
+            if (viewM4998 != null && (iM4983 = AbstractC2519.m4983(viewM4998)) >= 0 && iM4983 < i3) {
+                if (((C2518) viewM4998.getLayoutParams()).f7579.isRemoved()) {
                     if (view2 == null) {
-                        view2 = viewM4988;
+                        view2 = viewM4998;
                     }
                 } else {
-                    if (this.f9858.mo4826(viewM4988) >= iMo4835 && this.f9858.mo4829(viewM4988) <= iMo4834) {
-                        return viewM4988;
+                    if (this.f9863.mo4836(viewM4998) >= iMo4845 && this.f9863.mo4839(viewM4998) <= iMo4844) {
+                        return viewM4998;
                     }
                     if (view == null) {
-                        view = viewM4988;
+                        view = viewM4998;
                     }
                 }
             }
@@ -503,37 +503,37 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰世哲苏楪, reason: contains not printable characters */
-    public final int m6955(int i, C2531 c2531, C2525 c2525, boolean z) {
-        int iM6974;
-        int iMo4834;
-        if (mo6952() || !this.f9868) {
-            int iMo48342 = this.f9858.mo4834() - i;
-            if (iMo48342 <= 0) {
+    public final int m6942(int i, C2531 c2531, C2525 c2525, boolean z) {
+        int iM6961;
+        int iMo4844;
+        if (mo6939() || !this.f9873) {
+            int iMo48442 = this.f9863.mo4844() - i;
+            if (iMo48442 <= 0) {
                 return 0;
             }
-            iM6974 = -m6974(-iMo48342, c2531, c2525);
+            iM6961 = -m6961(-iMo48442, c2531, c2525);
         } else {
-            int iMo4835 = i - this.f9858.mo4835();
-            if (iMo4835 <= 0) {
+            int iMo4845 = i - this.f9863.mo4845();
+            if (iMo4845 <= 0) {
                 return 0;
             }
-            iM6974 = m6974(iMo4835, c2531, c2525);
+            iM6961 = m6961(iMo4845, c2531, c2525);
         }
-        int i2 = i + iM6974;
-        if (!z || (iMo4834 = this.f9858.mo4834() - i2) <= 0) {
-            return iM6974;
+        int i2 = i + iM6961;
+        if (!z || (iMo4844 = this.f9863.mo4844() - i2) <= 0) {
+            return iM6961;
         }
-        this.f9858.mo4832(iMo4834);
-        return iMo4834 + iM6974;
+        this.f9863.mo4842(iMo4844);
+        return iMo4844 + iM6961;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰世楪哲苏, reason: contains not printable characters */
-    public final View m6956(int i) {
-        View viewM6954 = m6954(m4987() - 1, -1, i);
-        if (viewM6954 == null) {
+    public final View m6943(int i) {
+        View viewM6941 = m6941(m4997() - 1, -1, i);
+        if (viewM6941 == null) {
             return null;
         }
-        return m6959(viewM6954, (C3080) this.f9864.get(this.f9863.f9892[AbstractC2519.m4973(viewM6954)]));
+        return m6946(viewM6941, (C3081) this.f9869.get(this.f9868.f9897[AbstractC2519.m4983(viewM6941)]));
     }
 
     /* JADX WARN: Removed duplicated region for block: B:17:0x003b  */
@@ -542,35 +542,35 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final android.view.View m6957(android.view.View r6, com.google.android.flexbox.C3080 r7) {
+    public final android.view.View m6944(android.view.View r6, com.google.android.flexbox.C3081 r7) {
         /*
             r5 = this;
-            boolean r0 = r5.mo6952()
-            int r7 = r7.f9911
+            boolean r0 = r5.mo6939()
+            int r7 = r7.f9916
             r1 = 1
         L7:
             if (r1 >= r7) goto L3f
-            android.view.View r2 = r5.m4988(r1)
+            android.view.View r2 = r5.m4998(r1)
             if (r2 == 0) goto L3c
             int r3 = r2.getVisibility()
             r4 = 8
             if (r3 != r4) goto L18
             goto L3c
         L18:
-            boolean r3 = r5.f9868
+            boolean r3 = r5.f9873
             if (r3 == 0) goto L2d
             if (r0 != 0) goto L2d
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9858
-            int r3 = r3.mo4829(r6)
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9858
-            int r4 = r4.mo4829(r2)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9863
+            int r3 = r3.mo4839(r6)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9863
+            int r4 = r4.mo4839(r2)
             if (r3 >= r4) goto L3c
             goto L3b
         L2d:
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9858
-            int r3 = r3.mo4826(r6)
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9858
-            int r4 = r4.mo4826(r2)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9863
+            int r3 = r3.mo4836(r6)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9863
+            int r4 = r4.mo4836(r2)
             if (r3 <= r4) goto L3c
         L3b:
             r6 = r2
@@ -580,26 +580,26 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         L3f:
             return r6
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6957(android.view.View, com.google.android.flexbox.飘花落叶言子楪世苏兰哲):android.view.View");
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6944(android.view.View, com.google.android.flexbox.飘花落叶言子楪世苏兰哲):android.view.View");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰世苏哲楪, reason: contains not printable characters */
-    public final View m6958(int i, int i2) {
+    public final View m6945(int i, int i2) {
         int i3 = i2 > i ? 1 : -1;
         while (i != i2) {
-            View viewM4988 = m4988(i);
+            View viewM4998 = m4998(i);
             int paddingLeft = getPaddingLeft();
             int paddingTop = getPaddingTop();
-            int paddingRight = this.f7580 - getPaddingRight();
-            int paddingBottom = this.f7579 - getPaddingBottom();
-            int iM4978 = AbstractC2519.m4978(viewM4988) - ((ViewGroup.MarginLayoutParams) ((C2518) viewM4988.getLayoutParams())).leftMargin;
-            int iM4971 = AbstractC2519.m4971(viewM4988) - ((ViewGroup.MarginLayoutParams) ((C2518) viewM4988.getLayoutParams())).topMargin;
-            int iM4975 = AbstractC2519.m4975(viewM4988) + ((ViewGroup.MarginLayoutParams) ((C2518) viewM4988.getLayoutParams())).rightMargin;
-            int iM4976 = AbstractC2519.m4976(viewM4988) + ((ViewGroup.MarginLayoutParams) ((C2518) viewM4988.getLayoutParams())).bottomMargin;
-            boolean z = iM4978 >= paddingRight || iM4975 >= paddingLeft;
-            boolean z2 = iM4971 >= paddingBottom || iM4976 >= paddingTop;
+            int paddingRight = this.f7581 - getPaddingRight();
+            int paddingBottom = this.f7580 - getPaddingBottom();
+            int iM4988 = AbstractC2519.m4988(viewM4998) - ((ViewGroup.MarginLayoutParams) ((C2518) viewM4998.getLayoutParams())).leftMargin;
+            int iM4981 = AbstractC2519.m4981(viewM4998) - ((ViewGroup.MarginLayoutParams) ((C2518) viewM4998.getLayoutParams())).topMargin;
+            int iM4985 = AbstractC2519.m4985(viewM4998) + ((ViewGroup.MarginLayoutParams) ((C2518) viewM4998.getLayoutParams())).rightMargin;
+            int iM4986 = AbstractC2519.m4986(viewM4998) + ((ViewGroup.MarginLayoutParams) ((C2518) viewM4998.getLayoutParams())).bottomMargin;
+            boolean z = iM4988 >= paddingRight || iM4985 >= paddingLeft;
+            boolean z2 = iM4981 >= paddingBottom || iM4986 >= paddingTop;
             if (z && z2) {
-                return viewM4988;
+                return viewM4998;
             }
             i += i3;
         }
@@ -612,39 +612,39 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final android.view.View m6959(android.view.View r6, com.google.android.flexbox.C3080 r7) {
+    public final android.view.View m6946(android.view.View r6, com.google.android.flexbox.C3081 r7) {
         /*
             r5 = this;
-            boolean r0 = r5.mo6952()
-            int r1 = r5.m4987()
+            boolean r0 = r5.mo6939()
+            int r1 = r5.m4997()
             int r1 = r1 + (-2)
-            int r2 = r5.m4987()
-            int r7 = r7.f9911
+            int r2 = r5.m4997()
+            int r7 = r7.f9916
             int r2 = r2 - r7
             int r2 = r2 + (-1)
         L13:
             if (r1 <= r2) goto L4b
-            android.view.View r7 = r5.m4988(r1)
+            android.view.View r7 = r5.m4998(r1)
             if (r7 == 0) goto L48
             int r3 = r7.getVisibility()
             r4 = 8
             if (r3 != r4) goto L24
             goto L48
         L24:
-            boolean r3 = r5.f9868
+            boolean r3 = r5.f9873
             if (r3 == 0) goto L39
             if (r0 != 0) goto L39
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9858
-            int r3 = r3.mo4826(r6)
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9858
-            int r4 = r4.mo4826(r7)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9863
+            int r3 = r3.mo4836(r6)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9863
+            int r4 = r4.mo4836(r7)
             if (r3 <= r4) goto L48
             goto L47
         L39:
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9858
-            int r3 = r3.mo4829(r6)
-            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9858
-            int r4 = r4.mo4829(r7)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r3 = r5.f9863
+            int r3 = r3.mo4839(r6)
+            androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪 r4 = r5.f9863
+            int r4 = r4.mo4839(r7)
             if (r3 >= r4) goto L48
         L47:
             r6 = r7
@@ -654,136 +654,136 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         L4b:
             return r6
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6959(android.view.View, com.google.android.flexbox.飘花落叶言子楪世苏兰哲):android.view.View");
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6946(android.view.View, com.google.android.flexbox.飘花落叶言子楪世苏兰哲):android.view.View");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰哲世楪苏, reason: contains not printable characters */
-    public final void m6960(C3083 c3083, boolean z, boolean z2) {
+    public final void m6947(C3084 c3084, boolean z, boolean z2) {
         if (z2) {
-            int i = mo6952() ? this.f7581 : this.f7582;
-            this.f9861.f9931 = i == 0 || i == Integer.MIN_VALUE;
+            int i = mo6939() ? this.f7582 : this.f7583;
+            this.f9866.f9936 = i == 0 || i == Integer.MIN_VALUE;
         } else {
-            this.f9861.f9931 = false;
+            this.f9866.f9936 = false;
         }
-        if (mo6952() || !this.f9868) {
-            this.f9861.f9932 = c3083.f9920 - this.f9858.mo4835();
+        if (mo6939() || !this.f9873) {
+            this.f9866.f9937 = c3084.f9925 - this.f9863.mo4845();
         } else {
-            this.f9861.f9932 = (this.f9878.getWidth() - c3083.f9920) - this.f9858.mo4835();
+            this.f9866.f9937 = (this.f9883.getWidth() - c3084.f9925) - this.f9863.mo4845();
         }
-        C3085 c3085 = this.f9861;
-        c3085.f9929 = c3083.f9922;
-        c3085.f9933 = -1;
-        c3085.f9928 = c3083.f9920;
-        c3085.f9927 = Integer.MIN_VALUE;
-        int i2 = c3083.f9921;
-        c3085.f9930 = i2;
+        C3086 c3086 = this.f9866;
+        c3086.f9934 = c3084.f9927;
+        c3086.f9938 = -1;
+        c3086.f9933 = c3084.f9925;
+        c3086.f9932 = Integer.MIN_VALUE;
+        int i2 = c3084.f9926;
+        c3086.f9935 = i2;
         if (!z || i2 <= 0) {
             return;
         }
-        int size = this.f9864.size();
-        int i3 = c3083.f9921;
+        int size = this.f9869.size();
+        int i3 = c3084.f9926;
         if (size > i3) {
-            C3080 c3080 = (C3080) this.f9864.get(i3);
-            C3085 c30852 = this.f9861;
-            c30852.f9930--;
-            c30852.f9929 -= c3080.f9911;
+            C3081 c3081 = (C3081) this.f9869.get(i3);
+            C3086 c30862 = this.f9866;
+            c30862.f9935--;
+            c30862.f9934 -= c3081.f9916;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰哲楪世苏, reason: contains not printable characters */
-    public final void m6961(int i) {
-        View viewM6958 = m6958(m4987() - 1, -1);
-        if (i >= (viewM6958 != null ? AbstractC2519.m4973(viewM6958) : -1)) {
+    public final void m6948(int i) {
+        View viewM6945 = m6945(m4997() - 1, -1);
+        if (i >= (viewM6945 != null ? AbstractC2519.m4983(viewM6945) : -1)) {
             return;
         }
-        int iM4987 = m4987();
-        C3077 c3077 = this.f9863;
-        c3077.m6996(iM4987);
-        c3077.m6993(iM4987);
-        c3077.m6995(iM4987);
-        if (i >= c3077.f9892.length) {
+        int iM4997 = m4997();
+        C3078 c3078 = this.f9868;
+        c3078.m6983(iM4997);
+        c3078.m6980(iM4997);
+        c3078.m6982(iM4997);
+        if (i >= c3078.f9897.length) {
             return;
         }
-        this.f9875 = i;
-        View viewM4988 = m4988(0);
-        if (viewM4988 == null) {
+        this.f9880 = i;
+        View viewM4998 = m4998(0);
+        if (viewM4998 == null) {
             return;
         }
-        this.f9859 = AbstractC2519.m4973(viewM4988);
-        if (mo6952() || !this.f9868) {
-            this.f9855 = this.f9858.mo4826(viewM4988) - this.f9858.mo4835();
+        this.f9864 = AbstractC2519.m4983(viewM4998);
+        if (mo6939() || !this.f9873) {
+            this.f9860 = this.f9863.mo4836(viewM4998) - this.f9863.mo4845();
         } else {
-            this.f9855 = this.f9858.mo4833() + this.f9858.mo4829(viewM4988);
+            this.f9860 = this.f9863.mo4843() + this.f9863.mo4839(viewM4998);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰哲楪苏世, reason: contains not printable characters */
-    public final void m6962(C3083 c3083, boolean z, boolean z2) {
+    public final void m6949(C3084 c3084, boolean z, boolean z2) {
         int i;
         if (z2) {
-            int i2 = mo6952() ? this.f7581 : this.f7582;
-            this.f9861.f9931 = i2 == 0 || i2 == Integer.MIN_VALUE;
+            int i2 = mo6939() ? this.f7582 : this.f7583;
+            this.f9866.f9936 = i2 == 0 || i2 == Integer.MIN_VALUE;
         } else {
-            this.f9861.f9931 = false;
+            this.f9866.f9936 = false;
         }
-        if (mo6952() || !this.f9868) {
-            this.f9861.f9932 = this.f9858.mo4834() - c3083.f9920;
+        if (mo6939() || !this.f9873) {
+            this.f9866.f9937 = this.f9863.mo4844() - c3084.f9925;
         } else {
-            this.f9861.f9932 = c3083.f9920 - getPaddingRight();
+            this.f9866.f9937 = c3084.f9925 - getPaddingRight();
         }
-        C3085 c3085 = this.f9861;
-        c3085.f9929 = c3083.f9922;
-        c3085.f9933 = 1;
-        c3085.f9928 = c3083.f9920;
-        c3085.f9927 = Integer.MIN_VALUE;
-        c3085.f9930 = c3083.f9921;
-        if (!z || this.f9864.size() <= 1 || (i = c3083.f9921) < 0 || i >= this.f9864.size() - 1) {
+        C3086 c3086 = this.f9866;
+        c3086.f9934 = c3084.f9927;
+        c3086.f9938 = 1;
+        c3086.f9933 = c3084.f9925;
+        c3086.f9932 = Integer.MIN_VALUE;
+        c3086.f9935 = c3084.f9926;
+        if (!z || this.f9869.size() <= 1 || (i = c3084.f9926) < 0 || i >= this.f9869.size() - 1) {
             return;
         }
-        C3080 c3080 = (C3080) this.f9864.get(c3083.f9921);
-        C3085 c30852 = this.f9861;
-        c30852.f9930++;
-        c30852.f9929 += c3080.f9911;
+        C3081 c3081 = (C3081) this.f9869.get(c3084.f9926);
+        C3086 c30862 = this.f9866;
+        c30862.f9935++;
+        c30862.f9934 += c3081.f9916;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪世哲苏, reason: contains not printable characters */
-    public final int m6963(C2525 c2525) {
-        if (m4987() == 0) {
+    public final int m6950(C2525 c2525) {
+        if (m4997() == 0) {
             return 0;
         }
-        int iM5015 = c2525.m5015();
-        View viewM6966 = m6966(iM5015);
-        View viewM6956 = m6956(iM5015);
-        if (c2525.m5015() == 0 || viewM6966 == null || viewM6956 == null) {
+        int iM5025 = c2525.m5025();
+        View viewM6953 = m6953(iM5025);
+        View viewM6943 = m6943(iM5025);
+        if (c2525.m5025() == 0 || viewM6953 == null || viewM6943 == null) {
             return 0;
         }
-        int iM4973 = AbstractC2519.m4973(viewM6966);
-        int iM49732 = AbstractC2519.m4973(viewM6956);
-        int iAbs = Math.abs(this.f9858.mo4829(viewM6956) - this.f9858.mo4826(viewM6966));
-        int i = this.f9863.f9892[iM4973];
+        int iM4983 = AbstractC2519.m4983(viewM6953);
+        int iM49832 = AbstractC2519.m4983(viewM6943);
+        int iAbs = Math.abs(this.f9863.mo4839(viewM6943) - this.f9863.mo4836(viewM6953));
+        int i = this.f9868.f9897[iM4983];
         if (i == 0 || i == -1) {
             return 0;
         }
-        return Math.round((i * (iAbs / ((r3[iM49732] - i) + 1))) + (this.f9858.mo4835() - this.f9858.mo4826(viewM6966)));
+        return Math.round((i * (iAbs / ((r3[iM49832] - i) + 1))) + (this.f9863.mo4845() - this.f9863.mo4836(viewM6953)));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪世苏哲, reason: contains not printable characters */
-    public final int m6964(C2525 c2525) {
-        if (m4987() == 0) {
+    public final int m6951(C2525 c2525) {
+        if (m4997() == 0) {
             return 0;
         }
-        int iM5015 = c2525.m5015();
-        m6968();
-        View viewM6966 = m6966(iM5015);
-        View viewM6956 = m6956(iM5015);
-        if (c2525.m5015() == 0 || viewM6966 == null || viewM6956 == null) {
+        int iM5025 = c2525.m5025();
+        m6955();
+        View viewM6953 = m6953(iM5025);
+        View viewM6943 = m6943(iM5025);
+        if (c2525.m5025() == 0 || viewM6953 == null || viewM6943 == null) {
             return 0;
         }
-        return Math.min(this.f9858.mo4836(), this.f9858.mo4829(viewM6956) - this.f9858.mo4826(viewM6966));
+        return Math.min(this.f9863.mo4846(), this.f9863.mo4839(viewM6943) - this.f9863.mo4836(viewM6953));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪哲世苏, reason: contains not printable characters */
-    public final int m6965(C2531 c2531, C2525 c2525, C3085 c3085) {
+    public final int m6952(C2531 c2531, C2525 c2525, C3086 c3086) {
         int i;
         int i2;
         boolean z;
@@ -802,141 +802,141 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         int i12;
         Rect rect3;
         int i13;
-        int i14 = c3085.f9927;
+        int i14 = c3086.f9932;
         if (i14 != Integer.MIN_VALUE) {
-            int i15 = c3085.f9932;
+            int i15 = c3086.f9937;
             if (i15 < 0) {
-                c3085.f9927 = i14 + i15;
+                c3086.f9932 = i14 + i15;
             }
-            m6969(c2531, c3085);
+            m6956(c2531, c3086);
         }
-        int i16 = c3085.f9932;
-        boolean zMo6952 = mo6952();
+        int i16 = c3086.f9937;
+        boolean zMo6939 = mo6939();
         int i17 = i16;
         int i18 = 0;
         while (true) {
-            if (i17 <= 0 && !this.f9861.f9931) {
+            if (i17 <= 0 && !this.f9866.f9936) {
                 break;
             }
-            List list = this.f9864;
-            int i19 = c3085.f9929;
-            if (i19 < 0 || i19 >= c2525.m5015() || (i = c3085.f9930) < 0 || i >= list.size()) {
+            List list = this.f9869;
+            int i19 = c3086.f9934;
+            if (i19 < 0 || i19 >= c2525.m5025() || (i = c3086.f9935) < 0 || i >= list.size()) {
                 break;
             }
-            C3080 c3080 = (C3080) this.f9864.get(c3085.f9930);
-            c3085.f9929 = c3080.f9909;
-            boolean zMo69522 = mo6952();
-            C3083 c3083 = this.f9862;
-            Rect rect4 = f9854;
-            C3077 c3077 = this.f9863;
-            if (zMo69522) {
+            C3081 c3081 = (C3081) this.f9869.get(c3086.f9935);
+            c3086.f9934 = c3081.f9914;
+            boolean zMo69392 = mo6939();
+            C3084 c3084 = this.f9867;
+            Rect rect4 = f9859;
+            C3078 c3078 = this.f9868;
+            if (zMo69392) {
                 int paddingLeft = getPaddingLeft();
                 int paddingRight = getPaddingRight();
-                int i20 = this.f7580;
-                int i21 = c3085.f9928;
-                if (c3085.f9933 == -1) {
-                    i21 -= c3080.f9912;
+                int i20 = this.f7581;
+                int i21 = c3086.f9933;
+                if (c3086.f9938 == -1) {
+                    i21 -= c3081.f9917;
                 }
                 int i22 = i21;
-                int i23 = c3085.f9929;
-                float f = c3083.f9919;
+                int i23 = c3086.f9934;
+                float f = c3084.f9924;
                 float f2 = paddingLeft - f;
                 float measuredWidth = (i20 - paddingRight) - f;
                 float fMax = Math.max(0.0f, 0.0f);
-                int i24 = c3080.f9911;
+                int i24 = c3081.f9916;
                 i2 = i16;
                 int i25 = i23;
                 int i26 = 0;
                 while (i25 < i23 + i24) {
                     int i27 = i23;
-                    View viewMo6932 = mo6932(i25);
-                    if (viewMo6932 == null) {
+                    View viewMo6919 = mo6919(i25);
+                    if (viewMo6919 == null) {
                         i13 = i27;
-                        z2 = zMo6952;
+                        z2 = zMo6939;
                         i11 = i24;
                         i12 = i25;
                         rect3 = rect4;
                     } else {
-                        z2 = zMo6952;
-                        if (c3085.f9933 == 1) {
-                            m5004(rect4, viewMo6932);
-                            m5005(viewMo6932);
+                        z2 = zMo6939;
+                        if (c3086.f9938 == 1) {
+                            m5014(rect4, viewMo6919);
+                            m5015(viewMo6919);
                         } else {
-                            m5004(rect4, viewMo6932);
-                            m5003(viewMo6932, i26, false);
+                            m5014(rect4, viewMo6919);
+                            m5013(viewMo6919, i26, false);
                             i26++;
                         }
                         int i28 = i26;
                         float f3 = measuredWidth;
-                        long j = c3077.f9891[i25];
+                        long j = c3078.f9896[i25];
                         int i29 = (int) j;
                         int i30 = (int) (j >> 32);
-                        if (m6971(viewMo6932, i29, i30, (LayoutParams) viewMo6932.getLayoutParams())) {
-                            viewMo6932.measure(i29, i30);
+                        if (m6958(viewMo6919, i29, i30, (LayoutParams) viewMo6919.getLayoutParams())) {
+                            viewMo6919.measure(i29, i30);
                         }
-                        float f4 = f2 + ((ViewGroup.MarginLayoutParams) r6).leftMargin + ((C2518) viewMo6932.getLayoutParams()).f7576.left;
-                        float f5 = f3 - (((ViewGroup.MarginLayoutParams) r6).rightMargin + ((C2518) viewMo6932.getLayoutParams()).f7576.right);
-                        int i31 = i22 + ((C2518) viewMo6932.getLayoutParams()).f7576.top;
-                        boolean z3 = this.f9868;
+                        float f4 = f2 + ((ViewGroup.MarginLayoutParams) r6).leftMargin + ((C2518) viewMo6919.getLayoutParams()).f7577.left;
+                        float f5 = f3 - (((ViewGroup.MarginLayoutParams) r6).rightMargin + ((C2518) viewMo6919.getLayoutParams()).f7577.right);
+                        int i31 = i22 + ((C2518) viewMo6919.getLayoutParams()).f7577.top;
+                        boolean z3 = this.f9873;
                         i11 = i24;
-                        C3077 c30772 = this.f9863;
+                        C3078 c30782 = this.f9868;
                         if (z3) {
                             i12 = i25;
                             rect3 = rect4;
                             i13 = i27;
-                            c30772.m6989(viewMo6932, c3080, Math.round(f5) - viewMo6932.getMeasuredWidth(), i31, Math.round(f5), viewMo6932.getMeasuredHeight() + i31);
+                            c30782.m6976(viewMo6919, c3081, Math.round(f5) - viewMo6919.getMeasuredWidth(), i31, Math.round(f5), viewMo6919.getMeasuredHeight() + i31);
                         } else {
                             i12 = i25;
                             rect3 = rect4;
                             i13 = i27;
-                            c30772.m6989(viewMo6932, c3080, Math.round(f4), i31, viewMo6932.getMeasuredWidth() + Math.round(f4), viewMo6932.getMeasuredHeight() + i31);
+                            c30782.m6976(viewMo6919, c3081, Math.round(f4), i31, viewMo6919.getMeasuredWidth() + Math.round(f4), viewMo6919.getMeasuredHeight() + i31);
                         }
-                        float measuredWidth2 = viewMo6932.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) r6).rightMargin + ((C2518) viewMo6932.getLayoutParams()).f7576.right + fMax + f4;
-                        measuredWidth = f5 - (((viewMo6932.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) r6).leftMargin) + ((C2518) viewMo6932.getLayoutParams()).f7576.left) + fMax);
+                        float measuredWidth2 = viewMo6919.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) r6).rightMargin + ((C2518) viewMo6919.getLayoutParams()).f7577.right + fMax + f4;
+                        measuredWidth = f5 - (((viewMo6919.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) r6).leftMargin) + ((C2518) viewMo6919.getLayoutParams()).f7577.left) + fMax);
                         f2 = measuredWidth2;
                         i26 = i28;
                     }
                     i25 = i12 + 1;
-                    zMo6952 = z2;
+                    zMo6939 = z2;
                     i24 = i11;
                     i23 = i13;
                     rect4 = rect3;
                 }
-                z = zMo6952;
-                c3085.f9930 += this.f9861.f9933;
-                i6 = c3080.f9912;
+                z = zMo6939;
+                c3086.f9935 += this.f9866.f9938;
+                i6 = c3081.f9917;
                 i5 = i17;
             } else {
                 i2 = i16;
-                z = zMo6952;
+                z = zMo6939;
                 Rect rect5 = rect4;
                 int paddingTop = getPaddingTop();
                 int paddingBottom = getPaddingBottom();
-                int i32 = this.f7579;
-                int i33 = c3085.f9928;
-                if (c3085.f9933 == -1) {
-                    int i34 = c3080.f9912;
+                int i32 = this.f7580;
+                int i33 = c3086.f9933;
+                if (c3086.f9938 == -1) {
+                    int i34 = c3081.f9917;
                     i4 = i33 + i34;
                     i3 = i33 - i34;
                 } else {
                     i3 = i33;
                     i4 = i3;
                 }
-                int i35 = c3085.f9929;
+                int i35 = c3086.f9934;
                 float f6 = i32 - paddingBottom;
-                float f7 = c3083.f9919;
+                float f7 = c3084.f9924;
                 float f8 = paddingTop - f7;
                 float f9 = f6 - f7;
                 float fMax2 = Math.max(0.0f, 0.0f);
-                int i36 = c3080.f9911;
+                int i36 = c3081.f9916;
                 float measuredHeight = f9;
                 int i37 = i35;
                 float measuredHeight2 = f8;
                 int i38 = 0;
                 while (i37 < i35 + i36) {
                     int i39 = i35;
-                    View viewMo69322 = mo6932(i37);
-                    if (viewMo69322 == null) {
+                    View viewMo69192 = mo6919(i37);
+                    if (viewMo69192 == null) {
                         i7 = i17;
                         i8 = i36;
                         i9 = i39;
@@ -945,53 +945,53 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
                     } else {
                         float f10 = measuredHeight2;
                         i7 = i17;
-                        long j2 = c3077.f9891[i37];
+                        long j2 = c3078.f9896[i37];
                         int i40 = (int) j2;
                         int i41 = (int) (j2 >> 32);
-                        if (m6971(viewMo69322, i40, i41, (LayoutParams) viewMo69322.getLayoutParams())) {
-                            viewMo69322.measure(i40, i41);
+                        if (m6958(viewMo69192, i40, i41, (LayoutParams) viewMo69192.getLayoutParams())) {
+                            viewMo69192.measure(i40, i41);
                         }
-                        float f11 = f10 + ((ViewGroup.MarginLayoutParams) r7).topMargin + ((C2518) viewMo69322.getLayoutParams()).f7576.top;
-                        float f12 = measuredHeight - (((ViewGroup.MarginLayoutParams) r7).rightMargin + ((C2518) viewMo69322.getLayoutParams()).f7576.bottom);
-                        if (c3085.f9933 == 1) {
+                        float f11 = f10 + ((ViewGroup.MarginLayoutParams) r7).topMargin + ((C2518) viewMo69192.getLayoutParams()).f7577.top;
+                        float f12 = measuredHeight - (((ViewGroup.MarginLayoutParams) r7).rightMargin + ((C2518) viewMo69192.getLayoutParams()).f7577.bottom);
+                        if (c3086.f9938 == 1) {
                             rect = rect5;
-                            m5004(rect, viewMo69322);
-                            m5005(viewMo69322);
+                            m5014(rect, viewMo69192);
+                            m5015(viewMo69192);
                         } else {
                             rect = rect5;
-                            m5004(rect, viewMo69322);
-                            m5003(viewMo69322, i38, false);
+                            m5014(rect, viewMo69192);
+                            m5013(viewMo69192, i38, false);
                             i38++;
                         }
-                        int i42 = i3 + ((C2518) viewMo69322.getLayoutParams()).f7576.left;
-                        int i43 = i4 - ((C2518) viewMo69322.getLayoutParams()).f7576.right;
+                        int i42 = i3 + ((C2518) viewMo69192.getLayoutParams()).f7577.left;
+                        int i43 = i4 - ((C2518) viewMo69192.getLayoutParams()).f7577.right;
                         Rect rect6 = rect;
-                        boolean z4 = this.f9868;
-                        boolean z5 = this.f9867;
+                        boolean z4 = this.f9873;
+                        boolean z5 = this.f9872;
                         i8 = i36;
-                        C3077 c30773 = this.f9863;
+                        C3078 c30783 = this.f9868;
                         if (!z4) {
                             i9 = i39;
                             rect2 = rect6;
                             i10 = i37;
                             if (z5) {
-                                c30773.m6990(viewMo69322, c3080, z4, i42, Math.round(f12) - viewMo69322.getMeasuredHeight(), viewMo69322.getMeasuredWidth() + i42, Math.round(f12));
+                                c30783.m6977(viewMo69192, c3081, z4, i42, Math.round(f12) - viewMo69192.getMeasuredHeight(), viewMo69192.getMeasuredWidth() + i42, Math.round(f12));
                             } else {
-                                c30773.m6990(viewMo69322, c3080, z4, i42, Math.round(f11), viewMo69322.getMeasuredWidth() + i42, viewMo69322.getMeasuredHeight() + Math.round(f11));
+                                c30783.m6977(viewMo69192, c3081, z4, i42, Math.round(f11), viewMo69192.getMeasuredWidth() + i42, viewMo69192.getMeasuredHeight() + Math.round(f11));
                             }
                         } else if (z5) {
                             i9 = i39;
                             rect2 = rect6;
                             i10 = i37;
-                            c30773.m6990(viewMo69322, c3080, z4, i43 - viewMo69322.getMeasuredWidth(), Math.round(f12) - viewMo69322.getMeasuredHeight(), i43, Math.round(f12));
+                            c30783.m6977(viewMo69192, c3081, z4, i43 - viewMo69192.getMeasuredWidth(), Math.round(f12) - viewMo69192.getMeasuredHeight(), i43, Math.round(f12));
                         } else {
                             i9 = i39;
                             rect2 = rect6;
                             i10 = i37;
-                            c30773.m6990(viewMo69322, c3080, z4, i43 - viewMo69322.getMeasuredWidth(), Math.round(f11), i43, viewMo69322.getMeasuredHeight() + Math.round(f11));
+                            c30783.m6977(viewMo69192, c3081, z4, i43 - viewMo69192.getMeasuredWidth(), Math.round(f11), i43, viewMo69192.getMeasuredHeight() + Math.round(f11));
                         }
-                        measuredHeight = f12 - (((viewMo69322.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) r7).bottomMargin) + ((C2518) viewMo69322.getLayoutParams()).f7576.top) + fMax2);
-                        measuredHeight2 = viewMo69322.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) r7).topMargin + ((C2518) viewMo69322.getLayoutParams()).f7576.bottom + fMax2 + f11;
+                        measuredHeight = f12 - (((viewMo69192.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) r7).bottomMargin) + ((C2518) viewMo69192.getLayoutParams()).f7577.top) + fMax2);
+                        measuredHeight2 = viewMo69192.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) r7).topMargin + ((C2518) viewMo69192.getLayoutParams()).f7577.bottom + fMax2 + f11;
                     }
                     i37 = i10 + 1;
                     i17 = i7;
@@ -1000,86 +1000,86 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
                     rect5 = rect2;
                 }
                 i5 = i17;
-                c3085.f9930 += this.f9861.f9933;
-                i6 = c3080.f9912;
+                c3086.f9935 += this.f9866.f9938;
+                i6 = c3081.f9917;
             }
             i18 += i6;
-            if (z || !this.f9868) {
-                c3085.f9928 += c3080.f9912 * c3085.f9933;
+            if (z || !this.f9873) {
+                c3086.f9933 += c3081.f9917 * c3086.f9938;
             } else {
-                c3085.f9928 -= c3080.f9912 * c3085.f9933;
+                c3086.f9933 -= c3081.f9917 * c3086.f9938;
             }
-            i17 = i5 - c3080.f9912;
+            i17 = i5 - c3081.f9917;
             i16 = i2;
-            zMo6952 = z;
+            zMo6939 = z;
         }
         int i44 = i16;
-        int i45 = c3085.f9932 - i18;
-        c3085.f9932 = i45;
-        int i46 = c3085.f9927;
+        int i45 = c3086.f9937 - i18;
+        c3086.f9937 = i45;
+        int i46 = c3086.f9932;
         if (i46 != Integer.MIN_VALUE) {
             int i47 = i46 + i18;
-            c3085.f9927 = i47;
+            c3086.f9932 = i47;
             if (i45 < 0) {
-                c3085.f9927 = i47 + i45;
+                c3086.f9932 = i47 + i45;
             }
-            m6969(c2531, c3085);
+            m6956(c2531, c3086);
         }
-        return i44 - c3085.f9932;
+        return i44 - c3086.f9937;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪哲苏世, reason: contains not printable characters */
-    public final View m6966(int i) {
-        View viewM6954 = m6954(0, m4987(), i);
-        if (viewM6954 == null) {
+    public final View m6953(int i) {
+        View viewM6941 = m6941(0, m4997(), i);
+        if (viewM6941 == null) {
             return null;
         }
-        int i2 = this.f9863.f9892[AbstractC2519.m4973(viewM6954)];
+        int i2 = this.f9868.f9897[AbstractC2519.m4983(viewM6941)];
         if (i2 == -1) {
             return null;
         }
-        return m6957(viewM6954, (C3080) this.f9864.get(i2));
+        return m6944(viewM6941, (C3081) this.f9869.get(i2));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪苏世哲, reason: contains not printable characters */
-    public final int m6967(C2525 c2525) {
-        if (m4987() != 0) {
-            int iM5015 = c2525.m5015();
-            View viewM6966 = m6966(iM5015);
-            View viewM6956 = m6956(iM5015);
-            if (c2525.m5015() != 0 && viewM6966 != null && viewM6956 != null) {
-                View viewM6958 = m6958(0, m4987());
-                int iM4973 = viewM6958 == null ? -1 : AbstractC2519.m4973(viewM6958);
-                return (int) ((Math.abs(this.f9858.mo4829(viewM6956) - this.f9858.mo4826(viewM6966)) / (((m6958(m4987() - 1, -1) != null ? AbstractC2519.m4973(r4) : -1) - iM4973) + 1)) * c2525.m5015());
+    public final int m6954(C2525 c2525) {
+        if (m4997() != 0) {
+            int iM5025 = c2525.m5025();
+            View viewM6953 = m6953(iM5025);
+            View viewM6943 = m6943(iM5025);
+            if (c2525.m5025() != 0 && viewM6953 != null && viewM6943 != null) {
+                View viewM6945 = m6945(0, m4997());
+                int iM4983 = viewM6945 == null ? -1 : AbstractC2519.m4983(viewM6945);
+                return (int) ((Math.abs(this.f9863.mo4839(viewM6943) - this.f9863.mo4836(viewM6953)) / (((m6945(m4997() - 1, -1) != null ? AbstractC2519.m4983(r4) : -1) - iM4983) + 1)) * c2525.m5025());
             }
         }
         return 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪苏哲世, reason: contains not printable characters */
-    public final void m6968() {
-        if (this.f9858 != null) {
+    public final void m6955() {
+        if (this.f9863 != null) {
             return;
         }
-        boolean zMo6952 = mo6952();
-        int i = this.f9871;
-        if (zMo6952) {
+        boolean zMo6939 = mo6939();
+        int i = this.f9876;
+        if (zMo6939) {
             if (i == 0) {
-                this.f9858 = new C2456(this, 0);
-                this.f9857 = new C2456(this, 1);
+                this.f9863 = new C2456(this, 0);
+                this.f9862 = new C2456(this, 1);
                 return;
             } else {
-                this.f9858 = new C2456(this, 1);
-                this.f9857 = new C2456(this, 0);
+                this.f9863 = new C2456(this, 1);
+                this.f9862 = new C2456(this, 0);
                 return;
             }
         }
         if (i == 0) {
-            this.f9858 = new C2456(this, 1);
-            this.f9857 = new C2456(this, 0);
+            this.f9863 = new C2456(this, 1);
+            this.f9862 = new C2456(this, 0);
         } else {
-            this.f9858 = new C2456(this, 0);
-            this.f9857 = new C2456(this, 1);
+            this.f9863 = new C2456(this, 0);
+            this.f9862 = new C2456(this, 1);
         }
     }
 
@@ -1091,40 +1091,40 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m6969(androidx.recyclerview.widget.C2531 r10, com.google.android.flexbox.C3085 r11) {
+    public final void m6956(androidx.recyclerview.widget.C2531 r10, com.google.android.flexbox.C3086 r11) {
         /*
             Method dump skipped, instruction units count: 300
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6969(androidx.recyclerview.widget.飘花落叶言子苏哲兰楪世, com.google.android.flexbox.飘花落叶言子楪苏哲世兰):void");
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6956(androidx.recyclerview.widget.飘花落叶言子苏哲兰楪世, com.google.android.flexbox.飘花落叶言子楪苏哲世兰):void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰苏世楪哲, reason: contains not printable characters */
-    public final int m6970(int i) {
-        if (m4987() == 0 || i == 0) {
+    public final int m6957(int i) {
+        if (m4997() == 0 || i == 0) {
             return 0;
         }
-        m6968();
-        boolean zMo6952 = mo6952();
-        View view = this.f9878;
-        int width = zMo6952 ? view.getWidth() : view.getHeight();
-        int i2 = zMo6952 ? this.f7580 : this.f7579;
-        int layoutDirection = this.f7591.getLayoutDirection();
-        C3083 c3083 = this.f9862;
+        m6955();
+        boolean zMo6939 = mo6939();
+        View view = this.f9883;
+        int width = zMo6939 ? view.getWidth() : view.getHeight();
+        int i2 = zMo6939 ? this.f7581 : this.f7580;
+        int layoutDirection = this.f7592.getLayoutDirection();
+        C3084 c3084 = this.f9867;
         if (layoutDirection == 1) {
             int iAbs = Math.abs(i);
             if (i < 0) {
-                return -Math.min((i2 + c3083.f9919) - width, iAbs);
+                return -Math.min((i2 + c3084.f9924) - width, iAbs);
             }
-            int i3 = c3083.f9919;
+            int i3 = c3084.f9924;
             if (i3 + i > 0) {
                 return -i3;
             }
         } else {
             if (i > 0) {
-                return Math.min((i2 - c3083.f9919) - width, i);
+                return Math.min((i2 - c3084.f9924) - width, i);
             }
-            int i4 = c3083.f9919;
+            int i4 = c3084.f9924;
             if (i4 + i < 0) {
                 return -i4;
             }
@@ -1133,48 +1133,48 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰苏哲世楪, reason: contains not printable characters */
-    public final boolean m6971(View view, int i, int i2, LayoutParams layoutParams) {
-        return (!view.isLayoutRequested() && this.f7587 && m6953(view.getWidth(), i, ((ViewGroup.MarginLayoutParams) layoutParams).width) && m6953(view.getHeight(), i2, ((ViewGroup.MarginLayoutParams) layoutParams).height)) ? false : true;
+    public final boolean m6958(View view, int i, int i2, LayoutParams layoutParams) {
+        return (!view.isLayoutRequested() && this.f7588 && m6940(view.getWidth(), i, ((ViewGroup.MarginLayoutParams) layoutParams).width) && m6940(view.getHeight(), i2, ((ViewGroup.MarginLayoutParams) layoutParams).height)) ? false : true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰苏哲楪世, reason: contains not printable characters */
-    public final void m6972(int i) {
-        if (this.f9872 != i) {
-            m4996();
-            this.f9872 = i;
-            this.f9858 = null;
-            this.f9857 = null;
-            this.f9864.clear();
-            C3083 c3083 = this.f9862;
-            C3083.m6999(c3083);
-            c3083.f9919 = 0;
-            m4991();
+    public final void m6959(int i) {
+        if (this.f9877 != i) {
+            m5006();
+            this.f9877 = i;
+            this.f9863 = null;
+            this.f9862 = null;
+            this.f9869.clear();
+            C3084 c3084 = this.f9867;
+            C3084.m6986(c3084);
+            c3084.f9924 = 0;
+            m5001();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰苏楪世哲, reason: contains not printable characters */
-    public final int m6973(int i, C2531 c2531, C2525 c2525, boolean z) {
-        int iM6974;
-        int iMo4835;
-        if (mo6952() || !this.f9868) {
-            int iMo48352 = i - this.f9858.mo4835();
-            if (iMo48352 <= 0) {
+    public final int m6960(int i, C2531 c2531, C2525 c2525, boolean z) {
+        int iM6961;
+        int iMo4845;
+        if (mo6939() || !this.f9873) {
+            int iMo48452 = i - this.f9863.mo4845();
+            if (iMo48452 <= 0) {
                 return 0;
             }
-            iM6974 = -m6974(iMo48352, c2531, c2525);
+            iM6961 = -m6961(iMo48452, c2531, c2525);
         } else {
-            int iMo4834 = this.f9858.mo4834() - i;
-            if (iMo4834 <= 0) {
+            int iMo4844 = this.f9863.mo4844() - i;
+            if (iMo4844 <= 0) {
                 return 0;
             }
-            iM6974 = m6974(-iMo4834, c2531, c2525);
+            iM6961 = m6961(-iMo4844, c2531, c2525);
         }
-        int i2 = i + iM6974;
-        if (!z || (iMo4835 = i2 - this.f9858.mo4835()) <= 0) {
-            return iM6974;
+        int i2 = i + iM6961;
+        if (!z || (iMo4845 = i2 - this.f9863.mo4845()) <= 0) {
+            return iM6961;
         }
-        this.f9858.mo4832(-iMo4835);
-        return iM6974 - iMo4835;
+        this.f9863.mo4842(-iMo4845);
+        return iM6961 - iMo4845;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:72:0x01e0  */
@@ -1184,155 +1184,155 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final int m6974(int r20, androidx.recyclerview.widget.C2531 r21, androidx.recyclerview.widget.C2525 r22) {
+    public final int m6961(int r20, androidx.recyclerview.widget.C2531 r21, androidx.recyclerview.widget.C2525 r22) {
         /*
             Method dump skipped, instruction units count: 506
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6974(int, androidx.recyclerview.widget.飘花落叶言子苏哲兰楪世, androidx.recyclerview.widget.飘花落叶言子苏兰哲楪世):int");
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.m6961(int, androidx.recyclerview.widget.飘花落叶言子苏哲兰楪世, androidx.recyclerview.widget.飘花落叶言子苏兰哲楪世):int");
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子哲世兰楪苏 */
-    public final int mo4601(int i, C2531 c2531, C2525 c2525) {
-        if (!mo6952() || this.f9871 == 0) {
-            int iM6974 = m6974(i, c2531, c2525);
-            this.f9873.clear();
-            return iM6974;
+    public final int mo4611(int i, C2531 c2531, C2525 c2525) {
+        if (!mo6939() || this.f9876 == 0) {
+            int iM6961 = m6961(i, c2531, c2525);
+            this.f9878.clear();
+            return iM6961;
         }
-        int iM6970 = m6970(i);
-        this.f9862.f9919 += iM6970;
-        this.f9857.mo4832(-iM6970);
-        return iM6970;
+        int iM6957 = m6957(i);
+        this.f9867.f9924 += iM6957;
+        this.f9862.mo4842(-iM6957);
+        return iM6957;
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子哲世兰苏楪 */
-    public final void mo4656(int i) {
-        this.f9859 = i;
-        this.f9855 = Integer.MIN_VALUE;
-        SavedState savedState = this.f9860;
+    public final void mo4666(int i) {
+        this.f9864 = i;
+        this.f9860 = Integer.MIN_VALUE;
+        SavedState savedState = this.f9865;
         if (savedState != null) {
-            savedState.f9889 = -1;
+            savedState.f9894 = -1;
         }
-        m4991();
+        m5001();
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子哲兰世苏楪 */
-    public final void mo4657(RecyclerView recyclerView, int i) {
+    public final void mo4667(RecyclerView recyclerView, int i) {
         C2459 c2459 = new C2459(recyclerView.getContext());
-        c2459.f7316 = i;
-        m4995(c2459);
+        c2459.f7317 = i;
+        m5005(c2459);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子哲楪世苏兰 */
-    public final Parcelable mo4659() {
-        SavedState savedState = this.f9860;
+    public final Parcelable mo4669() {
+        SavedState savedState = this.f9865;
         if (savedState != null) {
             SavedState savedState2 = new SavedState();
-            savedState2.f9889 = savedState.f9889;
-            savedState2.f9888 = savedState.f9888;
+            savedState2.f9894 = savedState.f9894;
+            savedState2.f9893 = savedState.f9893;
             return savedState2;
         }
         SavedState savedState3 = new SavedState();
-        if (m4987() <= 0) {
-            savedState3.f9889 = -1;
+        if (m4997() <= 0) {
+            savedState3.f9894 = -1;
             return savedState3;
         }
-        View viewM4988 = m4988(0);
-        savedState3.f9889 = AbstractC2519.m4973(viewM4988);
-        savedState3.f9888 = this.f9858.mo4826(viewM4988) - this.f9858.mo4835();
+        View viewM4998 = m4998(0);
+        savedState3.f9894 = AbstractC2519.m4983(viewM4998);
+        savedState3.f9893 = this.f9863.mo4836(viewM4998) - this.f9863.mo4845();
         return savedState3;
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪世兰 */
-    public final int mo4605(int i, C2531 c2531, C2525 c2525) {
-        if (mo6952() || (this.f9871 == 0 && !mo6952())) {
-            int iM6974 = m6974(i, c2531, c2525);
-            this.f9873.clear();
-            return iM6974;
+    public final int mo4615(int i, C2531 c2531, C2525 c2525) {
+        if (mo6939() || (this.f9876 == 0 && !mo6939())) {
+            int iM6961 = m6961(i, c2531, c2525);
+            this.f9878.clear();
+            return iM6961;
         }
-        int iM6970 = m6970(i);
-        this.f9862.f9919 += iM6970;
-        this.f9857.mo4832(-iM6970);
-        return iM6970;
+        int iM6957 = m6957(i);
+        this.f9867.f9924 += iM6957;
+        this.f9862.mo4842(-iM6957);
+        return iM6957;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final View mo6932(int i) {
-        View view = (View) this.f9873.get(i);
-        return view != null ? view : this.f9866.m5021(i);
+    public final View mo6919(int i) {
+        View view = (View) this.f9878.get(i);
+        return view != null ? view : this.f9871.m5031(i);
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final int mo6933(int i, int i2, int i3) {
-        return AbstractC2519.m4979(mo4666(), this.f7580, this.f7582, i2, i3);
+    public final int mo6920(int i, int i2, int i3) {
+        return AbstractC2519.m4989(mo4676(), this.f7581, this.f7583, i2, i3);
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final View mo6934(int i) {
-        return mo6932(i);
+    public final View mo6921(int i) {
+        return mo6919(i);
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo6936(View view, int i, int i2, C3080 c3080) {
-        m5004(f9854, view);
-        if (mo6952()) {
-            int i3 = ((C2518) view.getLayoutParams()).f7576.left + ((C2518) view.getLayoutParams()).f7576.right;
-            c3080.f9900 += i3;
-            c3080.f9899 += i3;
+    public final void mo6923(View view, int i, int i2, C3081 c3081) {
+        m5014(f9859, view);
+        if (mo6939()) {
+            int i3 = ((C2518) view.getLayoutParams()).f7577.left + ((C2518) view.getLayoutParams()).f7577.right;
+            c3081.f9905 += i3;
+            c3081.f9904 += i3;
         } else {
-            int i4 = ((C2518) view.getLayoutParams()).f7576.top + ((C2518) view.getLayoutParams()).f7576.bottom;
-            c3080.f9900 += i4;
-            c3080.f9899 += i4;
+            int i4 = ((C2518) view.getLayoutParams()).f7577.top + ((C2518) view.getLayoutParams()).f7577.bottom;
+            c3081.f9905 += i4;
+            c3081.f9904 += i4;
         }
     }
 
     @Override // androidx.recyclerview.widget.InterfaceC2522
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final PointF mo4660(int i) {
-        View viewM4988;
-        if (m4987() == 0 || (viewM4988 = m4988(0)) == null) {
+    public final PointF mo4670(int i) {
+        View viewM4998;
+        if (m4997() == 0 || (viewM4998 = m4998(0)) == null) {
             return null;
         }
-        int i2 = i < AbstractC2519.m4973(viewM4988) ? -1 : 1;
-        return mo6952() ? new PointF(0.0f, i2) : new PointF(i2, 0.0f);
+        int i2 = i < AbstractC2519.m4983(viewM4998) ? -1 : 1;
+        return mo6939() ? new PointF(0.0f, i2) : new PointF(i2, 0.0f);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public final int mo4606(C2525 c2525) {
-        return m6963(c2525);
+    public final int mo4616(C2525 c2525) {
+        return m6950(c2525);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-    public final int mo4607(C2525 c2525) {
-        return m6967(c2525);
+    public final int mo4617(C2525 c2525) {
+        return m6954(c2525);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-    public final int mo4663(C2525 c2525) {
-        return m6964(c2525);
+    public final int mo4673(C2525 c2525) {
+        return m6951(c2525);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
-    public final boolean mo4665() {
-        if (this.f9871 == 0) {
-            return !mo6952();
+    public final boolean mo4675() {
+        if (this.f9876 == 0) {
+            return !mo6939();
         }
-        if (!mo6952()) {
-            int i = this.f7579;
-            View view = this.f9878;
+        if (!mo6939()) {
+            int i = this.f7580;
+            View view = this.f9883;
             if (i <= (view != null ? view.getHeight() : 0)) {
                 return false;
             }
@@ -1342,83 +1342,83 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世 */
-    public final boolean mo4608(C2518 c2518) {
+    public final boolean mo4618(C2518 c2518) {
         return c2518 instanceof LayoutParams;
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final boolean mo4666() {
-        if (this.f9871 == 0) {
-            return mo6952();
+    public final boolean mo4676() {
+        if (this.f9876 == 0) {
+            return mo6939();
         }
-        if (!mo6952()) {
+        if (!mo6939()) {
             return true;
         }
-        int i = this.f7580;
-        View view = this.f9878;
+        int i = this.f7581;
+        View view = this.f9883;
         return i > (view != null ? view.getWidth() : 0);
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final int mo6947(int i, int i2, int i3) {
-        return AbstractC2519.m4979(mo4665(), this.f7579, this.f7581, i2, i3);
+    public final int mo6934(int i, int i2, int i3) {
+        return AbstractC2519.m4989(mo4675(), this.f7580, this.f7582, i2, i3);
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final int mo6948(View view, int i, int i2) {
+    public final int mo6935(View view, int i, int i2) {
         int i3;
         int i4;
-        if (mo6952()) {
-            i3 = ((C2518) view.getLayoutParams()).f7576.left;
-            i4 = ((C2518) view.getLayoutParams()).f7576.right;
+        if (mo6939()) {
+            i3 = ((C2518) view.getLayoutParams()).f7577.left;
+            i4 = ((C2518) view.getLayoutParams()).f7577.right;
         } else {
-            i3 = ((C2518) view.getLayoutParams()).f7576.top;
-            i4 = ((C2518) view.getLayoutParams()).f7576.bottom;
+            i3 = ((C2518) view.getLayoutParams()).f7577.top;
+            i4 = ((C2518) view.getLayoutParams()).f7577.bottom;
         }
         return i3 + i4;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final int mo6949(View view) {
+    public final int mo6936(View view) {
         int i;
         int i2;
-        if (mo6952()) {
-            i = ((C2518) view.getLayoutParams()).f7576.top;
-            i2 = ((C2518) view.getLayoutParams()).f7576.bottom;
+        if (mo6939()) {
+            i = ((C2518) view.getLayoutParams()).f7577.top;
+            i2 = ((C2518) view.getLayoutParams()).f7577.bottom;
         } else {
-            i = ((C2518) view.getLayoutParams()).f7576.left;
-            i2 = ((C2518) view.getLayoutParams()).f7576.right;
+            i = ((C2518) view.getLayoutParams()).f7577.left;
+            i2 = ((C2518) view.getLayoutParams()).f7577.right;
         }
         return i + i2;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final void mo6951(View view, int i) {
-        this.f9873.put(i, view);
+    public final void mo6938(View view, int i) {
+        this.f9878.put(i, view);
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final boolean mo6952() {
-        int i = this.f9872;
+    public final boolean mo6939() {
+        int i = this.f9877;
         return i == 0 || i == 1;
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲楪兰 */
-    public final void mo5006(RecyclerView recyclerView) {
-        this.f9878 = (View) recyclerView.getParent();
+    public final void mo5016(RecyclerView recyclerView) {
+        this.f9883 = (View) recyclerView.getParent();
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲 */
-    public final void mo4774(AbstractC2450 abstractC2450) {
-        m4996();
+    public final void mo4784(AbstractC2450 abstractC2450) {
+        m5006();
     }
 
     /* JADX WARN: Removed duplicated region for block: B:111:0x01a3  */
@@ -1430,78 +1430,78 @@ public class FlexboxLayoutManager extends AbstractC2519 implements InterfaceC308
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void mo4610(androidx.recyclerview.widget.C2531 r22, androidx.recyclerview.widget.C2525 r23) {
+    public final void mo4620(androidx.recyclerview.widget.C2531 r22, androidx.recyclerview.widget.C2525 r23) {
         /*
             Method dump skipped, instruction units count: 982
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.mo4610(androidx.recyclerview.widget.飘花落叶言子苏哲兰楪世, androidx.recyclerview.widget.飘花落叶言子苏兰哲楪世):void");
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.flexbox.FlexboxLayoutManager.mo4620(androidx.recyclerview.widget.飘花落叶言子苏哲兰楪世, androidx.recyclerview.widget.飘花落叶言子苏兰哲楪世):void");
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲 */
-    public final void mo4611(RecyclerView recyclerView, int i, int i2) {
-        m6961(i);
-        m6961(i);
+    public final void mo4621(RecyclerView recyclerView, int i, int i2) {
+        m6948(i);
+        m6948(i);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏兰哲世楪 */
-    public final void mo4669(Parcelable parcelable) {
+    public final void mo4679(Parcelable parcelable) {
         if (parcelable instanceof SavedState) {
-            this.f9860 = (SavedState) parcelable;
-            m4991();
+            this.f9865 = (SavedState) parcelable;
+            m5001();
         }
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏兰哲楪世 */
-    public final void mo4612(C2525 c2525) {
-        this.f9860 = null;
-        this.f9859 = -1;
-        this.f9855 = Integer.MIN_VALUE;
-        this.f9875 = -1;
-        C3083.m6999(this.f9862);
-        this.f9873.clear();
+    public final void mo4622(C2525 c2525) {
+        this.f9865 = null;
+        this.f9864 = -1;
+        this.f9860 = Integer.MIN_VALUE;
+        this.f9880 = -1;
+        C3084.m6986(this.f9867);
+        this.f9878.clear();
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏兰楪世哲 */
-    public final void mo4613(int i, int i2) {
-        m6961(i);
+    public final void mo4623(int i, int i2) {
+        m6948(i);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏兰楪哲世 */
-    public final void mo5007(int i) {
-        m6961(i);
+    public final void mo5017(int i) {
+        m6948(i);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世兰楪 */
-    public final void mo4614(int i, int i2) {
-        m6961(i);
+    public final void mo4624(int i, int i2) {
+        m6948(i);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲兰世楪 */
-    public final void mo4616(int i, int i2) {
-        m6961(Math.min(i, i2));
+    public final void mo4626(int i, int i2) {
+        m6948(Math.min(i, i2));
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰 */
-    public final boolean mo4671() {
+    public final boolean mo4681() {
         return true;
     }
 
-    @Override // com.google.android.flexbox.InterfaceC3081
+    @Override // com.google.android.flexbox.InterfaceC3082
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo6935(C3080 c3080) {
+    public final void mo6922(C3081 c3081) {
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲兰楪 */
-    public final void mo4668(RecyclerView recyclerView) {
+    public final void mo4678(RecyclerView recyclerView) {
     }
 }

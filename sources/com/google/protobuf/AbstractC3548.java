@@ -1,26 +1,113 @@
 package com.google.protobuf;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3548 extends AbstractC3412 {
+import java.util.AbstractList;
+import java.util.Collection;
+import java.util.List;
+import java.util.RandomAccess;
+import lin.xposed.hook.javaplugin.C5554;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C3655 f11195;
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class AbstractC3548 extends AbstractList implements InterfaceC3403 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public boolean f11199;
+
+    public AbstractC3548(boolean z) {
+        this.f11199 = z;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public boolean addAll(Collection collection) {
+        m7788();
+        return super.addAll(collection);
+    }
+
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public void clear() {
+        m7788();
+        super.clear();
+    }
+
+    @Override // java.util.AbstractList, java.util.Collection, java.util.List
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof List)) {
+            return false;
+        }
+        if (!(obj instanceof RandomAccess)) {
+            return super.equals(obj);
+        }
+        List list = (List) obj;
+        int size = size();
+        if (size != list.size()) {
+            return false;
+        }
+        for (int i = 0; i < size; i++) {
+            if (!get(i).equals(list.get(i))) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    @Override // java.util.AbstractList, java.util.Collection, java.util.List
+    public int hashCode() {
+        int size = size();
+        int iHashCode = 1;
+        for (int i = 0; i < size; i++) {
+            iHashCode = (iHashCode * 31) + get(i).hashCode();
+        }
+        return iHashCode;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public abstract Object remove(int i);
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean remove(Object obj) {
+        m7788();
+        int iIndexOf = indexOf(obj);
+        if (iIndexOf == -1) {
+            return false;
+        }
+        remove(iIndexOf);
+        return true;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean removeAll(Collection collection) {
+        m7788();
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean retainAll(Collection collection) {
+        m7788();
+        return super.retainAll(collection);
+    }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C3618 f11196;
+    public final void m7787() {
+        if (this.f11199) {
+            this.f11199 = false;
+        }
+    }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C3662 f11197;
+    public final void m7788() {
+        if (this.f11199) {
+            return;
+        }
+        C5554.m10882();
+    }
 
-    static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "AnyProto");
-        C3655 c3655M7858 = C3655.m7858(new String[]{"\n\u0019google/protobuf/any.proto\u0012\u000fgoogle.protobuf\"6\n\u0003Any\u0012\u0019\n\btype_url\u0018\u0001 \u0001(\tR\u0007typeUrl\u0012\u0014\n\u0005value\u0018\u0002 \u0001(\fR\u0005valueBv\n\u0013com.google.protobufB\bAnyProtoP\u0001Z,google.golang.org/protobuf/types/known/anypb¢\u0002\u0003GPBª\u0002\u001eGoogle.Protobuf.WellKnownTypesb\u0006proto3"}, new C3655[0]);
-        f11195 = c3655M7858;
-        C3662 c3662 = c3655M7858.f11335[0];
-        f11197 = c3662;
-        f11196 = new C3618(c3662, new String[]{"TypeUrl", "Value"});
-        c3655M7858.m7859();
+    @Override // java.util.AbstractList, java.util.List
+    public boolean addAll(int i, Collection collection) {
+        m7788();
+        return super.addAll(i, collection);
     }
 }

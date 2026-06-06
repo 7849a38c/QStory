@@ -1,11 +1,11 @@
 package lin.xposed.hook.view.main.itemview.info;
 
-import com.bumptech.glide.AbstractC3056;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DirectoryUiInfo extends BaseItemUiInfo {
     public List<ItemUiInfoGroupWrapper> groupWrapperList;
@@ -36,6 +36,6 @@ public class DirectoryUiInfo extends BaseItemUiInfo {
     }
 
     public String toString() {
-        return AbstractC3056.m6668(-3937663430518113703L) + ((Object) this.rightText) + AbstractC3056.m6668(-3937663374683538855L) + this.uiInfoList + AbstractC3056.m6668(-3937663297374127527L) + this.groupWrapperList + '}';
+        return AbstractC8405.m13972(1043) + ((Object) this.rightText) + AbstractC8405.m13972(1044) + this.uiInfoList + AbstractC8405.m13972(1045) + this.groupWrapperList + '}';
     }
 }

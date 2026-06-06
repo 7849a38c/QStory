@@ -1,31 +1,43 @@
 package io.ktor.http.cio;
 
-import io.ktor.http.cio.internals.C3952;
-import p236.C8098;
+import kotlinx.io.InterfaceC5481;
 
-/* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3965 extends AbstractC3971 {
+public final class C3965 extends AbstractC3968 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final CharSequence f12198;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final InterfaceC5481 f12200;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final CharSequence f12199;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f12201;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C8098 f12200;
+    public C3965(InterfaceC5481 interfaceC5481, int i) {
+        this.f12201 = i;
+        switch (i) {
+            case 1:
+                this.f12200 = interfaceC5481;
+                break;
+            default:
+                interfaceC5481.getClass();
+                this.f12200 = interfaceC5481;
+                break;
+        }
+    }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C3965(C8098 c8098, CharSequence charSequence, CharSequence charSequence2, C3973 c3973, C3952 c3952) {
-        super(c3973, c3952);
-        c8098.getClass();
-        charSequence.getClass();
-        charSequence2.getClass();
-        c3952.getClass();
-        this.f12200 = c8098;
-        this.f12199 = charSequence;
-        this.f12198 = charSequence2;
+    @Override // io.ktor.http.cio.AbstractC3968
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final void mo8357() throws Exception {
+        int i = this.f12201;
+        InterfaceC5481 interfaceC5481 = this.f12200;
+        switch (i) {
+            case 0:
+                interfaceC5481.close();
+                break;
+            default:
+                interfaceC5481.close();
+                break;
+        }
     }
 }

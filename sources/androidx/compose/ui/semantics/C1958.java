@@ -1,24 +1,24 @@
 package androidx.compose.ui.semantics;
 
-import p052.InterfaceC6542;
+import p052.InterfaceC6543;
 
 /* JADX INFO: renamed from: androidx.compose.ui.semantics.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1958 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC6542 f5780;
+    public final InterfaceC6543 f5781;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6542 f5781;
+    public final InterfaceC6543 f5782;
 
-    public C1958(InterfaceC6542 interfaceC6542, InterfaceC6542 interfaceC65422) {
-        this.f5781 = interfaceC6542;
-        this.f5780 = interfaceC65422;
+    public C1958(InterfaceC6543 interfaceC6543, InterfaceC6543 interfaceC65432) {
+        this.f5782 = interfaceC6543;
+        this.f5781 = interfaceC65432;
     }
 
     public final String toString() {
-        return "ScrollAxisRange(value=" + ((Number) this.f5781.invoke()).floatValue() + ", maxValue=" + ((Number) this.f5780.invoke()).floatValue() + ", reverseScrolling=false)";
+        return "ScrollAxisRange(value=" + ((Number) this.f5782.invoke()).floatValue() + ", maxValue=" + ((Number) this.f5781.invoke()).floatValue() + ", reverseScrolling=false)";
     }
 }

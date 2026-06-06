@@ -1,51 +1,117 @@
 package com.alibaba.fastjson2.reader;
 
-import com.alibaba.fastjson2.AbstractC2898;
+import com.alibaba.fastjson2.AbstractC2899;
 import com.alibaba.fastjson2.schema.JSONSchema;
-import com.alibaba.fastjson2.util.AbstractC2853;
-import com.alibaba.fastjson2.util.AbstractC2866;
+import com.alibaba.fastjson2.util.AbstractC2867;
+import java.lang.reflect.Method;
+import java.util.function.ObjDoubleConsumer;
+import java.util.function.ObjIntConsumer;
+import java.util.function.ObjLongConsumer;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2750 extends C2690 {
-    @Override // com.alibaba.fastjson2.reader.C2690
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
-    public final void mo5441(Object obj, float f) {
-        mo5426(obj, Long.valueOf((long) f));
+public final class C2750 extends AbstractC2762 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
+    public final Object f8399;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+    public final /* synthetic */ int f8400 = 0;
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C2750(String str, int i, Double d, JSONSchema jSONSchema, Method method, ObjDoubleConsumer objDoubleConsumer) {
+        Class cls = Double.TYPE;
+        super(str, cls, cls, i, 0L, null, null, d, jSONSchema, method, null);
+        this.f8399 = objDoubleConsumer;
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2690
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲 */
-    public final void mo5442(Object obj, double d) {
-        mo5426(obj, Long.valueOf((long) d));
-    }
-
-    @Override // com.alibaba.fastjson2.reader.C2690, com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo5426(Object obj, Object obj2) {
-        long jM5860 = AbstractC2866.m5860(obj2);
-        JSONSchema jSONSchema = this.f8411;
-        if (jSONSchema != null) {
-            jSONSchema.m5598(jM5860);
+    public final void mo5471(Object obj, Object obj2) {
+        int i = this.f8400;
+        Object obj3 = this.f8399;
+        JSONSchema jSONSchema = this.f8413;
+        switch (i) {
+            case 0:
+                double dM5917 = AbstractC2867.m5917(obj2);
+                if (jSONSchema != null) {
+                    jSONSchema.m5644(dM5917);
+                }
+                ((ObjDoubleConsumer) obj3).accept(obj, dM5917);
+                break;
+            case 1:
+                int iM5909 = AbstractC2867.m5909(obj2);
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iM5909);
+                }
+                ((ObjIntConsumer) obj3).accept(obj, iM5909);
+                break;
+            default:
+                long jM5905 = AbstractC2867.m5905(obj2);
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(jM5905);
+                }
+                ((ObjLongConsumer) obj3).accept(obj, jM5905);
+                break;
         }
-        AbstractC2853.f8919.putLong(obj, this.f8423, jM5860);
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public final void mo5427(AbstractC2898 abstractC2898, Object obj) {
-        long jMo6164 = abstractC2898.mo6164();
-        JSONSchema jSONSchema = this.f8411;
-        if (jSONSchema != null) {
-            jSONSchema.m5598(jMo6164);
+    public final void mo5472(AbstractC2899 abstractC2899, Object obj) {
+        int i = this.f8400;
+        Object obj2 = this.f8399;
+        JSONSchema jSONSchema = this.f8413;
+        switch (i) {
+            case 0:
+                double dMo6127 = abstractC2899.mo6127();
+                if (jSONSchema != null) {
+                    jSONSchema.m5644(dMo6127);
+                }
+                ((ObjDoubleConsumer) obj2).accept(obj, dMo6127);
+                break;
+            case 1:
+                int iMo6212 = abstractC2899.mo6212();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(iMo6212);
+                }
+                ((ObjIntConsumer) obj2).accept(obj, iMo6212);
+                break;
+            default:
+                long jMo6209 = abstractC2899.mo6209();
+                if (jSONSchema != null) {
+                    jSONSchema.m5643(jMo6209);
+                }
+                ((ObjLongConsumer) obj2).accept(obj, jMo6209);
+                break;
         }
-        AbstractC2853.f8919.putLong(obj, this.f8423, jMo6164);
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-    public final void mo5436(AbstractC2898 abstractC2898, Object obj) {
-        mo5427(abstractC2898, obj);
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
+    public final Object mo5473(AbstractC2899 abstractC2899) {
+        switch (this.f8400) {
+            case 0:
+                return Double.valueOf(abstractC2899.mo6127());
+            case 1:
+                return Integer.valueOf(abstractC2899.mo6212());
+            default:
+                return Long.valueOf(abstractC2899.mo6209());
+        }
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C2750(String str, int i, Integer num, JSONSchema jSONSchema, Method method, ObjIntConsumer objIntConsumer) {
+        Class cls = Integer.TYPE;
+        super(str, cls, cls, i, 0L, null, null, num, jSONSchema, method, null);
+        this.f8399 = objIntConsumer;
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C2750(String str, int i, Long l, JSONSchema jSONSchema, Method method, ObjLongConsumer objLongConsumer) {
+        Class cls = Long.TYPE;
+        super(str, cls, cls, i, 0L, null, null, l, jSONSchema, method, null);
+        this.f8399 = objLongConsumer;
     }
 }

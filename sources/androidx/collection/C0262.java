@@ -1,14 +1,14 @@
 package androidx.collection;
 
-import com.google.protobuf.C3346;
-import com.google.protobuf.C3349;
+import com.google.protobuf.C3347;
+import com.google.protobuf.C3350;
 import java.util.AbstractSet;
 import java.util.Iterator;
 import java.util.Map;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4695;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4696;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0262 extends AbstractSet {
 
@@ -33,14 +33,14 @@ public class C0262 extends AbstractSet {
                 if (contains(entry)) {
                     return false;
                 }
-                ((C3349) map).put((Comparable) entry.getKey(), entry.getValue());
+                ((C3350) map).put((Comparable) entry.getKey(), entry.getValue());
                 return true;
             case 2:
                 Map.Entry entry2 = (Map.Entry) obj;
                 if (contains(entry2)) {
                     return false;
                 }
-                ((C4695) map).put((Comparable) entry2.getKey(), entry2.getValue());
+                ((C4696) map).put((Comparable) entry2.getKey(), entry2.getValue());
                 return true;
             default:
                 return super.add(obj);
@@ -53,10 +53,10 @@ public class C0262 extends AbstractSet {
         Map map = this.f946;
         switch (i) {
             case 1:
-                ((C3349) map).clear();
+                ((C3350) map).clear();
                 break;
             case 2:
-                ((C4695) map).clear();
+                ((C4696) map).clear();
                 break;
             default:
                 super.clear();
@@ -71,7 +71,7 @@ public class C0262 extends AbstractSet {
         switch (i) {
             case 1:
                 Map.Entry entry = (Map.Entry) obj;
-                Object obj2 = ((C3349) map).get(entry.getKey());
+                Object obj2 = ((C3350) map).get(entry.getKey());
                 Object value = entry.getValue();
                 if (obj2 != value) {
                     return obj2 != null && obj2.equals(value);
@@ -79,7 +79,7 @@ public class C0262 extends AbstractSet {
                 return true;
             case 2:
                 Map.Entry entry2 = (Map.Entry) obj;
-                Object obj3 = ((C4695) map).get(entry2.getKey());
+                Object obj3 = ((C4696) map).get(entry2.getKey());
                 Object value2 = entry2.getValue();
                 if (obj3 != value2) {
                     return obj3 != null && obj3.equals(value2);
@@ -98,9 +98,9 @@ public class C0262 extends AbstractSet {
             case 0:
                 return new C0259((C0257) map);
             case 1:
-                return new C3346((C3349) map, 0);
+                return new C3347((C3350) map, 0);
             default:
-                return new C3346((C4695) map, 1);
+                return new C3347((C4696) map, 1);
         }
     }
 
@@ -114,14 +114,14 @@ public class C0262 extends AbstractSet {
                 if (!contains(entry)) {
                     return false;
                 }
-                ((C3349) map).remove(entry.getKey());
+                ((C3350) map).remove(entry.getKey());
                 return true;
             case 2:
                 Map.Entry entry2 = (Map.Entry) obj;
                 if (!contains(entry2)) {
                     return false;
                 }
-                ((C4695) map).remove(entry2.getKey());
+                ((C4696) map).remove(entry2.getKey());
                 return true;
             default:
                 return super.remove(obj);
@@ -136,9 +136,9 @@ public class C0262 extends AbstractSet {
             case 0:
                 return ((C0257) map).f994;
             case 1:
-                return ((C3349) map).size();
+                return ((C3350) map).size();
             default:
-                return ((C4695) map).size();
+                return ((C4696) map).size();
         }
     }
 }

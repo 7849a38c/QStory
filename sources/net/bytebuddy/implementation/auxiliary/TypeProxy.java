@@ -32,7 +32,7 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class TypeProxy implements AuxiliaryType {
@@ -44,7 +44,7 @@ public class TypeProxy implements AuxiliaryType {
     private final TypeDescription proxiedType;
     private final boolean serializableProxy;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum AbstractMethodErrorThrow implements StackManipulation {
         INSTANCE;
 
@@ -66,7 +66,7 @@ public class TypeProxy implements AuxiliaryType {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForDefaultMethod extends StackManipulation.AbstractBase {
         private final Implementation.Target implementationTarget;
@@ -102,11 +102,11 @@ public class TypeProxy implements AuxiliaryType {
         }
 
         public int hashCode() {
-            return ((this.implementationTarget.hashCode() + AbstractC2442.m4574(this.proxiedType, getClass().hashCode() * 31, 31)) * 31) + (this.serializableProxy ? 1 : 0);
+            return ((this.implementationTarget.hashCode() + AbstractC2442.m4584(this.proxiedType, getClass().hashCode() * 31, 31)) * 31) + (this.serializableProxy ? 1 : 0);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForSuperMethodByConstructor extends StackManipulation.AbstractBase {
         private final MethodDescription.InDefinedShape constructor;
@@ -154,11 +154,11 @@ public class TypeProxy implements AuxiliaryType {
         }
 
         public int hashCode() {
-            return ((((this.implementationTarget.hashCode() + AbstractC2442.m4558(this.constructor, AbstractC2442.m4574(this.proxiedType, getClass().hashCode() * 31, 31), 31)) * 31) + (this.ignoreFinalizer ? 1 : 0)) * 31) + (this.serializableProxy ? 1 : 0);
+            return ((((this.implementationTarget.hashCode() + AbstractC2442.m4568(this.constructor, AbstractC2442.m4584(this.proxiedType, getClass().hashCode() * 31, 31), 31)) * 31) + (this.ignoreFinalizer ? 1 : 0)) * 31) + (this.serializableProxy ? 1 : 0);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForSuperMethodByReflectionFactory extends StackManipulation.AbstractBase {
         private final boolean ignoreFinalizer;
@@ -191,14 +191,14 @@ public class TypeProxy implements AuxiliaryType {
         }
 
         public int hashCode() {
-            return ((((this.implementationTarget.hashCode() + AbstractC2442.m4574(this.proxiedType, getClass().hashCode() * 31, 31)) * 31) + (this.ignoreFinalizer ? 1 : 0)) * 31) + (this.serializableProxy ? 1 : 0);
+            return ((((this.implementationTarget.hashCode() + AbstractC2442.m4584(this.proxiedType, getClass().hashCode() * 31, 31)) * 31) + (this.ignoreFinalizer ? 1 : 0)) * 31) + (this.serializableProxy ? 1 : 0);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InvocationFactory {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Default implements InvocationFactory {
             SUPER_METHOD { // from class: net.bytebuddy.implementation.auxiliary.TypeProxy.InvocationFactory.Default.1
                 @Override // net.bytebuddy.implementation.auxiliary.TypeProxy.InvocationFactory
@@ -217,17 +217,17 @@ public class TypeProxy implements AuxiliaryType {
         Implementation.SpecialMethodInvocation invoke(Implementation.Target target, TypeDescription typeDescription, MethodDescription methodDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class MethodCall implements Implementation {
         private final MethodAccessorFactory methodAccessorFactory;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Appender implements ByteCodeAppender {
             private final StackManipulation fieldLoadingInstruction;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class AccessorMethodInvocation implements StackManipulation {
                 private final MethodDescription instrumentedMethod;
@@ -256,7 +256,7 @@ public class TypeProxy implements AuxiliaryType {
                 }
 
                 public int hashCode() {
-                    return Appender.this.hashCode() + ((this.specialMethodInvocation.hashCode() + AbstractC2442.m4557(this.instrumentedMethod, getClass().hashCode() * 31, 31)) * 31);
+                    return Appender.this.hashCode() + ((this.specialMethodInvocation.hashCode() + AbstractC2442.m4567(this.instrumentedMethod, getClass().hashCode() * 31, 31)) * 31);
                 }
 
                 @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -287,7 +287,7 @@ public class TypeProxy implements AuxiliaryType {
             }
 
             public int hashCode() {
-                return MethodCall.this.hashCode() + AbstractC2442.m4578(this.fieldLoadingInstruction, getClass().hashCode() * 31, 31);
+                return MethodCall.this.hashCode() + AbstractC2442.m4588(this.fieldLoadingInstruction, getClass().hashCode() * 31, 31);
             }
         }
 
@@ -350,7 +350,7 @@ public class TypeProxy implements AuxiliaryType {
     }
 
     public int hashCode() {
-        return ((((this.invocationFactory.hashCode() + ((this.implementationTarget.hashCode() + AbstractC2442.m4574(this.proxiedType, getClass().hashCode() * 31, 31)) * 31)) * 31) + (this.ignoreFinalizer ? 1 : 0)) * 31) + (this.serializableProxy ? 1 : 0);
+        return ((((this.invocationFactory.hashCode() + ((this.implementationTarget.hashCode() + AbstractC2442.m4584(this.proxiedType, getClass().hashCode() * 31, 31)) * 31)) * 31) + (this.ignoreFinalizer ? 1 : 0)) * 31) + (this.serializableProxy ? 1 : 0);
     }
 
     @Override // net.bytebuddy.implementation.auxiliary.AuxiliaryType
@@ -358,11 +358,11 @@ public class TypeProxy implements AuxiliaryType {
         return new ByteBuddy(classFileVersion).with(TypeValidation.DISABLED).ignore(this.ignoreFinalizer ? ElementMatchers.isFinalizer() : ElementMatchers.none()).subclass(this.proxiedType).name(str).modifiers(AuxiliaryType.DEFAULT_TYPE_MODIFIER).implement(this.serializableProxy ? new Class[]{Serializable.class} : new Class[0]).method(ElementMatchers.any()).intercept(new MethodCall(methodAccessorFactory)).defineMethod(REFLECTION_METHOD, TargetType.class, Ownership.STATIC).intercept(SilentConstruction.INSTANCE).make();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum SilentConstruction implements Implementation {
         INSTANCE;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Appender implements ByteCodeAppender {
             public static final String GET_DECLARED_CONSTRUCTOR_METHOD_DESCRIPTOR = "([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;";

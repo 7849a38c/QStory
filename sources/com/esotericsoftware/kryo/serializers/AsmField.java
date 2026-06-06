@@ -8,11 +8,11 @@ import com.esotericsoftware.kryo.util.Generics;
 import com.esotericsoftware.reflectasm.FieldAccess;
 import java.lang.reflect.Field;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class AsmField extends ReflectField {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class BooleanAsmField extends FieldSerializer.CachedField {
         public BooleanAsmField(Field field) {
             super(field);
@@ -36,7 +36,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class ByteAsmField extends FieldSerializer.CachedField {
         public ByteAsmField(Field field) {
             super(field);
@@ -60,7 +60,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class CharAsmField extends FieldSerializer.CachedField {
         public CharAsmField(Field field) {
             super(field);
@@ -84,7 +84,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class DoubleAsmField extends FieldSerializer.CachedField {
         public DoubleAsmField(Field field) {
             super(field);
@@ -108,7 +108,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class FloatAsmField extends FieldSerializer.CachedField {
         public FloatAsmField(Field field) {
             super(field);
@@ -132,7 +132,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class IntAsmField extends FieldSerializer.CachedField {
         public IntAsmField(Field field) {
             super(field);
@@ -168,7 +168,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class LongAsmField extends FieldSerializer.CachedField {
         public LongAsmField(Field field) {
             super(field);
@@ -204,7 +204,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class ShortAsmField extends FieldSerializer.CachedField {
         public ShortAsmField(Field field) {
             super(field);
@@ -228,7 +228,7 @@ class AsmField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class StringAsmField extends FieldSerializer.CachedField {
         public StringAsmField(Field field) {
             super(field);

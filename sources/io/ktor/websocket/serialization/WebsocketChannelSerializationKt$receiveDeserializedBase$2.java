@@ -1,22 +1,22 @@
 package io.ktor.websocket.serialization;
 
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import io.ktor.serialization.WebsocketDeserializeException;
-import io.ktor.websocket.AbstractC4279;
-import kotlin.AbstractC5184;
+import io.ktor.websocket.AbstractC4280;
+import kotlin.AbstractC5185;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import kotlin.jvm.internal.AbstractC4395;
-import kotlin.reflect.InterfaceC5086;
-import p059.C6856;
-import p063.InterfaceC6861;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.jvm.internal.AbstractC4396;
+import kotlin.reflect.InterfaceC5087;
+import p059.C6857;
+import p063.InterfaceC6862;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.ktor.websocket.serialization.WebsocketChannelSerializationKt", f = "WebsocketChannelSerialization.kt", l = {96, 105}, m = "receiveDeserializedBase")
+@InterfaceC6862(c = "io.ktor.websocket.serialization.WebsocketChannelSerializationKt", f = "WebsocketChannelSerialization.kt", l = {96, 105}, m = "receiveDeserializedBase")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class WebsocketChannelSerializationKt$receiveDeserializedBase$2 extends ContinuationImpl {
     Object L$0;
@@ -25,8 +25,8 @@ final class WebsocketChannelSerializationKt$receiveDeserializedBase$2 extends Co
     int label;
     /* synthetic */ Object result;
 
-    public WebsocketChannelSerializationKt$receiveDeserializedBase$2(InterfaceC4356<? super WebsocketChannelSerializationKt$receiveDeserializedBase$2> interfaceC4356) {
-        super(interfaceC4356);
+    public WebsocketChannelSerializationKt$receiveDeserializedBase$2(InterfaceC4357<? super WebsocketChannelSerializationKt$receiveDeserializedBase$2> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -36,34 +36,34 @@ final class WebsocketChannelSerializationKt$receiveDeserializedBase$2 extends Co
         this.label = i;
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         if (i == 0) {
-            AbstractC5184.m10206(obj);
+            AbstractC5185.m10210(obj);
             throw null;
         }
         if (i == 1) {
             if (this.L$1 != null) {
-                C2941.m6336();
+                C2942.m6394();
                 return null;
             }
-            AbstractC5184.m10206(obj);
+            AbstractC5185.m10210(obj);
             throw null;
         }
         if (i != 2) {
-            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
+            C5925.m11311("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
-        AbstractC4279 abstractC4279 = (AbstractC4279) this.L$1;
-        C6856 c6856 = (C6856) this.L$0;
-        AbstractC5184.m10206(obj);
-        if (c6856.f18303.isInstance(obj)) {
+        AbstractC4280 abstractC4280 = (AbstractC4280) this.L$1;
+        C6857 c6857 = (C6857) this.L$0;
+        AbstractC5185.m10210(obj);
+        if (c6857.f18298.isInstance(obj)) {
             return obj;
         }
         if (obj == null) {
-            InterfaceC5086 interfaceC5086 = c6856.f18302;
-            if (interfaceC5086 == null || !interfaceC5086.mo8906()) {
-                throw new WebsocketDeserializeException("Frame has null content", null, abstractC4279, 2, null);
+            InterfaceC5087 interfaceC5087 = c6857.f18297;
+            if (interfaceC5087 == null || !interfaceC5087.mo8896()) {
+                throw new WebsocketDeserializeException("Frame has null content", null, abstractC4280, 2, null);
             }
             return null;
         }
-        throw new WebsocketDeserializeException("Can't deserialize value: expected value of type " + c6856.f18303.getSimpleName() + ", got " + AbstractC4395.f12971.mo8927(obj.getClass()).getSimpleName(), null, abstractC4279, 2, null);
+        throw new WebsocketDeserializeException("Can't deserialize value: expected value of type " + c6857.f18298.getSimpleName() + ", got " + AbstractC4396.f12975.mo8917(obj.getClass()).getSimpleName(), null, abstractC4280, 2, null);
     }
 }

@@ -1,9 +1,9 @@
 package androidx.compose.animation.core;
 
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子苏兰楪哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0362 implements InterfaceC0338 {
 
@@ -25,7 +25,7 @@ public final class C0362 implements InterfaceC0338 {
     public final boolean equals(Object obj) {
         if (obj instanceof C0362) {
             C0362 c0362 = (C0362) obj;
-            if (c0362.f1236 == this.f1236 && c0362.f1235 == this.f1235 && AbstractC4394.m8917(c0362.f1234, this.f1234)) {
+            if (c0362.f1236 == this.f1236 && c0362.f1235 == this.f1235 && AbstractC4395.m8907(c0362.f1234, this.f1234)) {
                 return true;
             }
         }
@@ -38,13 +38,13 @@ public final class C0362 implements InterfaceC0338 {
 
     @Override // androidx.compose.animation.core.InterfaceC0349
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final InterfaceC0360 mo926(InterfaceC0358 interfaceC0358) {
+    public final InterfaceC0360 mo927(InterfaceC0358 interfaceC0358) {
         return new C0318(this.f1236, this.f1235, this.f1234);
     }
 
     @Override // androidx.compose.animation.core.InterfaceC0338, androidx.compose.animation.core.InterfaceC0349
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final InterfaceC0322 mo926(InterfaceC0358 interfaceC0358) {
+    public final InterfaceC0322 mo927(InterfaceC0358 interfaceC0358) {
         return new C0318(this.f1236, this.f1235, this.f1234);
     }
 }

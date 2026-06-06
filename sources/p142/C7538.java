@@ -1,103 +1,94 @@
 package p142;
 
 import android.os.Bundle;
-import androidx.appcompat.app.C0105;
-import androidx.lifecycle.C2406;
-import java.util.Iterator;
-import java.util.LinkedHashSet;
+import androidx.lifecycle.C2386;
+import androidx.lifecycle.Lifecycle$State;
+import com.alibaba.fastjson2.AbstractC2905;
+import io.ktor.util.C4211;
+import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Map;
-import kotlin.jvm.internal.AbstractC4394;
-import p130.C7501;
-import p253.AbstractC8189;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.Pair;
+import kotlin.collections.AbstractC4339;
+import kotlin.reflect.jvm.internal.types.AbstractC4922;
+import p130.C7502;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰楪哲苏世.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子兰楪哲苏世.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7538 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C0105 f20425;
+    public final C7539 f20418;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C7501 f20426;
+    public final C7502 f20419;
 
-    public C7538(C7501 c7501) {
-        this.f20426 = c7501;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m12731() {
-        if (!this.f20426.f20371) {
-            C5919.m11250("Can not perform this action after onSaveInstanceState");
-            return;
-        }
-        C0105 c0105 = this.f20425;
-        if (c0105 == null) {
-            c0105 = new C0105(this);
-        }
-        this.f20425 = c0105;
-        try {
-            C2406.class.getDeclaredConstructor(null);
-            C0105 c01052 = this.f20425;
-            if (c01052 != null) {
-                ((LinkedHashSet) c01052.f289).add(C2406.class.getName());
-            }
-        } catch (NoSuchMethodException e) {
-            throw new IllegalArgumentException("Class " + C2406.class.getSimpleName() + " must have default constructor in order to be automatically recreated", e);
-        }
+    public C7538(C7502 c7502) {
+        this.f20419 = c7502;
+        this.f20418 = new C7539(c7502);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m12732(String str, InterfaceC7539 interfaceC7539) {
-        interfaceC7539.getClass();
-        C7501 c7501 = this.f20426;
-        synchronized (c7501.f20368) {
-            if (c7501.f20367.containsKey(str)) {
-                throw new IllegalArgumentException("SavedStateProvider with the given key is already registered");
+    public final void m12757(Bundle bundle) {
+        Pair[] pairArr;
+        C7502 c7502 = this.f20419;
+        Map mapM8776 = AbstractC4339.m8776();
+        if (mapM8776.isEmpty()) {
+            pairArr = new Pair[0];
+        } else {
+            ArrayList arrayList = new ArrayList(mapM8776.size());
+            for (Map.Entry entry : mapM8776.entrySet()) {
+                arrayList.add(new Pair((String) entry.getKey(), entry.getValue()));
             }
-            c7501.f20367.put(str, interfaceC7539);
+            pairArr = (Pair[]) arrayList.toArray(new Pair[0]);
         }
+        Bundle bundleM9878 = AbstractC4922.m9878((Pair[]) Arrays.copyOf(pairArr, pairArr.length));
+        Bundle bundle2 = c7502.f20360;
+        if (bundle2 != null) {
+            bundleM9878.putAll(bundle2);
+        }
+        synchronized (c7502.f20363) {
+            for (Map.Entry entry2 : c7502.f20362.entrySet()) {
+                String str = (String) entry2.getKey();
+                Bundle bundleMo165 = ((InterfaceC7540) entry2.getValue()).mo165();
+                str.getClass();
+                bundleMo165.getClass();
+                bundleM9878.putBundle(str, bundleMo165);
+            }
+        }
+        if (bundleM9878.isEmpty()) {
+            return;
+        }
+        bundle.putBundle("androidx.lifecycle.BundlableSavedStateRegistry.key", bundleM9878);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC7539 m12733(String str) {
-        InterfaceC7539 interfaceC7539;
-        C7501 c7501 = this.f20426;
-        synchronized (c7501.f20368) {
-            Iterator it = c7501.f20367.entrySet().iterator();
-            do {
-                interfaceC7539 = null;
-                if (!it.hasNext()) {
-                    break;
-                }
-                Map.Entry entry = (Map.Entry) it.next();
-                String str2 = (String) entry.getKey();
-                InterfaceC7539 interfaceC75392 = (InterfaceC7539) entry.getValue();
-                if (AbstractC4394.m8917(str2, str)) {
-                    interfaceC7539 = interfaceC75392;
-                }
-            } while (interfaceC7539 == null);
+    public final void m12758(Bundle bundle) {
+        C7502 c7502 = this.f20419;
+        InterfaceC7537 interfaceC7537 = c7502.f20365;
+        if (!c7502.f20361) {
+            c7502.m12723();
         }
-        return interfaceC7539;
+        if (((C2386) interfaceC7537.getLifecycle()).f7019.isAtLeast(Lifecycle$State.STARTED)) {
+            C4211.m8615(((C2386) interfaceC7537.getLifecycle()).f7019, "performRestore cannot be called when owner is ");
+            return;
+        }
+        if (c7502.f20367) {
+            C5925.m11311("SavedStateRegistry was already restored.");
+            return;
+        }
+        Bundle bundleM6298 = null;
+        if (bundle != null && bundle.containsKey("androidx.lifecycle.BundlableSavedStateRegistry.key")) {
+            bundleM6298 = AbstractC2905.m6298("androidx.lifecycle.BundlableSavedStateRegistry.key", bundle);
+        }
+        c7502.f20360 = bundleM6298;
+        c7502.f20367 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Bundle m12734(String str) {
-        C7501 c7501 = this.f20426;
-        if (!c7501.f20372) {
-            C5919.m11250("You can 'consumeRestoredStateForKey' only after the corresponding component has moved to the 'CREATED' state");
-            return null;
-        }
-        Bundle bundle = c7501.f20365;
-        if (bundle == null) {
-            return null;
-        }
-        Bundle bundleM13676 = bundle.containsKey(str) ? AbstractC8189.m13676(str, bundle) : null;
-        bundle.remove(str);
-        if (bundle.isEmpty()) {
-            c7501.f20365 = null;
-        }
-        return bundleM13676;
+    public final void m12759() {
+        this.f20419.m12723();
     }
 }

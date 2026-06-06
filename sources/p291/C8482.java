@@ -1,52 +1,28 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.InterfaceC2911;
-import com.alibaba.fastjson2.util.AbstractC2859;
-import java.lang.reflect.Type;
-import java.util.function.Function;
+import java.lang.invoke.MethodType;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子哲兰楪苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子哲楪苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8482 extends AbstractC8459 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Function f23519;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C8482 f23518 = new C8482(null);
+public final class C8482 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final byte[] f23517 = InterfaceC2911.m6297("[C");
+    public final MethodType f23549;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final long f23516 = AbstractC2859.m5729("[C");
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final MethodType f23550;
 
-    public C8482(Function function) {
-        this.f23519 = function;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final MethodType f23551;
 
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo5633(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        if (abstractC2896.m6043(obj, type, j)) {
-            abstractC2896.mo5998(f23516, f23517);
-        }
-        Function function = this.f23519;
-        char[] cArr = (function == null || obj == null) ? (char[]) obj : (char[]) function.apply(obj);
-        abstractC2896.mo5976(cArr.length, cArr);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f23552;
 
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        Function function = this.f23519;
-        char[] cArr = (function == null || obj == null) ? (char[]) obj : (char[]) function.apply(obj);
-        if (abstractC2896.f9175) {
-            abstractC2896.mo5976(cArr.length, cArr);
-        } else {
-            abstractC2896.mo5972(new String(cArr));
-        }
+    public C8482(Class cls, Class cls2, String str) {
+        this.f23552 = str;
+        this.f23551 = MethodType.methodType(cls);
+        this.f23550 = MethodType.methodType(cls2);
+        this.f23549 = MethodType.methodType((Class<?>) cls, (Class<?>) Object.class);
     }
 }

@@ -12,9 +12,9 @@ import com.android.dx.util.TwoColumnOutput;
 import java.io.IOException;
 import java.io.PrintStream;
 import java.io.StringWriter;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class BaseDumper implements ParseObserver {
     protected Args args;
@@ -95,7 +95,7 @@ public abstract class BaseDumper implements ParseObserver {
         this.indent += i;
         this.separator = this.rawBytes ? "|" : "";
         for (int i2 = 0; i2 < this.indent; i2++) {
-            this.separator = AbstractC0053.m146(new StringBuilder(), this.separator, "  ");
+            this.separator = AbstractC0053.m151(new StringBuilder(), this.separator, "  ");
         }
     }
 
@@ -166,7 +166,7 @@ public abstract class BaseDumper implements ParseObserver {
             indentingWriter.flush();
             return stringWriter.toString();
         } catch (IOException e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
             return null;
         }
     }

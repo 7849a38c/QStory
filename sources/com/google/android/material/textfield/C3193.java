@@ -1,39 +1,65 @@
 package com.google.android.material.textfield;
 
-import android.widget.EditText;
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.widget.TextView;
+import androidx.appcompat.widget.C0225;
 
-/* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3193 implements InterfaceC3173 {
+public final class C3193 extends AnimatorListenerAdapter {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final /* synthetic */ C3185 f10753;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final /* synthetic */ TextView f10754;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final /* synthetic */ int f10755;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ TextView f10756;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ C3194 f10753;
+    public final /* synthetic */ int f10757;
 
-    public C3193(C3194 c3194) {
-        this.f10753 = c3194;
+    public C3193(C3185 c3185, int i, TextView textView, int i2, TextView textView2) {
+        this.f10753 = c3185;
+        this.f10757 = i;
+        this.f10756 = textView;
+        this.f10755 = i2;
+        this.f10754 = textView2;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m7271(TextInputLayout textInputLayout) {
-        C3194 c3194 = this.f10753;
-        C3189 c3189 = c3194.f10754;
-        if (c3194.f10763 == textInputLayout.getEditText()) {
-            return;
-        }
-        EditText editText = c3194.f10763;
-        if (editText != null) {
-            editText.removeTextChangedListener(c3189);
-            if (c3194.f10763.getOnFocusChangeListener() == c3194.m7276().mo7234()) {
-                c3194.f10763.setOnFocusChangeListener(null);
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        C0225 c0225;
+        int i = this.f10757;
+        C3185 c3185 = this.f10753;
+        c3185.f10709 = i;
+        c3185.f10718 = null;
+        TextView textView = this.f10756;
+        if (textView != null) {
+            textView.setVisibility(4);
+            if (this.f10755 == 1 && (c0225 = c3185.f10712) != null) {
+                c0225.setText((CharSequence) null);
             }
         }
-        EditText editText2 = textInputLayout.getEditText();
-        c3194.f10763 = editText2;
-        if (editText2 != null) {
-            editText2.addTextChangedListener(c3189);
+        TextView textView2 = this.f10754;
+        if (textView2 != null) {
+            textView2.setTranslationY(0.0f);
+            textView2.setAlpha(1.0f);
         }
-        c3194.m7276().mo7243(c3194.f10763);
-        c3194.m7283(c3194.m7276());
+    }
+
+    @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        TextView textView = this.f10754;
+        if (textView != null) {
+            textView.setVisibility(0);
+            textView.setAlpha(0.0f);
+        }
     }
 }

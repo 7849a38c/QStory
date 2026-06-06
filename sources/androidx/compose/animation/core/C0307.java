@@ -1,7 +1,7 @@
 package androidx.compose.animation.core;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0307 implements InterfaceC0310 {
 
@@ -26,7 +26,7 @@ public final class C0307 implements InterfaceC0310 {
 
     @Override // androidx.compose.animation.core.InterfaceC0310
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final float mo933(long j, float f, float f2, float f3) {
+    public final float mo934(long j, float f, float f2, float f3) {
         long j2 = j - this.f1043;
         if (j2 < 0) {
             j2 = 0;
@@ -35,19 +35,19 @@ public final class C0307 implements InterfaceC0310 {
         if (j2 > j3) {
             j2 = j3;
         }
-        float fMo850 = this.f1045.mo850(this.f1046 == 0 ? 1.0f : j2 / j3);
-        return (f2 * fMo850) + ((1.0f - fMo850) * f);
+        float fMo851 = this.f1045.mo851(this.f1046 == 0 ? 1.0f : j2 / j3);
+        return (f2 * fMo851) + ((1.0f - fMo851) * f);
     }
 
     @Override // androidx.compose.animation.core.InterfaceC0310
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final long mo934(float f, float f2, float f3) {
+    public final long mo935(float f, float f2, float f3) {
         return this.f1043 + this.f1044;
     }
 
     @Override // androidx.compose.animation.core.InterfaceC0310
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final float mo935(long j, float f, float f2, float f3) {
+    public final float mo936(long j, float f, float f2, float f3) {
         long j2 = j - this.f1043;
         if (j2 < 0) {
             j2 = 0;
@@ -57,6 +57,6 @@ public final class C0307 implements InterfaceC0310 {
         if (j4 == 0) {
             return f3;
         }
-        return (mo933(j4, f, f2, f3) - mo933(j4 - 1000000, f, f2, f3)) * 1000.0f;
+        return (mo934(j4, f, f2, f3) - mo934(j4 - 1000000, f, f2, f3)) * 1000.0f;
     }
 }

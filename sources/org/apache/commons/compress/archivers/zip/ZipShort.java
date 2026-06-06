@@ -1,10 +1,10 @@
 package org.apache.commons.compress.archivers.zip;
 
 import java.io.Serializable;
-import org.apache.commons.lang3.AbstractC5685;
-import p376.AbstractC8977;
+import org.apache.commons.lang3.AbstractC5686;
+import p379.AbstractC8996;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ZipShort implements Cloneable, Serializable {
     private static final int SIZE = 2;
@@ -17,15 +17,15 @@ public final class ZipShort implements Cloneable, Serializable {
     }
 
     public static int getValue(byte[] bArr, int i) {
-        return (int) AbstractC8977.m14564(i, bArr, 2);
+        return (int) AbstractC8996.m14600(i, bArr, 2);
     }
 
     public static ZipShort lengthOf(byte[] bArr) {
-        return new ZipShort(AbstractC5685.m10996(bArr));
+        return new ZipShort(AbstractC5686.m11053(bArr));
     }
 
     public static void putShort(int i, byte[] bArr, int i2) {
-        AbstractC8977.m14562(i, bArr, i2, 2);
+        AbstractC8996.m14598(i, bArr, i2, 2);
     }
 
     public Object clone() {
@@ -42,7 +42,7 @@ public final class ZipShort implements Cloneable, Serializable {
 
     public byte[] getBytes() {
         byte[] bArr = new byte[2];
-        AbstractC8977.m14562(this.value, bArr, 0, 2);
+        AbstractC8996.m14598(this.value, bArr, 0, 2);
         return bArr;
     }
 

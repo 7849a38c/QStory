@@ -3,12 +3,12 @@ package androidx.lifecycle.compose;
 import androidx.lifecycle.Lifecycle$Event;
 
 /* JADX INFO: renamed from: androidx.lifecycle.compose.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class AbstractC2364 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f6994;
+    public static final /* synthetic */ int[] f6995;
 
     static {
         int[] iArr = new int[Lifecycle$Event.values().length];
@@ -28,6 +28,6 @@ public abstract /* synthetic */ class AbstractC2364 {
             iArr[Lifecycle$Event.ON_PAUSE.ordinal()] = 4;
         } catch (NoSuchFieldError unused4) {
         }
-        f6994 = iArr;
+        f6995 = iArr;
     }
 }

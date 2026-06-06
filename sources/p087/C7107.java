@@ -1,71 +1,63 @@
 package p087;
 
-import androidx.core.view.C2268;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.C4341;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import kotlin.text.C5148;
-import p091.C7195;
-import p091.InterfaceC7190;
+import p090.InterfaceC7188;
+import p090.InterfaceC7189;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7107 extends C7128 {
+public final class C7107 extends AbstractC7126 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final InterfaceC5183 f19040;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C7107 f19034 = new C7107(C7106.f19033);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final C7195 f19041;
-
-    public C7107(String str, int i) {
-        super(str, null, i);
-        this.f19041 = C7195.f19210;
-        this.f19040 = AbstractC5186.m10210(new C5148(i, str, this));
+    @Override // p087.AbstractC7114, p087.AbstractC7105
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final void mo12389(InterfaceC7189 interfaceC7189, int i, Object obj) {
+        C7115 c7115 = (C7115) obj;
+        c7115.getClass();
+        double dMo10655 = interfaceC7189.mo10655(this.f19064, i);
+        c7115.mo12395(c7115.mo12394() + 1);
+        double[] dArr = c7115.f19051;
+        int i2 = c7115.f19050;
+        c7115.f19050 = i2 + 1;
+        dArr[i2] = dMo10655;
     }
 
-    @Override // p087.C7128
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // p087.AbstractC7105
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final int mo12390(Object obj) {
+        double[] dArr = (double[]) obj;
+        dArr.getClass();
+        return dArr.length;
+    }
+
+    @Override // p087.AbstractC7105
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final Object mo12391(Object obj) {
+        double[] dArr = (double[]) obj;
+        dArr.getClass();
+        C7115 c7115 = new C7115();
+        c7115.f19051 = dArr;
+        c7115.f19050 = dArr.length;
+        c7115.mo12395(10);
+        return c7115;
+    }
+
+    @Override // p087.AbstractC7126
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final void mo12392(InterfaceC7188 interfaceC7188, Object obj, int i) {
+        double[] dArr = (double[]) obj;
+        interfaceC7188.getClass();
+        dArr.getClass();
+        for (int i2 = 0; i2 < i; i2++) {
+            interfaceC7188.mo10736(this.f19064, i2, dArr[i2]);
         }
-        if (obj == null || !(obj instanceof InterfaceC7190)) {
-            return false;
-        }
-        InterfaceC7190 interfaceC7190 = (InterfaceC7190) obj;
-        return interfaceC7190.getKind() == C7195.f19210 && this.f19076.equals(interfaceC7190.mo12355()) && AbstractC4394.m8917(AbstractC7143.m12388(this), AbstractC7143.m12388(interfaceC7190));
     }
 
-    @Override // p087.C7128, p091.InterfaceC7190
-    public final AbstractC4921 getKind() {
-        return this.f19041;
-    }
-
-    @Override // p087.C7128
-    public final int hashCode() {
-        int iHashCode = this.f19076.hashCode();
-        C2268 c2268 = new C2268(this);
-        int iHashCode2 = 1;
-        while (c2268.hasNext()) {
-            int i = iHashCode2 * 31;
-            String str = (String) c2268.next();
-            iHashCode2 = i + (str != null ? str.hashCode() : 0);
-        }
-        return (iHashCode * 31) + iHashCode2;
-    }
-
-    @Override // p087.C7128
-    public final String toString() {
-        return AbstractC4343.m8813(new C4341(this, 4), ", ", this.f19076.concat("("), ")", null, 56);
-    }
-
-    @Override // p087.C7128, p091.InterfaceC7190
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final InterfaceC7190 mo12356(int i) {
-        return ((InterfaceC7190[]) this.f19040.getValue())[i];
+    @Override // p087.AbstractC7126
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
+    public final Object mo12393() {
+        return new double[0];
     }
 }

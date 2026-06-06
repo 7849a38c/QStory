@@ -4,7 +4,7 @@ import androidx.activity.AbstractC0053;
 import java.util.Arrays;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0344 {
 
@@ -155,33 +155,33 @@ public final class C0344 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m1041(float f) {
+    public final void m1042(float f) {
         float f2 = (this.f1171 == -1.0f ? this.f1168 - f : f - this.f1169) * this.f1178;
-        float fM145 = 0.0f;
+        float fM146 = 0.0f;
         if (f2 > 0.0f) {
-            fM145 = 1.0f;
+            fM146 = 1.0f;
             if (f2 < 1.0f) {
                 float f3 = f2 * 100.0f;
                 int i = (int) f3;
                 float[] fArr = this.f1181;
                 float f4 = fArr[i];
-                fM145 = AbstractC0053.m145(fArr[i + 1], f4, f3 - i, f4);
+                fM146 = AbstractC0053.m146(fArr[i + 1], f4, f3 - i, f4);
             }
         }
-        double d = fM145 * 1.5707964f;
+        double d = fM146 * 1.5707964f;
         this.f1176 = (float) Math.sin(d);
         this.f1180 = (float) Math.cos(d);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final float m1042() {
+    public final float m1043() {
         float f = this.f1170 * this.f1180;
         float f2 = (-this.f1174) * this.f1176;
         return f2 * this.f1171 * (this.f1179 / ((float) Math.hypot(f, f2)));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float m1043() {
+    public final float m1044() {
         float f = this.f1170 * this.f1180;
         return f * this.f1171 * (this.f1179 / ((float) Math.hypot(f, (-this.f1174) * this.f1176)));
     }

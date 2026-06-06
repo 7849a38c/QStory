@@ -1,13 +1,13 @@
 package androidx.collection;
 
 import java.util.Arrays;
-import kotlin.collections.AbstractC4346;
-import kotlin.jvm.internal.AbstractC4394;
-import p187.AbstractC7771;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.collections.AbstractC4347;
+import kotlin.jvm.internal.AbstractC4395;
+import p187.AbstractC7772;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0235 extends AbstractC0286 {
 
@@ -16,17 +16,17 @@ public final class C0235 extends AbstractC0286 {
 
     public C0235(int i) {
         this.f1001 = AbstractC0290.f1007;
-        this.f1000 = AbstractC7771.f21082;
+        this.f1000 = AbstractC7772.f21079;
         if (i >= 0) {
-            m742(AbstractC0290.m882(i));
+            m743(AbstractC0290.m883(i));
         } else {
-            C5919.m11249("Capacity must be a positive value.");
+            C5925.m11310("Capacity must be a positive value.");
             throw null;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int m738(Object obj) {
+    public final int m739(Object obj) {
         long j;
         long j2;
         long j3;
@@ -55,7 +55,7 @@ public final class C0235 extends AbstractC0286 {
             while (j7 != 0) {
                 int iNumberOfTrailingZeros = (i8 + (Long.numberOfTrailingZeros(j7) >> 3)) & i7;
                 int i13 = i3;
-                if (AbstractC4394.m8917(this.f1000[iNumberOfTrailingZeros], obj)) {
+                if (AbstractC4395.m8907(this.f1000[iNumberOfTrailingZeros], obj)) {
                     return iNumberOfTrailingZeros;
                 }
                 j7 &= j7 - 1;
@@ -63,9 +63,9 @@ public final class C0235 extends AbstractC0286 {
             }
             int i14 = i3;
             if ((((~j4) << 6) & j4 & (-9187201950435737472L)) != 0) {
-                int iM743 = m743(i5);
+                int iM744 = m744(i5);
                 long j8 = 255;
-                if (this.f875 != 0 || ((this.f1001[iM743 >> 3] >> ((iM743 & 7) << 3)) & 255) == 254) {
+                if (this.f875 != 0 || ((this.f1001[iM744 >> 3] >> ((iM744 & 7) << 3)) & 255) == 254) {
                     j = 255;
                     j2 = j5;
                     j3 = 128;
@@ -92,11 +92,11 @@ public final class C0235 extends AbstractC0286 {
                             j = j8;
                             j2 = j5;
                             int i20 = i16;
-                            int iM8847 = AbstractC4346.m8847(jArr4);
-                            int i21 = iM8847 - 1;
+                            int iM8827 = AbstractC4347.m8827(jArr4);
+                            int i21 = iM8827 - 1;
                             long j11 = 72057594037927935L;
                             jArr4[i21] = (jArr4[i21] & 72057594037927935L) | (-72057594037927936L);
-                            jArr4[iM8847] = jArr4[0];
+                            jArr4[iM8827] = jArr4[0];
                             int i22 = 0;
                             while (i22 != i17) {
                                 int i23 = i22 >> 3;
@@ -107,9 +107,9 @@ public final class C0235 extends AbstractC0286 {
                                     int iHashCode2 = (obj2 != null ? obj2.hashCode() : 0) * i14;
                                     int i25 = iHashCode2 ^ (iHashCode2 << 16);
                                     int i26 = i25 >>> 7;
-                                    int iM7432 = m743(i26);
+                                    int iM7442 = m744(i26);
                                     int i27 = i26 & i17;
-                                    if (((iM7432 - i27) & i17) / i20 == ((i22 - i27) & i17) / i20) {
+                                    if (((iM7442 - i27) & i17) / i20 == ((i22 - i27) & i17) / i20) {
                                         long j13 = j11;
                                         jArr4[i23] = (((long) (i25 & 127)) << i24) | ((~(j << i24)) & jArr4[i23]);
                                         jArr4[jArr4.length - 1] = (jArr4[0] & j13) | Long.MIN_VALUE;
@@ -117,24 +117,24 @@ public final class C0235 extends AbstractC0286 {
                                         j11 = j13;
                                     } else {
                                         long j14 = j11;
-                                        int i28 = iM7432 >> 3;
+                                        int i28 = iM7442 >> 3;
                                         long j15 = jArr4[i28];
-                                        int i29 = (iM7432 & 7) << 3;
+                                        int i29 = (iM7442 & 7) << 3;
                                         if (((j15 >> i29) & j) == 128) {
                                             i2 = i20;
                                             i = i17;
                                             objArr = objArr2;
                                             jArr4[i28] = ((~(j << i29)) & j15) | (((long) (i25 & 127)) << i29);
                                             jArr4[i23] = (jArr4[i23] & (~(j << i24))) | (128 << i24);
-                                            objArr[iM7432] = objArr[i22];
+                                            objArr[iM7442] = objArr[i22];
                                             objArr[i22] = null;
                                         } else {
                                             i = i17;
                                             objArr = objArr2;
                                             i2 = i20;
                                             jArr4[i28] = (((long) (i25 & 127)) << i29) | ((~(j << i29)) & j15);
-                                            Object obj3 = objArr[iM7432];
-                                            objArr[iM7432] = objArr[i22];
+                                            Object obj3 = objArr[iM7442];
+                                            objArr[iM7442] = objArr[i22];
                                             objArr[i22] = obj3;
                                             i22--;
                                         }
@@ -149,18 +149,18 @@ public final class C0235 extends AbstractC0286 {
                                     i22++;
                                 }
                             }
-                            this.f875 = AbstractC0290.m885(this.f999) - this.f998;
+                            this.f875 = AbstractC0290.m886(this.f999) - this.f998;
                         }
-                        iM743 = m743(i5);
+                        iM744 = m744(i5);
                     }
                     j = 255;
                     j2 = j5;
                     j3 = 128;
-                    int iM884 = AbstractC0290.m884(this.f999);
+                    int iM885 = AbstractC0290.m885(this.f999);
                     long[] jArr5 = this.f1001;
                     Object[] objArr3 = this.f1000;
                     int i30 = this.f999;
-                    m742(iM884);
+                    m743(iM885);
                     long[] jArr6 = this.f1001;
                     Object[] objArr4 = this.f1000;
                     int i31 = this.f999;
@@ -170,16 +170,16 @@ public final class C0235 extends AbstractC0286 {
                             Object obj4 = objArr3[i32];
                             int iHashCode3 = (obj4 != null ? obj4.hashCode() : 0) * i14;
                             int i33 = iHashCode3 ^ (iHashCode3 << 16);
-                            int iM7433 = m743(i33 >>> 7);
+                            int iM7443 = m744(i33 >>> 7);
                             long j16 = i33 & 127;
-                            int i34 = iM7433 >> 3;
-                            int i35 = (iM7433 & 7) << 3;
+                            int i34 = iM7443 >> 3;
+                            int i35 = (iM7443 & 7) << 3;
                             jArr = jArr6;
                             jArr2 = jArr5;
                             long j17 = (jArr6[i34] & (~(255 << i35))) | (j16 << i35);
                             jArr[i34] = j17;
-                            jArr[(((iM7433 - 7) & i31) + (i31 & 7)) >> 3] = j17;
-                            objArr4[iM7433] = obj4;
+                            jArr[(((iM7443 - 7) & i31) + (i31 & 7)) >> 3] = j17;
+                            objArr4[iM7443] = obj4;
                         } else {
                             jArr = jArr6;
                             jArr2 = jArr5;
@@ -188,20 +188,20 @@ public final class C0235 extends AbstractC0286 {
                         jArr5 = jArr2;
                         jArr6 = jArr;
                     }
-                    iM743 = m743(i5);
+                    iM744 = m744(i5);
                 }
                 this.f998++;
                 int i36 = this.f875;
                 long[] jArr7 = this.f1001;
-                int i37 = iM743 >> 3;
+                int i37 = iM744 >> 3;
                 long j18 = jArr7[i37];
-                int i38 = (iM743 & 7) << 3;
+                int i38 = (iM744 & 7) << 3;
                 this.f875 = i36 - (((j18 >> i38) & j) == j3 ? 1 : 0);
                 int i39 = this.f999;
                 long j19 = (j18 & (~(j << i38))) | (j2 << i38);
                 jArr7[i37] = j19;
-                jArr7[(((iM743 - 7) & i39) + (i39 & 7)) >> 3] = j19;
-                return iM743;
+                jArr7[(((iM744 - 7) & i39) + (i39 & 7)) >> 3] = j19;
+                return iM744;
             }
             i9 += 8;
             i8 = (i8 + i9) & i7;
@@ -211,30 +211,30 @@ public final class C0235 extends AbstractC0286 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m739() {
+    public final void m740() {
         this.f998 = 0;
         long[] jArr = this.f1001;
         if (jArr != AbstractC0290.f1007) {
-            AbstractC4346.m8865(-9187201950435737472L, jArr);
+            AbstractC4347.m8833(-9187201950435737472L, jArr);
             long[] jArr2 = this.f1001;
             int i = this.f999;
             int i2 = i >> 3;
             long j = 255 << ((i & 7) << 3);
             jArr2[i2] = (jArr2[i2] & (~j)) | j;
         }
-        AbstractC4346.m8861(0, this.f999, null, this.f1000);
-        this.f875 = AbstractC0290.m885(this.f999) - this.f998;
+        AbstractC4347.m8834(0, this.f999, null, this.f1000);
+        this.f875 = AbstractC0290.m886(this.f999) - this.f998;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final boolean m740(Object obj) {
+    public final boolean m741(Object obj) {
         int i = this.f998;
-        this.f1000[m738(obj)] = obj;
+        this.f1000[m739(obj)] = obj;
         return this.f998 != i;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void m741(int i) {
+    public final void m742(int i) {
         this.f998--;
         long[] jArr = this.f1001;
         int i2 = this.f999;
@@ -247,9 +247,9 @@ public final class C0235 extends AbstractC0286 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void m742(int i) {
+    public final void m743(int i) {
         long[] jArr;
-        int iMax = i > 0 ? Math.max(7, AbstractC0290.m883(i)) : 0;
+        int iMax = i > 0 ? Math.max(7, AbstractC0290.m884(i)) : 0;
         this.f999 = iMax;
         if (iMax == 0) {
             jArr = AbstractC0290.f1007;
@@ -263,12 +263,12 @@ public final class C0235 extends AbstractC0286 {
         int i3 = iMax >> 3;
         long j = 255 << ((iMax & 7) << 3);
         jArr[i3] = (jArr[i3] & (~j)) | j;
-        this.f875 = AbstractC0290.m885(this.f999) - this.f998;
-        this.f1000 = iMax == 0 ? AbstractC7771.f21082 : new Object[iMax];
+        this.f875 = AbstractC0290.m886(this.f999) - this.f998;
+        this.f1000 = iMax == 0 ? AbstractC7772.f21079 : new Object[iMax];
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final int m743(int i) {
+    public final int m744(int i) {
         int i2 = this.f999;
         int i3 = i & i2;
         int i4 = 0;
@@ -287,8 +287,8 @@ public final class C0235 extends AbstractC0286 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final void m744(Object obj) {
-        this.f1000[m738(obj)] = obj;
+    public final void m745(Object obj) {
+        this.f1000[m739(obj)] = obj;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:15:0x006e, code lost:
@@ -304,7 +304,7 @@ public final class C0235 extends AbstractC0286 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m745(java.lang.Object r18) {
+    public final boolean m746(java.lang.Object r18) {
         /*
             r17 = this;
             r0 = r17
@@ -362,7 +362,7 @@ public final class C0235 extends AbstractC0286 {
             r11 = r11 & r5
             java.lang.Object[] r15 = r0.f1000
             r15 = r15[r11]
-            boolean r15 = kotlin.jvm.internal.AbstractC4394.m8917(r15, r1)
+            boolean r15 = kotlin.jvm.internal.AbstractC4395.m8907(r15, r1)
             if (r15 == 0) goto L61
             goto L71
         L61:
@@ -384,7 +384,7 @@ public final class C0235 extends AbstractC0286 {
             r2 = r12
         L74:
             if (r2 == 0) goto L79
-            r0.m741(r11)
+            r0.m742(r11)
         L79:
             return r2
         L7a:
@@ -393,7 +393,7 @@ public final class C0235 extends AbstractC0286 {
             r3 = r3 & r5
             goto L1c
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0235.m745(java.lang.Object):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0235.m746(java.lang.Object):boolean");
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:15:0x0069, code lost:
@@ -409,7 +409,7 @@ public final class C0235 extends AbstractC0286 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m746(java.lang.Object r14) {
+    public final void m747(java.lang.Object r14) {
         /*
             r13 = this;
             r0 = 0
@@ -463,7 +463,7 @@ public final class C0235 extends AbstractC0286 {
             r10 = r10 & r3
             java.lang.Object[] r11 = r13.f1000
             r11 = r11[r10]
-            boolean r11 = kotlin.jvm.internal.AbstractC4394.m8917(r11, r14)
+            boolean r11 = kotlin.jvm.internal.AbstractC4395.m8907(r11, r14)
             if (r11 == 0) goto L5c
             goto L6c
         L5c:
@@ -482,7 +482,7 @@ public final class C0235 extends AbstractC0286 {
             r10 = -1
         L6c:
             if (r10 < 0) goto L71
-            r13.m741(r10)
+            r13.m742(r10)
         L71:
             return
         L72:
@@ -490,11 +490,11 @@ public final class C0235 extends AbstractC0286 {
             int r1 = r1 + r0
             goto L16
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0235.m746(java.lang.Object):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0235.m747(java.lang.Object):void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final void m747(AbstractC0286 abstractC0286) {
+    public final void m748(AbstractC0286 abstractC0286) {
         abstractC0286.getClass();
         Object[] objArr = abstractC0286.f1000;
         long[] jArr = abstractC0286.f1001;
@@ -509,7 +509,7 @@ public final class C0235 extends AbstractC0286 {
                 int i2 = 8 - ((~(i - length)) >>> 31);
                 for (int i3 = 0; i3 < i2; i3++) {
                     if ((255 & j) < 128) {
-                        m744(objArr[(i << 3) + i3]);
+                        m745(objArr[(i << 3) + i3]);
                     }
                     j >>= 8;
                 }

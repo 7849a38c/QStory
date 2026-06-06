@@ -24,10 +24,10 @@ import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class AnnotationRemoval extends AsmVisitorWrapper.AbstractBase {
@@ -41,7 +41,7 @@ public class AnnotationRemoval extends AsmVisitorWrapper.AbstractBase {
     private final int parameters;
     private final boolean type;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class AnnotationRemovingClassVisitor extends ClassVisitor {
         private final ElementMatcher<? super AnnotationDescription> annotationMatcher;
         private final Map<String, AnnotationDescription> annotations;
@@ -129,7 +129,7 @@ public class AnnotationRemoval extends AsmVisitorWrapper.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class AnnotationRemovingFieldVisitor extends FieldVisitor {
         private final ElementMatcher<? super AnnotationDescription> annotationMatcher;
         private final Map<String, AnnotationDescription> annotations;
@@ -151,7 +151,7 @@ public class AnnotationRemoval extends AsmVisitorWrapper.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class AnnotationRemovingMethodVisitor extends MethodVisitor {
         private final ElementMatcher<? super AnnotationDescription> annotationMatcher;
         private final Map<String, AnnotationDescription> annotations;
@@ -213,7 +213,7 @@ public class AnnotationRemoval extends AsmVisitorWrapper.AbstractBase {
     }
 
     public int hashCode() {
-        return AbstractC2442.m4576(this.annotationMatcher, AbstractC2442.m4576(this.methodMatcher, AbstractC2442.m4576(this.fieldMatcher, ((getClass().hashCode() * 31) + (this.type ? 1 : 0)) * 31, 31), 31), 31) + this.parameters;
+        return AbstractC2442.m4586(this.annotationMatcher, AbstractC2442.m4586(this.methodMatcher, AbstractC2442.m4586(this.fieldMatcher, ((getClass().hashCode() * 31) + (this.type ? 1 : 0)) * 31, 31), 31), 31) + this.parameters;
     }
 
     public AsmVisitorWrapper onConstructorParameter(ElementMatcher<? super MethodDescription> elementMatcher, int i) {
@@ -240,7 +240,7 @@ public class AnnotationRemoval extends AsmVisitorWrapper.AbstractBase {
         if (i >= 0) {
             return new AnnotationRemoval(false, ElementMatchers.none(), elementMatcher, this.annotationMatcher, i);
         }
-        C5919.m11249(AbstractC6136.m11556(i, "Parameter index cannot be negative: "));
+        C5925.m11310(AbstractC6183.m11588(i, "Parameter index cannot be negative: "));
         return null;
     }
 

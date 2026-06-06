@@ -4,10 +4,10 @@ import androidx.activity.AbstractC0053;
 import java.util.Objects;
 import java.util.function.Supplier;
 import java.util.stream.Stream;
-import org.apache.commons.compress.archivers.zip.C5590;
+import org.apache.commons.compress.archivers.zip.C5591;
 import org.apache.commons.io.IOCase;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum IOCase {
     SENSITIVE("Sensitive", true),
@@ -24,7 +24,7 @@ public enum IOCase {
     }
 
     public static IOCase forName(final String str) {
-        return (IOCase) Stream.of((Object[]) values()).filter(new C5590(str, 5)).findFirst().orElseThrow(new Supplier() { // from class: 飘花落叶言苏子楪兰哲世.飘花落叶言子楪世兰哲苏
+        return (IOCase) Stream.of((Object[]) values()).filter(new C5591(str, 5)).findFirst().orElseThrow(new Supplier() { // from class: 飘花落叶言苏子楪兰世哲.飘花落叶言子楪世兰哲苏
             @Override // java.util.function.Supplier
             public final Object get() {
                 return IOCase.lambda$forName$1(str);
@@ -43,7 +43,7 @@ public enum IOCase {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ IllegalArgumentException lambda$forName$1(String str) {
-        return new IllegalArgumentException(AbstractC0053.m152("Illegal IOCase name: ", str));
+        return new IllegalArgumentException(AbstractC0053.m157("Illegal IOCase name: ", str));
     }
 
     private Object readResolve() {

@@ -1,50 +1,121 @@
 package p007;
 
-import android.graphics.Rect;
-import android.view.View;
-import androidx.recyclerview.widget.AbstractC2484;
-import androidx.recyclerview.widget.AbstractC2537;
-import androidx.recyclerview.widget.C2525;
-import androidx.recyclerview.widget.RecyclerView;
-import com.alibaba.fastjson2.AbstractC2904;
-import java.util.ArrayList;
-import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
-import lin.xposed.hook.view.main.itemview.info.ItemUiInfo;
-import lin.xposed.hook.view.main.itemview.info.ItemUiInfoGroupWrapper;
+import androidx.compose.foundation.lazy.layout.C0734;
+import java.io.Closeable;
+import okhttp3.Protocol;
+import p004.InterfaceC6100;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世兰子哲苏楪.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6131 extends AbstractC2537 {
-    @Override // androidx.recyclerview.widget.AbstractC2537
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final void mo4869(Rect rect, View view, RecyclerView recyclerView, C2525 c2525) {
-        super.mo4869(rect, view, recyclerView, c2525);
-        AbstractC2484 abstractC2484M4679 = RecyclerView.m4679(view);
-        int absoluteAdapterPosition = abstractC2484M4679 != null ? abstractC2484M4679.getAbsoluteAdapterPosition() : -1;
-        ArrayList arrayList = C6148.f16765;
-        Object obj = arrayList.get(absoluteAdapterPosition);
-        if ((obj instanceof ItemUiInfoGroupWrapper) || absoluteAdapterPosition == 0 || ((obj instanceof OtherViewItemInfo) && !(arrayList.get(absoluteAdapterPosition - 1) instanceof OtherViewItemInfo))) {
-            rect.top = AbstractC2904.m6267(recyclerView.getContext(), 16.0f);
+public final class C6131 implements Closeable {
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+    public final InterfaceC6121 f16758;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public final C0734 f16759;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    public final long f16760;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public final long f16761;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final C6131 f16762;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public final C6131 f16763;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public final boolean f16764;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final C6150 f16765;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final int f16766;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final InterfaceC6100 f16767;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final C6131 f16768;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final C6151 f16769;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final AbstractC6128 f16770;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Protocol f16771;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final String f16772;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final C6125 f16773;
+
+    public C6131(C6125 c6125, Protocol protocol, String str, int i, C6150 c6150, C6151 c6151, AbstractC6128 abstractC6128, InterfaceC6100 interfaceC6100, C6131 c6131, C6131 c61312, C6131 c61313, long j, long j2, C0734 c0734, InterfaceC6121 interfaceC6121) {
+        c6125.getClass();
+        protocol.getClass();
+        str.getClass();
+        abstractC6128.getClass();
+        interfaceC6121.getClass();
+        this.f16773 = c6125;
+        this.f16771 = protocol;
+        this.f16772 = str;
+        this.f16766 = i;
+        this.f16765 = c6150;
+        this.f16769 = c6151;
+        this.f16770 = abstractC6128;
+        this.f16767 = interfaceC6100;
+        this.f16768 = c6131;
+        this.f16763 = c61312;
+        this.f16762 = c61313;
+        this.f16761 = j;
+        this.f16760 = j2;
+        this.f16759 = c0734;
+        this.f16758 = interfaceC6121;
+        boolean z = false;
+        if (200 <= i && i < 300) {
+            z = true;
         }
-        if (obj instanceof ItemUiInfo) {
-            ItemUiInfo itemUiInfo = (ItemUiInfo) obj;
-            if (absoluteAdapterPosition != 0) {
-                Object obj2 = arrayList.get(absoluteAdapterPosition - 1);
-                if (obj2 instanceof ItemUiInfo) {
-                    String groupPath = itemUiInfo.getGroupPath();
-                    String groupPath2 = ((ItemUiInfo) obj2).getGroupPath();
-                    if (groupPath2 != null && !groupPath2.equals(groupPath)) {
-                        rect.top = AbstractC2904.m6267(recyclerView.getContext(), 16.0f);
-                    }
-                }
-            }
-        }
-        int iM6267 = AbstractC2904.m6267(recyclerView.getContext(), 16.0f);
-        rect.left = iM6267;
-        rect.right = iM6267;
-        if (absoluteAdapterPosition == arrayList.size() - 1) {
-            rect.bottom = AbstractC2904.m6267(recyclerView.getContext(), 16.0f);
-        }
+        this.f16764 = z;
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        this.f16770.close();
+    }
+
+    public final String toString() {
+        return "Response{protocol=" + this.f16771 + ", code=" + this.f16766 + ", message=" + this.f16772 + ", url=" + this.f16773.f16716 + '}';
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C6132 m11520() {
+        C6132 c6132 = new C6132();
+        c6132.f16777 = -1;
+        c6132.f16784 = AbstractC6128.f16749;
+        c6132.f16782 = InterfaceC6121.f16703;
+        c6132.f16779 = this.f16773;
+        c6132.f16778 = this.f16771;
+        c6132.f16777 = this.f16766;
+        c6132.f16776 = this.f16772;
+        c6132.f16775 = this.f16765;
+        c6132.f16774 = this.f16769.m11549();
+        c6132.f16784 = this.f16770;
+        c6132.f16783 = this.f16767;
+        c6132.f16787 = this.f16768;
+        c6132.f16788 = this.f16763;
+        c6132.f16785 = this.f16762;
+        c6132.f16786 = this.f16761;
+        c6132.f16781 = this.f16760;
+        c6132.f16780 = this.f16759;
+        c6132.f16782 = this.f16758;
+        return c6132;
     }
 }

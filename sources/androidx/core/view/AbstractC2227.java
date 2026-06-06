@@ -3,11 +3,11 @@ package androidx.core.view;
 import android.view.WindowInsets;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子哲兰楪苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2227 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static int m4090(int i) {
+    public static int m4100(int i) {
         int iStatusBars;
         int i2 = 0;
         for (int i3 = 1; i3 <= 512; i3 <<= 1) {

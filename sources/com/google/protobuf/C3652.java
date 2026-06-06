@@ -3,16 +3,16 @@ package com.google.protobuf;
 import com.google.protobuf.DescriptorProtos$SourceCodeInfo;
 import java.io.IOException;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪子世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪子世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3652 extends AbstractC3527 {
-    @Override // com.google.protobuf.InterfaceC3374
+public final class C3652 extends AbstractC3528 {
+    @Override // com.google.protobuf.InterfaceC3375
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo7358(AbstractC3473 abstractC3473, C3696 c3696) throws InvalidProtocolBufferException {
-        DescriptorProtos$SourceCodeInfo.C3292 c3292NewBuilder = DescriptorProtos$SourceCodeInfo.newBuilder();
+    public final Object mo7345(AbstractC3474 abstractC3474, C3697 c3697) throws InvalidProtocolBufferException {
+        DescriptorProtos$SourceCodeInfo.Location.C3292 c3292NewBuilder = DescriptorProtos$SourceCodeInfo.Location.newBuilder();
         try {
-            c3292NewBuilder.mergeFrom(abstractC3473, c3696);
+            c3292NewBuilder.mergeFrom(abstractC3474, c3697);
             return c3292NewBuilder.buildPartial();
         } catch (InvalidProtocolBufferException e) {
             throw e.setUnfinishedMessage(c3292NewBuilder.buildPartial());

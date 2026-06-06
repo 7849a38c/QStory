@@ -45,7 +45,7 @@ import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class StdAttributeFactory extends AttributeFactory {
     public static final StdAttributeFactory THE_ONE = new StdAttributeFactory();
@@ -64,7 +64,7 @@ public class StdAttributeFactory extends AttributeFactory {
         ByteArray bytes = directClassFile.getBytes();
         int unsignedShort = bytes.getUnsignedShort(i);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4550(new StringBuilder("num_boostrap_methods: "), unsignedShort));
+            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4560(new StringBuilder("num_boostrap_methods: "), unsignedShort));
         }
         return new AttBootstrapMethods(parseBootstrapMethods(bytes, directClassFile.getConstantPool(), directClassFile.getThisClass(), unsignedShort, i + 2, i2 - 2, parseObserver));
     }
@@ -81,8 +81,8 @@ public class StdAttributeFactory extends AttributeFactory {
         int i4 = i + 4;
         int i5 = bytes.getInt(i4);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4550(new StringBuilder("max_stack: "), unsignedShort));
-            parseObserver.parsed(bytes, i3, 2, AbstractC2442.m4550(new StringBuilder("max_locals: "), unsignedShort2));
+            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4560(new StringBuilder("max_stack: "), unsignedShort));
+            parseObserver.parsed(bytes, i3, 2, AbstractC2442.m4560(new StringBuilder("max_locals: "), unsignedShort2));
             parseObserver.parsed(bytes, i4, 4, "code_length: " + Hex.u4(i5));
         }
         int i6 = i + 8;
@@ -99,7 +99,7 @@ public class StdAttributeFactory extends AttributeFactory {
         int unsignedShort3 = bytes.getUnsignedShort(i8);
         ByteCatchList byteCatchList = unsignedShort3 == 0 ? ByteCatchList.EMPTY : new ByteCatchList(unsignedShort3);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i8, 2, AbstractC2442.m4550(new StringBuilder("exception_table_length: "), unsignedShort3));
+            parseObserver.parsed(bytes, i8, 2, AbstractC2442.m4560(new StringBuilder("exception_table_length: "), unsignedShort3));
         }
         int i10 = i8 + 2;
         int i11 = i9 - 2;
@@ -182,7 +182,7 @@ public class StdAttributeFactory extends AttributeFactory {
         ByteArray bytes = directClassFile.getBytes();
         int unsignedShort = bytes.getUnsignedShort(i);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4550(new StringBuilder("number_of_exceptions: "), unsignedShort));
+            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4560(new StringBuilder("number_of_exceptions: "), unsignedShort));
         }
         int i3 = i + 2;
         int i4 = unsignedShort * 2;
@@ -200,7 +200,7 @@ public class StdAttributeFactory extends AttributeFactory {
         ConstantPool constantPool = directClassFile.getConstantPool();
         int unsignedShort = bytes.getUnsignedShort(i);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4550(new StringBuilder("number_of_classes: "), unsignedShort));
+            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4560(new StringBuilder("number_of_classes: "), unsignedShort));
         }
         int i3 = i + 2;
         int i4 = unsignedShort * 8;
@@ -239,7 +239,7 @@ public class StdAttributeFactory extends AttributeFactory {
         ByteArray bytes = directClassFile.getBytes();
         int unsignedShort = bytes.getUnsignedShort(i);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4550(new StringBuilder("line_number_table_length: "), unsignedShort));
+            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4560(new StringBuilder("line_number_table_length: "), unsignedShort));
         }
         int i3 = i + 2;
         int i4 = unsignedShort * 4;
@@ -267,7 +267,7 @@ public class StdAttributeFactory extends AttributeFactory {
         ByteArray bytes = directClassFile.getBytes();
         int unsignedShort = bytes.getUnsignedShort(i);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4550(new StringBuilder("local_variable_table_length: "), unsignedShort));
+            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4560(new StringBuilder("local_variable_table_length: "), unsignedShort));
         }
         return new AttLocalVariableTable(parseLocalVariables(bytes.slice(i + 2, i + i2), directClassFile.getConstantPool(), parseObserver, unsignedShort, false));
     }
@@ -279,7 +279,7 @@ public class StdAttributeFactory extends AttributeFactory {
         ByteArray bytes = directClassFile.getBytes();
         int unsignedShort = bytes.getUnsignedShort(i);
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4550(new StringBuilder("local_variable_type_table_length: "), unsignedShort));
+            parseObserver.parsed(bytes, i, 2, AbstractC2442.m4560(new StringBuilder("local_variable_type_table_length: "), unsignedShort));
         }
         return new AttLocalVariableTypeTable(parseLocalVariables(bytes.slice(i + 2, i + i2), directClassFile.getConstantPool(), parseObserver, unsignedShort, true));
     }
@@ -296,8 +296,8 @@ public class StdAttributeFactory extends AttributeFactory {
             int i7 = i4 + 2;
             int unsignedShort2 = byteArray.getUnsignedShort(i7);
             if (parseObserver != null) {
-                parseObserver.parsed(byteArray, i4, 2, AbstractC2442.m4550(new StringBuilder("bootstrap_method_ref: "), unsignedShort));
-                parseObserver.parsed(byteArray, i7, 2, AbstractC2442.m4550(new StringBuilder("num_bootstrap_arguments: "), unsignedShort2));
+                parseObserver.parsed(byteArray, i4, 2, AbstractC2442.m4560(new StringBuilder("bootstrap_method_ref: "), unsignedShort));
+                parseObserver.parsed(byteArray, i7, 2, AbstractC2442.m4560(new StringBuilder("num_bootstrap_arguments: "), unsignedShort2));
             }
             i4 += 4;
             i5 -= 4;
@@ -309,7 +309,7 @@ public class StdAttributeFactory extends AttributeFactory {
             while (i8 < unsignedShort2) {
                 int unsignedShort3 = byteArray.getUnsignedShort(i4);
                 if (parseObserver != null) {
-                    parseObserver.parsed(byteArray, i4, 2, AbstractC2442.m4550(AbstractC0053.m148(i8, "bootstrap_arguments[", "]"), unsignedShort3));
+                    parseObserver.parsed(byteArray, i4, 2, AbstractC2442.m4560(AbstractC0053.m150(i8, "bootstrap_arguments[", "]"), unsignedShort3));
                 }
                 bootstrapMethodArgumentsList.set(i8, constantPool.get(unsignedShort3));
                 i8++;
@@ -356,7 +356,7 @@ public class StdAttributeFactory extends AttributeFactory {
                     parseObserver.parsed(byteArray, i3 * 10, 10, Hex.u2(unsignedShort) + ".." + Hex.u2(unsignedShort + unsignedShort2) + " " + Hex.u2(unsignedShort5) + " " + cstString3.toHuman() + " " + cstString4.toHuman());
                 }
             } catch (IOException e) {
-                C0276.m847("shouldn't happen", e);
+                C0276.m848("shouldn't happen", e);
                 return null;
             }
         }
@@ -410,7 +410,7 @@ public class StdAttributeFactory extends AttributeFactory {
         CstString cstString = new CstString(byteArraySlice);
         AttSourceDebugExtension attSourceDebugExtension = new AttSourceDebugExtension(cstString);
         if (parseObserver != null) {
-            parseObserver.parsed(byteArraySlice, i, i2, AbstractC0053.m152("sourceDebugExtension: ", cstString.getString()));
+            parseObserver.parsed(byteArraySlice, i, i2, AbstractC0053.m157("sourceDebugExtension: ", cstString.getString()));
         }
         return attSourceDebugExtension;
     }

@@ -1,23 +1,25 @@
 package p038;
 
-import android.content.Intent;
-import androidx.compose.runtime.internal.C1245;
 import com.bumptech.glide.AbstractC3056;
-import p022.C6267;
-import p026.AbstractC6293;
-import p032.C6316;
+import de.robv.android.xposed.XposedBridge;
+import java.util.ArrayList;
+import java.util.HashMap;
+import p026.AbstractC6316;
+import p033.AbstractC6337;
+import p033.C6335;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: 飘花落叶言世哲楪苏子兰.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世哲楪苏兰子.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class C6382 extends AbstractC6293 {
-    @Override // p026.AbstractC6296
+public class C6382 extends AbstractC6316 {
+    @Override // p026.AbstractC6314
     public final void loadHook(ClassLoader classLoader) {
-        C6316 c6316M11825 = C6316.m11825(AbstractC3056.m6668(-3937573871860057511L));
-        String strM6668 = AbstractC3056.m6668(-3937573687176463783L);
-        C1245 c1245 = c6316M11825.f17409;
-        c1245.f3617 = strM6668;
-        c1245.f3618 = new Class[]{Intent.class};
-        m11803(c6316M11825.m11827(), new C6267(13));
+        if (AbstractC3056.m6696()) {
+            C6335 c6335M11853 = C6335.m11853(AbstractC8405.m13972(137));
+            c6335M11853.f17458.f3618 = AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜喵喵~喵喵呜喵呜喵喵喵~喵喵喵呜呜呜呜呜~喵喵喵喵喵呜呜喵");
+            c6335M11853.f17458.f3619 = new Class[]{Long.TYPE, AbstractC6337.m11866(AbstractC8405.m13972(133)), ArrayList.class, HashMap.class, AbstractC6337.m11866(AbstractC8405.m13972(136))};
+            XposedBridge.hookMethod(c6335M11853.m11855(), new C6373(3));
+        }
     }
 }

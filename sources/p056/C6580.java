@@ -1,56 +1,60 @@
 package p056;
 
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.AbstractC5061;
-import p087.C7124;
-import p089.InterfaceC7183;
-import p090.InterfaceC7185;
-import p090.InterfaceC7186;
-import p091.C7191;
-import p091.InterfaceC7190;
+import androidx.activity.AbstractC0053;
+import kotlin.jvm.internal.AbstractC4395;
+import p009.AbstractC6183;
+import p087.AbstractC7144;
+import p089.InterfaceC7181;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子哲苏楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6580 implements InterfaceC7183 {
+@InterfaceC7181
+public final class C6580 implements InterfaceC6783 {
+    public static final C6577 Companion = new C6577();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C6580 f17961 = new C6580();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final String f17952;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7124 f17960 = AbstractC5061.m10035("io.modelcontextprotocol.kotlin.sdk.StopReason", C7191.f19191);
+    public final String f17953;
 
-    @Override // p089.InterfaceC7183
-    public final Object deserialize(InterfaceC7186 interfaceC7186) {
-        String strMo6867 = interfaceC7186.mo6867();
-        C6582 c6582 = C6582.INSTANCE;
-        c6582.getClass();
-        if (AbstractC4394.m8917(strMo6867, "stopSequence")) {
-            return c6582;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f17954;
+
+    public /* synthetic */ C6580(int i, String str, String str2, String str3) {
+        if (7 != (i & 7)) {
+            AbstractC7144.m12420(i, 7, C6578.f17950.getDescriptor());
+            throw null;
         }
-        C6764 c6764 = C6764.INSTANCE;
-        c6764.getClass();
-        if (AbstractC4394.m8917(strMo6867, "maxTokens")) {
-            return c6764;
-        }
-        C6765 c6765 = C6765.INSTANCE;
-        c6765.getClass();
-        if (AbstractC4394.m8917(strMo6867, "endTurn")) {
-            return c6765;
-        }
-        strMo6867.getClass();
-        return new C6583(strMo6867);
+        this.f17954 = str;
+        this.f17953 = str2;
+        this.f17952 = str3;
     }
 
-    @Override // p089.InterfaceC7183
-    public final InterfaceC7190 getDescriptor() {
-        return f17960;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C6580)) {
+            return false;
+        }
+        C6580 c6580 = (C6580) obj;
+        return AbstractC4395.m8907(this.f17954, c6580.f17954) && AbstractC4395.m8907(this.f17953, c6580.f17953) && AbstractC4395.m8907(this.f17952, c6580.f17952);
     }
 
-    @Override // p089.InterfaceC7183
-    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
-        InterfaceC6581 interfaceC6581 = (InterfaceC6581) obj;
-        interfaceC6581.getClass();
-        interfaceC7185.mo6813(interfaceC6581.getValue());
+    public final int hashCode() {
+        int iM11572 = AbstractC6183.m11572(this.f17954.hashCode() * 31, 31, this.f17953);
+        String str = this.f17952;
+        return iM11572 + (str == null ? 0 : str.hashCode());
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("TextResourceContents(text=");
+        sb.append(this.f17954);
+        sb.append(", uri=");
+        sb.append(this.f17953);
+        sb.append(", mimeType=");
+        return AbstractC0053.m148(sb, this.f17952, ')');
     }
 }

@@ -1,6 +1,6 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.ConstantPool;
 import com.android.dx.rop.cst.CstDouble;
@@ -16,14 +16,14 @@ import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BytecodeArray {
     public static final Visitor EMPTY_VISITOR = new BaseVisitor();
     private final ByteArray bytes;
     private final ConstantPool pool;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Visitor {
         int getPreviousOffset();
 
@@ -46,11 +46,11 @@ public final class BytecodeArray {
 
     public BytecodeArray(ByteArray byteArray, ConstantPool constantPool) {
         if (byteArray == null) {
-            C2632.m5298("bytes == null");
+            C2633.m5343("bytes == null");
             throw null;
         }
         if (constantPool == null) {
-            C2632.m5298("pool == null");
+            C2633.m5343("pool == null");
             throw null;
         }
         this.bytes = byteArray;
@@ -645,7 +645,7 @@ public final class BytecodeArray {
 
     public void processWorkSet(int[] iArr, Visitor visitor) {
         if (visitor == null) {
-            C2632.m5298("visitor == null");
+            C2633.m5343("visitor == null");
             return;
         }
         while (true) {
@@ -663,7 +663,7 @@ public final class BytecodeArray {
         return this.bytes.size();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class ConstantParserVisitor extends BaseVisitor {
         Constant cst;
         int length;
@@ -723,7 +723,7 @@ public final class BytecodeArray {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class BaseVisitor implements Visitor {
         private int previousOffset = -1;
 

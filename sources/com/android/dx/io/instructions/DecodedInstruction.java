@@ -1,16 +1,16 @@
 package com.android.dx.io.instructions;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.DexException;
 import com.android.dx.io.IndexType;
 import com.android.dx.io.OpcodeInfo;
 import com.android.dx.io.Opcodes;
 import com.android.dx.util.Hex;
 import java.io.EOFException;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class DecodedInstruction {
     private final InstructionCodec format;
@@ -22,11 +22,11 @@ public abstract class DecodedInstruction {
 
     public DecodedInstruction(InstructionCodec instructionCodec, int i, int i2, IndexType indexType, int i3, long j) {
         if (instructionCodec == null) {
-            C2632.m5298("format == null");
+            C2633.m5343("format == null");
             throw null;
         }
         if (!Opcodes.isValidShape(i)) {
-            C5919.m11249("invalid opcode");
+            C5925.m11310("invalid opcode");
             throw null;
         }
         this.format = instructionCodec;
@@ -68,7 +68,7 @@ public abstract class DecodedInstruction {
         if ((a & (-256)) == 0) {
             return (short) a;
         }
-        C7546.m12741(Hex.u8(a), "Register A out of range: ");
+        C7547.m12770(Hex.u8(a), "Register A out of range: ");
         return (short) 0;
     }
 
@@ -77,7 +77,7 @@ public abstract class DecodedInstruction {
         if ((a & (-16)) == 0) {
             return (short) a;
         }
-        C7546.m12741(Hex.u8(a), "Register A out of range: ");
+        C7547.m12770(Hex.u8(a), "Register A out of range: ");
         return (short) 0;
     }
 
@@ -86,7 +86,7 @@ public abstract class DecodedInstruction {
         if (((-65536) & a) == 0) {
             return (short) a;
         }
-        C7546.m12741(Hex.u8(a), "Register A out of range: ");
+        C7547.m12770(Hex.u8(a), "Register A out of range: ");
         return (short) 0;
     }
 
@@ -99,7 +99,7 @@ public abstract class DecodedInstruction {
         if ((b & (-256)) == 0) {
             return (short) b;
         }
-        C7546.m12741(Hex.u8(b), "Register B out of range: ");
+        C7547.m12770(Hex.u8(b), "Register B out of range: ");
         return (short) 0;
     }
 
@@ -108,7 +108,7 @@ public abstract class DecodedInstruction {
         if ((b & (-16)) == 0) {
             return (short) b;
         }
-        C7546.m12741(Hex.u8(b), "Register B out of range: ");
+        C7547.m12770(Hex.u8(b), "Register B out of range: ");
         return (short) 0;
     }
 
@@ -117,7 +117,7 @@ public abstract class DecodedInstruction {
         if (((-65536) & b) == 0) {
             return (short) b;
         }
-        C7546.m12741(Hex.u8(b), "Register B out of range: ");
+        C7547.m12770(Hex.u8(b), "Register B out of range: ");
         return (short) 0;
     }
 
@@ -130,7 +130,7 @@ public abstract class DecodedInstruction {
         if ((c & (-256)) == 0) {
             return (short) c;
         }
-        C7546.m12741(Hex.u8(c), "Register C out of range: ");
+        C7547.m12770(Hex.u8(c), "Register C out of range: ");
         return (short) 0;
     }
 
@@ -139,7 +139,7 @@ public abstract class DecodedInstruction {
         if ((c & (-16)) == 0) {
             return (short) c;
         }
-        C7546.m12741(Hex.u8(c), "Register C out of range: ");
+        C7547.m12770(Hex.u8(c), "Register C out of range: ");
         return (short) 0;
     }
 
@@ -148,7 +148,7 @@ public abstract class DecodedInstruction {
         if (((-65536) & c) == 0) {
             return (short) c;
         }
-        C7546.m12741(Hex.u8(c), "Register C out of range: ");
+        C7547.m12770(Hex.u8(c), "Register C out of range: ");
         return (short) 0;
     }
 
@@ -161,7 +161,7 @@ public abstract class DecodedInstruction {
         if ((d & (-256)) == 0) {
             return (short) d;
         }
-        C7546.m12741(Hex.u8(d), "Register D out of range: ");
+        C7547.m12770(Hex.u8(d), "Register D out of range: ");
         return (short) 0;
     }
 
@@ -170,7 +170,7 @@ public abstract class DecodedInstruction {
         if ((d & (-16)) == 0) {
             return (short) d;
         }
-        C7546.m12741(Hex.u8(d), "Register D out of range: ");
+        C7547.m12770(Hex.u8(d), "Register D out of range: ");
         return (short) 0;
     }
 
@@ -179,7 +179,7 @@ public abstract class DecodedInstruction {
         if (((-65536) & d) == 0) {
             return (short) d;
         }
-        C7546.m12741(Hex.u8(d), "Register D out of range: ");
+        C7547.m12770(Hex.u8(d), "Register D out of range: ");
         return (short) 0;
     }
 
@@ -192,7 +192,7 @@ public abstract class DecodedInstruction {
         if ((e & (-16)) == 0) {
             return (short) e;
         }
-        C7546.m12741(Hex.u8(e), "Register E out of range: ");
+        C7547.m12770(Hex.u8(e), "Register E out of range: ");
         return (short) 0;
     }
 
@@ -221,7 +221,7 @@ public abstract class DecodedInstruction {
         if (j == ((byte) j)) {
             return ((int) j) & Opcodes.CONST_METHOD_TYPE;
         }
-        C7546.m12741(Hex.u8(this.literal), "Literal out of range: ");
+        C7547.m12770(Hex.u8(this.literal), "Literal out of range: ");
         return 0;
     }
 
@@ -230,7 +230,7 @@ public abstract class DecodedInstruction {
         if (j == ((int) j)) {
             return (int) j;
         }
-        C7546.m12741(Hex.u8(this.literal), "Literal out of range: ");
+        C7547.m12770(Hex.u8(this.literal), "Literal out of range: ");
         return 0;
     }
 
@@ -239,7 +239,7 @@ public abstract class DecodedInstruction {
         if (j >= -8 && j <= 7) {
             return ((int) j) & 15;
         }
-        C7546.m12741(Hex.u8(this.literal), "Literal out of range: ");
+        C7547.m12770(Hex.u8(this.literal), "Literal out of range: ");
         return 0;
     }
 
@@ -248,7 +248,7 @@ public abstract class DecodedInstruction {
         if (j == ((short) j)) {
             return (short) j;
         }
-        C7546.m12741(Hex.u8(this.literal), "Literal out of range: ");
+        C7547.m12770(Hex.u8(this.literal), "Literal out of range: ");
         return (short) 0;
     }
 
@@ -271,7 +271,7 @@ public abstract class DecodedInstruction {
         if (((-65536) & registerCount) == 0) {
             return (short) registerCount;
         }
-        C7546.m12741(Hex.u8(registerCount), "Register count out of range: ");
+        C7547.m12770(Hex.u8(registerCount), "Register count out of range: ");
         return (short) 0;
     }
 
@@ -284,7 +284,7 @@ public abstract class DecodedInstruction {
         if (target == ((byte) target)) {
             return target & Opcodes.CONST_METHOD_TYPE;
         }
-        C7546.m12741(Hex.s4(target), "Target out of range: ");
+        C7547.m12770(Hex.s4(target), "Target out of range: ");
         return 0;
     }
 
@@ -294,7 +294,7 @@ public abstract class DecodedInstruction {
         if (target == s) {
             return s;
         }
-        C7546.m12741(Hex.s4(target), "Target out of range: ");
+        C7547.m12770(Hex.s4(target), "Target out of range: ");
         return (short) 0;
     }
 

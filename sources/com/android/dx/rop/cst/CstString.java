@@ -1,12 +1,12 @@
 package com.android.dx.rop.cst;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.io.Opcodes;
 import com.android.dx.rop.type.Type;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CstString extends TypedConstant {
     public static final CstString EMPTY_STRING = new CstString("");
@@ -15,7 +15,7 @@ public final class CstString extends TypedConstant {
 
     public CstString(String str) {
         if (str == null) {
-            C2632.m5298("string == null");
+            C2633.m5343("string == null");
             throw null;
         }
         this.string = str.intern();
@@ -242,7 +242,7 @@ public final class CstString extends TypedConstant {
             this.bytes = byteArray;
             this.string = utf8BytesToString(byteArray).intern();
         } else {
-            C2632.m5298("bytes == null");
+            C2633.m5343("bytes == null");
             throw null;
         }
     }

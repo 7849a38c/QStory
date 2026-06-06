@@ -4,54 +4,54 @@ import android.text.TextUtils;
 import android.view.View;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2195 extends AbstractC2192 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final /* synthetic */ int f6470;
+    public final /* synthetic */ int f6471;
 
     public C2195(int i, Class cls, int i2, int i3, int i4) {
-        this.f6470 = i4;
-        this.f6466 = i;
-        this.f6463 = cls;
-        this.f6465 = i2;
-        this.f6464 = i3;
+        this.f6471 = i4;
+        this.f6467 = i;
+        this.f6464 = cls;
+        this.f6466 = i2;
+        this.f6465 = i3;
     }
 
     @Override // androidx.core.view.AbstractC2192
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final void mo3988(Object obj, View view) {
-        switch (this.f6470) {
+    public final void mo3998(Object obj, View view) {
+        switch (this.f6471) {
             case 0:
-                AbstractC2284.m4269(view, ((Boolean) obj).booleanValue());
+                AbstractC2284.m4279(view, ((Boolean) obj).booleanValue());
                 break;
             case 1:
-                AbstractC2284.m4270(view, (CharSequence) obj);
+                AbstractC2284.m4280(view, (CharSequence) obj);
                 break;
             default:
-                AbstractC2284.m4263(view, ((Boolean) obj).booleanValue());
+                AbstractC2284.m4273(view, ((Boolean) obj).booleanValue());
                 break;
         }
     }
 
     @Override // androidx.core.view.AbstractC2192
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final Object mo3989(View view) {
-        switch (this.f6470) {
+    public final Object mo3999(View view) {
+        switch (this.f6471) {
             case 0:
-                return Boolean.valueOf(AbstractC2284.m4265(view));
+                return Boolean.valueOf(AbstractC2284.m4275(view));
             case 1:
-                return AbstractC2284.m4267(view);
+                return AbstractC2284.m4277(view);
             default:
-                return Boolean.valueOf(AbstractC2284.m4266(view));
+                return Boolean.valueOf(AbstractC2284.m4276(view));
         }
     }
 
     @Override // androidx.core.view.AbstractC2192
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final boolean mo3992(Object obj, Object obj2) {
-        switch (this.f6470) {
+    public final boolean mo4002(Object obj, Object obj2) {
+        switch (this.f6471) {
             case 0:
                 Boolean bool = (Boolean) obj;
                 Boolean bool2 = (Boolean) obj2;

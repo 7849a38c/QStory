@@ -1,28 +1,46 @@
 package p128;
 
-import androidx.collection.C0257;
-import java.util.ArrayList;
+import android.graphics.Matrix;
+import android.view.View;
+import android.view.ViewGroup;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰世哲楪苏.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子兰世哲楪苏.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7473 extends AbstractC7474 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ ViewTreeObserverOnPreDrawListenerC7477 f20231;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ C0257 f20232;
-
-    public C7473(ViewTreeObserverOnPreDrawListenerC7477 viewTreeObserverOnPreDrawListenerC7477, C0257 c0257) {
-        this.f20231 = viewTreeObserverOnPreDrawListenerC7477;
-        this.f20232 = c0257;
+public final class C7473 extends C7472 {
+    @Override // p128.C7472
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏 */
+    public final void mo12690(View view, int i) {
+        view.setTransitionVisibility(i);
     }
 
-    @Override // p128.InterfaceC7484
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final void mo12639(AbstractC7482 abstractC7482) {
-        ((ArrayList) this.f20232.get(this.f20231.f20236)).remove(abstractC7482);
-        abstractC7482.mo12648(this);
+    @Override // p128.C7472
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪 */
+    public final void mo12691(View view, Matrix matrix) {
+        view.transformMatrixToGlobal(matrix);
+    }
+
+    @Override // p128.C7472
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪 */
+    public final void mo12692(View view, int i, int i2, int i3, int i4) {
+        view.setLeftTopRightBottom(i, i2, i3, i4);
+    }
+
+    @Override // p175.AbstractC7739
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
+    public final void mo12694(View view, float f) {
+        view.setTransitionAlpha(f);
+    }
+
+    @Override // p175.AbstractC7739
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public final float mo12695(View view) {
+        return view.getTransitionAlpha();
+    }
+
+    @Override // p128.C7472
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰 */
+    public final void mo12693(ViewGroup viewGroup, Matrix matrix) {
+        viewGroup.transformMatrixToLocal(matrix);
     }
 }

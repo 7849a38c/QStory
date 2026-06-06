@@ -14,21 +14,21 @@ import java.lang.annotation.Target;
 import java.lang.reflect.Field;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class TaggedFieldSerializer<T> extends FieldSerializer<T> {
     private final TaggedFieldSerializerConfig config;
     private IntMap<FieldSerializer.CachedField> readTags;
     private FieldSerializer.CachedField[] writeTags;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Tag {
         int value();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TaggedFieldSerializerConfig extends FieldSerializer.FieldSerializerConfig {
         int chunkSize = 1024;
         boolean chunked;
@@ -36,8 +36,8 @@ public class TaggedFieldSerializer<T> extends FieldSerializer<T> {
 
         @Override // com.esotericsoftware.kryo.serializers.FieldSerializer.FieldSerializerConfig
         /* JADX INFO: renamed from: clone */
-        public TaggedFieldSerializerConfig mo6906clone() {
-            return (TaggedFieldSerializerConfig) super.mo6906clone();
+        public TaggedFieldSerializerConfig mo6893clone() {
+            return (TaggedFieldSerializerConfig) super.mo6893clone();
         }
 
         public int getChunkSize() {

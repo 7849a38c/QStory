@@ -1,20 +1,20 @@
 package kotlin.reflect.jvm.internal.impl.renderer;
 
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
-import kotlin.jvm.internal.AbstractC4384;
-import kotlin.text.AbstractC5138;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
+import kotlin.jvm.internal.AbstractC4385;
+import kotlin.text.AbstractC5139;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class RenderingFormat {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ RenderingFormat[] $VALUES;
     public static final RenderingFormat PLAIN = new RenderingFormat("PLAIN", 0) { // from class: kotlin.reflect.jvm.internal.impl.renderer.RenderingFormat.PLAIN
         {
-            AbstractC4384 abstractC4384 = null;
+            AbstractC4385 abstractC4385 = null;
         }
 
         @Override // kotlin.reflect.jvm.internal.impl.renderer.RenderingFormat
@@ -25,13 +25,13 @@ public abstract class RenderingFormat {
     };
     public static final RenderingFormat HTML = new RenderingFormat("HTML", 1) { // from class: kotlin.reflect.jvm.internal.impl.renderer.RenderingFormat.HTML
         {
-            AbstractC4384 abstractC4384 = null;
+            AbstractC4385 abstractC4385 = null;
         }
 
         @Override // kotlin.reflect.jvm.internal.impl.renderer.RenderingFormat
         public String escape(String str) {
             str.getClass();
-            return AbstractC5138.m10128(AbstractC5138.m10128(str, "<", "&lt;"), ">", "&gt;");
+            return AbstractC5139.m10137(AbstractC5139.m10137(str, "<", "&lt;"), ">", "&gt;");
         }
     };
 
@@ -42,10 +42,10 @@ public abstract class RenderingFormat {
     static {
         RenderingFormat[] renderingFormatArr$values = $values();
         $VALUES = renderingFormatArr$values;
-        $ENTRIES = AbstractC4363.m8876(renderingFormatArr$values);
+        $ENTRIES = AbstractC4364.m8866(renderingFormatArr$values);
     }
 
-    public /* synthetic */ RenderingFormat(String str, int i, AbstractC4384 abstractC4384) {
+    public /* synthetic */ RenderingFormat(String str, int i, AbstractC4385 abstractC4385) {
         this(str, i);
     }
 

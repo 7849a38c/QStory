@@ -1,100 +1,63 @@
 package kotlin.collections;
 
-import androidx.compose.foundation.C1067;
-import java.util.Collection;
+import bsh.C2633;
 import java.util.Iterator;
-import kotlin.jvm.internal.AbstractC4381;
-import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6566;
+import p054.InterfaceC6567;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC4334 implements Collection, InterfaceC6566 {
-    @Override // java.util.Collection
-    public boolean add(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
+/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class AbstractC4334 implements Iterator, InterfaceC6567 {
 
-    @Override // java.util.Collection
-    public boolean addAll(Collection<Object> collection) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public Object f12917;
 
-    @Override // java.util.Collection
-    public void clear() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public int f12918;
 
-    @Override // java.util.Collection, java.util.List
-    public boolean contains(Object obj) {
-        if (isEmpty()) {
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        int i = this.f12918;
+        if (i == 0) {
+            this.f12918 = 3;
+            mo8760();
+            return this.f12918 == 1;
+        }
+        if (i == 1) {
+            return true;
+        }
+        if (i == 2) {
             return false;
         }
-        Iterator<E> it = iterator();
-        while (it.hasNext()) {
-            if (AbstractC4394.m8917(it.next(), obj)) {
-                return true;
-            }
-        }
+        C5925.m11310("hasNext called when the iterator is in the FAILED state.");
         return false;
     }
 
-    @Override // java.util.Collection
-    public boolean containsAll(Collection<?> collection) {
-        collection.getClass();
-        Collection<?> collection2 = collection;
-        if (collection2.isEmpty()) {
-            return true;
+    @Override // java.util.Iterator
+    public final Object next() {
+        int i = this.f12918;
+        if (i == 1) {
+            this.f12918 = 0;
+            return this.f12917;
         }
-        Iterator<T> it = collection2.iterator();
-        while (it.hasNext()) {
-            if (!contains(it.next())) {
-                return false;
+        if (i != 2) {
+            this.f12918 = 3;
+            mo8760();
+            if (this.f12918 == 1) {
+                this.f12918 = 0;
+                return this.f12917;
             }
         }
-        return true;
+        C2633.m5336();
+        return null;
     }
 
-    public abstract int getSize();
-
-    @Override // java.util.Collection
-    public boolean isEmpty() {
-        return size() == 0;
-    }
-
-    @Override // java.util.Collection
-    public boolean remove(Object obj) {
+    @Override // java.util.Iterator
+    public final void remove() {
         throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 
-    @Override // java.util.Collection
-    public boolean removeAll(Collection<?> collection) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
-
-    @Override // java.util.Collection
-    public boolean retainAll(Collection<?> collection) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
-
-    @Override // java.util.Collection
-    public final /* bridge */ int size() {
-        return getSize();
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public <T> T[] toArray(T[] tArr) {
-        tArr.getClass();
-        return (T[]) AbstractC4381.m8884(this, tArr);
-    }
-
-    public String toString() {
-        return AbstractC4343.m8813(this, ", ", "[", "]", new C1067(this, 20), 24);
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public Object[] toArray() {
-        return AbstractC4381.m8885(this);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public abstract void mo8760();
 }

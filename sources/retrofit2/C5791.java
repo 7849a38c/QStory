@@ -1,48 +1,51 @@
 package retrofit2;
 
-import kotlin.coroutines.InterfaceC4356;
-import p015.C6200;
+import androidx.window.area.AbstractC2567;
+import kotlin.coroutines.InterfaceC4357;
+import kotlin.coroutines.intrinsics.CoroutineSingletons;
+import kotlinx.coroutines.C5444;
+import p007.C6127;
 
-/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5791 extends AbstractC5783 {
+public final class C5791 extends AbstractC5784 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final boolean f15888;
+    public final InterfaceC5796 f15886;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC5795 f15889;
+    public final /* synthetic */ int f15887;
 
-    public C5791(C5755 c5755, C6200 c6200, InterfaceC5788 interfaceC5788, InterfaceC5795 interfaceC5795, boolean z) {
-        super(c5755, c6200, interfaceC5788);
-        this.f15889 = interfaceC5795;
-        this.f15888 = z;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ C5791(C5756 c5756, C6127 c6127, InterfaceC5789 interfaceC5789, InterfaceC5796 interfaceC5796, int i) {
+        super(c5756, c6127, interfaceC5789);
+        this.f15887 = i;
+        this.f15886 = interfaceC5796;
     }
 
-    @Override // retrofit2.AbstractC5783
+    @Override // retrofit2.AbstractC5784
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo11117(C5767 c5767, Object[] objArr) {
-        InterfaceC5777 interfaceC5777 = (InterfaceC5777) this.f15889.mo9762(c5767);
-        InterfaceC4356 interfaceC4356 = (InterfaceC4356) objArr[objArr.length - 1];
-        try {
-            try {
-                if (!this.f15888) {
-                    return AbstractC5784.m11122(interfaceC5777, interfaceC4356);
-                }
+    public final Object mo11174(C5768 c5768, Object[] objArr) {
+        int i = this.f15887;
+        InterfaceC5796 interfaceC5796 = this.f15886;
+        switch (i) {
+            case 0:
+                return interfaceC5796.mo9754(c5768);
+            default:
+                InterfaceC5778 interfaceC5778 = (InterfaceC5778) interfaceC5796.mo9754(c5768);
+                InterfaceC4357 interfaceC4357 = (InterfaceC4357) objArr[objArr.length - 1];
                 try {
-                    interfaceC5777.getClass();
-                    return AbstractC5784.m11121(interfaceC5777, interfaceC4356);
-                } catch (LinkageError e) {
-                    throw e;
-                } catch (ThreadDeath e2) {
-                    throw e2;
+                    C5444 c5444 = new C5444(1, AbstractC2567.m5064(interfaceC4357));
+                    c5444.m10543();
+                    c5444.m10541(new C5787(interfaceC5778, 2));
+                    interfaceC5778.mo11163(new C5788(c5444, 2));
+                    Object objM10540 = c5444.m10540();
+                    CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+                    return objM10540;
+                } catch (Exception e) {
+                    return AbstractC5785.m11183(e, interfaceC4357);
                 }
-            } catch (Throwable th) {
-                return AbstractC5784.m11126(th, interfaceC4356);
-            }
-        } catch (LinkageError | ThreadDeath | VirtualMachineError e3) {
-            throw e3;
         }
     }
 }

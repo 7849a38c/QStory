@@ -1,25 +1,30 @@
 package io.ktor.client.plugins;
 
-import kotlin.jvm.internal.AbstractC4395;
-import kotlin.text.AbstractC5143;
-import top.suzhelan.qstory.hook.item.C5919;
+import io.ktor.util.C4209;
+import kotlin.C5176;
+import kotlin.jvm.internal.AbstractC4396;
+import kotlin.reflect.InterfaceC5087;
+import kotlin.reflect.InterfaceC5093;
+import p059.C6857;
+import p398.AbstractC9139;
 
-/* JADX INFO: renamed from: io.ktor.client.plugins.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.client.plugins.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3921 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int f12131 = 0;
+    public static final /* synthetic */ int f12135 = 0;
 
     static {
-        AbstractC4395.f12971.mo8927(AbstractC3921.class);
+        InterfaceC5087 interfaceC5087M8912;
+        InterfaceC5093 interfaceC5093Mo8917 = AbstractC4396.f12975.mo8917(C5176.class);
         try {
-            AbstractC4395.m8922(AbstractC3921.class);
+            interfaceC5087M8912 = AbstractC4396.m8912(C5176.class);
         } catch (Throwable unused) {
+            interfaceC5087M8912 = null;
         }
-        if (AbstractC5143.m10164("DefaultRequest")) {
-            C5919.m11249("Name can't be blank");
-        }
+        new C4209("ValidateMark", new C6857(interfaceC5093Mo8917, interfaceC5087M8912));
+        AbstractC9139.m14703("io.ktor.client.plugins.DefaultResponseValidation").getClass();
     }
 }

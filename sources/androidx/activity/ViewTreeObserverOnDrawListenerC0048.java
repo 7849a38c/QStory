@@ -4,10 +4,10 @@ import android.os.Looper;
 import android.os.SystemClock;
 import android.view.View;
 import android.view.ViewTreeObserver;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewTreeObserverOnDrawListenerC0048 implements InterfaceExecutorC0057, ViewTreeObserver.OnDrawListener, Runnable {
 
@@ -35,7 +35,7 @@ public final class ViewTreeObserverOnDrawListenerC0048 implements InterfaceExecu
         decorView.getClass();
         if (!this.f100) {
             decorView.postOnAnimation(new RunnableC0049(this, 0));
-        } else if (AbstractC4394.m8917(Looper.myLooper(), Looper.getMainLooper())) {
+        } else if (AbstractC4395.m8907(Looper.myLooper(), Looper.getMainLooper())) {
             decorView.invalidate();
         } else {
             decorView.postInvalidate();

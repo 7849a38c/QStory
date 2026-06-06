@@ -1,16 +1,21 @@
 package p167;
 
-import android.content.pm.PackageManager;
-import android.content.pm.Signature;
-import p075.C6957;
+import android.text.TextPaint;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7693 extends C6957 {
-    @Override // p075.C6957
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final Signature[] mo12238(PackageManager packageManager, String str) {
-        return packageManager.getPackageInfo(str, 64).signatures;
+public final class C7693 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final ThreadLocal f20877 = new ThreadLocal();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final TextPaint f20878;
+
+    public C7693() {
+        TextPaint textPaint = new TextPaint();
+        this.f20878 = textPaint;
+        textPaint.setTextSize(10.0f);
     }
 }

@@ -6,10 +6,10 @@ import java.nio.charset.StandardCharsets;
 import java.util.Locale;
 import java.util.Objects;
 import net.bytebuddy.pool.TypePool;
-import p377.AbstractC8985;
-import top.suzhelan.qstory.hook.item.C5919;
+import p376.AbstractC8985;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ByteOrderMark implements Serializable {
     public static final char UTF_BOM = 65279;
@@ -26,11 +26,11 @@ public class ByteOrderMark implements Serializable {
         Objects.requireNonNull(str, "charsetName");
         Objects.requireNonNull(iArr, "bytes");
         if (str.isEmpty()) {
-            C5919.m11249("No charsetName specified");
+            C5925.m11310("No charsetName specified");
             throw null;
         }
         if (iArr.length == 0) {
-            C5919.m11249("No bytes specified");
+            C5925.m11310("No bytes specified");
             throw null;
         }
         this.charsetName = str;
@@ -64,7 +64,7 @@ public class ByteOrderMark implements Serializable {
 
     public byte[] getBytes() {
         int length = this.bytes.length;
-        byte[] bArr = AbstractC8985.f25236;
+        byte[] bArr = AbstractC8985.f25215;
         byte[] bArr2 = new byte[length];
         int i = 0;
         while (true) {

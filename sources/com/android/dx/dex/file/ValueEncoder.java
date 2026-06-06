@@ -1,6 +1,6 @@
 package com.android.dx.dex.file;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.annotation.Annotation;
 import com.android.dx.rop.annotation.NameValuePair;
 import com.android.dx.rop.cst.Constant;
@@ -25,10 +25,10 @@ import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
-import com.bumptech.glide.AbstractC3054;
+import com.bumptech.glide.AbstractC3056;
 import java.util.Collection;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ValueEncoder {
     private static final int VALUE_ANNOTATION = 29;
@@ -54,11 +54,11 @@ public final class ValueEncoder {
 
     public ValueEncoder(DexFile dexFile, AnnotatedOutput annotatedOutput) {
         if (dexFile == null) {
-            C2632.m5298("file == null");
+            C2633.m5343("file == null");
             throw null;
         }
         if (annotatedOutput == null) {
-            C2632.m5298("out == null");
+            C2633.m5343("out == null");
             throw null;
         }
         this.file = dexFile;
@@ -137,7 +137,7 @@ public final class ValueEncoder {
         if (constant instanceof CstBoolean) {
             return 31;
         }
-        C2632.m5294("Shouldn't happen");
+        C2633.m5339("Shouldn't happen");
         return 0;
     }
 
@@ -202,39 +202,39 @@ public final class ValueEncoder {
         int iConstantToValueType = constantToValueType(constant);
         if (iConstantToValueType != 0 && iConstantToValueType != 6 && iConstantToValueType != 2) {
             if (iConstantToValueType == 3) {
-                AbstractC3054.m6575(this.out, iConstantToValueType, ((CstLiteralBits) constant).getLongBits());
+                AbstractC3056.m6723(this.out, iConstantToValueType, ((CstLiteralBits) constant).getLongBits());
                 return;
             }
             if (iConstantToValueType != 4) {
                 if (iConstantToValueType == 16) {
-                    AbstractC3054.m6573(this.out, iConstantToValueType, ((CstFloat) constant).getLongBits() << 32);
+                    AbstractC3056.m6728(this.out, iConstantToValueType, ((CstFloat) constant).getLongBits() << 32);
                     return;
                 }
                 if (iConstantToValueType == 17) {
-                    AbstractC3054.m6573(this.out, iConstantToValueType, ((CstDouble) constant).getLongBits());
+                    AbstractC3056.m6728(this.out, iConstantToValueType, ((CstDouble) constant).getLongBits());
                     return;
                 }
                 switch (iConstantToValueType) {
                     case 21:
-                        AbstractC3054.m6575(this.out, iConstantToValueType, this.file.getProtoIds().indexOf(((CstProtoRef) constant).getPrototype()));
+                        AbstractC3056.m6723(this.out, iConstantToValueType, this.file.getProtoIds().indexOf(((CstProtoRef) constant).getPrototype()));
                         break;
                     case 22:
-                        AbstractC3054.m6575(this.out, iConstantToValueType, this.file.getMethodHandles().indexOf((CstMethodHandle) constant));
+                        AbstractC3056.m6723(this.out, iConstantToValueType, this.file.getMethodHandles().indexOf((CstMethodHandle) constant));
                         break;
                     case 23:
-                        AbstractC3054.m6575(this.out, iConstantToValueType, this.file.getStringIds().indexOf((CstString) constant));
+                        AbstractC3056.m6723(this.out, iConstantToValueType, this.file.getStringIds().indexOf((CstString) constant));
                         break;
                     case 24:
-                        AbstractC3054.m6575(this.out, iConstantToValueType, this.file.getTypeIds().indexOf((CstType) constant));
+                        AbstractC3056.m6723(this.out, iConstantToValueType, this.file.getTypeIds().indexOf((CstType) constant));
                         break;
                     case 25:
-                        AbstractC3054.m6575(this.out, iConstantToValueType, this.file.getFieldIds().indexOf((CstFieldRef) constant));
+                        AbstractC3056.m6723(this.out, iConstantToValueType, this.file.getFieldIds().indexOf((CstFieldRef) constant));
                         break;
                     case 26:
-                        AbstractC3054.m6575(this.out, iConstantToValueType, this.file.getMethodIds().indexOf((CstMethodRef) constant));
+                        AbstractC3056.m6723(this.out, iConstantToValueType, this.file.getMethodIds().indexOf((CstMethodRef) constant));
                         break;
                     case 27:
-                        AbstractC3054.m6575(this.out, iConstantToValueType, this.file.getFieldIds().indexOf(((CstEnumRef) constant).getFieldRef()));
+                        AbstractC3056.m6723(this.out, iConstantToValueType, this.file.getFieldIds().indexOf(((CstEnumRef) constant).getFieldRef()));
                         break;
                     case 28:
                         this.out.writeByte(iConstantToValueType);
@@ -251,13 +251,13 @@ public final class ValueEncoder {
                         this.out.writeByte((((CstBoolean) constant).getIntBits() << 5) | iConstantToValueType);
                         break;
                     default:
-                        C2632.m5294("Shouldn't happen");
+                        C2633.m5339("Shouldn't happen");
                         break;
                 }
                 return;
             }
         }
-        AbstractC3054.m6576(this.out, iConstantToValueType, ((CstLiteralBits) constant).getLongBits());
+        AbstractC3056.m6729(this.out, iConstantToValueType, ((CstLiteralBits) constant).getLongBits());
     }
 
     public static void addContents(DexFile dexFile, Constant constant) {

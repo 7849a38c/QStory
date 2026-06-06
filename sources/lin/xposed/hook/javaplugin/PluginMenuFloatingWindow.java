@@ -8,33 +8,33 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.view.WindowManager;
 import android.widget.ImageView;
-import com.alibaba.fastjson2.AbstractC2904;
+import com.bumptech.glide.AbstractC3055;
 import com.bumptech.glide.AbstractC3056;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.protobuf.DescriptorProtos$Edition;
 import java.util.concurrent.atomic.AtomicBoolean;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
 import lin.xposed.hook.javaplugin.dialog.PluginMenuDialog;
-import p026.AbstractC6296;
-import p028.C6301;
-import p037.C6364;
-import p037.InterfaceC6355;
-import p053.AbstractC6560;
-import p175.AbstractC7738;
+import p018.AbstractC6253;
+import p026.AbstractC6314;
+import p029.C6320;
+import p038.C6381;
+import p038.InterfaceC6372;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class PluginMenuFloatingWindow extends AbstractC6296 {
+public class PluginMenuFloatingWindow extends AbstractC6314 {
     private static ImageView floatingButton;
     private static WindowManager.LayoutParams layoutParams;
     private static WindowManager windowManager;
-    public InterfaceC6355 onChatShowListener = new AnonymousClass1();
-    public static final String TAG = AbstractC3056.m6668(-3937619888139666855L);
+    public InterfaceC6372 onChatShowListener = new AnonymousClass1();
+    public static final String TAG = AbstractC8405.m13972(583);
     private static final AtomicBoolean isShowing = new AtomicBoolean();
 
     /* JADX INFO: renamed from: lin.xposed.hook.javaplugin.PluginMenuFloatingWindow$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public class AnonymousClass1 implements InterfaceC6355 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public class AnonymousClass1 implements InterfaceC6372 {
         public AnonymousClass1() {
         }
 
@@ -48,17 +48,17 @@ public class PluginMenuFloatingWindow extends AbstractC6296 {
             PluginMenuFloatingWindow.this.showPluginFloatingWindow();
         }
 
-        @Override // p037.InterfaceC6355
+        @Override // p038.InterfaceC6372
         public void hide() {
             if (PluginMenuFloatingWindow.this.hasPluginRunning()) {
-                new Handler(Looper.getMainLooper()).post(new RunnableC5550(this, 0));
+                new Handler(Looper.getMainLooper()).post(new RunnableC5551(this, 0));
             }
         }
 
-        @Override // p037.InterfaceC6355
+        @Override // p038.InterfaceC6372
         public void show() {
             if (PluginMenuFloatingWindow.this.hasPluginRunning()) {
-                new Handler(Looper.getMainLooper()).postDelayed(new RunnableC5550(this, 1), 300L);
+                new Handler(Looper.getMainLooper()).postDelayed(new RunnableC5551(this, 1), 300L);
             }
         }
     }
@@ -84,11 +84,11 @@ public class PluginMenuFloatingWindow extends AbstractC6296 {
         layoutParams2.type = DescriptorProtos$Edition.EDITION_2023_VALUE;
         layoutParams2.flags = 8;
         layoutParams2.format = 1;
-        layoutParams2.width = AbstractC2904.m6267(context, 30.0f);
-        layoutParams.height = AbstractC2904.m6267(context, 30.0f);
-        C6301 c6301 = new C6301(AbstractC3056.m6668(-3937619888139666855L));
-        int iIntValue = ((Integer) c6301.m11812(0, AbstractC3056.m6668(-3937621434327893415L))).intValue();
-        int iIntValue2 = ((Integer) c6301.m11812(0, AbstractC3056.m6668(-3937621464392664487L))).intValue();
+        layoutParams2.width = AbstractC6253.m11754(context, 30.0f);
+        layoutParams.height = AbstractC6253.m11754(context, 30.0f);
+        C6320 c6320 = new C6320(AbstractC8405.m13972(583));
+        int iIntValue = ((Integer) c6320.m11840(0, AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜呜呜喵呜~喵喵喵呜喵呜喵呜~喵喵喵呜呜呜呜呜~喵呜喵喵喵呜喵呜~喵喵喵呜喵呜喵喵"))).intValue();
+        int iIntValue2 = ((Integer) c6320.m11840(0, AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜呜呜喵呜~喵喵喵呜喵呜喵呜~喵喵喵呜呜呜呜呜~喵呜喵喵喵呜喵呜~喵喵喵呜喵呜喵呜"))).intValue();
         WindowManager.LayoutParams layoutParams3 = layoutParams;
         if (iIntValue == 0) {
             iIntValue = 50;
@@ -113,10 +113,10 @@ public class PluginMenuFloatingWindow extends AbstractC6296 {
             atomicBoolean.set(false);
             try {
                 windowManager.removeViewImmediate(floatingButton);
-                C6301 c6301 = new C6301(AbstractC3056.m6668(-3937619888139666855L));
-                c6301.m11808(Integer.valueOf(layoutParams.x), AbstractC3056.m6668(-3937621434327893415L));
-                c6301.m11808(Integer.valueOf(layoutParams.y), AbstractC3056.m6668(-3937621464392664487L));
-                c6301.mo11807();
+                C6320 c6320 = new C6320(AbstractC8405.m13972(583));
+                c6320.m11836(Integer.valueOf(layoutParams.x), AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜呜呜喵呜~喵喵喵呜喵呜喵呜~喵喵喵呜呜呜呜呜~喵呜喵喵喵呜喵呜~喵喵喵呜喵呜喵喵"));
+                c6320.m11836(Integer.valueOf(layoutParams.y), AbstractC8405.m13973("喵喵喵喵喵喵喵喵~喵喵喵呜呜呜喵呜~喵喵喵呜喵呜喵呜~喵喵喵呜呜呜呜呜~喵呜喵喵喵呜喵呜~喵喵喵呜喵呜喵呜"));
+                c6320.mo11835();
             } catch (Exception unused) {
             }
         }
@@ -136,27 +136,27 @@ public class PluginMenuFloatingWindow extends AbstractC6296 {
         }
         atomicBoolean.set(true);
         try {
-            Activity activityM13031 = AbstractC7738.m13031();
-            WindowManager windowManager2 = activityM13031.getWindowManager();
+            Activity activityM6653 = AbstractC3055.m6653();
+            WindowManager windowManager2 = activityM6653.getWindowManager();
             windowManager = windowManager2;
-            windowManager2.addView(createIcon(activityM13031), getWindowManagerParams(activityM13031));
+            windowManager2.addView(createIcon(activityM6653), getWindowManagerParams(activityM6653));
         } catch (Exception unused) {
         }
     }
 
-    @Override // p026.AbstractC6296
+    @Override // p026.AbstractC6314
     public boolean isLoadedByDefault() {
         return true;
     }
 
-    @Override // p026.AbstractC6296
+    @Override // p026.AbstractC6314
     public void loadHook(ClassLoader classLoader) {
-        if (AbstractC6560.m12011()) {
-            C6364.addOnChatShowListener(this.onChatShowListener);
+        if (AbstractC3056.m6696()) {
+            C6381.addOnChatShowListener(this.onChatShowListener);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class OnTouchListener implements View.OnTouchListener {
         int x;
         int y;

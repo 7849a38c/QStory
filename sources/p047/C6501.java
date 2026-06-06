@@ -1,13 +1,18 @@
 package p047;
 
-/* JADX INFO: renamed from: 飘花落叶言世子兰楪哲苏.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import java.lang.reflect.Field;
+import kotlin.C5176;
+import kotlin.collections.AbstractC4347;
+
+/* JADX INFO: renamed from: 飘花落叶言世子兰楪哲苏.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6501 extends AbstractC6503 implements InterfaceC6489 {
-    @Override // p047.AbstractC6503, p047.InterfaceC6488
-    public final Object call(Object[] objArr) {
+public final class C6501 extends AbstractC6504 implements InterfaceC6490 {
+    @Override // p047.AbstractC6504, p047.InterfaceC6489
+    public final Object call(Object[] objArr) throws IllegalAccessException {
         objArr.getClass();
-        mo11955(objArr);
-        return m11957(null, objArr);
+        mo11998(objArr);
+        ((Field) this.f17799).set(null, AbstractC4347.m8853(objArr));
+        return C5176.f14739;
     }
 }

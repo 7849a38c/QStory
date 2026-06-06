@@ -1,33 +1,27 @@
 package p215;
 
-import p104.AbstractC7277;
+import p104.AbstractC7278;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世兰哲子苏.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes2.dex */
-public final class C7957 extends AbstractC7277 {
+/* JADX INFO: renamed from: 飘花落叶言楪世兰哲子苏.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes.dex */
+public final class C7957 extends AbstractC7278 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Throwable f22027;
-
-    public C7957(Throwable th) {
-        super(false);
-        this.f22027 = th;
-    }
+    public static final C7957 f22023 = new C7957(false);
 
     public final boolean equals(Object obj) {
-        if (!(obj instanceof C7957)) {
-            return false;
+        if (obj instanceof C7957) {
+            return this.f19377 == ((C7957) obj).f19377;
         }
-        C7957 c7957 = (C7957) obj;
-        return this.f19382 == c7957.f19382 && this.f22027.equals(c7957.f22027);
+        return false;
     }
 
     public final int hashCode() {
-        return this.f22027.hashCode() + Boolean.hashCode(this.f19382);
+        return Boolean.hashCode(this.f19377);
     }
 
     public final String toString() {
-        return "Error(endOfPaginationReached=" + this.f19382 + ", error=" + this.f22027 + ")";
+        return "Loading(endOfPaginationReached=" + this.f19377 + ")";
     }
 }

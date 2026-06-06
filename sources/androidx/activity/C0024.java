@@ -3,10 +3,10 @@ package androidx.activity;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.concurrent.Executor;
-import p052.InterfaceC6542;
+import p052.InterfaceC6543;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0024 {
 
@@ -65,7 +65,7 @@ public final class C0024 {
                 this.f52 = true;
                 Iterator it = this.f59.iterator();
                 while (it.hasNext()) {
-                    ((InterfaceC6542) it.next()).invoke();
+                    ((InterfaceC6543) it.next()).invoke();
                 }
                 this.f59.clear();
             } catch (Throwable th) {

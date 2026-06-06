@@ -30,12 +30,12 @@ import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ParameterDescription extends AnnotationSource, NamedElement.WithRuntimeName, NamedElement.WithOptionalName, ModifierReviewable.ForParameterDescription, ByteCodeElement.TypeDependant<InDefinedShape, Token> {
     public static final String NAME_PREFIX = "arg";
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class ForLoadedParameter<T extends AccessibleObject> extends InDefinedShape.AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
         private static final String MALFORMED_PARAMETERS_EXCEPTION = "java.lang.reflect.MalformedParametersException";
@@ -44,7 +44,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
         protected final int index;
         protected final ParameterAnnotationSource parameterAnnotationSource;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfConstructor extends ForLoadedParameter<Constructor<?>> {
             public OfConstructor(Constructor<?> constructor, int i, ParameterAnnotationSource parameterAnnotationSource) {
                 super(constructor, i, parameterAnnotationSource);
@@ -70,7 +70,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfLegacyVmConstructor extends InDefinedShape.AbstractBase {
             private final Constructor<?> constructor;
             private final int index;
@@ -117,7 +117,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfLegacyVmMethod extends InDefinedShape.AbstractBase {
             private final int index;
             private final Method method;
@@ -162,7 +162,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfMethod extends ForLoadedParameter<Method> {
             public OfMethod(Method method, int i, ParameterAnnotationSource parameterAnnotationSource) {
                 super(method, i, parameterAnnotationSource);
@@ -186,7 +186,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.reflect.Parameter")
         public interface Parameter {
             @JavaDispatcher.Proxied("getModifiers")
@@ -199,10 +199,10 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
             boolean isNamePresent(Object obj);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ParameterAnnotationSource {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForLoadedConstructor implements ParameterAnnotationSource {
                 private final Constructor<?> constructor;
@@ -228,7 +228,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForLoadedMethod implements ParameterAnnotationSource {
                 private final Method method;
@@ -329,7 +329,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InGenericShape extends ParameterDescription {
         @Override // net.bytebuddy.description.method.ParameterDescription, net.bytebuddy.description.method.ParameterDescription.InDefinedShape
         MethodDescription.InGenericShape getDeclaringMethod();
@@ -345,11 +345,11 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
 
     boolean hasModifiers();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InDefinedShape extends ParameterDescription {
         MethodDescription.InDefinedShape getDeclaringMethod();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase extends AbstractBase implements InDefinedShape {
             @Override // net.bytebuddy.description.ByteCodeElement.TypeDependant
             public InDefinedShape asDefined() {
@@ -358,7 +358,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Latent extends InDefinedShape.AbstractBase {
         private final List<? extends AnnotationDescription> declaredAnnotations;
         private final MethodDescription.InDefinedShape declaringMethod;
@@ -438,7 +438,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeSubstituting extends AbstractBase implements InGenericShape {
         private final MethodDescription.InGenericShape declaringMethod;
         private final ParameterDescription parameterDescription;
@@ -501,7 +501,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Token implements ByteCodeElement.Token<Token> {
 
         @AlwaysNull
@@ -519,7 +519,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
         private final String name;
         private final TypeDescription.Generic type;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class TypeList extends AbstractList<Token> {
             private final List<? extends TypeDefinition> typeDescriptions;
 
@@ -628,7 +628,7 @@ public interface ParameterDescription extends AnnotationSource, NamedElement.Wit
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements ParameterDescription {
         private transient /* synthetic */ int hashCode;
         private transient /* synthetic */ int offset;

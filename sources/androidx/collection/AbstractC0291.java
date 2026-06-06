@@ -1,10 +1,10 @@
 package androidx.collection;
 
-import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6557;
+import kotlin.jvm.internal.AbstractC4395;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0291 {
 
@@ -84,7 +84,7 @@ public abstract class AbstractC0291 {
             int r10 = r4 << 3
             int r10 = r10 + r9
             r10 = r1[r10]
-            boolean r10 = r15.m886(r10)
+            boolean r10 = r15.m887(r10)
             if (r10 != 0) goto L4e
             return r2
         L4e:
@@ -117,7 +117,7 @@ public abstract class AbstractC0291 {
                     for (int i3 = 0; i3 < i2; i3++) {
                         if ((255 & j) < 128) {
                             Object obj = objArr[(i << 3) + i3];
-                            if (!AbstractC4394.m8917(obj, this)) {
+                            if (!AbstractC4395.m8907(obj, this)) {
                                 iHashCode += obj != null ? obj.hashCode() : 0;
                             }
                         }
@@ -137,12 +137,12 @@ public abstract class AbstractC0291 {
     }
 
     public final String toString() {
-        InterfaceC6557 interfaceC6557 = new InterfaceC6557() { // from class: androidx.collection.OrderedScatterSet$toString$1
+        InterfaceC6558 interfaceC6558 = new InterfaceC6558() { // from class: androidx.collection.OrderedScatterSet$toString$1
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6557
+            @Override // p052.InterfaceC6558
             public final CharSequence invoke(Object obj) {
                 return obj == this.this$0 ? "(this)" : String.valueOf(obj);
             }
@@ -167,7 +167,7 @@ public abstract class AbstractC0291 {
             if (i2 != 0) {
                 sb.append((CharSequence) ", ");
             }
-            sb.append((CharSequence) interfaceC6557.invoke(obj));
+            sb.append((CharSequence) interfaceC6558.invoke(obj));
             i2++;
             i = i3;
         }
@@ -187,7 +187,7 @@ public abstract class AbstractC0291 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m886(java.lang.Object r18) {
+    public final boolean m887(java.lang.Object r18) {
         /*
             r17 = this;
             r0 = r17
@@ -245,7 +245,7 @@ public abstract class AbstractC0291 {
             r11 = r11 & r5
             java.lang.Object[] r15 = r0.f1012
             r15 = r15[r11]
-            boolean r15 = kotlin.jvm.internal.AbstractC4394.m8917(r15, r1)
+            boolean r15 = kotlin.jvm.internal.AbstractC4395.m8907(r15, r1)
             if (r15 == 0) goto L61
             goto L71
         L61:
@@ -273,6 +273,6 @@ public abstract class AbstractC0291 {
             r3 = r3 & r5
             goto L1c
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0291.m886(java.lang.Object):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.AbstractC0291.m887(java.lang.Object):boolean");
     }
 }

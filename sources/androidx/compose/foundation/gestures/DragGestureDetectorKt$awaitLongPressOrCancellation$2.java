@@ -2,20 +2,20 @@ package androidx.compose.foundation.gestures;
 
 import androidx.compose.ui.input.pointer.C1643;
 import androidx.compose.ui.input.pointer.InterfaceC1633;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
 import kotlin.jvm.internal.Ref$BooleanRef;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.gestures.DragGestureDetectorKt$awaitLongPressOrCancellation$2", f = "DragGestureDetector.kt", l = {1079, 1101}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.gestures.DragGestureDetectorKt$awaitLongPressOrCancellation$2", f = "DragGestureDetector.kt", l = {1079, 1101}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class DragGestureDetectorKt$awaitLongPressOrCancellation$2 extends RestrictedSuspendLambda implements InterfaceC6553 {
+final class DragGestureDetectorKt$awaitLongPressOrCancellation$2 extends RestrictedSuspendLambda implements InterfaceC6554 {
     final /* synthetic */ Ref$ObjectRef<C1643> $currentDown;
     final /* synthetic */ Ref$BooleanRef $deepPress;
     final /* synthetic */ Ref$ObjectRef<C1643> $longPress;
@@ -25,23 +25,23 @@ final class DragGestureDetectorKt$awaitLongPressOrCancellation$2 extends Restric
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public DragGestureDetectorKt$awaitLongPressOrCancellation$2(Ref$BooleanRef ref$BooleanRef, Ref$ObjectRef<C1643> ref$ObjectRef, Ref$ObjectRef<C1643> ref$ObjectRef2, InterfaceC4356<? super DragGestureDetectorKt$awaitLongPressOrCancellation$2> interfaceC4356) {
-        super(2, interfaceC4356);
+    public DragGestureDetectorKt$awaitLongPressOrCancellation$2(Ref$BooleanRef ref$BooleanRef, Ref$ObjectRef<C1643> ref$ObjectRef, Ref$ObjectRef<C1643> ref$ObjectRef2, InterfaceC4357<? super DragGestureDetectorKt$awaitLongPressOrCancellation$2> interfaceC4357) {
+        super(2, interfaceC4357);
         this.$deepPress = ref$BooleanRef;
         this.$currentDown = ref$ObjectRef;
         this.$longPress = ref$ObjectRef2;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        DragGestureDetectorKt$awaitLongPressOrCancellation$2 dragGestureDetectorKt$awaitLongPressOrCancellation$2 = new DragGestureDetectorKt$awaitLongPressOrCancellation$2(this.$deepPress, this.$currentDown, this.$longPress, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        DragGestureDetectorKt$awaitLongPressOrCancellation$2 dragGestureDetectorKt$awaitLongPressOrCancellation$2 = new DragGestureDetectorKt$awaitLongPressOrCancellation$2(this.$deepPress, this.$currentDown, this.$longPress, interfaceC4357);
         dragGestureDetectorKt$awaitLongPressOrCancellation$2.L$0 = obj;
         return dragGestureDetectorKt$awaitLongPressOrCancellation$2;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((DragGestureDetectorKt$awaitLongPressOrCancellation$2) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((DragGestureDetectorKt$awaitLongPressOrCancellation$2) create(interfaceC1633, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:30:0x009c, code lost:

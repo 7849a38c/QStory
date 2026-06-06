@@ -2,23 +2,25 @@ package p047;
 
 import java.lang.reflect.Method;
 import java.util.Arrays;
-import kotlin.collections.AbstractC4346;
-import p253.AbstractC8189;
+import kotlin.collections.EmptyList;
 
-/* JADX INFO: renamed from: 飘花落叶言世子兰楪哲苏.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子兰楪哲苏.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6498 extends AbstractC6495 {
-    public C6498(Method method) {
-        super(method, AbstractC8189.m13660(method.getDeclaringClass()));
+public final class C6498 extends AbstractC6496 implements InterfaceC6490 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final Object f17805;
+
+    public C6498(Method method, Object obj) {
+        super(method, EmptyList.INSTANCE);
+        this.f17805 = obj;
     }
 
-    @Override // p047.InterfaceC6488
+    @Override // p047.InterfaceC6489
     public final Object call(Object[] objArr) {
         objArr.getClass();
-        m11956(objArr);
-        Object obj = objArr[0];
-        Object[] objArrM8862 = objArr.length <= 1 ? new Object[0] : AbstractC4346.m8862(objArr, 1, objArr.length);
-        return this.f17807.invoke(obj, Arrays.copyOf(objArrM8862, objArrM8862.length));
+        m11999(objArr);
+        return this.f17803.invoke(this.f17805, Arrays.copyOf(objArr, objArr.length));
     }
 }

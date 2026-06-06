@@ -4,11 +4,9 @@ import android.content.Context;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
-import com.bumptech.glide.AbstractC3054;
-import com.bumptech.glide.AbstractC3056;
 import com.davemorrissey.labs.subscaleview.R;
-import com.kongzue.dialogx.interfaces.RunnableC3741;
-import io.ktor.client.plugins.AbstractC3932;
+import com.kongzue.dialogx.interfaces.RunnableC3742;
+import io.ktor.client.plugins.AbstractC3933;
 import java.io.File;
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -19,12 +17,14 @@ import java.util.concurrent.TimeUnit;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.javaplugin.online.OnlinePluginTool;
 import lin.xposed.hook.javaplugin.online.bean.PluginVO;
-import p010.AbstractC6154;
-import p031.DialogC6312;
-import p036.C6351;
-import p036.C6352;
+import p010.AbstractC6185;
+import p032.DialogC6331;
+import p037.C6368;
+import p037.C6369;
+import p053.AbstractC6561;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DownloadPluginItemView extends PluginItemView {
     private final TextView downloadCountTextView;
@@ -49,57 +49,57 @@ public class DownloadPluginItemView extends PluginItemView {
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ void lambda$setDownloadClick$0(long j) throws Exception {
         OnlinePluginTool onlinePluginTool = new OnlinePluginTool();
-        File file = new File(AbstractC3932.m8321(AbstractC3056.m6668(-3937640289234322855L)), AbstractC3056.m6668(-3937640181860140455L) + j + AbstractC3056.m6668(-3937640216219878823L));
+        File file = new File(AbstractC3933.m8311(AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵呜呜喵喵呜~喵喵喵喵呜呜呜呜~喵喵喵喵呜呜呜呜~喵喵喵喵呜呜喵喵~喵喵喵喵喵喵呜喵")), AbstractC8405.m13973("喵喵喵呜呜呜喵喵~喵喵喵呜呜喵呜呜~喵喵喵呜喵呜呜喵~喵喵喵喵喵喵喵呜~喵喵喵喵呜喵呜呜~喵喵喵喵呜喵喵呜~喵呜喵喵呜呜喵喵") + j + AbstractC8405.m13973("喵呜喵呜呜呜喵呜~喵喵喵喵呜呜呜呜~喵喵喵呜喵喵呜呜~喵喵喵呜呜喵喵喵"));
         onlinePluginTool.downloadScript(j, file);
-        AbstractC3054.m6577(file.getAbsolutePath(), AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L)));
+        AbstractC6561.m12063(file.getAbsolutePath(), AbstractC3933.m8315().concat(AbstractC8405.m13973("喵呜喵呜呜呜喵喵~喵喵呜喵喵呜喵呜~喵喵喵呜喵呜呜喵~喵喵喵呜呜呜喵呜~喵喵喵喵喵喵呜喵~喵喵喵喵喵呜喵呜~喵喵喵喵呜呜呜呜")));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static void lambda$setDownloadClick$1(DialogC6312 dialogC6312) {
-        dialogC6312.f17404.setText(AbstractC3056.m6668(-3937640323594061223L));
-        String strM6668 = AbstractC3056.m6668(-3937640345068897703L);
-        TextView textView = dialogC6312.f17402;
+    public static void lambda$setDownloadClick$1(DialogC6331 dialogC6331) {
+        dialogC6331.f17453.setText(AbstractC8405.m13972(741));
+        String strM13972 = AbstractC8405.m13972(742);
+        TextView textView = dialogC6331.f17451;
         if (textView.getVisibility() == 8) {
             textView.setVisibility(0);
         }
-        textView.setText(strM6668);
-        dialogC6312.f17398 = true;
-        dialogC6312.f17399.setVisibility(8);
-        AbstractC6154.m11561(AbstractC3056.m6668(-3937640297824257447L));
+        textView.setText(strM13972);
+        dialogC6331.f17447 = true;
+        dialogC6331.f17448.setVisibility(8);
+        AbstractC6185.m11592(AbstractC8405.m13972(743));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void lambda$setDownloadClick$2(long j, View view) {
-        DialogC6312 dialogC6312 = new DialogC6312(getContext());
-        dialogC6312.f17404.setText(AbstractC3056.m6668(-3937640508277654951L));
-        String str = AbstractC3056.m6668(-3937640383723603367L) + j;
-        TextView textView = dialogC6312.f17402;
+        DialogC6331 dialogC6331 = new DialogC6331(getContext());
+        dialogC6331.f17453.setText(AbstractC8405.m13972(739));
+        String str = AbstractC8405.m13972(740) + j;
+        TextView textView = dialogC6331.f17451;
         int i = 0;
         if (textView.getVisibility() == 8) {
             textView.setVisibility(0);
         }
         textView.setText(str);
-        dialogC6312.show();
-        C6351 c6351 = new C6351();
-        c6351.f17479 = new RunnableC3741(c6351, 9, new C5541(j));
-        c6351.f17478 = new RunnableC5540(dialogC6312, i);
-        HashMap map = C6351.f17477;
+        dialogC6331.show();
+        C6368 c6368 = new C6368();
+        c6368.f17525 = new RunnableC3742(c6368, 9, new C5542(j));
+        c6368.f17524 = new RunnableC5541(dialogC6331, i);
+        HashMap map = C6368.f17523;
         ExecutorService executorService = (ExecutorService) map.get(DownloadPluginItemView.class);
         if (executorService == null) {
-            C6352 c6352 = new C6352(1, Integer.MAX_VALUE, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue());
-            map.put(DownloadPluginItemView.class, c6352);
-            executorService = c6352;
+            C6369 c6369 = new C6369(1, Integer.MAX_VALUE, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue());
+            map.put(DownloadPluginItemView.class, c6369);
+            executorService = c6369;
         }
-        executorService.execute(c6351.f17479);
+        executorService.execute(c6368.f17525);
     }
 
     private void setDownloadCountText(int i) {
-        this.downloadCountTextView.setText(AbstractC3056.m6668(-3937640448148112807L) + i);
+        this.downloadCountTextView.setText(AbstractC8405.m13972(738) + i);
     }
 
     private void setUploadTimeText(Date date) {
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(AbstractC3056.m6668(-3937640645716608423L));
-        this.uploadTimeTextView.setText(AbstractC3056.m6668(-3937640559817262503L) + simpleDateFormat.format(date));
+        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(AbstractC8405.m13972(736));
+        this.uploadTimeTextView.setText(AbstractC8405.m13972(737) + simpleDateFormat.format(date));
     }
 
     private void showOnlinePluginView() {
@@ -113,10 +113,10 @@ public class DownloadPluginItemView extends PluginItemView {
         this.pluginInfo = pluginInfo;
         setDownloadClick(pluginVO.getCloudId());
         setPluginNameText(pluginInfo.getPluginName());
-        setAuthorText(AbstractC3056.m6668(-3937640714436085159L) + pluginInfo.getPluginAuthor());
-        setDescText(AbstractC3056.m6668(-3937640697256215975L) + pluginInfo.getPluginDesc());
-        setPluginVersionText(AbstractC3056.m6668(-3937640611356870055L) + pluginInfo.getPluginVersion());
-        setPluginIdText(AbstractC3056.m6668(-3937640594177000871L) + pluginInfo.getPluginID());
+        setAuthorText(AbstractC8405.m13973("呜喵喵呜喵呜呜呜~呜呜喵喵呜喵喵喵~呜呜呜喵喵呜呜喵~呜喵喵喵喵喵喵喵~呜呜呜喵喵呜喵呜~呜呜呜喵呜喵喵呜~喵呜喵呜呜喵呜呜") + pluginInfo.getPluginAuthor());
+        setDescText(AbstractC8405.m13973("呜喵喵呜喵呜喵喵~呜呜喵呜呜喵呜呜~呜呜呜呜呜喵呜喵~呜喵喵喵呜呜喵喵~呜呜喵呜呜呜呜喵~呜呜呜喵喵呜呜呜~喵呜喵呜呜喵呜呜") + pluginInfo.getPluginDesc());
+        setPluginVersionText(AbstractC8405.m13973("呜喵喵呜喵呜喵喵~呜呜呜呜呜呜喵喵~呜呜呜呜喵喵呜喵~呜喵喵喵呜呜呜喵~呜呜呜呜呜喵喵呜~呜呜喵喵喵喵喵喵~喵呜喵呜呜喵呜呜") + pluginInfo.getPluginVersion());
+        setPluginIdText(AbstractC8405.m13973("喵喵呜呜呜喵呜喵~喵喵呜呜喵喵喵呜~喵呜喵喵喵喵喵喵") + pluginInfo.getPluginID());
         setDownloadCountText(pluginVO.getDownloadCount());
         setUploadTimeText(pluginVO.getCreateTime());
         setOnClickListener(this);

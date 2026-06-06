@@ -1,50 +1,34 @@
 package retrofit2;
 
-/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import java.lang.annotation.Annotation;
+import java.lang.reflect.ParameterizedType;
+import java.lang.reflect.Type;
+import java.util.concurrent.CompletableFuture;
+import top.suzhelan.qstory.hook.item.C5925;
+
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5798 implements InterfaceC5794 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C5796 f15894;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f15895;
-
-    public /* synthetic */ C5798(C5796 c5796, int i) {
-        this.f15895 = i;
-        this.f15894 = c5796;
-    }
-
-    @Override // retrofit2.InterfaceC5794
-    public final void onFailure(InterfaceC5777 interfaceC5777, Throwable th) {
-        int i = this.f15895;
-        C5796 c5796 = this.f15894;
-        switch (i) {
-            case 0:
-                c5796.completeExceptionally(th);
-                break;
-            default:
-                c5796.completeExceptionally(th);
-                break;
+public final class C5798 extends AbstractC5777 {
+    @Override // retrofit2.AbstractC5777
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final InterfaceC5796 mo11168(Type type, Annotation[] annotationArr) {
+        if (AbstractC5785.m11187(type) != CompletableFuture.class) {
+            return null;
         }
-    }
-
-    @Override // retrofit2.InterfaceC5794
-    public final void onResponse(InterfaceC5777 interfaceC5777, C5754 c5754) {
-        int i = this.f15895;
-        C5796 c5796 = this.f15894;
-        switch (i) {
-            case 0:
-                if (!c5754.f15757.f17003) {
-                    c5796.completeExceptionally(new HttpException(c5754));
-                } else {
-                    c5796.complete(c5754.f15756);
-                }
-                break;
-            default:
-                c5796.complete(c5754);
-                break;
+        if (!(type instanceof ParameterizedType)) {
+            C5925.m11311("CompletableFuture return type must be parameterized as CompletableFuture<Foo> or CompletableFuture<? extends Foo>");
+            return null;
         }
+        int i = 0;
+        Type typeM11188 = AbstractC5785.m11188(0, (ParameterizedType) type);
+        if (AbstractC5785.m11187(typeM11188) != C5755.class) {
+            return new C5800(i, typeM11188);
+        }
+        if (typeM11188 instanceof ParameterizedType) {
+            return new C5800(1, AbstractC5785.m11188(0, (ParameterizedType) typeM11188));
+        }
+        C5925.m11311("Response must be parameterized as Response<Foo> or Response<? extends Foo>");
+        return null;
     }
 }

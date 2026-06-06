@@ -1,20 +1,28 @@
 package com.google.android.material.datepicker;
 
 import com.google.android.material.datepicker.CalendarConstraints;
+import java.util.ArrayList;
+import java.util.Iterator;
 
-/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3128 {
+public final class C3128 implements InterfaceC3125 {
+    @Override // com.google.android.material.datepicker.InterfaceC3125
+    public final int getId() {
+        return 1;
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public CalendarConstraints.DateValidator f10311;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public Long f10312;
-
-    static {
-        AbstractC3120.m7147(Month.m7128(1900, 0).f10264);
-        AbstractC3120.m7147(Month.m7128(2100, 11).f10264);
+    @Override // com.google.android.material.datepicker.InterfaceC3125
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final boolean mo7138(ArrayList arrayList, long j) {
+        Iterator it = arrayList.iterator();
+        while (it.hasNext()) {
+            CalendarConstraints.DateValidator dateValidator = (CalendarConstraints.DateValidator) it.next();
+            if (dateValidator != null && dateValidator.mo7091(j)) {
+                return true;
+            }
+        }
+        return false;
     }
 }

@@ -1,9 +1,9 @@
 package net.bytebuddy.description.modifier;
 
 import net.bytebuddy.description.modifier.ModifierContributor;
-import p144.C7546;
+import p144.C7547;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum Visibility implements ModifierContributor.ForType, ModifierContributor.ForMethod, ModifierContributor.ForField {
     PUBLIC(1),
@@ -14,7 +14,7 @@ public enum Visibility implements ModifierContributor.ForType, ModifierContribut
     private final int mask;
 
     /* JADX INFO: renamed from: net.bytebuddy.description.modifier.Visibility$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$net$bytebuddy$description$modifier$Visibility;
 
@@ -59,7 +59,7 @@ public enum Visibility implements ModifierContributor.ForType, ModifierContribut
         if (i == 4) {
             return this;
         }
-        C7546.m12745(visibility, "Unexpected visibility: ");
+        C7547.m12774(visibility, "Unexpected visibility: ");
         return null;
     }
 

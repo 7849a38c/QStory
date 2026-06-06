@@ -1,42 +1,27 @@
 package p181;
 
-import p112.C7325;
-import p176.AbstractC7740;
-import p205.InterfaceC7895;
+import kotlin.jvm.internal.AbstractC4395;
 
-/* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7756 implements InterfaceC7758 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float f21047;
-
-    public C7756(float f) {
-        this.f21047 = f;
-        if (f < 0.0f || f > 100.0f) {
-            AbstractC7740.m13069("The percent should be in the range of [0, 100]");
-        }
-    }
-
+public final class C7756 extends AbstractC7760 {
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof C7756) && Float.compare(this.f21047, ((C7756) obj).f21047) == 0;
+        if (!(obj instanceof C7756)) {
+            return false;
+        }
+        C7756 c7756 = (C7756) obj;
+        return AbstractC4395.m8907(this.f21049, c7756.f21049) && AbstractC4395.m8907(this.f21048, c7756.f21048) && AbstractC4395.m8907(this.f21047, c7756.f21047) && AbstractC4395.m8907(this.f21046, c7756.f21046);
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f21047);
+        return this.f21046.hashCode() + ((this.f21047.hashCode() + ((this.f21048.hashCode() + (this.f21049.hashCode() * 31)) * 31)) * 31);
     }
 
     public final String toString() {
-        return "CornerSize(size = " + this.f21047 + "%)";
-    }
-
-    @Override // p181.InterfaceC7758
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float mo13085(long j, InterfaceC7895 interfaceC7895) {
-        return (this.f21047 / 100.0f) * C7325.m12487(j);
+        return "RoundedCornerShape(topStart = " + this.f21049 + ", topEnd = " + this.f21048 + ", bottomEnd = " + this.f21047 + ", bottomStart = " + this.f21046 + ')';
     }
 }

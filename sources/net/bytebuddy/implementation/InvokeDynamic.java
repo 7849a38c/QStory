@@ -12,7 +12,7 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.annotation.AnnotationValue;
 import net.bytebuddy.description.enumeration.EnumerationDescription;
@@ -51,10 +51,10 @@ import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class InvokeDynamic implements Implementation.Composable {
@@ -65,7 +65,7 @@ public class InvokeDynamic implements Implementation.Composable {
     protected final TerminationHandler terminationHandler;
     protected final Assigner.Typing typing;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class Appender implements ByteCodeAppender {
         private final TypeDescription instrumentedType;
@@ -100,11 +100,11 @@ public class InvokeDynamic implements Implementation.Composable {
         }
 
         public int hashCode() {
-            return InvokeDynamic.this.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+            return InvokeDynamic.this.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum TerminationHandler {
         RETURNING { // from class: net.bytebuddy.implementation.InvokeDynamic.TerminationHandler.1
             @Override // net.bytebuddy.implementation.InvokeDynamic.TerminationHandler
@@ -113,7 +113,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 if (stackManipulationAssign.isValid()) {
                     return new StackManipulation.Compound(stackManipulationAssign, MethodReturn.of(methodDescription.getReturnType()));
                 }
-                C5553.m10830("Cannot return ", typeDescription, " from ", methodDescription);
+                C5554.m10887("Cannot return ", typeDescription, " from ", methodDescription);
                 return null;
             }
         },
@@ -141,18 +141,18 @@ public class InvokeDynamic implements Implementation.Composable {
         if (inDefinedShape.isInvokeBootstrap(TypeList.Explicit.of((List<? extends JavaConstant>) listWrap))) {
             return new WithImplicitTarget(inDefinedShape, listWrap, new InvocationProvider.Default(), TerminationHandler.RETURNING, Assigner.DEFAULT, Assigner.Typing.STATIC);
         }
-        C5553.m10817("Not a valid bootstrap method ", inDefinedShape, " for ", listWrap);
+        C5554.m10874("Not a valid bootstrap method ", inDefinedShape, " for ", listWrap);
         return null;
     }
 
     public static WithImplicitArguments lambda(MethodDescription.InDefinedShape inDefinedShape, TypeDefinition typeDefinition, MethodGraph.Compiler compiler) {
         if (!typeDefinition.isInterface()) {
-            C0276.m837(typeDefinition, " is not an interface type");
+            C0276.m838(typeDefinition, " is not an interface type");
             return null;
         }
         MethodList methodListFilter = compiler.compile(typeDefinition).listNodes().asMethodList().filter(ElementMatchers.isAbstract());
         if (methodListFilter.size() != 1) {
-            C5553.m10808(typeDefinition, " does not define exactly one abstract method: ", methodListFilter);
+            C5554.m10865(typeDefinition, " does not define exactly one abstract method: ", methodListFilter);
             return null;
         }
         TypeDescription.Latent latent = new TypeDescription.Latent("java.lang.invoke.LambdaMetafactory", 1, TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Object.class), new TypeDescription.Generic[0]);
@@ -186,7 +186,7 @@ public class InvokeDynamic implements Implementation.Composable {
     }
 
     public int hashCode() {
-        return this.typing.hashCode() + AbstractC2442.m4579(this.assigner, (this.terminationHandler.hashCode() + ((this.invocationProvider.hashCode() + AbstractC0053.m159(this.arguments, AbstractC2442.m4558(this.bootstrap, getClass().hashCode() * 31, 31), 31)) * 31)) * 31, 31);
+        return this.typing.hashCode() + AbstractC2442.m4589(this.assigner, (this.terminationHandler.hashCode() + ((this.invocationProvider.hashCode() + AbstractC0053.m160(this.arguments, AbstractC2442.m4568(this.bootstrap, getClass().hashCode() * 31, 31), 31)) * 31)) * 31, 31);
     }
 
     @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -198,7 +198,7 @@ public class InvokeDynamic implements Implementation.Composable {
         ArrayList arrayList = new ArrayList(iArr.length);
         for (int i : iArr) {
             if (i < 0) {
-                C5919.m11249(AbstractC6136.m11556(i, "Method parameter indices cannot be negative: "));
+                C5925.m11310(AbstractC6183.m11588(i, "Method parameter indices cannot be negative: "));
                 return null;
             }
             arrayList.add(new InvocationProvider.ArgumentProvider.ForMethodParameter(i));
@@ -302,7 +302,7 @@ public class InvokeDynamic implements Implementation.Composable {
         ArrayList arrayList = new ArrayList(typeDescriptionArr.length);
         for (TypeDescription typeDescription : typeDescriptionArr) {
             if (typeDescription.isPrimitive()) {
-                C5919.m11249(AbstractC2442.m4566("Cannot assign null to primitive type: ", typeDescription));
+                C5925.m11310(AbstractC2442.m4572("Cannot assign null to primitive type: ", typeDescription));
                 return null;
             }
             arrayList.add(new InvocationProvider.ArgumentProvider.ForNullValue(typeDescription));
@@ -350,13 +350,13 @@ public class InvokeDynamic implements Implementation.Composable {
         return new InvokeDynamic(this.bootstrap, this.arguments, this.invocationProvider.appendArguments(arrayList), this.terminationHandler, this.assigner, this.typing);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InvocationProvider {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface NameProvider {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForExplicitName implements NameProvider {
                 private final String internalName;
@@ -382,7 +382,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ForInterceptedMethod implements NameProvider {
                 INSTANCE;
 
@@ -395,10 +395,10 @@ public class InvokeDynamic implements Implementation.Composable {
             String resolve(MethodDescription methodDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ReturnTypeProvider {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForExplicitType implements ReturnTypeProvider {
                 private final TypeDescription typeDescription;
@@ -424,7 +424,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ForInterceptedMethod implements ReturnTypeProvider {
                 INSTANCE;
 
@@ -437,13 +437,13 @@ public class InvokeDynamic implements Implementation.Composable {
             TypeDescription resolve(MethodDescription methodDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Target {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Resolved {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple implements Resolved {
                     private final String internalName;
@@ -490,7 +490,7 @@ public class InvokeDynamic implements Implementation.Composable {
                     }
 
                     public int hashCode() {
-                        return this.parameterTypes.hashCode() + AbstractC2442.m4574(this.returnType, AbstractC6136.m11539(AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31), 31, this.internalName), 31);
+                        return this.parameterTypes.hashCode() + AbstractC2442.m4584(this.returnType, AbstractC6183.m11572(AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31), 31, this.internalName), 31);
                     }
                 }
 
@@ -520,10 +520,10 @@ public class InvokeDynamic implements Implementation.Composable {
 
         InvocationProvider withoutArguments();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ArgumentProvider {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForInstance implements ArgumentProvider {
                 private static final String FIELD_PREFIX = "invokeDynamic";
@@ -572,7 +572,7 @@ public class InvokeDynamic implements Implementation.Composable {
                     }
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(fieldDescription);
-                    C5553.m10824(sb, " to ", this.fieldType);
+                    C5554.m10881(sb, " to ", this.fieldType);
                     return null;
                 }
             }
@@ -581,13 +581,13 @@ public class InvokeDynamic implements Implementation.Composable {
 
             Resolved resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, Assigner.Typing typing);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Resolved {
                 StackManipulation getLoadInstruction();
 
                 List<TypeDescription> getLoadedTypes();
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple implements Resolved {
                     private final List<TypeDescription> loadedTypes;
@@ -619,7 +619,7 @@ public class InvokeDynamic implements Implementation.Composable {
                     }
 
                     public int hashCode() {
-                        return this.loadedTypes.hashCode() + AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31);
+                        return this.loadedTypes.hashCode() + AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31);
                     }
 
                     public Simple(StackManipulation stackManipulation, List<TypeDescription> list) {
@@ -629,7 +629,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ConstantPoolWrapper {
                 BOOLEAN(Boolean.TYPE, Boolean.class) { // from class: net.bytebuddy.implementation.InvokeDynamic.InvocationProvider.ArgumentProvider.ConstantPoolWrapper.1
                     @Override // net.bytebuddy.implementation.InvokeDynamic.InvocationProvider.ArgumentProvider.ConstantPoolWrapper
@@ -694,7 +694,7 @@ public class InvokeDynamic implements Implementation.Composable {
 
                 public abstract ArgumentProvider make(Object obj);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class WrappingArgumentProvider implements ArgumentProvider {
                     private final StackManipulation stackManipulation;
@@ -715,7 +715,7 @@ public class InvokeDynamic implements Implementation.Composable {
                     }
 
                     public int hashCode() {
-                        return ConstantPoolWrapper.this.hashCode() + AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31);
+                        return ConstantPoolWrapper.this.hashCode() + AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31);
                     }
 
                     @Override // net.bytebuddy.implementation.InvokeDynamic.InvocationProvider.ArgumentProvider
@@ -730,7 +730,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForBooleanConstant implements ArgumentProvider {
                 private final boolean value;
@@ -761,7 +761,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForByteConstant implements ArgumentProvider {
                 private final byte value;
@@ -792,7 +792,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForCharacterConstant implements ArgumentProvider {
                 private final char value;
@@ -823,7 +823,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForClassConstant implements ArgumentProvider {
                 private final TypeDescription typeDescription;
@@ -854,7 +854,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForDoubleConstant implements ArgumentProvider {
                 private final double value;
@@ -887,7 +887,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForEnumerationValue implements ArgumentProvider {
                 private final EnumerationDescription enumerationDescription;
@@ -918,13 +918,13 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForField implements ArgumentProvider {
                 protected final FieldLocator.Factory fieldLocatorFactory;
                 protected final String fieldName;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithExplicitType extends ForField {
                     private final TypeDescription typeDescription;
@@ -942,7 +942,7 @@ public class InvokeDynamic implements Implementation.Composable {
                         }
                         StringBuilder sb = new StringBuilder("Cannot assign ");
                         sb.append(generic);
-                        C5553.m10824(sb, " to ", this.typeDescription);
+                        C5554.m10881(sb, " to ", this.typeDescription);
                         return null;
                     }
 
@@ -984,20 +984,20 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
 
                 public int hashCode() {
-                    return this.fieldLocatorFactory.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.fieldName);
+                    return this.fieldLocatorFactory.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.fieldName);
                 }
 
                 @Override // net.bytebuddy.implementation.InvokeDynamic.InvocationProvider.ArgumentProvider
                 public Resolved resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, Assigner.Typing typing) {
                     FieldLocator.Resolution resolutionLocate = this.fieldLocatorFactory.make(typeDescription).locate(this.fieldName);
                     if (!resolutionLocate.isResolved()) {
-                        C0276.m846("Cannot find a field ", this.fieldName, " for ", typeDescription);
+                        C0276.m847("Cannot find a field ", this.fieldName, " for ", typeDescription);
                         return null;
                     }
                     if (resolutionLocate.getField().isStatic() || !methodDescription.isStatic()) {
                         return doResolve(new StackManipulation.Compound(resolutionLocate.getField().isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis(), FieldAccess.forField(resolutionLocate.getField()).read()), resolutionLocate.getField().getType(), assigner, typing);
                     }
-                    C0276.m846("Cannot access non-static ", resolutionLocate.getField(), " from ", methodDescription);
+                    C0276.m847("Cannot access non-static ", resolutionLocate.getField(), " from ", methodDescription);
                     return null;
                 }
 
@@ -1007,7 +1007,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForFloatConstant implements ArgumentProvider {
                 private final float value;
@@ -1038,7 +1038,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForIntegerConstant implements ArgumentProvider {
                 private final int value;
@@ -1069,7 +1069,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ForInterceptedMethodInstanceAndParameters implements ArgumentProvider {
                 INSTANCE;
 
@@ -1084,7 +1084,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ForInterceptedMethodParameters implements ArgumentProvider {
                 INSTANCE;
 
@@ -1099,7 +1099,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForJavaConstant implements ArgumentProvider {
                 private final ConstantValue constant;
@@ -1130,7 +1130,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForLongConstant implements ArgumentProvider {
                 private final long value;
@@ -1163,12 +1163,12 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForMethodParameter implements ArgumentProvider {
                 protected final int index;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithExplicitType extends ForMethodParameter {
                     private final TypeDescription typeDescription;
@@ -1186,7 +1186,7 @@ public class InvokeDynamic implements Implementation.Composable {
                         }
                         StringBuilder sb = new StringBuilder("Cannot assign ");
                         sb.append(generic);
-                        C5553.m10824(sb, " to ", this.typeDescription);
+                        C5554.m10881(sb, " to ", this.typeDescription);
                         return null;
                     }
 
@@ -1244,7 +1244,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForNullValue implements ArgumentProvider {
                 private final TypeDescription typeDescription;
@@ -1275,7 +1275,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForShortConstant implements ArgumentProvider {
                 private final short value;
@@ -1306,7 +1306,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForStringConstant implements ArgumentProvider {
                 private final String value;
@@ -1337,7 +1337,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForThisInstance implements ArgumentProvider {
                 private final TypeDescription typeDescription;
@@ -1360,7 +1360,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 @Override // net.bytebuddy.implementation.InvokeDynamic.InvocationProvider.ArgumentProvider
                 public Resolved resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, Assigner.Typing typing) {
                     if (methodDescription.isStatic()) {
-                        C5919.m11250(AbstractC2442.m4562("Cannot get this instance from static method: ", methodDescription));
+                        C5925.m11311(AbstractC2442.m4573("Cannot get this instance from static method: ", methodDescription));
                         return null;
                     }
                     if (typeDescription.isAssignableTo(this.typeDescription)) {
@@ -1376,14 +1376,14 @@ public class InvokeDynamic implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Default implements InvocationProvider {
             private final List<ArgumentProvider> argumentProviders;
             private final NameProvider nameProvider;
             private final ReturnTypeProvider returnTypeProvider;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Target implements Target {
                 private final List<ArgumentProvider> argumentProviders;
@@ -1410,7 +1410,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 }
 
                 public int hashCode() {
-                    return this.instrumentedMethod.hashCode() + AbstractC0053.m159(this.argumentProviders, AbstractC2442.m4574(this.returnType, AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.internalName), 31), 31);
+                    return this.instrumentedMethod.hashCode() + AbstractC0053.m160(this.argumentProviders, AbstractC2442.m4584(this.returnType, AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.internalName), 31), 31);
                 }
 
                 @Override // net.bytebuddy.implementation.InvokeDynamic.InvocationProvider.Target
@@ -1495,7 +1495,7 @@ public class InvokeDynamic implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class WithImplicitArguments extends AbstractDelegator {
         public WithImplicitArguments(MethodDescription.InDefinedShape inDefinedShape, List<? extends JavaConstant> list, InvocationProvider invocationProvider, TerminationHandler terminationHandler, Assigner assigner, Assigner.Typing typing) {
             super(inDefinedShape, list, invocationProvider, terminationHandler, assigner, typing);
@@ -1661,10 +1661,10 @@ public class InvokeDynamic implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class WithImplicitType extends AbstractDelegator {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfArgument extends WithImplicitType {
             private final int index;
 
@@ -1684,7 +1684,7 @@ public class InvokeDynamic implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfField extends WithImplicitType {
             private final FieldLocator.Factory fieldLocatorFactory;
             private final String fieldName;
@@ -1706,7 +1706,7 @@ public class InvokeDynamic implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfInstance extends WithImplicitType {
             private final InvocationProvider.ArgumentProvider argumentProvider;
             private final Object value;
@@ -1722,7 +1722,7 @@ public class InvokeDynamic implements Implementation.Composable {
                 if (typeDescription.asBoxed().isInstance(this.value)) {
                     return new InvokeDynamic(this.bootstrap, this.arguments, this.invocationProvider.appendArgument(new InvocationProvider.ArgumentProvider.ForInstance(this.value, typeDescription)), this.terminationHandler, this.assigner, this.typing);
                 }
-                C2308.m4345(this.value, " is not of type ", typeDescription);
+                C2308.m4355(this.value, " is not of type ", typeDescription);
                 return null;
             }
 
@@ -1893,7 +1893,7 @@ public class InvokeDynamic implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractDelegator extends InvokeDynamic {
         public AbstractDelegator(MethodDescription.InDefinedShape inDefinedShape, List<? extends JavaConstant> list, InvocationProvider invocationProvider, TerminationHandler terminationHandler, Assigner assigner, Assigner.Typing typing) {
             super(inDefinedShape, list, invocationProvider, terminationHandler, assigner, typing);
@@ -2057,7 +2057,7 @@ public class InvokeDynamic implements Implementation.Composable {
         return new Implementation.Compound.Composable(new InvokeDynamic(this.bootstrap, this.arguments, this.invocationProvider, TerminationHandler.DROPPING, this.assigner, this.typing), composable);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class WithImplicitTarget extends WithImplicitArguments {
         public WithImplicitTarget(MethodDescription.InDefinedShape inDefinedShape, List<? extends JavaConstant> list, InvocationProvider invocationProvider, TerminationHandler terminationHandler, Assigner assigner, Assigner.Typing typing) {
             super(inDefinedShape, list, invocationProvider, terminationHandler, assigner, typing);
@@ -2132,7 +2132,7 @@ public class InvokeDynamic implements Implementation.Composable {
         if (i >= 0) {
             return new WithImplicitType.OfArgument(this.bootstrap, this.arguments, this.invocationProvider, this.terminationHandler, this.assigner, this.typing, i);
         }
-        C5919.m11249(AbstractC6136.m11556(i, "Method parameter indices cannot be negative: "));
+        C5925.m11310(AbstractC6183.m11588(i, "Method parameter indices cannot be negative: "));
         return null;
     }
 

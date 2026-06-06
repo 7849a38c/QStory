@@ -3,16 +3,16 @@ package bsh;
 import androidx.activity.AbstractC0053;
 import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class SimpleNode implements InterfaceC2618, Serializable {
+class SimpleNode implements InterfaceC2619, Serializable {
     private static final long serialVersionUID = 1;
-    protected InterfaceC2618[] children;
+    protected InterfaceC2619[] children;
     Token firstToken;
     protected int id;
     Token lastToken;
-    protected InterfaceC2618 parent;
-    protected C2613 parser;
+    protected InterfaceC2619 parent;
+    protected C2614 parser;
     private String sourceFile;
     private int cursor = 0;
     private int lastRet = -1;
@@ -22,21 +22,21 @@ class SimpleNode implements InterfaceC2618, Serializable {
     }
 
     @Override // java.util.ListIterator
-    public void add(InterfaceC2618 interfaceC2618) {
-        InterfaceC2618[] interfaceC2618Arr = new InterfaceC2618[jjtGetNumChildren() + 1];
-        System.arraycopy(this.children, 0, interfaceC2618Arr, 0, this.cursor);
-        InterfaceC2618[] interfaceC2618Arr2 = this.children;
+    public void add(InterfaceC2619 interfaceC2619) {
+        InterfaceC2619[] interfaceC2619Arr = new InterfaceC2619[jjtGetNumChildren() + 1];
+        System.arraycopy(this.children, 0, interfaceC2619Arr, 0, this.cursor);
+        InterfaceC2619[] interfaceC2619Arr2 = this.children;
         int i = this.cursor;
-        System.arraycopy(interfaceC2618Arr2, i, interfaceC2618Arr, i + 1, (r0 - i) - 1);
-        this.children = interfaceC2618Arr;
+        System.arraycopy(interfaceC2619Arr2, i, interfaceC2619Arr, i + 1, (r0 - i) - 1);
+        this.children = interfaceC2619Arr;
         int i2 = this.cursor;
         this.cursor = i2 + 1;
-        interfaceC2618Arr[i2] = interfaceC2618;
+        interfaceC2619Arr[i2] = interfaceC2619;
         this.lastRet = -1;
-        interfaceC2618.jjtSetParent(this);
+        interfaceC2619.jjtSetParent(this);
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public void dump(String str) {
         System.out.println(toString(str));
         if (this.children == null) {
@@ -44,19 +44,19 @@ class SimpleNode implements InterfaceC2618, Serializable {
         }
         int i = 0;
         while (true) {
-            InterfaceC2618[] interfaceC2618Arr = this.children;
-            if (i >= interfaceC2618Arr.length) {
+            InterfaceC2619[] interfaceC2619Arr = this.children;
+            if (i >= interfaceC2619Arr.length) {
                 return;
             }
-            InterfaceC2618 interfaceC2618 = interfaceC2618Arr[i];
-            if (interfaceC2618 != null) {
-                interfaceC2618.dump(str + " ");
+            InterfaceC2619 interfaceC2619 = interfaceC2619Arr[i];
+            if (interfaceC2619 != null) {
+                interfaceC2619.dump(str + " ");
             }
             i++;
         }
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) {
         throw new InterpreterError("Unimplemented or inappropriate for ".concat(getClass().getName()));
     }
@@ -65,22 +65,22 @@ class SimpleNode implements InterfaceC2618, Serializable {
         return this.id;
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public int getLineNumber() {
         return this.firstToken.beginLine;
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public String getSourceFile() {
         String str = this.sourceFile;
         if (str != null) {
             return str;
         }
-        InterfaceC2618 interfaceC2618 = this.parent;
-        return interfaceC2618 != null ? interfaceC2618.getSourceFile() : "<unknown file>";
+        InterfaceC2619 interfaceC2619 = this.parent;
+        return interfaceC2619 != null ? interfaceC2619.getSourceFile() : "<unknown file>";
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public String getText() {
         Token token;
         StringBuilder sb = new StringBuilder();
@@ -108,58 +108,58 @@ class SimpleNode implements InterfaceC2618, Serializable {
         return this.cursor > 0;
     }
 
-    @Override // bsh.InterfaceC2618
-    public void jjtAddChild(InterfaceC2618 interfaceC2618, int i) {
-        InterfaceC2618[] interfaceC2618Arr = this.children;
-        if (interfaceC2618Arr == null) {
-            this.children = new InterfaceC2618[i + 1];
-        } else if (i >= interfaceC2618Arr.length) {
-            InterfaceC2618[] interfaceC2618Arr2 = new InterfaceC2618[i + 1];
-            System.arraycopy(interfaceC2618Arr, 0, interfaceC2618Arr2, 0, interfaceC2618Arr.length);
-            this.children = interfaceC2618Arr2;
+    @Override // bsh.InterfaceC2619
+    public void jjtAddChild(InterfaceC2619 interfaceC2619, int i) {
+        InterfaceC2619[] interfaceC2619Arr = this.children;
+        if (interfaceC2619Arr == null) {
+            this.children = new InterfaceC2619[i + 1];
+        } else if (i >= interfaceC2619Arr.length) {
+            InterfaceC2619[] interfaceC2619Arr2 = new InterfaceC2619[i + 1];
+            System.arraycopy(interfaceC2619Arr, 0, interfaceC2619Arr2, 0, interfaceC2619Arr.length);
+            this.children = interfaceC2619Arr2;
         }
-        this.children[i] = interfaceC2618;
+        this.children[i] = interfaceC2619;
     }
 
-    @Override // bsh.InterfaceC2618
-    public InterfaceC2618 jjtGetChild(int i) {
+    @Override // bsh.InterfaceC2619
+    public InterfaceC2619 jjtGetChild(int i) {
         return this.children[i];
     }
 
-    @Override // bsh.InterfaceC2618
-    public InterfaceC2618[] jjtGetChildren() {
+    @Override // bsh.InterfaceC2619
+    public InterfaceC2619[] jjtGetChildren() {
         if (this.children == null) {
-            this.children = new InterfaceC2618[0];
+            this.children = new InterfaceC2619[0];
         }
         return this.children;
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public int jjtGetNumChildren() {
         return jjtGetChildren().length;
     }
 
-    @Override // bsh.InterfaceC2618
-    public InterfaceC2618 jjtGetParent() {
+    @Override // bsh.InterfaceC2619
+    public InterfaceC2619 jjtGetParent() {
         return this.parent;
     }
 
-    @Override // bsh.InterfaceC2618
-    public void jjtSetParent(InterfaceC2618 interfaceC2618) {
-        this.parent = interfaceC2618;
+    @Override // bsh.InterfaceC2619
+    public void jjtSetParent(InterfaceC2619 interfaceC2619) {
+        this.parent = interfaceC2619;
     }
 
     @Override // java.util.ListIterator, java.util.Iterator
-    public InterfaceC2618 next() {
+    public InterfaceC2619 next() {
         if (!hasNext()) {
-            C2632.m5291();
+            C2633.m5336();
             return null;
         }
-        InterfaceC2618[] interfaceC2618Arr = this.children;
+        InterfaceC2619[] interfaceC2619Arr = this.children;
         int i = this.cursor;
         this.cursor = i + 1;
         this.lastRet = i;
-        return interfaceC2618Arr[i];
+        return interfaceC2619Arr[i];
     }
 
     @Override // java.util.ListIterator
@@ -168,16 +168,16 @@ class SimpleNode implements InterfaceC2618, Serializable {
     }
 
     @Override // java.util.ListIterator
-    public InterfaceC2618 previous() {
+    public InterfaceC2619 previous() {
         if (!hasPrevious()) {
-            C2632.m5291();
+            C2633.m5336();
             return null;
         }
-        InterfaceC2618[] interfaceC2618Arr = this.children;
+        InterfaceC2619[] interfaceC2619Arr = this.children;
         int i = this.cursor - 1;
         this.cursor = i;
         this.lastRet = i;
-        return interfaceC2618Arr[i];
+        return interfaceC2619Arr[i];
     }
 
     @Override // java.util.ListIterator
@@ -189,51 +189,51 @@ class SimpleNode implements InterfaceC2618, Serializable {
     public void remove() {
         int i = this.lastRet;
         if (i < 0) {
-            C2632.m5296();
+            C2633.m5341();
             return;
         }
         this.cursor = i;
-        InterfaceC2618[] interfaceC2618Arr = this.children;
-        int length = interfaceC2618Arr.length - 1;
-        InterfaceC2618[] interfaceC2618Arr2 = new InterfaceC2618[length];
-        System.arraycopy(interfaceC2618Arr, 0, interfaceC2618Arr2, 0, i);
-        InterfaceC2618[] interfaceC2618Arr3 = this.children;
+        InterfaceC2619[] interfaceC2619Arr = this.children;
+        int length = interfaceC2619Arr.length - 1;
+        InterfaceC2619[] interfaceC2619Arr2 = new InterfaceC2619[length];
+        System.arraycopy(interfaceC2619Arr, 0, interfaceC2619Arr2, 0, i);
+        InterfaceC2619[] interfaceC2619Arr3 = this.children;
         int i2 = this.cursor;
-        System.arraycopy(interfaceC2618Arr3, i2 + 1, interfaceC2618Arr2, i2, length - i2);
-        this.children = interfaceC2618Arr2;
+        System.arraycopy(interfaceC2619Arr3, i2 + 1, interfaceC2619Arr2, i2, length - i2);
+        this.children = interfaceC2619Arr2;
         this.lastRet = -1;
     }
 
     @Override // java.util.ListIterator
-    public void set(InterfaceC2618 interfaceC2618) {
+    public void set(InterfaceC2619 interfaceC2619) {
         int i = this.lastRet;
         if (i >= 0) {
-            this.children[i] = interfaceC2618;
+            this.children[i] = interfaceC2619;
         } else {
-            C2632.m5296();
+            C2633.m5341();
         }
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public void setSourceFile(String str) {
         this.sourceFile = str;
     }
 
     public String toString(String str) {
-        StringBuilder sbM149 = AbstractC0053.m149(str);
-        sbM149.append(toString());
-        return sbM149.toString();
+        StringBuilder sbM140 = AbstractC0053.m140(str);
+        sbM140.append(toString());
+        return sbM140.toString();
     }
 
     public String toString() {
-        return InterfaceC2664.f7974[this.id];
+        return InterfaceC2665.f7976[this.id];
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public void jjtClose() {
     }
 
-    @Override // bsh.InterfaceC2618
+    @Override // bsh.InterfaceC2619
     public void jjtOpen() {
     }
 }

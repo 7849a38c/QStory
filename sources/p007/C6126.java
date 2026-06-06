@@ -1,20 +1,46 @@
 package p007;
 
-import com.bumptech.glide.AbstractC3056;
-import p315.C8671;
+import java.io.IOException;
+import kotlin.text.AbstractC5139;
+import okhttp3.Protocol;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世兰子哲苏楪.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6126 extends C8671 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6144 f16705;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C6126(C6144 c6144) {
-        super(c6144.f16749);
-        AbstractC3056.m6668(-3937690467337242023L);
-        this.f16705 = c6144;
+public final class C6126 {
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static Protocol m11516(String str) throws IOException {
+        str.getClass();
+        Protocol protocol = Protocol.HTTP_1_0;
+        if (str.equals(protocol.protocol)) {
+            return protocol;
+        }
+        Protocol protocol2 = Protocol.HTTP_1_1;
+        if (str.equals(protocol2.protocol)) {
+            return protocol2;
+        }
+        Protocol protocol3 = Protocol.H2_PRIOR_KNOWLEDGE;
+        if (str.equals(protocol3.protocol)) {
+            return protocol3;
+        }
+        Protocol protocol4 = Protocol.HTTP_2;
+        if (str.equals(protocol4.protocol)) {
+            return protocol4;
+        }
+        Protocol protocol5 = Protocol.SPDY_3;
+        if (str.equals(protocol5.protocol)) {
+            return protocol5;
+        }
+        Protocol protocol6 = Protocol.QUIC;
+        if (str.equals(protocol6.protocol)) {
+            return protocol6;
+        }
+        Protocol protocol7 = Protocol.HTTP_3;
+        if (AbstractC5139.m10139(str, protocol7.protocol, false)) {
+            return protocol7;
+        }
+        C5925.m11307("Unexpected protocol: ".concat(str));
+        return null;
     }
 }

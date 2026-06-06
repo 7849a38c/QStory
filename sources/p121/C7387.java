@@ -1,26 +1,35 @@
 package p121;
 
-import java.util.List;
-import kotlin.collections.EmptyList;
-import p007.AbstractC6136;
-import p207.AbstractC7913;
+import androidx.activity.AbstractC0053;
+import p052.InterfaceC6558;
 
-/* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7387 {
+public final class C7387 extends AbstractC7389 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final InterfaceC6558 f20030;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final int f20031;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7387 f20038 = new C7387(EmptyList.INSTANCE);
+    public final String f20032;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List f20039;
-
-    public C7387(List list) {
-        this.f20039 = list;
+    public C7387(Object obj, String str, int i, InterfaceC6558 interfaceC6558) {
+        super(obj);
+        this.f20032 = str;
+        this.f20031 = i;
+        this.f20030 = interfaceC6558;
     }
 
     public final String toString() {
-        return AbstractC6136.m11558(')', "TextContextMenuData(components=", AbstractC7913.m13383(this.f20039, "\n\t", null, 56));
+        StringBuilder sb = new StringBuilder("TextContextMenuItem(key=");
+        sb.append(this.f20035);
+        sb.append(", label=\"");
+        sb.append(this.f20032);
+        sb.append("\", leadingIcon=");
+        return AbstractC0053.m156(sb, this.f20031, ')');
     }
 }

@@ -1,23 +1,39 @@
 package p270;
 
-import com.google.gson.AbstractC3250;
-import com.google.gson.C3252;
-import com.google.gson.InterfaceC3248;
+import com.google.gson.AbstractC3251;
 import java.sql.Timestamp;
 import java.util.Date;
-import p260.C8245;
+import p259.C8244;
+import p259.C8245;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子兰苏世.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子兰苏世.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C8273 implements InterfaceC3248 {
-    @Override // com.google.gson.InterfaceC3248
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final AbstractC3250 mo7334(C3252 c3252, C8245 c8245) {
-        if (c8245.f22816 != Timestamp.class) {
-            return null;
+public final class C8273 extends AbstractC3251 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C8274 f22896 = new C8274();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final AbstractC3251 f22897;
+
+    public C8273(AbstractC3251 abstractC3251) {
+        this.f22897 = abstractC3251;
+    }
+
+    @Override // com.google.gson.AbstractC3251
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final void mo7322(C8244 c8244, Object obj) {
+        this.f22897.mo7322(c8244, (Timestamp) obj);
+    }
+
+    @Override // com.google.gson.AbstractC3251
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Object mo7323(C8245 c8245) {
+        Date date = (Date) this.f22897.mo7323(c8245);
+        if (date != null) {
+            return new Timestamp(date.getTime());
         }
-        c3252.getClass();
-        return new C8272(c3252.m7353(new C8245(Date.class)));
+        return null;
     }
 }

@@ -1,12 +1,12 @@
 package androidx.collection;
 
 import java.util.Arrays;
-import kotlin.collections.AbstractC4346;
-import p187.AbstractC7771;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.collections.AbstractC4347;
+import p187.AbstractC7772;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0254 {
 
@@ -26,13 +26,13 @@ public final class C0254 {
     public long[] f928 = AbstractC0264.f952;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public Object[] f927 = AbstractC7771.f21082;
+    public Object[] f927 = AbstractC7772.f21079;
 
     public C0254(int i) {
         if (i >= 0) {
-            m812(AbstractC0290.m882(i));
+            m813(AbstractC0290.m883(i));
         } else {
-            C5919.m11249("Capacity must be a positive value.");
+            C5925.m11310("Capacity must be a positive value.");
             throw null;
         }
     }
@@ -101,14 +101,14 @@ public final class C0254 {
             r14 = r3[r13]
             r13 = r5[r13]
             if (r13 != 0) goto L5e
-            java.lang.Object r13 = r1.m813(r14)
+            java.lang.Object r13 = r1.m814(r14)
             if (r13 != 0) goto L5d
-            boolean r13 = r1.m815(r14)
+            boolean r13 = r1.m816(r14)
             if (r13 != 0) goto L69
         L5d:
             return r4
         L5e:
-            java.lang.Object r14 = r1.m813(r14)
+            java.lang.Object r14 = r1.m814(r14)
             boolean r13 = r13.equals(r14)
             if (r13 != 0) goto L69
             return r4
@@ -235,7 +235,7 @@ public final class C0254 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object m811(long r15) {
+    public final java.lang.Object m812(long r15) {
         /*
             r14 = this;
             int r0 = java.lang.Long.hashCode(r15)
@@ -339,13 +339,13 @@ public final class C0254 {
             r0 = r0 & r2
             goto L13
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m811(long):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m812(long):java.lang.Object");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m812(int i) {
+    public final void m813(int i) {
         long[] jArr;
-        int iMax = i > 0 ? Math.max(7, AbstractC0290.m883(i)) : 0;
+        int iMax = i > 0 ? Math.max(7, AbstractC0290.m884(i)) : 0;
         this.f926 = iMax;
         if (iMax == 0) {
             jArr = AbstractC0290.f1007;
@@ -359,7 +359,7 @@ public final class C0254 {
         int i3 = iMax >> 3;
         long j = 255 << ((iMax & 7) << 3);
         jArr[i3] = (jArr[i3] & (~j)) | j;
-        this.f924 = AbstractC0290.m885(this.f926) - this.f925;
+        this.f924 = AbstractC0290.m886(this.f926) - this.f925;
         this.f928 = new long[iMax];
         this.f927 = new Object[iMax];
     }
@@ -377,7 +377,7 @@ public final class C0254 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object m813(long r15) {
+    public final java.lang.Object m814(long r15) {
         /*
             r14 = this;
             int r0 = java.lang.Long.hashCode(r15)
@@ -457,11 +457,11 @@ public final class C0254 {
             r0 = r0 & r2
             goto L13
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m813(long):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m814(long):java.lang.Object");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int m814(int i) {
+    public final int m815(int i) {
         int i2 = this.f926;
         int i3 = i & i2;
         int i4 = 0;
@@ -492,7 +492,7 @@ public final class C0254 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m815(long r18) {
+    public final boolean m816(long r18) {
         /*
             r17 = this;
             r0 = r17
@@ -572,23 +572,23 @@ public final class C0254 {
             r1 = r1 & r3
             goto L16
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m815(long):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m816(long):boolean");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m816() {
+    public final void m817() {
         this.f925 = 0;
         long[] jArr = this.f929;
         if (jArr != AbstractC0290.f1007) {
-            AbstractC4346.m8865(-9187201950435737472L, jArr);
+            AbstractC4347.m8833(-9187201950435737472L, jArr);
             long[] jArr2 = this.f929;
             int i = this.f926;
             int i2 = i >> 3;
             long j = 255 << ((i & 7) << 3);
             jArr2[i2] = (jArr2[i2] & (~j)) | j;
         }
-        AbstractC4346.m8861(0, this.f926, null, this.f927);
-        this.f924 = AbstractC0290.m885(this.f926) - this.f925;
+        AbstractC4347.m8834(0, this.f926, null, this.f927);
+        this.f924 = AbstractC0290.m886(this.f926) - this.f925;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:10:0x006c, code lost:
@@ -601,7 +601,7 @@ public final class C0254 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:12:0x0079, code lost:
     
-        r1 = m814(r3);
+        r1 = m815(r3);
      */
     /* JADX WARN: Code restructure failed: missing block: B:13:0x0081, code lost:
     
@@ -664,7 +664,7 @@ public final class C0254 {
         r27 = r12;
         r11 = r13;
         r8 = 7;
-        r6 = kotlin.collections.AbstractC4346.m8847(r1);
+        r6 = kotlin.collections.AbstractC4347.m8827(r1);
         r7 = r6 - 1;
         r12 = 72057594037927935L;
         r1[r7] = (r1[r7] & 72057594037927935L) | (-72057594037927936L);
@@ -698,7 +698,7 @@ public final class C0254 {
         r9 = java.lang.Long.hashCode(r4[r6]) * r19;
         r9 = r9 ^ (r9 << 16);
         r10 = r9 >>> 7;
-        r15 = m814(r10);
+        r15 = m815(r10);
         r10 = r10 & r2;
         r28 = r8;
      */
@@ -768,7 +768,7 @@ public final class C0254 {
     /* JADX WARN: Code restructure failed: missing block: B:40:0x01e8, code lost:
     
         r18 = r11;
-        r38.f924 = androidx.collection.AbstractC0290.m885(r38.f926) - r38.f925;
+        r38.f924 = androidx.collection.AbstractC0290.m886(r38.f926) - r38.f925;
      */
     /* JADX WARN: Code restructure failed: missing block: B:41:0x01f9, code lost:
     
@@ -783,12 +783,12 @@ public final class C0254 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:43:0x0207, code lost:
     
-        r1 = androidx.collection.AbstractC0290.m884(r38.f926);
+        r1 = androidx.collection.AbstractC0290.m885(r38.f926);
         r2 = r38.f929;
         r4 = r38.f928;
         r5 = r38.f927;
         r6 = r38.f926;
-        m812(r1);
+        m813(r1);
         r1 = r38.f929;
         r7 = r38.f928;
         r8 = r38.f927;
@@ -808,7 +808,7 @@ public final class C0254 {
         r11 = r4[r10];
         r13 = java.lang.Long.hashCode(r11) * r19;
         r13 = r13 ^ (r13 << 16);
-        r14 = m814(r13 >>> 7);
+        r14 = m815(r13 >>> 7);
         r16 = r1;
         r15 = r2;
         r1 = r13 & 127;
@@ -833,7 +833,7 @@ public final class C0254 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:50:0x027a, code lost:
     
-        r1 = m814(r3);
+        r1 = m815(r3);
      */
     /* JADX WARN: Code restructure failed: missing block: B:51:0x027e, code lost:
     
@@ -866,11 +866,11 @@ public final class C0254 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m817(java.lang.Object r39, long r40) {
+    public final void m818(java.lang.Object r39, long r40) {
         /*
             Method dump skipped, instruction units count: 715
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m817(java.lang.Object, long):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0254.m818(java.lang.Object, long):void");
     }
 }

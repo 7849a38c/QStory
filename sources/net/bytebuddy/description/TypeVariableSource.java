@@ -1,6 +1,6 @@
 package net.bytebuddy.description;
 
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import net.bytebuddy.description.ModifierReviewable;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.description.type.TypeDescription;
@@ -8,16 +8,16 @@ import net.bytebuddy.description.type.TypeList;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface TypeVariableSource extends ModifierReviewable.OfAbstraction {
 
     @AlwaysNull
     public static final TypeVariableSource UNDEFINED = null;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements TypeVariableSource {
         @Override // net.bytebuddy.description.TypeVariableSource
         public TypeDescription.Generic findExpectedVariable(String str) {
@@ -25,7 +25,7 @@ public interface TypeVariableSource extends ModifierReviewable.OfAbstraction {
             if (genericFindVariable != null) {
                 return genericFindVariable;
             }
-            C4210.m8613(toSafeString(), AbstractC6136.m11550("Cannot resolve ", str, " from "));
+            C4211.m8603(toSafeString(), AbstractC6183.m11585("Cannot resolve ", str, " from "));
             return null;
         }
 
@@ -59,13 +59,13 @@ public interface TypeVariableSource extends ModifierReviewable.OfAbstraction {
 
     boolean isInferrable();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Visitor<T> {
         T onMethod(MethodDescription.InDefinedShape inDefinedShape);
 
         T onType(TypeDescription typeDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements Visitor<TypeVariableSource> {
             INSTANCE;
 

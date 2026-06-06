@@ -5,9 +5,9 @@ import java.io.Serializable;
 import java.util.Comparator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class DefaultFileComparator extends AbstractC5627 implements Serializable {
+public class DefaultFileComparator extends AbstractC5628 implements Serializable {
     public static final Comparator<File> DEFAULT_COMPARATOR;
     public static final Comparator<File> DEFAULT_REVERSE;
     private static final long serialVersionUID = 3260141861365313518L;
@@ -18,17 +18,17 @@ public class DefaultFileComparator extends AbstractC5627 implements Serializable
         DEFAULT_REVERSE = new ReverseFileComparator(defaultFileComparator);
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public /* bridge */ /* synthetic */ List sort(List list) {
         return super.sort((List<File>) list);
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public /* bridge */ /* synthetic */ String toString() {
         return super.toString();
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public /* bridge */ /* synthetic */ File[] sort(File[] fileArr) {
         return super.sort(fileArr);
     }

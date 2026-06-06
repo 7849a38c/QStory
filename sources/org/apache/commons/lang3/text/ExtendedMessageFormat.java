@@ -1,7 +1,7 @@
 package org.apache.commons.lang3.text;
 
-import bsh.C2641;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2642;
+import com.alibaba.fastjson2.C2942;
 import java.text.Format;
 import java.text.MessageFormat;
 import java.text.ParsePosition;
@@ -10,11 +10,11 @@ import java.util.Collection;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Objects;
-import org.apache.commons.lang3.AbstractC5692;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import org.apache.commons.lang3.AbstractC5693;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Deprecated
 public class ExtendedMessageFormat extends MessageFormat {
@@ -30,7 +30,7 @@ public class ExtendedMessageFormat extends MessageFormat {
 
     public ExtendedMessageFormat(String str, Locale locale, Map<String, Object> map) {
         super("");
-        int i = AbstractC5692.f15626;
+        int i = AbstractC5693.f15626;
         setLocale(locale == null ? Locale.getDefault() : locale);
         this.registry = map;
         applyPattern(str);
@@ -54,7 +54,7 @@ public class ExtendedMessageFormat extends MessageFormat {
             }
             next(parsePosition);
         }
-        C5919.m11249(AbstractC6136.m11556(index, "Unterminated quoted string at position "));
+        C5925.m11310(AbstractC6183.m11588(index, "Unterminated quoted string at position "));
         return null;
     }
 
@@ -62,7 +62,7 @@ public class ExtendedMessageFormat extends MessageFormat {
         if (collection == null || collection.isEmpty()) {
             return false;
         }
-        return collection.stream().anyMatch(new C2641(5));
+        return collection.stream().anyMatch(new C2642(5));
     }
 
     private Format getFormat(String str) {
@@ -74,7 +74,7 @@ public class ExtendedMessageFormat extends MessageFormat {
                 str = strTrim;
             }
             if (this.registry.get(str) != null) {
-                C2941.m6336();
+                C2942.m6394();
             }
         }
         return null;
@@ -137,7 +137,7 @@ public class ExtendedMessageFormat extends MessageFormat {
             }
             next(parsePosition);
         }
-        C5919.m11249(AbstractC6136.m11556(index, "Unterminated format element at position "));
+        C5925.m11310(AbstractC6183.m11588(index, "Unterminated format element at position "));
         return null;
     }
 
@@ -196,15 +196,15 @@ public class ExtendedMessageFormat extends MessageFormat {
             if (r3 == 0) goto L74
             java.lang.String r8 = "Invalid format argument index at position "
             java.lang.String r1 = ": "
-            java.lang.StringBuilder r8 = androidx.activity.AbstractC0053.m148(r0, r8, r1)
+            java.lang.StringBuilder r8 = androidx.activity.AbstractC0053.m150(r0, r8, r1)
             int r10 = r10.getIndex()
             java.lang.String r9 = r9.substring(r0, r10)
-            io.ktor.util.C4210.m8613(r9, r8)
+            io.ktor.util.C4211.m8603(r9, r8)
             return r2
         L74:
             java.lang.String r8 = "Unterminated format element at position "
-            java.lang.String r8 = p007.AbstractC6136.m11556(r0, r8)
-            top.suzhelan.qstory.hook.item.C5919.m11249(r8)
+            java.lang.String r8 = p009.AbstractC6183.m11588(r0, r8)
+            top.suzhelan.qstory.hook.item.C5925.m11310(r8)
             return r2
         */
         throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.lang3.text.ExtendedMessageFormat.readArgumentIndex(java.lang.String, java.text.ParsePosition):int");
@@ -213,13 +213,13 @@ public class ExtendedMessageFormat extends MessageFormat {
     private void seekNonWs(String str, ParsePosition parsePosition) {
         char[] charArray = str.toCharArray();
         do {
-            C5641 c5641 = AbstractC5647.f15541;
+            C5642 c5642 = AbstractC5648.f15541;
             int index = parsePosition.getIndex();
-            c5641.getClass();
+            c5642.getClass();
             int length = charArray.length;
-            int iMo10975 = c5641.mo10975(index, charArray);
-            parsePosition.setIndex(parsePosition.getIndex() + iMo10975);
-            if (iMo10975 <= 0) {
+            int iMo11032 = c5642.mo11032(index, charArray);
+            parsePosition.setIndex(parsePosition.getIndex() + iMo11032);
+            if (iMo11032 <= 0) {
                 return;
             }
         } while (parsePosition.getIndex() < str.length());
@@ -266,13 +266,13 @@ public class ExtendedMessageFormat extends MessageFormat {
                     arrayList.add(format);
                     arrayList2.add(format != null ? formatDescription : null);
                     if (arrayList.size() != i2) {
-                        C5919.m11249("The validated expression is false");
+                        C5925.m11310("The validated expression is false");
                         return;
                     } else if (arrayList2.size() != i2) {
-                        C5919.m11249("The validated expression is false");
+                        C5925.m11310("The validated expression is false");
                         return;
                     } else if (charArray[parsePosition.getIndex()] != '}') {
-                        C5919.m11249(AbstractC6136.m11556(index, "Unreadable format element at position "));
+                        C5925.m11310(AbstractC6183.m11588(index, "Unreadable format element at position "));
                         return;
                     }
                 }

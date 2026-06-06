@@ -2,9 +2,9 @@ package com.android.dx.rop.code;
 
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.util.Hex;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SourcePosition {
     public static final SourcePosition NO_INFO = new SourcePosition(null, -1, -1);
@@ -14,11 +14,11 @@ public final class SourcePosition {
 
     public SourcePosition(CstString cstString, int i, int i2) {
         if (i < -1) {
-            C5919.m11249("address < -1");
+            C5925.m11310("address < -1");
             throw null;
         }
         if (i2 < -1) {
-            C5919.m11249("line < -1");
+            C5925.m11310("line < -1");
             throw null;
         }
         this.sourceFile = cstString;

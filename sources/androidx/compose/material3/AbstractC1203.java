@@ -3,12 +3,12 @@ package androidx.compose.material3;
 import androidx.compose.material3.tokens.ShapeKeyTokens;
 
 /* JADX INFO: renamed from: androidx.compose.material3.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class AbstractC1203 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f3454;
+    public static final /* synthetic */ int[] f3455;
 
     static {
         int[] iArr = new int[ShapeKeyTokens.values().length];
@@ -72,6 +72,6 @@ public abstract /* synthetic */ class AbstractC1203 {
             iArr[ShapeKeyTokens.CornerLargeStart.ordinal()] = 15;
         } catch (NoSuchFieldError unused15) {
         }
-        f3454 = iArr;
+        f3455 = iArr;
     }
 }

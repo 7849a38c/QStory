@@ -1,17 +1,17 @@
 package com.android.dx.command.annotool;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.lang.annotation.ElementType;
 import java.util.AbstractCollection;
 import java.util.EnumSet;
 import java.util.Locale;
 import net.bytebuddy.pool.TypePool;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Main {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Arguments {
         String aclass;
         String[] files;
@@ -74,7 +74,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum PrintType {
         CLASS,
         INNERCLASS,
@@ -92,11 +92,11 @@ public class Main {
             new AnnotationLister(arguments).process();
         } catch (InvalidArgumentException e) {
             System.err.println(e.getMessage());
-            C2632.m5294("usage");
+            C2633.m5339("usage");
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class InvalidArgumentException extends Exception {
         public InvalidArgumentException() {
         }

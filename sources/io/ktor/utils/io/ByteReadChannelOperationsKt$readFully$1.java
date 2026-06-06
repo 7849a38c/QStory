@@ -1,13 +1,13 @@
 package io.ktor.utils.io;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.ktor.utils.io.ByteReadChannelOperationsKt", f = "ByteReadChannelOperations.kt", l = {468}, m = "readFully")
+@InterfaceC6862(c = "io.ktor.utils.io.ByteReadChannelOperationsKt", f = "ByteReadChannelOperations.kt", l = {468}, m = "readFully")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class ByteReadChannelOperationsKt$readFully$1 extends ContinuationImpl {
     int I$0;
@@ -17,8 +17,8 @@ final class ByteReadChannelOperationsKt$readFully$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public ByteReadChannelOperationsKt$readFully$1(InterfaceC4356<? super ByteReadChannelOperationsKt$readFully$1> interfaceC4356) {
-        super(interfaceC4356);
+    public ByteReadChannelOperationsKt$readFully$1(InterfaceC4357<? super ByteReadChannelOperationsKt$readFully$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:17:0x0052  */
@@ -67,17 +67,17 @@ final class ByteReadChannelOperationsKt$readFully$1 extends ContinuationImpl {
             java.lang.Object r5 = r9.L$1
             byte[] r5 = (byte[]) r5
             java.lang.Object r6 = r9.L$0
-            io.ktor.utils.io.飘花落叶言子楪苏兰哲世 r6 = (io.ktor.utils.io.InterfaceC4251) r6
-            kotlin.AbstractC5184.m10206(r10)
+            io.ktor.utils.io.飘花落叶言子楪苏兰哲世 r6 = (io.ktor.utils.io.InterfaceC4252) r6
+            kotlin.AbstractC5185.m10210(r10)
             goto L6e
         L3b:
             java.lang.String r9 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r9)
             r0 = r2
             goto L96
         L42:
-            kotlin.AbstractC5184.m10206(r10)
-            boolean r10 = r2.mo8651()
+            kotlin.AbstractC5185.m10210(r10)
+            boolean r10 = r2.mo8641()
             if (r10 != 0) goto L97
             r10 = 0
             r1 = r10
@@ -86,15 +86,15 @@ final class ByteReadChannelOperationsKt$readFully$1 extends ContinuationImpl {
             r10 = r5
         L50:
             if (r1 >= r2) goto L94
-            kotlinx.io.飘花落叶言子楪苏兰世哲 r6 = r10.mo8653()
-            boolean r6 = r6.mo10601()
+            kotlinx.io.飘花落叶言子楪苏兰世哲 r6 = r10.mo8643()
+            boolean r6 = r6.mo10604()
             if (r6 == 0) goto L6f
             r9.L$0 = r10
             r9.L$1 = r5
             r9.I$0 = r2
             r9.I$1 = r1
             r9.label = r4
-            java.lang.Object r6 = r10.mo8652(r4, r9)
+            java.lang.Object r6 = r10.mo8642(r4, r9)
             if (r6 != r0) goto L6d
             goto L96
         L6d:
@@ -102,16 +102,16 @@ final class ByteReadChannelOperationsKt$readFully$1 extends ContinuationImpl {
         L6e:
             r10 = r6
         L6f:
-            boolean r6 = r10.mo8651()
+            boolean r6 = r10.mo8641()
             if (r6 != 0) goto L8e
             int r6 = r2 - r1
-            kotlinx.io.飘花落叶言子楪苏兰世哲 r7 = r10.mo8653()
-            long r7 = p058.AbstractC6854.m12051(r7)
+            kotlinx.io.飘花落叶言子楪苏兰世哲 r7 = r10.mo8643()
+            long r7 = p058.AbstractC6855.m12079(r7)
             int r7 = (int) r7
             int r6 = java.lang.Math.min(r6, r7)
-            kotlinx.io.飘花落叶言子楪苏兰世哲 r7 = r10.mo8653()
+            kotlinx.io.飘花落叶言子楪苏兰世哲 r7 = r10.mo8643()
             int r6 = r6 + r1
-            kotlinx.io.AbstractC5477.m10619(r7, r5, r1, r6)
+            kotlinx.io.AbstractC5478.m10623(r7, r5, r1, r6)
             r1 = r6
             goto L50
         L8e:
@@ -119,7 +119,7 @@ final class ByteReadChannelOperationsKt$readFully$1 extends ContinuationImpl {
             r9.<init>(r3)
             throw r9
         L94:
-            kotlin.飘花落叶言子楪兰苏哲世 r0 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r0 = kotlin.C5176.f14739
         L96:
             return r0
         L97:

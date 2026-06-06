@@ -1,14 +1,14 @@
 package com.android.dx.cf.direct;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.iface.Attribute;
 import com.android.dx.cf.iface.ParseException;
 import com.android.dx.cf.iface.ParseObserver;
 import com.android.dx.cf.iface.StdAttributeList;
 import com.android.dx.util.ByteArray;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class AttributeListParser {
     private final AttributeFactory attributeFactory;
@@ -21,11 +21,11 @@ final class AttributeListParser {
 
     public AttributeListParser(DirectClassFile directClassFile, int i, int i2, AttributeFactory attributeFactory) {
         if (directClassFile == null) {
-            C2632.m5298("cf == null");
+            C2633.m5343("cf == null");
             throw null;
         }
         if (attributeFactory == null) {
-            C2632.m5298("attributeFactory == null");
+            C2633.m5343("attributeFactory == null");
             throw null;
         }
         int unsignedShort = directClassFile.getBytes().getUnsignedShort(i2);
@@ -43,7 +43,7 @@ final class AttributeListParser {
         ByteArray bytes = this.cf.getBytes();
         ParseObserver parseObserver = this.observer;
         if (parseObserver != null) {
-            parseObserver.parsed(bytes, this.offset, 2, AbstractC2442.m4550(new StringBuilder("attributes_count: "), size));
+            parseObserver.parsed(bytes, this.offset, 2, AbstractC2442.m4560(new StringBuilder("attributes_count: "), size));
         }
         for (int i = 0; i < size; i++) {
             try {

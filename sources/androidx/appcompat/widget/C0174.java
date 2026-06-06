@@ -9,7 +9,7 @@ import android.graphics.Region;
 import android.graphics.drawable.Drawable;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲楪世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0174 extends Drawable implements Drawable.Callback {
 
@@ -22,7 +22,7 @@ public final class C0174 extends Drawable implements Drawable.Callback {
     @Override // android.graphics.drawable.Drawable
     public final void draw(Canvas canvas) {
         if (this.f688) {
-            m639(canvas);
+            m640(canvas);
         }
     }
 
@@ -144,14 +144,14 @@ public final class C0174 extends Drawable implements Drawable.Callback {
     @Override // android.graphics.drawable.Drawable
     public final void setHotspot(float f, float f2) {
         if (this.f688) {
-            m638(f, f2);
+            m639(f, f2);
         }
     }
 
     @Override // android.graphics.drawable.Drawable
     public final void setHotspotBounds(int i, int i2, int i3, int i4) {
         if (this.f688) {
-            m637(i, i2, i3, i4);
+            m638(i, i2, i3, i4);
         }
     }
 
@@ -181,7 +181,7 @@ public final class C0174 extends Drawable implements Drawable.Callback {
     @Override // android.graphics.drawable.Drawable
     public final boolean setVisible(boolean z, boolean z2) {
         if (this.f688) {
-            return m636(z, z2);
+            return m637(z, z2);
         }
         return false;
     }
@@ -192,22 +192,22 @@ public final class C0174 extends Drawable implements Drawable.Callback {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final boolean m636(boolean z, boolean z2) {
+    public final boolean m637(boolean z, boolean z2) {
         return super.setVisible(z, z2) || this.f689.setVisible(z, z2);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m637(int i, int i2, int i3, int i4) {
+    public final void m638(int i, int i2, int i3, int i4) {
         this.f689.setHotspotBounds(i, i2, i3, i4);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m638(float f, float f2) {
+    public final void m639(float f, float f2) {
         this.f689.setHotspot(f, f2);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m639(Canvas canvas) {
+    public final void m640(Canvas canvas) {
         this.f689.draw(canvas);
     }
 }

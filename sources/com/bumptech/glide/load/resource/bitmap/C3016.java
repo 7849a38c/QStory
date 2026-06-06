@@ -1,53 +1,38 @@
 package com.bumptech.glide.load.resource.bitmap;
 
-import android.graphics.Bitmap;
-import android.graphics.drawable.Drawable;
-import com.bumptech.glide.load.engine.InterfaceC2988;
-import java.io.File;
-import p234.C8080;
-import p286.C8396;
-import p286.InterfaceC8399;
+import android.media.MediaDataSource;
+import java.nio.ByteBuffer;
 
-/* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3016 implements InterfaceC8399 {
+public final class C3016 extends MediaDataSource {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f9620;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ ByteBuffer f9621;
 
-    public /* synthetic */ C3016(int i) {
-        this.f9620 = i;
+    public C3016(ByteBuffer byteBuffer) {
+        this.f9621 = byteBuffer;
     }
 
-    @Override // p286.InterfaceC8399
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC2988 mo6464(Object obj, int i, int i2, C8396 c8396) {
-        switch (this.f9620) {
-            case 0:
-                return new C3017((Bitmap) obj, 0);
-            case 1:
-                return new C3017((File) obj);
-            default:
-                Drawable drawable = (Drawable) obj;
-                if (drawable != null) {
-                    return new C8080(drawable, 1);
-                }
-                return null;
-        }
+    @Override // android.media.MediaDataSource
+    public final long getSize() {
+        return this.f9621.limit();
     }
 
-    @Override // p286.InterfaceC8399
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* bridge */ /* synthetic */ boolean mo6465(Object obj, C8396 c8396) {
-        switch (this.f9620) {
-            case 0:
-                break;
-            case 1:
-                break;
-            default:
-                break;
+    @Override // android.media.MediaDataSource
+    public final int readAt(long j, byte[] bArr, int i, int i2) {
+        ByteBuffer byteBuffer = this.f9621;
+        if (j >= byteBuffer.limit()) {
+            return -1;
         }
-        return true;
+        byteBuffer.position((int) j);
+        int iMin = Math.min(i2, byteBuffer.remaining());
+        byteBuffer.get(bArr, i, iMin);
+        return iMin;
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
     }
 }

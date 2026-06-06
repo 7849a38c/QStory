@@ -2,12 +2,12 @@ package kotlin.reflect.jvm.internal.impl.incremental.components;
 
 import androidx.activity.AbstractC0053;
 import java.io.Serializable;
-import p076.C6963;
+import p076.C6964;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class Position implements Serializable {
-    public static final C6963 Companion = new C6963();
+    public static final C6964 Companion = new C6964();
     private static final Position NO_POSITION = new Position(-1, -1);
     private final int column;
     private final int line;
@@ -36,6 +36,6 @@ public final class Position implements Serializable {
         StringBuilder sb = new StringBuilder("Position(line=");
         sb.append(this.line);
         sb.append(", column=");
-        return AbstractC0053.m154(sb, this.column, ')');
+        return AbstractC0053.m156(sb, this.column, ')');
     }
 }

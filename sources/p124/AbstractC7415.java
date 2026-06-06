@@ -1,56 +1,74 @@
 package p124;
 
+import androidx.compose.runtime.snapshots.C1284;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
 import java.util.ListIterator;
-import p054.InterfaceC6566;
+import kotlin.collections.AbstractC4330;
+import p125.C7422;
 
-/* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC7415 implements ListIterator, InterfaceC6566 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public int f20107;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int f20108;
-
-    public AbstractC7415(int i, int i2) {
-        this.f20108 = i;
-        this.f20107 = i2;
+public abstract class AbstractC7415 extends AbstractC4330 {
+    @Override // kotlin.collections.AbstractC4335, java.util.Collection, java.util.List
+    public final boolean contains(Object obj) {
+        return indexOf(obj) != -1;
     }
 
-    @Override // java.util.ListIterator
-    public void add(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    @Override // kotlin.collections.AbstractC4335, java.util.Collection
+    public final boolean containsAll(Collection collection) {
+        Collection collection2 = collection;
+        if ((collection2 instanceof Collection) && collection2.isEmpty()) {
+            return true;
+        }
+        Iterator it = collection2.iterator();
+        while (it.hasNext()) {
+            if (!contains(it.next())) {
+                return false;
+            }
+        }
+        return true;
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final boolean hasNext() {
-        return this.f20108 < this.f20107;
+    @Override // kotlin.collections.AbstractC4330, java.util.Collection, java.lang.Iterable, java.util.List
+    public final Iterator iterator() {
+        return listIterator(0);
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.f20108 > 0;
+    @Override // kotlin.collections.AbstractC4330, java.util.List
+    public final ListIterator listIterator() {
+        return listIterator(0);
     }
 
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.f20108;
+    @Override // kotlin.collections.AbstractC4330, java.util.List
+    public final List subList(int i, int i2) {
+        return new C7422(this, i, i2);
     }
 
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.f20108 - 1;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public abstract C7411 mo12630();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public AbstractC7415 mo12644(Collection collection) {
+        C7411 c7411Mo12630 = mo12630();
+        c7411Mo12630.addAll(collection);
+        return c7411Mo12630.m12610();
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public void remove() {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public abstract AbstractC7415 mo12631(Object obj);
 
-    @Override // java.util.ListIterator
-    public void set(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public abstract AbstractC7415 mo12632(int i, Object obj);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public abstract AbstractC7415 mo12638(int i);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public abstract AbstractC7415 mo12639(C1284 c1284);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public abstract AbstractC7415 mo12641(int i, Object obj);
 }

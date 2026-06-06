@@ -1,9 +1,9 @@
 package org.apache.commons.compress.archivers.zip;
 
 import java.io.Serializable;
-import p376.AbstractC8977;
+import p379.AbstractC8996;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ZipLong implements Cloneable, Serializable {
     private static final long serialVersionUID = 1;
@@ -58,11 +58,11 @@ public final class ZipLong implements Cloneable, Serializable {
     }
 
     public static long getValue(byte[] bArr, int i) {
-        return AbstractC8977.m14564(i, bArr, 4);
+        return AbstractC8996.m14600(i, bArr, 4);
     }
 
     public static void putLong(long j, byte[] bArr, int i) {
-        AbstractC8977.m14562(j, bArr, i, 4);
+        AbstractC8996.m14598(j, bArr, i, 4);
     }
 
     public long getValue() {

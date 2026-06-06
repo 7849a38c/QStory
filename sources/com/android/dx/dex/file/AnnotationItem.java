@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.annotation.Annotation;
 import com.android.dx.rop.annotation.AnnotationVisibility;
 import com.android.dx.rop.annotation.NameValuePair;
@@ -11,9 +11,9 @@ import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.ByteArrayAnnotatedOutput;
 import java.util.Arrays;
 import java.util.Comparator;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AnnotationItem extends OffsettedItem {
     private static final int ALIGNMENT = 1;
@@ -26,7 +26,7 @@ public final class AnnotationItem extends OffsettedItem {
     private TypeIdItem type;
 
     /* JADX INFO: renamed from: com.android.dx.dex.file.AnnotationItem$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$com$android$dx$rop$annotation$AnnotationVisibility;
 
@@ -51,7 +51,7 @@ public final class AnnotationItem extends OffsettedItem {
     public AnnotationItem(Annotation annotation, DexFile dexFile) {
         super(1, -1);
         if (annotation == null) {
-            C2632.m5298("annotation == null");
+            C2633.m5343("annotation == null");
             throw null;
         }
         this.annotation = annotation;
@@ -71,18 +71,18 @@ public final class AnnotationItem extends OffsettedItem {
     }
 
     public void annotateTo(AnnotatedOutput annotatedOutput, String str) {
-        StringBuilder sbM11553 = AbstractC6136.m11553(str, "visibility: ");
-        sbM11553.append(this.annotation.getVisibility().toHuman());
-        annotatedOutput.annotate(0, sbM11553.toString());
+        StringBuilder sbM11584 = AbstractC6183.m11584(str, "visibility: ");
+        sbM11584.append(this.annotation.getVisibility().toHuman());
+        annotatedOutput.annotate(0, sbM11584.toString());
         annotatedOutput.annotate(0, str + "type: " + this.annotation.getType().toHuman());
         for (NameValuePair nameValuePair : this.annotation.getNameValuePairs()) {
             CstString name = nameValuePair.getName();
             Constant value = nameValuePair.getValue();
-            StringBuilder sbM149 = AbstractC0053.m149(str);
-            sbM149.append(name.toHuman());
-            sbM149.append(": ");
-            sbM149.append(ValueEncoder.constantToHuman(value));
-            annotatedOutput.annotate(0, sbM149.toString());
+            StringBuilder sbM140 = AbstractC0053.m140(str);
+            sbM140.append(name.toHuman());
+            sbM140.append(": ");
+            sbM140.append(ValueEncoder.constantToHuman(value));
+            annotatedOutput.annotate(0, sbM140.toString());
         }
     }
 
@@ -131,7 +131,7 @@ public final class AnnotationItem extends OffsettedItem {
             annotatedOutput.writeByte(1);
         } else {
             if (i != 3) {
-                C2632.m5294("shouldn't happen");
+                C2633.m5339("shouldn't happen");
                 return;
             }
             annotatedOutput.writeByte(2);
@@ -143,7 +143,7 @@ public final class AnnotationItem extends OffsettedItem {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeIdSorter implements Comparator<AnnotationItem> {
         private TypeIdSorter() {
         }

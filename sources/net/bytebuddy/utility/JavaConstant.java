@@ -2,7 +2,7 @@ package net.bytebuddy.utility;
 
 import androidx.activity.AbstractC0053;
 import androidx.profileinstaller.AbstractC2442;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -13,7 +13,7 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.build.AccessControllerPlugin;
 import net.bytebuddy.description.enumeration.EnumerationDescription;
@@ -36,16 +36,16 @@ import net.bytebuddy.jar.asm.Type;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface JavaConstant extends ConstantValue {
 
     /* JADX INFO: renamed from: net.bytebuddy.utility.JavaConstant$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$net$bytebuddy$utility$JavaConstant$MethodHandle$HandleType;
 
@@ -75,7 +75,7 @@ public interface JavaConstant extends ConstantValue {
 
     Object toDescription();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Visitor<T> {
         T onDynamic(Dynamic dynamic);
 
@@ -87,7 +87,7 @@ public interface JavaConstant extends ConstantValue {
 
         T onValue(Simple<?> simple);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements Visitor<JavaConstant> {
             INSTANCE;
 
@@ -130,14 +130,14 @@ public interface JavaConstant extends ConstantValue {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class MethodType implements JavaConstant {
         private static final boolean ACCESS_CONTROLLER;
         private static final Dispatcher DISPATCHER;
         private final List<? extends TypeDescription> parameterTypes;
         private final TypeDescription returnType;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.invoke.MethodType")
         public interface Dispatcher {
             @JavaDispatcher.Proxied("parameterArray")
@@ -178,7 +178,7 @@ public interface JavaConstant extends ConstantValue {
         public static MethodType ofAsm(TypePool typePool, Type type) {
             TypeDescription typeDescriptionResolve;
             if (type.getSort() != 11) {
-                C4210.m8614(type, "Not a method type description: ");
+                C4211.m8604(type, "Not a method type description: ");
                 return null;
             }
             ArrayList arrayList = new ArrayList(type.getArgumentCount());
@@ -220,7 +220,7 @@ public interface JavaConstant extends ConstantValue {
                 Dispatcher dispatcher = DISPATCHER;
                 return of(dispatcher.returnType(obj), dispatcher.parameterArray(obj));
             }
-            C5919.m11249(AbstractC0053.m153(obj, "Expected method type object: "));
+            C5925.m11310(AbstractC0053.m153(obj, "Expected method type object: "));
             return null;
         }
 
@@ -351,7 +351,7 @@ public interface JavaConstant extends ConstantValue {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class MethodHandle implements JavaConstant {
         private static final boolean ACCESS_CONTROLLER;
         protected static final MethodHandles METHOD_HANDLES;
@@ -364,7 +364,7 @@ public interface JavaConstant extends ConstantValue {
         private final List<? extends TypeDescription> parameterTypes;
         private final TypeDescription returnType;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.invoke.MethodHandleInfo")
         public interface MethodHandleInfo {
             @JavaDispatcher.Proxied("getDeclaringClass")
@@ -384,11 +384,11 @@ public interface JavaConstant extends ConstantValue {
             Object revealDirect(@JavaDispatcher.Proxied("java.lang.invoke.MethodHandle") Object obj);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.invoke.MethodHandles")
         public interface MethodHandles {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.invoke.MethodHandles$Lookup")
             public interface Lookup {
                 @JavaDispatcher.Proxied("lookupClass")
@@ -403,7 +403,7 @@ public interface JavaConstant extends ConstantValue {
             Object publicLookup();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.invoke.MethodType")
         public interface MethodType {
             @JavaDispatcher.Proxied("parameterArray")
@@ -486,11 +486,11 @@ public interface JavaConstant extends ConstantValue {
 
         public static MethodHandle ofLoaded(Object obj, Object obj2) {
             if (!JavaType.METHOD_HANDLE.isInstance(obj)) {
-                C5919.m11249(AbstractC0053.m153(obj, "Expected method handle object: "));
+                C5925.m11310(AbstractC0053.m153(obj, "Expected method handle object: "));
                 return null;
             }
             if (!JavaType.METHOD_HANDLES_LOOKUP.isInstance(obj2)) {
-                C5919.m11249(AbstractC0053.m153(obj2, "Expected method handle lookup object: "));
+                C5925.m11310(AbstractC0053.m153(obj2, "Expected method handle lookup object: "));
                 return null;
             }
             Object objRevealDirect = ClassFileVersion.ofThisVm(ClassFileVersion.JAVA_V8).isAtMost(ClassFileVersion.JAVA_V7) ? METHOD_HANDLE_INFO.revealDirect(obj) : METHOD_HANDLES_LOOKUP.revealDirect(obj2, obj);
@@ -511,7 +511,7 @@ public interface JavaConstant extends ConstantValue {
             if (inDefinedShape.isSpecializableFor(typeDescription)) {
                 return new MethodHandle(HandleType.ofSpecial(inDefinedShape), typeDescription, inDefinedShape.getInternalName(), inDefinedShape.getReturnType().asErasure(), inDefinedShape.getParameters().asTypeList().asErasures());
             }
-            C5553.m10817("Cannot specialize ", inDefinedShape, " for ", typeDescription);
+            C5554.m10874("Cannot specialize ", inDefinedShape, " for ", typeDescription);
             return null;
         }
 
@@ -575,7 +575,7 @@ public interface JavaConstant extends ConstantValue {
         }
 
         public int hashCode() {
-            return this.parameterTypes.hashCode() + AbstractC2442.m4574(this.returnType, AbstractC6136.m11539(AbstractC2442.m4574(this.ownerType, this.handleType.hashCode() * 31, 31), 31, this.name), 31);
+            return this.parameterTypes.hashCode() + AbstractC2442.m4584(this.returnType, AbstractC6183.m11572(AbstractC2442.m4584(this.ownerType, this.handleType.hashCode() * 31, 31), 31, this.name), 31);
         }
 
         @Override // net.bytebuddy.utility.JavaConstant
@@ -631,7 +631,7 @@ public interface JavaConstant extends ConstantValue {
             return ofSpecial(new MethodDescription.ForLoadedMethod(method), TypeDescription.ForLoadedType.of(cls));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum HandleType {
             INVOKE_VIRTUAL(5, false),
             INVOKE_STATIC(6, false),
@@ -655,7 +655,7 @@ public interface JavaConstant extends ConstantValue {
                 if (!inDefinedShape.isTypeInitializer()) {
                     return inDefinedShape.isStatic() ? INVOKE_STATIC : inDefinedShape.isConstructor() ? INVOKE_SPECIAL_CONSTRUCTOR : inDefinedShape.isPrivate() ? INVOKE_SPECIAL : inDefinedShape.getDeclaringType().isInterface() ? INVOKE_INTERFACE : INVOKE_VIRTUAL;
                 }
-                C4210.m8614(inDefinedShape, "Cannot create handle of type initializer ");
+                C4211.m8604(inDefinedShape, "Cannot create handle of type initializer ");
                 return null;
             }
 
@@ -671,7 +671,7 @@ public interface JavaConstant extends ConstantValue {
                 if (!inDefinedShape.isStatic() && !inDefinedShape.isAbstract()) {
                     return inDefinedShape.isConstructor() ? INVOKE_SPECIAL_CONSTRUCTOR : INVOKE_SPECIAL;
                 }
-                C8796.m14448(inDefinedShape, "Cannot invoke ", " via invokespecial");
+                C8791.m14472(inDefinedShape, "Cannot invoke ", " via invokespecial");
                 return null;
             }
 
@@ -689,7 +689,7 @@ public interface JavaConstant extends ConstantValue {
                         return handleType;
                     }
                 }
-                C5919.m11249(AbstractC6136.m11556(i, "Unknown handle type: "));
+                C5925.m11310(AbstractC6183.m11588(i, "Unknown handle type: "));
                 return null;
             }
         }
@@ -699,7 +699,7 @@ public interface JavaConstant extends ConstantValue {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class Simple<T> implements JavaConstant {
         private static final boolean ACCESS_CONTROLLER;
         protected static final Dispatcher.OfClassDesc CLASS_DESC;
@@ -712,11 +712,11 @@ public interface JavaConstant extends ConstantValue {
         private final TypeDescription typeDescription;
         protected final T value;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.constant.ConstantDesc")
         public interface Dispatcher {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.constant.ClassDesc")
             public interface OfClassDesc extends Dispatcher {
                 @JavaDispatcher.Proxied("descriptorString")
@@ -727,11 +727,11 @@ public interface JavaConstant extends ConstantValue {
                 Object ofDescriptor(String str);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.constant.DirectMethodHandleDesc")
             public interface OfDirectMethodHandleDesc extends Dispatcher {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @JavaDispatcher.Proxied("java.lang.constant.DirectMethodHandleDesc$Kind")
                 public interface ForKind {
                     @JavaDispatcher.IsStatic
@@ -752,7 +752,7 @@ public interface JavaConstant extends ConstantValue {
                 int refKind(Object obj);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.constant.DynamicConstantDesc")
             public interface OfDynamicConstantDesc extends Dispatcher {
                 @JavaDispatcher.Proxied("bootstrapArgs")
@@ -772,7 +772,7 @@ public interface JavaConstant extends ConstantValue {
                 Object ofCanonical(@JavaDispatcher.Proxied("java.lang.constant.DirectMethodHandleDesc") Object obj, String str, @JavaDispatcher.Proxied("java.lang.constant.ClassDesc") Object obj2, @JavaDispatcher.Proxied("java.lang.constant.ConstantDesc") Object[] objArr);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.constant.MethodHandleDesc")
             public interface OfMethodHandleDesc extends Dispatcher {
                 @JavaDispatcher.Proxied("invocationType")
@@ -783,7 +783,7 @@ public interface JavaConstant extends ConstantValue {
                 Object of(@JavaDispatcher.Proxied("java.lang.constant.DirectMethodHandleDesc$Kind") Object obj, @JavaDispatcher.Proxied("java.lang.constant.ClassDesc") Object obj2, String str, String str2);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.constant.MethodTypeDesc")
             public interface OfMethodTypeDesc extends Dispatcher {
                 @JavaDispatcher.IsStatic
@@ -810,10 +810,10 @@ public interface JavaConstant extends ConstantValue {
             Object[] toArray(int i);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class OfTrivialValue<S> extends Simple<S> {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForDouble extends OfTrivialValue<Double> {
                 public ForDouble(Double d) {
                     super(d, TypeDescription.ForLoadedType.of(Double.TYPE));
@@ -825,7 +825,7 @@ public interface JavaConstant extends ConstantValue {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForFloat extends OfTrivialValue<Float> {
                 public ForFloat(Float f) {
                     super(f, TypeDescription.ForLoadedType.of(Float.TYPE));
@@ -837,7 +837,7 @@ public interface JavaConstant extends ConstantValue {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForInteger extends OfTrivialValue<Integer> {
                 public ForInteger(Integer num) {
                     super(num, TypeDescription.ForLoadedType.of(Integer.TYPE));
@@ -849,7 +849,7 @@ public interface JavaConstant extends ConstantValue {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForLong extends OfTrivialValue<Long> {
                 public ForLong(Long l) {
                     super(l, TypeDescription.ForLoadedType.of(Long.TYPE));
@@ -861,7 +861,7 @@ public interface JavaConstant extends ConstantValue {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForString extends OfTrivialValue<String> {
                 public ForString(String str) {
                     super(str, TypeDescription.ForLoadedType.of(String.class));
@@ -888,7 +888,7 @@ public interface JavaConstant extends ConstantValue {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfTypeDescription extends Simple<TypeDescription> {
             public OfTypeDescription(TypeDescription typeDescription) {
                 super(typeDescription, TypeDescription.ForLoadedType.of(Class.class));
@@ -944,7 +944,7 @@ public interface JavaConstant extends ConstantValue {
             if (!typeDescription.isPrimitive()) {
                 return new OfTypeDescription(typeDescription);
             }
-            C5919.m11249(AbstractC2442.m4566("A primitive type cannot be represented as a type constant: ", typeDescription));
+            C5925.m11310(AbstractC2442.m4572("A primitive type cannot be represented as a type constant: ", typeDescription));
             return null;
         }
 
@@ -971,7 +971,7 @@ public interface JavaConstant extends ConstantValue {
                 if (obj instanceof ConstantDynamic) {
                     return Dynamic.ofAsm(typePool, (ConstantDynamic) obj);
                 }
-                C5919.m11249(AbstractC0053.m153(obj, "Not an ASM constant: "));
+                C5925.m11310(AbstractC0053.m153(obj, "Not an ASM constant: "));
                 return null;
             }
             Type type = (Type) obj;
@@ -1040,7 +1040,7 @@ public interface JavaConstant extends ConstantValue {
             }
             Dispatcher.OfDynamicConstantDesc ofDynamicConstantDesc = DYNAMIC_CONSTANT_DESC;
             if (!ofDynamicConstantDesc.isInstance(obj)) {
-                C5919.m11249(AbstractC0053.m153(obj, "Not a resolvable constant description or not expressible as a constant pool value: "));
+                C5925.m11310(AbstractC0053.m153(obj, "Not a resolvable constant description or not expressible as a constant pool value: "));
                 return null;
             }
             Type methodType = Type.getMethodType(ofDirectMethodHandleDesc.lookupDescriptor(ofDynamicConstantDesc.bootstrapMethod(obj)));
@@ -1069,7 +1069,7 @@ public interface JavaConstant extends ConstantValue {
             if (javaConstantOfLoadedOrNull != null) {
                 return javaConstantOfLoadedOrNull;
             }
-            C5919.m11249(AbstractC0053.m153(obj, "Not a constant: "));
+            C5925.m11310(AbstractC0053.m153(obj, "Not a constant: "));
             return null;
         }
 
@@ -1157,7 +1157,7 @@ public interface JavaConstant extends ConstantValue {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Dynamic implements JavaConstant {
         public static final String DEFAULT_NAME = "_";
         private final List<JavaConstant> arguments;
@@ -1174,7 +1174,7 @@ public interface JavaConstant extends ConstantValue {
 
         public static Dynamic bootstrap(String str, MethodDescription.InDefinedShape inDefinedShape, List<?> list) {
             if (str.length() == 0 || str.contains(".")) {
-                C5919.m11249("Not a valid field name: ".concat(str));
+                C5925.m11310("Not a valid field name: ".concat(str));
                 return null;
             }
             ArrayList arrayList = new ArrayList(list.size());
@@ -1185,7 +1185,7 @@ public interface JavaConstant extends ConstantValue {
             if (inDefinedShape.isConstantBootstrap(TypeList.Explicit.of((List<? extends JavaConstant>) arrayList))) {
                 return new Dynamic(str, inDefinedShape.isConstructor() ? inDefinedShape.getDeclaringType() : inDefinedShape.getReturnType().asErasure(), new MethodHandle(inDefinedShape.isConstructor() ? MethodHandle.HandleType.INVOKE_SPECIAL_CONSTRUCTOR : MethodHandle.HandleType.INVOKE_STATIC, inDefinedShape.getDeclaringType(), inDefinedShape.getInternalName(), inDefinedShape.getReturnType().asErasure(), inDefinedShape.getParameters().asTypeList().asErasures()), arrayList);
             }
-            C5553.m10817("Not a valid bootstrap method ", inDefinedShape, " for ", list);
+            C5554.m10874("Not a valid bootstrap method ", inDefinedShape, " for ", list);
             return null;
         }
 
@@ -1194,7 +1194,7 @@ public interface JavaConstant extends ConstantValue {
                 JavaType javaType = JavaType.VAR_HANDLE;
                 return new Dynamic(DEFAULT_NAME, javaType.getTypeStub(), new MethodHandle(MethodHandle.HandleType.INVOKE_STATIC, JavaType.CONSTANT_BOOTSTRAPS.getTypeStub(), "arrayVarHandle", javaType.getTypeStub(), Arrays.asList(JavaType.METHOD_HANDLES_LOOKUP.getTypeStub(), TypeDescription.ForLoadedType.of(String.class), TypeDescription.ForLoadedType.of(Class.class), TypeDescription.ForLoadedType.of(Class.class))), Collections.singletonList(Simple.of(typeDescription)));
             }
-            C5919.m11249(AbstractC2442.m4566("Not an array type: ", typeDescription));
+            C5925.m11310(AbstractC2442.m4572("Not an array type: ", typeDescription));
             return null;
         }
 
@@ -1227,7 +1227,7 @@ public interface JavaConstant extends ConstantValue {
                 boolean zEquals = inDefinedShape.getType().isPrimitive() ? inDefinedShape.getType().asErasure().asBoxed().equals(inDefinedShape.getType().asErasure()) : inDefinedShape.getDeclaringType().equals(inDefinedShape.getType().asErasure());
                 return new Dynamic(inDefinedShape.getInternalName(), inDefinedShape.getType().asErasure(), new MethodHandle(MethodHandle.HandleType.INVOKE_STATIC, JavaType.CONSTANT_BOOTSTRAPS.getTypeStub(), "getStaticFinal", TypeDescription.ForLoadedType.of(Object.class), zEquals ? Arrays.asList(JavaType.METHOD_HANDLES_LOOKUP.getTypeStub(), TypeDescription.ForLoadedType.of(String.class), TypeDescription.ForLoadedType.of(Class.class)) : Arrays.asList(JavaType.METHOD_HANDLES_LOOKUP.getTypeStub(), TypeDescription.ForLoadedType.of(String.class), TypeDescription.ForLoadedType.of(Class.class), TypeDescription.ForLoadedType.of(Class.class))), zEquals ? Collections.EMPTY_LIST : Collections.singletonList(Simple.of(inDefinedShape.getDeclaringType())));
             }
-            C4210.m8614(inDefinedShape, "Field must be static and final: ");
+            C4211.m8604(inDefinedShape, "Field must be static and final: ");
             return null;
         }
 
@@ -1291,7 +1291,7 @@ public interface JavaConstant extends ConstantValue {
          */
         /* JADX WARN: Code restructure failed: missing block: B:47:0x0104, code lost:
         
-            lin.xposed.hook.javaplugin.C5553.m10817("Cannot assign ", r14, " to ", r13);
+            lin.xposed.hook.javaplugin.C5554.m10874("Cannot assign ", r14, " to ", r13);
          */
         /* JADX WARN: Code restructure failed: missing block: B:48:0x0107, code lost:
         
@@ -1315,7 +1315,7 @@ public interface JavaConstant extends ConstantValue {
          */
         /* JADX WARN: Code restructure failed: missing block: B:55:0x016c, code lost:
         
-            lin.xposed.hook.javaplugin.C5553.m10817("Cannot assign ", r14, " to ", r13);
+            lin.xposed.hook.javaplugin.C5554.m10874("Cannot assign ", r14, " to ", r13);
          */
         /* JADX WARN: Code restructure failed: missing block: B:56:0x016f, code lost:
         
@@ -1341,7 +1341,7 @@ public interface JavaConstant extends ConstantValue {
             if (typeDescription.isPrimitive()) {
                 return new Dynamic(typeDescription.getDescriptor(), TypeDescription.ForLoadedType.of(Class.class), new MethodHandle(MethodHandle.HandleType.INVOKE_STATIC, JavaType.CONSTANT_BOOTSTRAPS.getTypeStub(), "primitiveClass", TypeDescription.ForLoadedType.of(Class.class), Arrays.asList(JavaType.METHOD_HANDLES_LOOKUP.getTypeStub(), TypeDescription.ForLoadedType.of(String.class), TypeDescription.ForLoadedType.of(Class.class))), Collections.EMPTY_LIST);
             }
-            C5919.m11249(AbstractC2442.m4566("Not a primitive type: ", typeDescription));
+            C5925.m11310(AbstractC2442.m4572("Not a primitive type: ", typeDescription));
             return null;
         }
 
@@ -1388,7 +1388,7 @@ public interface JavaConstant extends ConstantValue {
         }
 
         public int hashCode() {
-            return this.arguments.hashCode() + ((this.bootstrap.hashCode() + AbstractC2442.m4574(this.typeDescription, this.name.hashCode() * 31, 31)) * 31);
+            return this.arguments.hashCode() + ((this.bootstrap.hashCode() + AbstractC2442.m4584(this.typeDescription, this.name.hashCode() * 31, 31)) * 31);
         }
 
         @Override // net.bytebuddy.utility.JavaConstant
@@ -1433,7 +1433,7 @@ public interface JavaConstant extends ConstantValue {
 
         public JavaConstant withType(TypeDescription typeDescription) {
             if (typeDescription.represents(Void.TYPE)) {
-                C5919.m11249("Constant value cannot represent void");
+                C5925.m11310("Constant value cannot represent void");
                 return null;
             }
             if (!getBootstrap().getName().equals(MethodDescription.CONSTRUCTOR_INTERNAL_NAME) ? !typeDescription.asBoxed().isInHierarchyWith(getTypeDescription().asBoxed()) : !getTypeDescription().isAssignableTo(typeDescription)) {
@@ -1441,7 +1441,7 @@ public interface JavaConstant extends ConstantValue {
             }
             StringBuilder sb = new StringBuilder();
             sb.append(typeDescription);
-            C5553.m10819(sb, " is not compatible with bootstrapped type ", getTypeDescription());
+            C5554.m10876(sb, " is not compatible with bootstrapped type ", getTypeDescription());
             return null;
         }
 

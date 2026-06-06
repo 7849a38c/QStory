@@ -6,44 +6,44 @@ import androidx.compose.animation.C0407;
 import androidx.compose.animation.InterfaceC0418;
 import androidx.compose.runtime.InterfaceC1395;
 import androidx.compose.ui.layout.InterfaceC1695;
-import com.bumptech.glide.AbstractC3056;
-import io.ktor.util.C4206;
-import kotlin.C5175;
-import p052.InterfaceC6557;
-import p354.C8885;
+import io.ktor.util.C4207;
+import kotlin.C5176;
+import p052.InterfaceC6558;
+import p287.AbstractC8405;
+import p350.C8853;
 import top.suzhelan.qstory.ui.viewmodel.SettingPageTransitionDirection;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.contextmenu.provider.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0828 implements InterfaceC6557 {
+public final /* synthetic */ class C0828 implements InterfaceC6558 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC1395 f2352;
+    public final /* synthetic */ InterfaceC1395 f2353;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f2353;
+    public final /* synthetic */ int f2354;
 
     public /* synthetic */ C0828(InterfaceC1395 interfaceC1395, int i) {
-        this.f2353 = i;
-        this.f2352 = interfaceC1395;
+        this.f2354 = i;
+        this.f2353 = interfaceC1395;
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public final Object invoke(Object obj) {
-        int i = this.f2353;
-        InterfaceC1395 interfaceC1395 = this.f2352;
+        int i = this.f2354;
+        InterfaceC1395 interfaceC1395 = this.f2353;
         switch (i) {
             case 0:
                 interfaceC1395.setValue((InterfaceC1695) obj);
-                return C5175.f14739;
+                return C5176.f14739;
             default:
-                AbstractC3056.m6668(-3937285104028878247L);
+                AbstractC8405.m13972(2902);
                 ((InterfaceC0418) obj).getClass();
-                SettingPageTransitionDirection settingPageTransitionDirection = ((C8885) interfaceC1395.getValue()).f25037;
+                SettingPageTransitionDirection settingPageTransitionDirection = ((C8853) interfaceC1395.getValue()).f24961;
                 SettingPageTransitionDirection settingPageTransitionDirection2 = SettingPageTransitionDirection.Forward;
-                C0407 c0407 = new C0407(settingPageTransitionDirection == settingPageTransitionDirection2 ? AbstractC0387.m1086(new C4206(21)).m1098(AbstractC0387.m1079(null, 3)) : AbstractC0387.m1086(new C4206(18)).m1098(AbstractC0387.m1079(null, 3)), ((C8885) interfaceC1395.getValue()).f25037 == settingPageTransitionDirection2 ? AbstractC0387.m1085(new C4206(19)).m1097(AbstractC0387.m1090(null, 3)) : AbstractC0387.m1085(new C4206(20)).m1097(AbstractC0387.m1090(null, 3)));
-                c0407.f1351 = AbstractC0401.m1108(2);
+                C0407 c0407 = new C0407(settingPageTransitionDirection == settingPageTransitionDirection2 ? AbstractC0387.m1087(new C4207(18)).m1099(AbstractC0387.m1080(null, 3)) : AbstractC0387.m1087(new C4207(19)).m1099(AbstractC0387.m1080(null, 3)), ((C8853) interfaceC1395.getValue()).f24961 == settingPageTransitionDirection2 ? AbstractC0387.m1086(new C4207(20)).m1098(AbstractC0387.m1091(null, 3)) : AbstractC0387.m1086(new C4207(21)).m1098(AbstractC0387.m1091(null, 3)));
+                c0407.f1351 = AbstractC0401.m1109(2);
                 return c0407;
         }
     }

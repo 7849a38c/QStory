@@ -13,27 +13,27 @@ import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import androidx.appcompat.widget.C0128;
 import com.davemorrissey.labs.subscaleview.R;
-import com.google.android.material.internal.AbstractC3159;
+import com.google.android.material.internal.AbstractC3160;
 import java.util.Locale;
-import p268.AbstractC8266;
-import p314.AbstractC8669;
+import p268.AbstractC8267;
+import p314.AbstractC8661;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class TextInputEditText extends C0128 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public boolean f10581;
+    public boolean f10586;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final Rect f10582;
+    public final Rect f10587;
 
     public TextInputEditText(Context context, AttributeSet attributeSet) {
-        super(AbstractC8266.m13812(context, attributeSet, R.attr.editTextStyle, 0), attributeSet);
-        this.f10582 = new Rect();
-        AbstractC3159.m7199(context, attributeSet, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText);
-        int[] iArr = AbstractC8669.f24428;
-        AbstractC3159.m7198(context, attributeSet, iArr, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText, new int[0]);
+        super(AbstractC8267.m13829(context, attributeSet, R.attr.editTextStyle, 0), attributeSet);
+        this.f10587 = new Rect();
+        AbstractC3160.m7186(context, attributeSet, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText);
+        int[] iArr = AbstractC8661.f24419;
+        AbstractC3160.m7185(context, attributeSet, iArr, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText, new int[0]);
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText);
         setTextInputLayoutFocusedRectEnabled(typedArrayObtainStyledAttributes.getBoolean(0, false));
         typedArrayObtainStyledAttributes.recycle();
@@ -60,10 +60,10 @@ public class TextInputEditText extends C0128 {
     public final void getFocusedRect(Rect rect) {
         super.getFocusedRect(rect);
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout == null || !this.f10581 || rect == null) {
+        if (textInputLayout == null || !this.f10586 || rect == null) {
             return;
         }
-        Rect rect2 = this.f10582;
+        Rect rect2 = this.f10587;
         textInputLayout.getFocusedRect(rect2);
         rect.bottom = rect2.bottom;
     }
@@ -71,7 +71,7 @@ public class TextInputEditText extends C0128 {
     @Override // android.view.View
     public final boolean getGlobalVisibleRect(Rect rect, Point point) {
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout == null || !this.f10581) {
+        if (textInputLayout == null || !this.f10586) {
             return super.getGlobalVisibleRect(rect, point);
         }
         boolean globalVisibleRect = textInputLayout.getGlobalVisibleRect(rect, point);
@@ -84,14 +84,14 @@ public class TextInputEditText extends C0128 {
     @Override // android.widget.TextView
     public CharSequence getHint() {
         TextInputLayout textInputLayout = getTextInputLayout();
-        return (textInputLayout == null || !textInputLayout.f10584) ? super.getHint() : textInputLayout.getHint();
+        return (textInputLayout == null || !textInputLayout.f10589) ? super.getHint() : textInputLayout.getHint();
     }
 
     @Override // android.widget.TextView, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout != null && textInputLayout.f10584 && super.getHint() == null) {
+        if (textInputLayout != null && textInputLayout.f10589 && super.getHint() == null) {
             String str = Build.MANUFACTURER;
             if ((str != null ? str.toLowerCase(Locale.ENGLISH) : "").equals("meizu")) {
                 setHint("");
@@ -117,7 +117,7 @@ public class TextInputEditText extends C0128 {
     @Override // android.view.View
     public final boolean requestRectangleOnScreen(Rect rect) {
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout == null || !this.f10581 || rect == null) {
+        if (textInputLayout == null || !this.f10586 || rect == null) {
             return super.requestRectangleOnScreen(rect);
         }
         int height = textInputLayout.getHeight() - getHeight();
@@ -125,12 +125,12 @@ public class TextInputEditText extends C0128 {
         int i2 = rect.top;
         int i3 = rect.right;
         int i4 = rect.bottom + height;
-        Rect rect2 = this.f10582;
+        Rect rect2 = this.f10587;
         rect2.set(i, i2, i3, i4);
         return super.requestRectangleOnScreen(rect2);
     }
 
     public void setTextInputLayoutFocusedRectEnabled(boolean z) {
-        this.f10581 = z;
+        this.f10586 = z;
     }
 }

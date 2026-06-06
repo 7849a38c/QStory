@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    android:versionCode="262"
-    android:versionName="2.6.2"
+    android:versionCode="263"
+    android:versionName="2.6.3"
     android:compileSdkVersion="37"
     android:compileSdkVersionCodename="17"
     package="lin.xposed"

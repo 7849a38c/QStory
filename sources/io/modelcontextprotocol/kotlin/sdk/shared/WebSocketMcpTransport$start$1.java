@@ -1,30 +1,30 @@
 package io.modelcontextprotocol.kotlin.sdk.shared;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.shared.WebSocketMcpTransport", f = "WebSocketMcpTransport.kt", l = {42}, m = "start$suspendImpl")
+@InterfaceC6862(c = "io.modelcontextprotocol.kotlin.sdk.shared.WebSocketMcpTransport", f = "WebSocketMcpTransport.kt", l = {42}, m = "start$suspendImpl")
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
 final class WebSocketMcpTransport$start$1 extends ContinuationImpl {
     Object L$0;
     int label;
     /* synthetic */ Object result;
-    final /* synthetic */ AbstractC4309 this$0;
+    final /* synthetic */ AbstractC4310 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public WebSocketMcpTransport$start$1(AbstractC4309 abstractC4309, InterfaceC4356<? super WebSocketMcpTransport$start$1> interfaceC4356) {
-        super(interfaceC4356);
-        this.this$0 = abstractC4309;
+    public WebSocketMcpTransport$start$1(AbstractC4310 abstractC4310, InterfaceC4357<? super WebSocketMcpTransport$start$1> interfaceC4357) {
+        super(interfaceC4357);
+        this.this$0 = abstractC4310;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
     public final Object invokeSuspend(Object obj) {
         this.result = obj;
         this.label |= Integer.MIN_VALUE;
-        return AbstractC4309.m8750(this.this$0, this);
+        return AbstractC4310.m8740(this.this$0, this);
     }
 }

@@ -1,52 +1,36 @@
 package org.luckypray.dexkit.query.matchers;
 
-import com.bumptech.glide.AbstractC3055;
-import com.google.flatbuffers.C3218;
-import java.util.ArrayList;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.AbstractC4344;
-import p366.C8945;
+import androidx.compose.foundation.draganddrop.AbstractC0455;
+import com.google.flatbuffers.C3219;
+import org.luckypray.dexkit.query.enums.UsingType;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: org.luckypray.dexkit.query.matchers.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: org.luckypray.dexkit.query.matchers.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5710 extends AbstractC3055 {
+public final class C5710 extends AbstractC0455 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public UsingType f15654 = UsingType.Any;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public ArrayList f15656;
+    public C5716 f15655;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f15657;
-
-    public C5710(String str, ArrayList arrayList) {
-        this.f15656 = new ArrayList();
-        this.f15657 = str;
-        this.f15656 = new ArrayList(arrayList);
-    }
-
-    @Override // com.bumptech.glide.AbstractC3055
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final int mo6650(C3218 c3218) throws IllegalAccessException {
-        ArrayList<C8945> arrayList = this.f15656;
-        String str = this.f15657;
-        if (str == null) {
-            throw new IllegalAccessException("groupName not be null");
+    @Override // androidx.compose.foundation.draganddrop.AbstractC0455
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
+    public final int mo1181(C3219 c3219) {
+        C5716 c5716 = this.f15655;
+        if (c5716 == null) {
+            C5925.m11310("UsingFieldMatcher matcher not set");
+            return 0;
         }
-        if (arrayList.isEmpty()) {
-            throw new IllegalAccessException("matchers not be empty");
-        }
-        int iM7315 = c3218.m7315(str);
-        ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(arrayList, 10));
-        for (C8945 c8945 : arrayList) {
-            c8945.getClass();
-            arrayList2.add(Integer.valueOf(c8945.mo6650(c3218)));
-        }
-        int iM7314 = c3218.m7314(AbstractC4343.m8807(arrayList2));
-        c3218.m7312(2);
-        c3218.m7305(1, iM7314);
-        c3218.m7305(0, iM7315);
-        int iM7318 = c3218.m7318();
-        c3218.m7316(iM7318);
-        return iM7318;
+        int iMo1181 = c5716.mo1181(c3219);
+        byte value = this.f15654.getValue();
+        c3219.m7299(2);
+        c3219.m7292(0, iMo1181);
+        c3219.m7295(value, 1);
+        int iM7305 = c3219.m7305();
+        c3219.m7303(iM7305);
+        return iM7305;
     }
 }

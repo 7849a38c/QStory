@@ -1,82 +1,55 @@
 package kotlinx.coroutines.sync;
 
-import androidx.compose.foundation.C1067;
-import androidx.compose.foundation.C1093;
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-import kotlin.C5175;
-import kotlin.coroutines.InterfaceC4359;
-import kotlin.reflect.jvm.internal.impl.descriptors.C4484;
-import kotlinx.coroutines.C5443;
-import kotlinx.coroutines.DispatchException;
-import kotlinx.coroutines.InterfaceC5411;
-import kotlinx.coroutines.InterfaceC5446;
-import kotlinx.coroutines.internal.AbstractC5360;
-import p052.InterfaceC6550;
+import kotlinx.coroutines.InterfaceC5398;
+import kotlinx.coroutines.internal.AbstractC5361;
+import kotlinx.coroutines.selects.InterfaceC5375;
 
-/* JADX INFO: renamed from: kotlinx.coroutines.sync.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlinx.coroutines.sync.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5381 implements InterfaceC5446, InterfaceC5411 {
+public final class C5381 implements InterfaceC5375 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ C5379 f14996;
+    public final Object f14993;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ C5380 f14994;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C5443 f14997;
+    public final InterfaceC5375 f14995;
 
-    public C5381(C5379 c5379, C5443 c5443) {
-        this.f14996 = c5379;
-        this.f14997 = c5443;
+    public C5381(C5380 c5380, InterfaceC5375 interfaceC5375, Object obj) {
+        this.f14994 = c5380;
+        this.f14995 = interfaceC5375;
+        this.f14993 = obj;
     }
 
-    @Override // kotlin.coroutines.InterfaceC4356
-    public final InterfaceC4359 getContext() {
-        return this.f14997.f15095;
+    @Override // kotlinx.coroutines.selects.InterfaceC5368
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final void mo10411(Object obj) {
+        C5380.f14991.set(this.f14994, this.f14993);
+        this.f14995.mo10411(obj);
     }
 
-    @Override // kotlin.coroutines.InterfaceC4356
-    public final void resumeWith(Object obj) {
-        this.f14997.resumeWith(obj);
-    }
-
-    @Override // kotlinx.coroutines.InterfaceC5446
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public final void mo10429(Object obj) throws DispatchException {
-        this.f14997.mo10429(obj);
-    }
-
-    @Override // kotlinx.coroutines.InterfaceC5446
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void mo10430(Object obj, InterfaceC6550 interfaceC6550) throws DispatchException {
-        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = C5379.f14991;
-        C5379 c5379 = this.f14996;
-        atomicReferenceFieldUpdater.set(c5379, null);
-        C1067 c1067 = new C1067(c5379, 24, this);
-        C5443 c5443 = this.f14997;
-        c5443.m10534(C5175.f14739, c5443.f15031, new C1093(c1067, 1));
-    }
-
-    @Override // kotlinx.coroutines.InterfaceC5411
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo10259(AbstractC5360 abstractC5360, int i) {
-        this.f14997.mo10259(abstractC5360, i);
-    }
-
-    @Override // kotlinx.coroutines.InterfaceC5446
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean mo10431(Throwable th) {
-        return this.f14997.mo10431(th);
-    }
-
-    @Override // kotlinx.coroutines.InterfaceC5446
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C4484 mo10432(Object obj, InterfaceC6550 interfaceC6550) {
-        C5379 c5379 = this.f14996;
-        C1093 c1093 = new C1093(c5379, 2, this);
-        C4484 c4484M10532 = this.f14997.m10532((C5175) obj, c1093);
-        if (c4484M10532 != null) {
-            C5379.f14991.set(c5379, null);
+    @Override // kotlinx.coroutines.selects.InterfaceC5368
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final boolean mo10412(Object obj, Object obj2) {
+        boolean zMo10412 = this.f14995.mo10412(obj, obj2);
+        if (zMo10412) {
+            C5380.f14991.set(this.f14994, this.f14993);
         }
-        return c4484M10532;
+        return zMo10412;
+    }
+
+    @Override // kotlinx.coroutines.InterfaceC5412
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final void mo10263(AbstractC5361 abstractC5361, int i) {
+        this.f14995.mo10263(abstractC5361, i);
+    }
+
+    @Override // kotlinx.coroutines.selects.InterfaceC5368
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final void mo10413(InterfaceC5398 interfaceC5398) {
+        this.f14995.mo10413(interfaceC5398);
     }
 }

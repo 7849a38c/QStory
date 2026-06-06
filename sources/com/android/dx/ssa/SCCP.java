@@ -10,7 +10,7 @@ import java.util.ArrayList;
 import java.util.BitSet;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SCCP {
     private static final int CONSTANT = 1;
@@ -264,7 +264,7 @@ public class SCCP {
             }
         L60:
             java.lang.String r7 = "Unexpected op"
-            bsh.C2632.m5294(r7)
+            bsh.C2633.m5339(r7)
             return r5
         L66:
             int r7 = r9 >>> r7

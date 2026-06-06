@@ -37,10 +37,10 @@ import net.bytebuddy.matcher.ModifierMatcher;
 import net.bytebuddy.matcher.StringMatcher;
 import net.bytebuddy.utility.JavaModule;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ElementMatchers {
     private ElementMatchers() {
@@ -67,7 +67,7 @@ public final class ElementMatchers {
         if (i >= 1) {
             return new CachingMatcher.WithInlineEviction(elementMatcher, new ConcurrentHashMap(), i);
         }
-        C5919.m11249(AbstractC6136.m11556(i, "Eviction size must be a positive number: "));
+        C5925.m11310(AbstractC6183.m11588(i, "Eviction size must be a positive number: "));
         return null;
     }
 

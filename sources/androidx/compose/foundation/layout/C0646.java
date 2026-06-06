@@ -10,47 +10,47 @@ import androidx.compose.ui.layout.InterfaceC1653;
 import androidx.compose.ui.platform.AbstractC1835;
 import androidx.compose.ui.unit.LayoutDirection;
 import java.util.WeakHashMap;
-import p052.InterfaceC6557;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0646 implements InterfaceC0645, InterfaceC0650 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f1816 = 0;
+    public final /* synthetic */ int f1817 = 0;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static C0625 m1446(InterfaceC1373 interfaceC1373) {
+    public static C0625 m1456(InterfaceC1373 interfaceC1373) {
         C1324 c1324 = (C1324) interfaceC1373;
-        View view = (View) c1324.m2373(AbstractC1835.f5331);
-        C0625 c0625M1449 = m1449(view);
-        boolean zM2368 = c1324.m2368(c0625M1449) | c1324.m2368(view);
-        Object objM2335 = c1324.m2335();
-        if (zM2368 || objM2335 == C1369.f3973) {
-            objM2335 = new C0002(c0625M1449, 9, view);
-            c1324.m2376(objM2335);
+        View view = (View) c1324.m2383(AbstractC1835.f5332);
+        C0625 c0625M1459 = m1459(view);
+        boolean zM2378 = c1324.m2378(c0625M1459) | c1324.m2378(view);
+        Object objM2345 = c1324.m2345();
+        if (zM2378 || objM2345 == C1369.f3974) {
+            objM2345 = new C0002(c0625M1459, 9, view);
+            c1324.m2386(objM2345);
         }
-        AbstractC1367.m2475(c0625M1449, (InterfaceC6557) objM2335, c1324);
-        return c0625M1449;
+        AbstractC1367.m2484(c0625M1459, (InterfaceC6558) objM2345, c1324);
+        return c0625M1459;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final C0612 m1447(int i, String str) {
-        WeakHashMap weakHashMap = C0625.f1739;
+    public static final C0612 m1457(int i, String str) {
+        WeakHashMap weakHashMap = C0625.f1740;
         return new C0612(new C0671(0, 0, 0, 0), str);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C0631 m1448(int i, String str) {
-        WeakHashMap weakHashMap = C0625.f1739;
+    public static final C0631 m1458(int i, String str) {
+        WeakHashMap weakHashMap = C0625.f1740;
         return new C0631(i, str);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static C0625 m1449(View view) {
+    public static C0625 m1459(View view) {
         C0625 c0625;
-        WeakHashMap weakHashMap = C0625.f1739;
+        WeakHashMap weakHashMap = C0625.f1740;
         synchronized (weakHashMap) {
             try {
                 Object c06252 = weakHashMap.get(view);
@@ -67,7 +67,7 @@ public final class C0646 implements InterfaceC0645, InterfaceC0650 {
     }
 
     public String toString() {
-        switch (this.f1816) {
+        switch (this.f1817) {
             case 0:
                 return "Arrangement#Center";
             default:
@@ -77,23 +77,23 @@ public final class C0646 implements InterfaceC0645, InterfaceC0650 {
 
     @Override // androidx.compose.foundation.layout.InterfaceC0645
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public void mo1435(InterfaceC1653 interfaceC1653, int i, int[] iArr, LayoutDirection layoutDirection, int[] iArr2) {
+    public void mo1445(InterfaceC1653 interfaceC1653, int i, int[] iArr, LayoutDirection layoutDirection, int[] iArr2) {
         if (layoutDirection == LayoutDirection.Ltr) {
-            AbstractC0628.m1426(i, iArr, iArr2, false);
+            AbstractC0628.m1436(i, iArr, iArr2, false);
         } else {
-            AbstractC0628.m1426(i, iArr, iArr2, true);
+            AbstractC0628.m1436(i, iArr, iArr2, true);
         }
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0650
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public void mo1410(int i, InterfaceC1653 interfaceC1653, int[] iArr, int[] iArr2) {
-        AbstractC0628.m1426(i, iArr, iArr2, false);
+    public void mo1420(int i, InterfaceC1653 interfaceC1653, int[] iArr, int[] iArr2) {
+        AbstractC0628.m1436(i, iArr, iArr2, false);
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0645, androidx.compose.foundation.layout.InterfaceC0650
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public float mo1445() {
+    public float mo1455() {
         return 0.0f;
     }
 }

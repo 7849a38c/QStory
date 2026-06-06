@@ -1,13 +1,13 @@
 package io.ktor.http.cio;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "io.ktor.http.cio.ChunkedTransferEncodingKt", f = "ChunkedTransferEncoding.kt", l = {151, 152, 154, 155, 156}, m = "writeChunk")
+@InterfaceC6862(c = "io.ktor.http.cio.ChunkedTransferEncodingKt", f = "ChunkedTransferEncoding.kt", l = {151, 152, 154, 155, 156}, m = "writeChunk")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class ChunkedTransferEncodingKt$writeChunk$1 extends ContinuationImpl {
     int I$0;
@@ -18,14 +18,14 @@ final class ChunkedTransferEncodingKt$writeChunk$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public ChunkedTransferEncodingKt$writeChunk$1(InterfaceC4356<? super ChunkedTransferEncodingKt$writeChunk$1> interfaceC4356) {
-        super(interfaceC4356);
+    public ChunkedTransferEncodingKt$writeChunk$1(InterfaceC4357<? super ChunkedTransferEncodingKt$writeChunk$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
     public final Object invokeSuspend(Object obj) {
         this.result = obj;
         this.label |= Integer.MIN_VALUE;
-        return AbstractC3956.m8355(null, null, 0, 0, this);
+        return AbstractC3957.m8345(null, null, 0, 0, this);
     }
 }

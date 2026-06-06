@@ -13,39 +13,39 @@ import androidx.lifecycle.C2386;
 import androidx.lifecycle.InterfaceC2388;
 import androidx.lifecycle.Lifecycle$Event;
 import com.davemorrissey.labs.subscaleview.R;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import p116.C7341;
-import p130.C7501;
-import p142.C7537;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
+import p116.C7342;
+import p130.C7502;
 import p142.C7538;
-import p142.InterfaceC7536;
-import p144.C7549;
-import p144.C7551;
-import p144.InterfaceC7548;
+import p142.C7539;
+import p142.InterfaceC7537;
+import p144.C7550;
+import p144.C7552;
+import p144.InterfaceC7549;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC0018, InterfaceC7548, InterfaceC7536 {
+public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC0018, InterfaceC7549, InterfaceC7537 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final InterfaceC5183 f90;
+    public final InterfaceC5184 f90;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C7537 f91;
+    public final C7538 f91;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final InterfaceC5183 f92;
+    public final InterfaceC5184 f92;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public C2386 f93;
 
     public DialogC0043(Context context, int i) {
         super(context, i);
-        this.f91 = new C7537(new C7501(this, new C7341(this, 4)));
-        this.f92 = AbstractC5186.m10210(new C0051(this, 0));
-        this.f90 = AbstractC5186.m10210(new C0051(this, 1));
+        this.f91 = new C7538(new C7502(this, new C7342(this, 4)));
+        this.f92 = AbstractC5187.m10214(new C0051(this, 0));
+        this.f90 = AbstractC5187.m10214(new C0051(this, 1));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -65,8 +65,8 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
         return m102();
     }
 
-    @Override // p144.InterfaceC7548
-    public final C7549 getNavigationEventDispatcher() {
+    @Override // p144.InterfaceC7549
+    public final C7550 getNavigationEventDispatcher() {
         return getOnBackPressedDispatcher().m27().f60;
     }
 
@@ -75,14 +75,14 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
         return (C0023) this.f90.getValue();
     }
 
-    @Override // p142.InterfaceC7536
-    public final C7538 getSavedStateRegistry() {
-        return this.f91.f20423;
+    @Override // p142.InterfaceC7537
+    public final C7539 getSavedStateRegistry() {
+        return this.f91.f20418;
     }
 
     @Override // android.app.Dialog
     public final void onBackPressed() {
-        ((C7551) this.f92.getValue()).m12758();
+        ((C7552) this.f92.getValue()).m12787();
     }
 
     @Override // android.app.Dialog
@@ -94,27 +94,27 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
             onBackInvokedDispatcher.getClass();
             onBackPressedDispatcher.m26(onBackInvokedDispatcher);
         }
-        this.f91.m12729(bundle);
-        m102().m4489(Lifecycle$Event.ON_CREATE);
+        this.f91.m12758(bundle);
+        m102().m4499(Lifecycle$Event.ON_CREATE);
     }
 
     @Override // android.app.Dialog
     public final Bundle onSaveInstanceState() {
         Bundle bundleOnSaveInstanceState = super.onSaveInstanceState();
         bundleOnSaveInstanceState.getClass();
-        this.f91.m12728(bundleOnSaveInstanceState);
+        this.f91.m12757(bundleOnSaveInstanceState);
         return bundleOnSaveInstanceState;
     }
 
     @Override // android.app.Dialog
     public final void onStart() {
         super.onStart();
-        m102().m4489(Lifecycle$Event.ON_RESUME);
+        m102().m4499(Lifecycle$Event.ON_RESUME);
     }
 
     @Override // android.app.Dialog
     public void onStop() {
-        m102().m4489(Lifecycle$Event.ON_DESTROY);
+        m102().m4499(Lifecycle$Event.ON_DESTROY);
         this.f93 = null;
         super.onStop();
     }

@@ -1,12 +1,12 @@
 package kotlin.jvm.internal;
 
-import kotlin.reflect.InterfaceC5093;
-import kotlin.reflect.InterfaceC5109;
+import kotlin.reflect.InterfaceC5094;
+import kotlin.reflect.InterfaceC5110;
 import net.bytebuddy.description.method.MethodDescription;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class FunctionReference extends CallableReference implements InterfaceC4382, InterfaceC5109 {
+public class FunctionReference extends CallableReference implements InterfaceC4383, InterfaceC5110 {
     private final int arity;
 
     public FunctionReference(int i, Object obj, Class cls, String str, String str2, int i2) {
@@ -15,8 +15,8 @@ public class FunctionReference extends CallableReference implements InterfaceC43
     }
 
     @Override // kotlin.jvm.internal.CallableReference
-    public InterfaceC5093 computeReflected() {
-        return AbstractC4395.f12971.mo8928(this);
+    public InterfaceC5094 computeReflected() {
+        return AbstractC4396.f12975.mo8918(this);
     }
 
     public boolean equals(Object obj) {
@@ -25,57 +25,57 @@ public class FunctionReference extends CallableReference implements InterfaceC43
         }
         if (obj instanceof FunctionReference) {
             FunctionReference functionReference = (FunctionReference) obj;
-            return getName().equals(functionReference.getName()) && getSignature().equals(functionReference.getSignature()) && AbstractC4394.m8917(getBoundReceiver(), functionReference.getBoundReceiver()) && AbstractC4394.m8917(getOwner(), functionReference.getOwner());
+            return getName().equals(functionReference.getName()) && getSignature().equals(functionReference.getSignature()) && AbstractC4395.m8907(getBoundReceiver(), functionReference.getBoundReceiver()) && AbstractC4395.m8907(getOwner(), functionReference.getOwner());
         }
-        if (obj instanceof InterfaceC5109) {
+        if (obj instanceof InterfaceC5110) {
             return obj.equals(compute());
         }
         return false;
     }
 
-    @Override // kotlin.jvm.internal.InterfaceC4382
+    @Override // kotlin.jvm.internal.InterfaceC4383
     public int getArity() {
         return this.arity;
     }
 
     @Override // kotlin.jvm.internal.CallableReference
-    public InterfaceC5109 getReflected() {
-        return (InterfaceC5109) super.getReflected();
+    public InterfaceC5110 getReflected() {
+        return (InterfaceC5110) super.getReflected();
     }
 
     public int hashCode() {
         return getSignature().hashCode() + ((getName().hashCode() + (getOwner() == null ? 0 : getOwner().hashCode() * 31)) * 31);
     }
 
-    @Override // kotlin.reflect.InterfaceC5109
+    @Override // kotlin.reflect.InterfaceC5110
     public boolean isExternal() {
         return getReflected().isExternal();
     }
 
-    @Override // kotlin.reflect.InterfaceC5109
+    @Override // kotlin.reflect.InterfaceC5110
     public boolean isInfix() {
         return getReflected().isInfix();
     }
 
-    @Override // kotlin.reflect.InterfaceC5109
+    @Override // kotlin.reflect.InterfaceC5110
     public boolean isInline() {
         return getReflected().isInline();
     }
 
-    @Override // kotlin.reflect.InterfaceC5109
+    @Override // kotlin.reflect.InterfaceC5110
     public boolean isOperator() {
         return getReflected().isOperator();
     }
 
-    @Override // kotlin.jvm.internal.CallableReference, kotlin.reflect.InterfaceC5093
+    @Override // kotlin.jvm.internal.CallableReference, kotlin.reflect.InterfaceC5094
     public boolean isSuspend() {
         return getReflected().isSuspend();
     }
 
     public String toString() {
-        InterfaceC5093 interfaceC5093Compute = compute();
-        if (interfaceC5093Compute != this) {
-            return interfaceC5093Compute.toString();
+        InterfaceC5094 interfaceC5094Compute = compute();
+        if (interfaceC5094Compute != this) {
+            return interfaceC5094Compute.toString();
         }
         if (MethodDescription.CONSTRUCTOR_INTERNAL_NAME.equals(getName())) {
             return "constructor (Kotlin reflection is not available)";

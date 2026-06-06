@@ -1,6 +1,6 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.Rop;
@@ -12,10 +12,10 @@ import com.android.dx.rop.cst.CstMethodHandle;
 import com.android.dx.rop.cst.CstProtoRef;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.cst.CstType;
-import com.google.protobuf.C3682;
+import com.google.protobuf.C3683;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RopToDop {
     private static final HashMap<Rop, Dop> MAP;
@@ -240,7 +240,7 @@ public final class RopToDop {
             if (constant instanceof CstProtoRef) {
                 return Dops.CONST_METHOD_TYPE;
             }
-            C2632.m5294("Unexpected constant type");
+            C2633.m5339("Unexpected constant type");
             return null;
         }
         if (opcode2 == 41) {
@@ -268,7 +268,7 @@ public final class RopToDop {
                 case 9:
                     return Dops.MOVE_RESULT_OBJECT;
                 default:
-                    C2632.m5294("Unexpected basic type");
+                    C2633.m5339("Unexpected basic type");
                     return null;
             }
         }
@@ -365,7 +365,7 @@ public final class RopToDop {
                         return Dops.INVOKE_CUSTOM;
                 }
         }
-        C3682.m7938(opcode, "unknown rop: ");
+        C3683.m7925(opcode, "unknown rop: ");
         return null;
     }
 }

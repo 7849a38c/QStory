@@ -1,53 +1,45 @@
 package org.apache.commons.compress.archivers.zip;
 
-import java.util.zip.ZipException;
-import p376.AbstractC8977;
-
-/* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5617 implements InterfaceC5588 {
+public final class C5617 implements Cloneable {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public static final ZipShort f15483 = new ZipShort(51966);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public int f15476;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public boolean f15477;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public int f15478;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final ZipShort f15482 = new ZipShort(0);
+    public boolean f15479;
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
-    public final byte[] getCentralDirectoryData() {
-        return AbstractC8977.f25219;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public boolean f15480;
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
-    public final ZipShort getCentralDirectoryLength() {
-        return f15482;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public boolean f15481;
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
-    public final ZipShort getHeaderId() {
-        return f15483;
-    }
-
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
-    public final byte[] getLocalFileDataData() {
-        return AbstractC8977.f25219;
-    }
-
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
-    public final ZipShort getLocalFileDataLength() {
-        return f15482;
-    }
-
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
-    public final void parseFromCentralDirectoryData(byte[] bArr, int i, int i2) throws ZipException {
-        parseFromLocalFileData(bArr, i, i2);
-    }
-
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
-    public final void parseFromLocalFileData(byte[] bArr, int i, int i2) throws ZipException {
-        if (i2 != 0) {
-            throw new ZipException("JarMarker doesn't expect any data");
+    public final Object clone() {
+        try {
+            return super.clone();
+        } catch (CloneNotSupportedException e) {
+            throw new UnsupportedOperationException("GeneralPurposeBit is not Cloneable?", e);
         }
+    }
+
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof C5617)) {
+            return false;
+        }
+        C5617 c5617 = (C5617) obj;
+        return c5617.f15480 == this.f15480 && c5617.f15477 == this.f15477 && c5617.f15481 == this.f15481 && c5617.f15479 == this.f15479;
+    }
+
+    public final int hashCode() {
+        return (((((((this.f15480 ? 1 : 0) * 17) + (this.f15477 ? 1 : 0)) * 13) + (this.f15481 ? 1 : 0)) * 7) + (this.f15479 ? 1 : 0)) * 3;
     }
 }

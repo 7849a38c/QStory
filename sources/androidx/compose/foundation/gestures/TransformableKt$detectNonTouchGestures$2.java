@@ -2,32 +2,32 @@ package androidx.compose.foundation.gestures;
 
 import androidx.compose.ui.input.pointer.C1643;
 import androidx.compose.ui.input.pointer.InterfaceC1633;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
-import kotlin.coroutines.InterfaceC4359;
+import kotlin.coroutines.InterfaceC4357;
+import kotlin.coroutines.InterfaceC4360;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import kotlinx.coroutines.channels.InterfaceC5206;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import kotlinx.coroutines.channels.InterfaceC5207;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.gestures.TransformableKt$detectNonTouchGestures$2", f = "Transformable.kt", l = {288, 315, 331, 349}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.gestures.TransformableKt$detectNonTouchGestures$2", f = "Transformable.kt", l = {288, 315, 331, 349}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class TransformableKt$detectNonTouchGestures$2 extends RestrictedSuspendLambda implements InterfaceC6553 {
-    final /* synthetic */ InterfaceC5206 $channel;
-    final /* synthetic */ InterfaceC4359 $currentContext;
+final class TransformableKt$detectNonTouchGestures$2 extends RestrictedSuspendLambda implements InterfaceC6554 {
+    final /* synthetic */ InterfaceC5207 $channel;
+    final /* synthetic */ InterfaceC4360 $currentContext;
     final /* synthetic */ InterfaceC0548 $scrollConfig;
     private /* synthetic */ Object L$0;
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public TransformableKt$detectNonTouchGestures$2(InterfaceC4359 interfaceC4359, InterfaceC0548 interfaceC0548, InterfaceC5206 interfaceC5206, InterfaceC4356<? super TransformableKt$detectNonTouchGestures$2> interfaceC4356) {
-        super(2, interfaceC4356);
-        this.$currentContext = interfaceC4359;
+    public TransformableKt$detectNonTouchGestures$2(InterfaceC4360 interfaceC4360, InterfaceC0548 interfaceC0548, InterfaceC5207 interfaceC5207, InterfaceC4357<? super TransformableKt$detectNonTouchGestures$2> interfaceC4357) {
+        super(2, interfaceC4357);
+        this.$currentContext = interfaceC4360;
         this.$scrollConfig = interfaceC0548;
-        this.$channel = interfaceC5206;
+        this.$channel = interfaceC5207;
     }
 
     private static final boolean invokeSuspend$lambda$0(C1643 c1643) {
@@ -43,15 +43,15 @@ final class TransformableKt$detectNonTouchGestures$2 extends RestrictedSuspendLa
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        TransformableKt$detectNonTouchGestures$2 transformableKt$detectNonTouchGestures$2 = new TransformableKt$detectNonTouchGestures$2(this.$currentContext, this.$scrollConfig, this.$channel, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        TransformableKt$detectNonTouchGestures$2 transformableKt$detectNonTouchGestures$2 = new TransformableKt$detectNonTouchGestures$2(this.$currentContext, this.$scrollConfig, this.$channel, interfaceC4357);
         transformableKt$detectNonTouchGestures$2.L$0 = obj;
         return transformableKt$detectNonTouchGestures$2;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((TransformableKt$detectNonTouchGestures$2) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((TransformableKt$detectNonTouchGestures$2) create(interfaceC1633, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:84:0x018f, code lost:
@@ -60,7 +60,7 @@ final class TransformableKt$detectNonTouchGestures$2 extends RestrictedSuspendLa
      */
     /* JADX WARN: Code restructure failed: missing block: B:87:0x0199, code lost:
     
-        if (androidx.compose.foundation.gestures.AbstractC0521.m1288(r11) != null) goto L74;
+        if (androidx.compose.foundation.gestures.AbstractC0521.m1298(r11) != null) goto L74;
      */
     /* JADX WARN: Code restructure failed: missing block: B:98:0x019c, code lost:
     

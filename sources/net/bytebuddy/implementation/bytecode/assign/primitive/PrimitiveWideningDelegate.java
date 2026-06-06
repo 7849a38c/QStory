@@ -1,6 +1,6 @@
 package net.bytebuddy.implementation.bytecode.assign.primitive;
 
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import net.bytebuddy.description.type.TypeDefinition;
 import net.bytebuddy.implementation.Implementation;
 import net.bytebuddy.implementation.bytecode.StackManipulation;
@@ -18,7 +18,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'BOOLEAN' us
 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
  */
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class PrimitiveWideningDelegate {
     private static final /* synthetic */ PrimitiveWideningDelegate[] $VALUES;
@@ -537,7 +537,7 @@ public final class PrimitiveWideningDelegate {
         if (typeDefinition.represents(Double.TYPE)) {
             return DOUBLE;
         }
-        C4210.m8614(typeDefinition, "Not a primitive, non-void type: ");
+        C4211.m8604(typeDefinition, "Not a primitive, non-void type: ");
         return null;
     }
 
@@ -574,7 +574,7 @@ public final class PrimitiveWideningDelegate {
         if (typeDefinition.represents(Double.TYPE)) {
             return this.toDoubleStackManipulation;
         }
-        C4210.m8614(typeDefinition, "Not a primitive non-void type: ");
+        C4211.m8604(typeDefinition, "Not a primitive non-void type: ");
         return null;
     }
 }

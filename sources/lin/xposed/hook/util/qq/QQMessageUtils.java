@@ -1,31 +1,30 @@
 package lin.xposed.hook.util.qq;
 
-import com.bumptech.glide.AbstractC3056;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-import p007.AbstractC6136;
-import p032.AbstractC6317;
-import p032.AbstractC6318;
-import p032.C6316;
-import p037.C6368;
+import p033.AbstractC6336;
+import p033.AbstractC6337;
+import p033.C6335;
+import p038.C6385;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class QQMessageUtils {
-    public static final String TAG = AbstractC3056.m6668(-3937654557115680167L);
+    public static final String TAG = AbstractC8405.m13972(964);
 
     public static List<String> getMsgRecordMd5List(Object obj) {
-        ArrayList arrayList = (ArrayList) AbstractC6317.m11831(ArrayList.class, AbstractC3056.m6668(-3937563413614691751L), obj);
+        ArrayList arrayList = (ArrayList) AbstractC6336.m11859(ArrayList.class, AbstractC8405.m13972(152), obj);
         ArrayList arrayList2 = new ArrayList();
         for (Object obj2 : arrayList) {
-            C6316 c6316M11826 = C6316.m11826(obj2.getClass());
-            c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937579635706168743L);
-            c6316M11826.f17409.f3616 = AbstractC6318.m11838(AbstractC3056.m6668(-3937575778825536935L));
-            Object objM11828 = c6316M11826.m11828(obj2, new Object[0]);
-            if (objM11828 != null) {
-                arrayList2.add(getPicElementMd5(objM11828));
+            C6335 c6335M11854 = C6335.m11854(obj2.getClass());
+            c6335M11854.f17458.f3618 = AbstractC8405.m13972(140);
+            c6335M11854.f17458.f3617 = AbstractC6337.m11866(AbstractC8405.m13972(178));
+            Object objM11856 = c6335M11854.m11856(obj2, new Object[0]);
+            if (objM11856 != null) {
+                arrayList2.add(getPicElementMd5(objM11856));
             }
         }
         return arrayList2;
@@ -33,88 +32,80 @@ public class QQMessageUtils {
 
     public static Map<String, String> getMsgRecordMd5UrlMap(Object obj) {
         String picElementMd5;
-        ArrayList arrayList = (ArrayList) AbstractC6317.m11831(ArrayList.class, AbstractC3056.m6668(-3937563413614691751L), obj);
-        int iIntValue = ((Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937565801616508327L), obj)).intValue();
+        ArrayList arrayList = (ArrayList) AbstractC6336.m11859(ArrayList.class, AbstractC8405.m13972(152), obj);
+        int iIntValue = ((Integer) AbstractC6336.m11859(Integer.TYPE, AbstractC8405.m13972(125), obj)).intValue();
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         for (Object obj2 : arrayList) {
-            C6316 c6316M11826 = C6316.m11826(obj2.getClass());
-            c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937579635706168743L);
-            c6316M11826.f17409.f3616 = AbstractC6318.m11838(AbstractC3056.m6668(-3937575778825536935L));
-            Object objM11828 = c6316M11826.m11828(obj2, new Object[0]);
-            if (objM11828 != null && (picElementMd5 = getPicElementMd5(objM11828)) != null && !picElementMd5.isEmpty()) {
-                linkedHashMap.put(picElementMd5, getPicElementUrl(iIntValue, objM11828));
+            C6335 c6335M11854 = C6335.m11854(obj2.getClass());
+            c6335M11854.f17458.f3618 = AbstractC8405.m13972(140);
+            c6335M11854.f17458.f3617 = AbstractC6337.m11866(AbstractC8405.m13972(178));
+            Object objM11856 = c6335M11854.m11856(obj2, new Object[0]);
+            if (objM11856 != null && (picElementMd5 = getPicElementMd5(objM11856)) != null && !picElementMd5.isEmpty()) {
+                linkedHashMap.put(picElementMd5, getPicElementUrl(iIntValue, objM11856));
             }
         }
         return linkedHashMap;
     }
 
     public static String getMsgRecordPicUrl(Object obj) {
-        ArrayList arrayList = (ArrayList) AbstractC6317.m11831(ArrayList.class, AbstractC3056.m6668(-3937563413614691751L), obj);
-        int iIntValue = ((Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937565801616508327L), obj)).intValue();
-        String strM6668 = AbstractC3056.m6668(-3937561979095614887L);
+        ArrayList arrayList = (ArrayList) AbstractC6336.m11859(ArrayList.class, AbstractC8405.m13972(152), obj);
+        int iIntValue = ((Integer) AbstractC6336.m11859(Integer.TYPE, AbstractC8405.m13972(125), obj)).intValue();
+        String picElementUrl = "";
         for (Object obj2 : arrayList) {
-            C6316 c6316M11826 = C6316.m11826(obj2.getClass());
-            c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937579635706168743L);
-            c6316M11826.f17409.f3616 = AbstractC6318.m11838(AbstractC3056.m6668(-3937575778825536935L));
-            Object objM11828 = c6316M11826.m11828(obj2, new Object[0]);
-            if (objM11828 != null) {
-                strM6668 = getPicElementUrl(iIntValue, objM11828);
+            C6335 c6335M11854 = C6335.m11854(obj2.getClass());
+            c6335M11854.f17458.f3618 = AbstractC8405.m13972(140);
+            c6335M11854.f17458.f3617 = AbstractC6337.m11866(AbstractC8405.m13972(178));
+            Object objM11856 = c6335M11854.m11856(obj2, new Object[0]);
+            if (objM11856 != null) {
+                picElementUrl = getPicElementUrl(iIntValue, objM11856);
             }
         }
-        return strM6668;
+        return picElementUrl;
     }
 
     public static List<String> getMsgRecordPicUrlList(Object obj) {
-        ArrayList arrayList = (ArrayList) AbstractC6317.m11831(ArrayList.class, AbstractC3056.m6668(-3937563413614691751L), obj);
-        int iIntValue = ((Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937565801616508327L), obj)).intValue();
+        ArrayList arrayList = (ArrayList) AbstractC6336.m11859(ArrayList.class, AbstractC8405.m13972(152), obj);
+        int iIntValue = ((Integer) AbstractC6336.m11859(Integer.TYPE, AbstractC8405.m13972(125), obj)).intValue();
         ArrayList arrayList2 = new ArrayList();
         for (Object obj2 : arrayList) {
-            C6316 c6316M11826 = C6316.m11826(obj2.getClass());
-            c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937579635706168743L);
-            c6316M11826.f17409.f3616 = AbstractC6318.m11838(AbstractC3056.m6668(-3937575778825536935L));
-            Object objM11828 = c6316M11826.m11828(obj2, new Object[0]);
-            if (objM11828 != null) {
-                arrayList2.add(getPicElementUrl(iIntValue, objM11828));
+            C6335 c6335M11854 = C6335.m11854(obj2.getClass());
+            c6335M11854.f17458.f3618 = AbstractC8405.m13972(140);
+            c6335M11854.f17458.f3617 = AbstractC6337.m11866(AbstractC8405.m13972(178));
+            Object objM11856 = c6335M11854.m11856(obj2, new Object[0]);
+            if (objM11856 != null) {
+                arrayList2.add(getPicElementUrl(iIntValue, objM11856));
             }
         }
         return arrayList2;
     }
 
     public static String getPicElementMd5(Object obj) {
-        return (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937575551192270247L), obj);
+        return (String) AbstractC6336.m11859(String.class, AbstractC8405.m13972(179), obj);
     }
 
     public static String getPicElementUrl(int i, Object obj) {
-        String str = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937655171296003495L), obj);
-        String str2 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937625871029110183L), obj);
-        String str3 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937575551192270247L), obj);
-        String strM6668 = AbstractC3056.m6668(-3937655201360774567L);
+        String str = (String) AbstractC6336.m11859(String.class, AbstractC8405.m13972(957), obj);
+        String str2 = (String) AbstractC6336.m11859(String.class, AbstractC8405.m13972(719), obj);
+        String str3 = (String) AbstractC6336.m11859(String.class, AbstractC8405.m13972(179), obj);
+        String strM13972 = AbstractC8405.m13972(958);
         if (str != null && !str.isEmpty()) {
-            if (!str.startsWith(AbstractC3056.m6668(-3937655020972148135L))) {
-                return strM6668.concat(str);
+            if (!str.startsWith(AbstractC8405.m13972(959))) {
+                return strM13972.concat(str);
             }
-            String str4 = C6368.f17502;
-            if (str.contains(AbstractC3056.m6668(-3937655063921821095L))) {
-                str4 = C6368.f17503;
+            String str4 = C6385.f17548;
+            if (str.contains(AbstractC8405.m13972(960))) {
+                str4 = C6385.f17549;
             }
-            return strM6668 + str + str4;
+            return strM13972 + str + str4;
         }
         if (str2.length() < 64) {
-            return AbstractC3056.m6668(-3937609133541557671L) + str3.toUpperCase() + AbstractC3056.m6668(-3937654737504306599L);
+            return AbstractC8405.m13972(512) + str3.toUpperCase() + AbstractC8405.m13972(963);
         }
-        String strM66682 = AbstractC3056.m6668(-3937561979095614887L);
-        if (i == 1) {
-            strM66682 = AbstractC3056.m6668(-3937655008087246247L);
-        } else if (i == 2) {
-            strM66682 = AbstractC3056.m6668(-3937654995202344359L);
+        String strM13973 = i == 1 ? AbstractC8405.m13973("喵呜喵喵喵喵呜喵~喵呜喵喵喵喵喵呜~喵呜喵喵呜喵呜喵~喵呜喵呜呜呜呜喵") : i == 2 ? AbstractC8405.m13973("喵呜喵喵喵喵呜喵~喵呜喵喵喵喵喵呜~喵呜喵喵呜喵呜喵~喵呜喵呜呜呜呜呜") : "";
+        String str5 = C6385.f17548;
+        if (strM13973.equals(AbstractC8405.m13973("喵呜喵喵喵喵呜喵~喵呜喵喵喵喵喵呜~喵呜喵喵呜喵呜喵~喵呜喵呜呜呜呜喵"))) {
+            str5 = C6385.f17549;
         }
-        String str5 = C6368.f17502;
-        if (strM66682.equals(AbstractC3056.m6668(-3937655008087246247L))) {
-            str5 = C6368.f17503;
-        }
-        StringBuilder sb = new StringBuilder();
-        AbstractC6136.m11544(-3937654879238227367L, sb, strM66682);
-        AbstractC6136.m11544(-3937654801928816039L, sb, str2);
-        return AbstractC6136.m11557(-3937654703144568231L, sb, str5);
+        return AbstractC8405.m13972(961) + strM13973 + AbstractC8405.m13972(962) + str2 + AbstractC8405.m13973("喵呜喵呜喵呜喵呜~喵喵喵喵喵呜呜喵~喵喵喵喵呜喵呜喵~喵喵喵喵呜呜喵呜~喵喵喵喵喵呜呜喵~喵呜喵呜喵喵喵呜~喵呜喵呜喵喵喵呜") + str5;
     }
 }

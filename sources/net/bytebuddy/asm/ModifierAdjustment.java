@@ -27,7 +27,7 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class ModifierAdjustment extends AsmVisitorWrapper.AbstractBase {
@@ -35,7 +35,7 @@ public class ModifierAdjustment extends AsmVisitorWrapper.AbstractBase {
     private final List<Adjustment<MethodDescription>> methodAdjustments;
     private final List<Adjustment<TypeDescription>> typeAdjustments;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Adjustment<T> implements ElementMatcher<T> {
         private final ElementMatcher<? super T> matcher;
@@ -58,7 +58,7 @@ public class ModifierAdjustment extends AsmVisitorWrapper.AbstractBase {
         }
 
         public int hashCode() {
-            return this.resolver.hashCode() + AbstractC2442.m4576(this.matcher, getClass().hashCode() * 31, 31);
+            return this.resolver.hashCode() + AbstractC2442.m4586(this.matcher, getClass().hashCode() * 31, 31);
         }
 
         @Override // net.bytebuddy.matcher.ElementMatcher
@@ -71,7 +71,7 @@ public class ModifierAdjustment extends AsmVisitorWrapper.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ModifierAdjustingClassVisitor extends ClassVisitor {
         private final List<Adjustment<FieldDescription.InDefinedShape>> fieldAdjustments;
         private final Map<String, FieldDescription.InDefinedShape> fields;
@@ -183,7 +183,7 @@ public class ModifierAdjustment extends AsmVisitorWrapper.AbstractBase {
     }
 
     public int hashCode() {
-        return this.methodAdjustments.hashCode() + AbstractC0053.m159(this.fieldAdjustments, AbstractC0053.m159(this.typeAdjustments, getClass().hashCode() * 31, 31), 31);
+        return this.methodAdjustments.hashCode() + AbstractC0053.m160(this.fieldAdjustments, AbstractC0053.m160(this.typeAdjustments, getClass().hashCode() * 31, 31), 31);
     }
 
     public ModifierAdjustment withConstructorModifiers(ElementMatcher<? super MethodDescription> elementMatcher, List<? extends ModifierContributor.ForMethod> list) {

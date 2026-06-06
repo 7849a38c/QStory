@@ -4,9 +4,9 @@ import androidx.activity.AbstractC0053;
 import androidx.collection.C0276;
 import androidx.fragment.app.C2308;
 import androidx.profileinstaller.AbstractC2442;
-import com.alibaba.fastjson2.C2941;
-import com.google.protobuf.C3682;
-import io.ktor.util.C4210;
+import com.alibaba.fastjson2.C2942;
+import com.google.protobuf.C3683;
+import io.ktor.util.C4211;
 import java.io.Serializable;
 import java.lang.annotation.Annotation;
 import java.lang.annotation.Documented;
@@ -25,7 +25,7 @@ import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.asm.AsmVisitorWrapper;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
@@ -78,13 +78,12 @@ import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.visitor.LocalVariableAwareMethodVisitor;
-import p007.AbstractC6136;
-import p144.C7546;
-import p330.C8796;
-import p383.AbstractC9032;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisitorWrapper {
@@ -96,7 +95,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
     private final TypePoolResolver typePoolResolver;
 
     /* JADX INFO: renamed from: net.bytebuddy.asm.MemberSubstitution$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$net$bytebuddy$asm$MemberSubstitution$Replacement$InvocationType;
 
@@ -114,7 +113,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -128,7 +127,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER, ElementType.METHOD, ElementType.CONSTRUCTOR})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -142,7 +141,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         int value();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER, ElementType.METHOD, ElementType.CONSTRUCTOR})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -150,7 +149,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -170,7 +169,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         String name() default "_";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -180,7 +179,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         String value() default "";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -190,7 +189,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         String value() default "";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER, ElementType.METHOD, ElementType.CONSTRUCTOR})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -202,7 +201,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         String value() default "";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -218,7 +217,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         JavaConstant.MethodHandle.HandleType type();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class LambdaMetaFactoryMatcher implements ElementMatcher<JavaConstant.MethodHandle> {
         @Override // net.bytebuddy.matcher.ElementMatcher
         public boolean matches(@MaybeNull JavaConstant.MethodHandle methodHandle) {
@@ -226,7 +225,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -234,7 +233,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         Source source() default Source.SUBSTITUTED_ELEMENT;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -244,7 +243,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         Source source() default Source.SUBSTITUTED_ELEMENT;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -252,10 +251,10 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         Source source() default Source.SUBSTITUTED_ELEMENT;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Target {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ForDynamicInvocation implements Target {
             private final List<? extends JavaConstant> arguments;
             private final JavaConstant.MethodType methodType;
@@ -286,7 +285,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ForMember implements Target {
             private final ByteCodeElement.Member member;
             private final TypeDescription receiverType;
@@ -324,7 +323,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         boolean isStaticDispatch();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER, ElementType.METHOD, ElementType.CONSTRUCTOR})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -336,7 +335,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @java.lang.annotation.Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -420,13 +419,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         return new SubstitutingMethodVisitor(methodVisitor, typeDescription, methodDescription, this.methodGraphCompiler, this.strict, this.failIfNoMatch, this.replacementFactory.make(typeDescription, methodDescription, typePoolResolve), context, typePoolResolve, context.getClassFileVersion().isAtLeast(ClassFileVersion.JAVA_V11));
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Replacement {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Binding {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForDynamicInvocation implements Binding {
                 private final List<JavaConstant> arguments;
@@ -453,7 +452,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
 
                 public int hashCode() {
-                    return this.substitution.hashCode() + AbstractC0053.m159(this.arguments, AbstractC6136.m11539((this.methodType.hashCode() + (getClass().hashCode() * 31)) * 31, 31, this.name), 31);
+                    return this.substitution.hashCode() + AbstractC0053.m160(this.arguments, AbstractC6183.m11572((this.methodType.hashCode() + (getClass().hashCode() * 31)) * 31, 31, this.name), 31);
                 }
 
                 @Override // net.bytebuddy.asm.MemberSubstitution.Replacement.Binding
@@ -467,7 +466,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForMember implements Binding {
                 private final ByteCodeElement.Member member;
@@ -492,7 +491,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
 
                 public int hashCode() {
-                    return this.substitution.hashCode() + ((this.member.hashCode() + AbstractC2442.m4574(this.receiver, getClass().hashCode() * 31, 31)) * 31);
+                    return this.substitution.hashCode() + ((this.member.hashCode() + AbstractC2442.m4584(this.receiver, getClass().hashCode() * 31, 31)) * 31);
                 }
 
                 @Override // net.bytebuddy.asm.MemberSubstitution.Replacement.Binding
@@ -506,7 +505,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Unresolved implements Binding {
                 INSTANCE;
 
@@ -526,7 +525,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             StackManipulation make(TypeList.Generic generic, TypeDescription.Generic generic2, JavaConstant.MethodHandle methodHandle, StackManipulation stackManipulation, int i);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum InvocationType {
             VIRTUAL,
             SUPER,
@@ -562,7 +561,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
         Binding bind(TypeDescription typeDescription, MethodDescription methodDescription, JavaConstant.MethodHandle methodHandle, JavaConstant.MethodType methodType, String str, List<JavaConstant> list);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements Replacement, Factory {
             INSTANCE;
 
@@ -587,7 +586,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForElementMatchers implements Replacement {
             private final ElementMatcher<? super FieldDescription> fieldMatcher;
@@ -598,7 +597,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             private final ElementMatcher<? super MethodDescription> methodMatcher;
             private final Substitution<? super Target.ForMember> substitution;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final ElementMatcher<? super FieldDescription> fieldMatcher;
@@ -643,7 +642,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
 
                 public int hashCode() {
-                    return this.substitutionFactory.hashCode() + ((((((((AbstractC2442.m4576(this.methodMatcher, AbstractC2442.m4576(this.fieldMatcher, getClass().hashCode() * 31, 31), 31) + (this.matchFieldRead ? 1 : 0)) * 31) + (this.matchFieldWrite ? 1 : 0)) * 31) + (this.includeVirtualCalls ? 1 : 0)) * 31) + (this.includeSuperCalls ? 1 : 0)) * 31);
+                    return this.substitutionFactory.hashCode() + ((((((((AbstractC2442.m4586(this.methodMatcher, AbstractC2442.m4586(this.fieldMatcher, getClass().hashCode() * 31, 31), 31) + (this.matchFieldRead ? 1 : 0)) * 31) + (this.matchFieldWrite ? 1 : 0)) * 31) + (this.includeVirtualCalls ? 1 : 0)) * 31) + (this.includeSuperCalls ? 1 : 0)) * 31);
                 }
 
                 @Override // net.bytebuddy.asm.MemberSubstitution.Replacement.Factory
@@ -684,7 +683,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
 
             public int hashCode() {
-                return this.substitution.hashCode() + ((((((((AbstractC2442.m4576(this.methodMatcher, AbstractC2442.m4576(this.fieldMatcher, getClass().hashCode() * 31, 31), 31) + (this.matchFieldRead ? 1 : 0)) * 31) + (this.matchFieldWrite ? 1 : 0)) * 31) + (this.includeVirtualCalls ? 1 : 0)) * 31) + (this.includeSuperCalls ? 1 : 0)) * 31);
+                return this.substitution.hashCode() + ((((((((AbstractC2442.m4586(this.methodMatcher, AbstractC2442.m4586(this.fieldMatcher, getClass().hashCode() * 31, 31), 31) + (this.matchFieldRead ? 1 : 0)) * 31) + (this.matchFieldWrite ? 1 : 0)) * 31) + (this.includeVirtualCalls ? 1 : 0)) * 31) + (this.includeSuperCalls ? 1 : 0)) * 31);
             }
 
             @Override // net.bytebuddy.asm.MemberSubstitution.Replacement
@@ -698,7 +697,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForDynamicInvocation implements Replacement {
             private final ElementMatcher.Junction<? super List<JavaConstant>> argumentsMatcher;
@@ -707,7 +706,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             private final Substitution<? super Target.ForDynamicInvocation> substitution;
             private final ElementMatcher.Junction<? super JavaConstant.MethodType> typeMatcher;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final ElementMatcher.Junction<? super List<JavaConstant>> argumentsMatcher;
@@ -736,7 +735,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
 
                 public int hashCode() {
-                    return this.substitutionFactory.hashCode() + ((this.argumentsMatcher.hashCode() + ((this.typeMatcher.hashCode() + ((this.nameMatcher.hashCode() + AbstractC2442.m4576(this.handleMatcher, getClass().hashCode() * 31, 31)) * 31)) * 31)) * 31);
+                    return this.substitutionFactory.hashCode() + ((this.argumentsMatcher.hashCode() + ((this.typeMatcher.hashCode() + ((this.nameMatcher.hashCode() + AbstractC2442.m4586(this.handleMatcher, getClass().hashCode() * 31, 31)) * 31)) * 31)) * 31);
                 }
 
                 @Override // net.bytebuddy.asm.MemberSubstitution.Replacement.Factory
@@ -770,7 +769,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
 
             public int hashCode() {
-                return this.substitution.hashCode() + ((this.argumentsMatcher.hashCode() + ((this.typeMatcher.hashCode() + ((this.nameMatcher.hashCode() + AbstractC2442.m4576(this.handleMatcher, getClass().hashCode() * 31, 31)) * 31)) * 31)) * 31);
+                return this.substitution.hashCode() + ((this.argumentsMatcher.hashCode() + ((this.typeMatcher.hashCode() + ((this.nameMatcher.hashCode() + AbstractC2442.m4586(this.handleMatcher, getClass().hashCode() * 31, 31)) * 31)) * 31)) * 31);
             }
 
             @Override // net.bytebuddy.asm.MemberSubstitution.Replacement
@@ -784,7 +783,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForFirstBinding implements Replacement {
             private final List<? extends Replacement> replacements;
@@ -873,11 +872,11 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Factory {
             Replacement make(TypeDescription typeDescription, MethodDescription methodDescription, TypePool typePool);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Compound implements Factory {
                 private final List<Factory> factories;
@@ -921,7 +920,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Source {
         SUBSTITUTED_ELEMENT { // from class: net.bytebuddy.asm.MemberSubstitution.Source.1
             @Override // net.bytebuddy.asm.MemberSubstitution.Source
@@ -1024,7 +1023,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         };
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Value {
             private final int offset;
@@ -1055,7 +1054,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
 
             public int hashCode() {
-                return AbstractC2442.m4575(this.typeDescription, getClass().hashCode() * 31, 31) + this.offset;
+                return AbstractC2442.m4585(this.typeDescription, getClass().hashCode() * 31, 31) + this.offset;
             }
         }
 
@@ -1078,24 +1077,24 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Substitution<T extends Target> {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Factory<S extends Target> {
             Substitution<? super S> make(TypeDescription typeDescription, MethodDescription methodDescription, TypePool typePool);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForFieldAccess implements Substitution<Target> {
             private final FieldResolver fieldResolver;
             private final TypeDescription instrumentedType;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface FieldResolver {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForElementMatcher implements FieldResolver {
                     private final TypeDescription instrumentedType;
@@ -1118,17 +1117,17 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
 
                     public int hashCode() {
-                        return this.matcher.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                        return this.matcher.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
                     }
 
                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.ForFieldAccess.FieldResolver
                     public FieldDescription resolve(Target target, TypeList.Generic generic, TypeDescription.Generic generic2) {
                         if (generic.isEmpty()) {
-                            C7546.m12745(generic, "Cannot substitute parameterless instruction with ");
+                            C7547.m12774(generic, "Cannot substitute parameterless instruction with ");
                             return null;
                         }
                         if (generic.get(0).isPrimitive() || generic.get(0).isArray()) {
-                            C4210.m8615(generic.get(0), "Cannot access field on primitive or array type for ");
+                            C4211.m8605(generic.get(0), "Cannot access field on primitive or array type for ");
                             return null;
                         }
                         TypeDefinition superClass = (TypeDefinition) generic.get(0).accept(new TypeDescription.Generic.Visitor.Substitutor.ForReplacement(this.instrumentedType));
@@ -1138,17 +1137,17 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return (FieldDescription) fieldListFilter.getOnly();
                             }
                             if (fieldListFilter.size() > 1) {
-                                C7546.m12745(fieldListFilter, "Ambiguous field location of ");
+                                C7547.m12774(fieldListFilter, "Ambiguous field location of ");
                                 return null;
                             }
                             superClass = superClass.getSuperClass();
                         } while (superClass != null);
-                        C0276.m846("Cannot locate field matching ", this.matcher, " on ", target);
+                        C0276.m847("Cannot locate field matching ", this.matcher, " on ", target);
                         return null;
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple implements FieldResolver {
                     private final FieldDescription fieldDescription;
@@ -1177,7 +1176,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 FieldDescription resolve(Target target, TypeList.Generic generic, TypeDescription.Generic generic2);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfGivenField implements Factory<Target> {
                 private final FieldDescription fieldDescription;
@@ -1203,7 +1202,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfMatchedField implements Factory<Target> {
                 private final ElementMatcher<? super FieldDescription> matcher;
@@ -1246,41 +1245,41 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
 
             public int hashCode() {
-                return this.fieldResolver.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                return this.fieldResolver.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution
             public StackManipulation resolve(Target target, TypeList.Generic generic, TypeDescription.Generic generic2, JavaConstant.MethodHandle methodHandle, StackManipulation stackManipulation, int i) {
                 FieldDescription fieldDescriptionResolve = this.fieldResolver.resolve(target, generic, generic2);
                 if (!fieldDescriptionResolve.isAccessibleTo(this.instrumentedType)) {
-                    C5553.m10809(this.instrumentedType, " cannot access ", fieldDescriptionResolve);
+                    C5554.m10866(this.instrumentedType, " cannot access ", fieldDescriptionResolve);
                     return null;
                 }
                 if (!generic2.represents(Void.TYPE)) {
                     if (generic.size() != (1 ^ (fieldDescriptionResolve.isStatic() ? 1 : 0))) {
-                        C5553.m10830("Cannot set ", fieldDescriptionResolve, " with ", generic);
+                        C5554.m10887("Cannot set ", fieldDescriptionResolve, " with ", generic);
                         return null;
                     }
                     if (fieldDescriptionResolve.isStatic() || generic.get(0).asErasure().isAssignableTo(fieldDescriptionResolve.getDeclaringType().asErasure())) {
                         if (fieldDescriptionResolve.getType().asErasure().isAssignableTo(generic2.asErasure())) {
                             return FieldAccess.forField(fieldDescriptionResolve).read();
                         }
-                        C5553.m10830("Cannot get ", fieldDescriptionResolve, " as ", generic2);
+                        C5554.m10887("Cannot get ", fieldDescriptionResolve, " as ", generic2);
                         return null;
                     }
                     StringBuilder sb = new StringBuilder("Cannot get ");
                     sb.append(fieldDescriptionResolve);
-                    C5553.m10824(sb, " on ", generic.get(0));
+                    C5554.m10881(sb, " on ", generic.get(0));
                     return null;
                 }
                 if (generic.size() != (fieldDescriptionResolve.isStatic() ? 1 : 2)) {
-                    C5553.m10830("Cannot set ", fieldDescriptionResolve, " with ", generic);
+                    C5554.m10887("Cannot set ", fieldDescriptionResolve, " with ", generic);
                     return null;
                 }
                 if (!fieldDescriptionResolve.isStatic() && !generic.get(0).asErasure().isAssignableTo(fieldDescriptionResolve.getDeclaringType().asErasure())) {
                     StringBuilder sb2 = new StringBuilder("Cannot set ");
                     sb2.append(fieldDescriptionResolve);
-                    C5553.m10824(sb2, " on ", generic.get(0));
+                    C5554.m10881(sb2, " on ", generic.get(0));
                     return null;
                 }
                 if (generic.get(!fieldDescriptionResolve.isStatic() ? 1 : 0).asErasure().isAssignableTo(fieldDescriptionResolve.getType().asErasure())) {
@@ -1288,21 +1287,21 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
                 StringBuilder sb3 = new StringBuilder("Cannot set ");
                 sb3.append(fieldDescriptionResolve);
-                C5553.m10824(sb3, " to ", generic.get(!fieldDescriptionResolve.isStatic() ? 1 : 0));
+                C5554.m10881(sb3, " to ", generic.get(!fieldDescriptionResolve.isStatic() ? 1 : 0));
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodInvocation implements Substitution<Target> {
             private final TypeDescription instrumentedType;
             private final MethodResolver methodResolver;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface MethodResolver {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Matching implements MethodResolver {
                     private final TypeDescription instrumentedType;
@@ -1327,17 +1326,17 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
 
                     public int hashCode() {
-                        return this.matcher.hashCode() + ((this.methodGraphCompiler.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31)) * 31);
+                        return this.matcher.hashCode() + ((this.methodGraphCompiler.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31)) * 31);
                     }
 
                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.ForMethodInvocation.MethodResolver
                     public MethodDescription resolve(Target target, TypeList.Generic generic, TypeDescription.Generic generic2) {
                         if (generic.isEmpty()) {
-                            C7546.m12745(generic, "Cannot substitute parameterless instruction with ");
+                            C7547.m12774(generic, "Cannot substitute parameterless instruction with ");
                             return null;
                         }
                         if (generic.get(0).isPrimitive() || generic.get(0).isArray()) {
-                            C4210.m8615(generic.get(0), "Cannot invoke method on primitive or array type for ");
+                            C4211.m8605(generic.get(0), "Cannot invoke method on primitive or array type for ");
                             return null;
                         }
                         TypeDefinition typeDefinition = (TypeDefinition) generic.get(0).accept(new TypeDescription.Generic.Visitor.Substitutor.ForReplacement(this.instrumentedType));
@@ -1345,12 +1344,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         if (listOf.size() == 1) {
                             return (MethodDescription) listOf.get(0);
                         }
-                        C0276.m846("Not exactly one method that matches ", this.matcher, ": ", listOf);
+                        C0276.m847("Not exactly one method that matches ", this.matcher, ": ", listOf);
                         return null;
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple implements MethodResolver {
                     private final MethodDescription methodDescription;
@@ -1379,7 +1378,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 MethodDescription resolve(Target target, TypeList.Generic generic, TypeDescription.Generic generic2);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfGivenMethod implements Factory<Target> {
                 private final MethodDescription methodDescription;
@@ -1405,7 +1404,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum OfInstrumentedMethod implements Factory<Target> {
                 INSTANCE;
 
@@ -1415,7 +1414,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfMatchedMethod implements Factory<Target> {
                 private final ElementMatcher<? super MethodDescription> matcher;
@@ -1438,7 +1437,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
 
                 public int hashCode() {
-                    return this.methodGraphCompiler.hashCode() + AbstractC2442.m4576(this.matcher, getClass().hashCode() * 31, 31);
+                    return this.methodGraphCompiler.hashCode() + AbstractC2442.m4586(this.matcher, getClass().hashCode() * 31, 31);
                 }
 
                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Factory
@@ -1464,25 +1463,25 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
 
             public int hashCode() {
-                return this.methodResolver.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                return this.methodResolver.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution
             public StackManipulation resolve(Target target, TypeList.Generic generic, TypeDescription.Generic generic2, JavaConstant.MethodHandle methodHandle, StackManipulation stackManipulation, int i) {
                 MethodDescription methodDescriptionResolve = this.methodResolver.resolve(target, generic, generic2);
                 if (!methodDescriptionResolve.isAccessibleTo(this.instrumentedType)) {
-                    C5553.m10809(this.instrumentedType, " cannot access ", methodDescriptionResolve);
+                    C5554.m10866(this.instrumentedType, " cannot access ", methodDescriptionResolve);
                     return null;
                 }
                 List listAsTypeList = methodDescriptionResolve.isStatic() ? methodDescriptionResolve.getParameters().asTypeList() : new TypeList.Generic.Explicit((List<? extends TypeDefinition>) CompoundList.of(methodDescriptionResolve.getDeclaringType(), methodDescriptionResolve.getParameters().asTypeList()));
                 if (!methodDescriptionResolve.getReturnType().asErasure().isAssignableTo(generic2.asErasure())) {
-                    C5553.m10830("Cannot assign return value of ", methodDescriptionResolve, " to ", generic2);
+                    C5554.m10887("Cannot assign return value of ", methodDescriptionResolve, " to ", generic2);
                     return null;
                 }
                 if (listAsTypeList.size() != generic.size()) {
                     StringBuilder sb = new StringBuilder("Cannot invoke ");
                     sb.append(methodDescriptionResolve);
-                    C5553.m10820(sb, " on ", generic.size(), " parameters");
+                    C5554.m10877(sb, " on ", generic.size(), " parameters");
                     return null;
                 }
                 for (int i2 = 0; i2 < listAsTypeList.size(); i2++) {
@@ -1503,7 +1502,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
         StackManipulation resolve(T t, TypeList.Generic generic, TypeDescription.Generic generic2, JavaConstant.MethodHandle methodHandle, StackManipulation stackManipulation, int i);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Chain<S extends Target> implements Substitution<S> {
             private final Assigner assigner;
@@ -1536,7 +1535,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
 
             public int hashCode() {
-                return this.steps.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4579(this.assigner, getClass().hashCode() * 31, 31)) * 31);
+                return this.steps.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4589(this.assigner, getClass().hashCode() * 31, 31)) * 31);
             }
 
             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution
@@ -1562,39 +1561,39 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     arrayList.add(stackManipulationAssign);
                     return new StackManipulation.Compound(arrayList);
                 }
-                C5553.m10830("Failed to assign ", resultType, " to ", generic2);
+                C5554.m10887("Failed to assign ", resultType, " to ", generic2);
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Step<U extends Target> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Factory<V extends Target> {
                     Step<V> make(Assigner assigner, Assigner.Typing typing, TypeDescription typeDescription, MethodDescription methodDescription);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForDelegation implements Step<Target> {
                     private final Dispatcher.Resolved dispatcher;
                     private final List<OffsetMapping.Resolved> offsetMappings;
                     private final TypeDescription.Generic returned;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface BootstrapArgumentResolver {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public interface Factory {
                             BootstrapArgumentResolver make(MethodDescription.InDefinedShape inDefinedShape);
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForDefaultValues implements BootstrapArgumentResolver {
                             private final MethodDescription.InDefinedShape delegate;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory {
                                 INSTANCE;
 
@@ -1604,7 +1603,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final MethodDescription.InDefinedShape delegate;
@@ -1629,7 +1628,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4574(this.instrumentedType, AbstractC2442.m4558(this.delegate, getClass().hashCode() * 31, 31), 31);
+                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4584(this.instrumentedType, AbstractC2442.m4568(this.delegate, getClass().hashCode() * 31, 31), 31);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.BootstrapArgumentResolver.Resolved
@@ -1665,7 +1664,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public interface Resolved {
                             List<JavaConstant> make(Target target, JavaConstant.MethodHandle methodHandle);
                         }
@@ -1673,7 +1672,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         Resolved resolve(TypeDescription typeDescription, MethodDescription methodDescription);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Factory implements Factory<Target> {
                         private final MethodDescription.InDefinedShape delegate;
@@ -1693,7 +1692,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (factory2 != null) {
                                         OffsetMapping offsetMappingMake = factory2.make(inDefinedShape, annotationDescription.prepare(factory2.getAnnotationType()));
                                         if (offsetMapping != null) {
-                                            C5553.m10823(inDefinedShape, offsetMappingMake, offsetMapping);
+                                            C5554.m10880(inDefinedShape, offsetMappingMake, offsetMapping);
                                             throw null;
                                         }
                                         offsetMapping = offsetMappingMake;
@@ -1709,7 +1708,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (factory3 != null) {
                                         OffsetMapping offsetMappingMake2 = factory3.make(inDefinedShape2, annotationDescription2.prepare(factory3.getAnnotationType()));
                                         if (forArgument != null) {
-                                            C5553.m10823(inDefinedShape2, offsetMappingMake2, forArgument);
+                                            C5554.m10880(inDefinedShape2, offsetMappingMake2, forArgument);
                                             throw null;
                                         }
                                         forArgument = offsetMappingMake2;
@@ -1737,7 +1736,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         }
 
                         public int hashCode() {
-                            return this.offsetMappings.hashCode() + ((this.dispatcher.hashCode() + AbstractC2442.m4558(this.delegate, getClass().hashCode() * 31, 31)) * 31);
+                            return this.offsetMappings.hashCode() + ((this.dispatcher.hashCode() + AbstractC2442.m4568(this.delegate, getClass().hashCode() * 31, 31)) * 31);
                         }
 
                         @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.Factory
@@ -1762,7 +1761,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         if (!inDefinedShape.isTypeInitializer()) {
                             return new Factory(inDefinedShape, factory.make(inDefinedShape), CompoundList.of(Arrays.asList(OffsetMapping.ForArgument.Factory.INSTANCE, OffsetMapping.ForThisReference.Factory.INSTANCE, OffsetMapping.ForAllArguments.Factory.INSTANCE, OffsetMapping.ForSelfCallHandle.Factory.INSTANCE, OffsetMapping.ForHandle.Factory.INSTANCE, OffsetMapping.ForDynamicConstant.Factory.INSTANCE, OffsetMapping.ForField.Unresolved.Factory.INSTANCE, OffsetMapping.ForFieldHandle.Unresolved.GetterFactory.INSTANCE, OffsetMapping.ForFieldHandle.Unresolved.SetterFactory.INSTANCE, OffsetMapping.ForOrigin.Factory.INSTANCE, OffsetMapping.ForStubValue.Factory.INSTANCE, new OffsetMapping.ForStackManipulation.OfDefaultValue(Unused.class), OffsetMapping.ForCurrent.Factory.INSTANCE), (List) list));
                         }
-                        C4210.m8614(inDefinedShape, "Cannot delegate to type initializer: ");
+                        C4211.m8604(inDefinedShape, "Cannot delegate to type initializer: ");
                         return null;
                     }
 
@@ -1782,7 +1781,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
 
                     public int hashCode() {
-                        return this.offsetMappings.hashCode() + ((this.dispatcher.hashCode() + AbstractC2442.m4575(this.returned, getClass().hashCode() * 31, 31)) * 31);
+                        return this.offsetMappings.hashCode() + ((this.dispatcher.hashCode() + AbstractC2442.m4585(this.returned, getClass().hashCode() * 31, 31)) * 31);
                     }
 
                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step
@@ -1810,13 +1809,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         return new Simple(new StackManipulation.Compound(arrayList), this.returned);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface OffsetMapping {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public interface Resolved {
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class ForStackManipulation implements Resolved {
                                 private final StackManipulation stackManipulation;
@@ -1847,7 +1846,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
                         Resolved resolve(Assigner assigner, Assigner.Typing typing, TypeDescription typeDescription, MethodDescription methodDescription);
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static abstract class ForFieldHandle implements OffsetMapping {
                             private final Access access;
@@ -1871,7 +1870,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             public Resolved resolve(Assigner assigner, Assigner.Typing typing, TypeDescription typeDescription, MethodDescription methodDescription) {
                                 FieldDescription fieldDescriptionResolve = resolve(typeDescription, methodDescription);
                                 if (!fieldDescriptionResolve.isStatic() && methodDescription.isStatic()) {
-                                    C5553.m10830("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
+                                    C5554.m10887("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
                                     return null;
                                 }
                                 boolean zIsStatic = fieldDescriptionResolve.isStatic();
@@ -1887,7 +1886,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
                             public abstract FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription);
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Access {
                                 GETTER { // from class: net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.ForFieldHandle.Access.1
                                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.ForFieldHandle.Access
@@ -1909,7 +1908,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved extends ForFieldHandle {
                                 private final FieldDescription fieldDescription;
@@ -1938,7 +1937,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.ForFieldHandle
                                 public FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription) {
                                     if (!this.fieldDescription.isStatic() && !this.fieldDescription.getDeclaringType().asErasure().isAssignableFrom(typeDescription)) {
-                                        C5553.m10809(this.fieldDescription, " is no member of ", typeDescription);
+                                        C5554.m10866(this.fieldDescription, " is no member of ", typeDescription);
                                         return null;
                                     }
                                     boolean zIsVisibleTo = this.fieldDescription.isVisibleTo(typeDescription);
@@ -1946,11 +1945,11 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (zIsVisibleTo) {
                                         return fieldDescription;
                                     }
-                                    C5553.m10830("Cannot access ", fieldDescription, " from ", typeDescription);
+                                    C5554.m10887("Cannot access ", fieldDescription, " from ", typeDescription);
                                     return null;
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 @HashCodeAndEqualsPlugin.Enhance
                                 public static class Factory<T extends Annotation> implements Factory<T> {
                                     private final Access access;
@@ -1980,7 +1979,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
 
                                     public int hashCode() {
-                                        return this.access.hashCode() + ((this.fieldDescription.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.annotationType)) * 31);
+                                        return this.access.hashCode() + ((this.fieldDescription.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.annotationType)) * 31);
                                     }
 
                                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory
@@ -1988,7 +1987,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                         if (inDefinedShape.getType().asErasure().isAssignableFrom(JavaType.METHOD_HANDLE.getTypeStub())) {
                                             return new Resolved(this.access, this.fieldDescription);
                                         }
-                                        C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
+                                        C7547.m12774(inDefinedShape, "Cannot assign method handle to ");
                                         return null;
                                     }
 
@@ -1999,13 +1998,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static abstract class Unresolved extends ForFieldHandle {
                                 protected static final String BEAN_PROPERTY = "";
                                 private final String name;
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 @HashCodeAndEqualsPlugin.Enhance
                                 public static class WithExplicitType extends Unresolved {
                                     private final TypeDescription declaringType;
@@ -2031,7 +2030,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                         if (this.declaringType.represents(TargetType.class) || typeDescription.isAssignableTo(this.declaringType)) {
                                             return new FieldLocator.ForExactType(TargetType.resolve(this.declaringType, typeDescription));
                                         }
-                                        C5553.m10809(this.declaringType, " is no super type of ", typeDescription);
+                                        C5554.m10866(this.declaringType, " is no super type of ", typeDescription);
                                         return null;
                                     }
 
@@ -2041,7 +2040,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 public static class WithImplicitType extends Unresolved {
                                     public WithImplicitType(Access access, String str) {
                                         super(access, str);
@@ -2083,11 +2082,11 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (resolutionOfBeanAccessor.isResolved()) {
                                         return resolutionOfBeanAccessor.getField();
                                     }
-                                    C0276.m846("Cannot locate field named ", this.name, " for ", typeDescription);
+                                    C0276.m847("Cannot locate field named ", this.name, " for ", typeDescription);
                                     return null;
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 public enum GetterFactory implements Factory<FieldGetterHandle> {
                                     INSTANCE;
 
@@ -2111,7 +2110,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                             TypeDescription typeDescription = (TypeDescription) loadable.getValue(FIELD_GETTER_HANDLE_DECLARING_TYPE).resolve(TypeDescription.class);
                                             return typeDescription.represents(Void.TYPE) ? new WithImplicitType(Access.GETTER, (String) loadable.getValue(FIELD_GETTER_HANDLE_VALUE).resolve(String.class)) : new WithExplicitType(Access.GETTER, (String) loadable.getValue(FIELD_GETTER_HANDLE_VALUE).resolve(String.class), typeDescription);
                                         }
-                                        C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
+                                        C7547.m12774(inDefinedShape, "Cannot assign method handle to ");
                                         return null;
                                     }
 
@@ -2121,7 +2120,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 public enum SetterFactory implements Factory<FieldSetterHandle> {
                                     INSTANCE;
 
@@ -2145,7 +2144,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                             TypeDescription typeDescription = (TypeDescription) loadable.getValue(FIELD_SETTER_HANDLE_DECLARING_TYPE).resolve(TypeDescription.class);
                                             return typeDescription.represents(Void.TYPE) ? new WithImplicitType(Access.SETTER, (String) loadable.getValue(FIELD_SETTER_HANDLE_VALUE).resolve(String.class)) : new WithExplicitType(Access.SETTER, (String) loadable.getValue(FIELD_SETTER_HANDLE_VALUE).resolve(String.class), typeDescription);
                                         }
-                                        C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
+                                        C7547.m12774(inDefinedShape, "Cannot assign method handle to ");
                                         return null;
                                     }
 
@@ -2157,13 +2156,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForOrigin implements OffsetMapping {
                             private final Sort sort;
                             private final Source source;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final MethodDescription instrumentedMethod;
@@ -2185,7 +2184,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     sb.append(this.sort);
                                     sb.append(" for ");
                                     sb.append(this.source);
-                                    C5553.m10824(sb, " in ", this.instrumentedMethod);
+                                    C5554.m10881(sb, " in ", this.instrumentedMethod);
                                     return null;
                                 }
 
@@ -2230,7 +2229,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved(this.sort, this.source, methodDescription);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Sort {
                                 METHOD { // from class: net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.ForOrigin.Sort.1
                                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.ForOrigin.Sort
@@ -2322,7 +2321,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                             methodHandleOfSetter = JavaConstant.MethodHandle.of(((MethodDescription) member).asDefined());
                                         } else {
                                             if (!(member instanceof FieldDescription)) {
-                                                C7546.m12745(member, "Unexpected byte code element: ");
+                                                C7547.m12774(member, "Unexpected byte code element: ");
                                                 return null;
                                             }
                                             methodHandleOfSetter = typeDescription.represents(Void.TYPE) ? JavaConstant.MethodHandle.ofSetter(((FieldDescription) member).asDefined()) : JavaConstant.MethodHandle.ofGetter(((FieldDescription) member).asDefined());
@@ -2362,7 +2361,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<Origin> {
                                 INSTANCE;
 
@@ -2396,7 +2395,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                         sort = Sort.LOOKUP;
                                     } else {
                                         if (!inDefinedShape.getType().asErasure().isAssignableFrom(String.class)) {
-                                            C2308.m4344(inDefinedShape.getType(), "Non-supported type ", " for @Origin annotation");
+                                            C2308.m4354(inDefinedShape.getType(), "Non-supported type ", " for @Origin annotation");
                                             return null;
                                         }
                                         sort = Sort.STRING;
@@ -2411,7 +2410,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static abstract class ForField implements OffsetMapping {
                             private static final MethodDescription.InDefinedShape FIELD_VALUE_DECLARING_TYPE;
@@ -2484,16 +2483,16 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                int iM4575 = AbstractC2442.m4575(this.target, getClass().hashCode() * 31, 31);
+                                int iM4585 = AbstractC2442.m4585(this.target, getClass().hashCode() * 31, 31);
                                 Assigner.Typing typing = this.typing;
-                                return typing != null ? typing.hashCode() + iM4575 : iM4575;
+                                return typing != null ? typing.hashCode() + iM4585 : iM4585;
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
                             public Resolved resolve(Assigner assigner, Assigner.Typing typing, TypeDescription typeDescription, MethodDescription methodDescription) {
                                 FieldDescription fieldDescriptionResolve = resolve(typeDescription, methodDescription);
                                 if (!fieldDescriptionResolve.isStatic() && methodDescription.isStatic()) {
-                                    C5553.m10830("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
+                                    C5554.m10887("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
                                     return null;
                                 }
                                 TypeDescription.Generic type = fieldDescriptionResolve.getType();
@@ -2508,13 +2507,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                                 StringBuilder sb = new StringBuilder("Cannot assign ");
                                 sb.append(fieldDescriptionResolve);
-                                C5553.m10824(sb, " to ", this.target);
+                                C5554.m10881(sb, " to ", this.target);
                                 return null;
                             }
 
                             public abstract FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription);
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved extends ForField {
                                 private final FieldDescription fieldDescription;
@@ -2543,7 +2542,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.ForField
                                 public FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription) {
                                     if (!this.fieldDescription.isStatic() && !this.fieldDescription.getDeclaringType().asErasure().isAssignableFrom(typeDescription)) {
-                                        C5553.m10809(this.fieldDescription, " is no member of ", typeDescription);
+                                        C5554.m10866(this.fieldDescription, " is no member of ", typeDescription);
                                         return null;
                                     }
                                     boolean zIsVisibleTo = this.fieldDescription.isVisibleTo(typeDescription);
@@ -2551,11 +2550,11 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (zIsVisibleTo) {
                                         return fieldDescription;
                                     }
-                                    C5553.m10830("Cannot access ", fieldDescription, " from ", typeDescription);
+                                    C5554.m10887("Cannot access ", fieldDescription, " from ", typeDescription);
                                     return null;
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 @HashCodeAndEqualsPlugin.Enhance
                                 public static class Factory<T extends Annotation> extends Factory.AbstractBase<T> {
                                     private final Class<T> annotationType;
@@ -2585,7 +2584,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
 
                                     public int hashCode() {
-                                        return this.typing.hashCode() + ((this.fieldDescription.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.annotationType)) * 31);
+                                        return this.typing.hashCode() + ((this.fieldDescription.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.annotationType)) * 31);
                                     }
 
                                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory.AbstractBase
@@ -2599,7 +2598,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static abstract class Unresolved extends ForField {
                                 protected static final String BEAN_PROPERTY = "";
@@ -2635,11 +2634,11 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (resolutionOfBeanAccessor.isResolved()) {
                                         return resolutionOfBeanAccessor.getField();
                                     }
-                                    C0276.m846("Cannot locate field named ", this.name, " for ", typeDescription);
+                                    C0276.m847("Cannot locate field named ", this.name, " for ", typeDescription);
                                     return null;
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 @HashCodeAndEqualsPlugin.Enhance
                                 public static class WithExplicitType extends Unresolved {
                                     private final TypeDescription declaringType;
@@ -2664,7 +2663,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                         if (this.declaringType.represents(TargetType.class) || typeDescription.isAssignableTo(this.declaringType)) {
                                             return new FieldLocator.ForExactType(TargetType.resolve(this.declaringType, typeDescription));
                                         }
-                                        C5553.m10809(this.declaringType, " is no super type of ", typeDescription);
+                                        C5554.m10866(this.declaringType, " is no super type of ", typeDescription);
                                         return null;
                                     }
 
@@ -2679,7 +2678,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 public static class WithImplicitType extends Unresolved {
                                     public WithImplicitType(TypeDescription.Generic generic, AnnotationDescription.Loadable<FieldValue> loadable) {
                                         this(generic, (Assigner.Typing) ((EnumerationDescription) loadable.getValue(ForField.FIELD_VALUE_TYPING).resolve(EnumerationDescription.class)).load(Assigner.Typing.class), (String) loadable.getValue(ForField.FIELD_VALUE_VALUE).resolve(String.class));
@@ -2695,7 +2694,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                 }
 
-                                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                                 public enum Factory implements Factory<FieldValue> {
                                     INSTANCE;
 
@@ -2722,10 +2721,10 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public interface Factory<T extends Annotation> {
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Simple<S extends Annotation> extends AbstractBase<S> {
                                 private final Class<S> annotationType;
@@ -2753,7 +2752,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.offsetMapping.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.annotationType);
+                                    return this.offsetMapping.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.annotationType);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory.AbstractBase
@@ -2762,7 +2761,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public static abstract class WithParameterSupportOnly<S extends Annotation> implements Factory<S> {
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory
                                 public OffsetMapping make(MethodDescription.InDefinedShape inDefinedShape, AnnotationDescription.Loadable<S> loadable) {
@@ -2776,7 +2775,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
                             OffsetMapping make(ParameterDescription.InDefinedShape inDefinedShape, AnnotationDescription.Loadable<T> loadable);
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public static abstract class AbstractBase<S extends Annotation> implements Factory<S> {
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory
                                 public OffsetMapping make(MethodDescription.InDefinedShape inDefinedShape, AnnotationDescription.Loadable<S> loadable) {
@@ -2792,14 +2791,14 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForStackManipulation implements OffsetMapping {
                             private final StackManipulation stackManipulation;
                             private final TypeDescription.Generic targetType;
                             private final TypeDescription.Generic typeDescription;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class OfAnnotationProperty<T extends Annotation> extends Factory.WithParameterSupportOnly<T> {
                                 private final Class<T> annotationType;
@@ -2812,7 +2811,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
                                 public static <S extends Annotation> Factory<S> of(Class<S> cls, String str) {
                                     if (!cls.isAnnotation()) {
-                                        C5919.m11249(AbstractC9032.m14590(cls, "Not an annotation type: "));
+                                        C5925.m11310(AbstractC0053.m154(cls, "Not an annotation type: "));
                                         return null;
                                     }
                                     try {
@@ -2839,7 +2838,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.property.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.annotationType);
+                                    return this.property.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.annotationType);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory
@@ -2848,12 +2847,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (constantValueWrapOrNull != null) {
                                         return new ForStackManipulation(constantValueWrapOrNull.toStackManipulation(), constantValueWrapOrNull.getTypeDescription().asGenericType(), inDefinedShape.getType());
                                     }
-                                    C4210.m8615(this.property, "Not a constant value property: ");
+                                    C4211.m8605(this.property, "Not a constant value property: ");
                                     return null;
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class OfDynamicInvocation<T extends Annotation> extends Factory.AbstractBase<T> {
                                 private final Class<T> annotationType;
@@ -2883,33 +2882,33 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.arguments.hashCode() + AbstractC2442.m4558(this.bootstrapMethod, AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.annotationType), 31);
+                                    return this.arguments.hashCode() + AbstractC2442.m4568(this.bootstrapMethod, AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.annotationType), 31);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory.AbstractBase
                                 public OffsetMapping make(TypeDescription.Generic generic, AnnotationDescription.Loadable<T> loadable) {
                                     if (!generic.isInterface()) {
-                                        C0276.m837(generic, " is not an interface");
+                                        C0276.m838(generic, " is not an interface");
                                         return null;
                                     }
                                     if (!generic.getInterfaces().isEmpty()) {
-                                        C0276.m837(generic, " must not extend other interfaces");
+                                        C0276.m838(generic, " must not extend other interfaces");
                                         return null;
                                     }
                                     if (!generic.isPublic()) {
-                                        C0276.m837(generic, " is mot public");
+                                        C0276.m838(generic, " is mot public");
                                         return null;
                                     }
                                     MethodList methodListFilter = generic.getDeclaredMethods().filter(ElementMatchers.isAbstract());
                                     if (methodListFilter.size() == 1) {
                                         return new ForStackManipulation(MethodInvocation.invoke(this.bootstrapMethod).dynamic(((MethodDescription) methodListFilter.getOnly()).getInternalName(), generic.asErasure(), Collections.EMPTY_LIST, this.arguments), generic, generic);
                                     }
-                                    C0276.m837(generic, " must declare exactly one abstract method");
+                                    C0276.m838(generic, " must declare exactly one abstract method");
                                     return null;
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class OfSerializedConstant<T extends Annotation> extends Factory.AbstractBase<T> {
                                 private final Class<T> annotationType;
@@ -2927,7 +2926,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (cls2.isInstance(serializable)) {
                                         return new OfSerializedConstant(cls, SerializedConstant.of(serializable), TypeDescription.ForLoadedType.of(cls2).asGenericType());
                                     }
-                                    C5553.m10808(serializable, " is no instance of ", cls2);
+                                    C5554.m10865(serializable, " is no instance of ", cls2);
                                     return null;
                                 }
 
@@ -2948,7 +2947,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.typeDescription.hashCode() + AbstractC2442.m4578(this.deserialization, AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.annotationType), 31);
+                                    return this.typeDescription.hashCode() + AbstractC2442.m4588(this.deserialization, AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.annotationType), 31);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory.AbstractBase
@@ -2957,7 +2956,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final Assigner assigner;
@@ -2982,7 +2981,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                     StringBuilder sb = new StringBuilder("Cannot assign ");
                                     sb.append(this.typeDescription);
-                                    C5553.m10824(sb, " to ", this.targetType);
+                                    C5554.m10881(sb, " to ", this.targetType);
                                     return null;
                                 }
 
@@ -2998,7 +2997,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.targetType.hashCode() + AbstractC2442.m4575(this.typeDescription, AbstractC2442.m4578(this.stackManipulation, (this.typing.hashCode() + AbstractC2442.m4579(this.assigner, getClass().hashCode() * 31, 31)) * 31, 31), 31);
+                                    return this.targetType.hashCode() + AbstractC2442.m4585(this.typeDescription, AbstractC2442.m4588(this.stackManipulation, (this.typing.hashCode() + AbstractC2442.m4589(this.assigner, getClass().hashCode() * 31, 31)) * 31, 31), 31);
                                 }
                             }
 
@@ -3024,7 +3023,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                return this.targetType.hashCode() + AbstractC2442.m4575(this.typeDescription, AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31), 31);
+                                return this.targetType.hashCode() + AbstractC2442.m4585(this.typeDescription, AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31), 31);
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
@@ -3032,7 +3031,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved(assigner, typing, this.stackManipulation, this.typeDescription, this.targetType);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Factory<T extends Annotation> extends Factory.AbstractBase<T> {
                                 private final Class<T> annotationType;
@@ -3060,7 +3059,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.typeDescription.hashCode() + AbstractC2442.m4578(this.stackManipulation, AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.annotationType), 31);
+                                    return this.typeDescription.hashCode() + AbstractC2442.m4588(this.stackManipulation, AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.annotationType), 31);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping.Factory.AbstractBase
@@ -3075,7 +3074,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class OfDefaultValue<T extends Annotation> implements Factory<T> {
                                 private final Class<T> annotationType;
@@ -3112,7 +3111,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForCurrent implements OffsetMapping {
                             private final TypeDescription.Generic targetType;
@@ -3121,7 +3120,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
                             private final Assigner.Typing typing;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final Assigner assigner;
@@ -3142,7 +3141,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                     StringBuilder sb = new StringBuilder("Cannot assign ");
                                     sb.append(generic3);
-                                    C5553.m10824(sb, " to ", this.targetType);
+                                    C5554.m10881(sb, " to ", this.targetType);
                                     return null;
                                 }
 
@@ -3158,7 +3157,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.typing.hashCode() + AbstractC2442.m4579(this.assigner, AbstractC2442.m4575(this.targetType, getClass().hashCode() * 31, 31), 31);
+                                    return this.typing.hashCode() + AbstractC2442.m4589(this.assigner, AbstractC2442.m4585(this.targetType, getClass().hashCode() * 31, 31), 31);
                                 }
                             }
 
@@ -3216,9 +3215,9 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                int iM4575 = AbstractC2442.m4575(this.targetType, getClass().hashCode() * 31, 31);
+                                int iM4585 = AbstractC2442.m4585(this.targetType, getClass().hashCode() * 31, 31);
                                 Assigner.Typing typing = this.typing;
-                                return typing != null ? typing.hashCode() + iM4575 : iM4575;
+                                return typing != null ? typing.hashCode() + iM4585 : iM4585;
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
@@ -3231,7 +3230,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved(generic, assigner, typing);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<Current> {
                                 INSTANCE;
 
@@ -3254,12 +3253,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForStubValue implements OffsetMapping {
                             private final Source source;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final MethodDescription instrumentedMethod;
@@ -3311,7 +3310,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved(this.source, methodDescription);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public enum Factory implements Factory<StubValue> {
                                 INSTANCE;
@@ -3328,7 +3327,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (inDefinedShape.getType().represents(Object.class)) {
                                         return new ForStubValue((Source) ((EnumerationDescription) loadable.getValue(STUB_VALUE_SOURCE).resolve(EnumerationDescription.class)).load(Source.class));
                                     }
-                                    C5553.m10826(inDefinedShape, "Expected ", " to declare an Object type");
+                                    C5554.m10883(inDefinedShape, "Expected ", " to declare an Object type");
                                     return null;
                                 }
 
@@ -3339,13 +3338,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForSelfCallHandle implements OffsetMapping {
                             private final boolean bound;
                             private final Source source;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Bound implements Resolved {
                                 private final MethodDescription instrumentedMethod;
@@ -3394,7 +3393,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Unbound implements Resolved {
                                 private final MethodDescription instrumentedMethod;
@@ -3453,7 +3452,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return z ? new Bound(source, methodDescription) : new Unbound(source, methodDescription);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<SelfCallHandle> {
                                 INSTANCE;
 
@@ -3476,7 +3475,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (inDefinedShape.getType().asErasure().isAssignableFrom(JavaType.METHOD_HANDLE.getTypeStub())) {
                                         return new ForSelfCallHandle((Source) ((EnumerationDescription) loadable.getValue(SELF_CALL_HANDLE_SOURCE).resolve(EnumerationDescription.class)).load(Source.class), ((Boolean) loadable.getValue(SELF_CALL_HANDLE_BOUND).resolve(Boolean.class)).booleanValue());
                                     }
-                                    C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
+                                    C7547.m12774(inDefinedShape, "Cannot assign method handle to ");
                                     return null;
                                 }
 
@@ -3487,7 +3486,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForThisReference implements OffsetMapping {
                             private final boolean optional;
@@ -3498,7 +3497,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
                             private final Assigner.Typing typing;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final Assigner assigner;
@@ -3524,7 +3523,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                         if (this.optional) {
                                             return DefaultValue.of(this.targetType);
                                         }
-                                        C7546.m12745(target, "No this reference available for ");
+                                        C7547.m12774(target, "No this reference available for ");
                                         return null;
                                     }
                                     StackManipulation stackManipulationAssign = this.assigner.assign(valueSelf.getTypeDescription(), this.targetType, this.typing);
@@ -3533,7 +3532,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                     StringBuilder sb = new StringBuilder("Cannot assign ");
                                     sb.append(valueSelf.getTypeDescription());
-                                    C5553.m10824(sb, " to ", this.targetType);
+                                    C5554.m10881(sb, " to ", this.targetType);
                                     return null;
                                 }
 
@@ -3549,7 +3548,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4579(this.assigner, (((this.source.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4575(this.targetType, getClass().hashCode() * 31, 31)) * 31)) * 31) + (this.optional ? 1 : 0)) * 31, 31);
+                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4589(this.assigner, (((this.source.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4585(this.targetType, getClass().hashCode() * 31, 31)) * 31)) * 31) + (this.optional ? 1 : 0)) * 31, 31);
                                 }
                             }
 
@@ -3620,12 +3619,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                int iM4575 = AbstractC2442.m4575(this.targetType, getClass().hashCode() * 31, 31);
+                                int iM4585 = AbstractC2442.m4585(this.targetType, getClass().hashCode() * 31, 31);
                                 Assigner.Typing typing = this.typing;
                                 if (typing != null) {
-                                    iM4575 += typing.hashCode();
+                                    iM4585 += typing.hashCode();
                                 }
-                                return ((this.source.hashCode() + (iM4575 * 31)) * 31) + (this.optional ? 1 : 0);
+                                return ((this.source.hashCode() + (iM4585 * 31)) * 31) + (this.optional ? 1 : 0);
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
@@ -3635,7 +3634,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved(generic, typing2 == null ? typing : typing2, this.source, this.optional, assigner, methodDescription);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<This> {
                                 INSTANCE;
 
@@ -3667,7 +3666,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForAllArguments implements OffsetMapping {
                             private final boolean includeSelf;
@@ -3679,7 +3678,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
                             private final Assigner.Typing typing;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final Assigner assigner;
@@ -3712,7 +3711,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                         if (!stackManipulationAssign.isValid()) {
                                             StringBuilder sb = new StringBuilder("Cannot assign ");
                                             sb.append(value.getTypeDescription());
-                                            C5553.m10824(sb, " to ", this.targetComponentType);
+                                            C5554.m10881(sb, " to ", this.targetComponentType);
                                             return null;
                                         }
                                         arrayList.add(new StackManipulation.Compound(MethodVariableAccess.of(value.getTypeDescription()).loadFrom(value.getOffset()), stackManipulationAssign));
@@ -3732,7 +3731,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4579(this.assigner, (((((this.source.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4575(this.targetComponentType, getClass().hashCode() * 31, 31)) * 31)) * 31) + (this.includeSelf ? 1 : 0)) * 31) + (this.nullIfEmpty ? 1 : 0)) * 31, 31);
+                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4589(this.assigner, (((((this.source.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4585(this.targetComponentType, getClass().hashCode() * 31, 31)) * 31)) * 31) + (this.includeSelf ? 1 : 0)) * 31) + (this.nullIfEmpty ? 1 : 0)) * 31, 31);
                                 }
                             }
 
@@ -3809,12 +3808,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                int iM4575 = AbstractC2442.m4575(this.targetComponentType, getClass().hashCode() * 31, 31);
+                                int iM4585 = AbstractC2442.m4585(this.targetComponentType, getClass().hashCode() * 31, 31);
                                 Assigner.Typing typing = this.typing;
                                 if (typing != null) {
-                                    iM4575 += typing.hashCode();
+                                    iM4585 += typing.hashCode();
                                 }
-                                return ((((this.source.hashCode() + (iM4575 * 31)) * 31) + (this.includeSelf ? 1 : 0)) * 31) + (this.nullIfEmpty ? 1 : 0);
+                                return ((((this.source.hashCode() + (iM4585 * 31)) * 31) + (this.includeSelf ? 1 : 0)) * 31) + (this.nullIfEmpty ? 1 : 0);
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
@@ -3824,7 +3823,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved(generic, typing2 == null ? typing : typing2, this.source, this.includeSelf, this.nullIfEmpty, assigner, methodDescription);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<AllArguments> {
                                 INSTANCE;
 
@@ -3851,7 +3850,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (inDefinedShape.getType().isArray()) {
                                         return new ForAllArguments(inDefinedShape.getType().getComponentType(), (Assigner.Typing) ((EnumerationDescription) loadable.getValue(ALL_ARGUMENTS_TYPING).resolve(EnumerationDescription.class)).load(Assigner.Typing.class), (Source) ((EnumerationDescription) loadable.getValue(ALL_ARGUMENTS_SOURCE).resolve(EnumerationDescription.class)).load(Source.class), ((Boolean) loadable.getValue(ALL_ARGUMENTS_INCLUDE_SELF).resolve(Boolean.class)).booleanValue(), ((Boolean) loadable.getValue(ALL_ARGUMENTS_NULL_IF_EMPTY).resolve(Boolean.class)).booleanValue());
                                     }
-                                    C7546.m12745(inDefinedShape, "Expected array as parameter type for ");
+                                    C7547.m12774(inDefinedShape, "Expected array as parameter type for ");
                                     return null;
                                 }
 
@@ -3862,7 +3861,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForHandle implements OffsetMapping {
                             private final String name;
@@ -3891,7 +3890,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                return this.parameterTypes.hashCode() + AbstractC2442.m4574(this.returnType, AbstractC6136.m11539(AbstractC2442.m4574(this.owner, (this.type.hashCode() + (getClass().hashCode() * 31)) * 31, 31), 31, this.name), 31);
+                                return this.parameterTypes.hashCode() + AbstractC2442.m4584(this.returnType, AbstractC6183.m11572(AbstractC2442.m4584(this.owner, (this.type.hashCode() + (getClass().hashCode() * 31)) * 31, 31), 31, this.name), 31);
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
@@ -3903,7 +3902,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved.ForStackManipulation(new JavaConstantValue(new JavaConstant.MethodHandle(handleType, typeDescription, this.name, this.returnType, this.parameterTypes)));
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<Handle> {
                                 INSTANCE;
 
@@ -3932,7 +3931,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (inDefinedShape.getType().asErasure().isAssignableFrom(JavaType.METHOD_HANDLE.getTypeStub())) {
                                         return new ForHandle((JavaConstant.MethodHandle.HandleType) ((EnumerationDescription) loadable.getValue(HANDLE_TYPE).resolve(EnumerationDescription.class)).load(JavaConstant.MethodHandle.HandleType.class), (TypeDescription) loadable.getValue(HANDLE_OWNER).resolve(TypeDescription.class), (String) loadable.getValue(HANDLE_NAME).resolve(String.class), (TypeDescription) loadable.getValue(HANDLE_RETURN_TYPE).resolve(TypeDescription.class), Arrays.asList((Object[]) loadable.getValue(HANDLE_PARAMETER_TYPES).resolve(TypeDescription[].class)));
                                     }
-                                    C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
+                                    C7547.m12774(inDefinedShape, "Cannot assign method handle to ");
                                     return null;
                                 }
 
@@ -3943,7 +3942,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForArgument implements OffsetMapping {
                             private final int index;
@@ -3955,7 +3954,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
                             private final Assigner.Typing typing;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final Assigner assigner;
@@ -3983,7 +3982,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                         if (this.optional) {
                                             return DefaultValue.of(this.targetType);
                                         }
-                                        C3682.m7939(this.index, " available for ", target, "No argument with index ");
+                                        C3683.m7926(this.index, " available for ", target, "No argument with index ");
                                         return null;
                                     }
                                     StackManipulation stackManipulationAssign = this.assigner.assign(valueArgument.getTypeDescription(), this.targetType, this.typing);
@@ -3992,7 +3991,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     }
                                     StringBuilder sb = new StringBuilder("Cannot assign ");
                                     sb.append(valueArgument.getTypeDescription());
-                                    C5553.m10824(sb, " to ", this.targetType);
+                                    C5554.m10881(sb, " to ", this.targetType);
                                     return null;
                                 }
 
@@ -4008,7 +4007,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4579(this.assigner, (((this.source.hashCode() + ((this.typing.hashCode() + ((AbstractC2442.m4575(this.targetType, getClass().hashCode() * 31, 31) + this.index) * 31)) * 31)) * 31) + (this.optional ? 1 : 0)) * 31, 31);
+                                    return this.instrumentedMethod.hashCode() + AbstractC2442.m4589(this.assigner, (((this.source.hashCode() + ((this.typing.hashCode() + ((AbstractC2442.m4585(this.targetType, getClass().hashCode() * 31, 31) + this.index) * 31)) * 31)) * 31) + (this.optional ? 1 : 0)) * 31, 31);
                                 }
                             }
 
@@ -4085,12 +4084,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                int iM4575 = (AbstractC2442.m4575(this.targetType, getClass().hashCode() * 31, 31) + this.index) * 31;
+                                int iM4585 = (AbstractC2442.m4585(this.targetType, getClass().hashCode() * 31, 31) + this.index) * 31;
                                 Assigner.Typing typing = this.typing;
                                 if (typing != null) {
-                                    iM4575 += typing.hashCode();
+                                    iM4585 += typing.hashCode();
                                 }
-                                return ((this.source.hashCode() + (iM4575 * 31)) * 31) + (this.optional ? 1 : 0);
+                                return ((this.source.hashCode() + (iM4585 * 31)) * 31) + (this.optional ? 1 : 0);
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
@@ -4101,7 +4100,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved(generic, i, typing2 == null ? typing : typing2, this.source, this.optional, assigner, methodDescription);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<Argument> {
                                 INSTANCE;
 
@@ -4139,7 +4138,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForDynamicConstant implements OffsetMapping {
                             private final List<JavaConstant> arguments;
@@ -4176,7 +4175,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                return AbstractC0053.m159(this.arguments, AbstractC0053.m159(this.bootstrapParameterTypes, AbstractC2442.m4574(this.bootstrapReturnType, AbstractC6136.m11539(AbstractC2442.m4574(this.bootstrapOwner, (this.bootstrapType.hashCode() + AbstractC2442.m4574(this.typeDescription, AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name), 31)) * 31, 31), 31, this.bootstrapName), 31), 31), 31) + (this.invokedynamic ? 1 : 0);
+                                return AbstractC0053.m160(this.arguments, AbstractC0053.m160(this.bootstrapParameterTypes, AbstractC2442.m4584(this.bootstrapReturnType, AbstractC6183.m11572(AbstractC2442.m4584(this.bootstrapOwner, (this.bootstrapType.hashCode() + AbstractC2442.m4584(this.typeDescription, AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name), 31)) * 31, 31), 31, this.bootstrapName), 31), 31), 31) + (this.invokedynamic ? 1 : 0);
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.OffsetMapping
@@ -4200,7 +4199,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 return new Resolved.ForStackManipulation(new JavaConstantValue(new JavaConstant.Dynamic(str, typeDescription2, new JavaConstant.MethodHandle(handleType2, typeDescription, this.bootstrapName, this.bootstrapReturnType, this.bootstrapParameterTypes), this.arguments)));
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory<DynamicConstant> {
                                 INSTANCE;
 
@@ -4241,7 +4240,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class WithCustomMapping {
                         private final Dispatcher.Factory dispatcherFactory;
                         private final Map<Class<? extends Annotation>, OffsetMapping.Factory<?>> offsetMappings;
@@ -4254,13 +4253,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         public WithCustomMapping bind(OffsetMapping.Factory<?> factory) {
                             LinkedHashMap linkedHashMap = new LinkedHashMap(this.offsetMappings);
                             if (!factory.getAnnotationType().isAnnotation()) {
-                                C7546.m12735(factory.getAnnotationType(), "Not an annotation type: ");
+                                C7547.m12764(factory.getAnnotationType(), "Not an annotation type: ");
                                 return null;
                             }
                             if (linkedHashMap.put(factory.getAnnotationType(), factory) == null) {
                                 return new WithCustomMapping(this.dispatcherFactory, linkedHashMap);
                             }
-                            C7546.m12735(factory.getAnnotationType(), "Annotation type already mapped: ");
+                            C7547.m12764(factory.getAnnotationType(), "Annotation type already mapped: ");
                             return null;
                         }
 
@@ -4269,18 +4268,18 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             if (inDefinedShape.isInvokeBootstrap(TypeList.Explicit.of((List<? extends JavaConstant>) listWrap))) {
                                 return bind(new OffsetMapping.ForStackManipulation.OfDynamicInvocation(cls, inDefinedShape, listWrap));
                             }
-                            C5553.m10817("Not a valid bootstrap method ", inDefinedShape, " for ", listWrap);
+                            C5554.m10874("Not a valid bootstrap method ", inDefinedShape, " for ", listWrap);
                             return null;
                         }
 
                         public <T extends Annotation> WithCustomMapping bindLambda(Class<T> cls, MethodDescription.InDefinedShape inDefinedShape, TypeDescription typeDescription, MethodGraph.Compiler compiler) {
                             if (!typeDescription.isInterface()) {
-                                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not an interface type"));
+                                C5925.m11310(AbstractC2442.m4565(typeDescription, " is not an interface type"));
                                 return null;
                             }
                             MethodList methodListFilter = compiler.compile((TypeDefinition) typeDescription).listNodes().asMethodList().filter(ElementMatchers.isAbstract());
                             if (methodListFilter.size() != 1) {
-                                C5553.m10808(typeDescription, " does not define exactly one abstract method: ", methodListFilter);
+                                C5554.m10865(typeDescription, " does not define exactly one abstract method: ", methodListFilter);
                                 return null;
                             }
                             TypeDescription.Latent latent = new TypeDescription.Latent("java.lang.invoke.LambdaMetafactory", 1, TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Object.class), new TypeDescription.Generic[0]);
@@ -4426,22 +4425,22 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface Dispatcher {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public interface Factory {
                             Dispatcher make(MethodDescription.InDefinedShape inDefinedShape);
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForDynamicInvocation implements Dispatcher {
                             private final MethodDescription.InDefinedShape bootstrapMethod;
                             private final MethodDescription.InDefinedShape delegate;
                             private final BootstrapArgumentResolver resolver;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Factory implements Factory {
                                 private final MethodDescription.InDefinedShape bootstrapMethod;
@@ -4464,7 +4463,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.resolverFactory.hashCode() + AbstractC2442.m4558(this.bootstrapMethod, getClass().hashCode() * 31, 31);
+                                    return this.resolverFactory.hashCode() + AbstractC2442.m4568(this.bootstrapMethod, getClass().hashCode() * 31, 31);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.Dispatcher.Factory
@@ -4473,7 +4472,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Resolved implements Resolved {
                                 private final MethodDescription.InDefinedShape bootstrapMethod;
@@ -4494,7 +4493,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                     if (zIsInvokeBootstrap) {
                                         return MethodInvocation.invoke(inDefinedShape).dynamic(this.delegate.getInternalName(), this.delegate.getReturnType().asErasure(), this.delegate.getParameters().asTypeList().asErasures(), listMake);
                                     }
-                                    C5553.m10808(inDefinedShape, " is not accepting advice bootstrap arguments: ", listMake);
+                                    C5554.m10865(inDefinedShape, " is not accepting advice bootstrap arguments: ", listMake);
                                     return null;
                                 }
 
@@ -4510,7 +4509,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 }
 
                                 public int hashCode() {
-                                    return this.resolver.hashCode() + AbstractC2442.m4558(this.delegate, AbstractC2442.m4558(this.bootstrapMethod, getClass().hashCode() * 31, 31), 31);
+                                    return this.resolver.hashCode() + AbstractC2442.m4568(this.delegate, AbstractC2442.m4568(this.bootstrapMethod, getClass().hashCode() * 31, 31), 31);
                                 }
 
                                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.Dispatcher.Resolved
@@ -4529,7 +4528,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 if (inDefinedShape.isInvokeBootstrap()) {
                                     return new Factory(inDefinedShape, factory);
                                 }
-                                C7546.m12745(inDefinedShape, "Not a bootstrap method: ");
+                                C7547.m12774(inDefinedShape, "Not a bootstrap method: ");
                                 return null;
                             }
 
@@ -4545,7 +4544,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
 
                             public int hashCode() {
-                                return this.resolver.hashCode() + AbstractC2442.m4558(this.delegate, AbstractC2442.m4558(this.bootstrapMethod, getClass().hashCode() * 31, 31), 31);
+                                return this.resolver.hashCode() + AbstractC2442.m4568(this.delegate, AbstractC2442.m4568(this.bootstrapMethod, getClass().hashCode() * 31, 31), 31);
                             }
 
                             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.ForDelegation.Dispatcher
@@ -4554,7 +4553,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public interface Resolved {
                             StackManipulation apply(Target target, JavaConstant.MethodHandle methodHandle);
 
@@ -4563,12 +4562,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
                         Resolved resolve(TypeDescription typeDescription, MethodDescription methodDescription);
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class ForRegularInvocation implements Dispatcher, Resolved {
                             private final MethodDescription delegate;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             public enum Factory implements Factory {
                                 INSTANCE;
 
@@ -4618,7 +4617,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         if (!inDefinedShape.isTypeInitializer()) {
                             return to(inDefinedShape, Dispatcher.ForRegularInvocation.Factory.INSTANCE, Collections.EMPTY_LIST);
                         }
-                        C4210.m8614(inDefinedShape, "Cannot delegate to a type initializer: ");
+                        C4211.m8604(inDefinedShape, "Cannot delegate to a type initializer: ");
                         return null;
                     }
 
@@ -4627,7 +4626,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Resolution {
                     TypeDescription.Generic getResultType();
 
@@ -4636,7 +4635,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
                 Resolution resolve(U u, TypeList.Generic generic, TypeDescription.Generic generic2, JavaConstant.MethodHandle methodHandle, StackManipulation stackManipulation, TypeDescription.Generic generic3, Map<Integer, Integer> map, int i);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static abstract class ForField implements Step<Target> {
                     protected final Assigner assigner;
@@ -4663,7 +4662,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
 
                     public int hashCode() {
-                        return this.typing.hashCode() + AbstractC2442.m4579(this.assigner, (this.fieldDescription.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
+                        return this.typing.hashCode() + AbstractC2442.m4589(this.assigner, (this.fieldDescription.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
                     }
 
                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step
@@ -4676,7 +4675,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             if (!stackManipulationAssign.isValid()) {
                                 StringBuilder sb = new StringBuilder("Cannot assign ");
                                 sb.append(generic3);
-                                C5553.m10824(sb, " to ", this.fieldDescription.getDeclaringType());
+                                C5554.m10881(sb, " to ", this.fieldDescription.getDeclaringType());
                                 return null;
                             }
                             arrayList.add(stackManipulationAssign);
@@ -4684,7 +4683,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         return doResolve(target, generic, map, new StackManipulation.Compound(arrayList));
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Read extends ForField {
                         public Read(FieldDescription fieldDescription, Assigner assigner, Assigner.Typing typing) {
@@ -4712,7 +4711,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             return super.hashCode();
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Factory implements Factory<Target> {
                             private final FieldDescription fieldDescription;
@@ -4743,7 +4742,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Write extends ForField {
                         private final int index;
@@ -4761,7 +4760,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                                 i++;
                             }
                             if (i >= generic.size()) {
-                                C5919.m11250(AbstractC6136.m11556(i, "Target does not define an argument with index "));
+                                C5925.m11311(AbstractC6183.m11588(i, "Target does not define an argument with index "));
                                 return null;
                             }
                             StackManipulation stackManipulationAssign = this.assigner.assign(generic.get(i), this.fieldDescription.getType(), this.typing);
@@ -4770,7 +4769,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             }
                             StringBuilder sb = new StringBuilder("Cannot write ");
                             sb.append(generic.get(i));
-                            C5553.m10824(sb, " to ", this.fieldDescription);
+                            C5554.m10881(sb, " to ", this.fieldDescription);
                             return null;
                         }
 
@@ -4790,7 +4789,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             return (super.hashCode() * 31) + this.index;
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Factory implements Factory<Target> {
                             private final FieldDescription fieldDescription;
@@ -4828,7 +4827,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForInvocation implements Step<Target> {
                     private final Assigner assigner;
@@ -4855,7 +4854,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
 
                     public int hashCode() {
-                        return this.typing.hashCode() + AbstractC2442.m4579(this.assigner, AbstractC6136.m11538(this.substitutions, AbstractC2442.m4557(this.methodDescription, getClass().hashCode() * 31, 31), 31), 31);
+                        return this.typing.hashCode() + AbstractC2442.m4589(this.assigner, AbstractC6183.m11571(this.substitutions, AbstractC2442.m4567(this.methodDescription, getClass().hashCode() * 31, 31), 31), 31);
                     }
 
                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step
@@ -4871,7 +4870,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             if (!stackManipulationAssign.isValid()) {
                                 StringBuilder sb = new StringBuilder("Cannot assign ");
                                 sb.append(generic3);
-                                C5553.m10824(sb, " to ", this.methodDescription.getDeclaringType());
+                                C5554.m10881(sb, " to ", this.methodDescription.getDeclaringType());
                                 return null;
                             }
                             arrayList.add(stackManipulationAssign);
@@ -4885,10 +4884,10 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             arrayList.add(MethodVariableAccess.of(generic.get(iIntValue)).loadFrom(map.get(Integer.valueOf(iIntValue)).intValue()));
                             StackManipulation stackManipulationAssign2 = this.assigner.assign(generic.get(iIntValue), ((ParameterDescription) this.methodDescription.getParameters().get(i3)).getType(), this.typing);
                             if (!stackManipulationAssign2.isValid()) {
-                                StringBuilder sbM148 = AbstractC0053.m148(i3, "Cannot assign parameter with ", " of type ");
-                                sbM148.append(generic.get(iIntValue));
-                                sbM148.append(" to ");
-                                C2941.m6349(this.methodDescription, sbM148);
+                                StringBuilder sbM150 = AbstractC0053.m150(i3, "Cannot assign parameter with ", " of type ");
+                                sbM150.append(generic.get(iIntValue));
+                                sbM150.append(" to ");
+                                C2942.m6407(this.methodDescription, sbM150);
                                 return null;
                             }
                             arrayList.add(stackManipulationAssign2);
@@ -4897,7 +4896,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         return new Simple(new StackManipulation.Compound(arrayList), this.methodDescription.getReturnType());
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Factory implements Factory<Target> {
                         private final MethodDescription methodDescription;
@@ -4919,7 +4918,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         }
 
                         public int hashCode() {
-                            return this.substitutions.hashCode() + AbstractC2442.m4557(this.methodDescription, getClass().hashCode() * 31, 31);
+                            return this.substitutions.hashCode() + AbstractC2442.m4567(this.methodDescription, getClass().hashCode() * 31, 31);
                         }
 
                         @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.Factory
@@ -4950,7 +4949,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple implements Step<Target>, Factory<Target>, Resolution {
                     private final TypeDescription.Generic resultType;
@@ -4987,7 +4986,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
 
                     public int hashCode() {
-                        return this.resultType.hashCode() + AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31);
+                        return this.resultType.hashCode() + AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31);
                     }
 
                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step
@@ -5006,7 +5005,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForArgumentSubstitution implements Step<Target> {
                     private final Assigner assigner;
@@ -5028,7 +5027,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             ConstantValue constantValueWrap = ConstantValue.Simple.wrap(obj);
                             return new Factory(constantValueWrap.toStackManipulation(), constantValueWrap.getTypeDescription().asGenericType(), i);
                         }
-                        C5919.m11249(AbstractC6136.m11556(i, "Index cannot be negative: "));
+                        C5925.m11310(AbstractC6183.m11588(i, "Index cannot be negative: "));
                         return null;
                     }
 
@@ -5044,7 +5043,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
 
                     public int hashCode() {
-                        return this.typing.hashCode() + AbstractC2442.m4579(this.assigner, (AbstractC2442.m4575(this.typeDescription, AbstractC2442.m4578(this.substitution, getClass().hashCode() * 31, 31), 31) + this.index) * 31, 31);
+                        return this.typing.hashCode() + AbstractC2442.m4589(this.assigner, (AbstractC2442.m4585(this.typeDescription, AbstractC2442.m4588(this.substitution, getClass().hashCode() * 31, 31), 31) + this.index) * 31, 31);
                     }
 
                     @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step
@@ -5053,7 +5052,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             StringBuilder sb = new StringBuilder();
                             sb.append(target);
                             sb.append(" has not ");
-                            C5919.m11250(AbstractC0053.m147(sb, " arguments", this.index));
+                            C5925.m11311(AbstractC0053.m147(sb, " arguments", this.index));
                             return null;
                         }
                         StackManipulation stackManipulationAssign = this.assigner.assign(this.typeDescription, generic.get(this.index), this.typing);
@@ -5062,11 +5061,11 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         }
                         StringBuilder sb2 = new StringBuilder("Cannot assign ");
                         sb2.append(this.typeDescription);
-                        C5553.m10824(sb2, " to ", generic.get(this.index));
+                        C5554.m10881(sb2, " to ", generic.get(this.index));
                         return null;
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Factory implements Factory<Target> {
                         private final int index;
@@ -5091,7 +5090,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         }
 
                         public int hashCode() {
-                            return AbstractC2442.m4575(this.typeDescription, AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31), 31) + this.index;
+                            return AbstractC2442.m4585(this.typeDescription, AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31), 31) + this.index;
                         }
 
                         @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Chain.Step.Factory
@@ -5105,7 +5104,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForAssignment implements Step<Target> {
                     private final Assigner assigner;
@@ -5114,7 +5113,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
                     private final TypeDescription.Generic result;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Factory implements Factory<Target> {
 
@@ -5278,12 +5277,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForArgumentLoading implements Step<Target>, Factory<Target> {
                     private final int index;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class OfInstrumentedMethod implements Factory<Target> {
                         private final int index;
@@ -5312,12 +5311,12 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             StringBuilder sb = new StringBuilder();
                             sb.append(methodDescription);
                             sb.append(" does not declare ");
-                            C5919.m11250(AbstractC0053.m147(sb, " parameters", this.index));
+                            C5925.m11311(AbstractC0053.m147(sb, " parameters", this.index));
                             return null;
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public enum OfInstrumentedMethodThis implements Factory<Target> {
                         INSTANCE;
 
@@ -5326,7 +5325,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             if (!methodDescription.isStatic()) {
                                 return new Simple(MethodVariableAccess.loadThis(), typeDescription.asGenericType());
                             }
-                            C5553.m10822(methodDescription, " is static and does not define a this reference");
+                            C5554.m10879(methodDescription, " is static and does not define a this reference");
                             return null;
                         }
                     }
@@ -5339,7 +5338,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         if (i >= 0) {
                             return new OfInstrumentedMethod(i);
                         }
-                        C5919.m11249(AbstractC6136.m11556(i, "Argument index cannot be negative: "));
+                        C5925.m11310(AbstractC6183.m11588(i, "Argument index cannot be negative: "));
                         return null;
                     }
 
@@ -5347,7 +5346,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         if (i >= 0) {
                             return new ForArgumentLoading(i);
                         }
-                        C5919.m11249(AbstractC6136.m11556(i, "Argument index cannot be negative: "));
+                        C5925.m11310(AbstractC6183.m11588(i, "Argument index cannot be negative: "));
                         return null;
                     }
 
@@ -5374,7 +5373,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         StringBuilder sb = new StringBuilder();
                         sb.append(target);
                         sb.append(" has not ");
-                        C5919.m11250(AbstractC0053.m147(sb, " arguments", this.index));
+                        C5925.m11311(AbstractC0053.m147(sb, " arguments", this.index));
                         return null;
                     }
 
@@ -5384,7 +5383,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum OfOriginalExpression implements Step<Target>, Factory<Target> {
                     INSTANCE;
 
@@ -5394,7 +5393,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                         int i2 = 0;
                         if (!(target instanceof Target.ForMember)) {
                             if (!(target instanceof Target.ForDynamicInvocation)) {
-                                C7546.m12745(target, "Unexpected target: ");
+                                C7547.m12774(target, "Unexpected target: ");
                                 return null;
                             }
                             ArrayList arrayList2 = new ArrayList(generic.size() + 4);
@@ -5427,7 +5426,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                             return new Simple(new StackManipulation.Compound(arrayList), methodDescription.isConstructor() ? member.getDeclaringType().asGenericType() : methodDescription.getReturnType());
                         }
                         if (!(member instanceof FieldDescription)) {
-                            C7546.m12745(member, "Unexpected member: ");
+                            C7547.m12774(member, "Unexpected member: ");
                             return null;
                         }
                         boolean zIsStatic = member.isStatic();
@@ -5456,7 +5455,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory<U extends Target> implements Factory<U> {
                 private final Assigner assigner;
@@ -5485,7 +5484,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 }
 
                 public int hashCode() {
-                    return this.steps.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4579(this.assigner, getClass().hashCode() * 31, 31)) * 31);
+                    return this.steps.hashCode() + ((this.typing.hashCode() + AbstractC2442.m4589(this.assigner, getClass().hashCode() * 31, 31)) * 31);
                 }
 
                 @Override // net.bytebuddy.asm.MemberSubstitution.Substitution.Factory
@@ -5509,7 +5508,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForValue implements Substitution<Target>, Factory<Target> {
             private final StackManipulation stackManipulation;
@@ -5532,7 +5531,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
 
             public int hashCode() {
-                return this.typeDescription.hashCode() + AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31);
+                return this.typeDescription.hashCode() + AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.asm.MemberSubstitution.Substitution
@@ -5544,7 +5543,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 if (this.typeDescription.asErasure().isAssignableTo(generic2.asErasure())) {
                     return new StackManipulation.Compound((List<? extends StackManipulation>) CompoundList.of(arrayList, this.stackManipulation));
                 }
-                C0276.m846("Cannot assign ", this.typeDescription, " to ", generic2);
+                C0276.m847("Cannot assign ", this.typeDescription, " to ", generic2);
                 return null;
             }
 
@@ -5554,7 +5553,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Stubbing implements Substitution<Target>, Factory<Target> {
             INSTANCE;
 
@@ -5574,7 +5573,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SubstitutingMethodVisitor extends LocalVariableAwareMethodVisitor {
         private final boolean failIfNoMatch;
         private final Implementation.Context implementationContext;
@@ -5639,7 +5638,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                 } catch (TypePool.Resolution.NoSuchTypeException e) {
                     e = e;
                     if (this.strict) {
-                        C0276.m846("Could not resolve ", e.getName(), " using ", this.typePool);
+                        C0276.m847("Could not resolve ", e.getName(), " using ", this.typePool);
                         return;
                     } else {
                         methodType = null;
@@ -5668,7 +5667,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
             StringBuilder sb = new StringBuilder("No substitution found within ");
             sb.append(this.instrumentedMethod);
-            C5553.m10824(sb, " of ", this.instrumentedType);
+            C5554.m10881(sb, " of ", this.instrumentedType);
         }
 
         @Override // net.bytebuddy.jar.asm.MethodVisitor
@@ -5722,13 +5721,13 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
                     throw new IllegalStateException("Could not resolve " + str.replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH) + "." + str2 + str3 + " using " + this.typePool);
                 }
             } else if (this.strict) {
-                C0276.m846("Could not resolve ", str.replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH), " using ", this.typePool);
+                C0276.m847("Could not resolve ", str.replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH), " using ", this.typePool);
                 return;
             }
             super.visitMethodInsn(i, str, str2, str3, z);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public class LocalVariableTracingMethodVisitor extends MethodVisitor {
             private LocalVariableTracingMethodVisitor(MethodVisitor methodVisitor) {
                 super(OpenedClassReader.ASM_API, methodVisitor);
@@ -5758,10 +5757,10 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface TypePoolResolver {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForExplicitPool implements TypePoolResolver {
             private final TypePool typePool;
@@ -5789,7 +5788,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
         TypePool resolve(TypeDescription typeDescription, MethodDescription methodDescription, TypePool typePool);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForClassFileLocator implements TypePoolResolver {
             private final ClassFileLocator classFileLocator;
@@ -5829,7 +5828,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum OfImplicitPool implements TypePoolResolver {
             INSTANCE;
 
@@ -5840,7 +5839,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class WithoutSpecification<T extends Target> {
         protected final boolean failIfNoMatch;
@@ -5849,7 +5848,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
         protected final boolean strict;
         protected final TypePoolResolver typePoolResolver;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMatchedByteCodeElement extends WithoutSpecification<Target.ForMember> {
             private final ElementMatcher<? super ByteCodeElement.Member> matcher;
@@ -5881,7 +5880,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMatchedDynamicInvocation extends WithoutSpecification<Target.ForDynamicInvocation> {
             private final ElementMatcher.Junction<? super List<? extends JavaConstant>> argumentsMatcher;
@@ -5914,7 +5913,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
             @Override // net.bytebuddy.asm.MemberSubstitution.WithoutSpecification
             public int hashCode() {
-                return this.argumentsMatcher.hashCode() + ((this.typeMatcher.hashCode() + ((this.nameMatcher.hashCode() + AbstractC2442.m4576(this.handleMatcher, super.hashCode() * 31, 31)) * 31)) * 31);
+                return this.argumentsMatcher.hashCode() + ((this.typeMatcher.hashCode() + ((this.nameMatcher.hashCode() + AbstractC2442.m4586(this.handleMatcher, super.hashCode() * 31, 31)) * 31)) * 31);
             }
 
             @Override // net.bytebuddy.asm.MemberSubstitution.WithoutSpecification
@@ -5964,7 +5963,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             if (methodDescription.isMethod()) {
                 return replaceWith(new Substitution.ForMethodInvocation.OfGivenMethod(methodDescription));
             }
-            C8796.m14448(methodDescription, "Cannot use ", " as a replacement");
+            C8791.m14472(methodDescription, "Cannot use ", " as a replacement");
             return null;
         }
 
@@ -5997,7 +5996,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             return replaceWithMethod(elementMatcher, this.methodGraphCompiler);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMatchedField extends WithoutSpecification<Target.ForMember> {
             private final boolean matchRead;
@@ -6025,7 +6024,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
             @Override // net.bytebuddy.asm.MemberSubstitution.WithoutSpecification
             public int hashCode() {
-                return ((AbstractC2442.m4576(this.matcher, super.hashCode() * 31, 31) + (this.matchRead ? 1 : 0)) * 31) + (this.matchWrite ? 1 : 0);
+                return ((AbstractC2442.m4586(this.matcher, super.hashCode() * 31, 31) + (this.matchRead ? 1 : 0)) * 31) + (this.matchWrite ? 1 : 0);
             }
 
             public WithoutSpecification<Target.ForMember> onRead() {
@@ -6049,7 +6048,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMatchedMethod extends WithoutSpecification<Target.ForMember> {
             private final boolean includeSuperCalls;
@@ -6077,7 +6076,7 @@ public class MemberSubstitution implements AsmVisitorWrapper.ForDeclaredMethods.
 
             @Override // net.bytebuddy.asm.MemberSubstitution.WithoutSpecification
             public int hashCode() {
-                return ((AbstractC2442.m4576(this.matcher, super.hashCode() * 31, 31) + (this.includeVirtualCalls ? 1 : 0)) * 31) + (this.includeSuperCalls ? 1 : 0);
+                return ((AbstractC2442.m4586(this.matcher, super.hashCode() * 31, 31) + (this.includeVirtualCalls ? 1 : 0)) * 31) + (this.includeSuperCalls ? 1 : 0);
             }
 
             public WithoutSpecification<Target.ForMember> onSuperCall() {

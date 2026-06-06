@@ -30,16 +30,16 @@ import androidx.core.view.C2252;
 import androidx.core.view.InterfaceC2253;
 import androidx.customview.view.AbsSavedState;
 import androidx.fragment.app.C2325;
-import com.bumptech.glide.AbstractC3054;
 import com.davemorrissey.labs.subscaleview.R;
+import io.ktor.client.plugins.AbstractC3933;
 import java.util.ArrayList;
 import java.util.Iterator;
-import p188.AbstractC7772;
-import p190.C7799;
-import p190.MenuC7801;
-import p192.C7816;
+import p188.AbstractC7773;
+import p190.C7800;
+import p190.MenuC7802;
+import p192.C7817;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Toolbar extends ViewGroup {
 
@@ -181,7 +181,7 @@ public class Toolbar extends ViewGroup {
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
     public C0146 f524;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C0155();
 
@@ -216,10 +216,10 @@ public class Toolbar extends ViewGroup {
         this.f523 = new C0138(this);
         this.f518 = new RunnableC0062(this, 3);
         Context context2 = getContext();
-        int[] iArr = AbstractC7772.f21095;
-        C0108 c0108M353 = C0108.m353(R.attr.toolbarStyle, 0, context2, attributeSet, iArr);
-        AbstractC2270.m4233(this, context, iArr, attributeSet, (TypedArray) c0108M353.f320, R.attr.toolbarStyle);
-        TypedArray typedArray = (TypedArray) c0108M353.f320;
+        int[] iArr = AbstractC7773.f21092;
+        C0108 c0108M354 = C0108.m354(R.attr.toolbarStyle, 0, context2, attributeSet, iArr);
+        AbstractC2270.m4243(this, context, iArr, attributeSet, (TypedArray) c0108M354.f320, R.attr.toolbarStyle);
+        TypedArray typedArray = (TypedArray) c0108M354.f320;
         this.f494 = typedArray.getResourceId(28, 0);
         this.f493 = typedArray.getResourceId(19, 0);
         this.f487 = typedArray.getInteger(0, 8388627);
@@ -251,7 +251,7 @@ public class Toolbar extends ViewGroup {
         int dimensionPixelOffset7 = typedArray.getDimensionPixelOffset(5, Integer.MIN_VALUE);
         int dimensionPixelSize = typedArray.getDimensionPixelSize(7, 0);
         int dimensionPixelSize2 = typedArray.getDimensionPixelSize(8, 0);
-        m494();
+        m495();
         C0149 c0149 = this.f498;
         c0149.f628 = false;
         if (dimensionPixelSize != Integer.MIN_VALUE) {
@@ -263,11 +263,11 @@ public class Toolbar extends ViewGroup {
             c0149.f626 = dimensionPixelSize2;
         }
         if (dimensionPixelOffset6 != Integer.MIN_VALUE || dimensionPixelOffset7 != Integer.MIN_VALUE) {
-            c0149.m602(dimensionPixelOffset6, dimensionPixelOffset7);
+            c0149.m603(dimensionPixelOffset6, dimensionPixelOffset7);
         }
         this.f497 = typedArray.getDimensionPixelOffset(10, Integer.MIN_VALUE);
         this.f488 = typedArray.getDimensionPixelOffset(6, Integer.MIN_VALUE);
-        this.f507 = c0108M353.m389(4);
+        this.f507 = c0108M354.m390(4);
         this.f508 = typedArray.getText(3);
         CharSequence text = typedArray.getText(21);
         if (!TextUtils.isEmpty(text)) {
@@ -279,32 +279,32 @@ public class Toolbar extends ViewGroup {
         }
         this.f496 = getContext();
         setPopupTheme(typedArray.getResourceId(17, 0));
-        Drawable drawableM389 = c0108M353.m389(16);
-        if (drawableM389 != null) {
-            setNavigationIcon(drawableM389);
+        Drawable drawableM390 = c0108M354.m390(16);
+        if (drawableM390 != null) {
+            setNavigationIcon(drawableM390);
         }
         CharSequence text3 = typedArray.getText(15);
         if (!TextUtils.isEmpty(text3)) {
             setNavigationContentDescription(text3);
         }
-        Drawable drawableM3892 = c0108M353.m389(11);
-        if (drawableM3892 != null) {
-            setLogo(drawableM3892);
+        Drawable drawableM3902 = c0108M354.m390(11);
+        if (drawableM3902 != null) {
+            setLogo(drawableM3902);
         }
         CharSequence text4 = typedArray.getText(12);
         if (!TextUtils.isEmpty(text4)) {
             setLogoDescription(text4);
         }
         if (typedArray.hasValue(29)) {
-            setTitleTextColor(c0108M353.m384(29));
+            setTitleTextColor(c0108M354.m385(29));
         }
         if (typedArray.hasValue(20)) {
-            setSubtitleTextColor(c0108M353.m384(20));
+            setSubtitleTextColor(c0108M354.m385(20));
         }
         if (typedArray.hasValue(14)) {
             getMenuInflater().inflate(typedArray.getResourceId(14, 0), getMenu());
         }
-        c0108M353.m362();
+        c0108M354.m363();
     }
 
     private ArrayList<MenuItem> getCurrentMenuItems() {
@@ -317,11 +317,11 @@ public class Toolbar extends ViewGroup {
     }
 
     private MenuInflater getMenuInflater() {
-        return new C7816(getContext());
+        return new C7817(getContext());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static C0160 m488() {
+    public static C0160 m489() {
         C0160 c0160 = new C0160(-2, -2);
         c0160.f646 = 0;
         c0160.f647 = 8388627;
@@ -329,19 +329,19 @@ public class Toolbar extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static int m489(View view) {
+    public static int m490(View view) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
         return marginLayoutParams.getMarginEnd() + marginLayoutParams.getMarginStart();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static int m490(View view) {
+    public static int m491(View view) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
         return marginLayoutParams.topMargin + marginLayoutParams.bottomMargin;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static C0160 m491(ViewGroup.LayoutParams layoutParams) {
+    public static C0160 m492(ViewGroup.LayoutParams layoutParams) {
         boolean z = layoutParams instanceof C0160;
         if (z) {
             C0160 c0160 = (C0160) layoutParams;
@@ -377,7 +377,7 @@ public class Toolbar extends ViewGroup {
 
     @Override // android.view.ViewGroup
     public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateDefaultLayoutParams() {
-        return m488();
+        return m489();
     }
 
     @Override // android.view.ViewGroup
@@ -385,7 +385,7 @@ public class Toolbar extends ViewGroup {
         Context context = getContext();
         C0160 c0160 = new C0160(context, attributeSet);
         c0160.f647 = 0;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7772.f21091);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7773.f21088);
         c0160.f647 = typedArrayObtainStyledAttributes.getInt(0, 0);
         typedArrayObtainStyledAttributes.recycle();
         c0160.f646 = 0;
@@ -451,9 +451,9 @@ public class Toolbar extends ViewGroup {
     }
 
     public int getCurrentContentInsetEnd() {
-        MenuC7801 menuC7801;
+        MenuC7802 menuC7802;
         ActionMenuView actionMenuView = this.f511;
-        return (actionMenuView == null || (menuC7801 = actionMenuView.f461) == null || !menuC7801.hasVisibleItems()) ? getContentInsetEnd() : Math.max(getContentInsetEnd(), Math.max(this.f488, 0));
+        return (actionMenuView == null || (menuC7802 = actionMenuView.f461) == null || !menuC7802.hasVisibleItems()) ? getContentInsetEnd() : Math.max(getContentInsetEnd(), Math.max(this.f488, 0));
     }
 
     public int getCurrentContentInsetLeft() {
@@ -485,7 +485,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public Menu getMenu() {
-        m493();
+        m494();
         return this.f511.getMenu();
     }
 
@@ -514,7 +514,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public Drawable getOverflowIcon() {
-        m493();
+        m494();
         return this.f511.getOverflowIcon();
     }
 
@@ -568,14 +568,14 @@ public class Toolbar extends ViewGroup {
     @Override // android.view.ViewGroup, android.view.View
     public void onAttachedToWindow() {
         super.onAttachedToWindow();
-        m501();
+        m502();
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
         removeCallbacks(this.f518);
-        m501();
+        m502();
     }
 
     @Override // android.view.View
@@ -637,11 +637,11 @@ public class Toolbar extends ViewGroup {
     public final void onMeasure(int i, int i2) {
         char c;
         Object[] objArr;
-        int iM489;
+        int iM490;
         int iMax;
         int iCombineMeasuredStates;
-        int iM4892;
-        int iM490;
+        int iM4902;
+        int iM491;
         int iCombineMeasuredStates2;
         int iMax2;
         int i3 = 0;
@@ -652,55 +652,55 @@ public class Toolbar extends ViewGroup {
             c = 1;
             objArr = false;
         }
-        if (m498(this.f504)) {
-            m499(this.f504, i, 0, i2, this.f491);
-            iM489 = m489(this.f504) + this.f504.getMeasuredWidth();
-            iMax = Math.max(0, m490(this.f504) + this.f504.getMeasuredHeight());
+        if (m499(this.f504)) {
+            m500(this.f504, i, 0, i2, this.f491);
+            iM490 = m490(this.f504) + this.f504.getMeasuredWidth();
+            iMax = Math.max(0, m491(this.f504) + this.f504.getMeasuredHeight());
             iCombineMeasuredStates = View.combineMeasuredStates(0, this.f504.getMeasuredState());
         } else {
-            iM489 = 0;
+            iM490 = 0;
             iMax = 0;
             iCombineMeasuredStates = 0;
         }
-        if (m498(this.f505)) {
-            m499(this.f505, i, 0, i2, this.f491);
-            iM489 = m489(this.f505) + this.f505.getMeasuredWidth();
-            iMax = Math.max(iMax, m490(this.f505) + this.f505.getMeasuredHeight());
+        if (m499(this.f505)) {
+            m500(this.f505, i, 0, i2, this.f491);
+            iM490 = m490(this.f505) + this.f505.getMeasuredWidth();
+            iMax = Math.max(iMax, m491(this.f505) + this.f505.getMeasuredHeight());
             iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f505.getMeasuredState());
         }
         int currentContentInsetStart = getCurrentContentInsetStart();
-        int iMax3 = Math.max(currentContentInsetStart, iM489);
-        int iMax4 = Math.max(0, currentContentInsetStart - iM489);
+        int iMax3 = Math.max(currentContentInsetStart, iM490);
+        int iMax4 = Math.max(0, currentContentInsetStart - iM490);
         Object[] objArr2 = objArr;
         int[] iArr = this.f479;
         iArr[objArr2 == true ? 1 : 0] = iMax4;
-        if (m498(this.f511)) {
-            m499(this.f511, i, iMax3, i2, this.f491);
-            iM4892 = m489(this.f511) + this.f511.getMeasuredWidth();
-            iMax = Math.max(iMax, m490(this.f511) + this.f511.getMeasuredHeight());
+        if (m499(this.f511)) {
+            m500(this.f511, i, iMax3, i2, this.f491);
+            iM4902 = m490(this.f511) + this.f511.getMeasuredWidth();
+            iMax = Math.max(iMax, m491(this.f511) + this.f511.getMeasuredHeight());
             iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f511.getMeasuredState());
         } else {
-            iM4892 = 0;
+            iM4902 = 0;
         }
         int currentContentInsetEnd = getCurrentContentInsetEnd();
-        int iMax5 = iMax3 + Math.max(currentContentInsetEnd, iM4892);
-        iArr[c] = Math.max(0, currentContentInsetEnd - iM4892);
-        if (m498(this.f506)) {
-            iMax5 += m505(this.f506, i, iMax5, i2, 0, iArr);
-            iMax = Math.max(iMax, m490(this.f506) + this.f506.getMeasuredHeight());
+        int iMax5 = iMax3 + Math.max(currentContentInsetEnd, iM4902);
+        iArr[c] = Math.max(0, currentContentInsetEnd - iM4902);
+        if (m499(this.f506)) {
+            iMax5 += m506(this.f506, i, iMax5, i2, 0, iArr);
+            iMax = Math.max(iMax, m491(this.f506) + this.f506.getMeasuredHeight());
             iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f506.getMeasuredState());
         }
-        if (m498(this.f503)) {
-            iMax5 += m505(this.f503, i, iMax5, i2, 0, iArr);
-            iMax = Math.max(iMax, m490(this.f503) + this.f503.getMeasuredHeight());
+        if (m499(this.f503)) {
+            iMax5 += m506(this.f503, i, iMax5, i2, 0, iArr);
+            iMax = Math.max(iMax, m491(this.f503) + this.f503.getMeasuredHeight());
             iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f503.getMeasuredState());
         }
         int childCount = getChildCount();
         for (int i4 = 0; i4 < childCount; i4++) {
             View childAt = getChildAt(i4);
-            if (((C0160) childAt.getLayoutParams()).f646 == 0 && m498(childAt)) {
-                iMax5 += m505(childAt, i, iMax5, i2, 0, iArr);
-                int iMax6 = Math.max(iMax, m490(childAt) + childAt.getMeasuredHeight());
+            if (((C0160) childAt.getLayoutParams()).f646 == 0 && m499(childAt)) {
+                iMax5 += m506(childAt, i, iMax5, i2, 0, iArr);
+                int iMax6 = Math.max(iMax, m491(childAt) + childAt.getMeasuredHeight());
                 iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, childAt.getMeasuredState());
                 iMax = iMax6;
             } else {
@@ -710,23 +710,23 @@ public class Toolbar extends ViewGroup {
         int i5 = iMax5;
         int i6 = this.f500 + this.f499;
         int i7 = this.f502 + this.f501;
-        if (m498(this.f509)) {
-            m505(this.f509, i, i5 + i7, i2, i6, iArr);
-            int iM4893 = m489(this.f509) + this.f509.getMeasuredWidth();
-            iM490 = m490(this.f509) + this.f509.getMeasuredHeight();
+        if (m499(this.f509)) {
+            m506(this.f509, i, i5 + i7, i2, i6, iArr);
+            int iM4903 = m490(this.f509) + this.f509.getMeasuredWidth();
+            iM491 = m491(this.f509) + this.f509.getMeasuredHeight();
             iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates, this.f509.getMeasuredState());
-            iMax2 = iM4893;
+            iMax2 = iM4903;
         } else {
-            iM490 = 0;
+            iM491 = 0;
             iCombineMeasuredStates2 = iCombineMeasuredStates;
             iMax2 = 0;
         }
-        if (m498(this.f510)) {
-            iMax2 = Math.max(iMax2, m505(this.f510, i, i5 + i7, i2, i6 + iM490, iArr));
-            iM490 += m490(this.f510) + this.f510.getMeasuredHeight();
+        if (m499(this.f510)) {
+            iMax2 = Math.max(iMax2, m506(this.f510, i, i5 + i7, i2, i6 + iM491, iArr));
+            iM491 += m491(this.f510) + this.f510.getMeasuredHeight();
             iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates2, this.f510.getMeasuredState());
         }
-        int iMax7 = Math.max(iMax, iM490);
+        int iMax7 = Math.max(iMax, iM491);
         int paddingRight = getPaddingRight() + getPaddingLeft() + i5 + iMax2;
         int paddingBottom = getPaddingBottom() + getPaddingTop() + iMax7;
         int iResolveSizeAndState = View.resolveSizeAndState(Math.max(paddingRight, getSuggestedMinimumWidth()), i, (-16777216) & iCombineMeasuredStates2);
@@ -738,7 +738,7 @@ public class Toolbar extends ViewGroup {
         int childCount2 = getChildCount();
         for (int i8 = 0; i8 < childCount2; i8++) {
             View childAt2 = getChildAt(i8);
-            if (m498(childAt2) && childAt2.getMeasuredWidth() > 0 && childAt2.getMeasuredHeight() > 0) {
+            if (m499(childAt2) && childAt2.getMeasuredWidth() > 0 && childAt2.getMeasuredHeight() > 0) {
                 i3 = iResolveSizeAndState2;
                 break;
             }
@@ -754,11 +754,11 @@ public class Toolbar extends ViewGroup {
             return;
         }
         SavedState savedState = (SavedState) parcelable;
-        super.onRestoreInstanceState(savedState.f6698);
+        super.onRestoreInstanceState(savedState.f6699);
         ActionMenuView actionMenuView = this.f511;
-        MenuC7801 menuC7801 = actionMenuView != null ? actionMenuView.f461 : null;
+        MenuC7802 menuC7802 = actionMenuView != null ? actionMenuView.f461 : null;
         int i = savedState.f526;
-        if (i != 0 && this.f522 != null && menuC7801 != null && (menuItemFindItem = menuC7801.findItem(i)) != null) {
+        if (i != 0 && this.f522 != null && menuC7802 != null && (menuItemFindItem = menuC7802.findItem(i)) != null) {
             menuItemFindItem.expandActionView();
         }
         if (savedState.f525) {
@@ -771,7 +771,7 @@ public class Toolbar extends ViewGroup {
     @Override // android.view.View
     public final void onRtlPropertiesChanged(int i) {
         super.onRtlPropertiesChanged(i);
-        m494();
+        m495();
         C0149 c0149 = this.f498;
         boolean z = i == 1;
         if (z == c0149.f629) {
@@ -810,13 +810,13 @@ public class Toolbar extends ViewGroup {
 
     @Override // android.view.View
     public final Parcelable onSaveInstanceState() {
-        C7799 c7799;
+        C7800 c7800;
         SavedState savedState = new SavedState(super.onSaveInstanceState());
         C0159 c0159 = this.f522;
-        if (c0159 != null && (c7799 = c0159.f643) != null) {
-            savedState.f526 = c7799.f21247;
+        if (c0159 != null && (c7800 = c0159.f643) != null) {
+            savedState.f526 = c7800.f21244;
         }
-        savedState.f525 = m506();
+        savedState.f525 = m507();
         return savedState;
     }
 
@@ -842,13 +842,13 @@ public class Toolbar extends ViewGroup {
     public void setBackInvokedCallbackEnabled(boolean z) {
         if (this.f512 != z) {
             this.f512 = z;
-            m501();
+            m502();
         }
     }
 
     public void setCollapseContentDescription(CharSequence charSequence) {
         if (!TextUtils.isEmpty(charSequence)) {
-            m495();
+            m496();
         }
         C0126 c0126 = this.f505;
         if (c0126 != null) {
@@ -858,7 +858,7 @@ public class Toolbar extends ViewGroup {
 
     public void setCollapseIcon(Drawable drawable) {
         if (drawable != null) {
-            m495();
+            m496();
             this.f505.setImageDrawable(drawable);
         } else {
             C0126 c0126 = this.f505;
@@ -903,10 +903,10 @@ public class Toolbar extends ViewGroup {
             if (c0136 == null) {
                 this.f503 = new C0136(getContext(), null, 0);
             }
-            if (!m502(this.f503)) {
-                m496(this.f503, true);
+            if (!m503(this.f503)) {
+                m497(this.f503, true);
             }
-        } else if (c0136 != null && m502(c0136)) {
+        } else if (c0136 != null && m503(c0136)) {
             removeView(this.f503);
             this.f483.remove(this.f503);
         }
@@ -928,24 +928,24 @@ public class Toolbar extends ViewGroup {
 
     public void setNavigationContentDescription(CharSequence charSequence) {
         if (!TextUtils.isEmpty(charSequence)) {
-            m508();
+            m509();
         }
         C0126 c0126 = this.f504;
         if (c0126 != null) {
             c0126.setContentDescription(charSequence);
-            AbstractC0147.m600(this.f504, charSequence);
+            AbstractC0147.m601(this.f504, charSequence);
         }
     }
 
     public void setNavigationIcon(Drawable drawable) {
         if (drawable != null) {
-            m508();
-            if (!m502(this.f504)) {
-                m496(this.f504, true);
+            m509();
+            if (!m503(this.f504)) {
+                m497(this.f504, true);
             }
         } else {
             C0126 c0126 = this.f504;
-            if (c0126 != null && m502(c0126)) {
+            if (c0126 != null && m503(c0126)) {
                 removeView(this.f504);
                 this.f483.remove(this.f504);
             }
@@ -957,7 +957,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public void setNavigationOnClickListener(View.OnClickListener onClickListener) {
-        m508();
+        m509();
         this.f504.setOnClickListener(onClickListener);
     }
 
@@ -966,7 +966,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public void setOverflowIcon(Drawable drawable) {
-        m493();
+        m494();
         this.f511.setOverflowIcon(drawable);
     }
 
@@ -1000,10 +1000,10 @@ public class Toolbar extends ViewGroup {
                     this.f510.setTextColor(colorStateList);
                 }
             }
-            if (!m502(this.f510)) {
-                m496(this.f510, true);
+            if (!m503(this.f510)) {
+                m497(this.f510, true);
             }
-        } else if (c0225 != null && m502(c0225)) {
+        } else if (c0225 != null && m503(c0225)) {
             removeView(this.f510);
             this.f483.remove(this.f510);
         }
@@ -1041,10 +1041,10 @@ public class Toolbar extends ViewGroup {
                     this.f509.setTextColor(colorStateList);
                 }
             }
-            if (!m502(this.f509)) {
-                m496(this.f509, true);
+            if (!m503(this.f509)) {
+                m497(this.f509, true);
             }
-        } else if (c0225 != null && m502(c0225)) {
+        } else if (c0225 != null && m503(c0225)) {
             removeView(this.f509);
             this.f483.remove(this.f509);
         }
@@ -1084,7 +1084,7 @@ public class Toolbar extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m492() {
+    public final void m493() {
         if (this.f511 == null) {
             ActionMenuView actionMenuView = new ActionMenuView(getContext(), null);
             this.f511 = actionMenuView;
@@ -1095,30 +1095,30 @@ public class Toolbar extends ViewGroup {
             C0138 c0138 = new C0138(this);
             actionMenuView2.f456 = c0064;
             actionMenuView2.f453 = c0138;
-            C0160 c0160M488 = m488();
-            c0160M488.f647 = (this.f492 & 112) | 8388613;
-            this.f511.setLayoutParams(c0160M488);
-            m496(this.f511, false);
+            C0160 c0160M489 = m489();
+            c0160M489.f647 = (this.f492 & 112) | 8388613;
+            this.f511.setLayoutParams(c0160M489);
+            m497(this.f511, false);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m493() {
-        m492();
+    public final void m494() {
+        m493();
         ActionMenuView actionMenuView = this.f511;
         if (actionMenuView.f461 == null) {
-            MenuC7801 menuC7801 = (MenuC7801) actionMenuView.getMenu();
+            MenuC7802 menuC7802 = (MenuC7802) actionMenuView.getMenu();
             if (this.f522 == null) {
                 this.f522 = new C0159(this);
             }
             this.f511.setExpandedActionViewsExclusive(true);
-            menuC7801.m13127(this.f522, this.f496);
-            m501();
+            menuC7802.m13155(this.f522, this.f496);
+            m502();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m494() {
+    public final void m495() {
         if (this.f498 == null) {
             C0149 c0149 = new C0149();
             c0149.f627 = 0;
@@ -1134,35 +1134,35 @@ public class Toolbar extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m495() {
+    public final void m496() {
         if (this.f505 == null) {
             C0126 c0126 = new C0126(getContext(), null, R.attr.toolbarNavigationButtonStyle);
             this.f505 = c0126;
             c0126.setImageDrawable(this.f507);
             this.f505.setContentDescription(this.f508);
-            C0160 c0160M488 = m488();
-            c0160M488.f647 = (this.f492 & 112) | 8388611;
-            c0160M488.f646 = 2;
-            this.f505.setLayoutParams(c0160M488);
+            C0160 c0160M489 = m489();
+            c0160M489.f647 = (this.f492 & 112) | 8388611;
+            c0160M489.f646 = 2;
+            this.f505.setLayoutParams(c0160M489);
             this.f505.setOnClickListener(new ViewOnClickListenerC0086(this, 2));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m496(View view, boolean z) {
+    public final void m497(View view, boolean z) {
         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
-        C0160 c0160M488 = layoutParams == null ? m488() : !checkLayoutParams(layoutParams) ? m491(layoutParams) : (C0160) layoutParams;
-        c0160M488.f646 = 1;
+        C0160 c0160M489 = layoutParams == null ? m489() : !checkLayoutParams(layoutParams) ? m492(layoutParams) : (C0160) layoutParams;
+        c0160M489.f646 = 1;
         if (!z || this.f506 == null) {
-            addView(view, c0160M488);
+            addView(view, c0160M489);
         } else {
-            view.setLayoutParams(c0160M488);
+            view.setLayoutParams(c0160M489);
             this.f483.add(view);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m497(int i, ArrayList arrayList) {
+    public final void m498(int i, ArrayList arrayList) {
         boolean z = getLayoutDirection() == 1;
         int childCount = getChildCount();
         int absoluteGravity = Gravity.getAbsoluteGravity(i, getLayoutDirection());
@@ -1171,7 +1171,7 @@ public class Toolbar extends ViewGroup {
             for (int i2 = 0; i2 < childCount; i2++) {
                 View childAt = getChildAt(i2);
                 C0160 c0160 = (C0160) childAt.getLayoutParams();
-                if (c0160.f646 == 0 && m498(childAt)) {
+                if (c0160.f646 == 0 && m499(childAt)) {
                     int i3 = c0160.f647;
                     int layoutDirection = getLayoutDirection();
                     int absoluteGravity2 = Gravity.getAbsoluteGravity(i3, layoutDirection) & 7;
@@ -1188,7 +1188,7 @@ public class Toolbar extends ViewGroup {
         for (int i4 = childCount - 1; i4 >= 0; i4--) {
             View childAt2 = getChildAt(i4);
             C0160 c01602 = (C0160) childAt2.getLayoutParams();
-            if (c01602.f646 == 0 && m498(childAt2)) {
+            if (c01602.f646 == 0 && m499(childAt2)) {
                 int i5 = c01602.f647;
                 int layoutDirection2 = getLayoutDirection();
                 int absoluteGravity3 = Gravity.getAbsoluteGravity(i5, layoutDirection2) & 7;
@@ -1203,12 +1203,12 @@ public class Toolbar extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final boolean m498(View view) {
+    public final boolean m499(View view) {
         return (view == null || view.getParent() != this || view.getVisibility() == 8) ? false : true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final void m499(View view, int i, int i2, int i3, int i4) {
+    public final void m500(View view, int i, int i2, int i3, int i4) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
         int childMeasureSpec = ViewGroup.getChildMeasureSpec(i, getPaddingRight() + getPaddingLeft() + marginLayoutParams.leftMargin + marginLayoutParams.rightMargin + i2, marginLayoutParams.width);
         int childMeasureSpec2 = ViewGroup.getChildMeasureSpec(i3, getPaddingBottom() + getPaddingTop() + marginLayoutParams.topMargin + marginLayoutParams.bottomMargin, marginLayoutParams.height);
@@ -1223,43 +1223,43 @@ public class Toolbar extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final boolean m500() {
+    public final boolean m501() {
         C0197 c0197;
         ActionMenuView actionMenuView = this.f511;
-        return (actionMenuView == null || (c0197 = actionMenuView.f457) == null || !c0197.m702()) ? false : true;
+        return (actionMenuView == null || (c0197 = actionMenuView.f457) == null || !c0197.m703()) ? false : true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final void m501() {
+    public final void m502() {
         OnBackInvokedDispatcher onBackInvokedDispatcher;
         if (Build.VERSION.SDK_INT >= 33) {
-            OnBackInvokedDispatcher onBackInvokedDispatcherM588 = AbstractC0139.m588(this);
+            OnBackInvokedDispatcher onBackInvokedDispatcherM589 = AbstractC0139.m589(this);
             C0159 c0159 = this.f522;
             int i = 0;
-            boolean z = (c0159 == null || c0159.f643 == null || onBackInvokedDispatcherM588 == null || !isAttachedToWindow() || !this.f512) ? false : true;
+            boolean z = (c0159 == null || c0159.f643 == null || onBackInvokedDispatcherM589 == null || !isAttachedToWindow() || !this.f512) ? false : true;
             if (z && this.f513 == null) {
                 if (this.f514 == null) {
-                    this.f514 = AbstractC0139.m587(new RunnableC0142(this, i));
+                    this.f514 = AbstractC0139.m588(new RunnableC0142(this, i));
                 }
-                AbstractC0139.m586(onBackInvokedDispatcherM588, this.f514);
-                this.f513 = onBackInvokedDispatcherM588;
+                AbstractC0139.m587(onBackInvokedDispatcherM589, this.f514);
+                this.f513 = onBackInvokedDispatcherM589;
                 return;
             }
             if (z || (onBackInvokedDispatcher = this.f513) == null) {
                 return;
             }
-            AbstractC0139.m585(onBackInvokedDispatcher, this.f514);
+            AbstractC0139.m586(onBackInvokedDispatcher, this.f514);
             this.f513 = null;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final boolean m502(View view) {
+    public final boolean m503(View view) {
         return view.getParent() == this || this.f483.contains(view);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void m503() {
+    public final void m504() {
         Iterator it = this.f520.iterator();
         while (it.hasNext()) {
             getMenu().removeItem(((MenuItem) it.next()).getItemId());
@@ -1267,9 +1267,9 @@ public class Toolbar extends ViewGroup {
         getMenu();
         ArrayList<MenuItem> currentMenuItems = getCurrentMenuItems();
         getMenuInflater();
-        Iterator it2 = this.f480.f6558.iterator();
+        Iterator it2 = this.f480.f6559.iterator();
         while (it2.hasNext()) {
-            ((C2325) ((InterfaceC2253) it2.next())).f6825.m4397();
+            ((C2325) ((InterfaceC2253) it2.next())).f6826.m4407();
         }
         ArrayList<MenuItem> currentMenuItems2 = getCurrentMenuItems();
         currentMenuItems2.removeAll(currentMenuItems);
@@ -1277,19 +1277,19 @@ public class Toolbar extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final int m504(View view, int i, int i2, int[] iArr) {
+    public final int m505(View view, int i, int i2, int[] iArr) {
         C0160 c0160 = (C0160) view.getLayoutParams();
         int i3 = ((ViewGroup.MarginLayoutParams) c0160).rightMargin - iArr[1];
         int iMax = i - Math.max(0, i3);
         iArr[1] = Math.max(0, -i3);
-        int iM509 = m509(view, i2);
+        int iM510 = m510(view, i2);
         int measuredWidth = view.getMeasuredWidth();
-        view.layout(iMax - measuredWidth, iM509, iMax, view.getMeasuredHeight() + iM509);
+        view.layout(iMax - measuredWidth, iM510, iMax, view.getMeasuredHeight() + iM510);
         return iMax - (measuredWidth + ((ViewGroup.MarginLayoutParams) c0160).leftMargin);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final int m505(View view, int i, int i2, int i3, int i4, int[] iArr) {
+    public final int m506(View view, int i, int i2, int i3, int i4, int[] iArr) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
         int i5 = marginLayoutParams.leftMargin - iArr[0];
         int i6 = marginLayoutParams.rightMargin - iArr[1];
@@ -1301,36 +1301,36 @@ public class Toolbar extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final boolean m506() {
+    public final boolean m507() {
         C0197 c0197;
         ActionMenuView actionMenuView = this.f511;
-        return (actionMenuView == null || (c0197 = actionMenuView.f457) == null || !c0197.m701()) ? false : true;
+        return (actionMenuView == null || (c0197 = actionMenuView.f457) == null || !c0197.m702()) ? false : true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final int m507(View view, int i, int i2, int[] iArr) {
+    public final int m508(View view, int i, int i2, int[] iArr) {
         C0160 c0160 = (C0160) view.getLayoutParams();
         int i3 = ((ViewGroup.MarginLayoutParams) c0160).leftMargin - iArr[0];
         int iMax = Math.max(0, i3) + i;
         iArr[0] = Math.max(0, -i3);
-        int iM509 = m509(view, i2);
+        int iM510 = m510(view, i2);
         int measuredWidth = view.getMeasuredWidth();
-        view.layout(iMax, iM509, iMax + measuredWidth, view.getMeasuredHeight() + iM509);
+        view.layout(iMax, iM510, iMax + measuredWidth, view.getMeasuredHeight() + iM510);
         return measuredWidth + ((ViewGroup.MarginLayoutParams) c0160).rightMargin + iMax;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m508() {
+    public final void m509() {
         if (this.f504 == null) {
             this.f504 = new C0126(getContext(), null, R.attr.toolbarNavigationButtonStyle);
-            C0160 c0160M488 = m488();
-            c0160M488.f647 = (this.f492 & 112) | 8388611;
-            this.f504.setLayoutParams(c0160M488);
+            C0160 c0160M489 = m489();
+            c0160M489.f647 = (this.f492 & 112) | 8388611;
+            this.f504.setLayoutParams(c0160M489);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final int m509(View view, int i) {
+    public final int m510(View view, int i) {
         C0160 c0160 = (C0160) view.getLayoutParams();
         int measuredHeight = view.getMeasuredHeight();
         int i2 = i > 0 ? (measuredHeight - i) / 2 : 0;
@@ -1374,7 +1374,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public void setCollapseIcon(int i) {
-        setCollapseIcon(AbstractC3054.m6607(getContext(), i));
+        setCollapseIcon(AbstractC3933.m8312(getContext(), i));
     }
 
     public void setNavigationContentDescription(int i) {
@@ -1383,7 +1383,7 @@ public class Toolbar extends ViewGroup {
 
     @Override // android.view.ViewGroup
     public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return m491(layoutParams);
+        return m492(layoutParams);
     }
 
     public void setLogoDescription(int i) {
@@ -1391,11 +1391,11 @@ public class Toolbar extends ViewGroup {
     }
 
     public void setNavigationIcon(int i) {
-        setNavigationIcon(AbstractC3054.m6607(getContext(), i));
+        setNavigationIcon(AbstractC3933.m8312(getContext(), i));
     }
 
     public void setLogo(int i) {
-        setLogo(AbstractC3054.m6607(getContext(), i));
+        setLogo(AbstractC3933.m8312(getContext(), i));
     }
 
     public void setSubtitle(int i) {

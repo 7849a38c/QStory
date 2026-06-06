@@ -7,9 +7,9 @@ import net.bytebuddy.implementation.Implementation;
 import net.bytebuddy.implementation.bytecode.StackManipulation;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class TypeCreation extends StackManipulation.AbstractBase {
@@ -23,7 +23,7 @@ public class TypeCreation extends StackManipulation.AbstractBase {
         if (!typeDescription.isArray() && !typeDescription.isPrimitive() && !typeDescription.isAbstract()) {
             return new TypeCreation(typeDescription);
         }
-        C5919.m11249(AbstractC2442.m4554(typeDescription, " is not instantiable"));
+        C5925.m11310(AbstractC2442.m4565(typeDescription, " is not instantiable"));
         return null;
     }
 

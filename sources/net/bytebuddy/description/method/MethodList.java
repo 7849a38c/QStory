@@ -16,11 +16,11 @@ import net.bytebuddy.utility.ConstructorComparator;
 import net.bytebuddy.utility.GraalImageCode;
 import net.bytebuddy.utility.MethodComparator;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface MethodList<T extends MethodDescription> extends FilterableList<T, MethodList<T>> {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeSubstituting extends AbstractBase<MethodDescription.InGenericShape> {
         protected final TypeDescription.Generic declaringType;
         protected final List<? extends MethodDescription> methodDescriptions;
@@ -51,7 +51,7 @@ public interface MethodList<T extends MethodDescription> extends FilterableList<
 
     ByteCodeElement.Token.TokenList<MethodDescription.Token> asTokenList(ElementMatcher<? super TypeDescription> elementMatcher);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Empty<S extends MethodDescription> extends FilterableList.Empty<S, MethodList<S>> implements MethodList<S> {
         @Override // net.bytebuddy.description.method.MethodList
         public List<MethodDescription.SignatureToken> asSignatureTokenList() {
@@ -74,7 +74,7 @@ public interface MethodList<T extends MethodDescription> extends FilterableList<
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Explicit<S extends MethodDescription> extends AbstractBase<S> {
         private final List<? extends S> methodDescriptions;
 
@@ -97,7 +97,7 @@ public interface MethodList<T extends MethodDescription> extends FilterableList<
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForTokens extends AbstractBase<MethodDescription.InDefinedShape> {
         private final TypeDescription declaringType;
         private final List<? extends MethodDescription.Token> tokens;
@@ -122,7 +122,7 @@ public interface MethodList<T extends MethodDescription> extends FilterableList<
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForLoadedMethods extends AbstractBase<MethodDescription.InDefinedShape> {
         private final List<? extends Constructor<?>> constructors;
         private final List<? extends Method> methods;
@@ -151,7 +151,7 @@ public interface MethodList<T extends MethodDescription> extends FilterableList<
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase<S extends MethodDescription> extends FilterableList.AbstractBase<S, MethodList<S>> implements MethodList<S> {
         @Override // net.bytebuddy.description.method.MethodList
         public MethodList<MethodDescription.InDefinedShape> asDefined() {

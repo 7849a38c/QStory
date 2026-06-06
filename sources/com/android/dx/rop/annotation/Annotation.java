@@ -1,18 +1,18 @@
 package com.android.dx.rop.annotation;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.cst.CstType;
 import com.android.dx.util.MutabilityControl;
 import com.android.dx.util.ToHuman;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.TreeMap;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Annotation extends MutabilityControl implements Comparable<Annotation>, ToHuman {
     private final TreeMap<CstString, NameValuePair> elements;
@@ -21,11 +21,11 @@ public final class Annotation extends MutabilityControl implements Comparable<An
 
     public Annotation(CstType cstType, AnnotationVisibility annotationVisibility) {
         if (cstType == null) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
             throw null;
         }
         if (annotationVisibility == null) {
-            C2632.m5298("visibility == null");
+            C2633.m5343("visibility == null");
             throw null;
         }
         this.type = cstType;
@@ -36,14 +36,14 @@ public final class Annotation extends MutabilityControl implements Comparable<An
     public void add(NameValuePair nameValuePair) {
         throwIfImmutable();
         if (nameValuePair == null) {
-            C2632.m5298("pair == null");
+            C2633.m5343("pair == null");
             return;
         }
         CstString name = nameValuePair.getName();
         if (this.elements.get(name) == null) {
             this.elements.put(name, nameValuePair);
         } else {
-            C4210.m8614(name, "name already added: ");
+            C4211.m8604(name, "name already added: ");
         }
     }
 
@@ -103,7 +103,7 @@ public final class Annotation extends MutabilityControl implements Comparable<An
         if (nameValuePair != null) {
             this.elements.put(nameValuePair.getName(), nameValuePair);
         } else {
-            C2632.m5298("pair == null");
+            C2633.m5343("pair == null");
         }
     }
 

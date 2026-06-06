@@ -1,75 +1,85 @@
 package com.alibaba.fastjson2;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import java.util.Map;
+import java.util.Objects;
+import p291.AbstractC8494;
+import p291.C8524;
+import p291.InterfaceC8523;
+
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2885 extends AbstractC2879 {
+public final class C2885 extends AbstractC2880 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final String f9119;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final int f9120;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final boolean f9121;
+    public final /* synthetic */ int f9119;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final String f9122;
+    public final String f9120;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final String[] f9123;
-
-    public C2885(String str, long j, String str2, String str3, String[] strArr, boolean z) {
-        super(str, j);
-        this.f9119 = str2;
-        this.f9122 = str3;
-        this.f9123 = strArr;
-        this.f9121 = z;
-        int length = str2 != null ? str2.length() : 0;
-        length = str3 != null ? length + str3.length() : length;
-        if (strArr != null) {
-            for (String str4 : strArr) {
-                length += str4.length();
-            }
-        }
-        this.f9120 = length;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ C2885(String str, int i) {
+        super(null, 0L);
+        this.f9119 = i;
+        this.f9120 = str;
     }
 
-    @Override // com.alibaba.fastjson2.AbstractC2879
+    @Override // com.alibaba.fastjson2.AbstractC2880
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final boolean mo5912(Object obj) {
-        int length;
-        if (!(obj instanceof String)) {
-            return false;
+    public final boolean mo5957(Object obj) {
+        int i = this.f9119;
+        String str = this.f9120;
+        switch (i) {
+            case 0:
+                String string = obj.toString();
+                return string != null && string.endsWith(str);
+            case 1:
+                throw new JSONException("TODO");
+            default:
+                String string2 = obj.toString();
+                return string2 != null && string2.startsWith(str);
         }
-        String str = (String) obj;
-        int length2 = str.length();
-        int i = this.f9120;
-        boolean z = this.f9121;
-        if (length2 < i) {
-            return z;
-        }
-        String str2 = this.f9119;
-        if (str2 == null) {
-            length = 0;
-        } else {
-            if (!str.startsWith(str2)) {
-                return z;
-            }
-            length = str2.length();
-        }
-        String[] strArr = this.f9123;
-        if (strArr != null) {
-            for (String str3 : strArr) {
-                int iIndexOf = str.indexOf(str3, length);
-                if (iIndexOf == -1) {
-                    return z;
+    }
+
+    @Override // com.alibaba.fastjson2.AbstractC2880, com.alibaba.fastjson2.AbstractC2878
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public boolean mo5955(C2926 c2926, Object obj) {
+        long j;
+        AbstractC8494 abstractC8494Mo14091;
+        Object obj2;
+        Object obj3;
+        switch (this.f9119) {
+            case 1:
+                if (obj != null) {
+                    C2895 c2895M6379 = c2926.f9274.m6379();
+                    if (obj instanceof Map) {
+                        Map map = (Map) obj;
+                        obj2 = map.get(this.f9109);
+                        obj3 = map.get(this.f9120);
+                    } else {
+                        InterfaceC8523 interfaceC8523M6027 = c2895M6379.m6027(obj.getClass());
+                        if ((interfaceC8523M6027 instanceof C8524) && (abstractC8494Mo14091 = interfaceC8523M6027.mo14091((j = this.f9108))) != null) {
+                            Object objMo13995 = abstractC8494Mo14091.mo13995(obj);
+                            AbstractC8494 abstractC8494Mo140912 = interfaceC8523M6027.mo14091(j);
+                            if (abstractC8494Mo140912 != null) {
+                                Object objMo139952 = abstractC8494Mo140912.mo13995(obj);
+                                obj2 = objMo13995;
+                                obj3 = objMo139952;
+                            }
+                        }
+                    }
+                    return Objects.equals(obj2, obj3);
                 }
-                length = iIndexOf + str3.length();
-            }
+                return false;
+            default:
+                return super.mo5955(c2926, obj);
         }
-        String str4 = this.f9122;
-        return (str4 == null || str.endsWith(str4)) ? !z : z;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C2885(String str, String str2, long j) {
+        super(str, j);
+        this.f9119 = 1;
+        this.f9120 = str2;
     }
 }

@@ -1,14 +1,14 @@
 package com.android.dx.ssa;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecSet;
 import com.android.dx.util.MutabilityControl;
 import java.util.ArrayList;
 import java.util.HashMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LocalVariableInfo extends MutabilityControl {
     private final RegisterSpecSet[] blockStarts;
@@ -18,7 +18,7 @@ public class LocalVariableInfo extends MutabilityControl {
 
     public LocalVariableInfo(SsaMethod ssaMethod) {
         if (ssaMethod == null) {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
             throw null;
         }
         ArrayList<SsaBasicBlock> blocks = ssaMethod.getBlocks();
@@ -35,7 +35,7 @@ public class LocalVariableInfo extends MutabilityControl {
         try {
             return this.blockStarts[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("bogus index");
+            C5925.m11310("bogus index");
             return null;
         }
     }
@@ -43,11 +43,11 @@ public class LocalVariableInfo extends MutabilityControl {
     public void addAssignment(SsaInsn ssaInsn, RegisterSpec registerSpec) {
         throwIfImmutable();
         if (ssaInsn == null) {
-            C2632.m5298("insn == null");
+            C2633.m5343("insn == null");
         } else if (registerSpec != null) {
             this.insnAssignments.put(ssaInsn, registerSpec);
         } else {
-            C2632.m5298("spec == null");
+            C2633.m5343("spec == null");
         }
     }
 
@@ -107,13 +107,13 @@ public class LocalVariableInfo extends MutabilityControl {
     public void setStarts(int i, RegisterSpecSet registerSpecSet) {
         throwIfImmutable();
         if (registerSpecSet == null) {
-            C2632.m5298("specs == null");
+            C2633.m5343("specs == null");
             return;
         }
         try {
             this.blockStarts[i] = registerSpecSet;
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("bogus index");
+            C5925.m11310("bogus index");
         }
     }
 

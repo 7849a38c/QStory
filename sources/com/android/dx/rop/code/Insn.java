@@ -1,12 +1,12 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.ToHuman;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class Insn implements ToHuman {
     private final Rop opcode;
@@ -14,7 +14,7 @@ public abstract class Insn implements ToHuman {
     private final RegisterSpec result;
     private final RegisterSpecList sources;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Visitor {
         void visitFillArrayDataInsn(FillArrayDataInsn fillArrayDataInsn);
 
@@ -33,15 +33,15 @@ public abstract class Insn implements ToHuman {
 
     public Insn(Rop rop, SourcePosition sourcePosition, RegisterSpec registerSpec, RegisterSpecList registerSpecList) {
         if (rop == null) {
-            C2632.m5298("opcode == null");
+            C2633.m5343("opcode == null");
             throw null;
         }
         if (sourcePosition == null) {
-            C2632.m5298("position == null");
+            C2633.m5343("position == null");
             throw null;
         }
         if (registerSpecList == null) {
-            C2632.m5298("sources == null");
+            C2633.m5343("sources == null");
             throw null;
         }
         this.opcode = rop;
@@ -178,7 +178,7 @@ public abstract class Insn implements ToHuman {
         return this;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class BaseVisitor implements Visitor {
         @Override // com.android.dx.rop.code.Insn.Visitor
         public void visitFillArrayDataInsn(FillArrayDataInsn fillArrayDataInsn) {

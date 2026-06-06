@@ -5,7 +5,7 @@ import androidx.core.view.AbstractC2270;
 import androidx.core.view.C2282;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC0095 implements Runnable {
 
@@ -28,10 +28,10 @@ public final class RunnableC0095 implements Runnable {
         switch (i) {
             case 0:
                 if ((layoutInflaterFactory2C0068.f189 & 1) != 0) {
-                    layoutInflaterFactory2C0068.m232(0);
+                    layoutInflaterFactory2C0068.m233(0);
                 }
                 if ((layoutInflaterFactory2C0068.f189 & 4096) != 0) {
-                    layoutInflaterFactory2C0068.m232(108);
+                    layoutInflaterFactory2C0068.m233(108);
                 }
                 layoutInflaterFactory2C0068.f193 = false;
                 layoutInflaterFactory2C0068.f189 = 0;
@@ -40,14 +40,14 @@ public final class RunnableC0095 implements Runnable {
                 layoutInflaterFactory2C0068.f161.showAtLocation(layoutInflaterFactory2C0068.f162, 55, 0, 0);
                 C2282 c2282 = layoutInflaterFactory2C0068.f163;
                 if (c2282 != null) {
-                    c2282.m4261();
+                    c2282.m4271();
                 }
                 if (layoutInflaterFactory2C0068.f159 && (viewGroup = layoutInflaterFactory2C0068.f160) != null && viewGroup.isLaidOut()) {
                     layoutInflaterFactory2C0068.f162.setAlpha(0.0f);
-                    C2282 c2282M4227 = AbstractC2270.m4227(layoutInflaterFactory2C0068.f162);
-                    c2282M4227.m4262(1.0f);
-                    layoutInflaterFactory2C0068.f163 = c2282M4227;
-                    c2282M4227.m4259(new C0093(this, 0));
+                    C2282 c2282M4237 = AbstractC2270.m4237(layoutInflaterFactory2C0068.f162);
+                    c2282M4237.m4272(1.0f);
+                    layoutInflaterFactory2C0068.f163 = c2282M4237;
+                    c2282M4237.m4269(new C0093(this, 0));
                 } else {
                     layoutInflaterFactory2C0068.f162.setAlpha(1.0f);
                     layoutInflaterFactory2C0068.f162.setVisibility(0);

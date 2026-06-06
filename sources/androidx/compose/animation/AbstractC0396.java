@@ -4,7 +4,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0396 {
 
@@ -40,7 +40,7 @@ public abstract class AbstractC0396 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C0395 m1098(AbstractC0396 abstractC0396) {
+    public final C0395 m1099(AbstractC0396 abstractC0396) {
         C0384 c0384 = ((C0395) abstractC0396).f1324.f1394;
         if (c0384 == null) {
             c0384 = ((C0395) this).f1324.f1394;

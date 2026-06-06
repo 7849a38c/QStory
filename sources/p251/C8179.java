@@ -1,16 +1,27 @@
 package p251;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰子苏哲世.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import androidx.activity.AbstractC0053;
+
+/* JADX INFO: renamed from: 飘花落叶言楪兰子苏哲世.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8179 extends AbstractC8184 {
+public final class C8179 implements Comparable {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C8176 f22546;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public int f22543;
 
-    @Override // p251.AbstractC8172
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final byte mo13593() {
-        return (byte) 8;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public int f22544;
+
+    @Override // java.lang.Comparable
+    public final int compareTo(Object obj) {
+        return this.f22544 - ((C8179) obj).f22544;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Segment{start=");
+        sb.append(this.f22544);
+        sb.append(", end=");
+        return AbstractC0053.m156(sb, this.f22543, '}');
     }
 }

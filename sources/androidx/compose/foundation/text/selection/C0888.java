@@ -14,118 +14,118 @@ import androidx.compose.ui.text.input.InterfaceC2005;
 import androidx.compose.ui.text.input.InterfaceC2022;
 import androidx.compose.ui.text.style.ResolvedTextDirection;
 import java.util.List;
-import p052.InterfaceC6557;
-import p253.AbstractC8189;
+import p034.AbstractC6347;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0888 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public long f2517;
+    public long f2518;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C0931 f2518;
+    public final C0931 f2519;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC2022 f2519;
+    public final InterfaceC2022 f2520;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C2033 f2520;
+    public final C2033 f2521;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final long f2521;
+    public final long f2522;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C2068 f2522;
+    public final C2068 f2523;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final C2013 f2523;
+    public final C2013 f2524;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final C2068 f2524;
+    public final C2068 f2525;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final C0963 f2525;
+    public final C0963 f2526;
 
     public C0888(C2013 c2013, InterfaceC2022 interfaceC2022, C0963 c0963, C0931 c0931) {
-        C2068 c2068 = c2013.f5946;
-        long j = c2013.f5945;
-        C2033 c2033 = c0963 != null ? c0963.f2744 : null;
-        this.f2522 = c2068;
-        this.f2521 = j;
-        this.f2520 = c2033;
-        this.f2519 = interfaceC2022;
-        this.f2518 = c0931;
-        this.f2517 = j;
-        this.f2524 = c2068;
-        this.f2523 = c2013;
-        this.f2525 = c0963;
+        C2068 c2068 = c2013.f5947;
+        long j = c2013.f5946;
+        C2033 c2033 = c0963 != null ? c0963.f2745 : null;
+        this.f2523 = c2068;
+        this.f2522 = j;
+        this.f2521 = c2033;
+        this.f2520 = interfaceC2022;
+        this.f2519 = c0931;
+        this.f2518 = j;
+        this.f2525 = c2068;
+        this.f2524 = c2013;
+        this.f2526 = c0963;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final boolean m1772() {
-        C2033 c2033 = this.f2520;
-        return (c2033 != null ? c2033.m3736(m1781()) : null) != ResolvedTextDirection.Rtl;
+    public final boolean m1782() {
+        C2033 c2033 = this.f2521;
+        return (c2033 != null ? c2033.m3746(m1791()) : null) != ResolvedTextDirection.Rtl;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Integer m1773() {
+    public final Integer m1783() {
         int i;
-        C2033 c2033 = this.f2520;
+        C2033 c2033 = this.f2521;
         if (c2033 == null) {
             return null;
         }
-        int iM1781 = m1781();
+        int iM1791 = m1791();
         while (true) {
-            if (iM1781 <= 0) {
+            if (iM1791 <= 0) {
                 i = 0;
                 break;
             }
-            int length = this.f2524.f6128.length() - 1;
-            if (iM1781 <= length) {
-                length = iM1781;
+            int length = this.f2525.f6129.length() - 1;
+            if (iM1791 <= length) {
+                length = iM1791;
             }
-            long jM3739 = c2033.m3739(length);
-            int i2 = C2035.f6001;
-            int i3 = (int) (jM3739 >> 32);
-            if (i3 < iM1781) {
-                this.f2519.mo1873(i3);
+            long jM3749 = c2033.m3749(length);
+            int i2 = C2035.f6002;
+            int i3 = (int) (jM3749 >> 32);
+            if (i3 < iM1791) {
+                this.f2520.mo1883(i3);
                 i = i3;
                 break;
             }
-            iM1781--;
+            iM1791--;
         }
         return Integer.valueOf(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Integer m1774() {
+    public final Integer m1784() {
         int length;
-        C2033 c2033 = this.f2520;
+        C2033 c2033 = this.f2521;
         if (c2033 == null) {
             return null;
         }
-        int iM1781 = m1781();
+        int iM1791 = m1791();
         while (true) {
-            C2068 c2068 = this.f2522;
-            if (iM1781 < c2068.f6128.length()) {
-                int length2 = this.f2524.f6128.length() - 1;
-                if (iM1781 <= length2) {
-                    length2 = iM1781;
+            C2068 c2068 = this.f2523;
+            if (iM1791 < c2068.f6129.length()) {
+                int length2 = this.f2525.f6129.length() - 1;
+                if (iM1791 <= length2) {
+                    length2 = iM1791;
                 }
-                long jM3739 = c2033.m3739(length2);
-                int i = C2035.f6001;
-                int i2 = (int) (jM3739 & 4294967295L);
-                if (i2 > iM1781) {
-                    this.f2519.mo1873(i2);
+                long jM3749 = c2033.m3749(length2);
+                int i = C2035.f6002;
+                int i2 = (int) (jM3749 & 4294967295L);
+                if (i2 > iM1791) {
+                    this.f2520.mo1883(i2);
                     length = i2;
                     break;
                 }
-                iM1781++;
+                iM1791++;
             } else {
-                length = c2068.f6128.length();
+                length = c2068.f6129.length();
                 break;
             }
         }
@@ -133,110 +133,110 @@ public final class C0888 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Integer m1775() {
-        C2033 c2033 = this.f2520;
+    public final Integer m1785() {
+        C2033 c2033 = this.f2521;
         if (c2033 == null) {
             return null;
         }
-        int iM3747 = C2035.m3747(this.f2517);
-        InterfaceC2022 interfaceC2022 = this.f2519;
-        interfaceC2022.mo1872(iM3747);
-        int iM3737 = c2033.m3737(c2033.f5989.m3778(iM3747));
-        interfaceC2022.mo1873(iM3737);
-        return Integer.valueOf(iM3737);
+        int iM3757 = C2035.m3757(this.f2518);
+        InterfaceC2022 interfaceC2022 = this.f2520;
+        interfaceC2022.mo1882(iM3757);
+        int iM3747 = c2033.m3747(c2033.f5990.m3788(iM3757));
+        interfaceC2022.mo1883(iM3747);
+        return Integer.valueOf(iM3747);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Integer m1776() {
-        C2033 c2033 = this.f2520;
+    public final Integer m1786() {
+        C2033 c2033 = this.f2521;
         if (c2033 == null) {
             return null;
         }
-        C2062 c2062 = c2033.f5989;
-        int iM3740 = C2035.m3740(this.f2517);
-        InterfaceC2022 interfaceC2022 = this.f2519;
-        interfaceC2022.mo1872(iM3740);
-        int iM3779 = c2062.m3779(c2062.m3778(iM3740), true);
-        interfaceC2022.mo1873(iM3779);
-        return Integer.valueOf(iM3779);
+        C2062 c2062 = c2033.f5990;
+        int iM3750 = C2035.m3750(this.f2518);
+        InterfaceC2022 interfaceC2022 = this.f2520;
+        interfaceC2022.mo1882(iM3750);
+        int iM3789 = c2062.m3789(c2062.m3788(iM3750), true);
+        interfaceC2022.mo1883(iM3789);
+        return Integer.valueOf(iM3789);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List m1777(InterfaceC6557 interfaceC6557) {
-        if (!C2035.m3742(this.f2517)) {
-            return AbstractC8189.m13659(new C2010("", 0), new C2016(C2035.m3747(this.f2517), C2035.m3747(this.f2517)));
+    public final List m1787(InterfaceC6558 interfaceC6558) {
+        if (!C2035.m3752(this.f2518)) {
+            return AbstractC6347.m11931(new C2010("", 0), new C2016(C2035.m3757(this.f2518), C2035.m3757(this.f2518)));
         }
-        InterfaceC2005 interfaceC2005 = (InterfaceC2005) interfaceC6557.invoke(this);
+        InterfaceC2005 interfaceC2005 = (InterfaceC2005) interfaceC6558.invoke(this);
         if (interfaceC2005 != null) {
-            return AbstractC8189.m13660(interfaceC2005);
+            return AbstractC6347.m11928(interfaceC2005);
         }
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final void m1778() {
-        Integer numM1776;
-        this.f2518.f2640 = null;
-        if (this.f2524.f6128.length() <= 0 || (numM1776 = m1776()) == null) {
+    public final void m1788() {
+        Integer numM1786;
+        this.f2519.f2641 = null;
+        if (this.f2525.f6129.length() <= 0 || (numM1786 = m1786()) == null) {
             return;
         }
-        int iIntValue = numM1776.intValue();
-        m1780(iIntValue, iIntValue);
+        int iIntValue = numM1786.intValue();
+        m1790(iIntValue, iIntValue);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void m1779() {
-        C0931 c0931 = this.f2518;
-        c0931.f2640 = null;
-        C2068 c2068 = this.f2524;
-        if (c2068.f6128.length() > 0) {
-            if (!m1772()) {
-                m1786();
+    public final void m1789() {
+        C0931 c0931 = this.f2519;
+        c0931.f2641 = null;
+        C2068 c2068 = this.f2525;
+        if (c2068.f6129.length() > 0) {
+            if (!m1782()) {
+                m1796();
                 return;
             }
-            c0931.f2640 = null;
-            if (c2068.f6128.length() > 0) {
-                String str = c2068.f6128;
-                long j = this.f2517;
-                int i = C2035.f6001;
-                int iM1891 = AbstractC0983.m1891((int) (j & 4294967295L), str);
-                if (iM1891 != -1) {
-                    m1780(iM1891, iM1891);
+            c0931.f2641 = null;
+            if (c2068.f6129.length() > 0) {
+                String str = c2068.f6129;
+                long j = this.f2518;
+                int i = C2035.f6002;
+                int iM1901 = AbstractC0983.m1901((int) (j & 4294967295L), str);
+                if (iM1901 != -1) {
+                    m1790(iM1901, iM1901);
                 }
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final void m1780(int i, int i2) {
-        this.f2517 = AbstractC2048.m3760(i, i2);
+    public final void m1790(int i, int i2) {
+        this.f2518 = AbstractC2048.m3770(i, i2);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final int m1781() {
-        long j = this.f2517;
-        int i = C2035.f6001;
+    public final int m1791() {
+        long j = this.f2518;
+        int i = C2035.f6002;
         int i2 = (int) (j & 4294967295L);
-        this.f2519.mo1872(i2);
+        this.f2520.mo1882(i2);
         return i2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final void m1782() {
-        Integer numM1775;
-        this.f2518.f2640 = null;
-        if (this.f2524.f6128.length() <= 0 || (numM1775 = m1775()) == null) {
+    public final void m1792() {
+        Integer numM1785;
+        this.f2519.f2641 = null;
+        if (this.f2525.f6129.length() <= 0 || (numM1785 = m1785()) == null) {
             return;
         }
-        int iIntValue = numM1775.intValue();
-        m1780(iIntValue, iIntValue);
+        int iIntValue = numM1785.intValue();
+        m1790(iIntValue, iIntValue);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final void m1783() {
-        if (this.f2524.f6128.length() > 0) {
-            int i = C2035.f6001;
-            this.f2517 = AbstractC2048.m3760((int) (this.f2521 >> 32), (int) (this.f2517 & 4294967295L));
+    public final void m1793() {
+        if (this.f2525.f6129.length() > 0) {
+            int i = C2035.f6002;
+            this.f2518 = AbstractC2048.m3770((int) (this.f2522 >> 32), (int) (this.f2518 & 4294967295L));
         }
     }
 
@@ -246,36 +246,36 @@ public final class C0888 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final int m1784(androidx.compose.foundation.text.C0963 r9, int r10) {
+    public final int m1794(androidx.compose.foundation.text.C0963 r9, int r10) {
         /*
             r8 = this;
-            androidx.compose.ui.layout.飘花落叶言子楪兰苏哲世 r0 = r9.f2743
-            androidx.compose.ui.text.飘花落叶言子世哲楪兰苏 r1 = r9.f2744
+            androidx.compose.ui.layout.飘花落叶言子楪兰苏哲世 r0 = r9.f2744
+            androidx.compose.ui.text.飘花落叶言子世哲楪兰苏 r1 = r9.f2745
             if (r0 == 0) goto L13
-            androidx.compose.ui.layout.飘花落叶言子楪兰苏哲世 r9 = r9.f2742
+            androidx.compose.ui.layout.飘花落叶言子楪兰苏哲世 r9 = r9.f2743
             if (r9 == 0) goto L10
             r2 = 1
-            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r9 = r9.mo3079(r0, r2)
+            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r9 = r9.mo3089(r0, r2)
             goto L11
         L10:
             r9 = 0
         L11:
             if (r9 != 0) goto L15
         L13:
-            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r9 = p112.C7327.f19541
+            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r9 = p112.C7328.f19536
         L15:
-            androidx.compose.ui.text.input.飘花落叶言子楪兰哲世苏 r0 = r8.f2523
-            long r2 = r0.f5945
-            int r0 = androidx.compose.ui.text.C2035.f6001
+            androidx.compose.ui.text.input.飘花落叶言子楪兰哲世苏 r0 = r8.f2524
+            long r2 = r0.f5946
+            int r0 = androidx.compose.ui.text.C2035.f6002
             r4 = 4294967295(0xffffffff, double:2.1219957905E-314)
             long r2 = r2 & r4
             int r0 = (int) r2
-            androidx.compose.ui.text.input.飘花落叶言子楪哲苏兰世 r8 = r8.f2519
-            r8.mo1872(r0)
-            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r0 = r1.m3733(r0)
-            float r2 = r0.f19545
-            float r0 = r0.f19544
-            long r6 = r9.m12492()
+            androidx.compose.ui.text.input.飘花落叶言子楪哲苏兰世 r8 = r8.f2520
+            r8.mo1882(r0)
+            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r0 = r1.m3743(r0)
+            float r2 = r0.f19540
+            float r0 = r0.f19539
+            long r6 = r9.m12519()
             long r6 = r6 & r4
             int r9 = (int) r6
             float r9 = java.lang.Float.intBitsToFloat(r9)
@@ -290,106 +290,106 @@ public final class C0888 {
             long r2 = r2 << r0
             long r9 = r9 & r4
             long r9 = r9 | r2
-            androidx.compose.ui.text.飘花落叶言子楪哲世苏兰 r0 = r1.f5989
-            int r9 = r0.m3784(r9)
-            r8.mo1873(r9)
+            androidx.compose.ui.text.飘花落叶言子楪哲世苏兰 r0 = r1.f5990
+            int r9 = r0.m3794(r9)
+            r8.mo1883(r9)
             return r9
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.text.selection.C0888.m1784(androidx.compose.foundation.text.飘花落叶言子哲楪世苏兰, int):int");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.text.selection.C0888.m1794(androidx.compose.foundation.text.飘花落叶言子哲楪世苏兰, int):int");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final int m1785(C2033 c2033, int i) {
-        int iM1781 = m1781();
-        C0931 c0931 = this.f2518;
-        if (c0931.f2640 == null) {
-            c0931.f2640 = Float.valueOf(c2033.m3733(iM1781).f19545);
+    public final int m1795(C2033 c2033, int i) {
+        int iM1791 = m1791();
+        C0931 c0931 = this.f2519;
+        if (c0931.f2641 == null) {
+            c0931.f2641 = Float.valueOf(c2033.m3743(iM1791).f19540);
         }
-        C2062 c2062 = c2033.f5989;
-        int iM3778 = c2062.m3778(iM1781) + i;
-        if (iM3778 < 0) {
+        C2062 c2062 = c2033.f5990;
+        int iM3788 = c2062.m3788(iM1791) + i;
+        if (iM3788 < 0) {
             return 0;
         }
-        if (iM3778 >= c2062.f6099) {
-            return this.f2524.f6128.length();
+        if (iM3788 >= c2062.f6100) {
+            return this.f2525.f6129.length();
         }
-        float fM3780 = c2062.m3780(iM3778) - 1.0f;
-        Float f = c0931.f2640;
+        float fM3790 = c2062.m3790(iM3788) - 1.0f;
+        Float f = c0931.f2641;
         f.getClass();
         float fFloatValue = f.floatValue();
-        if ((m1772() && fFloatValue >= c2033.m3730(iM3778)) || (!m1772() && fFloatValue <= c2033.m3731(iM3778))) {
-            return c2062.m3779(iM3778, true);
+        if ((m1782() && fFloatValue >= c2033.m3740(iM3788)) || (!m1782() && fFloatValue <= c2033.m3741(iM3788))) {
+            return c2062.m3789(iM3788, true);
         }
-        int iM3784 = c2062.m3784((((long) Float.floatToRawIntBits(fM3780)) & 4294967295L) | (Float.floatToRawIntBits(f.floatValue()) << 32));
-        this.f2519.mo1873(iM3784);
-        return iM3784;
+        int iM3794 = c2062.m3794((((long) Float.floatToRawIntBits(fM3790)) & 4294967295L) | (Float.floatToRawIntBits(f.floatValue()) << 32));
+        this.f2520.mo1883(iM3794);
+        return iM3794;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final void m1786() {
-        this.f2518.f2640 = null;
-        C2068 c2068 = this.f2524;
-        if (c2068.f6128.length() > 0) {
-            String str = c2068.f6128;
-            long j = this.f2517;
-            int i = C2035.f6001;
-            int iM1893 = AbstractC0983.m1893((int) (j & 4294967295L), str);
-            if (iM1893 != -1) {
-                m1780(iM1893, iM1893);
+    public final void m1796() {
+        this.f2519.f2641 = null;
+        C2068 c2068 = this.f2525;
+        if (c2068.f6129.length() > 0) {
+            String str = c2068.f6129;
+            long j = this.f2518;
+            int i = C2035.f6002;
+            int iM1903 = AbstractC0983.m1903((int) (j & 4294967295L), str);
+            if (iM1903 != -1) {
+                m1790(iM1903, iM1903);
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final void m1787() {
-        this.f2518.f2640 = null;
-        C2068 c2068 = this.f2524;
-        String str = c2068.f6128;
-        String str2 = c2068.f6128;
+    public final void m1797() {
+        this.f2519.f2641 = null;
+        C2068 c2068 = this.f2525;
+        String str = c2068.f6129;
+        String str2 = c2068.f6129;
         if (str.length() > 0) {
-            int iM1896 = AbstractC0983.m1896(C2035.m3747(this.f2517), str2);
-            if (iM1896 == C2035.m3747(this.f2517) && iM1896 != 0) {
-                iM1896 = AbstractC0983.m1896(iM1896 - 1, str2);
+            int iM1906 = AbstractC0983.m1906(C2035.m3757(this.f2518), str2);
+            if (iM1906 == C2035.m3757(this.f2518) && iM1906 != 0) {
+                iM1906 = AbstractC0983.m1906(iM1906 - 1, str2);
             }
-            m1780(iM1896, iM1896);
+            m1790(iM1906, iM1906);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final void m1788() {
-        C0931 c0931 = this.f2518;
-        c0931.f2640 = null;
-        C2068 c2068 = this.f2524;
-        if (c2068.f6128.length() > 0) {
-            if (m1772()) {
-                m1786();
+    public final void m1798() {
+        C0931 c0931 = this.f2519;
+        c0931.f2641 = null;
+        C2068 c2068 = this.f2525;
+        if (c2068.f6129.length() > 0) {
+            if (m1782()) {
+                m1796();
                 return;
             }
-            c0931.f2640 = null;
-            if (c2068.f6128.length() > 0) {
-                String str = c2068.f6128;
-                long j = this.f2517;
-                int i = C2035.f6001;
-                int iM1891 = AbstractC0983.m1891((int) (j & 4294967295L), str);
-                if (iM1891 != -1) {
-                    m1780(iM1891, iM1891);
+            c0931.f2641 = null;
+            if (c2068.f6129.length() > 0) {
+                String str = c2068.f6129;
+                long j = this.f2518;
+                int i = C2035.f6002;
+                int iM1901 = AbstractC0983.m1901((int) (j & 4294967295L), str);
+                if (iM1901 != -1) {
+                    m1790(iM1901, iM1901);
                 }
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final void m1789() {
-        this.f2518.f2640 = null;
-        C2068 c2068 = this.f2524;
-        String str = c2068.f6128;
-        String str2 = c2068.f6128;
+    public final void m1799() {
+        this.f2519.f2641 = null;
+        C2068 c2068 = this.f2525;
+        String str = c2068.f6129;
+        String str2 = c2068.f6129;
         if (str.length() > 0) {
-            int iM1895 = AbstractC0983.m1895(C2035.m3740(this.f2517), str2);
-            if (iM1895 == C2035.m3740(this.f2517) && iM1895 != str2.length()) {
-                iM1895 = AbstractC0983.m1895(iM1895 + 1, str2);
+            int iM1905 = AbstractC0983.m1905(C2035.m3750(this.f2518), str2);
+            if (iM1905 == C2035.m3750(this.f2518) && iM1905 != str2.length()) {
+                iM1905 = AbstractC0983.m1905(iM1905 + 1, str2);
             }
-            m1780(iM1895, iM1895);
+            m1790(iM1905, iM1905);
         }
     }
 }

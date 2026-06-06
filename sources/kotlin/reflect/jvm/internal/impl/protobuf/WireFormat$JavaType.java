@@ -1,6 +1,6 @@
 package kotlin.reflect.jvm.internal.impl.protobuf;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum WireFormat$JavaType {
     INT(0),
@@ -9,7 +9,7 @@ public enum WireFormat$JavaType {
     DOUBLE(Double.valueOf(0.0d)),
     BOOLEAN(Boolean.FALSE),
     STRING(""),
-    BYTE_STRING(AbstractC4709.f13770),
+    BYTE_STRING(AbstractC4710.f13774),
     ENUM(null),
     MESSAGE(null);
 

@@ -1,40 +1,40 @@
 package com.typesafe.config.impl;
 
-import p250.InterfaceC8160;
-
-/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3824 extends C3836 {
-    @Override // com.typesafe.config.impl.C3836
+public final class C3824 extends C3837 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final AbstractC3843 f12025;
+
+    public C3824(AbstractC3843 abstractC3843, String str) {
+        super(TokenType.VALUE, abstractC3843.origin(), str, null);
+        this.f12025 = abstractC3843;
+    }
+
+    @Override // com.typesafe.config.impl.C3837
     public final boolean equals(Object obj) {
-        if (!super.equals(obj)) {
-            return false;
-        }
-        InterfaceC8160 interfaceC8160 = ((C3824) obj).f12046;
-        int i = interfaceC8160 != null ? ((C3837) interfaceC8160).f12053 : -1;
-        InterfaceC8160 interfaceC81602 = this.f12046;
-        return i == (interfaceC81602 != null ? ((C3837) interfaceC81602).f12053 : -1);
+        return super.equals(obj) && ((C3824) obj).f12025.equals(this.f12025);
     }
 
-    @Override // com.typesafe.config.impl.C3836
+    @Override // com.typesafe.config.impl.C3837
     public final int hashCode() {
-        int iHashCode = (this.f12048.hashCode() + 41) * 41;
-        InterfaceC8160 interfaceC8160 = this.f12046;
-        return (interfaceC8160 != null ? ((C3837) interfaceC8160).f12053 : -1) + iHashCode;
+        return this.f12025.hashCode() + ((this.f12053.hashCode() + 41) * 41);
     }
 
-    @Override // com.typesafe.config.impl.C3836
+    @Override // com.typesafe.config.impl.C3837
     public final String toString() {
-        StringBuilder sb = new StringBuilder("'\\n'@");
-        InterfaceC8160 interfaceC8160 = this.f12046;
-        sb.append(interfaceC8160 != null ? ((C3837) interfaceC8160).f12053 : -1);
-        return sb.toString();
+        AbstractC3843 abstractC3843 = this.f12025;
+        if (abstractC3843.resolveStatus() != ResolveStatus.RESOLVED) {
+            return "'<unresolved value>' (" + abstractC3843.valueType().name() + ")";
+        }
+        return "'" + abstractC3843.unwrapped() + "' (" + abstractC3843.valueType().name() + ")";
     }
 
-    @Override // com.typesafe.config.impl.C3836
+    @Override // com.typesafe.config.impl.C3837
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final boolean mo8210(C3836 c3836) {
-        return c3836 instanceof C3824;
+    public final boolean mo8197(C3837 c3837) {
+        return c3837 instanceof C3824;
     }
 }

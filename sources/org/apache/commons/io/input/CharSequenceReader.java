@@ -1,15 +1,15 @@
 package org.apache.commons.io.input;
 
 import androidx.profileinstaller.AbstractC2442;
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import java.io.Reader;
 import java.io.Serializable;
 import java.util.Objects;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes2.dex */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes.dex */
 public class CharSequenceReader extends Reader implements Serializable {
     private static final long serialVersionUID = 3724187752191401220L;
     private final CharSequence charSequence;
@@ -20,11 +20,11 @@ public class CharSequenceReader extends Reader implements Serializable {
 
     public CharSequenceReader(String str, int i, int i2) {
         if (i < 0) {
-            C5919.m11249(AbstractC6136.m11556(i, "Start index is less than zero: "));
+            C5925.m11310(AbstractC6183.m11588(i, "Start index is less than zero: "));
             throw null;
         }
         if (i2 < i) {
-            C5919.m11249(AbstractC6136.m11559(i, i2, "End index is less than start ", ": "));
+            C5925.m11310(AbstractC6183.m11591(i, i2, "End index is less than start ", ": "));
             throw null;
         }
         this.charSequence = str == null ? "" : str;
@@ -68,7 +68,7 @@ public class CharSequenceReader extends Reader implements Serializable {
         }
         Objects.requireNonNull(cArr, "array");
         if (i2 < 0 || i < 0 || i + i2 > cArr.length) {
-            C2941.m6348("Array Size=", cArr.length, ", offset=", i, ", length=", i2);
+            C2942.m6406("Array Size=", cArr.length, ", offset=", i, ", length=", i2);
             return 0;
         }
         CharSequence charSequence = this.charSequence;
@@ -121,7 +121,7 @@ public class CharSequenceReader extends Reader implements Serializable {
     @Override // java.io.Reader
     public long skip(long j) {
         if (j < 0) {
-            C5919.m11249(AbstractC2442.m4572(j, "Number of characters to skip is less than zero: "));
+            C5925.m11310(AbstractC2442.m4583(j, "Number of characters to skip is less than zero: "));
             return 0L;
         }
         if (this.idx >= end()) {

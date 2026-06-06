@@ -1,19 +1,19 @@
 package kotlinx.coroutines.channels;
 
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt$distinctBy$1", f = "Deprecated.kt", l = {417, 418, 420}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt$distinctBy$1", f = "Deprecated.kt", l = {417, 418, 420}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u0002\"\u0004\b\u0000\u0010\u0000*\b\u0012\u0004\u0012\u00028\u00000\u0001H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"E", "Lkotlinx/coroutines/channels/飘花落叶言子楪兰世苏哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/channels/飘花落叶言子楪兰世苏哲;)V"}, k = 3, mv = {2, 2, 0})
-final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implements InterfaceC6553 {
-    final /* synthetic */ InterfaceC6553 $selector;
-    final /* synthetic */ InterfaceC5198 $this_distinctBy;
+final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implements InterfaceC6554 {
+    final /* synthetic */ InterfaceC6554 $selector;
+    final /* synthetic */ InterfaceC5199 $this_distinctBy;
     private /* synthetic */ Object L$0;
     Object L$1;
     Object L$2;
@@ -22,22 +22,22 @@ final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implemen
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ChannelsKt__DeprecatedKt$distinctBy$1(InterfaceC5198 interfaceC5198, InterfaceC6553 interfaceC6553, InterfaceC4356<? super ChannelsKt__DeprecatedKt$distinctBy$1> interfaceC4356) {
-        super(2, interfaceC4356);
-        this.$this_distinctBy = interfaceC5198;
-        this.$selector = interfaceC6553;
+    public ChannelsKt__DeprecatedKt$distinctBy$1(InterfaceC5199 interfaceC5199, InterfaceC6554 interfaceC6554, InterfaceC4357<? super ChannelsKt__DeprecatedKt$distinctBy$1> interfaceC4357) {
+        super(2, interfaceC4357);
+        this.$this_distinctBy = interfaceC5199;
+        this.$selector = interfaceC6554;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        ChannelsKt__DeprecatedKt$distinctBy$1 channelsKt__DeprecatedKt$distinctBy$1 = new ChannelsKt__DeprecatedKt$distinctBy$1(this.$this_distinctBy, this.$selector, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        ChannelsKt__DeprecatedKt$distinctBy$1 channelsKt__DeprecatedKt$distinctBy$1 = new ChannelsKt__DeprecatedKt$distinctBy$1(this.$this_distinctBy, this.$selector, interfaceC4357);
         channelsKt__DeprecatedKt$distinctBy$1.L$0 = obj;
         return channelsKt__DeprecatedKt$distinctBy$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC5195 interfaceC5195, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((ChannelsKt__DeprecatedKt$distinctBy$1) create(interfaceC5195, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC5196 interfaceC5196, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((ChannelsKt__DeprecatedKt$distinctBy$1) create(interfaceC5196, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:16:0x006a A[PHI: r2 r7 r12
@@ -58,7 +58,7 @@ final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implemen
         /*
             r11 = this;
             java.lang.Object r0 = r11.L$0
-            kotlinx.coroutines.channels.飘花落叶言子楪兰世苏哲 r0 = (kotlinx.coroutines.channels.InterfaceC5195) r0
+            kotlinx.coroutines.channels.飘花落叶言子楪兰世苏哲 r0 = (kotlinx.coroutines.channels.InterfaceC5196) r0
             kotlin.coroutines.intrinsics.CoroutineSingletons r1 = kotlin.coroutines.intrinsics.CoroutineSingletons.COROUTINE_SUSPENDED
             int r2 = r11.label
             r3 = 3
@@ -71,35 +71,35 @@ final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implemen
             if (r2 != r3) goto L23
             java.lang.Object r2 = r11.L$4
             java.lang.Object r7 = r11.L$2
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r7 = (kotlinx.coroutines.channels.InterfaceC5211) r7
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r7 = (kotlinx.coroutines.channels.InterfaceC5212) r7
             java.lang.Object r8 = r11.L$1
             java.util.HashSet r8 = (java.util.HashSet) r8
-            kotlin.AbstractC5184.m10206(r12)
+            kotlin.AbstractC5185.m10210(r12)
             goto Laf
         L23:
             java.lang.String r11 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r11)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r11)
             return r6
         L29:
             java.lang.Object r2 = r11.L$3
             java.lang.Object r7 = r11.L$2
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r7 = (kotlinx.coroutines.channels.InterfaceC5211) r7
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r7 = (kotlinx.coroutines.channels.InterfaceC5212) r7
             java.lang.Object r8 = r11.L$1
             java.util.HashSet r8 = (java.util.HashSet) r8
-            kotlin.AbstractC5184.m10206(r12)
+            kotlin.AbstractC5185.m10210(r12)
             r10 = r7
             r7 = r2
             r2 = r10
             goto L8f
         L3a:
             java.lang.Object r2 = r11.L$2
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r2 = (kotlinx.coroutines.channels.InterfaceC5211) r2
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲兰世 r2 = (kotlinx.coroutines.channels.InterfaceC5212) r2
             java.lang.Object r7 = r11.L$1
             java.util.HashSet r7 = (java.util.HashSet) r7
-            kotlin.AbstractC5184.m10206(r12)
+            kotlin.AbstractC5185.m10210(r12)
             goto L6a
         L46:
-            kotlin.AbstractC5184.m10206(r12)
+            kotlin.AbstractC5185.m10210(r12)
             java.util.HashSet r12 = new java.util.HashSet
             r12.<init>()
             kotlinx.coroutines.channels.飘花落叶言子楪兰苏世哲 r2 = r11.$this_distinctBy
@@ -112,16 +112,16 @@ final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implemen
             r11.L$3 = r6
             r11.L$4 = r6
             r11.label = r5
-            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r2 = (kotlinx.coroutines.channels.C5190) r2
-            java.lang.Object r12 = r2.m10260(r11)
+            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r2 = (kotlinx.coroutines.channels.C5191) r2
+            java.lang.Object r12 = r2.m10264(r11)
             if (r12 != r1) goto L6a
             goto Lac
         L6a:
             java.lang.Boolean r12 = (java.lang.Boolean) r12
             boolean r12 = r12.booleanValue()
             if (r12 == 0) goto Lb5
-            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r2 = (kotlinx.coroutines.channels.C5190) r2
-            java.lang.Object r12 = r2.m10258()
+            kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r2 = (kotlinx.coroutines.channels.C5191) r2
+            java.lang.Object r12 = r2.m10262()
             飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r8 = r11.$selector
             r11.L$0 = r0
             r11.L$1 = r7
@@ -146,9 +146,9 @@ final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implemen
             r11.L$4 = r12
             r11.label = r3
             r9 = r0
-            kotlinx.coroutines.channels.飘花落叶言子楪苏哲世兰 r9 = (kotlinx.coroutines.channels.AbstractC5210) r9
+            kotlinx.coroutines.channels.飘花落叶言子楪苏哲世兰 r9 = (kotlinx.coroutines.channels.AbstractC5211) r9
             kotlinx.coroutines.channels.飘花落叶言子楪世兰苏哲 r9 = r9.f14798
-            java.lang.Object r7 = r9.mo8443(r7, r11)
+            java.lang.Object r7 = r9.mo8433(r7, r11)
             if (r7 != r1) goto Lad
         Lac:
             return r1
@@ -162,7 +162,7 @@ final class ChannelsKt__DeprecatedKt$distinctBy$1 extends SuspendLambda implemen
             r7 = r8
             goto L55
         Lb5:
-            kotlin.飘花落叶言子楪兰苏哲世 r11 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r11 = kotlin.C5176.f14739
             return r11
         */
         throw new UnsupportedOperationException("Method not decompiled: kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt$distinctBy$1.invokeSuspend(java.lang.Object):java.lang.Object");

@@ -1,30 +1,30 @@
 package com.google.protobuf.compiler;
 
-import com.google.protobuf.AbstractC3473;
-import com.google.protobuf.AbstractC3527;
-import com.google.protobuf.C3696;
+import com.google.protobuf.AbstractC3474;
+import com.google.protobuf.AbstractC3528;
+import com.google.protobuf.C3697;
 import com.google.protobuf.InvalidProtocolBufferException;
 import com.google.protobuf.UninitializedMessageException;
-import com.google.protobuf.compiler.PluginProtos$CodeGeneratorRequest;
+import com.google.protobuf.compiler.PluginProtos$CodeGeneratorResponse;
 import java.io.IOException;
 
-/* JADX INFO: renamed from: com.google.protobuf.compiler.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.compiler.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3333 extends AbstractC3527 {
-    @Override // com.google.protobuf.InterfaceC3374
+public final class C3333 extends AbstractC3528 {
+    @Override // com.google.protobuf.InterfaceC3375
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo7358(AbstractC3473 abstractC3473, C3696 c3696) throws InvalidProtocolBufferException {
-        PluginProtos$CodeGeneratorRequest.C3324 c3324NewBuilder = PluginProtos$CodeGeneratorRequest.newBuilder();
+    public final Object mo7345(AbstractC3474 abstractC3474, C3697 c3697) throws InvalidProtocolBufferException {
+        PluginProtos$CodeGeneratorResponse.C3327 c3327NewBuilder = PluginProtos$CodeGeneratorResponse.newBuilder();
         try {
-            c3324NewBuilder.mergeFrom(abstractC3473, c3696);
-            return c3324NewBuilder.buildPartial();
+            c3327NewBuilder.mergeFrom(abstractC3474, c3697);
+            return c3327NewBuilder.buildPartial();
         } catch (InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(c3324NewBuilder.buildPartial());
+            throw e.setUnfinishedMessage(c3327NewBuilder.buildPartial());
         } catch (UninitializedMessageException e2) {
-            throw e2.asInvalidProtocolBufferException().setUnfinishedMessage(c3324NewBuilder.buildPartial());
+            throw e2.asInvalidProtocolBufferException().setUnfinishedMessage(c3327NewBuilder.buildPartial());
         } catch (IOException e3) {
-            throw new InvalidProtocolBufferException(e3).setUnfinishedMessage(c3324NewBuilder.buildPartial());
+            throw new InvalidProtocolBufferException(e3).setUnfinishedMessage(c3327NewBuilder.buildPartial());
         }
     }
 }

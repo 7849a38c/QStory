@@ -13,7 +13,7 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 import net.bytebuddy.description.type.PackageDescription;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ClassPathOpener {
     public static final FileNameFilter acceptAll = new FileNameFilter() { // from class: com.android.dx.cf.direct.ClassPathOpener.1
@@ -27,7 +27,7 @@ public class ClassPathOpener {
     private final String pathname;
     private final boolean sort;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Consumer {
         void onException(Exception exc);
 
@@ -36,7 +36,7 @@ public class ClassPathOpener {
         boolean processFileBytes(String str, long j, byte[] bArr);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface FileNameFilter {
         boolean accept(String str);
     }
@@ -125,7 +125,7 @@ public class ClassPathOpener {
                 if (!this.filter.accept(path)) {
                     return false;
                 }
-                return this.consumer.processFileBytes(path, file.lastModified(), AbstractC0455.m1143(file));
+                return this.consumer.processFileBytes(path, file.lastModified(), AbstractC0455.m1153(file));
             }
             return processArchive(file);
         } catch (Exception e) {

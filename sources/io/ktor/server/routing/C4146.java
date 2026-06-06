@@ -1,61 +1,30 @@
 package io.ktor.server.routing;
 
-import androidx.appcompat.app.C0076;
-import io.ktor.server.application.InterfaceC4056;
-import io.ktor.server.response.InterfaceC4133;
-import io.ktor.server.response.InterfaceC4135;
-import p236.C8096;
+import io.ktor.server.application.C4056;
+import io.ktor.server.application.C4058;
+import io.ktor.server.application.InterfaceC4053;
+import io.ktor.util.C4209;
+import io.ktor.util.pipeline.AbstractC4195;
+import io.ktor.util.pipeline.InvalidPhaseException;
+import p052.InterfaceC6558;
 
-/* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4146 implements InterfaceC4135 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final InterfaceC4133 f12565;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C0076 f12566;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C4162 f12567;
-
-    public C4146(C4162 c4162, InterfaceC4133 interfaceC4133) {
-        interfaceC4133.getClass();
-        this.f12567 = c4162;
-        this.f12565 = interfaceC4133;
-        this.f12566 = interfaceC4133.mo382();
-        interfaceC4133.mo403getCookies();
+public final class C4146 implements InterfaceC4053 {
+    @Override // io.ktor.server.application.InterfaceC4063
+    public final C4209 getKey() {
+        return C4145.f12565;
     }
 
-    @Override // io.ktor.server.response.InterfaceC4135
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final InterfaceC4056 mo380() {
-        return this.f12567;
-    }
-
-    @Override // io.ktor.server.response.InterfaceC4135
+    @Override // io.ktor.server.application.InterfaceC4063
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final C0076 mo382() {
-        return this.f12566;
-    }
-
-    @Override // io.ktor.server.response.InterfaceC4135
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final void mo396(C8096 c8096) {
-        c8096.getClass();
-        this.f12565.mo396(c8096);
-    }
-
-    @Override // io.ktor.server.response.InterfaceC4135
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
-    public final boolean mo397() {
-        return this.f12565.mo397();
-    }
-
-    @Override // io.ktor.server.response.InterfaceC4135
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final C8096 mo398() {
-        return this.f12565.mo398();
+    public final Object mo8467(AbstractC4195 abstractC4195, InterfaceC6558 interfaceC6558) throws InvalidPhaseException {
+        C4058 c4058 = (C4058) abstractC4195;
+        c4058.getClass();
+        C4145 c4145 = new C4145(c4058);
+        interfaceC6558.invoke(c4145);
+        c4058.m8579(C4056.f12334, new RoutingRoot$Plugin$install$1(c4145, null));
+        return c4145;
     }
 }

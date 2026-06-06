@@ -8,12 +8,12 @@ import java.nio.file.attribute.FileTime;
 import java.time.Instant;
 import java.util.Objects;
 import java.util.concurrent.TimeUnit;
-import p360.AbstractC8929;
+import p360.AbstractC8919;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class SerializableFileTime implements Serializable {
-    static final SerializableFileTime EPOCH = new SerializableFileTime(AbstractC8929.f25127);
+    static final SerializableFileTime EPOCH = new SerializableFileTime(AbstractC8919.f25116);
     private static final long serialVersionUID = 1;
     private FileTime fileTime;
 

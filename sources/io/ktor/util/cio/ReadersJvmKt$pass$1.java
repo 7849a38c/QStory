@@ -1,13 +1,13 @@
 package io.ktor.util.cio;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.ktor.util.cio.ReadersJvmKt", f = "ReadersJvm.kt", l = {17}, m = "pass")
+@InterfaceC6862(c = "io.ktor.util.cio.ReadersJvmKt", f = "ReadersJvm.kt", l = {17}, m = "pass")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 176)
 final class ReadersJvmKt$pass$1 extends ContinuationImpl {
     Object L$0;
@@ -16,8 +16,8 @@ final class ReadersJvmKt$pass$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public ReadersJvmKt$pass$1(InterfaceC4356<? super ReadersJvmKt$pass$1> interfaceC4356) {
-        super(interfaceC4356);
+    public ReadersJvmKt$pass$1(InterfaceC4357<? super ReadersJvmKt$pass$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:11:0x0035  */
@@ -43,32 +43,32 @@ final class ReadersJvmKt$pass$1 extends ContinuationImpl {
             if (r0 == 0) goto L2a
             if (r0 != r3) goto L24
             java.lang.Object r0 = r5.L$2
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r0 = (p052.InterfaceC6557) r0
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r0 = (p052.InterfaceC6558) r0
             java.lang.Object r2 = r5.L$1
             java.nio.ByteBuffer r2 = (java.nio.ByteBuffer) r2
             java.lang.Object r4 = r5.L$0
-            io.ktor.utils.io.飘花落叶言子楪苏兰哲世 r4 = (io.ktor.utils.io.InterfaceC4251) r4
-            kotlin.AbstractC5184.m10206(r6)
+            io.ktor.utils.io.飘花落叶言子楪苏兰哲世 r4 = (io.ktor.utils.io.InterfaceC4252) r4
+            kotlin.AbstractC5185.m10210(r6)
             r6 = r2
             r2 = r4
             goto L47
         L24:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r5)
             return r2
         L2a:
-            kotlin.AbstractC5184.m10206(r6)
+            kotlin.AbstractC5185.m10210(r6)
             r6 = r2
             r0 = r6
         L2f:
-            boolean r4 = r2.mo8651()
+            boolean r4 = r2.mo8641()
             if (r4 != 0) goto L4e
             r6.clear()
             r5.L$0 = r2
             r5.L$1 = r6
             r5.L$2 = r0
             r5.label = r3
-            java.lang.Object r4 = io.ktor.utils.io.AbstractC4243.m8686(r2, r6, r5)
+            java.lang.Object r4 = io.ktor.utils.io.AbstractC4244.m8676(r2, r6, r5)
             if (r4 != r1) goto L47
             return r1
         L47:
@@ -76,9 +76,9 @@ final class ReadersJvmKt$pass$1 extends ContinuationImpl {
             r0.invoke(r6)
             goto L2f
         L4e:
-            java.lang.Throwable r5 = r2.mo8654()
+            java.lang.Throwable r5 = r2.mo8644()
             if (r5 != 0) goto L57
-            kotlin.飘花落叶言子楪兰苏哲世 r5 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r5 = kotlin.C5176.f14739
             return r5
         L57:
             throw r5

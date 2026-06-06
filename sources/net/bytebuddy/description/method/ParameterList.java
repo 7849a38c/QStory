@@ -20,11 +20,11 @@ import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.FilterableList;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ParameterList<T extends ParameterDescription> extends FilterableList<T, ParameterList<T>> {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase<S extends ParameterDescription> extends FilterableList.AbstractBase<S, ParameterList<S>> implements ParameterList<S> {
         @Override // net.bytebuddy.description.method.ParameterList
         public ParameterList<ParameterDescription.InDefinedShape> asDefined() {
@@ -74,7 +74,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForTokens extends AbstractBase<ParameterDescription.InDefinedShape> {
         private final MethodDescription.InDefinedShape declaringMethod;
         private final List<? extends ParameterDescription.Token> tokens;
@@ -100,7 +100,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeSubstituting extends AbstractBase<ParameterDescription.InGenericShape> {
         private final MethodDescription.InGenericShape declaringMethod;
         private final List<? extends ParameterDescription> parameterDescriptions;
@@ -143,7 +143,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
 
     boolean hasExplicitMetaData();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Explicit<S extends ParameterDescription> extends AbstractBase<S> {
         private final List<? extends S> parameterDescriptions;
 
@@ -161,7 +161,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
             return this.parameterDescriptions.size();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ForTypes extends AbstractBase<ParameterDescription.InDefinedShape> {
             private final MethodDescription.InDefinedShape methodDescription;
             private final List<? extends TypeDefinition> typeDefinitions;
@@ -172,11 +172,11 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
 
             @Override // java.util.AbstractList, java.util.List
             public ParameterDescription.InDefinedShape get(int i) {
-                int iM4556 = !this.methodDescription.isStatic() ? 1 : 0;
+                int iM4566 = !this.methodDescription.isStatic() ? 1 : 0;
                 for (int i2 = 0; i2 < i; i2++) {
-                    iM4556 = AbstractC2442.m4556(this.typeDefinitions.get(i2), iM4556);
+                    iM4566 = AbstractC2442.m4566(this.typeDefinitions.get(i2), iM4566);
                 }
-                return new ParameterDescription.Latent(this.methodDescription, this.typeDefinitions.get(i).asGenericType(), i, iM4556);
+                return new ParameterDescription.Latent(this.methodDescription, this.typeDefinitions.get(i).asGenericType(), i, iM4566);
             }
 
             @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
@@ -195,7 +195,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Empty<S extends ParameterDescription> extends FilterableList.Empty<S, ParameterList<S>> implements ParameterList<S> {
         @Override // net.bytebuddy.description.method.ParameterList
         public ByteCodeElement.Token.TokenList<ParameterDescription.Token> asTokenList(ElementMatcher<? super TypeDescription> elementMatcher) {
@@ -218,7 +218,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class ForLoadedExecutable<T> extends AbstractBase<ParameterDescription.InDefinedShape> {
         private static final boolean ACCESS_CONTROLLER;
         protected static final Executable EXECUTABLE;
@@ -226,7 +226,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
         protected final ParameterDescription.ForLoadedParameter.ParameterAnnotationSource parameterAnnotationSource;
         private int size;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.reflect.Executable")
         public interface Executable {
             @JavaDispatcher.Proxied("getParameterCount")
@@ -240,7 +240,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
             boolean isInstance(Object obj);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfConstructor extends ForLoadedExecutable<Constructor<?>> {
             public OfConstructor(Constructor<?> constructor, ParameterDescription.ForLoadedParameter.ParameterAnnotationSource parameterAnnotationSource) {
                 super(constructor, parameterAnnotationSource);
@@ -252,7 +252,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfLegacyVmConstructor extends AbstractBase<ParameterDescription.InDefinedShape> {
             private final Constructor<?> constructor;
             private final ParameterDescription.ForLoadedParameter.ParameterAnnotationSource parameterAnnotationSource;
@@ -275,7 +275,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfLegacyVmMethod extends AbstractBase<ParameterDescription.InDefinedShape> {
             private final Method method;
             private final ParameterDescription.ForLoadedParameter.ParameterAnnotationSource parameterAnnotationSource;
@@ -298,7 +298,7 @@ public interface ParameterList<T extends ParameterDescription> extends Filterabl
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class OfMethod extends ForLoadedExecutable<Method> {
             public OfMethod(Method method, ParameterDescription.ForLoadedParameter.ParameterAnnotationSource parameterAnnotationSource) {
                 super(method, parameterAnnotationSource);

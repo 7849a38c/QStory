@@ -1,7 +1,7 @@
 package org.apache.commons.io.comparator;
 
-import bsh.classpath.C2601;
 import bsh.classpath.C2602;
+import bsh.classpath.C2603;
 import java.io.File;
 import java.io.Serializable;
 import java.util.Arrays;
@@ -10,15 +10,15 @@ import java.util.List;
 import java.util.stream.Stream;
 import java.util.stream.StreamSupport;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class CompositeFileComparator extends AbstractC5627 implements Serializable {
+public class CompositeFileComparator extends AbstractC5628 implements Serializable {
     private static final Comparator<?>[] EMPTY_COMPARATOR_ARRAY = new Comparator[0];
     private static final long serialVersionUID = -2224170307287243428L;
     private final Comparator<File>[] delegates;
 
     public CompositeFileComparator(Iterable<Comparator<File>> iterable) {
-        this.delegates = iterable == null ? emptyArray() : (Comparator[]) StreamSupport.stream(iterable.spliterator(), false).toArray(new C2601(3));
+        this.delegates = iterable == null ? emptyArray() : (Comparator[]) StreamSupport.stream(iterable.spliterator(), false).toArray(new C2602(3));
     }
 
     /* JADX WARN: Type inference failed for: r0v1, types: [java.util.Comparator<?>[], java.util.Comparator<java.io.File>[]] */
@@ -43,20 +43,20 @@ public class CompositeFileComparator extends AbstractC5627 implements Serializab
 
     @Override // java.util.Comparator
     public int compare(File file, File file2) {
-        return ((Integer) Stream.of((Object[]) this.delegates).map(new C5626(file, file2, 0)).filter(new C2602(2)).findFirst().orElse(0)).intValue();
+        return ((Integer) Stream.of((Object[]) this.delegates).map(new C5627(file, file2, 0)).filter(new C2603(2)).findFirst().orElse(0)).intValue();
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public /* bridge */ /* synthetic */ List sort(List list) {
         return super.sort((List<File>) list);
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public String toString() {
         return super.toString() + Arrays.toString(this.delegates);
     }
 
-    @Override // org.apache.commons.io.comparator.AbstractC5627
+    @Override // org.apache.commons.io.comparator.AbstractC5628
     public /* bridge */ /* synthetic */ File[] sort(File[] fileArr) {
         return super.sort(fileArr);
     }

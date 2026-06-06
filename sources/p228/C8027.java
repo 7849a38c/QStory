@@ -1,51 +1,96 @@
 package p228;
 
-import android.content.res.AssetFileDescriptor;
-import android.content.res.Resources;
-import android.net.Uri;
-import com.bumptech.glide.load.engine.InterfaceC2988;
-import com.bumptech.glide.load.resource.bitmap.C3025;
-import java.io.InputStream;
-import p233.InterfaceC8076;
-import p286.C8396;
+import com.bumptech.glide.Registry$NoModelLoaderAvailableException;
+import java.util.ArrayList;
+import java.util.HashSet;
+import p193.C7828;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8027 implements InterfaceC8033, InterfaceC8076 {
+public final class C8027 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Resources f22171;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final C7828 f22164;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f22172;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final C8018 f22163 = new C8018(10);
 
-    public /* synthetic */ C8027(Resources resources, int i) {
-        this.f22172 = i;
-        this.f22171 = resources;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final C8017 f22162 = new C8017(2);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final ArrayList f22167 = new ArrayList();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final HashSet f22165 = new HashSet();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C8018 f22166 = f22163;
+
+    public C8027(C7828 c7828) {
+        this.f22164 = c7828;
     }
 
-    @Override // p233.InterfaceC8076
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public InterfaceC2988 mo339(InterfaceC2988 interfaceC2988, C8396 c8396) {
-        if (interfaceC2988 == null) {
-            return null;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final synchronized ArrayList m13510(Class cls) {
+        ArrayList arrayList;
+        arrayList = new ArrayList();
+        for (C8030 c8030 : this.f22167) {
+            if (!arrayList.contains(c8030.f22178) && c8030.f22179.isAssignableFrom(cls)) {
+                arrayList.add(c8030.f22178);
+            }
         }
-        return new C3025(this.f22171, interfaceC2988);
+        return arrayList;
     }
 
-    @Override // p228.InterfaceC8033
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
-    public InterfaceC8032 mo316(C8026 c8026) {
-        int i = this.f22172;
-        Resources resources = this.f22171;
-        switch (i) {
-            case 0:
-                return new C8022(resources, c8026.m13483(Uri.class, AssetFileDescriptor.class));
-            case 1:
-                return new C8022(resources, c8026.m13483(Uri.class, InputStream.class));
-            default:
-                return new C8022(resources, C8016.f22144);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final synchronized InterfaceC8033 m13511(Class cls, Class cls2) {
+        try {
+            ArrayList arrayList = new ArrayList();
+            boolean z = false;
+            for (C8030 c8030 : this.f22167) {
+                if (this.f22165.contains(c8030)) {
+                    z = true;
+                } else if (c8030.f22179.isAssignableFrom(cls) && c8030.f22178.isAssignableFrom(cls2)) {
+                    this.f22165.add(c8030);
+                    arrayList.add(c8030.f22177.mo317(this));
+                    this.f22165.remove(c8030);
+                }
+            }
+            if (arrayList.size() > 1) {
+                C8018 c8018 = this.f22166;
+                C7828 c7828 = this.f22164;
+                c8018.getClass();
+                return new C8023(arrayList, 2, c7828);
+            }
+            if (arrayList.size() == 1) {
+                return (InterfaceC8033) arrayList.get(0);
+            }
+            if (!z) {
+                throw new Registry$NoModelLoaderAvailableException((Class<?>) cls, (Class<?>) cls2);
+            }
+            return f22162;
+        } catch (Throwable th) {
+            this.f22165.clear();
+            throw th;
         }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final synchronized ArrayList m13512(Class cls) {
+        ArrayList arrayList;
+        try {
+            arrayList = new ArrayList();
+            for (C8030 c8030 : this.f22167) {
+                if (!this.f22165.contains(c8030) && c8030.f22179.isAssignableFrom(cls)) {
+                    this.f22165.add(c8030);
+                    arrayList.add(c8030.f22177.mo317(this));
+                    this.f22165.remove(c8030);
+                }
+            }
+        } finally {
+        }
+        return arrayList;
     }
 }

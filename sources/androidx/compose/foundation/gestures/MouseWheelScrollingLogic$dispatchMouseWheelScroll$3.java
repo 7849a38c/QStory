@@ -2,22 +2,22 @@ package androidx.compose.foundation.gestures;
 
 import androidx.appcompat.app.C0076;
 import androidx.compose.animation.core.C0350;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$BooleanRef;
 import kotlin.jvm.internal.Ref$FloatRef;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
-import p107.C7311;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
+import p107.C7312;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.gestures.MouseWheelScrollingLogic$dispatchMouseWheelScroll$3", f = "MouseWheelScrollingLogic.kt", l = {228, 241, 261}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.gestures.MouseWheelScrollingLogic$dispatchMouseWheelScroll$3", f = "MouseWheelScrollingLogic.kt", l = {228, 241, 261}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;)V"}, k = 3, mv = {2, 1, 0})
-final class MouseWheelScrollingLogic$dispatchMouseWheelScroll$3 extends SuspendLambda implements InterfaceC6553 {
+final class MouseWheelScrollingLogic$dispatchMouseWheelScroll$3 extends SuspendLambda implements InterfaceC6554 {
     final /* synthetic */ Ref$ObjectRef<C0350> $animationState;
     final /* synthetic */ float $speed;
     final /* synthetic */ Ref$ObjectRef<C0559> $targetScrollDelta;
@@ -32,8 +32,8 @@ final class MouseWheelScrollingLogic$dispatchMouseWheelScroll$3 extends SuspendL
     final /* synthetic */ C0554 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public MouseWheelScrollingLogic$dispatchMouseWheelScroll$3(Ref$FloatRef ref$FloatRef, Ref$ObjectRef<C0350> ref$ObjectRef, Ref$ObjectRef<C0559> ref$ObjectRef2, float f, C0554 c0554, float f2, C0502 c0502, InterfaceC4356<? super MouseWheelScrollingLogic$dispatchMouseWheelScroll$3> interfaceC4356) {
-        super(2, interfaceC4356);
+    public MouseWheelScrollingLogic$dispatchMouseWheelScroll$3(Ref$FloatRef ref$FloatRef, Ref$ObjectRef<C0350> ref$ObjectRef, Ref$ObjectRef<C0559> ref$ObjectRef2, float f, C0554 c0554, float f2, C0502 c0502, InterfaceC4357<? super MouseWheelScrollingLogic$dispatchMouseWheelScroll$3> interfaceC4357) {
+        super(2, interfaceC4357);
         this.$targetValue = ref$FloatRef;
         this.$animationState = ref$ObjectRef;
         this.$targetScrollDelta = ref$ObjectRef2;
@@ -47,41 +47,41 @@ final class MouseWheelScrollingLogic$dispatchMouseWheelScroll$3 extends SuspendL
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Type inference failed for: r9v7, types: [T, androidx.compose.foundation.gestures.飘花落叶言子苏哲楪兰世] */
     public static final boolean invokeSuspend$lambda$0(C0554 c0554, Ref$ObjectRef ref$ObjectRef, Ref$FloatRef ref$FloatRef, C0502 c0502, Ref$BooleanRef ref$BooleanRef, float f) {
-        C0559 c0559M1337 = C0554.m1337(c0554.f1594);
-        if (c0559M1337 != null) {
-            C0076 c0076 = c0554.f1600;
-            long j = c0559M1337.f1608;
-            long j2 = c0559M1337.f1609;
-            ((C7311) c0076.f227).m12481(Float.intBitsToFloat((int) (j2 >> 32)), j);
-            ((C7311) c0076.f228).m12481(Float.intBitsToFloat((int) (j2 & 4294967295L)), j);
-            ?? M1342 = ((C0559) ref$ObjectRef.element).m1342(c0559M1337);
-            ref$ObjectRef.element = M1342;
-            ref$FloatRef.element = c0502.m1260(c0502.m1253(M1342.f1609));
-            ref$BooleanRef.element = !AbstractC0521.m1287(r9 - f);
+        C0559 c0559M1347 = C0554.m1347(c0554.f1595);
+        if (c0559M1347 != null) {
+            C0076 c0076 = c0554.f1601;
+            long j = c0559M1347.f1609;
+            long j2 = c0559M1347.f1610;
+            ((C7312) c0076.f227).m12508(Float.intBitsToFloat((int) (j2 >> 32)), j);
+            ((C7312) c0076.f228).m12508(Float.intBitsToFloat((int) (j2 & 4294967295L)), j);
+            ?? M1352 = ((C0559) ref$ObjectRef.element).m1352(c0559M1347);
+            ref$ObjectRef.element = M1352;
+            ref$FloatRef.element = c0502.m1270(c0502.m1263(M1352.f1610));
+            ref$BooleanRef.element = !AbstractC0521.m1297(r9 - f);
         }
-        return c0559M1337 != null;
+        return c0559M1347 != null;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        MouseWheelScrollingLogic$dispatchMouseWheelScroll$3 mouseWheelScrollingLogic$dispatchMouseWheelScroll$3 = new MouseWheelScrollingLogic$dispatchMouseWheelScroll$3(this.$targetValue, this.$animationState, this.$targetScrollDelta, this.$threshold, this.this$0, this.$speed, this.$this_dispatchMouseWheelScroll, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        MouseWheelScrollingLogic$dispatchMouseWheelScroll$3 mouseWheelScrollingLogic$dispatchMouseWheelScroll$3 = new MouseWheelScrollingLogic$dispatchMouseWheelScroll$3(this.$targetValue, this.$animationState, this.$targetScrollDelta, this.$threshold, this.this$0, this.$speed, this.$this_dispatchMouseWheelScroll, interfaceC4357);
         mouseWheelScrollingLogic$dispatchMouseWheelScroll$3.L$0 = obj;
         return mouseWheelScrollingLogic$dispatchMouseWheelScroll$3;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC0557 interfaceC0557, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((MouseWheelScrollingLogic$dispatchMouseWheelScroll$3) create(interfaceC0557, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC0557 interfaceC0557, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((MouseWheelScrollingLogic$dispatchMouseWheelScroll$3) create(interfaceC0557, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:20:0x009c, code lost:
     
         r0 = java.lang.Math.signum(r0) * r7.$threshold;
-        r7.this$0.m1339(r6, r0);
+        r7.this$0.m1349(r6, r0);
         r2 = r7.$animationState;
         r3 = r2.element;
-        r2.element = androidx.compose.animation.core.AbstractC0330.m1017(r3, ((java.lang.Number) ((androidx.compose.runtime.AbstractC1347) r3.f1199).getValue()).floatValue() + r0, 0.0f, 30);
-        r0 = p053.AbstractC6560.m12006(java.lang.Math.abs(r7.$targetValue.element - ((java.lang.Number) ((androidx.compose.runtime.AbstractC1347) r7.$animationState.element.f1199).getValue()).floatValue()) / r7.$speed);
+        r2.element = androidx.compose.animation.core.AbstractC0330.m1018(r3, ((java.lang.Number) ((androidx.compose.runtime.AbstractC1347) r3.f1199).getValue()).floatValue() + r0, 0.0f, 30);
+        r0 = p053.AbstractC6561.m12058(java.lang.Math.abs(r7.$targetValue.element - ((java.lang.Number) ((androidx.compose.runtime.AbstractC1347) r7.$animationState.element.f1199).getValue()).floatValue()) / r7.$speed);
      */
     /* JADX WARN: Code restructure failed: missing block: B:21:0x00ec, code lost:
     
@@ -109,7 +109,7 @@ final class MouseWheelScrollingLogic$dispatchMouseWheelScroll$3 extends SuspendL
         r3 = new kotlin.jvm.internal.Ref$FloatRef();
         r3.element = ((java.lang.Number) ((androidx.compose.runtime.AbstractC1347) r2.f1199).getValue()).floatValue();
         r15 = r0;
-        r0 = androidx.compose.animation.core.AbstractC0330.m1027(r2, new java.lang.Float(r4), androidx.compose.animation.core.AbstractC0330.m1012(r0, r11, androidx.compose.animation.core.AbstractC0336.f1141), true, new androidx.compose.foundation.gestures.C0533(r3, r14, r6, r13), r7);
+        r0 = androidx.compose.animation.core.AbstractC0330.m1028(r2, new java.lang.Float(r4), androidx.compose.animation.core.AbstractC0330.m1013(r0, r11, androidx.compose.animation.core.AbstractC0336.f1141), true, new androidx.compose.foundation.gestures.C0533(r3, r14, r6, r13), r7);
      */
     /* JADX WARN: Code restructure failed: missing block: B:24:0x014b, code lost:
     

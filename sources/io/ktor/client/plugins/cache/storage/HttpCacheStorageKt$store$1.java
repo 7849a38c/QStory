@@ -1,16 +1,16 @@
 package io.ktor.client.plugins.cache.storage;
 
-import io.ktor.client.plugins.cache.AbstractC3891;
-import kotlin.AbstractC5184;
+import io.ktor.client.plugins.cache.AbstractC3892;
+import kotlin.AbstractC5185;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "io.ktor.client.plugins.cache.storage.HttpCacheStorageKt", f = "HttpCacheStorage.kt", l = {59}, m = "store")
+@InterfaceC6862(c = "io.ktor.client.plugins.cache.storage.HttpCacheStorageKt", f = "HttpCacheStorage.kt", l = {59}, m = "store")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class HttpCacheStorageKt$store$1 extends ContinuationImpl {
     Object L$0;
@@ -18,8 +18,8 @@ final class HttpCacheStorageKt$store$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public HttpCacheStorageKt$store$1(InterfaceC4356<? super HttpCacheStorageKt$store$1> interfaceC4356) {
-        super(interfaceC4356);
+    public HttpCacheStorageKt$store$1(InterfaceC4357<? super HttpCacheStorageKt$store$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -36,11 +36,11 @@ final class HttpCacheStorageKt$store$1 extends ContinuationImpl {
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         int i2 = this.label;
         if (i2 == 0) {
-            AbstractC5184.m10206(obj2);
+            AbstractC5185.m10210(obj2);
             this.L$0 = null;
             this.L$1 = null;
             this.label = 1;
-            AbstractC3891.m8288(this);
+            AbstractC3892.m8278(this);
             throw null;
         }
         if (i2 != 1) {
@@ -49,7 +49,7 @@ final class HttpCacheStorageKt$store$1 extends ContinuationImpl {
         if (this.L$0 != null) {
             throw new ClassCastException();
         }
-        AbstractC5184.m10206(obj2);
+        AbstractC5185.m10210(obj2);
         obj2.getClass();
         throw new ClassCastException();
     }

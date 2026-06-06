@@ -1,15 +1,15 @@
 package com.android.dx.dex.code;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.SourcePosition;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.util.Hex;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MultiCstInsn extends FixedSizeInsn {
     private static final int NOT_SET = -1;
@@ -20,7 +20,7 @@ public final class MultiCstInsn extends FixedSizeInsn {
     public MultiCstInsn(Dop dop, SourcePosition sourcePosition, RegisterSpecList registerSpecList, Constant[] constantArr) {
         super(dop, sourcePosition, registerSpecList);
         if (constantArr == null) {
-            C2632.m5298("constants == null");
+            C2633.m5343("constants == null");
             throw null;
         }
         this.constants = constantArr;
@@ -33,7 +33,7 @@ public final class MultiCstInsn extends FixedSizeInsn {
                 return;
             } else {
                 if (constantArr[i] == null) {
-                    C2632.m5298("constants[i] == null");
+                    C2633.m5343("constants[i] == null");
                     throw null;
                 }
                 iArr[i] = -1;
@@ -85,7 +85,7 @@ public final class MultiCstInsn extends FixedSizeInsn {
         if (hasClassIndex()) {
             return this.classIndex;
         }
-        C5919.m11250("class index not yet set");
+        C5925.m11311("class index not yet set");
         return 0;
     }
 
@@ -97,7 +97,7 @@ public final class MultiCstInsn extends FixedSizeInsn {
         if (hasIndex(i)) {
             return this.index[i];
         }
-        C2941.m6349(this.constants[i], AbstractC0053.m148(i, "index not yet set for constant ", " value = "));
+        C2942.m6407(this.constants[i], AbstractC0053.m150(i, "index not yet set for constant ", " value = "));
         return 0;
     }
 
@@ -115,9 +115,9 @@ public final class MultiCstInsn extends FixedSizeInsn {
 
     public void setClassIndex(int i) {
         if (i < 0) {
-            C5919.m11249("index < 0");
+            C5925.m11310("index < 0");
         } else if (hasClassIndex()) {
-            C5919.m11250("class index already set");
+            C5925.m11311("class index already set");
         } else {
             this.classIndex = i;
         }
@@ -125,9 +125,9 @@ public final class MultiCstInsn extends FixedSizeInsn {
 
     public void setIndex(int i, int i2) {
         if (i2 < 0) {
-            C5919.m11249("index < 0");
+            C5925.m11310("index < 0");
         } else if (hasIndex(i)) {
-            C5919.m11250("index already set");
+            C5925.m11311("index already set");
         } else {
             this.index[i] = i2;
         }

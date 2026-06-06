@@ -1,8 +1,8 @@
 package org.apache.commons.lang3.time;
 
 import androidx.activity.AbstractC0053;
-import bsh.classpath.C2602;
-import bsh.classpath.C2604;
+import bsh.classpath.C2603;
+import bsh.classpath.C2605;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.Serializable;
@@ -24,39 +24,39 @@ import java.util.concurrent.ConcurrentMap;
 import java.util.function.BiConsumer;
 import java.util.function.Function;
 import java.util.stream.Stream;
-import org.apache.commons.lang3.AbstractC5692;
-import org.apache.commons.lang3.AbstractC5702;
-import top.suzhelan.qstory.hook.item.C5919;
+import org.apache.commons.lang3.AbstractC5693;
+import org.apache.commons.lang3.AbstractC5703;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FastDateParser implements Serializable {
     private static final long serialVersionUID = 3;
     private final int century;
     private final Locale locale;
     private final String pattern;
-    private transient List<C5674> patterns;
+    private transient List<C5675> patterns;
     private final int startYear;
     private final TimeZone timeZone;
     static final Locale JAPANESE_IMPERIAL = new Locale("ja", "JP", "JP");
     private static final Comparator<String> LONGER_FIRST_LOWERCASE = Comparator.reverseOrder();
-    private static final ConcurrentMap<Locale, AbstractC5677>[] CACHES = new ConcurrentMap[17];
-    private static final AbstractC5677 ABBREVIATED_YEAR_STRATEGY = new C5683(1, 0);
-    private static final AbstractC5677 NUMBER_MONTH_STRATEGY = new C5683(2, 1);
-    private static final AbstractC5677 LITERAL_YEAR_STRATEGY = new C5672(1);
-    private static final AbstractC5677 WEEK_OF_YEAR_STRATEGY = new C5672(3);
-    private static final AbstractC5677 WEEK_OF_MONTH_STRATEGY = new C5672(4);
-    private static final AbstractC5677 DAY_OF_YEAR_STRATEGY = new C5672(6);
-    private static final AbstractC5677 DAY_OF_MONTH_STRATEGY = new C5672(5);
-    private static final AbstractC5677 DAY_OF_WEEK_STRATEGY = new C5683(7, 2);
-    private static final AbstractC5677 DAY_OF_WEEK_IN_MONTH_STRATEGY = new C5672(8);
-    private static final AbstractC5677 HOUR_OF_DAY_STRATEGY = new C5672(11);
-    private static final AbstractC5677 HOUR24_OF_DAY_STRATEGY = new C5683(11, 3);
-    private static final AbstractC5677 HOUR12_STRATEGY = new C5683(10, 4);
-    private static final AbstractC5677 HOUR_STRATEGY = new C5672(10);
-    private static final AbstractC5677 MINUTE_STRATEGY = new C5672(12);
-    private static final AbstractC5677 SECOND_STRATEGY = new C5672(13);
-    private static final AbstractC5677 MILLISECOND_STRATEGY = new C5672(14);
+    private static final ConcurrentMap<Locale, AbstractC5678>[] CACHES = new ConcurrentMap[17];
+    private static final AbstractC5678 ABBREVIATED_YEAR_STRATEGY = new C5684(1, 0);
+    private static final AbstractC5678 NUMBER_MONTH_STRATEGY = new C5684(2, 1);
+    private static final AbstractC5678 LITERAL_YEAR_STRATEGY = new C5673(1);
+    private static final AbstractC5678 WEEK_OF_YEAR_STRATEGY = new C5673(3);
+    private static final AbstractC5678 WEEK_OF_MONTH_STRATEGY = new C5673(4);
+    private static final AbstractC5678 DAY_OF_YEAR_STRATEGY = new C5673(6);
+    private static final AbstractC5678 DAY_OF_MONTH_STRATEGY = new C5673(5);
+    private static final AbstractC5678 DAY_OF_WEEK_STRATEGY = new C5684(7, 2);
+    private static final AbstractC5678 DAY_OF_WEEK_IN_MONTH_STRATEGY = new C5673(8);
+    private static final AbstractC5678 HOUR_OF_DAY_STRATEGY = new C5673(11);
+    private static final AbstractC5678 HOUR24_OF_DAY_STRATEGY = new C5684(11, 3);
+    private static final AbstractC5678 HOUR12_STRATEGY = new C5684(10, 4);
+    private static final AbstractC5678 HOUR_STRATEGY = new C5673(10);
+    private static final AbstractC5678 MINUTE_STRATEGY = new C5673(12);
+    private static final AbstractC5678 SECOND_STRATEGY = new C5673(13);
+    private static final AbstractC5678 MILLISECOND_STRATEGY = new C5673(14);
 
     public FastDateParser(String str, TimeZone timeZone, Locale locale, Date date) {
         int i;
@@ -64,7 +64,7 @@ public class FastDateParser implements Serializable {
         this.pattern = str;
         Objects.requireNonNull(timeZone, "timeZone");
         this.timeZone = timeZone;
-        int i2 = AbstractC5692.f15626;
+        int i2 = AbstractC5693.f15626;
         locale = locale == null ? Locale.getDefault() : locale;
         this.locale = locale;
         Calendar calendar = Calendar.getInstance(timeZone, locale);
@@ -93,7 +93,7 @@ public class FastDateParser implements Serializable {
     public static Map<String, Integer> appendDisplayNames(Calendar calendar, final Locale locale, int i, StringBuilder sb) {
         Objects.requireNonNull(calendar, "calendar");
         final HashMap map = new HashMap();
-        int i2 = AbstractC5692.f15626;
+        int i2 = AbstractC5693.f15626;
         if (locale == null) {
             locale = Locale.getDefault();
         }
@@ -105,17 +105,17 @@ public class FastDateParser implements Serializable {
                 FastDateParser.lambda$appendDisplayNames$0(locale, treeSet, map, (String) obj, (Integer) obj2);
             }
         });
-        treeSet.forEach(new C5682(sb, 0));
+        treeSet.forEach(new C5683(sb, 0));
         return map;
     }
 
     public static void clear() {
-        Stream.of((Object[]) CACHES).filter(new C2602(4)).forEach(new C2604(2));
+        Stream.of((Object[]) CACHES).filter(new C2603(4)).forEach(new C2605(2));
     }
 
-    private static ConcurrentMap<Locale, AbstractC5677> getCache(int i) {
-        ConcurrentMap<Locale, AbstractC5677> concurrentMap;
-        ConcurrentMap<Locale, AbstractC5677>[] concurrentMapArr = CACHES;
+    private static ConcurrentMap<Locale, AbstractC5678> getCache(int i) {
+        ConcurrentMap<Locale, AbstractC5678> concurrentMap;
+        ConcurrentMap<Locale, AbstractC5678>[] concurrentMapArr = CACHES;
         synchronized (concurrentMapArr) {
             try {
                 if (concurrentMapArr[i] == null) {
@@ -129,7 +129,7 @@ public class FastDateParser implements Serializable {
         return concurrentMap;
     }
 
-    private AbstractC5677 getLocaleSpecificStrategy(final int i, final Calendar calendar) {
+    private AbstractC5678 getLocaleSpecificStrategy(final int i, final Calendar calendar) {
         return getCache(i).computeIfAbsent(this.locale, new Function() { // from class: org.apache.commons.lang3.time.飘花落叶言子楪苏世哲兰
             @Override // java.util.function.Function
             public final Object apply(Object obj) {
@@ -139,7 +139,7 @@ public class FastDateParser implements Serializable {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public AbstractC5677 getStrategy(char c, int i, Calendar calendar) {
+    public AbstractC5678 getStrategy(char c, int i, Calendar calendar) {
         if (c == 'S') {
             return MILLISECOND_STRATEGY;
         }
@@ -193,22 +193,22 @@ public class FastDateParser implements Serializable {
                                         return WEEK_OF_MONTH_STRATEGY;
                                     case 'X':
                                         if (i == 1) {
-                                            return C5673.f15596;
+                                            return C5674.f15596;
                                         }
                                         if (i == 2) {
-                                            return C5673.f15595;
+                                            return C5674.f15595;
                                         }
                                         if (i == 3) {
-                                            return C5673.f15594;
+                                            return C5674.f15594;
                                         }
-                                        C5673 c5673 = C5673.f15596;
-                                        C5919.m11249("invalid number of X");
+                                        C5674 c5674 = C5674.f15596;
+                                        C5925.m11310("invalid number of X");
                                         return null;
                                     case 'Y':
                                         break;
                                     case 'Z':
                                         if (i == 2) {
-                                            return C5673.f15594;
+                                            return C5674.f15594;
                                         }
                                         break;
                                     default:
@@ -225,16 +225,16 @@ public class FastDateParser implements Serializable {
     }
 
     private void init(Calendar calendar) {
-        C5674 c5674;
+        C5675 c5675;
         this.patterns = new ArrayList();
         Objects.requireNonNull(calendar, "definingCalendar");
         int i = 0;
         while (true) {
             if (i >= this.pattern.length()) {
-                c5674 = null;
+                c5675 = null;
             } else {
                 char cCharAt = this.pattern.charAt(i);
-                if (AbstractC5702.m11005(cCharAt)) {
+                if (AbstractC5703.m11062(cCharAt)) {
                     int i2 = i;
                     do {
                         i2++;
@@ -243,15 +243,15 @@ public class FastDateParser implements Serializable {
                         }
                     } while (this.pattern.charAt(i2) == cCharAt);
                     int i3 = i2 - i;
-                    C5674 c56742 = new C5674(getStrategy(cCharAt, i3, calendar), i3);
+                    C5675 c56752 = new C5675(getStrategy(cCharAt, i3, calendar), i3);
                     i = i2;
-                    c5674 = c56742;
+                    c5675 = c56752;
                 } else {
                     StringBuilder sb = new StringBuilder();
                     boolean z = false;
                     while (i < this.pattern.length()) {
                         char cCharAt2 = this.pattern.charAt(i);
-                        if (!z && AbstractC5702.m11005(cCharAt2)) {
+                        if (!z && AbstractC5703.m11062(cCharAt2)) {
                             break;
                         }
                         if (cCharAt2 != '\'' || ((i = i + 1) != this.pattern.length() && this.pattern.charAt(i) == '\'')) {
@@ -262,18 +262,18 @@ public class FastDateParser implements Serializable {
                         }
                     }
                     if (z) {
-                        C5919.m11249("Unterminated quote");
+                        C5925.m11310("Unterminated quote");
                         return;
                     } else {
                         String string = sb.toString();
-                        c5674 = new C5674(new C5681(string), string.length());
+                        c5675 = new C5675(new C5682(string), string.length());
                     }
                 }
             }
-            if (c5674 == null) {
+            if (c5675 == null) {
                 return;
             } else {
-                this.patterns.add(c5674);
+                this.patterns.add(c5675);
             }
         }
     }
@@ -292,9 +292,9 @@ public class FastDateParser implements Serializable {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ AbstractC5677 lambda$getLocaleSpecificStrategy$2(int i, Calendar calendar, Locale locale) {
+    public /* synthetic */ AbstractC5678 lambda$getLocaleSpecificStrategy$2(int i, Calendar calendar, Locale locale) {
         Locale locale2 = this.locale;
-        return i == 15 ? new C5667(locale2) : new C5680(i, calendar, locale2);
+        return i == 15 ? new C5668(locale2) : new C5681(i, calendar, locale2);
     }
 
     private void readObject(ObjectInputStream objectInputStream) throws ClassNotFoundException, IOException {
@@ -396,9 +396,9 @@ public class FastDateParser implements Serializable {
             boolean r1 = r0.hasNext()
             if (r1 == 0) goto L4a
             java.lang.Object r1 = r0.next()
-            org.apache.commons.lang3.time.飘花落叶言子楪哲兰世苏 r1 = (org.apache.commons.lang3.time.C5674) r1
+            org.apache.commons.lang3.time.飘花落叶言子楪哲兰世苏 r1 = (org.apache.commons.lang3.time.C5675) r1
             org.apache.commons.lang3.time.飘花落叶言子楪哲苏兰世 r2 = r1.f15598
-            boolean r2 = r2.mo10994()
+            boolean r2 = r2.mo11051()
             r3 = 0
             if (r2 == 0) goto L37
             boolean r2 = r0.hasNext()
@@ -406,10 +406,10 @@ public class FastDateParser implements Serializable {
             goto L37
         L22:
             java.lang.Object r2 = r0.next()
-            org.apache.commons.lang3.time.飘花落叶言子楪哲兰世苏 r2 = (org.apache.commons.lang3.time.C5674) r2
+            org.apache.commons.lang3.time.飘花落叶言子楪哲兰世苏 r2 = (org.apache.commons.lang3.time.C5675) r2
             org.apache.commons.lang3.time.飘花落叶言子楪哲苏兰世 r2 = r2.f15598
             r0.previous()
-            boolean r2 = r2.mo10994()
+            boolean r2 = r2.mo11051()
             if (r2 == 0) goto L37
             int r2 = r1.f15597
             r9 = r2
@@ -422,7 +422,7 @@ public class FastDateParser implements Serializable {
             r7 = r11
             r8 = r12
             r6 = r13
-            boolean r10 = r4.mo10993(r5, r6, r7, r8, r9)
+            boolean r10 = r4.mo11050(r5, r6, r7, r8, r9)
             if (r10 != 0) goto L45
             return r3
         L45:
@@ -472,7 +472,7 @@ public class FastDateParser implements Serializable {
         if (this.locale.equals(JAPANESE_IMPERIAL)) {
             throw new ParseException("(The " + this.locale + " locale does not support dates before 1868 AD)\nUnparseable date: \"" + str, parsePosition.getErrorIndex());
         }
-        throw new ParseException(AbstractC0053.m152("Unparseable date: ", str), parsePosition.getErrorIndex());
+        throw new ParseException(AbstractC0053.m157("Unparseable date: ", str), parsePosition.getErrorIndex());
     }
 
     public FastDateParser(String str, TimeZone timeZone, Locale locale) {

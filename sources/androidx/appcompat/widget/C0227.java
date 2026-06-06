@@ -16,10 +16,10 @@ import android.widget.ListAdapter;
 import android.widget.Spinner;
 import android.widget.SpinnerAdapter;
 import android.widget.ThemedSpinnerAdapter;
-import com.bumptech.glide.AbstractC3054;
+import io.ktor.client.plugins.AbstractC3933;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0227 extends Spinner {
 
@@ -72,20 +72,20 @@ public final class C0227 extends Spinner {
         super.drawableStateChanged();
         C0191 c0191 = this.f859;
         if (c0191 != null) {
-            c0191.m677();
+            c0191.m678();
         }
     }
 
     @Override // android.widget.Spinner
     public int getDropDownHorizontalOffset() {
         InterfaceC0228 interfaceC0228 = this.f855;
-        return interfaceC0228 != null ? interfaceC0228.mo519() : super.getDropDownHorizontalOffset();
+        return interfaceC0228 != null ? interfaceC0228.mo520() : super.getDropDownHorizontalOffset();
     }
 
     @Override // android.widget.Spinner
     public int getDropDownVerticalOffset() {
         InterfaceC0228 interfaceC0228 = this.f855;
-        return interfaceC0228 != null ? interfaceC0228.mo523() : super.getDropDownVerticalOffset();
+        return interfaceC0228 != null ? interfaceC0228.mo524() : super.getDropDownVerticalOffset();
     }
 
     @Override // android.widget.Spinner
@@ -100,7 +100,7 @@ public final class C0227 extends Spinner {
     @Override // android.widget.Spinner
     public Drawable getPopupBackground() {
         InterfaceC0228 interfaceC0228 = this.f855;
-        return interfaceC0228 != null ? interfaceC0228.mo517() : super.getPopupBackground();
+        return interfaceC0228 != null ? interfaceC0228.mo518() : super.getPopupBackground();
     }
 
     @Override // android.widget.Spinner
@@ -111,13 +111,13 @@ public final class C0227 extends Spinner {
     @Override // android.widget.Spinner
     public CharSequence getPrompt() {
         InterfaceC0228 interfaceC0228 = this.f855;
-        return interfaceC0228 != null ? interfaceC0228.mo512() : super.getPrompt();
+        return interfaceC0228 != null ? interfaceC0228.mo513() : super.getPrompt();
     }
 
     public ColorStateList getSupportBackgroundTintList() {
         C0191 c0191 = this.f859;
         if (c0191 != null) {
-            return c0191.m680();
+            return c0191.m681();
         }
         return null;
     }
@@ -125,7 +125,7 @@ public final class C0227 extends Spinner {
     public PorterDuff.Mode getSupportBackgroundTintMode() {
         C0191 c0191 = this.f859;
         if (c0191 != null) {
-            return c0191.m681();
+            return c0191.m682();
         }
         return null;
     }
@@ -134,7 +134,7 @@ public final class C0227 extends Spinner {
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
         InterfaceC0228 interfaceC0228 = this.f855;
-        if (interfaceC0228 == null || !interfaceC0228.mo520()) {
+        if (interfaceC0228 == null || !interfaceC0228.mo521()) {
             return;
         }
         interfaceC0228.dismiss();
@@ -146,7 +146,7 @@ public final class C0227 extends Spinner {
         if (this.f855 == null || View.MeasureSpec.getMode(i) != Integer.MIN_VALUE) {
             return;
         }
-        setMeasuredDimension(Math.min(Math.max(getMeasuredWidth(), m730(getAdapter(), getBackground())), View.MeasureSpec.getSize(i)), getMeasuredHeight());
+        setMeasuredDimension(Math.min(Math.max(getMeasuredWidth(), m731(getAdapter(), getBackground())), View.MeasureSpec.getSize(i)), getMeasuredHeight());
     }
 
     @Override // android.widget.Spinner, android.widget.AbsSpinner, android.view.View
@@ -164,7 +164,7 @@ public final class C0227 extends Spinner {
     public final Parcelable onSaveInstanceState() {
         AppCompatSpinner$SavedState appCompatSpinner$SavedState = new AppCompatSpinner$SavedState(super.onSaveInstanceState());
         InterfaceC0228 interfaceC0228 = this.f855;
-        appCompatSpinner$SavedState.f463 = interfaceC0228 != null && interfaceC0228.mo520();
+        appCompatSpinner$SavedState.f463 = interfaceC0228 != null && interfaceC0228.mo521();
         return appCompatSpinner$SavedState;
     }
 
@@ -183,10 +183,10 @@ public final class C0227 extends Spinner {
         if (interfaceC0228 == null) {
             return super.performClick();
         }
-        if (interfaceC0228.mo520()) {
+        if (interfaceC0228.mo521()) {
             return true;
         }
-        interfaceC0228.mo515(getTextDirection(), getTextAlignment());
+        interfaceC0228.mo516(getTextDirection(), getTextAlignment());
         return true;
     }
 
@@ -210,9 +210,9 @@ public final class C0227 extends Spinner {
                 c0119.f544 = (ListAdapter) spinnerAdapter;
             }
             if (theme != null && (spinnerAdapter instanceof ThemedSpinnerAdapter)) {
-                AbstractC0117.m524((ThemedSpinnerAdapter) spinnerAdapter, theme);
+                AbstractC0117.m525((ThemedSpinnerAdapter) spinnerAdapter, theme);
             }
-            interfaceC0228.mo513(c0119);
+            interfaceC0228.mo514(c0119);
         }
     }
 
@@ -221,7 +221,7 @@ public final class C0227 extends Spinner {
         super.setBackgroundDrawable(drawable);
         C0191 c0191 = this.f859;
         if (c0191 != null) {
-            c0191.m663();
+            c0191.m664();
         }
     }
 
@@ -230,7 +230,7 @@ public final class C0227 extends Spinner {
         super.setBackgroundResource(i);
         C0191 c0191 = this.f859;
         if (c0191 != null) {
-            c0191.m662(i);
+            c0191.m663(i);
         }
     }
 
@@ -240,8 +240,8 @@ public final class C0227 extends Spinner {
         if (interfaceC0228 == null) {
             super.setDropDownHorizontalOffset(i);
         } else {
-            interfaceC0228.mo516(i);
-            interfaceC0228.mo518(i);
+            interfaceC0228.mo517(i);
+            interfaceC0228.mo519(i);
         }
     }
 
@@ -249,7 +249,7 @@ public final class C0227 extends Spinner {
     public void setDropDownVerticalOffset(int i) {
         InterfaceC0228 interfaceC0228 = this.f855;
         if (interfaceC0228 != null) {
-            interfaceC0228.mo521(i);
+            interfaceC0228.mo522(i);
         } else {
             super.setDropDownVerticalOffset(i);
         }
@@ -268,7 +268,7 @@ public final class C0227 extends Spinner {
     public void setPopupBackgroundDrawable(Drawable drawable) {
         InterfaceC0228 interfaceC0228 = this.f855;
         if (interfaceC0228 != null) {
-            interfaceC0228.mo522(drawable);
+            interfaceC0228.mo523(drawable);
         } else {
             super.setPopupBackgroundDrawable(drawable);
         }
@@ -276,14 +276,14 @@ public final class C0227 extends Spinner {
 
     @Override // android.widget.Spinner
     public void setPopupBackgroundResource(int i) {
-        setPopupBackgroundDrawable(AbstractC3054.m6607(getPopupContext(), i));
+        setPopupBackgroundDrawable(AbstractC3933.m8312(getPopupContext(), i));
     }
 
     @Override // android.widget.Spinner
     public void setPrompt(CharSequence charSequence) {
         InterfaceC0228 interfaceC0228 = this.f855;
         if (interfaceC0228 != null) {
-            interfaceC0228.mo511(charSequence);
+            interfaceC0228.mo512(charSequence);
         } else {
             super.setPrompt(charSequence);
         }
@@ -292,19 +292,19 @@ public final class C0227 extends Spinner {
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
         C0191 c0191 = this.f859;
         if (c0191 != null) {
-            c0191.m657(colorStateList);
+            c0191.m658(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
         C0191 c0191 = this.f859;
         if (c0191 != null) {
-            c0191.m660(mode);
+            c0191.m661(mode);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int m730(SpinnerAdapter spinnerAdapter, Drawable drawable) {
+    public final int m731(SpinnerAdapter spinnerAdapter, Drawable drawable) {
         int i = 0;
         if (spinnerAdapter == null) {
             return 0;

@@ -12,11 +12,11 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.LinearLayout;
 import androidx.appcompat.app.C0108;
 import androidx.core.view.AbstractC2270;
-import bsh.C2632;
-import p188.AbstractC7772;
+import bsh.C2633;
+import p188.AbstractC7773;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲世苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0166 extends ViewGroup {
 
@@ -71,10 +71,10 @@ public abstract class AbstractC0166 extends ViewGroup {
         this.f670 = -1;
         this.f671 = 0;
         this.f664 = 8388659;
-        int[] iArr = AbstractC7772.f21099;
-        C0108 c0108M353 = C0108.m353(0, 0, context, attributeSet, iArr);
-        AbstractC2270.m4233(this, context, iArr, attributeSet, (TypedArray) c0108M353.f320, 0);
-        TypedArray typedArray = (TypedArray) c0108M353.f320;
+        int[] iArr = AbstractC7773.f21096;
+        C0108 c0108M354 = C0108.m354(0, 0, context, attributeSet, iArr);
+        AbstractC2270.m4243(this, context, iArr, attributeSet, (TypedArray) c0108M354.f320, 0);
+        TypedArray typedArray = (TypedArray) c0108M354.f320;
         int i2 = typedArray.getInt(1, -1);
         if (i2 >= 0) {
             setOrientation(i2);
@@ -90,10 +90,10 @@ public abstract class AbstractC0166 extends ViewGroup {
         this.f669 = typedArray.getFloat(4, -1.0f);
         this.f670 = typedArray.getInt(3, -1);
         this.f666 = typedArray.getBoolean(7, false);
-        setDividerDrawable(c0108M353.m389(5));
+        setDividerDrawable(c0108M354.m390(5));
         this.f659 = typedArray.getInt(8, 0);
         this.f658 = typedArray.getDimensionPixelSize(6, 0);
-        c0108M353.m362();
+        c0108M354.m363();
     }
 
     @Override // android.view.ViewGroup
@@ -110,7 +110,7 @@ public abstract class AbstractC0166 extends ViewGroup {
         int childCount = getChildCount();
         int i2 = this.f670;
         if (childCount <= i2) {
-            C2632.m5294("mBaselineAlignedChildIndex of LinearLayout set to an index that is out of bounds.");
+            C2633.m5339("mBaselineAlignedChildIndex of LinearLayout set to an index that is out of bounds.");
             return 0;
         }
         View childAt = getChildAt(i2);
@@ -119,7 +119,7 @@ public abstract class AbstractC0166 extends ViewGroup {
             if (this.f670 == 0) {
                 return -1;
             }
-            C2632.m5294("mBaselineAlignedChildIndex of LinearLayout points to a View that doesn't know how to get its baseline.");
+            C2633.m5339("mBaselineAlignedChildIndex of LinearLayout points to a View that doesn't know how to get its baseline.");
             return 0;
         }
         int bottom = this.f671;
@@ -182,14 +182,14 @@ public abstract class AbstractC0166 extends ViewGroup {
             int virtualChildCount = getVirtualChildCount();
             while (i2 < virtualChildCount) {
                 View childAt = getChildAt(i2);
-                if (childAt != null && childAt.getVisibility() != 8 && m622(i2)) {
-                    m621((childAt.getTop() - ((LinearLayout.LayoutParams) ((C0163) childAt.getLayoutParams())).topMargin) - this.f660, canvas);
+                if (childAt != null && childAt.getVisibility() != 8 && m623(i2)) {
+                    m622((childAt.getTop() - ((LinearLayout.LayoutParams) ((C0163) childAt.getLayoutParams())).topMargin) - this.f660, canvas);
                 }
                 i2++;
             }
-            if (m622(virtualChildCount)) {
+            if (m623(virtualChildCount)) {
                 View childAt2 = getChildAt(virtualChildCount - 1);
-                m621(childAt2 == null ? (getHeight() - getPaddingBottom()) - this.f660 : childAt2.getBottom() + ((LinearLayout.LayoutParams) ((C0163) childAt2.getLayoutParams())).bottomMargin, canvas);
+                m622(childAt2 == null ? (getHeight() - getPaddingBottom()) - this.f660 : childAt2.getBottom() + ((LinearLayout.LayoutParams) ((C0163) childAt2.getLayoutParams())).bottomMargin, canvas);
                 return;
             }
             return;
@@ -198,13 +198,13 @@ public abstract class AbstractC0166 extends ViewGroup {
         boolean z = getLayoutDirection() == 1;
         while (i2 < virtualChildCount2) {
             View childAt3 = getChildAt(i2);
-            if (childAt3 != null && childAt3.getVisibility() != 8 && m622(i2)) {
+            if (childAt3 != null && childAt3.getVisibility() != 8 && m623(i2)) {
                 C0163 c0163 = (C0163) childAt3.getLayoutParams();
-                m620(z ? childAt3.getRight() + ((LinearLayout.LayoutParams) c0163).rightMargin : (childAt3.getLeft() - ((LinearLayout.LayoutParams) c0163).leftMargin) - this.f661, canvas);
+                m621(z ? childAt3.getRight() + ((LinearLayout.LayoutParams) c0163).rightMargin : (childAt3.getLeft() - ((LinearLayout.LayoutParams) c0163).leftMargin) - this.f661, canvas);
             }
             i2++;
         }
-        if (m622(virtualChildCount2)) {
+        if (m623(virtualChildCount2)) {
             View childAt4 = getChildAt(virtualChildCount2 - 1);
             if (childAt4 != null) {
                 C0163 c01632 = (C0163) childAt4.getLayoutParams();
@@ -222,7 +222,7 @@ public abstract class AbstractC0166 extends ViewGroup {
                 i = this.f661;
                 right = left - i;
             }
-            m620(right, canvas);
+            m621(right, canvas);
         }
     }
 
@@ -383,13 +383,13 @@ public abstract class AbstractC0166 extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m620(int i, Canvas canvas) {
+    public final void m621(int i, Canvas canvas) {
         this.f662.setBounds(i, getPaddingTop() + this.f658, this.f661 + i, (getHeight() - getPaddingBottom()) - this.f658);
         this.f662.draw(canvas);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m621(int i, Canvas canvas) {
+    public final void m622(int i, Canvas canvas) {
         this.f662.setBounds(getPaddingLeft() + this.f658, i, (getWidth() - getPaddingRight()) - this.f658, this.f660 + i);
         this.f662.draw(canvas);
     }
@@ -407,7 +407,7 @@ public abstract class AbstractC0166 extends ViewGroup {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final boolean m622(int i) {
+    public final boolean m623(int i) {
         if (i == 0) {
             return (this.f659 & 1) != 0;
         }

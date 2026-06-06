@@ -1,84 +1,48 @@
 package kotlinx.serialization.json.internal;
 
-import java.util.List;
-import kotlin.collections.AbstractC4338;
-import kotlin.collections.AbstractC4343;
-import p088.AbstractC7158;
-import p088.AbstractC7167;
-import p088.AbstractC7175;
-import p088.C7151;
-import p091.InterfaceC7190;
+import p088.AbstractC7159;
+import p088.AbstractC7176;
+import p091.InterfaceC7191;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: kotlinx.serialization.json.internal.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlinx.serialization.json.internal.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5500 extends C5502 {
+public final class C5500 extends AbstractC5492 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public int f15214;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final int f15215;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final List f15216;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public final C7151 f15217;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final AbstractC7176 f15213;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5500(AbstractC7158 abstractC7158, C7151 c7151) {
-        super(abstractC7158, c7151, (String) null, 12);
-        abstractC7158.getClass();
-        this.f15217 = c7151;
-        List listM8804 = AbstractC4343.m8804(c7151.f19121.keySet());
-        this.f15216 = listM8804;
-        this.f15215 = listM8804.size() * 2;
-        this.f15214 = -1;
+    public C5500(AbstractC7159 abstractC7159, AbstractC7176 abstractC7176, String str) {
+        super(abstractC7159, str);
+        abstractC7159.getClass();
+        abstractC7176.getClass();
+        this.f15213 = abstractC7176;
+        this.f15181.add("primitive");
     }
 
-    @Override // kotlinx.serialization.json.internal.C5502
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public final C7151 mo10648() {
-        return this.f15217;
-    }
-
-    @Override // kotlinx.serialization.json.internal.C5502, kotlinx.serialization.json.internal.AbstractC5491
+    @Override // kotlinx.serialization.json.internal.AbstractC5492
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
-    public final AbstractC7175 mo10648() {
-        return this.f15217;
+    public final AbstractC7176 mo10664() {
+        return this.f15213;
     }
 
-    @Override // kotlinx.serialization.json.internal.C5502, kotlinx.serialization.json.internal.AbstractC5491
+    @Override // kotlinx.serialization.json.internal.AbstractC5492
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final AbstractC7175 mo10651(String str) {
+    public final AbstractC7176 mo10673(String str) {
         str.getClass();
-        return this.f15214 % 2 == 0 ? AbstractC7167.m12405(str) : (AbstractC7175) AbstractC4338.m8780(str, this.f15217);
-    }
-
-    @Override // kotlinx.serialization.json.internal.C5502, kotlinx.serialization.json.internal.AbstractC5491, p090.InterfaceC7188
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo6877(InterfaceC7190 interfaceC7190) {
-        interfaceC7190.getClass();
-    }
-
-    @Override // kotlinx.serialization.json.internal.C5502, p090.InterfaceC7188
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public final int mo10672(InterfaceC7190 interfaceC7190) {
-        interfaceC7190.getClass();
-        int i = this.f15214;
-        if (i >= this.f15215 - 1) {
-            return -1;
+        if (str == "primitive") {
+            return this.f15213;
         }
-        int i2 = i + 1;
-        this.f15214 = i2;
-        return i2;
+        C5925.m11310("This input can only handle primitives with 'primitive' tag");
+        return null;
     }
 
-    @Override // kotlinx.serialization.json.internal.C5502, kotlinx.serialization.json.internal.AbstractC5491
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-    public final String mo10657(InterfaceC7190 interfaceC7190, int i) {
-        interfaceC7190.getClass();
-        return (String) this.f15216.get(i / 2);
+    @Override // p090.InterfaceC7189
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
+    public final int mo10718(InterfaceC7191 interfaceC7191) {
+        interfaceC7191.getClass();
+        return 0;
     }
 }

@@ -1,67 +1,61 @@
 package com.bumptech.glide.load.engine;
 
-import java.io.File;
-import p013.C6188;
-import p075.C6957;
-import p167.C7711;
-import p222.AbstractC7988;
-import p222.InterfaceC7986;
-import p230.C8048;
-import p230.InterfaceC8051;
+import java.io.IOException;
 
-/* JADX INFO: renamed from: com.bumptech.glide.load.engine.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.bumptech.glide.load.engine.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3003 implements InterfaceC7986 {
+public final class C3003 implements Appendable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Object f9529;
+    public boolean f9529 = true;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public volatile Object f9530;
+    public final Appendable f9530;
 
-    public /* synthetic */ C3003(Object obj) {
-        this.f9529 = obj;
+    public C3003(Appendable appendable) {
+        this.f9530 = appendable;
     }
 
-    @Override // p222.InterfaceC7986
-    public Object get() {
-        if (this.f9530 == null) {
-            synchronized (this) {
-                try {
-                    if (this.f9530 == null) {
-                        Object obj = ((InterfaceC7986) this.f9529).get();
-                        AbstractC7988.m13441(obj, "Argument must not be null");
-                        this.f9530 = obj;
-                    }
-                } finally {
-                }
-            }
+    @Override // java.lang.Appendable
+    public final Appendable append(CharSequence charSequence, int i, int i2) throws IOException {
+        if (charSequence == null) {
+            charSequence = "";
         }
-        return this.f9530;
+        boolean z = this.f9529;
+        Appendable appendable = this.f9530;
+        boolean z2 = false;
+        if (z) {
+            this.f9529 = false;
+            appendable.append("  ");
+        }
+        if (charSequence.length() > 0 && charSequence.charAt(i2 - 1) == '\n') {
+            z2 = true;
+        }
+        this.f9529 = z2;
+        appendable.append(charSequence, i, i2);
+        return this;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public InterfaceC8051 m6428() {
-        if (((InterfaceC8051) this.f9530) == null) {
-            synchronized (this) {
-                try {
-                    if (((InterfaceC8051) this.f9530) == null) {
-                        File cacheDir = ((C7711) ((C8048) this.f9529).f22221).f20920.getCacheDir();
-                        C6188 c6188 = null;
-                        File file = cacheDir == null ? null : new File(cacheDir, "image_manager_disk_cache");
-                        if (file != null && (file.isDirectory() || file.mkdirs())) {
-                            c6188 = new C6188(file);
-                        }
-                        this.f9530 = c6188;
-                    }
-                    if (((InterfaceC8051) this.f9530) == null) {
-                        this.f9530 = new C6957(13);
-                    }
-                } finally {
-                }
-            }
+    @Override // java.lang.Appendable
+    public final Appendable append(CharSequence charSequence) throws IOException {
+        if (charSequence == null) {
+            charSequence = "";
         }
-        return (InterfaceC8051) this.f9530;
+        append(charSequence, 0, charSequence.length());
+        return this;
+    }
+
+    @Override // java.lang.Appendable
+    public final Appendable append(char c) throws IOException {
+        boolean z = this.f9529;
+        Appendable appendable = this.f9530;
+        if (z) {
+            this.f9529 = false;
+            appendable.append("  ");
+        }
+        this.f9529 = c == '\n';
+        appendable.append(c);
+        return this;
     }
 }

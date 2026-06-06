@@ -1,37 +1,37 @@
 package io.modelcontextprotocol.kotlin.sdk.server;
 
-import io.modelcontextprotocol.kotlin.sdk.shared.C4311;
-import kotlin.AbstractC5184;
-import kotlin.C5175;
+import io.modelcontextprotocol.kotlin.sdk.shared.C4312;
+import kotlin.AbstractC5185;
+import kotlin.C5176;
 import kotlin.Metadata;
 import kotlin.collections.EmptyList;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p056.C6649;
+import p052.InterfaceC6551;
 import p056.C6650;
-import p056.InterfaceC6795;
-import p063.InterfaceC6861;
-import top.suzhelan.qstory.hook.item.C5919;
+import p056.C6651;
+import p056.InterfaceC6796;
+import p063.InterfaceC6862;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.server.Server$10", f = "Server.kt", l = {100}, m = "invokeSuspend")
+@InterfaceC6862(c = "io.modelcontextprotocol.kotlin.sdk.server.Server$10", f = "Server.kt", l = {100}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00032\u0006\u0010\u0001\u001a\u00020\u00002\u0006\u0010\u0001\u001a\u00020\u0002H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"L飘花落叶言世子楪兰苏哲/飘花落叶言子兰楪苏世哲;", "<unused var>", "Lio/modelcontextprotocol/kotlin/sdk/shared/飘花落叶言子楪苏哲兰世;", "L飘花落叶言世子楪兰苏哲/飘花落叶言楪哲子苏兰世;", "<anonymous>", "(L飘花落叶言世子楪兰苏哲/飘花落叶言子兰楪苏世哲;Lio/modelcontextprotocol/kotlin/sdk/shared/飘花落叶言子楪苏哲兰世;)L飘花落叶言世子楪兰苏哲/飘花落叶言楪哲子苏兰世;"}, k = 3, mv = {2, 1, 0})
-final class Server$10 extends SuspendLambda implements InterfaceC6550 {
+final class Server$10 extends SuspendLambda implements InterfaceC6551 {
     int label;
-    final /* synthetic */ C4295 this$0;
+    final /* synthetic */ C4296 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public Server$10(C4295 c4295, InterfaceC4356<? super Server$10> interfaceC4356) {
-        super(3, interfaceC4356);
-        this.this$0 = c4295;
+    public Server$10(C4296 c4296, InterfaceC4357<? super Server$10> interfaceC4357) {
+        super(3, interfaceC4357);
+        this.this$0 = c4296;
     }
 
-    @Override // p052.InterfaceC6550
-    public final Object invoke(C6650 c6650, C4311 c4311, InterfaceC4356<? super InterfaceC6795> interfaceC4356) {
-        return new Server$10(this.this$0, interfaceC4356).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6551
+    public final Object invoke(C6651 c6651, C4312 c4312, InterfaceC4357<? super InterfaceC6796> interfaceC4357) {
+        return new Server$10(this.this$0, interfaceC4357).invokeSuspend(C5176.f14739);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -40,17 +40,17 @@ final class Server$10 extends SuspendLambda implements InterfaceC6550 {
         int i = this.label;
         if (i != 0) {
             if (i == 1) {
-                AbstractC5184.m10206(obj);
+                AbstractC5185.m10210(obj);
                 return obj;
             }
-            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
+            C5925.m11311("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
-        AbstractC5184.m10206(obj);
-        C4295 c4295 = this.this$0;
+        AbstractC5185.m10210(obj);
+        C4296 c4296 = this.this$0;
         this.label = 1;
-        c4295.getClass();
-        C6649 c6649 = new C6649(EmptyList.INSTANCE);
-        return c6649 == coroutineSingletons ? coroutineSingletons : c6649;
+        c4296.getClass();
+        C6650 c6650 = new C6650(EmptyList.INSTANCE);
+        return c6650 == coroutineSingletons ? coroutineSingletons : c6650;
     }
 }

@@ -1,12 +1,17 @@
 package kotlin.reflect;
 
-/* JADX INFO: renamed from: kotlin.reflect.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import java.util.List;
+
+/* JADX INFO: renamed from: kotlin.reflect.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public interface InterfaceC5087 extends InterfaceC5093 {
-    InterfaceC5105 getGetter();
+public interface InterfaceC5087 extends InterfaceC5095 {
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    boolean mo8896();
 
-    boolean isConst();
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    List mo8898();
 
-    boolean isLateinit();
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    InterfaceC5092 mo8899();
 }

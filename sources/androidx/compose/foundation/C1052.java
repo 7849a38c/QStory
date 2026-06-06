@@ -14,73 +14,73 @@ import androidx.compose.ui.input.pointer.C1627;
 import androidx.compose.ui.input.pointer.C1652;
 import androidx.compose.ui.node.AbstractC1788;
 import androidx.compose.ui.node.InterfaceC1787;
-import kotlin.C5175;
-import p000.AbstractC6087;
-import p053.AbstractC6560;
-import p112.C7325;
-import p205.InterfaceC7895;
+import kotlin.C5176;
+import p053.AbstractC6561;
+import p112.C7326;
+import p205.InterfaceC7896;
+import p253.AbstractC8190;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1052 implements InterfaceC1084 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public boolean f3101;
+    public boolean f3102;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final boolean f3102;
+    public final boolean f3103;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC1395 f3103;
+    public final InterfaceC1395 f3104;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C1034 f3104;
+    public final C1034 f3105;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public long f3105 = 9205357640488583168L;
+    public long f3106 = 9205357640488583168L;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC7895 f3106;
+    public final InterfaceC7896 f3107;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public long f3107;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public long f3108;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final AbstractC1788 f3109;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public long f3109;
 
-    public C1052(Context context, InterfaceC7895 interfaceC7895, long j, InterfaceC0664 interfaceC0664) {
-        this.f3106 = interfaceC7895;
-        C1034 c1034 = new C1034(context, AbstractC1581.m2863(j));
-        this.f3104 = c1034;
-        this.f3103 = AbstractC1367.m2466(C5175.f14739, C1353.f3919);
-        this.f3102 = true;
-        this.f3108 = 0L;
-        this.f3107 = -1L;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final AbstractC1788 f3110;
+
+    public C1052(Context context, InterfaceC7896 interfaceC7896, long j, InterfaceC0664 interfaceC0664) {
+        this.f3107 = interfaceC7896;
+        C1034 c1034 = new C1034(context, AbstractC1581.m2873(j));
+        this.f3105 = c1034;
+        this.f3104 = AbstractC1367.m2475(C5176.f14739, C1353.f3920);
+        this.f3103 = true;
+        this.f3109 = 0L;
+        this.f3108 = -1L;
         C1053 c1053 = new C1053(this);
-        C1652 c1652 = AbstractC1622.f4744;
+        C1652 c1652 = AbstractC1622.f4745;
         C1627 c1627 = new C1627(null, null, c1053);
-        this.f3109 = Build.VERSION.SDK_INT >= 31 ? new C1018(c1627, this, c1034) : new C1018(c1627, this, c1034, interfaceC0664);
+        this.f3110 = Build.VERSION.SDK_INT >= 31 ? new C1018(c1627, this, c1034) : new C1018(c1627, this, c1034, interfaceC0664);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final long m1943() {
-        long jM11406 = this.f3105;
-        if ((9223372034707292159L & jM11406) == 9205357640488583168L) {
-            jM11406 = AbstractC6087.m11406(this.f3108);
+    public final long m1953() {
+        long jM13705 = this.f3106;
+        if ((9223372034707292159L & jM13705) == 9205357640488583168L) {
+            jM13705 = AbstractC8190.m13705(this.f3109);
         }
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (jM11406 >> 32)) / Float.intBitsToFloat((int) (this.f3108 >> 32));
-        return (((long) Float.floatToRawIntBits(Float.intBitsToFloat((int) (jM11406 & 4294967295L)) / Float.intBitsToFloat((int) (this.f3108 & 4294967295L)))) & 4294967295L) | (Float.floatToRawIntBits(fIntBitsToFloat) << 32);
+        float fIntBitsToFloat = Float.intBitsToFloat((int) (jM13705 >> 32)) / Float.intBitsToFloat((int) (this.f3109 >> 32));
+        return (((long) Float.floatToRawIntBits(Float.intBitsToFloat((int) (jM13705 & 4294967295L)) / Float.intBitsToFloat((int) (this.f3109 & 4294967295L)))) & 4294967295L) | (Float.floatToRawIntBits(fIntBitsToFloat) << 32);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m1944() {
+    public final void m1954() {
         boolean z;
-        C1034 c1034 = this.f3104;
-        EdgeEffect edgeEffect = c1034.f3031;
+        C1034 c1034 = this.f3105;
+        EdgeEffect edgeEffect = c1034.f3032;
         boolean z2 = true;
         if (edgeEffect != null) {
             edgeEffect.onRelease();
@@ -88,17 +88,17 @@ public final class C1052 implements InterfaceC1084 {
         } else {
             z = false;
         }
-        EdgeEffect edgeEffect2 = c1034.f3030;
+        EdgeEffect edgeEffect2 = c1034.f3031;
         if (edgeEffect2 != null) {
             edgeEffect2.onRelease();
             z = !edgeEffect2.isFinished() || z;
         }
-        EdgeEffect edgeEffect3 = c1034.f3029;
+        EdgeEffect edgeEffect3 = c1034.f3030;
         if (edgeEffect3 != null) {
             edgeEffect3.onRelease();
             z = !edgeEffect3.isFinished() || z;
         }
-        EdgeEffect edgeEffect4 = c1034.f3036;
+        EdgeEffect edgeEffect4 = c1034.f3037;
         if (edgeEffect4 != null) {
             edgeEffect4.onRelease();
             if (edgeEffect4.isFinished() && !z) {
@@ -107,7 +107,7 @@ public final class C1052 implements InterfaceC1084 {
             z = z2;
         }
         if (z) {
-            m1950();
+            m1960();
         }
     }
 
@@ -129,47 +129,47 @@ public final class C1052 implements InterfaceC1084 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final long mo1945(long r20, int r22, androidx.compose.foundation.gestures.C0510 r23) {
+    public final long mo1955(long r20, int r22, androidx.compose.foundation.gestures.C0510 r23) {
         /*
             Method dump skipped, instruction units count: 862
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.C1052.mo1945(long, int, androidx.compose.foundation.gestures.飘花落叶言子哲楪苏世兰):long");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.C1052.mo1955(long, int, androidx.compose.foundation.gestures.飘花落叶言子哲楪苏世兰):long");
     }
 
     @Override // androidx.compose.foundation.InterfaceC1084
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean mo1946() {
-        C1034 c1034 = this.f3104;
-        EdgeEffect edgeEffect = c1034.f3031;
+    public final boolean mo1956() {
+        C1034 c1034 = this.f3105;
+        EdgeEffect edgeEffect = c1034.f3032;
         if (edgeEffect != null) {
-            if ((Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1967(edgeEffect) : 0.0f) != 0.0f) {
+            if ((Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1977(edgeEffect) : 0.0f) != 0.0f) {
                 return true;
             }
         }
-        EdgeEffect edgeEffect2 = c1034.f3030;
+        EdgeEffect edgeEffect2 = c1034.f3031;
         if (edgeEffect2 != null) {
-            if ((Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1967(edgeEffect2) : 0.0f) != 0.0f) {
+            if ((Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1977(edgeEffect2) : 0.0f) != 0.0f) {
                 return true;
             }
         }
-        EdgeEffect edgeEffect3 = c1034.f3029;
+        EdgeEffect edgeEffect3 = c1034.f3030;
         if (edgeEffect3 != null) {
-            if ((Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1967(edgeEffect3) : 0.0f) != 0.0f) {
+            if ((Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1977(edgeEffect3) : 0.0f) != 0.0f) {
                 return true;
             }
         }
-        EdgeEffect edgeEffect4 = c1034.f3036;
+        EdgeEffect edgeEffect4 = c1034.f3037;
         if (edgeEffect4 != null) {
-            return (Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1967(edgeEffect4) : 0.0f) != 0.0f;
+            return (Build.VERSION.SDK_INT >= 31 ? AbstractC1069.m1977(edgeEffect4) : 0.0f) != 0.0f;
         }
         return false;
     }
 
     @Override // androidx.compose.foundation.InterfaceC1084
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC1787 mo1947() {
-        return this.f3109;
+    public final InterfaceC1787 mo1957() {
+        return this.f3110;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:50:0x0129, code lost:
@@ -183,131 +183,131 @@ public final class C1052 implements InterfaceC1084 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object mo1948(long r19, p052.InterfaceC6553 r21, kotlin.coroutines.jvm.internal.ContinuationImpl r22) {
+    public final java.lang.Object mo1958(long r19, p052.InterfaceC6554 r21, kotlin.coroutines.jvm.internal.ContinuationImpl r22) {
         /*
             Method dump skipped, instruction units count: 469
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.C1052.mo1948(long, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.C1052.mo1958(long, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final float m1949(long j) {
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1943() >> 32));
+    public final float m1959(long j) {
+        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1953() >> 32));
         int i = (int) (j & 4294967295L);
-        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3108 & 4294967295L));
-        EdgeEffect edgeEffectM1932 = this.f3104.m1932();
-        float fM1966 = -fIntBitsToFloat2;
+        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3109 & 4294967295L));
+        EdgeEffect edgeEffectM1942 = this.f3105.m1942();
+        float fM1976 = -fIntBitsToFloat2;
         float f = 1.0f - fIntBitsToFloat;
         int i2 = Build.VERSION.SDK_INT;
         if (i2 >= 31) {
-            fM1966 = AbstractC1069.m1966(edgeEffectM1932, fM1966, f);
+            fM1976 = AbstractC1069.m1976(edgeEffectM1942, fM1976, f);
         } else {
-            edgeEffectM1932.onPull(fM1966, f);
+            edgeEffectM1942.onPull(fM1976, f);
         }
-        return (i2 >= 31 ? AbstractC1069.m1967(edgeEffectM1932) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (4294967295L & this.f3108)) * (-fM1966) : Float.intBitsToFloat(i);
+        return (i2 >= 31 ? AbstractC1069.m1977(edgeEffectM1942) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (4294967295L & this.f3109)) * (-fM1976) : Float.intBitsToFloat(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m1950() {
-        if (this.f3102) {
-            ((AbstractC1347) this.f3103).setValue(C5175.f14739);
+    public final void m1960() {
+        if (this.f3103) {
+            ((AbstractC1347) this.f3104).setValue(C5176.f14739);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final float m1951(long j) {
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1943() >> 32));
+    public final float m1961(long j) {
+        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1953() >> 32));
         int i = (int) (j & 4294967295L);
-        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3108 & 4294967295L));
-        EdgeEffect edgeEffectM1929 = this.f3104.m1929();
+        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3109 & 4294967295L));
+        EdgeEffect edgeEffectM1939 = this.f3105.m1939();
         int i2 = Build.VERSION.SDK_INT;
         if (i2 >= 31) {
-            fIntBitsToFloat2 = AbstractC1069.m1966(edgeEffectM1929, fIntBitsToFloat2, fIntBitsToFloat);
+            fIntBitsToFloat2 = AbstractC1069.m1976(edgeEffectM1939, fIntBitsToFloat2, fIntBitsToFloat);
         } else {
-            edgeEffectM1929.onPull(fIntBitsToFloat2, fIntBitsToFloat);
+            edgeEffectM1939.onPull(fIntBitsToFloat2, fIntBitsToFloat);
         }
-        return (i2 >= 31 ? AbstractC1069.m1967(edgeEffectM1929) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (this.f3108 & 4294967295L)) * fIntBitsToFloat2 : Float.intBitsToFloat(i);
+        return (i2 >= 31 ? AbstractC1069.m1977(edgeEffectM1939) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (this.f3109 & 4294967295L)) * fIntBitsToFloat2 : Float.intBitsToFloat(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final void m1952(long j) {
-        boolean zM12488 = C7325.m12488(this.f3108, 0L);
-        boolean zM124882 = C7325.m12488(j, this.f3108);
-        this.f3108 = j;
-        if (!zM124882) {
-            int iM12006 = AbstractC6560.m12006(Float.intBitsToFloat((int) (j >> 32)));
-            long jM12006 = (((long) AbstractC6560.m12006(Float.intBitsToFloat((int) (j & 4294967295L)))) & 4294967295L) | (((long) iM12006) << 32);
-            C1034 c1034 = this.f3104;
-            c1034.f3032 = jM12006;
-            EdgeEffect edgeEffect = c1034.f3031;
+    public final void m1962(long j) {
+        boolean zM12515 = C7326.m12515(this.f3109, 0L);
+        boolean zM125152 = C7326.m12515(j, this.f3109);
+        this.f3109 = j;
+        if (!zM125152) {
+            int iM12058 = AbstractC6561.m12058(Float.intBitsToFloat((int) (j >> 32)));
+            long jM12058 = (((long) AbstractC6561.m12058(Float.intBitsToFloat((int) (j & 4294967295L)))) & 4294967295L) | (((long) iM12058) << 32);
+            C1034 c1034 = this.f3105;
+            c1034.f3033 = jM12058;
+            EdgeEffect edgeEffect = c1034.f3032;
             if (edgeEffect != null) {
-                edgeEffect.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
+                edgeEffect.setSize((int) (jM12058 >> 32), (int) (jM12058 & 4294967295L));
             }
-            EdgeEffect edgeEffect2 = c1034.f3030;
+            EdgeEffect edgeEffect2 = c1034.f3031;
             if (edgeEffect2 != null) {
-                edgeEffect2.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
+                edgeEffect2.setSize((int) (jM12058 >> 32), (int) (jM12058 & 4294967295L));
             }
-            EdgeEffect edgeEffect3 = c1034.f3029;
+            EdgeEffect edgeEffect3 = c1034.f3030;
             if (edgeEffect3 != null) {
-                edgeEffect3.setSize((int) (jM12006 & 4294967295L), (int) (jM12006 >> 32));
+                edgeEffect3.setSize((int) (jM12058 & 4294967295L), (int) (jM12058 >> 32));
             }
-            EdgeEffect edgeEffect4 = c1034.f3036;
+            EdgeEffect edgeEffect4 = c1034.f3037;
             if (edgeEffect4 != null) {
-                edgeEffect4.setSize((int) (jM12006 & 4294967295L), (int) (jM12006 >> 32));
+                edgeEffect4.setSize((int) (jM12058 & 4294967295L), (int) (jM12058 >> 32));
             }
-            EdgeEffect edgeEffect5 = c1034.f3035;
+            EdgeEffect edgeEffect5 = c1034.f3036;
             if (edgeEffect5 != null) {
-                edgeEffect5.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
+                edgeEffect5.setSize((int) (jM12058 >> 32), (int) (jM12058 & 4294967295L));
             }
-            EdgeEffect edgeEffect6 = c1034.f3038;
+            EdgeEffect edgeEffect6 = c1034.f3039;
             if (edgeEffect6 != null) {
-                edgeEffect6.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
+                edgeEffect6.setSize((int) (jM12058 >> 32), (int) (jM12058 & 4294967295L));
             }
-            EdgeEffect edgeEffect7 = c1034.f3039;
+            EdgeEffect edgeEffect7 = c1034.f3040;
             if (edgeEffect7 != null) {
-                edgeEffect7.setSize((int) (jM12006 & 4294967295L), (int) (jM12006 >> 32));
+                edgeEffect7.setSize((int) (jM12058 & 4294967295L), (int) (jM12058 >> 32));
             }
-            EdgeEffect edgeEffect8 = c1034.f3037;
+            EdgeEffect edgeEffect8 = c1034.f3038;
             if (edgeEffect8 != null) {
-                edgeEffect8.setSize((int) (4294967295L & jM12006), (int) (jM12006 >> 32));
+                edgeEffect8.setSize((int) (4294967295L & jM12058), (int) (jM12058 >> 32));
             }
         }
-        if (zM12488 || zM124882) {
+        if (zM12515 || zM125152) {
             return;
         }
-        m1944();
+        m1954();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final float m1953(long j) {
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1943() & 4294967295L));
+    public final float m1963(long j) {
+        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1953() & 4294967295L));
         int i = (int) (j >> 32);
-        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3108 >> 32));
-        EdgeEffect edgeEffectM1931 = this.f3104.m1931();
+        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3109 >> 32));
+        EdgeEffect edgeEffectM1941 = this.f3105.m1941();
         float f = 1.0f - fIntBitsToFloat;
         int i2 = Build.VERSION.SDK_INT;
         if (i2 >= 31) {
-            fIntBitsToFloat2 = AbstractC1069.m1966(edgeEffectM1931, fIntBitsToFloat2, f);
+            fIntBitsToFloat2 = AbstractC1069.m1976(edgeEffectM1941, fIntBitsToFloat2, f);
         } else {
-            edgeEffectM1931.onPull(fIntBitsToFloat2, f);
+            edgeEffectM1941.onPull(fIntBitsToFloat2, f);
         }
-        return (i2 >= 31 ? AbstractC1069.m1967(edgeEffectM1931) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (this.f3108 >> 32)) * fIntBitsToFloat2 : Float.intBitsToFloat(i);
+        return (i2 >= 31 ? AbstractC1069.m1977(edgeEffectM1941) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (this.f3109 >> 32)) * fIntBitsToFloat2 : Float.intBitsToFloat(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final float m1954(long j) {
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1943() & 4294967295L));
+    public final float m1964(long j) {
+        float fIntBitsToFloat = Float.intBitsToFloat((int) (m1953() & 4294967295L));
         int i = (int) (j >> 32);
-        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3108 >> 32));
-        EdgeEffect edgeEffectM1930 = this.f3104.m1930();
-        float fM1966 = -fIntBitsToFloat2;
+        float fIntBitsToFloat2 = Float.intBitsToFloat(i) / Float.intBitsToFloat((int) (this.f3109 >> 32));
+        EdgeEffect edgeEffectM1940 = this.f3105.m1940();
+        float fM1976 = -fIntBitsToFloat2;
         int i2 = Build.VERSION.SDK_INT;
         if (i2 >= 31) {
-            fM1966 = AbstractC1069.m1966(edgeEffectM1930, fM1966, fIntBitsToFloat);
+            fM1976 = AbstractC1069.m1976(edgeEffectM1940, fM1976, fIntBitsToFloat);
         } else {
-            edgeEffectM1930.onPull(fM1966, fIntBitsToFloat);
+            edgeEffectM1940.onPull(fM1976, fIntBitsToFloat);
         }
-        return (i2 >= 31 ? AbstractC1069.m1967(edgeEffectM1930) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (this.f3108 >> 32)) * (-fM1966) : Float.intBitsToFloat(i);
+        return (i2 >= 31 ? AbstractC1069.m1977(edgeEffectM1940) : 0.0f) == 0.0f ? Float.intBitsToFloat((int) (this.f3109 >> 32)) * (-fM1976) : Float.intBitsToFloat(i);
     }
 }

@@ -1,6 +1,6 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.dex.DexOptions;
 import com.android.dx.rop.code.BasicBlock;
 import com.android.dx.rop.code.BasicBlockList;
@@ -22,10 +22,10 @@ import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstInteger;
 import com.android.dx.util.Bits;
 import com.android.dx.util.IntList;
-import com.google.protobuf.C3682;
+import com.google.protobuf.C3683;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RopTranslator {
     private final BlockAddresses addresses;
@@ -40,7 +40,7 @@ public final class RopTranslator {
     private final int regCount;
     private final TranslationVisitor translationVisitor;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class LocalVariableAwareTranslationVisitor extends TranslationVisitor {
         private final LocalVariableInfo locals;
 
@@ -87,7 +87,7 @@ public final class RopTranslator {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class TranslationVisitor implements Insn.Visitor {
         private BasicBlock block;
         private CodeAddress lastAddress;
@@ -138,7 +138,7 @@ public final class RopTranslator {
             Constant constant = fillArrayDataInsn.getConstant();
             ArrayList<Constant> initValues = fillArrayDataInsn.getInitValues();
             if (fillArrayDataInsn.getOpcode().getBranchingness() != 1) {
-                C2632.m5294("shouldn't happen");
+                C2633.m5339("shouldn't happen");
                 return;
             }
             CodeAddress codeAddress = new CodeAddress(position);
@@ -160,7 +160,7 @@ public final class RopTranslator {
                 throw new RuntimeException("Expected BRANCH_THROW got " + opcode.getBranchingness());
             }
             if (!opcode.isCallLike()) {
-                C2632.m5294("Expected call-like operation");
+                C2633.m5339("Expected call-like operation");
             } else {
                 addOutput(this.lastAddress);
                 addOutput(new MultiCstInsn(dopDopFor, position, invokePolymorphicInsn.getSources(), new Constant[]{invokePolymorphicInsn.getPolymorphicMethod(), invokePolymorphicInsn.getCallSiteProto()}));
@@ -174,7 +174,7 @@ public final class RopTranslator {
             Rop opcode = plainCstInsn.getOpcode();
             int opcode2 = opcode.getOpcode();
             if (opcode.getBranchingness() != 1) {
-                C2632.m5294("shouldn't happen");
+                C2633.m5339("shouldn't happen");
                 return;
             }
             if (opcode2 != 3) {
@@ -206,7 +206,7 @@ public final class RopTranslator {
                 }
                 if (branchingness != 4) {
                     if (branchingness != 6) {
-                        C2632.m5294("shouldn't happen");
+                        C2633.m5339("shouldn't happen");
                         return;
                     }
                     simpleInsn = new SimpleInsn(dopDopFor, position, RopTranslator.getRegs(plainInsn));
@@ -226,7 +226,7 @@ public final class RopTranslator {
             int size2 = successors.size();
             int primarySuccessor = this.block.getPrimarySuccessor();
             if (size != size2 - 1 || primarySuccessor != successors.get(size)) {
-                C2632.m5294("shouldn't happen");
+                C2633.m5339("shouldn't happen");
                 return;
             }
             CodeAddress[] codeAddressArr = new CodeAddress[size];
@@ -262,7 +262,7 @@ public final class RopTranslator {
             RegisterSpec nextMoveResultPseudo = getNextMoveResultPseudo();
             RegisterSpecList regs = RopTranslator.getRegs(throwingCstInsn, nextMoveResultPseudo);
             if ((dopDopFor.hasResult() || opcode2.getOpcode() == 43) != (nextMoveResultPseudo != null)) {
-                C3682.m7938(throwingCstInsn, "Insn with result/move-result-pseudo mismatch ");
+                C3683.m7925(throwingCstInsn, "Insn with result/move-result-pseudo mismatch ");
                 return;
             }
             DalvInsn cstInsn = (opcode2.getOpcode() != 41 || dopDopFor.getOpcode() == 35) ? new CstInsn(dopDopFor, position, regs, constant) : new SimpleInsn(dopDopFor, position, regs);
@@ -278,12 +278,12 @@ public final class RopTranslator {
             SourcePosition position = throwingInsn.getPosition();
             Dop dopDopFor = RopToDop.dopFor(throwingInsn);
             if (throwingInsn.getOpcode().getBranchingness() != 6) {
-                C2632.m5294("shouldn't happen");
+                C2633.m5339("shouldn't happen");
                 return;
             }
             RegisterSpec nextMoveResultPseudo = getNextMoveResultPseudo();
             if (dopDopFor.hasResult() != (nextMoveResultPseudo != null)) {
-                C3682.m7938(throwingInsn, "Insn with result/move-result-pseudo mismatch");
+                C3683.m7925(throwingInsn, "Insn with result/move-result-pseudo mismatch");
             } else {
                 addOutput(this.lastAddress);
                 addOutput(new SimpleInsn(dopDopFor, position, RopTranslator.getRegs(throwingInsn, nextMoveResultPseudo)));
@@ -443,7 +443,7 @@ public final class RopTranslator {
         if (i3 == size) {
             this.order = iArr;
         } else {
-            C2632.m5294("shouldn't happen");
+            C2633.m5339("shouldn't happen");
         }
     }
 

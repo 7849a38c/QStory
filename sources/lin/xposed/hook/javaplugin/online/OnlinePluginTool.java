@@ -1,24 +1,23 @@
 package lin.xposed.hook.javaplugin.online;
 
 import androidx.compose.runtime.internal.C1245;
-import com.alibaba.fastjson2.InterfaceC2915;
+import com.alibaba.fastjson2.InterfaceC2916;
 import com.alibaba.fastjson2.JSONArray;
 import com.alibaba.fastjson2.JSONObject;
-import com.bumptech.glide.AbstractC3056;
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
 import java.io.File;
 import java.io.FileOutputStream;
-import p007.AbstractC6136;
-import p013.C6177;
-import p015.C6198;
-import p015.C6200;
-import p015.C6204;
+import p007.C6125;
+import p007.C6127;
+import p007.C6131;
+import p011.C6203;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class OnlinePluginTool {
-    public String url = AbstractC3056.m6668(-3937629014945170855L);
+    public String url = AbstractC8405.m13972(692);
 
     public void downloadScript(long j, File file) {
         BufferedOutputStream bufferedOutputStream;
@@ -29,14 +28,11 @@ public class OnlinePluginTool {
         if (!file.exists()) {
             file.createNewFile();
         }
-        C6200 c6200 = new C6200();
+        C6127 c6127 = new C6127();
         C1245 c1245 = new C1245(6);
-        StringBuilder sb = new StringBuilder();
-        AbstractC6136.m11531(sb, this.url, -3937628705707525543L);
-        sb.append(j);
-        c1245.m2141(sb.toString());
-        C6204 c6204M11615 = new C6177(c6200, new C6198(c1245)).m11615();
-        BufferedInputStream bufferedInputStream = new BufferedInputStream(c6204M11615.f17009.m11647());
+        c1245.m2151(this.url + AbstractC8405.m13972(694) + j);
+        C6131 c6131M11634 = new C6203(c6127, new C6125(c1245)).m11634();
+        BufferedInputStream bufferedInputStream = new BufferedInputStream(c6131M11634.f16770.m11518());
         try {
             bufferedOutputStream = new BufferedOutputStream(new FileOutputStream(file));
             try {
@@ -57,7 +53,7 @@ public class OnlinePluginTool {
                 bufferedOutputStream.flush();
                 bufferedOutputStream.close();
                 bufferedInputStream.close();
-                c6204M11615.close();
+                c6131M11634.close();
                 return;
             }
             bufferedOutputStream.write(bArr, 0, i);
@@ -67,15 +63,15 @@ public class OnlinePluginTool {
     }
 
     public JSONArray getOnlinePluginList(String str) {
-        C6200 c6200 = new C6200(new C6200().m11646());
+        C6127 c6127 = new C6127(new C6127().m11517());
         C1245 c1245 = new C1245(6);
-        c1245.m2141(this.url + AbstractC3056.m6668(-3937628843146479015L) + str);
-        c1245.m2148("GET", null);
-        c1245.m2156(AbstractC3056.m6668(-3937559419295106471L), AbstractC3056.m6668(-3937559311920924071L));
-        c1245.m2156(AbstractC3056.m6668(-3937559294741054887L), AbstractC3056.m6668(-3937559238906480039L));
-        C6204 c6204M11615 = new C6177(c6200, new C6198(c1245)).m11615();
-        JSONObject jSONObjectM6316 = InterfaceC2915.m6316(c6204M11615.f17009.m11648());
-        c6204M11615.close();
-        return jSONObjectM6316.getJSONArray(AbstractC3056.m6668(-3937589565670557095L));
+        c1245.m2151(this.url + AbstractC8405.m13972(693) + str);
+        c1245.m2158("GET", null);
+        c1245.m2166(AbstractC8405.m13973("喵喵呜呜喵喵呜喵~喵喵喵呜喵呜呜喵~喵喵喵呜呜喵喵呜~喵喵喵喵呜呜喵呜~喵喵喵呜喵呜喵呜~喵喵喵呜呜喵喵喵"), AbstractC8405.m13973("喵呜喵呜呜喵喵呜~喵呜喵呜呜喵呜喵~喵呜喵呜喵喵喵喵"));
+        c1245.m2166(AbstractC8405.m13972(27), AbstractC8405.m13972(28));
+        C6131 c6131M11634 = new C6203(c6127, new C6125(c1245)).m11634();
+        JSONObject jSONObjectM6374 = InterfaceC2916.m6374(c6131M11634.f16770.m11519());
+        c6131M11634.close();
+        return jSONObjectM6374.getJSONArray(AbstractC8405.m13973("喵喵喵呜喵呜呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜呜呜喵~喵喵喵喵呜喵喵呜"));
     }
 }

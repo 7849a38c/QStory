@@ -2,21 +2,21 @@ package kotlin.reflect.jvm.internal.impl.renderer;
 
 import java.util.ArrayList;
 import java.util.Set;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.AbstractC4346;
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
+import kotlin.collections.AbstractC4344;
+import kotlin.collections.AbstractC4347;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class DescriptorRendererModifier {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ DescriptorRendererModifier[] $VALUES;
     public static final Set<DescriptorRendererModifier> ALL;
     public static final Set<DescriptorRendererModifier> ALL_EXCEPT_ANNOTATIONS;
-    public static final C4744 Companion;
+    public static final C4745 Companion;
     private final boolean includeByDefault;
     public static final DescriptorRendererModifier VISIBILITY = new DescriptorRendererModifier("VISIBILITY", 0, true);
     public static final DescriptorRendererModifier MODALITY = new DescriptorRendererModifier("MODALITY", 1, true);
@@ -40,8 +40,8 @@ public final class DescriptorRendererModifier {
     static {
         DescriptorRendererModifier[] descriptorRendererModifierArr$values = $values();
         $VALUES = descriptorRendererModifierArr$values;
-        $ENTRIES = AbstractC4363.m8876(descriptorRendererModifierArr$values);
-        Companion = new C4744();
+        $ENTRIES = AbstractC4364.m8866(descriptorRendererModifierArr$values);
+        Companion = new C4745();
         DescriptorRendererModifier[] descriptorRendererModifierArrValues = values();
         ArrayList arrayList = new ArrayList();
         for (DescriptorRendererModifier descriptorRendererModifier : descriptorRendererModifierArrValues) {
@@ -49,8 +49,8 @@ public final class DescriptorRendererModifier {
                 arrayList.add(descriptorRendererModifier);
             }
         }
-        ALL_EXCEPT_ANNOTATIONS = AbstractC4343.m8800(arrayList);
-        ALL = AbstractC4346.m8852(values());
+        ALL_EXCEPT_ANNOTATIONS = AbstractC4344.m8788(arrayList);
+        ALL = AbstractC4347.m8845(values());
     }
 
     private DescriptorRendererModifier(String str, int i, boolean z) {

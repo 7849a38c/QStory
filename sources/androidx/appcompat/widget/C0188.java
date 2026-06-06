@@ -5,16 +5,16 @@ import android.animation.AnimatorListenerAdapter;
 import android.content.res.ColorStateList;
 import android.view.View;
 import androidx.core.view.InterfaceC2283;
-import com.google.android.material.checkbox.C3106;
-import com.google.android.material.checkbox.C3110;
+import com.google.android.material.checkbox.C3107;
+import com.google.android.material.checkbox.C3111;
 import com.google.android.material.focus.FocusRingDrawable;
-import com.google.android.material.textfield.C3198;
+import com.google.android.material.textfield.C3199;
 import java.util.ArrayList;
-import p128.AbstractC7482;
-import p129.C7485;
+import p128.AbstractC7483;
+import p129.C7486;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0188 extends AnimatorListenerAdapter {
 
@@ -40,12 +40,12 @@ public final class C0188 extends AnimatorListenerAdapter {
                 actionBarOverlayLayout.f433 = false;
                 break;
             case 1:
-                ((InterfaceC2283) obj).mo607();
+                ((InterfaceC2283) obj).mo608();
                 break;
             case 5:
                 super.onAnimationCancel(animator);
                 FocusRingDrawable focusRingDrawable = (FocusRingDrawable) obj;
-                focusRingDrawable.f10394 = 1.0f;
+                focusRingDrawable.f10399 = 1.0f;
                 focusRingDrawable.invalidateSelf();
                 break;
             default:
@@ -65,25 +65,25 @@ public final class C0188 extends AnimatorListenerAdapter {
                 actionBarOverlayLayout.f433 = false;
                 break;
             case 1:
-                ((InterfaceC2283) obj).mo323();
+                ((InterfaceC2283) obj).mo324();
                 break;
             case 2:
-                C3198 c3198 = (C3198) obj;
-                c3198.m7268();
-                c3198.f10785.start();
+                C3199 c3199 = (C3199) obj;
+                c3199.m7255();
+                c3199.f10790.start();
                 break;
             case 3:
-                ((AbstractC7482) obj).m12685();
+                ((AbstractC7483) obj).m12714();
                 animator.removeListener(this);
                 break;
             case 4:
-                C7485 c7485 = (C7485) obj;
-                ArrayList arrayList = new ArrayList(c7485.f20282);
+                C7486 c7486 = (C7486) obj;
+                ArrayList arrayList = new ArrayList(c7486.f20277);
                 int size = arrayList.size();
                 for (int i2 = 0; i2 < size; i2++) {
-                    ColorStateList colorStateList = ((C3110) arrayList.get(i2)).f10205.f10188;
+                    ColorStateList colorStateList = ((C3111) arrayList.get(i2)).f10210.f10193;
                     if (colorStateList != null) {
-                        c7485.setTintList(colorStateList);
+                        c7486.setTintList(colorStateList);
                     }
                 }
                 break;
@@ -99,17 +99,17 @@ public final class C0188 extends AnimatorListenerAdapter {
         Object obj = this.f740;
         switch (i) {
             case 1:
-                ((InterfaceC2283) obj).mo324();
+                ((InterfaceC2283) obj).mo325();
                 break;
             case 4:
-                C7485 c7485 = (C7485) obj;
-                ArrayList arrayList = new ArrayList(c7485.f20282);
+                C7486 c7486 = (C7486) obj;
+                ArrayList arrayList = new ArrayList(c7486.f20277);
                 int size = arrayList.size();
                 for (int i2 = 0; i2 < size; i2++) {
-                    C3106 c3106 = ((C3110) arrayList.get(i2)).f10205;
-                    ColorStateList colorStateList = c3106.f10188;
+                    C3107 c3107 = ((C3111) arrayList.get(i2)).f10210;
+                    ColorStateList colorStateList = c3107.f10193;
                     if (colorStateList != null) {
-                        c7485.setTint(colorStateList.getColorForState(c3106.f10196, colorStateList.getDefaultColor()));
+                        c7486.setTint(colorStateList.getColorForState(c3107.f10201, colorStateList.getDefaultColor()));
                     }
                 }
                 break;

@@ -1,6 +1,6 @@
 package com.esotericsoftware.asm;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.attrib.AttBootstrapMethods;
 import com.android.dx.cf.attrib.AttDeprecated;
 import com.android.dx.cf.attrib.AttEnclosingMethod;
@@ -162,7 +162,7 @@ public class ClassWriter extends ClassVisitor {
                 return a(type.getInternalName());
             }
             String descriptor = type.getDescriptor();
-            return sort == 11 ? m6905c(descriptor) : a(descriptor);
+            return sort == 11 ? m6892c(descriptor) : a(descriptor);
         }
         if (obj instanceof Handle) {
             Handle handle = (Handle) obj;
@@ -221,7 +221,7 @@ public class ClassWriter extends ClassVisitor {
     }
 
     public int newMethodType(String str) {
-        return m6905c(str).a;
+        return m6892c(str).a;
     }
 
     public int newNameType(String str, String str2) {
@@ -252,7 +252,7 @@ public class ClassWriter extends ClassVisitor {
         int i2;
         ByteVector byteVector;
         if (this.c > 65535) {
-            C2632.m5294("Class file too large!");
+            C2633.m5339("Class file too large!");
             return null;
         }
         int iA = (this.o * 2) + 24;
@@ -586,7 +586,7 @@ public class ClassWriter extends ClassVisitor {
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public Item m6905c(String str) {
+    public Item m6892c(String str) {
         this.h.a(16, str, null, null);
         Item itemA = a(this.h);
         if (itemA != null) {

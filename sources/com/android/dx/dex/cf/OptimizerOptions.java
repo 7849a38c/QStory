@@ -2,7 +2,7 @@ package com.android.dx.dex.cf;
 
 import androidx.activity.AbstractC0053;
 import androidx.collection.C0276;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RopMethod;
 import com.android.dx.rop.code.TranslationAdvice;
 import com.android.dx.ssa.Optimizer;
@@ -12,7 +12,7 @@ import java.io.IOException;
 import java.util.EnumSet;
 import java.util.HashSet;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class OptimizerOptions {
     private HashSet<String> dontOptimizeList;
@@ -33,7 +33,7 @@ public class OptimizerOptions {
                 hashSet.add(line);
             }
         } catch (IOException e) {
-            C0276.m847(AbstractC0053.m152("Error with optimize list: ", str), e);
+            C0276.m848(AbstractC0053.m157("Error with optimize list: ", str), e);
             return null;
         }
     }
@@ -52,7 +52,7 @@ public class OptimizerOptions {
             return;
         }
         if (str != null && str2 != null) {
-            C2632.m5294("optimize and don't optimize lists  are mutually exclusive.");
+            C2633.m5339("optimize and don't optimize lists  are mutually exclusive.");
             return;
         }
         if (str != null) {

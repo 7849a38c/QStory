@@ -1,91 +1,55 @@
 package kotlin.reflect.jvm.internal;
 
-import io.ktor.util.C4210;
-import java.lang.reflect.GenericArrayType;
-import java.lang.reflect.ParameterizedType;
-import java.lang.reflect.Type;
-import java.lang.reflect.WildcardType;
+import java.util.ArrayList;
 import java.util.List;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.LazyThreadSafetyMode;
-import kotlin.collections.AbstractC4346;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4473;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
-import kotlin.reflect.jvm.internal.types.AbstractC4925;
-import p052.InterfaceC6542;
+import kotlin.collections.AbstractC4345;
+import kotlin.reflect.InterfaceC5087;
+import kotlin.reflect.KVariance;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4463;
+import p052.InterfaceC6543;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5033 implements InterfaceC6542 {
+public final class C5033 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final int f14513;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final Object f14514;
+    public final AbstractC5024 f14513;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f14515;
+    public final /* synthetic */ int f14514;
 
-    public /* synthetic */ C5033(Object obj, int i, int i2) {
-        this.f14515 = i2;
-        this.f14514 = obj;
-        this.f14513 = i;
+    public /* synthetic */ C5033(AbstractC5024 abstractC5024, int i) {
+        this.f14514 = i;
+        this.f14513 = abstractC5024;
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public final Object invoke() {
-        int i = this.f14515;
-        int i2 = this.f14513;
-        Object obj = this.f14514;
+        int i = this.f14514;
+        AbstractC5024 abstractC5024 = this.f14513;
         switch (i) {
             case 0:
-                AbstractC4925 abstractC4925 = (AbstractC4925) ((InterfaceC6542) obj).invoke();
-                InterfaceC5183 interfaceC5183M10211 = AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C5011(abstractC4925, 2));
-                C5073 c5073 = abstractC4925.f14261;
-                Type type = c5073 != null ? (Type) c5073.invoke() : null;
-                if (type instanceof Class) {
-                    Class cls = (Class) type;
-                    Class<?> componentType = cls.isArray() ? cls.getComponentType() : Object.class;
-                    componentType.getClass();
-                    return componentType;
-                }
-                if (type instanceof GenericArrayType) {
-                    if (i2 != 0) {
-                        C4210.m8605(abstractC4925, "Array type has been queried for a non-0th argument: ");
-                        return null;
-                    }
-                    Type genericComponentType = ((GenericArrayType) type).getGenericComponentType();
-                    genericComponentType.getClass();
-                    return genericComponentType;
-                }
-                if (!(type instanceof ParameterizedType)) {
-                    C4210.m8605(abstractC4925, "Non-generic type has been queried for arguments: ");
-                    return null;
-                }
-                Type type2 = (Type) ((List) interfaceC5183M10211.getValue()).get(i2);
-                if (!(type2 instanceof WildcardType)) {
-                    return type2;
-                }
-                WildcardType wildcardType = (WildcardType) type2;
-                Type[] lowerBounds = wildcardType.getLowerBounds();
-                lowerBounds.getClass();
-                Type type3 = (Type) AbstractC4346.m8848(lowerBounds);
-                if (type3 == null) {
-                    Type[] upperBounds = wildcardType.getUpperBounds();
-                    upperBounds.getClass();
-                    type3 = (Type) AbstractC4346.m8849(upperBounds);
-                }
-                Type type4 = type3;
-                type4.getClass();
-                return type4;
+                return AbstractC5067.m10063(abstractC5024.mo9942());
             case 1:
-                return (InterfaceC4473) ((List) obj).get(i2);
+                return abstractC5024.m9991(true);
+            case 2:
+                return AbstractC5062.m10042(abstractC5024) ? abstractC5024.m9991(false) : abstractC5024.mo9961();
+            case 3:
+                InterfaceC5087 interfaceC5087 = abstractC5024.f14489.f14580.m9928(abstractC5024.mo9944(), KVariance.INVARIANT).f14637;
+                if (interfaceC5087 != null) {
+                    return interfaceC5087;
+                }
+                AbstractC5057.m10003(abstractC5024.getName());
+                throw null;
             default:
-                Object obj2 = ((InterfaceC4479) obj).mo9045().get(i2);
-                obj2.getClass();
-                return (InterfaceC4473) obj2;
+                List<InterfaceC4463> typeParameters = abstractC5024.mo9942().getTypeParameters();
+                typeParameters.getClass();
+                ArrayList arrayList = new ArrayList(AbstractC4345.m8822(typeParameters, 10));
+                for (InterfaceC4463 interfaceC4463 : typeParameters) {
+                    interfaceC4463.getClass();
+                    arrayList.add(new C4989(abstractC5024, interfaceC4463, abstractC5024.f14489.f14580));
+                }
+                return arrayList;
         }
     }
 }

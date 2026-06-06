@@ -8,7 +8,7 @@ import android.widget.SeekBar;
 import com.davemorrissey.labs.subscaleview.R;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0125 extends SeekBar {
 
@@ -17,10 +17,10 @@ public final class C0125 extends SeekBar {
 
     public C0125(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.seekBarStyle);
-        AbstractC0152.m606(getContext(), this);
+        AbstractC0152.m607(getContext(), this);
         C0124 c0124 = new C0124(this);
         this.f557 = c0124;
-        c0124.mo530(attributeSet, R.attr.seekBarStyle);
+        c0124.mo531(attributeSet, R.attr.seekBarStyle);
     }
 
     @Override // android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
@@ -46,6 +46,6 @@ public final class C0125 extends SeekBar {
     @Override // android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
     public final synchronized void onDraw(Canvas canvas) {
         super.onDraw(canvas);
-        this.f557.m531(canvas);
+        this.f557.m532(canvas);
     }
 }

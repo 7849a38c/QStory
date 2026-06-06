@@ -1,31 +1,31 @@
 package kotlin.reflect.jvm.internal.impl.km;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4557 extends AbstractC4555 {
+public final class C4557 extends AbstractC4556 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final byte f13305;
+    public final long f13308;
 
-    public C4557(byte b) {
-        this.f13305 = b;
+    public C4557(long j) {
+        this.f13308 = j;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof C4557) && this.f13305 == ((C4557) obj).f13305;
+        return (obj instanceof C4557) && this.f13308 == ((C4557) obj).f13308;
     }
 
     public final int hashCode() {
-        return Byte.hashCode(this.f13305);
+        return Long.hashCode(this.f13308);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.km.AbstractC4555
+    @Override // kotlin.reflect.jvm.internal.impl.km.AbstractC4556
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo9144() {
-        return Byte.valueOf(this.f13305);
+    public final Object mo9134() {
+        return Long.valueOf(this.f13308);
     }
 }

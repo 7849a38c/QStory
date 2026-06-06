@@ -1,62 +1,58 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.C2894;
-import com.alibaba.fastjson2.JSONWriter$Feature;
-import java.util.List;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.C2942;
+import com.alibaba.fastjson2.util.AbstractC2854;
+import java.lang.reflect.Field;
+import p144.C7547;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8434 extends AbstractC8443 {
-    @Override // p291.AbstractC8502
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final void mo13979(AbstractC2896 abstractC2896, Object obj) {
-        String strM6041;
-        List list = (List) mo13976(obj);
-        if (list == null) {
-            abstractC2896.mo5922();
-            return;
+public final class C8434 extends AbstractC8500 {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C8434(String str, int i, long j, String str2, String str3, Field field) {
+        Class cls = Short.TYPE;
+        super(str, i, j, str2, null, str3, cls, cls, field, null, 0);
+    }
+
+    @Override // p291.AbstractC8494
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final Object mo13995(Object obj) {
+        return Short.valueOf(m14009(obj));
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final short m14009(Object obj) {
+        String str = this.f23618;
+        if (obj == null) {
+            C2942.m6404(str, "field.get error, ");
+            return (short) 0;
         }
-        boolean zM6028 = abstractC2896.m6028();
-        if (zM6028 && (strM6041 = abstractC2896.m6041(list, this.f23627)) != null) {
-            abstractC2896.mo5975(strM6041);
-            abstractC2896.m6037(list);
-        } else {
-            m13992(abstractC2896, list);
-            if (zM6028) {
-                abstractC2896.m6037(list);
-            }
+        try {
+            long j = this.f23602;
+            return j != -1 ? AbstractC2854.f8921.getShort(obj, j) : this.f23613.getShort(obj);
+        } catch (IllegalAccessException e) {
+            e = e;
+            C7547.m12775("field.get error, ", str, e);
+            return (short) 0;
+        } catch (IllegalArgumentException e2) {
+            e = e2;
+            C7547.m12775("field.get error, ", str, e);
+            return (short) 0;
         }
     }
 
-    @Override // p291.AbstractC8502
+    @Override // p291.AbstractC8500, p291.AbstractC8494
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
+    public final void mo13998(AbstractC2897 abstractC2897, Object obj) {
+        abstractC2897.mo5973(m14009(obj));
+    }
+
+    @Override // p291.AbstractC8500, p291.AbstractC8494
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final boolean mo13980(AbstractC2896 abstractC2896, Object obj) {
-        List list = (List) mo13976(obj);
-        C2894 c2894 = abstractC2896.f9176;
-        if (list == null) {
-            long j = this.f23620 | c2894.f9151;
-            if (((JSONWriter$Feature.WriteNulls.mask | JSONWriter$Feature.NullAsDefaultValue.mask | JSONWriter$Feature.WriteNullListAsEmpty.mask) & j) == 0) {
-                return false;
-            }
-            m14059(abstractC2896);
-            abstractC2896.mo5993(j);
-            return true;
-        }
-        String strM6042 = abstractC2896.m6042(this, list);
-        if (strM6042 != null) {
-            m14059(abstractC2896);
-            abstractC2896.mo5975(strM6042);
-            abstractC2896.m6037(list);
-            return true;
-        }
-        if (this.f23355 == String.class) {
-            m13993(abstractC2896, list);
-        } else {
-            m13995(abstractC2896, list);
-        }
-        abstractC2896.m6037(list);
+    public final boolean mo13999(AbstractC2897 abstractC2897, Object obj) {
+        m14082(abstractC2897, m14009(obj));
         return true;
     }
 }

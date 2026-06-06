@@ -7,11 +7,10 @@ import java.lang.reflect.Array;
 import java.util.Iterator;
 import java.util.WeakHashMap;
 import java.util.regex.Pattern;
-import p281.C8371;
 import p281.C8372;
-import p383.AbstractC9032;
+import p281.C8373;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class Name implements Serializable {
     private static String FINISHED;
@@ -31,7 +30,7 @@ class Name implements Serializable {
     }
 
     public static void clearParts() {
-        WeakHashMap weakHashMap = C2620.f7855;
+        WeakHashMap weakHashMap = C2621.f7857;
         synchronized (weakHashMap) {
             weakHashMap.clear();
         }
@@ -39,7 +38,7 @@ class Name implements Serializable {
 
     private Object completeRound(String str, String str2, Object obj) {
         if (obj == null) {
-            C2632.m5297(AbstractC0053.m152("lastEvalName = ", str));
+            C2633.m5342(AbstractC0053.m157("lastEvalName = ", str));
             return null;
         }
         this.lastEvalName = str;
@@ -73,7 +72,7 @@ class Name implements Serializable {
                 return name.completeRound(strPrefix, suffix(name.evalName), objResolveThisFieldReference2);
             }
         }
-        Object objM5408 = null;
+        Object objM5453 = null;
         if (name.evalBaseObject == null) {
             Interpreter.debug("trying class: ", name.evalName);
             int i = 1;
@@ -84,14 +83,14 @@ class Name implements Serializable {
             }
             String str = name.evalName;
             if (cls != null) {
-                return name.completeRound(strPrefix2, suffix(str, countParts(str) - i), new C2645(cls));
+                return name.completeRound(strPrefix2, suffix(str, countParts(str) - i), new C2646(cls));
             }
             Interpreter.debug("not a class, trying var prefix ", str);
         }
         Object obj2 = name.evalBaseObject;
         if ((obj2 == null || (obj2 instanceof This)) && !z && z2) {
             NameSpace nameSpace = obj2 == null ? name.namespace : ((This) obj2).namespace;
-            This r9 = new NameSpace(nameSpace, AbstractC0053.m152("auto: ", strPrefix)).getThis(interpreter2);
+            This r9 = new NameSpace(nameSpace, AbstractC0053.m157("auto: ", strPrefix)).getThis(interpreter2);
             nameSpace.setVariable(strPrefix, r9, false, name.evalBaseObject == null);
             return name.completeRound(strPrefix, suffix(name.evalName), r9);
         }
@@ -110,22 +109,22 @@ class Name implements Serializable {
         if (obj2 instanceof Primitive) {
             throw new UtilEvalError("Can't treat primitive like an object. Error while evaluating: " + name.value);
         }
-        if (!(obj2 instanceof C2645)) {
+        if (!(obj2 instanceof C2646)) {
             if (z) {
-                throw new UtilEvalError(AbstractC0053.m146(new StringBuilder(), name.value, " does not resolve to a class name."));
+                throw new UtilEvalError(AbstractC0053.m151(new StringBuilder(), name.value, " does not resolve to a class name."));
             }
             String strPrefix3 = prefix(name.evalName, 1);
-            Interpreter.mainSecurityGuard.m13858();
+            Interpreter.mainSecurityGuard.m13875();
             if (strPrefix3.equals("length") && name.evalBaseObject.getClass().isArray()) {
                 return name.completeRound(strPrefix3, suffix(name.evalName), new Primitive(Array.getLength(name.evalBaseObject)));
             }
             try {
-                return name.completeRound(strPrefix3, suffix(name.evalName), AbstractC2666.m5410(name.evalBaseObject, strPrefix3));
+                return name.completeRound(strPrefix3, suffix(name.evalName), AbstractC2667.m5455(name.evalBaseObject, strPrefix3));
             } catch (ReflectError unused) {
-                return name.completeRound(strPrefix3, suffix(name.evalName), AbstractC2666.m5408(name.evalBaseObject, strPrefix3));
+                return name.completeRound(strPrefix3, suffix(name.evalName), AbstractC2667.m5453(name.evalBaseObject, strPrefix3));
             }
         }
-        Class<?> cls2 = ((C2645) obj2).f7917;
+        Class<?> cls2 = ((C2646) obj2).f7919;
         String strPrefix4 = prefix(name.evalName, 1);
         if (strPrefix4.equals("this")) {
             for (NameSpace parent = name.namespace; parent != null; parent = parent.getParent()) {
@@ -134,35 +133,35 @@ class Name implements Serializable {
                     return name.completeRound(strPrefix4, suffix(name.evalName), parent.classInstance);
                 }
             }
-            throw new UtilEvalError(AbstractC9032.m14590(cls2, "Can't find enclosing 'this' instance of class: "));
+            throw new UtilEvalError(AbstractC0053.m154(cls2, "Can't find enclosing 'this' instance of class: "));
         }
-        Interpreter.mainSecurityGuard.m13857(cls2, strPrefix4);
+        Interpreter.mainSecurityGuard.m13874(cls2, strPrefix4);
         try {
             Interpreter.debug("Name call to getStaticFieldValue, class: ", cls2, ", field:", strPrefix4);
-            objM5408 = AbstractC2666.m5413(strPrefix4, cls2, null, true);
+            objM5453 = AbstractC2667.m5458(strPrefix4, cls2, null, true);
         } catch (ReflectError e) {
             Interpreter.debug("field reflect error: ", e);
         }
-        if (objM5408 == null) {
+        if (objM5453 == null) {
             Class<?> cls3 = name.namespace.getClass(cls2.getName() + "$" + strPrefix4);
-            if (name.namespace.classInstance == null && AbstractC2666.m5387(cls3) && !AbstractC2666.m5412(cls3).hasModifier("static")) {
+            if (name.namespace.classInstance == null && AbstractC2667.m5432(cls3) && !AbstractC2667.m5457(cls3).hasModifier("static")) {
                 throw new UtilEvalError("an enclosing instance that contains " + cls2.getName() + "." + strPrefix4 + " is required");
             }
             if (cls3 != null) {
-                objM5408 = new C2645(cls3);
+                objM5453 = new C2646(cls3);
             }
         }
-        if (objM5408 == null) {
-            objM5408 = AbstractC2666.m5408(cls2, strPrefix4);
+        if (objM5453 == null) {
+            objM5453 = AbstractC2667.m5453(cls2, strPrefix4);
         }
-        return name.completeRound(strPrefix4, suffix(name.evalName), objM5408);
+        return name.completeRound(strPrefix4, suffix(name.evalName), objM5453);
     }
 
     public static int countParts(String str) {
         if (str == null) {
             return 0;
         }
-        return C2620.m5253(str).f7856;
+        return C2621.m5298(str).f7858;
     }
 
     public static NameSpace getClassNameSpace(NameSpace nameSpace) {
@@ -178,9 +177,9 @@ class Name implements Serializable {
         return null;
     }
 
-    private Object invokeLocalMethod(Interpreter interpreter, Object[] objArr, CallStack callStack, InterfaceC2618 interfaceC2618) throws EvalError {
+    private Object invokeLocalMethod(Interpreter interpreter, Object[] objArr, CallStack callStack, InterfaceC2619 interfaceC2619) throws EvalError {
         CallStack callStack2;
-        InterfaceC2618 interfaceC26182;
+        InterfaceC2619 interfaceC26192;
         UtilEvalError utilEvalError;
         Name name;
         Interpreter interpreter2;
@@ -189,24 +188,24 @@ class Name implements Serializable {
         Interpreter.debug("invokeLocalMethod: ", this.value);
         BshMethod extensionMethod = null;
         if (interpreter == null) {
-            C2632.m5297("invokeLocalMethod: interpreter = null");
+            C2633.m5342("invokeLocalMethod: interpreter = null");
             return null;
         }
         String str = this.value;
-        Class<?>[] clsArrM5351 = AbstractC2661.m5351(objArr);
+        Class<?>[] clsArrM5396 = AbstractC2662.m5396(objArr);
         try {
-            C8371 c8371 = Interpreter.mainSecurityGuard;
-            c8371.getClass();
+            C8372 c8372 = Interpreter.mainSecurityGuard;
+            c8372.getClass();
             Primitive.unwrap(objArr);
-            Iterator it = c8371.f23118.iterator();
+            Iterator it = c8372.f23117.iterator();
             while (it.hasNext()) {
                 try {
-                    ((C8372) it.next()).getClass();
+                    ((C8373) it.next()).getClass();
                 } catch (UtilEvalError e) {
                     utilEvalError = e;
                     callStack2 = callStack;
-                    interfaceC26182 = interfaceC2618;
-                    throw utilEvalError.toEvalError(interfaceC26182, callStack2);
+                    interfaceC26192 = interfaceC2619;
+                    throw utilEvalError.toEvalError(interfaceC26192, callStack2);
                 }
             }
             try {
@@ -236,26 +235,26 @@ class Name implements Serializable {
             if (obj != null) {
                 try {
                     if (obj != Primitive.NULL && obj != Primitive.VOID) {
-                        extensionMethod = name.namespace.getExtensionMethod(AbstractC2661.m5350(obj, false), str, clsArrM5351);
+                        extensionMethod = name.namespace.getExtensionMethod(AbstractC2662.m5395(obj, false), str, clsArrM5396);
                     }
                 } catch (UtilEvalError e2) {
-                    throw e2.toEvalError("Local method invocation", interfaceC2618, callStack3);
+                    throw e2.toEvalError("Local method invocation", interfaceC2619, callStack3);
                 }
             }
             if (extensionMethod == null) {
-                extensionMethod = name.namespace.getMethod(str, clsArrM5351, false, false);
+                extensionMethod = name.namespace.getMethod(str, clsArrM5396, false, false);
             }
             NameSpace nameSpace = name.namespace;
             if (extensionMethod == null) {
-                return nameSpace.invokeCommand(str, objArr, interpreter2, callStack3, interfaceC2618);
+                return nameSpace.invokeCommand(str, objArr, interpreter2, callStack3, interfaceC2619);
             }
             if (!nameSpace.isMethod && !extensionMethod.isScriptedObject && nameSpace.isChildOf(extensionMethod.declaringNameSpace) && !name.namespace.getParent().isClass && !noOverride.matcher(extensionMethod.getName()).matches()) {
                 z = true;
             }
-            return extensionMethod.invoke(objArr, interpreter2, callStack3, interfaceC2618, z, obj);
+            return extensionMethod.invoke(objArr, interpreter2, callStack3, interfaceC2619, z, obj);
         } catch (UtilEvalError e3) {
             callStack2 = callStack;
-            interfaceC26182 = interfaceC2618;
+            interfaceC26192 = interfaceC2619;
             utilEvalError = e3;
         }
     }
@@ -268,13 +267,13 @@ class Name implements Serializable {
         if (str == null) {
             return null;
         }
-        C2620 c2620M5253 = C2620.m5253(str);
-        String[] strArr = c2620M5253.f7859;
-        if (1 > i || c2620M5253.f7856 < i) {
+        C2621 c2621M5298 = C2621.m5298(str);
+        String[] strArr = c2621M5298.f7861;
+        if (1 > i || c2621M5298.f7858 < i) {
             return null;
         }
         if (strArr[i] == null) {
-            strArr[i] = String.join(".", c2620M5253.f7857.subList(0, i));
+            strArr[i] = String.join(".", c2621M5298.f7859.subList(0, i));
         }
         return strArr[i];
     }
@@ -290,47 +289,47 @@ class Name implements Serializable {
         if (str == null) {
             return null;
         }
-        C2620 c2620M5253 = C2620.m5253(str);
-        String[] strArr = c2620M5253.f7858;
-        if (1 > i || (i2 = c2620M5253.f7856) < i) {
+        C2621 c2621M5298 = C2621.m5298(str);
+        String[] strArr = c2621M5298.f7860;
+        if (1 > i || (i2 = c2621M5298.f7858) < i) {
             return null;
         }
         if (strArr[i] == null) {
-            strArr[i] = String.join(".", c2620M5253.f7857.subList(i2 - i, i2));
+            strArr[i] = String.join(".", c2621M5298.f7859.subList(i2 - i, i2));
         }
         return strArr[i];
     }
 
-    public Object invokeMethod(Interpreter interpreter, Object[] objArr, CallStack callStack, InterfaceC2618 interfaceC2618) throws UtilEvalError {
-        NameSpace nameSpaceM5399;
+    public Object invokeMethod(Interpreter interpreter, Object[] objArr, CallStack callStack, InterfaceC2619 interfaceC2619) throws UtilEvalError {
+        NameSpace nameSpaceM5444;
         BshMethod method;
         String strSuffix = suffix(this.value, 1);
-        C2659 classManager = interpreter.getClassManager();
+        C2660 classManager = interpreter.getClassManager();
         NameSpace pVar = callStack.top();
         Class<?> cls = this.classOfStaticMethod;
         if (cls != null) {
-            Interpreter.mainSecurityGuard.m13855(cls, strSuffix, objArr);
-            return AbstractC2666.m5388(classManager, this.classOfStaticMethod, strSuffix, objArr, interfaceC2618);
+            Interpreter.mainSecurityGuard.m13872(cls, strSuffix, objArr);
+            return AbstractC2667.m5433(classManager, this.classOfStaticMethod, strSuffix, objArr, interfaceC2619);
         }
         if (!isCompound(this.value)) {
-            return invokeLocalMethod(interpreter, objArr, callStack, interfaceC2618);
+            return invokeLocalMethod(interpreter, objArr, callStack, interfaceC2619);
         }
         String strPrefix = prefix(this.value);
         if (strPrefix.equals("super") && countParts(this.value) == 2) {
             NameSpace nameSpace = pVar.getThis(interpreter).getNameSpace();
-            nameSpace.setNode(interfaceC2618);
+            nameSpace.setNode(interfaceC2619);
             NameSpace classNameSpace = getClassNameSpace(nameSpace);
             if (classNameSpace != null) {
                 Object classInstance = classNameSpace.getClassInstance();
                 Class<?> cls2 = classNameSpace.classStatic;
-                Interpreter.mainSecurityGuard.m13856(classInstance, strSuffix, objArr);
-                if (C2652.f7942 == null) {
-                    C2652.f7942 = new C2652();
+                Interpreter.mainSecurityGuard.m13873(classInstance, strSuffix, objArr);
+                if (C2653.f7944 == null) {
+                    C2653.f7944 = new C2653();
                 }
-                C2652.f7942.getClass();
+                C2653.f7944.getClass();
                 Class<? super Object> superclass = cls2.getSuperclass();
-                AbstractC2624 abstractC2624M5392 = AbstractC2666.m5392(classInstance.getClass(), This.Keys.BSHSUPER + superclass.getSimpleName() + strSuffix, AbstractC2661.m5351(objArr), false);
-                return abstractC2624M5392 != null ? abstractC2624M5392.mo5272(classInstance, objArr) : AbstractC2666.m5383(classManager, superclass, classInstance, strSuffix, objArr, false).mo5272(classInstance, objArr);
+                AbstractC2625 abstractC2625M5437 = AbstractC2667.m5437(classInstance.getClass(), This.Keys.BSHSUPER + superclass.getSimpleName() + strSuffix, AbstractC2662.m5396(objArr), false);
+                return abstractC2625M5437 != null ? abstractC2625M5437.mo5317(classInstance, objArr) : AbstractC2667.m5428(classManager, superclass, classInstance, strSuffix, objArr, false).mo5317(classInstance, objArr);
             }
         }
         Name nameResolver = pVar.getNameResolver(strPrefix);
@@ -338,21 +337,21 @@ class Name implements Serializable {
         if (object == Primitive.VOID) {
             throw new UtilEvalError("Attempt to resolve method: " + strSuffix + "() on undefined variable or class name: " + nameResolver);
         }
-        if (object instanceof C2645) {
+        if (object instanceof C2646) {
             Interpreter.debug("invokeMethod: trying static - ", nameResolver);
-            Class<?> cls3 = ((C2645) object).f7917;
+            Class<?> cls3 = ((C2646) object).f7919;
             this.classOfStaticMethod = cls3;
-            Interpreter.mainSecurityGuard.m13855(cls3, strSuffix, objArr);
-            return AbstractC2666.m5388(classManager, cls3, strSuffix, objArr, interfaceC2618);
+            Interpreter.mainSecurityGuard.m13872(cls3, strSuffix, objArr);
+            return AbstractC2667.m5433(classManager, cls3, strSuffix, objArr, interfaceC2619);
         }
         if ((object instanceof Primitive) && object == Primitive.NULL) {
             throw new UtilTargetError(new NullPointerException("Null Pointer in Method Invocation of " + strSuffix + "() on variable: " + nameResolver));
         }
-        if (object.getClass().isEnum() && (nameSpaceM5399 = AbstractC2666.m5399(object)) != null && (method = nameSpaceM5399.getMethod(strSuffix, AbstractC2661.m5351(objArr), true)) != null) {
-            return method.invoke(objArr, interpreter, callStack, interfaceC2618);
+        if (object.getClass().isEnum() && (nameSpaceM5444 = AbstractC2667.m5444(object)) != null && (method = nameSpaceM5444.getMethod(strSuffix, AbstractC2662.m5396(objArr), true)) != null) {
+            return method.invoke(objArr, interpreter, callStack, interfaceC2619);
         }
-        Interpreter.mainSecurityGuard.m13856(object, strSuffix, objArr);
-        return AbstractC2666.m5402(object, strSuffix, objArr, interpreter, callStack, interfaceC2618);
+        Interpreter.mainSecurityGuard.m13873(object, strSuffix, objArr);
+        return AbstractC2667.m5447(object, strSuffix, objArr, interpreter, callStack, interfaceC2619);
     }
 
     public Object resolveThisFieldReference(CallStack callStack, NameSpace nameSpace, Interpreter interpreter, String str, boolean z) throws UtilEvalError {
@@ -399,7 +398,7 @@ class Name implements Serializable {
                 throw new UtilEvalError("Can only call .caller on literal 'this' or literal '.caller'");
             }
             if (callStack == null) {
-                C2632.m5297("no callstack");
+                C2633.m5342("no callstack");
                 return null;
             }
             int i = this.callstackDepth + 1;
@@ -412,7 +411,7 @@ class Name implements Serializable {
                 throw new UtilEvalError("Can only call .callstack on literal 'this'");
             }
             if (callStack == null) {
-                C2632.m5297("no callstack");
+                C2633.m5342("no callstack");
                 return null;
             }
         } else {
@@ -438,8 +437,8 @@ class Name implements Serializable {
                     object = toObject(null, null, true);
                 } catch (UtilEvalError unused) {
                 }
-                if (object instanceof C2645) {
-                    cls2 = ((C2645) object).f7917;
+                if (object instanceof C2646) {
+                    cls2 = ((C2646) object).f7919;
                 }
             }
             if (cls2 != null) {
@@ -475,7 +474,7 @@ class Name implements Serializable {
                 }
             }
             String str2 = this.evalName;
-            if (str2 == null && (objConsumeNextObjectField instanceof C2645)) {
+            if (str2 == null && (objConsumeNextObjectField instanceof C2646)) {
                 throw new UtilEvalError("Can't assign to class: " + this.value);
             }
             if (objConsumeNextObjectField == null) {
@@ -486,10 +485,10 @@ class Name implements Serializable {
                     throw new InterpreterError("Internal error in lhs...");
                 }
                 try {
-                    if (objConsumeNextObjectField instanceof C2645) {
-                        return AbstractC2666.m5406(((C2645) objConsumeNextObjectField).f7917, str2);
+                    if (objConsumeNextObjectField instanceof C2646) {
+                        return AbstractC2667.m5451(((C2646) objConsumeNextObjectField).f7919, str2);
                     }
-                    return AbstractC2666.m5414(objConsumeNextObjectField, str2);
+                    return AbstractC2667.m5459(objConsumeNextObjectField, str2);
                 } catch (ReflectError unused) {
                     return new LHS(objConsumeNextObjectField, this.evalName);
                 }

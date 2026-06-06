@@ -1,39 +1,58 @@
 package androidx.window.layout;
 
-import androidx.core.util.InterfaceC2188;
-import p052.InterfaceC6542;
+import android.graphics.Rect;
+import androidx.activity.AbstractC0053;
+import kotlin.jvm.internal.AbstractC4395;
+import p147.C7567;
 
-/* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C2599 implements InterfaceC6542 {
+public final class C2599 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ C2600 f7781;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final float f7781;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC2188 f7782;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C7567 f7782;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f7783;
-
-    public /* synthetic */ C2599(C2600 c2600, InterfaceC2188 interfaceC2188, int i) {
-        this.f7783 = i;
-        this.f7781 = c2600;
-        this.f7782 = interfaceC2188;
+    public C2599(Rect rect, float f) {
+        this.f7782 = new C7567(rect);
+        this.f7781 = f;
     }
 
-    @Override // p052.InterfaceC6542
-    public final Object invoke() {
-        int i = this.f7783;
-        InterfaceC2188 interfaceC2188 = this.f7782;
-        C2600 c2600 = this.f7781;
-        C2595 c2595 = (C2595) interfaceC2188;
-        switch (i) {
-            case 0:
-                return WindowInfoTrackerImpl$windowLayoutInfo$1.invokeSuspend$lambda$1(c2600, c2595);
-            default:
-                return WindowInfoTrackerImpl$windowLayoutInfo$2.invokeSuspend$lambda$1(c2600, c2595);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!C2599.class.equals(obj != null ? obj.getClass() : null)) {
+            return false;
+        }
+        obj.getClass();
+        C2599 c2599 = (C2599) obj;
+        return AbstractC4395.m8907(this.f7782, c2599.f7782) && this.f7781 == c2599.f7781;
+    }
+
+    public final int hashCode() {
+        return Float.hashCode(this.f7781) + (this.f7782.hashCode() * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("WindowMetrics(_bounds=");
+        sb.append(this.f7782);
+        sb.append(", density=");
+        return AbstractC0053.m155(sb, this.f7781, ')');
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Rect m5113() {
+        C7567 c7567 = this.f7782;
+        c7567.getClass();
+        return new Rect(c7567.f20482, c7567.f20481, c7567.f20480, c7567.f20479);
+    }
+
+    public C2599(C7567 c7567, float f) {
+        this.f7782 = c7567;
+        this.f7781 = f;
     }
 }

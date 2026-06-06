@@ -1,12 +1,12 @@
 package androidx.collection;
 
-import io.ktor.util.C4210;
-import p000.AbstractC6087;
-import p048.C6518;
-import p144.C7546;
+import androidx.window.area.AbstractC2567;
+import io.ktor.util.C4211;
+import p048.C6519;
+import p144.C7547;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0278 {
 
@@ -24,9 +24,9 @@ public abstract class AbstractC0278 {
             if (i == i2) {
                 int[] iArr = this.f986;
                 int[] iArr2 = abstractC0278.f986;
-                C6518 c6518M11422 = AbstractC6087.m11422(0, i2);
-                int i3 = c6518M11422.f17822;
-                int i4 = c6518M11422.f17820;
+                C6519 c6519M5067 = AbstractC2567.m5067(0, i2);
+                int i3 = c6519M5067.f17818;
+                int i4 = c6519M5067.f17816;
                 if (i3 > i4) {
                     return true;
                 }
@@ -78,21 +78,21 @@ public abstract class AbstractC0278 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m854() {
+    public final int m855() {
         int i = this.f985;
         if (i != 0) {
             return this.f986[i - 1];
         }
-        C4210.m8627("IntList is empty.");
+        C4211.m8617("IntList is empty.");
         return 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int m855(int i) {
+    public final int m856(int i) {
         if (i >= 0 && i < this.f985) {
             return this.f986[i];
         }
-        C7546.m12743("Index must be between 0 and size");
+        C7547.m12772("Index must be between 0 and size");
         return 0;
     }
 }

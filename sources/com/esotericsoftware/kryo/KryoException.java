@@ -1,8 +1,8 @@
 package com.esotericsoftware.kryo;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class KryoException extends RuntimeException {
     private StringBuffer trace;
@@ -12,7 +12,7 @@ public class KryoException extends RuntimeException {
 
     public void addTrace(String str) {
         if (str == null) {
-            C5919.m11249("info cannot be null.");
+            C5925.m11310("info cannot be null.");
             return;
         }
         if (this.trace == null) {

@@ -5,9 +5,9 @@ import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.widget.LinearLayout;
-import com.bumptech.glide.AbstractC3054;
+import io.ktor.client.plugins.AbstractC3933;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ActivityChooserView$InnerLayout extends LinearLayout {
 
@@ -18,7 +18,7 @@ public class ActivityChooserView$InnerLayout extends LinearLayout {
         int resourceId;
         super(context, attributeSet);
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f462);
-        setBackgroundDrawable((!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0) ? typedArrayObtainStyledAttributes.getDrawable(0) : AbstractC3054.m6607(context, resourceId));
+        setBackgroundDrawable((!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0) ? typedArrayObtainStyledAttributes.getDrawable(0) : AbstractC3933.m8312(context, resourceId));
         typedArrayObtainStyledAttributes.recycle();
     }
 }

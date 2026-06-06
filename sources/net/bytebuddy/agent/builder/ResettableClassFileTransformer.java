@@ -8,7 +8,7 @@ import java.security.AccessController;
 import java.security.PrivilegedAction;
 import java.security.ProtectionDomain;
 import java.util.Iterator;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ByteBuddy;
 import net.bytebuddy.agent.builder.AgentBuilder;
 import net.bytebuddy.build.AccessControllerPlugin;
@@ -25,13 +25,13 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.JavaModule;
 import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
+import p336.C8791;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ResettableClassFileTransformer extends ClassFileTransformer {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Substitutable extends ResettableClassFileTransformer {
         void substitute(ResettableClassFileTransformer resettableClassFileTransformer);
 
@@ -56,7 +56,7 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
 
     boolean reset(Instrumentation instrumentation, ResettableClassFileTransformer resettableClassFileTransformer, AgentBuilder.RedefinitionStrategy redefinitionStrategy, AgentBuilder.RedefinitionStrategy.DiscoveryStrategy discoveryStrategy, AgentBuilder.RedefinitionStrategy.BatchAllocator batchAllocator, AgentBuilder.RedefinitionStrategy.Listener listener);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase implements ResettableClassFileTransformer {
         @Override // net.bytebuddy.agent.builder.ResettableClassFileTransformer
         public boolean reset(Instrumentation instrumentation, AgentBuilder.RedefinitionStrategy redefinitionStrategy, AgentBuilder.RedefinitionStrategy.BatchAllocator batchAllocator, AgentBuilder.RedefinitionStrategy.DiscoveryStrategy discoveryStrategy) {
@@ -94,13 +94,13 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class WithDelegation extends AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
         protected final ResettableClassFileTransformer classFileTransformer;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Callback<T> {
             void onAfterTransform(@MaybeNull T t, @MaybeNull JavaModule javaModule, @MaybeNull ClassLoader classLoader, @MaybeNull String str, @MaybeNull Class<?> cls, @MaybeNull ProtectionDomain protectionDomain, byte[] bArr);
 
@@ -108,16 +108,16 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
             T onBeforeTransform(@MaybeNull JavaModule javaModule, @MaybeNull ClassLoader classLoader, @MaybeNull String str, @MaybeNull Class<?> cls, @MaybeNull ProtectionDomain protectionDomain, byte[] bArr);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Substitutable extends AbstractBase implements Substitutable {
             private static final Factory DISPATCHER = (Factory) WithDelegation.doPrivileged(Factory.CreationAction.INSTANCE);
             protected volatile ResettableClassFileTransformer classFileTransformer;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Factory {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum CreationAction implements PrivilegedAction<Factory> {
                     INSTANCE;
 
@@ -134,7 +134,7 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForJava9CapableVm implements Factory {
                     private final Constructor<? extends Substitutable> substitutable;
@@ -159,19 +159,19 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
                         try {
                             return this.substitutable.newInstance(resettableClassFileTransformer);
                         } catch (IllegalAccessException e) {
-                            C5553.m10828("Cannot access ", this.substitutable, e);
+                            C5554.m10885("Cannot access ", this.substitutable, e);
                             return null;
                         } catch (InstantiationException e2) {
-                            C5553.m10828("Cannot instantiate ", this.substitutable.getDeclaringClass(), e2);
+                            C5554.m10885("Cannot instantiate ", this.substitutable.getDeclaringClass(), e2);
                             return null;
                         } catch (InvocationTargetException e3) {
-                            C8796.m14449("Cannot invoke " + this.substitutable, e3.getTargetException());
+                            C8791.m14473("Cannot invoke " + this.substitutable, e3.getTargetException());
                             return null;
                         }
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum ForLegacyVm implements Factory {
                     INSTANCE;
 
@@ -279,16 +279,16 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
             return this.classFileTransformer.reset(instrumentation, resettableClassFileTransformer, redefinitionStrategy, discoveryStrategy, batchAllocator, listener);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class WithCallback<T> extends WithDelegation {
             private static final Factory DISPATCHER = (Factory) WithDelegation.doPrivileged(Factory.CreationAction.INSTANCE);
             private final Callback<T> callback;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Factory {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum CreationAction implements PrivilegedAction<Factory> {
                     INSTANCE;
 
@@ -305,7 +305,7 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForJava9CapableVm implements Factory {
                     private final Constructor<? extends ResettableClassFileTransformer> withCallback;
@@ -330,19 +330,19 @@ public interface ResettableClassFileTransformer extends ClassFileTransformer {
                         try {
                             return this.withCallback.newInstance(resettableClassFileTransformer, callback);
                         } catch (IllegalAccessException e) {
-                            C5553.m10828("Cannot access ", this.withCallback, e);
+                            C5554.m10885("Cannot access ", this.withCallback, e);
                             return null;
                         } catch (InstantiationException e2) {
-                            C5553.m10828("Cannot instantiate ", this.withCallback.getDeclaringClass(), e2);
+                            C5554.m10885("Cannot instantiate ", this.withCallback.getDeclaringClass(), e2);
                             return null;
                         } catch (InvocationTargetException e3) {
-                            C8796.m14449("Cannot invoke " + this.withCallback, e3.getTargetException());
+                            C8791.m14473("Cannot invoke " + this.withCallback, e3.getTargetException());
                             return null;
                         }
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum ForLegacyVm implements Factory {
                     INSTANCE;
 

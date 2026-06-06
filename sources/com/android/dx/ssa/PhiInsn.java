@@ -14,14 +14,14 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PhiInsn extends SsaInsn {
     private final ArrayList<Operand> operands;
     private final int ropResultReg;
     private RegisterSpecList sources;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Operand {
         public final int blockIndex;
         public RegisterSpec regSpec;
@@ -34,7 +34,7 @@ public final class PhiInsn extends SsaInsn {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Visitor {
         void visitPhiInsn(PhiInsn phiInsn);
     }
@@ -80,7 +80,7 @@ public final class PhiInsn extends SsaInsn {
 
     @Override // com.android.dx.ssa.SsaInsn
     /* JADX INFO: renamed from: clone */
-    public PhiInsn mo6367clone() {
+    public PhiInsn mo6425clone() {
         throw new UnsupportedOperationException("can't clone phi");
     }
 

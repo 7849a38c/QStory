@@ -2,17 +2,17 @@ package com.bumptech.glide;
 
 import androidx.profileinstaller.AbstractC2442;
 import java.util.List;
-import p228.InterfaceC8032;
+import p228.InterfaceC8033;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Registry$NoModelLoaderAvailableException extends Registry$MissingComponentException {
-    public <M> Registry$NoModelLoaderAvailableException(M m, List<InterfaceC8032> list) {
+    public <M> Registry$NoModelLoaderAvailableException(M m, List<InterfaceC8033> list) {
         super("Found ModelLoaders for model class: " + list + ", but none that handle this specific model instance: " + m);
     }
 
     public Registry$NoModelLoaderAvailableException(Object obj) {
-        super(AbstractC2442.m4571(obj, new StringBuilder("Failed to find any ModelLoaders registered for model class: ")));
+        super(AbstractC2442.m4581(obj, new StringBuilder("Failed to find any ModelLoaders registered for model class: ")));
     }
 
     public Registry$NoModelLoaderAvailableException(Class<?> cls, Class<?> cls2) {

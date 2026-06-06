@@ -1,10 +1,10 @@
 Signature-Version: 1.0
 Created-By: Android Gradle 9.2.1
-SHA-256-Digest-Manifest: gWtuO/TT7zns8QkWZCNIPTiX4UPCSOhwXmQ2/sSWTRM=
+SHA-256-Digest-Manifest: KPjTGY7rCNNbTLVm7zW5OIbWNukUrcD+MpusaweCGNU=
 X-Android-APK-Signed: 2, 3
 
 Name: AndroidManifest.xml
-SHA-256-Digest: 7wv91W0g0sdhLV1sxR0L78Cfz9KgqY4/3xCleSr7WfQ=
+SHA-256-Digest: PgC2VcS0h5hunk6K45FjrfptJwOYiAgfBn1ge9fQPnw=
 
 Name: DebugProbesKt.bin
 SHA-256-Digest: MvjrZASAgrvc8uAZ5XDzKUfPA/FxpWAmNyVHUt99vVI=
@@ -333,16 +333,16 @@ Name: META-INF/services/飘花落叶言世苏哲子楪兰.飘花落叶
 SHA-256-Digest: yWV9eOol2nc3vWM/FcRBYJsYur6gosjxU1ZFTA5uATI=
 
 Name: META-INF/version-control-info.textproto
-SHA-256-Digest: P2EMacmrYFOI5dhf/6Y5G6n33Les5u2RH8p4Kq9Zi/U=
+SHA-256-Digest: 2FNXWVWyBu2nVld+a+zE1PoXgYNKkt7lsMZHx4uihbU=
 
 Name: assets/PublicSuffixDatabase.list
 SHA-256-Digest: V1xrUpvgOCVq3G4N9vM8rRh2rVK68DzvYmi6nmYENcU=
 
 Name: assets/dexopt/baseline.prof
-SHA-256-Digest: YA2Fn303cFUAF/sftSigqkWkILgPqlu5Z/AmA5DULdw=
+SHA-256-Digest: PrTuEVQZ3xY1T5Lp/ZJOckyrTdNaozE88XlZEq9KVLI=
 
 Name: assets/dexopt/baseline.profm
-SHA-256-Digest: jRGyVmwhqDjpYBkanElGH5k9O9YLwtDkaKVPOzR16Z0=
+SHA-256-Digest: R0EqAafx8U/1hf2EU9SxCmFNTr8Nhu1hnL/ToZ9T2Yo=
 
 Name: assets/paddleocr4/PP_OCRv5_mobile_det.ncnn.bin
 SHA-256-Digest: vh36+Y02rPcSD8SalSR4txg9hHbNKYyCd5RwzBbG69A=
@@ -360,10 +360,10 @@ Name: assets/xposed_init
 SHA-256-Digest: VTiRPwaKVlOx9q2sGfLJQ+TBRyoODDryA5zxOiONT6Q=
 
 Name: classes.dex
-SHA-256-Digest: agN0K93wAatWlgGraw1MR4Jm3Z1T80JAvCfWauno2j4=
+SHA-256-Digest: rhZLBuBcpVYdUIkYD34jokrLky8S67CqNcQK5ykCx4I=
 
 Name: classes2.dex
-SHA-256-Digest: 04fq561qpdCBzritEoWOm+zN3xKyoySL6qYvjxI9Kjo=
+SHA-256-Digest: YIHihIyqN1Kbxjhf9pS4HAs6D+iHNUHa3VTcmq30VvM=
 
 Name: custom.config.conf
 SHA-256-Digest: bNviTQ5RSNo0XJR+9wqKcCRDGIjuG+v1QjBXEu8msOk=
@@ -444,7 +444,7 @@ Name: lib/arm64-v8a/libppocrv5ncnn.so
 SHA-256-Digest: amvkN934l3mRRzpWEXr0EN6oQdw7zi3k2VsE+XoRWxs=
 
 Name: lib/arm64-v8a/libqstory.so
-SHA-256-Digest: hUxmRY0dNteG/K+op2b5vQJpXjW2c8ER2WTXY15jDUk=
+SHA-256-Digest: M71SkMMpD/w+3J3flwNDxZfVrtkxwbGks20y/W3GcC4=
 
 Name: org/apache/commons/codec/language/bm/ash_approx_any.txt
 SHA-256-Digest: Rqs7CrkX4c0ENYAi9DaJ/YAkqSZgbdj+H7ObL2S69zI=

@@ -1,24 +1,24 @@
 package androidx.compose.ui.platform;
 
-import p205.C7905;
+import p205.C7906;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1917 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C1917 f5661 = new C1917(0, 0);
+    public static final C1917 f5662 = new C1917(0, 0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final long f5662;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final long f5663;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final long f5664;
+
     public C1917(long j, long j2) {
-        this.f5663 = j;
-        this.f5662 = j2;
+        this.f5664 = j;
+        this.f5663 = j2;
     }
 
     public final boolean equals(Object obj) {
@@ -27,12 +27,12 @@ public final class C1917 {
         }
         if (obj instanceof C1917) {
             C1917 c1917 = (C1917) obj;
-            return C7905.m13329(this.f5663, c1917.f5663) && this.f5662 == c1917.f5662;
+            return C7906.m13357(this.f5664, c1917.f5664) && this.f5663 == c1917.f5663;
         }
         return false;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f5662) + (Long.hashCode(this.f5663) * 31);
+        return Long.hashCode(this.f5663) + (Long.hashCode(this.f5664) * 31);
     }
 }

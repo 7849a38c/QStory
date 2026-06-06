@@ -6,14 +6,14 @@ import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.util.IntList;
 import com.android.dx.util.LabeledItem;
 import com.android.dx.util.LabeledList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BasicBlockList extends LabeledList {
     private int regCount;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class RegCountVisitor implements Insn.Visitor {
         private int regCount = 0;
 
@@ -166,7 +166,7 @@ public final class BasicBlockList extends LabeledList {
         if (iIndexOfLabel >= 0) {
             return get(iIndexOfLabel);
         }
-        C5919.m11249(AbstractC2442.m4550(new StringBuilder("no such label: "), i));
+        C5925.m11310(AbstractC2442.m4560(new StringBuilder("no such label: "), i));
         return null;
     }
 

@@ -1,44 +1,38 @@
 package com.typesafe.config.impl;
 
-import java.util.ArrayList;
-import java.util.Iterator;
+import androidx.activity.AbstractC0053;
 
-/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3826 extends C3836 {
+public final class C3826 extends C3837 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final ArrayList f12022;
+    public final String f12026;
 
-    public C3826(C3837 c3837, boolean z, ArrayList arrayList) {
-        super(TokenType.SUBSTITUTION, c3837, null, null);
-        this.f12022 = arrayList;
+    public C3826(C3838 c3838, String str) {
+        super(TokenType.IGNORED_WHITESPACE, c3838, null, null);
+        this.f12026 = str;
     }
 
-    @Override // com.typesafe.config.impl.C3836
+    @Override // com.typesafe.config.impl.C3837
     public final boolean equals(Object obj) {
-        return super.equals(obj) && ((C3826) obj).f12022.equals(this.f12022);
+        return super.equals(obj) && ((C3826) obj).f12026.equals(this.f12026);
     }
 
-    @Override // com.typesafe.config.impl.C3836
+    @Override // com.typesafe.config.impl.C3837
     public final int hashCode() {
-        return this.f12022.hashCode() + ((this.f12048.hashCode() + 41) * 41);
+        return this.f12026.hashCode() + ((this.f12053.hashCode() + 41) * 41);
     }
 
-    @Override // com.typesafe.config.impl.C3836
+    @Override // com.typesafe.config.impl.C3837
     public final String toString() {
-        StringBuilder sb = new StringBuilder();
-        Iterator it = this.f12022.iterator();
-        while (it.hasNext()) {
-            sb.append(((C3836) it.next()).toString());
-        }
-        return "'${" + sb.toString() + "}'";
+        return AbstractC0053.m151(new StringBuilder("'"), this.f12026, "' (WHITESPACE)");
     }
 
-    @Override // com.typesafe.config.impl.C3836
+    @Override // com.typesafe.config.impl.C3837
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final boolean mo8210(C3836 c3836) {
-        return c3836 instanceof C3826;
+    public final boolean mo8197(C3837 c3837) {
+        return c3837 instanceof C3826;
     }
 }

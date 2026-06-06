@@ -15,88 +15,88 @@ import androidx.compose.ui.platform.InterfaceC1863;
 import androidx.compose.ui.text.C2035;
 import androidx.compose.ui.text.input.C2013;
 import androidx.compose.ui.text.input.C2025;
-import com.bumptech.glide.AbstractC3054;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.Locale;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
 import kotlin.LazyThreadSafetyMode;
-import kotlin.collections.AbstractC4344;
-import kotlin.collections.AbstractC4346;
-import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6557;
-import p167.C7712;
-import p194.C7831;
+import kotlin.collections.AbstractC4345;
+import kotlin.collections.AbstractC4347;
+import kotlin.jvm.internal.AbstractC4395;
+import kotlin.reflect.jvm.internal.AbstractC5062;
+import p034.AbstractC6347;
+import p052.InterfaceC6558;
+import p167.C7713;
 import p194.C7832;
-import p253.AbstractC8189;
+import p194.C7833;
 import top.linl.dexparser.bean.DexMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0851 implements InterfaceC1858 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C0882 f2391;
+    public C0882 f2392;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public C0943 f2392;
+    public C0943 f2393;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC0863 f2395;
+    public final InterfaceC0863 f2396;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final View f2396;
+    public final View f2397;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final C0866 f2397;
+    public final C0866 f2398;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public InterfaceC1863 f2399;
+    public InterfaceC1863 f2400;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public Rect f2401;
+    public Rect f2402;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public InterfaceC6557 f2394 = new C0862(2);
+    public InterfaceC6558 f2395 = new C0862(2);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public InterfaceC6557 f2393 = new C0862(3);
+    public InterfaceC6558 f2394 = new C0862(3);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public C2013 f2398 = new C2013(4, C2035.f6002, "");
+    public C2013 f2399 = new C2013(4, C2035.f6003, "");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public C2025 f2402 = C2025.f5967;
+    public C2025 f2403 = C2025.f5968;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final ArrayList f2403 = new ArrayList();
+    public final ArrayList f2404 = new ArrayList();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final InterfaceC5183 f2400 = AbstractC5186.m10211(LazyThreadSafetyMode.NONE, new C0869(this, 3));
+    public final InterfaceC5184 f2401 = AbstractC5187.m10215(LazyThreadSafetyMode.NONE, new C0869(this, 3));
 
-    public C0851(View view, InterfaceC6557 interfaceC6557, InterfaceC0863 interfaceC0863) {
-        this.f2396 = view;
-        this.f2395 = interfaceC0863;
-        this.f2397 = new C0866(interfaceC6557, interfaceC0863);
+    public C0851(View view, InterfaceC6558 interfaceC6558, InterfaceC0863 interfaceC0863) {
+        this.f2397 = view;
+        this.f2396 = interfaceC0863;
+        this.f2398 = new C0866(interfaceC6558, interfaceC0863);
     }
 
     @Override // androidx.compose.ui.platform.InterfaceC1858
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InputConnection mo1656(EditorInfo editorInfo) {
+    public final InputConnection mo1666(EditorInfo editorInfo) {
         int i;
         int i2;
-        C2013 c2013 = this.f2398;
-        String str = c2013.f5946.f6128;
-        long j = c2013.f5945;
-        C2025 c2025 = this.f2402;
-        int i3 = c2025.f5969;
-        int i4 = c2025.f5970;
-        boolean z = c2025.f5973;
+        C2013 c2013 = this.f2399;
+        String str = c2013.f5947.f6129;
+        long j = c2013.f5946;
+        C2025 c2025 = this.f2403;
+        int i3 = c2025.f5970;
+        int i4 = c2025.f5971;
+        boolean z = c2025.f5974;
         if (i3 == 1) {
             i = z ? 6 : 0;
         } else if (i3 == 0) {
@@ -113,19 +113,19 @@ public final class C0851 implements InterfaceC1858 {
             i = 4;
         } else {
             if (i3 != 7) {
-                C5919.m11250("invalid ImeAction");
+                C5925.m11311("invalid ImeAction");
                 return null;
             }
         }
         editorInfo.imeOptions = i;
-        C7831 c7831 = c2025.f5968;
-        if (AbstractC4394.m8917(c7831, C7831.f21375)) {
+        C7832 c7832 = c2025.f5969;
+        if (AbstractC4395.m8907(c7832, C7832.f21372)) {
             editorInfo.hintLocales = null;
         } else {
-            ArrayList arrayList = new ArrayList(AbstractC4344.m8832(c7831, 10));
-            Iterator it = c7831.f21377.iterator();
+            ArrayList arrayList = new ArrayList(AbstractC4345.m8822(c7832, 10));
+            Iterator it = c7832.f21374.iterator();
             while (it.hasNext()) {
-                arrayList.add(((C7832) it.next()).f21378);
+                arrayList.add(((C7833) it.next()).f21375);
             }
             Locale[] localeArr = (Locale[]) arrayList.toArray(new Locale[0]);
             editorInfo.hintLocales = new LocaleList((Locale[]) Arrays.copyOf(localeArr, localeArr.length));
@@ -149,7 +149,7 @@ public final class C0851 implements InterfaceC1858 {
             i2 = 18;
         } else {
             if (i4 != 9) {
-                C5919.m11250("Invalid Keyboard Type");
+                C5925.m11311("Invalid Keyboard Type");
                 return null;
             }
             i2 = DexMap.TYPE_STRING_DATA_ITEM;
@@ -157,13 +157,13 @@ public final class C0851 implements InterfaceC1858 {
         editorInfo.inputType = i2;
         if (!z && (i2 & 1) == 1) {
             editorInfo.inputType = 131072 | i2;
-            if (c2025.f5969 == 1) {
+            if (c2025.f5970 == 1) {
                 editorInfo.imeOptions |= 1073741824;
             }
         }
         int i5 = editorInfo.inputType;
         if ((i5 & 1) == 1) {
-            int i6 = c2025.f5972;
+            int i6 = c2025.f5973;
             if (i6 == 1) {
                 editorInfo.inputType = i5 | 4096;
             } else if (i6 == 2) {
@@ -171,28 +171,28 @@ public final class C0851 implements InterfaceC1858 {
             } else if (i6 == 3) {
                 editorInfo.inputType = i5 | 16384;
             }
-            if (c2025.f5971) {
+            if (c2025.f5972) {
                 editorInfo.inputType |= 32768;
             }
         }
-        int i7 = C2035.f6001;
+        int i7 = C2035.f6002;
         editorInfo.initialSelStart = (int) (j >> 32);
         editorInfo.initialSelEnd = (int) (j & 4294967295L);
-        AbstractC3054.m6593(editorInfo, str);
+        AbstractC5062.m10020(editorInfo, str);
         editorInfo.imeOptions |= 33554432;
-        if (!AbstractC0835.f2369 || i4 == 7 || i4 == 8) {
-            AbstractC3054.m6590(editorInfo, false);
+        if (!AbstractC0835.f2370 || i4 == 7 || i4 == 8) {
+            AbstractC5062.m10017(editorInfo, false);
         } else {
-            AbstractC3054.m6590(editorInfo, true);
-            editorInfo.setSupportedHandwritingGestures(AbstractC8189.m13659(AbstractC0789.m1603(), AbstractC0789.m1589(), AbstractC0789.m1602(), AbstractC0789.m1600(), AbstractC0789.m1587(), AbstractC0789.m1586(), AbstractC0789.m1585()));
-            editorInfo.setSupportedHandwritingGesturePreviews(AbstractC4346.m8852(new Class[]{AbstractC0789.m1603(), AbstractC0789.m1589(), AbstractC0789.m1602(), AbstractC0789.m1600()}));
+            AbstractC5062.m10017(editorInfo, true);
+            editorInfo.setSupportedHandwritingGestures(AbstractC6347.m11931(AbstractC0789.m1613(), AbstractC0789.m1599(), AbstractC0789.m1612(), AbstractC0789.m1610(), AbstractC0789.m1597(), AbstractC0789.m1596(), AbstractC0789.m1595()));
+            editorInfo.setSupportedHandwritingGesturePreviews(AbstractC4347.m8845(new Class[]{AbstractC0789.m1613(), AbstractC0789.m1599(), AbstractC0789.m1612(), AbstractC0789.m1610()}));
         }
-        InterfaceC6557 interfaceC6557 = AbstractC0852.f2404;
-        if (C7712.m12979()) {
-            C7712.m12980().m12987(editorInfo);
+        InterfaceC6558 interfaceC6558 = AbstractC0852.f2405;
+        if (C7713.m13009()) {
+            C7713.m13010().m13017(editorInfo);
         }
-        InputConnectionC0850 inputConnectionC0850 = new InputConnectionC0850(this.f2398, new C0113(this, 14), this.f2402.f5971, this.f2392, this.f2391, this.f2399);
-        this.f2403.add(new WeakReference(inputConnectionC0850));
+        InputConnectionC0850 inputConnectionC0850 = new InputConnectionC0850(this.f2399, new C0113(this, 14), this.f2403.f5972, this.f2393, this.f2392, this.f2400);
+        this.f2404.add(new WeakReference(inputConnectionC0850));
         return inputConnectionC0850;
     }
 }

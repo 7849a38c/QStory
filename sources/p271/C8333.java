@@ -1,42 +1,42 @@
 package p271;
 
 import androidx.activity.AbstractC0053;
-import com.google.gson.AbstractC3250;
+import com.google.gson.AbstractC3251;
 import com.google.gson.JsonSyntaxException;
 import com.google.gson.stream.JsonToken;
 import java.io.IOException;
-import p259.C8243;
 import p259.C8244;
+import p259.C8245;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C8333 extends AbstractC3250 {
-    @Override // com.google.gson.AbstractC3250
+public class C8333 extends AbstractC3251 {
+    @Override // com.google.gson.AbstractC3251
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7335(C8243 c8243, Object obj) throws IOException {
+    public final void mo7322(C8244 c8244, Object obj) throws IOException {
         if (((Number) obj) == null) {
-            c8243.m13762();
+            c8244.m13778();
         } else {
-            c8243.m13752(r4.shortValue());
+            c8244.m13769(r4.byteValue());
         }
     }
 
-    @Override // com.google.gson.AbstractC3250
+    @Override // com.google.gson.AbstractC3251
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7336(C8244 c8244) throws IOException {
-        if (c8244.m13770() == JsonToken.NULL) {
-            c8244.m13775();
+    public final Object mo7323(C8245 c8245) throws IOException {
+        if (c8245.m13787() == JsonToken.NULL) {
+            c8245.m13793();
             return null;
         }
         try {
-            int iM13782 = c8244.m13782();
-            if (iM13782 <= 65535 && iM13782 >= -32768) {
-                return Short.valueOf((short) iM13782);
+            int iM13800 = c8245.m13800();
+            if (iM13800 <= 255 && iM13800 >= -128) {
+                return Byte.valueOf((byte) iM13800);
             }
-            StringBuilder sbM148 = AbstractC0053.m148(iM13782, "Lossy conversion from ", " to short; at path ");
-            sbM148.append(c8244.m13789(true));
-            throw new JsonSyntaxException(sbM148.toString());
+            StringBuilder sbM150 = AbstractC0053.m150(iM13800, "Lossy conversion from ", " to byte; at path ");
+            sbM150.append(c8245.m13807(true));
+            throw new JsonSyntaxException(sbM150.toString());
         } catch (NumberFormatException e) {
             throw new JsonSyntaxException(e);
         }

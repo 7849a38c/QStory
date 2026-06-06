@@ -13,27 +13,28 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.TextView;
 import androidx.compose.ui.platform.RunnableC1898;
-import com.bumptech.glide.AbstractC3056;
+import com.android.dx.io.Opcodes;
+import com.bumptech.glide.AbstractC3055;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.List;
 import lin.xposed.BuildConfig;
-import lin.xposed.hook.javaplugin.dialog.ViewOnClickListenerC5532;
+import lin.xposed.hook.javaplugin.dialog.ViewOnClickListenerC5533;
 import lin.xposed.hook.view.main.itemview.Update;
 import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
-import p010.AbstractC6154;
-import p010.AbstractC6157;
-import p027.DialogC6300;
-import p175.AbstractC7738;
-import p257.C8197;
-import p349.C8865;
-import retrofit2.C5754;
-import retrofit2.InterfaceC5777;
-import retrofit2.InterfaceC5794;
+import p010.AbstractC6185;
+import p010.AbstractC6188;
+import p028.DialogC6319;
+import p257.C8198;
+import p287.AbstractC8405;
+import p345.C8834;
+import retrofit2.C5755;
+import retrofit2.InterfaceC5778;
+import retrofit2.InterfaceC5795;
 import top.suzhelan.qstory.entity.HasUpdate;
 import top.suzhelan.qstory.entity.QSResult;
 import top.suzhelan.qstory.entity.UpdateInfo;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Update extends OtherViewItemInfo {
     private static HasUpdate hasUpdate;
@@ -59,7 +60,7 @@ public class Update extends OtherViewItemInfo {
         try {
             return updateInfoList.get(0).getVersionName();
         } catch (Exception unused) {
-            return AbstractC3056.m6668(-3937663606611772839L);
+            return AbstractC8405.m13973("喵呜喵喵呜呜喵喵");
         }
     }
 
@@ -67,21 +68,21 @@ public class Update extends OtherViewItemInfo {
         try {
             StringBuilder sb = new StringBuilder();
             for (UpdateInfo updateInfo : updateInfoList) {
-                sb.append(AbstractC3056.m6668(-3937602712565450151L));
+                sb.append(AbstractC8405.m13973("喵喵喵喵喵呜喵呜"));
                 sb.append(updateInfo.getVersionName());
-                sb.append(AbstractC3056.m6668(-3937560690605426087L));
+                sb.append(AbstractC8405.m13973("喵呜呜呜呜喵喵呜"));
                 sb.append(updateInfo.getUpdateLog());
-                sb.append(AbstractC3056.m6668(-3937633035034559911L));
+                sb.append(AbstractC8405.m13973("喵呜呜呜呜喵喵呜~喵呜呜呜呜呜呜呜"));
             }
             return sb.toString();
         } catch (Exception unused) {
-            return AbstractC3056.m6668(-3937663615201707431L);
+            return AbstractC8405.m13972(1038);
         }
     }
 
     public static String getUpdateUrl() {
         try {
-            return AbstractC3056.m6668(-3937663928734320039L) + updateInfoList.get(0).getVersionCode();
+            return AbstractC8405.m13972(1037) + updateInfoList.get(0).getVersionCode();
         } catch (Exception unused) {
             return null;
         }
@@ -97,35 +98,35 @@ public class Update extends OtherViewItemInfo {
 
     public static void jumpToBrowserUpdates(String str) {
         Intent intent = new Intent();
-        intent.setAction(AbstractC3056.m6668(-3937572549010130343L));
+        intent.setAction(AbstractC8405.m13972(Opcodes.ADD_DOUBLE_2ADDR));
         intent.setData(Uri.parse(str));
-        AbstractC7738.m13031().startActivity(intent);
+        AbstractC3055.m6653().startActivity(intent);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static void lambda$detectUpdates$0() {
         try {
-            HasUpdate hasUpdate2 = (HasUpdate) ((QSResult) C8865.m14508().m14499(BuildConfig.VERSION_CODE).execute().f15756).getData();
+            HasUpdate hasUpdate2 = (HasUpdate) ((QSResult) C8834.m14489().m14514(BuildConfig.VERSION_CODE).execute().f15756).getData();
             hasUpdate = hasUpdate2;
             if (hasUpdate2.getHasUpdate()) {
-                updateInfoList = (List) ((QSResult) C8865.m14508().m14498(BuildConfig.VERSION_CODE).execute().f15756).getData();
+                updateInfoList = (List) ((QSResult) C8834.m14489().m14513(BuildConfig.VERSION_CODE).execute().f15756).getData();
             }
         } catch (Exception e) {
-            String strM6668 = AbstractC3056.m6668(-3937663529302361511L);
-            String str = AbstractC6157.f16779;
-            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            String strM13972 = AbstractC8405.m13972(1042);
+            String str = AbstractC6188.f17016;
+            AbstractC6188.m11605(strM13972, e.toString(), e, true);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$getOnClick$4(final View view) {
-        C8197.m13690(AbstractC3056.m6668(-3937663486352688551L));
-        C8865.m14508().m14499(BuildConfig.VERSION_CODE).mo11106(new InterfaceC5794() { // from class: lin.xposed.hook.view.main.itemview.Update.1
+        C8198.m13707(AbstractC8405.m13972(1041));
+        C8834.m14489().m14514(BuildConfig.VERSION_CODE).mo11163(new InterfaceC5795() { // from class: lin.xposed.hook.view.main.itemview.Update.1
 
             /* JADX INFO: renamed from: lin.xposed.hook.view.main.itemview.Update$1$1, reason: invalid class name and collision with other inner class name */
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-            public class C55591 implements InterfaceC5794 {
-                public C55591() {
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+            public class C55601 implements InterfaceC5795 {
+                public C55601() {
                 }
 
                 /* JADX INFO: Access modifiers changed from: private */
@@ -135,47 +136,47 @@ public class Update extends OtherViewItemInfo {
                     } else if (Update.hasUpdate()) {
                         Update.showUpdateDialog((Activity) view.getContext(), null);
                     } else {
-                        AbstractC6154.m11561(AbstractC3056.m6668(-3937663963094058407L));
+                        AbstractC6185.m11592(AbstractC8405.m13972(1035));
                     }
                 }
 
-                @Override // retrofit2.InterfaceC5794
-                public void onFailure(InterfaceC5777<QSResult<List<UpdateInfo>>> interfaceC5777, Throwable th) {
-                    AbstractC6154.m11561(AbstractC3056.m6668(-3937664027518567847L) + th);
-                    String strM6668 = AbstractC3056.m6668(-3937663967389025703L);
-                    String str = AbstractC6157.f16779;
-                    AbstractC6157.m11574(strM6668, th.toString(), th, true);
-                    C8197.m13693();
+                @Override // retrofit2.InterfaceC5795
+                public void onFailure(InterfaceC5778<QSResult<List<UpdateInfo>>> interfaceC5778, Throwable th) {
+                    AbstractC6185.m11592(AbstractC8405.m13972(1034) + th);
+                    String strM13973 = AbstractC8405.m13973("喵喵喵喵喵呜呜喵~喵喵喵喵喵呜喵呜~喵喵喵呜呜呜呜喵~喵喵喵喵呜喵喵呜~喵喵喵呜喵喵喵呜~喵喵喵喵呜喵喵呜");
+                    String str = AbstractC6188.f17016;
+                    AbstractC6188.m11605(strM13973, th.toString(), th, true);
+                    C8198.m13710();
                 }
 
-                @Override // retrofit2.InterfaceC5794
-                public void onResponse(InterfaceC5777<QSResult<List<UpdateInfo>>> interfaceC5777, C5754<QSResult<List<UpdateInfo>>> c5754) {
-                    C8197.m13693();
-                    Update.updateInfoList = (List) ((QSResult) c5754.f15756).getData();
+                @Override // retrofit2.InterfaceC5795
+                public void onResponse(InterfaceC5778<QSResult<List<UpdateInfo>>> interfaceC5778, C5755<QSResult<List<UpdateInfo>>> c5755) {
+                    C8198.m13710();
+                    Update.updateInfoList = (List) ((QSResult) c5755.f15756).getData();
                     Handler handler = new Handler(Looper.getMainLooper());
                     final View view = view;
                     handler.post(new Runnable() { // from class: lin.xposed.hook.view.main.itemview.飘花落叶言子楪世兰哲苏
                         @Override // java.lang.Runnable
                         public final void run() {
-                            Update.AnonymousClass1.C55591.lambda$onResponse$0(view);
+                            Update.AnonymousClass1.C55601.lambda$onResponse$0(view);
                         }
                     });
                 }
             }
 
-            @Override // retrofit2.InterfaceC5794
-            public void onFailure(InterfaceC5777<QSResult<HasUpdate>> interfaceC5777, Throwable th) {
-                AbstractC6154.m11561(AbstractC3056.m6668(-3937663894374581671L) + th);
-                String strM6668 = AbstractC3056.m6668(-3937663967389025703L);
-                String str = AbstractC6157.f16779;
-                AbstractC6157.m11574(strM6668, th.toString(), th, true);
-                C8197.m13693();
+            @Override // retrofit2.InterfaceC5795
+            public void onFailure(InterfaceC5778<QSResult<HasUpdate>> interfaceC5778, Throwable th) {
+                AbstractC6185.m11592(AbstractC8405.m13972(1036) + th);
+                String strM13973 = AbstractC8405.m13973("喵喵喵喵喵呜呜喵~喵喵喵喵喵呜喵呜~喵喵喵呜呜呜呜喵~喵喵喵喵呜喵喵呜~喵喵喵呜喵喵喵呜~喵喵喵喵呜喵喵呜");
+                String str = AbstractC6188.f17016;
+                AbstractC6188.m11605(strM13973, th.toString(), th, true);
+                C8198.m13710();
             }
 
-            @Override // retrofit2.InterfaceC5794
-            public void onResponse(InterfaceC5777<QSResult<HasUpdate>> interfaceC5777, C5754<QSResult<HasUpdate>> c5754) {
-                Update.hasUpdate = (HasUpdate) ((QSResult) c5754.f15756).getData();
-                C8865.m14508().m14498(BuildConfig.VERSION_CODE).mo11106(new C55591());
+            @Override // retrofit2.InterfaceC5795
+            public void onResponse(InterfaceC5778<QSResult<HasUpdate>> interfaceC5778, C5755<QSResult<HasUpdate>> c5755) {
+                Update.hasUpdate = (HasUpdate) ((QSResult) c5755.f15756).getData();
+                C8834.m14489().m14513(BuildConfig.VERSION_CODE).mo11163(new C55601());
             }
         });
     }
@@ -193,8 +194,8 @@ public class Update extends OtherViewItemInfo {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static /* synthetic */ void lambda$showUpdateDialog$3(DialogC6300 dialogC6300, View.OnClickListener onClickListener, View view) {
-        dialogC6300.dismiss();
+    public static /* synthetic */ void lambda$showUpdateDialog$3(DialogC6319 dialogC6319, View.OnClickListener onClickListener, View view) {
+        dialogC6319.dismiss();
         if (onClickListener != null) {
             onClickListener.onClick(view);
         }
@@ -209,8 +210,8 @@ public class Update extends OtherViewItemInfo {
     }
 
     public static void showUpdateDialog(Activity activity, final View.OnClickListener onClickListener) {
-        DialogC6300 dialogC6300 = new DialogC6300(activity);
-        dialogC6300.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: lin.xposed.hook.view.main.itemview.飘花落叶言子楪世哲兰苏
+        DialogC6319 dialogC6319 = new DialogC6319(activity);
+        dialogC6319.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: lin.xposed.hook.view.main.itemview.飘花落叶言子楪世哲兰苏
             @Override // android.content.DialogInterface.OnCancelListener
             public final void onCancel(DialogInterface dialogInterface) {
                 Update.lambda$showUpdateDialog$1(onClickListener, dialogInterface);
@@ -225,24 +226,24 @@ public class Update extends OtherViewItemInfo {
         if (mandatoryUpdate()) {
             button2.setVisibility(8);
             viewGroup.findViewById(R.id.view_separated).setVisibility(8);
-            dialogC6300.setCancelable(false);
-            dialogC6300.setCanceledOnTouchOutside(false);
+            dialogC6319.setCancelable(false);
+            dialogC6319.setCanceledOnTouchOutside(false);
         }
-        button.setOnClickListener(new ViewOnClickListenerC5532(7));
-        button2.setOnClickListener(new ViewOnClickListenerC5561(dialogC6300, i, onClickListener));
+        button.setOnClickListener(new ViewOnClickListenerC5533(7));
+        button2.setOnClickListener(new ViewOnClickListenerC5562(dialogC6319, i, onClickListener));
         textView2.setText(getUpdateLog());
-        textView.setText(AbstractC3056.m6668(-3937663537892296103L) + getLatestVersionName());
-        dialogC6300.setContentView(viewGroup);
-        dialogC6300.show();
+        textView.setText(AbstractC8405.m13972(1039) + getLatestVersionName());
+        dialogC6319.setContentView(viewGroup);
+        dialogC6319.show();
     }
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
     public String getLeftText() {
-        return AbstractC3056.m6668(-3937663602316805543L);
+        return AbstractC8405.m13972(1040);
     }
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
     public View.OnClickListener getOnClick() {
-        return new ViewOnClickListenerC5565(this, 3);
+        return new ViewOnClickListenerC5566(this, 3);
     }
 }

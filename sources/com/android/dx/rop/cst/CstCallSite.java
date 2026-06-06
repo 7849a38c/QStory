@@ -1,11 +1,11 @@
 package com.android.dx.rop.cst;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.code.BootstrapMethodArgumentsList;
 import com.android.dx.rop.cst.CstArray;
 import com.android.dx.rop.type.Prototype;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CstCallSite extends CstArray {
     private CstCallSite(CstArray.List list) {
@@ -14,11 +14,11 @@ public final class CstCallSite extends CstArray {
 
     public static CstCallSite make(CstMethodHandle cstMethodHandle, CstNat cstNat, BootstrapMethodArgumentsList bootstrapMethodArgumentsList) {
         if (cstMethodHandle == null) {
-            C2632.m5298("bootstrapMethodHandle == null");
+            C2633.m5343("bootstrapMethodHandle == null");
             return null;
         }
         if (cstNat == null) {
-            C2632.m5298("nat == null");
+            C2633.m5343("nat == null");
             return null;
         }
         CstArray.List list = new CstArray.List(bootstrapMethodArgumentsList.size() + 3);

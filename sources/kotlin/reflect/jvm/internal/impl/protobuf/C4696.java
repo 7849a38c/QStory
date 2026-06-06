@@ -1,260 +1,209 @@
 package kotlin.reflect.jvm.internal.impl.protobuf;
 
-import bsh.C2632;
-import com.google.protobuf.C3348;
-import com.google.protobuf.C3411;
-import java.io.OutputStream;
+import androidx.collection.C0262;
+import java.util.AbstractMap;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.SortedMap;
+import java.util.TreeMap;
+import lin.xposed.hook.javaplugin.C5554;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4696 extends AbstractC4709 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public static final int[] f13743;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final int f13744;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final AbstractC4709 f13745;
+public final class C4696 extends AbstractMap {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final int f13746;
+    public static final /* synthetic */ int f13741 = 0;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public int f13747 = 0;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public volatile C0262 f13742;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public boolean f13743;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final int f13748;
+    public List f13744 = Collections.EMPTY_LIST;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final AbstractC4709 f13749;
+    public Map f13745 = Collections.EMPTY_MAP;
 
-    static {
-        ArrayList arrayList = new ArrayList();
-        int i = 1;
-        int i2 = 1;
-        while (i > 0) {
-            arrayList.add(Integer.valueOf(i));
-            int i3 = i2 + i;
-            i2 = i;
-            i = i3;
-        }
-        arrayList.add(Integer.MAX_VALUE);
-        f13743 = new int[arrayList.size()];
-        int i4 = 0;
-        while (true) {
-            int[] iArr = f13743;
-            if (i4 >= iArr.length) {
-                return;
-            }
-            iArr[i4] = ((Integer) arrayList.get(i4)).intValue();
-            i4++;
-        }
-    }
-
-    public C4696(AbstractC4709 abstractC4709, AbstractC4709 abstractC47092) {
-        this.f13749 = abstractC4709;
-        this.f13745 = abstractC47092;
-        int size = abstractC4709.size();
-        this.f13744 = size;
-        this.f13748 = abstractC47092.size() + size;
-        this.f13746 = Math.max(abstractC4709.mo9362(), abstractC47092.mo9362()) + 1;
-    }
-
-    public final boolean equals(Object obj) {
-        int iMo9359;
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof AbstractC4709) {
-            AbstractC4709 abstractC4709 = (AbstractC4709) obj;
-            int size = abstractC4709.size();
-            int i = this.f13748;
-            if (i == size) {
-                if (i == 0) {
-                    return true;
-                }
-                if (this.f13747 == 0 || (iMo9359 = abstractC4709.mo9359()) == 0 || this.f13747 == iMo9359) {
-                    C3411 c3411 = new C3411(this);
-                    C4715 c4715M7526 = c3411.m7526();
-                    C3411 c34112 = new C3411(abstractC4709);
-                    C4715 c4715M75262 = c34112.m7526();
-                    int i2 = 0;
-                    int i3 = 0;
-                    int i4 = 0;
-                    while (true) {
-                        int length = c4715M7526.f13780.length - i2;
-                        int length2 = c4715M75262.f13780.length - i3;
-                        int iMin = Math.min(length, length2);
-                        if (!(i2 == 0 ? c4715M7526.m9418(c4715M75262, i3, iMin) : c4715M75262.m9418(c4715M7526, i2, iMin))) {
-                            break;
-                        }
-                        i4 += iMin;
-                        if (i4 >= i) {
-                            if (i4 == i) {
-                                return true;
-                            }
-                            C2632.m5296();
-                            return false;
-                        }
-                        if (iMin == length) {
-                            c4715M7526 = c3411.m7526();
-                            i2 = 0;
-                        } else {
-                            i2 += iMin;
-                        }
-                        if (iMin == length2) {
-                            c4715M75262 = c34112.m7526();
-                            i3 = 0;
-                        } else {
-                            i3 += iMin;
-                        }
-                    }
-                }
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        int iMo9363 = this.f13747;
-        if (iMo9363 == 0) {
-            int i = this.f13748;
-            iMo9363 = mo9363(i, 0, i);
-            if (iMo9363 == 0) {
-                iMo9363 = 1;
-            }
-            this.f13747 = iMo9363;
-        }
-        return iMo9363;
-    }
-
-    @Override // java.lang.Iterable
-    public final Iterator iterator() {
-        return new C3348(this);
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    public final int size() {
-        return this.f13748;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void mo9356(byte[] bArr, int i, int i2, int i3) {
-        int i4 = i + i3;
-        AbstractC4709 abstractC4709 = this.f13749;
-        int i5 = this.f13744;
-        if (i4 <= i5) {
-            abstractC4709.mo9356(bArr, i, i2, i3);
-            return;
-        }
-        AbstractC4709 abstractC47092 = this.f13745;
-        if (i >= i5) {
-            abstractC47092.mo9356(bArr, i - i5, i2, i3);
-            return;
-        }
-        int i6 = i5 - i;
-        abstractC4709.mo9356(bArr, i, i2, i6);
-        abstractC47092.mo9356(bArr, 0, i2 + i6, i3 - i6);
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final int mo9357(int i, int i2, int i3) {
-        int i4 = i2 + i3;
-        AbstractC4709 abstractC4709 = this.f13749;
-        int i5 = this.f13744;
-        if (i4 <= i5) {
-            return abstractC4709.mo9357(i, i2, i3);
-        }
-        AbstractC4709 abstractC47092 = this.f13745;
-        if (i2 >= i5) {
-            return abstractC47092.mo9357(i, i2 - i5, i3);
-        }
-        int i6 = i5 - i2;
-        return abstractC47092.mo9357(abstractC4709.mo9357(i, i2, i6), 0, i3 - i6);
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final void mo9358(OutputStream outputStream, int i, int i2) {
-        int i3 = i + i2;
-        AbstractC4709 abstractC4709 = this.f13749;
-        int i4 = this.f13744;
-        if (i3 <= i4) {
-            abstractC4709.mo9358(outputStream, i, i2);
-            return;
-        }
-        AbstractC4709 abstractC47092 = this.f13745;
-        if (i >= i4) {
-            abstractC47092.mo9358(outputStream, i - i4, i2);
-            return;
-        }
-        int i5 = i4 - i;
-        abstractC4709.mo9358(outputStream, i, i5);
-        abstractC47092.mo9358(outputStream, 0, i2 - i5);
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final int mo9359() {
-        return this.f13747;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final String mo9360() {
-        byte[] bArr;
-        int i = this.f13748;
-        if (i == 0) {
-            bArr = AbstractC4714.f13779;
-        } else {
-            byte[] bArr2 = new byte[i];
-            mo9356(bArr2, 0, 0, i);
-            bArr = bArr2;
+    public final int f13746;
+
+    public C4696(int i) {
+        this.f13746 = i;
+    }
+
+    @Override // java.util.AbstractMap, java.util.Map
+    public final void clear() {
+        m9344();
+        if (!this.f13744.isEmpty()) {
+            this.f13744.clear();
         }
-        return new String(bArr, "UTF-8");
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final boolean mo9361() {
-        return this.f13748 >= f13743[this.f13746];
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final int mo9362() {
-        return this.f13746;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final int mo9363(int i, int i2, int i3) {
-        int i4 = i2 + i3;
-        AbstractC4709 abstractC4709 = this.f13749;
-        int i5 = this.f13744;
-        if (i4 <= i5) {
-            return abstractC4709.mo9363(i, i2, i3);
+        if (this.f13745.isEmpty()) {
+            return;
         }
-        AbstractC4709 abstractC47092 = this.f13745;
-        if (i2 >= i5) {
-            return abstractC47092.mo9363(i, i2 - i5, i3);
-        }
-        int i6 = i5 - i2;
-        return abstractC47092.mo9363(abstractC4709.mo9363(i, i2, i6), 0, i3 - i6);
+        this.f13745.clear();
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final boolean mo9364() {
-        int iMo9357 = this.f13749.mo9357(0, 0, this.f13744);
-        AbstractC4709 abstractC4709 = this.f13745;
-        return abstractC4709.mo9357(iMo9357, 0, abstractC4709.size()) == 0;
+    @Override // java.util.AbstractMap, java.util.Map
+    public final boolean containsKey(Object obj) {
+        Comparable comparable = (Comparable) obj;
+        return m9345(comparable) >= 0 || this.f13745.containsKey(comparable);
+    }
+
+    @Override // java.util.AbstractMap, java.util.Map
+    public final Set entrySet() {
+        if (this.f13742 == null) {
+            this.f13742 = new C0262(2, this);
+        }
+        return this.f13742;
+    }
+
+    @Override // java.util.AbstractMap, java.util.Map
+    public final Object get(Object obj) {
+        Comparable comparable = (Comparable) obj;
+        int iM9345 = m9345(comparable);
+        return iM9345 >= 0 ? ((C4704) this.f13744.get(iM9345)).f13756 : this.f13745.get(comparable);
+    }
+
+    @Override // java.util.AbstractMap, java.util.Map
+    public final Object remove(Object obj) {
+        m9344();
+        Comparable comparable = (Comparable) obj;
+        int iM9345 = m9345(comparable);
+        if (iM9345 >= 0) {
+            return m9340(iM9345);
+        }
+        if (this.f13745.isEmpty()) {
+            return null;
+        }
+        return this.f13745.remove(comparable);
+    }
+
+    @Override // java.util.AbstractMap, java.util.Map
+    public final int size() {
+        return this.f13745.size() + this.f13744.size();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final Object m9340(int i) {
+        m9344();
+        Object obj = ((C4704) this.f13744.remove(i)).f13756;
+        if (!this.f13745.isEmpty()) {
+            Iterator it = m9342().entrySet().iterator();
+            List list = this.f13744;
+            Map.Entry entry = (Map.Entry) it.next();
+            list.add(new C4704(this, (Comparable) entry.getKey(), entry.getValue()));
+            it.remove();
+        }
+        return obj;
+    }
+
+    @Override // java.util.AbstractMap, java.util.Map
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters and merged with bridge method [inline-methods] */
+    public final Object put(Comparable comparable, Object obj) {
+        m9344();
+        int iM9345 = m9345(comparable);
+        if (iM9345 >= 0) {
+            return ((C4704) this.f13744.get(iM9345)).setValue(obj);
+        }
+        m9344();
+        boolean zIsEmpty = this.f13744.isEmpty();
+        int i = this.f13746;
+        if (zIsEmpty && !(this.f13744 instanceof ArrayList)) {
+            this.f13744 = new ArrayList(i);
+        }
+        int i2 = -(iM9345 + 1);
+        if (i2 >= i) {
+            return m9342().put(comparable, obj);
+        }
+        if (this.f13744.size() == i) {
+            C4704 c4704 = (C4704) this.f13744.remove(i - 1);
+            m9342().put(c4704.f13758, c4704.f13756);
+        }
+        this.f13744.add(i2, new C4704(this, comparable, obj));
+        return null;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final SortedMap m9342() {
+        m9344();
+        if (this.f13745.isEmpty() && !(this.f13745 instanceof TreeMap)) {
+            this.f13745 = new TreeMap();
+        }
+        return (SortedMap) this.f13745;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final Iterable m9343() {
+        return this.f13745.isEmpty() ? AbstractC4705.f13759 : this.f13745.entrySet();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m9344() {
+        if (this.f13743) {
+            C5554.m10882();
+        }
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:13:0x0024  */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final int m9345(java.lang.Comparable r5) {
+        /*
+            r4 = this;
+            java.util.List r0 = r4.f13744
+            int r0 = r0.size()
+            int r1 = r0 + (-1)
+            if (r1 < 0) goto L21
+            java.util.List r2 = r4.f13744
+            java.lang.Object r2 = r2.get(r1)
+            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世苏哲兰楪 r2 = (kotlin.reflect.jvm.internal.impl.protobuf.C4704) r2
+            java.lang.Comparable r2 = r2.f13758
+            int r2 = r5.compareTo(r2)
+            if (r2 <= 0) goto L1e
+            int r0 = r0 + 1
+        L1c:
+            int r4 = -r0
+            return r4
+        L1e:
+            if (r2 != 0) goto L21
+            return r1
+        L21:
+            r0 = 0
+        L22:
+            if (r0 > r1) goto L43
+            int r2 = r0 + r1
+            int r2 = r2 / 2
+            java.util.List r3 = r4.f13744
+            java.lang.Object r3 = r3.get(r2)
+            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世苏哲兰楪 r3 = (kotlin.reflect.jvm.internal.impl.protobuf.C4704) r3
+            java.lang.Comparable r3 = r3.f13758
+            int r3 = r5.compareTo(r3)
+            if (r3 >= 0) goto L3c
+            int r2 = r2 + (-1)
+            r1 = r2
+            goto L22
+        L3c:
+            if (r3 <= 0) goto L42
+            int r2 = r2 + 1
+            r0 = r2
+            goto L22
+        L42:
+            return r2
+        L43:
+            int r0 = r0 + 1
+            goto L1c
+        */
+        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.impl.protobuf.C4696.m9345(java.lang.Comparable):int");
     }
 }

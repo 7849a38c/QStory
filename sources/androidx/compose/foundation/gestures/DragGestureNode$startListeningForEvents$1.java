@@ -1,20 +1,20 @@
 package androidx.compose.foundation.gestures;
 
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6553;
-import p052.InterfaceC6557;
-import p063.InterfaceC6861;
+import kotlinx.coroutines.InterfaceC5401;
+import p052.InterfaceC6554;
+import p052.InterfaceC6558;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.foundation.gestures.DragGestureNode$startListeningForEvents$1", f = "Draggable.kt", l = {508, 510, 512, 519, 521, 524}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.foundation.gestures.DragGestureNode$startListeningForEvents$1", f = "Draggable.kt", l = {508, 510, 512, 519, 521, 524}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda implements InterfaceC6553 {
+final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda implements InterfaceC6554 {
     private /* synthetic */ Object L$0;
     Object L$1;
     Object L$2;
@@ -22,10 +22,10 @@ final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda impl
     final /* synthetic */ AbstractC0463 this$0;
 
     /* JADX INFO: renamed from: androidx.compose.foundation.gestures.DragGestureNode$startListeningForEvents$1$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0004\u001a\u00020\u00022\u0012\u0010\u0003\u001a\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00020\u0000H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lkotlin/Function1;", "Landroidx/compose/foundation/gestures/飘花落叶言子世苏兰楪哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "processDelta", "<anonymous>", "(L飘花落叶言世子哲楪兰苏/飘花落叶言子楪苏兰哲世;)V"}, k = 3, mv = {2, 1, 0})
-    @InterfaceC6861(c = "androidx.compose.foundation.gestures.DragGestureNode$startListeningForEvents$1$1", f = "Draggable.kt", l = {515}, m = "invokeSuspend", v = 1)
-    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6553 {
+    @InterfaceC6862(c = "androidx.compose.foundation.gestures.DragGestureNode$startListeningForEvents$1$1", f = "Draggable.kt", l = {515}, m = "invokeSuspend", v = 1)
+    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6554 {
         final /* synthetic */ Ref$ObjectRef<AbstractC0469> $event;
         /* synthetic */ Object L$0;
         Object L$1;
@@ -33,22 +33,22 @@ final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda impl
         final /* synthetic */ AbstractC0463 this$0;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public AnonymousClass1(Ref$ObjectRef<AbstractC0469> ref$ObjectRef, AbstractC0463 abstractC0463, InterfaceC4356<? super AnonymousClass1> interfaceC4356) {
-            super(2, interfaceC4356);
+        public AnonymousClass1(Ref$ObjectRef<AbstractC0469> ref$ObjectRef, AbstractC0463 abstractC0463, InterfaceC4357<? super AnonymousClass1> interfaceC4357) {
+            super(2, interfaceC4357);
             this.$event = ref$ObjectRef;
             this.this$0 = abstractC0463;
         }
 
         @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-        public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-            AnonymousClass1 anonymousClass1 = new AnonymousClass1(this.$event, this.this$0, interfaceC4356);
+        public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+            AnonymousClass1 anonymousClass1 = new AnonymousClass1(this.$event, this.this$0, interfaceC4357);
             anonymousClass1.L$0 = obj;
             return anonymousClass1;
         }
 
-        @Override // p052.InterfaceC6553
-        public final Object invoke(InterfaceC6557 interfaceC6557, InterfaceC4356<? super C5175> interfaceC4356) {
-            return ((AnonymousClass1) create(interfaceC6557, interfaceC4356)).invokeSuspend(C5175.f14739);
+        @Override // p052.InterfaceC6554
+        public final Object invoke(InterfaceC6558 interfaceC6558, InterfaceC4357<? super C5176> interfaceC4357) {
+            return ((AnonymousClass1) create(interfaceC6558, interfaceC4357)).invokeSuspend(C5176.f14739);
         }
 
         /* JADX WARN: Multi-variable type inference failed */
@@ -72,17 +72,17 @@ final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda impl
                 java.lang.Object r1 = r5.L$1
                 kotlin.jvm.internal.Ref$ObjectRef r1 = (kotlin.jvm.internal.Ref$ObjectRef) r1
                 java.lang.Object r4 = r5.L$0
-                飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6557) r4
-                kotlin.AbstractC5184.m10206(r6)
+                飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6558) r4
+                kotlin.AbstractC5185.m10210(r6)
                 goto L52
             L16:
                 java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-                top.suzhelan.qstory.hook.item.C5919.m11250(r5)
+                top.suzhelan.qstory.hook.item.C5925.m11311(r5)
                 return r2
             L1c:
-                kotlin.AbstractC5184.m10206(r6)
+                kotlin.AbstractC5185.m10210(r6)
                 java.lang.Object r6 = r5.L$0
-                飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r6 = (p052.InterfaceC6557) r6
+                飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r6 = (p052.InterfaceC6558) r6
                 r4 = r6
             L24:
                 kotlin.jvm.internal.Ref$ObjectRef<androidx.compose.foundation.gestures.飘花落叶言子世哲楪兰苏> r6 = r5.$event
@@ -103,12 +103,12 @@ final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda impl
             L3d:
                 kotlin.jvm.internal.Ref$ObjectRef<androidx.compose.foundation.gestures.飘花落叶言子世哲楪兰苏> r1 = r5.$event
                 androidx.compose.foundation.gestures.飘花落叶言子世兰楪哲苏 r6 = r5.this$0
-                kotlinx.coroutines.channels.飘花落叶言子楪世兰苏哲 r6 = r6.f1416
+                kotlinx.coroutines.channels.飘花落叶言子楪世兰苏哲 r6 = r6.f1417
                 if (r6 == 0) goto L55
                 r5.L$0 = r4
                 r5.L$1 = r1
                 r5.label = r3
-                java.lang.Object r6 = kotlinx.coroutines.channels.C5189.m10218(r6, r5)
+                java.lang.Object r6 = kotlinx.coroutines.channels.C5190.m10222(r6, r5)
                 if (r6 != r0) goto L52
                 return r0
             L52:
@@ -120,7 +120,7 @@ final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda impl
                 r1.element = r6
                 goto L24
             L59:
-                kotlin.飘花落叶言子楪兰苏哲世 r5 = kotlin.C5175.f14739
+                kotlin.飘花落叶言子楪兰苏哲世 r5 = kotlin.C5176.f14739
                 return r5
             */
             throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.gestures.DragGestureNode$startListeningForEvents$1.AnonymousClass1.invokeSuspend(java.lang.Object):java.lang.Object");
@@ -128,26 +128,26 @@ final class DragGestureNode$startListeningForEvents$1 extends SuspendLambda impl
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public DragGestureNode$startListeningForEvents$1(AbstractC0463 abstractC0463, InterfaceC4356<? super DragGestureNode$startListeningForEvents$1> interfaceC4356) {
-        super(2, interfaceC4356);
+    public DragGestureNode$startListeningForEvents$1(AbstractC0463 abstractC0463, InterfaceC4357<? super DragGestureNode$startListeningForEvents$1> interfaceC4357) {
+        super(2, interfaceC4357);
         this.this$0 = abstractC0463;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        DragGestureNode$startListeningForEvents$1 dragGestureNode$startListeningForEvents$1 = new DragGestureNode$startListeningForEvents$1(this.this$0, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        DragGestureNode$startListeningForEvents$1 dragGestureNode$startListeningForEvents$1 = new DragGestureNode$startListeningForEvents$1(this.this$0, interfaceC4357);
         dragGestureNode$startListeningForEvents$1.L$0 = obj;
         return dragGestureNode$startListeningForEvents$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((DragGestureNode$startListeningForEvents$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC5401 interfaceC5401, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((DragGestureNode$startListeningForEvents$1) create(interfaceC5401, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:53:0x0104, code lost:
     
-        if (androidx.compose.foundation.gestures.AbstractC0463.m1209(r9, r8) != r0) goto L11;
+        if (androidx.compose.foundation.gestures.AbstractC0463.m1219(r9, r8) != r0) goto L11;
      */
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Path cross not found for [B:47:0x00e3, B:43:0x00cf], limit reached: 57 */

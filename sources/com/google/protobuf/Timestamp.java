@@ -1,16 +1,16 @@
 package com.google.protobuf;
 
-import com.google.protobuf.AbstractC3532;
+import com.google.protobuf.AbstractC3533;
 import com.google.protobuf.GeneratedMessage;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class Timestamp extends GeneratedMessage implements InterfaceC3717 {
+public final class Timestamp extends GeneratedMessage implements InterfaceC3718 {
     private static final Timestamp DEFAULT_INSTANCE;
     public static final int NANOS_FIELD_NUMBER = 2;
-    private static final InterfaceC3374 PARSER;
+    private static final InterfaceC3375 PARSER;
     public static final int SECONDS_FIELD_NUMBER = 1;
     private static final long serialVersionUID = 0;
     private byte memoizedIsInitialized;
@@ -18,13 +18,13 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
     private long seconds_;
 
     static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "Timestamp");
+        AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "Timestamp");
         DEFAULT_INSTANCE = new Timestamp();
-        PARSER = new C3720();
+        PARSER = new C3721();
     }
 
-    private Timestamp(GeneratedMessage.AbstractC3304 abstractC3304) {
-        super(abstractC3304);
+    private Timestamp(GeneratedMessage.AbstractC3305 abstractC3305) {
+        super(abstractC3305);
         this.seconds_ = 0L;
         this.nanos_ = 0;
         this.memoizedIsInitialized = (byte) -1;
@@ -34,11 +34,11 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
         return DEFAULT_INSTANCE;
     }
 
-    public static final C3662 getDescriptor() {
-        return AbstractC3718.f11536;
+    public static final C3663 getDescriptor() {
+        return AbstractC3719.f11541;
     }
 
-    public static C3319 newBuilder(Timestamp timestamp) {
+    public static C3320 newBuilder(Timestamp timestamp) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(timestamp);
     }
 
@@ -47,14 +47,14 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
     }
 
     public static Timestamp parseFrom(ByteBuffer byteBuffer) {
-        return (Timestamp) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+        return (Timestamp) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
     }
 
-    public static InterfaceC3374 parser() {
+    public static InterfaceC3375 parser() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -66,62 +66,62 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
         return getSeconds() == timestamp.getSeconds() && getNanos() == timestamp.getNanos() && getUnknownFields().equals(timestamp.getUnknownFields());
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    public C3662 getDescriptorForType() {
-        return AbstractC3718.f11536;
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    public C3663 getDescriptorForType() {
+        return AbstractC3719.f11541;
     }
 
-    @Override // com.google.protobuf.InterfaceC3717
+    @Override // com.google.protobuf.InterfaceC3718
     public int getNanos() {
         return this.nanos_;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public InterfaceC3374 getParserForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public InterfaceC3375 getParserForType() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.InterfaceC3717
+    @Override // com.google.protobuf.InterfaceC3718
     public long getSeconds() {
         return this.seconds_;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
     public int getSerializedSize() {
         int i = this.memoizedSize;
         if (i != -1) {
             return i;
         }
         long j = this.seconds_;
-        int iM7653 = j != 0 ? AbstractC3461.m7653(1, j) : 0;
+        int iM7640 = j != 0 ? AbstractC3462.m7640(1, j) : 0;
         int i2 = this.nanos_;
         if (i2 != 0) {
-            iM7653 += AbstractC3461.m7644(2, i2);
+            iM7640 += AbstractC3462.m7631(2, i2);
         }
-        int serializedSize = getUnknownFields().getSerializedSize() + iM7653;
+        int serializedSize = getUnknownFields().getSerializedSize() + iM7640;
         this.memoizedSize = serializedSize;
         return serializedSize;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public int hashCode() {
         int i = this.memoizedHashCode;
         if (i != 0) {
             return i;
         }
-        int iHashCode = getUnknownFields().hashCode() + ((getNanos() + ((((AbstractC3401.m7515(getSeconds()) + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 29);
+        int iHashCode = getUnknownFields().hashCode() + ((getNanos() + ((((AbstractC3402.m7502(getSeconds()) + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 29);
         this.memoizedHashCode = iHashCode;
         return iHashCode;
     }
 
     @Override // com.google.protobuf.GeneratedMessage
-    public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC3718.f11535;
-        c3618.m7840(Timestamp.class, C3319.class);
-        return c3618;
+    public C3619 internalGetFieldAccessorTable() {
+        C3619 c3619 = AbstractC3719.f11540;
+        c3619.m7827(Timestamp.class, C3320.class);
+        return c3619;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -134,39 +134,39 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
         return true;
     }
 
-    @Override // com.google.protobuf.AbstractC3532
-    public C3319 newBuilderForType(InterfaceC3531 interfaceC3531) {
-        return new C3319(interfaceC3531, null);
+    @Override // com.google.protobuf.AbstractC3533
+    public C3320 newBuilderForType(InterfaceC3532 interfaceC3532) {
+        return new C3320(interfaceC3532, null);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3319 toBuilder() {
-        C3720 c3720 = null;
-        return this == DEFAULT_INSTANCE ? new C3319(c3720) : new C3319(c3720).mergeFrom(this);
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3320 toBuilder() {
+        C3721 c3721 = null;
+        return this == DEFAULT_INSTANCE ? new C3320(c3721) : new C3320(c3721).mergeFrom(this);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public void writeTo(AbstractC3461 abstractC3461) {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public void writeTo(AbstractC3462 abstractC3462) {
         long j = this.seconds_;
         if (j != 0) {
-            abstractC3461.mo7661(1, j);
+            abstractC3462.mo7648(1, j);
         }
         int i = this.nanos_;
         if (i != 0) {
-            abstractC3461.mo7664(2, i);
+            abstractC3462.mo7651(2, i);
         }
-        getUnknownFields().writeTo(abstractC3461);
+        getUnknownFields().writeTo(abstractC3462);
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.Timestamp$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class C3319 extends GeneratedMessage.AbstractC3304 implements InterfaceC3717 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class C3320 extends GeneratedMessage.AbstractC3305 implements InterfaceC3718 {
         private int bitField0_;
         private int nanos_;
         private long seconds_;
 
-        public /* synthetic */ C3319(InterfaceC3531 interfaceC3531, C3720 c3720) {
-            this(interfaceC3531);
+        public /* synthetic */ C3320(InterfaceC3532 interfaceC3532, C3721 c3721) {
+            this(interfaceC3532);
         }
 
         private void buildPartial0(Timestamp timestamp) {
@@ -179,20 +179,20 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
             }
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3718.f11536;
+        public static final C3663 getDescriptor() {
+            return AbstractC3719.f11541;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public Timestamp build() {
             Timestamp timestampBuildPartial = buildPartial();
             if (timestampBuildPartial.isInitialized()) {
                 return timestampBuildPartial;
             }
-            throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) timestampBuildPartial);
+            throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) timestampBuildPartial);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public Timestamp buildPartial() {
             Timestamp timestamp = new Timestamp(this, null);
             if (this.bitField0_ != 0) {
@@ -202,73 +202,73 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
             return timestamp;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
         /* JADX INFO: renamed from: clear */
-        public C3319 mo7355clear() {
-            super.mo7355clear();
+        public C3320 mo7342clear() {
+            super.mo7342clear();
             this.bitField0_ = 0;
             this.seconds_ = 0L;
             this.nanos_ = 0;
             return this;
         }
 
-        public C3319 clearNanos() {
+        public C3320 clearNanos() {
             this.bitField0_ &= -3;
             this.nanos_ = 0;
             onChanged();
             return this;
         }
 
-        public C3319 clearSeconds() {
+        public C3320 clearSeconds() {
             this.bitField0_ &= -2;
             this.seconds_ = 0L;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3718.f11536;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3719.f11541;
         }
 
-        @Override // com.google.protobuf.InterfaceC3717
+        @Override // com.google.protobuf.InterfaceC3718
         public int getNanos() {
             return this.nanos_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3717
+        @Override // com.google.protobuf.InterfaceC3718
         public long getSeconds() {
             return this.seconds_;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3718.f11535;
-            c3618.m7840(Timestamp.class, C3319.class);
-            return c3618;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3719.f11540;
+            c3619.m7827(Timestamp.class, C3320.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             return true;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-        public C3319 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            c3696.getClass();
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+        public C3320 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            c3697.getClass();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iMo7718 = abstractC3473.mo7718();
-                        if (iMo7718 != 0) {
-                            if (iMo7718 == 8) {
-                                this.seconds_ = abstractC3473.mo7731();
+                        int iMo7705 = abstractC3474.mo7705();
+                        if (iMo7705 != 0) {
+                            if (iMo7705 == 8) {
+                                this.seconds_ = abstractC3474.mo7718();
                                 this.bitField0_ |= 1;
-                            } else if (iMo7718 == 16) {
-                                this.nanos_ = abstractC3473.mo7730();
+                            } else if (iMo7705 == 16) {
+                                this.nanos_ = abstractC3474.mo7717();
                                 this.bitField0_ |= 2;
-                            } else if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                            } else if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                             }
                         }
                         z = true;
@@ -284,46 +284,46 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
             return this;
         }
 
-        public C3319 setNanos(int i) {
+        public C3320 setNanos(int i) {
             this.nanos_ = i;
             this.bitField0_ |= 2;
             onChanged();
             return this;
         }
 
-        public C3319 setSeconds(long j) {
+        public C3320 setSeconds(long j) {
             this.seconds_ = j;
             this.bitField0_ |= 1;
             onChanged();
             return this;
         }
 
-        public /* synthetic */ C3319(C3720 c3720) {
+        public /* synthetic */ C3320(C3721 c3721) {
             this();
         }
 
-        private C3319() {
+        private C3320() {
         }
 
-        private C3319(InterfaceC3531 interfaceC3531) {
-            super(interfaceC3531);
+        private C3320(InterfaceC3532 interfaceC3532) {
+            super(interfaceC3532);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public Timestamp getDefaultInstanceForType() {
             return Timestamp.getDefaultInstance();
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-        public C3319 mergeFrom(InterfaceC3452 interfaceC3452) {
-            if (interfaceC3452 instanceof Timestamp) {
-                return mergeFrom((Timestamp) interfaceC3452);
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+        public C3320 mergeFrom(InterfaceC3453 interfaceC3453) {
+            if (interfaceC3453 instanceof Timestamp) {
+                return mergeFrom((Timestamp) interfaceC3453);
             }
-            super.mergeFrom(interfaceC3452);
+            super.mergeFrom(interfaceC3453);
             return this;
         }
 
-        public C3319 mergeFrom(Timestamp timestamp) {
+        public C3320 mergeFrom(Timestamp timestamp) {
             if (timestamp == Timestamp.getDefaultInstance()) {
                 return this;
             }
@@ -339,30 +339,30 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
         }
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
     public Timestamp getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
     }
 
-    public static Timestamp parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-        return (Timestamp) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+    public static Timestamp parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+        return (Timestamp) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3319 newBuilderForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3320 newBuilderForType() {
         return newBuilder();
     }
 
-    public static C3319 newBuilder() {
+    public static C3320 newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
     }
 
-    public static Timestamp parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-        return (Timestamp) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+    public static Timestamp parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+        return (Timestamp) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
     }
 
-    public /* synthetic */ Timestamp(GeneratedMessage.AbstractC3304 abstractC3304, C3720 c3720) {
-        this(abstractC3304);
+    public /* synthetic */ Timestamp(GeneratedMessage.AbstractC3305 abstractC3305, C3721 c3721) {
+        this(abstractC3305);
     }
 
     private Timestamp() {
@@ -372,34 +372,34 @@ public final class Timestamp extends GeneratedMessage implements InterfaceC3717 
     }
 
     public static Timestamp parseFrom(ByteString byteString) {
-        return (Timestamp) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+        return (Timestamp) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
     }
 
-    public static Timestamp parseFrom(ByteString byteString, C3696 c3696) {
-        return (Timestamp) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+    public static Timestamp parseFrom(ByteString byteString, C3697 c3697) {
+        return (Timestamp) ((AbstractC3528) PARSER).m7754(byteString, c3697);
     }
 
     public static Timestamp parseFrom(byte[] bArr) {
-        return (Timestamp) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+        return (Timestamp) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
     }
 
-    public static Timestamp parseFrom(byte[] bArr, C3696 c3696) {
-        return (Timestamp) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+    public static Timestamp parseFrom(byte[] bArr, C3697 c3697) {
+        return (Timestamp) ((AbstractC3528) PARSER).m7752(bArr, c3697);
     }
 
     public static Timestamp parseFrom(InputStream inputStream) {
         return (Timestamp) GeneratedMessage.parseWithIOException(PARSER, inputStream);
     }
 
-    public static Timestamp parseFrom(InputStream inputStream, C3696 c3696) {
-        return (Timestamp) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+    public static Timestamp parseFrom(InputStream inputStream, C3697 c3697) {
+        return (Timestamp) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
     }
 
-    public static Timestamp parseFrom(AbstractC3473 abstractC3473) {
-        return (Timestamp) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+    public static Timestamp parseFrom(AbstractC3474 abstractC3474) {
+        return (Timestamp) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
     }
 
-    public static Timestamp parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-        return (Timestamp) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+    public static Timestamp parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+        return (Timestamp) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
     }
 }

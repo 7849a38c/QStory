@@ -1,58 +1,107 @@
 package com.alibaba.fastjson2.util;
 
 import androidx.collection.C0276;
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.InterfaceC2911;
-import java.lang.reflect.Type;
+import com.alibaba.fastjson2.InterfaceC2916;
+import com.alibaba.fastjson2.JSONArray;
+import java.lang.reflect.GenericDeclaration;
+import java.lang.reflect.Method;
+import java.math.BigDecimal;
+import java.math.BigInteger;
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
-import p291.InterfaceC8531;
-import p293.AbstractC8575;
+import java.util.function.Supplier;
+import p144.C7547;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2857 implements InterfaceC8531 {
+public final class C2857 implements Function {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public byte[] f8957;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Object f8956;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Function f8958;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final GenericDeclaration f8957;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final long f8959;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f8958 = 1;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f8960;
+    public C2857(Class cls, Object obj) {
+        this.f8957 = cls;
+        this.f8956 = obj;
+    }
 
-    public C2857(Class cls) {
-        String strM5898 = AbstractC2866.m5898(cls);
-        this.f8960 = strM5898;
-        this.f8959 = AbstractC2859.m5729(strM5898);
-        try {
-            this.f8958 = AbstractC8575.m14120(cls.getMethod("asMap", null));
-        } catch (NoSuchMethodException e) {
-            C0276.m842("create Guava AsMapWriter error", e);
-            throw null;
+    @Override // java.util.function.Function
+    public final Object apply(Object obj) {
+        int i = this.f8958;
+        Object obj2 = this.f8956;
+        GenericDeclaration genericDeclaration = this.f8957;
+        switch (i) {
+            case 0:
+                Object obj3 = ((Supplier) obj2).get();
+                for (Map.Entry entry : ((Map) obj).entrySet()) {
+                    try {
+                        ((Method) genericDeclaration).invoke(obj3, entry.getKey(), (Iterable) entry.getValue());
+                    } catch (Throwable th) {
+                        C0276.m843("putAll ArrayListMultimap error", th);
+                        return null;
+                    }
+                }
+                return obj3;
+            default:
+                Class cls = (Class) genericDeclaration;
+                String str = (String) obj;
+                if (str == null || "null".equals(str) || str.isEmpty()) {
+                    return obj2;
+                }
+                if (cls == Byte.TYPE || cls == Byte.class) {
+                    return Byte.valueOf(Byte.parseByte(str));
+                }
+                if (cls == Short.TYPE || cls == Short.class) {
+                    return Short.valueOf(Short.parseShort(str));
+                }
+                if (cls == Integer.TYPE || cls == Integer.class) {
+                    return Integer.valueOf(Integer.parseInt(str));
+                }
+                if (cls == Long.TYPE || cls == Long.class) {
+                    return (AbstractC2849.m5688(str) || str.length() != 19) ? Long.valueOf(Long.parseLong(str)) : Long.valueOf(AbstractC2866.m5895(str, AbstractC2866.f9027));
+                }
+                if (cls == Float.TYPE || cls == Float.class) {
+                    return Float.valueOf(Float.parseFloat(str));
+                }
+                if (cls == Double.TYPE || cls == Double.class) {
+                    return Double.valueOf(Double.parseDouble(str));
+                }
+                if (cls == Character.TYPE || cls == Character.class) {
+                    return Character.valueOf(str.charAt(0));
+                }
+                if (cls == Boolean.TYPE || cls == Boolean.class) {
+                    return Boolean.valueOf("true".equals(str));
+                }
+                if (cls == BigDecimal.class) {
+                    return new BigDecimal(str);
+                }
+                if (cls == BigInteger.class) {
+                    return new BigInteger(str);
+                }
+                if (cls == Collections.class || cls == List.class || cls == JSONArray.class) {
+                    if (str.charAt(0) == '[') {
+                        return InterfaceC2916.m6369(str, cls);
+                    }
+                    if (str.indexOf(44) != -1) {
+                        return Arrays.asList(str.split(","));
+                    }
+                }
+                C7547.m12771("can not convert to ", cls, ", value : ", str);
+                return null;
         }
     }
 
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo5633(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        if (abstractC2896.m6043(obj, type, j)) {
-            if (this.f8957 == null) {
-                this.f8957 = InterfaceC2911.m6297(this.f8960);
-            }
-            abstractC2896.mo5998(this.f8959, this.f8957);
-        }
-        abstractC2896.mo5951((Map) this.f8958.apply(obj));
-    }
-
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        abstractC2896.mo5951((Map) this.f8958.apply(obj));
+    public C2857(Supplier supplier, Method method) {
+        this.f8956 = supplier;
+        this.f8957 = method;
     }
 }

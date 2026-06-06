@@ -1,191 +1,204 @@
 package p073;
 
-import kotlin.C5175;
-import kotlin.reflect.jvm.internal.impl.resolve.ReturnValueStatus;
-import kotlin.reflect.jvm.internal.impl.resolve.jvm.JvmPrimitiveType;
-import p052.InterfaceC6557;
+import androidx.compose.animation.core.C0325;
+import androidx.compose.foundation.text.C1012;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.AbstractC5187;
+import kotlin.InterfaceC5184;
+import kotlin.LazyThreadSafetyMode;
+import kotlin.reflect.jvm.internal.impl.builtins.jvm.C4410;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4463;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4477;
+import kotlin.reflect.jvm.internal.impl.load.java.AnnotationQualifierApplicabilityType;
+import kotlin.reflect.jvm.internal.impl.load.java.C4610;
+import kotlin.reflect.jvm.internal.impl.load.java.C4620;
+import kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.C4577;
+import kotlin.reflect.jvm.internal.impl.load.java.typeEnhancement.MutabilityQualifier;
+import kotlin.reflect.jvm.internal.impl.load.java.typeEnhancement.NullabilityQualifier;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4878;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4882;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4896;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4917;
+import kotlin.reflect.jvm.internal.impl.types.checker.AbstractC4860;
+import p046.InterfaceC6479;
+import p066.AbstractC6870;
+import p079.AbstractC6989;
+import p083.C7041;
+import p097.InterfaceC7220;
+import p097.InterfaceC7228;
+import p098.C7239;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪哲子苏兰.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: renamed from: 飘花落叶言世楪哲子苏兰.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6938 implements InterfaceC6557 {
+public final class C6938 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final String f18515;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final boolean f18505;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f18516;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final AnnotationQualifierApplicabilityType f18506;
 
-    public /* synthetic */ C6938(String str, int i) {
-        this.f18516 = i;
-        this.f18515 = str;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C0325 f18507;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final boolean f18508;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final InterfaceC6479 f18509;
+
+    public C6938(InterfaceC6479 interfaceC6479, boolean z, C0325 c0325, AnnotationQualifierApplicabilityType annotationQualifierApplicabilityType, boolean z2) {
+        c0325.getClass();
+        annotationQualifierApplicabilityType.getClass();
+        this.f18509 = interfaceC6479;
+        this.f18508 = z;
+        this.f18507 = c0325;
+        this.f18506 = annotationQualifierApplicabilityType;
+        this.f18505 = z2;
     }
 
-    @Override // p052.InterfaceC6557
-    public final Object invoke(Object obj) {
-        int i = this.f18516;
-        C5175 c5175 = C5175.f14739;
-        String str = this.f18515;
-        C6932 c6932 = (C6932) obj;
-        switch (i) {
-            case 0:
-                c6932.getClass();
-                C6924 c6924 = AbstractC6940.f18520;
-                c6932.m12202(str, c6924, c6924);
-                break;
-            case 1:
-                c6932.getClass();
-                c6932.m12202(str, AbstractC6940.f18520);
-                break;
-            case 2:
-                c6932.getClass();
-                c6932.m12202(str, AbstractC6940.f18520);
-                break;
-            case 3:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18520);
-                break;
-            case 4:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18520);
-                break;
-            case 5:
-                c6932.getClass();
-                c6932.m12202(str, AbstractC6940.f18520);
-                break;
-            case 6:
-                c6932.getClass();
-                c6932.m12202(str, AbstractC6940.f18520);
-                break;
-            case 7:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18520);
-                break;
-            case 8:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18520);
-                break;
-            case 9:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18520);
-                ReturnValueStatus returnValueStatus = ReturnValueStatus.MustUse;
-                break;
-            case 10:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18520);
-                ReturnValueStatus returnValueStatus2 = ReturnValueStatus.MustUse;
-                break;
-            case 11:
-                c6932.getClass();
-                C6924 c69242 = AbstractC6940.f18520;
-                c6932.m12202(str, c69242, c69242, c69242);
-                break;
-            case 12:
-                c6932.getClass();
-                C6924 c69243 = AbstractC6940.f18520;
-                c6932.m12202(str, c69243);
-                c6932.m12202(str, c69243);
-                c6932.m12201(str, AbstractC6940.f18521);
-                break;
-            case 13:
-                c6932.getClass();
-                C6924 c69244 = AbstractC6940.f18520;
-                c6932.m12202(str, c69244);
-                c6932.m12202(str, c69244);
-                c6932.m12201(str, AbstractC6940.f18521);
-                break;
-            case 14:
-                c6932.getClass();
-                C6924 c69245 = AbstractC6940.f18520;
-                c6932.m12202(str, c69245);
-                c6932.m12202(str, c69245);
-                c6932.m12202(str, c69245);
-                c6932.m12200(JvmPrimitiveType.BOOLEAN);
-                break;
-            case 15:
-                c6932.getClass();
-                C6924 c69246 = AbstractC6940.f18520;
-                c6932.m12202(str, c69246, c69246, c69246, c69246);
-                break;
-            case 16:
-                c6932.getClass();
-                C6924 c69247 = AbstractC6940.f18520;
-                c6932.m12202(str, c69247);
-                c6932.m12202(str, c69247);
-                c6932.m12201(str, AbstractC6940.f18521);
-                break;
-            case 17:
-                c6932.getClass();
-                C6924 c69248 = AbstractC6940.f18520;
-                c6932.m12202(str, c69248, c69248);
-                c6932.m12200(JvmPrimitiveType.BOOLEAN);
-                break;
-            case 18:
-                c6932.getClass();
-                C6924 c69249 = AbstractC6940.f18520;
-                c6932.m12202(str, c69249);
-                c6932.m12202(str, c69249);
-                c6932.m12201(str, AbstractC6940.f18521);
-                break;
-            case 19:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18520, AbstractC6940.f18519);
-                ReturnValueStatus returnValueStatus3 = ReturnValueStatus.MustUse;
-                break;
-            case 20:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18519);
-                ReturnValueStatus returnValueStatus4 = ReturnValueStatus.MustUse;
-                break;
-            case 21:
-                c6932.getClass();
-                c6932.m12202(str, AbstractC6940.f18520, AbstractC6940.f18519);
-                break;
-            case 22:
-                c6932.getClass();
-                c6932.m12201(str, AbstractC6940.f18521);
-                break;
-            case 23:
-                c6932.getClass();
-                c6932.m12202(str, AbstractC6940.f18520);
-                c6932.m12200(JvmPrimitiveType.BOOLEAN);
-                break;
-            case 24:
-                c6932.getClass();
-                C6924 c692410 = AbstractC6940.f18520;
-                c6932.m12202(str, c692410);
-                c6932.m12202(str, c692410);
-                c6932.m12200(JvmPrimitiveType.BOOLEAN);
-                break;
-            case 25:
-                c6932.getClass();
-                c6932.m12202(str, AbstractC6940.f18520);
-                break;
-            case 26:
-                c6932.getClass();
-                C6924 c692411 = AbstractC6940.f18520;
-                c6932.m12201(str, c692411, c692411);
-                ReturnValueStatus returnValueStatus5 = ReturnValueStatus.MustUse;
-                break;
-            case 27:
-                c6932.getClass();
-                C6924 c692412 = AbstractC6940.f18520;
-                c6932.m12202(str, c692412);
-                c6932.m12202(str, c692412);
-                break;
-            case 28:
-                c6932.getClass();
-                C6924 c692413 = AbstractC6940.f18520;
-                c6932.m12202(str, c692413);
-                c6932.m12201(str, c692413);
-                break;
-            default:
-                c6932.getClass();
-                C6924 c692414 = AbstractC6940.f18520;
-                c6932.m12202(str, c692414);
-                c6932.m12202(str, c692414);
-                c6932.m12201(str, c692414);
-                break;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static NullabilityQualifier m12232(InterfaceC7220 interfaceC7220) {
+        AbstractC4878 abstractC4878M9706;
+        AbstractC4878 abstractC4878M97062;
+        interfaceC7220.getClass();
+        AbstractC4896 abstractC4896M9707 = AbstractC4860.m9707(interfaceC7220);
+        if (abstractC4896M9707 == null || (abstractC4878M9706 = AbstractC4860.m9667(abstractC4896M9707)) == null) {
+            abstractC4878M9706 = AbstractC4860.m9706(interfaceC7220);
+            abstractC4878M9706.getClass();
         }
-        return c5175;
+        if (AbstractC4860.m9683(abstractC4878M9706)) {
+            return NullabilityQualifier.NULLABLE;
+        }
+        AbstractC4896 abstractC4896M97072 = AbstractC4860.m9707(interfaceC7220);
+        if (abstractC4896M97072 == null || (abstractC4878M97062 = AbstractC4860.m9717(abstractC4896M97072)) == null) {
+            abstractC4878M97062 = AbstractC4860.m9706(interfaceC7220);
+            abstractC4878M97062.getClass();
+        }
+        if (AbstractC4860.m9683(abstractC4878M97062)) {
+            return null;
+        }
+        return NullabilityQualifier.NOT_NULL;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static MutabilityQualifier m12233(InterfaceC7220 interfaceC7220) {
+        AbstractC4878 abstractC4878M9706;
+        AbstractC4878 abstractC4878M97062;
+        String str = C4410.f12987;
+        interfaceC7220.getClass();
+        AbstractC4896 abstractC4896M9707 = AbstractC4860.m9707(interfaceC7220);
+        if (abstractC4896M9707 == null || (abstractC4878M9706 = AbstractC4860.m9667(abstractC4896M9707)) == null) {
+            abstractC4878M9706 = AbstractC4860.m9706(interfaceC7220);
+            abstractC4878M9706.getClass();
+        }
+        C7239 c7239 = AbstractC4917.f14247;
+        InterfaceC4477 interfaceC4477Mo9211 = abstractC4878M9706.mo9722().mo9211();
+        AbstractC6989 abstractC6989 = interfaceC4477Mo9211 instanceof AbstractC6989 ? (AbstractC6989) interfaceC4477Mo9211 : null;
+        if (C4410.f12993.containsKey(abstractC6989 != null ? AbstractC6870.m12101(abstractC6989) : null)) {
+            return MutabilityQualifier.READ_ONLY;
+        }
+        AbstractC4896 abstractC4896M97072 = AbstractC4860.m9707(interfaceC7220);
+        if (abstractC4896M97072 == null || (abstractC4878M97062 = AbstractC4860.m9717(abstractC4896M97072)) == null) {
+            abstractC4878M97062 = AbstractC4860.m9706(interfaceC7220);
+            abstractC4878M97062.getClass();
+        }
+        InterfaceC4477 interfaceC4477Mo92112 = abstractC4878M97062.mo9722().mo9211();
+        AbstractC6989 abstractC69892 = interfaceC4477Mo92112 instanceof AbstractC6989 ? (AbstractC6989) interfaceC4477Mo92112 : null;
+        if (C4410.f12996.containsKey(abstractC69892 != null ? AbstractC6870.m12101(abstractC69892) : null)) {
+            return MutabilityQualifier.MUTABLE;
+        }
+        return null;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static void m12234(Object obj, ArrayList arrayList, C1012 c1012) {
+        arrayList.add(obj);
+        Iterable iterable = (Iterable) c1012.invoke(obj);
+        if (iterable != null) {
+            Iterator it = iterable.iterator();
+            while (it.hasNext()) {
+                m12234(it.next(), arrayList, c1012);
+            }
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final ArrayList m12235(InterfaceC7220 interfaceC7220) {
+        C0325 c0325 = this.f18507;
+        C4620 c4620 = (C4620) ((InterfaceC5184) c0325.f1094).getValue();
+        C4610 c4610 = ((C7041) c0325.f1095).f18903;
+        interfaceC7220.getClass();
+        C6928 c6928 = new C6928(interfaceC7220, C4610.m9218(c4610, c4620, ((AbstractC4882) interfaceC7220).getAnnotations()), null);
+        C1012 c1012 = new C1012(this, 22);
+        ArrayList arrayList = new ArrayList(1);
+        m12234(c6928, arrayList, c1012);
+        return arrayList;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C6931 m12236(InterfaceC7228 interfaceC7228) {
+        List list;
+        NullabilityQualifier nullabilityQualifier;
+        interfaceC7228.getClass();
+        if (!(interfaceC7228 instanceof C4577)) {
+            return null;
+        }
+        List upperBounds = ((InterfaceC4463) interfaceC7228).getUpperBounds();
+        upperBounds.getClass();
+        if (upperBounds.isEmpty()) {
+            return null;
+        }
+        Iterator it = upperBounds.iterator();
+        while (it.hasNext()) {
+            if (!AbstractC4860.m9687((InterfaceC7220) it.next())) {
+                ArrayList arrayList = new ArrayList();
+                for (Object obj : upperBounds) {
+                    if (m12232((InterfaceC7220) obj) != null) {
+                        arrayList.add(obj);
+                    }
+                }
+                InterfaceC5184 interfaceC5184M10215 = AbstractC5187.m10215(LazyThreadSafetyMode.NONE, new C6930(upperBounds, this));
+                if (!arrayList.isEmpty()) {
+                    if (!arrayList.isEmpty()) {
+                        Iterator it2 = arrayList.iterator();
+                        if (it2.hasNext()) {
+                            ((InterfaceC7220) it2.next()).getClass();
+                            list = upperBounds;
+                        }
+                    }
+                    return new C6931(NullabilityQualifier.FORCE_FLEXIBILITY, false);
+                }
+                if (((List) interfaceC5184M10215.getValue()).isEmpty()) {
+                    return null;
+                }
+                List list2 = (List) interfaceC5184M10215.getValue();
+                if (list2 == null || !list2.isEmpty()) {
+                    Iterator it3 = list2.iterator();
+                    if (it3.hasNext()) {
+                        ((InterfaceC7220) it3.next()).getClass();
+                        list = (List) interfaceC5184M10215.getValue();
+                    }
+                }
+                return new C6931(NullabilityQualifier.FORCE_FLEXIBILITY, true);
+                if (list == null || !list.isEmpty()) {
+                    Iterator it4 = list.iterator();
+                    while (it4.hasNext()) {
+                        if (!AbstractC4860.m9673((InterfaceC7220) it4.next())) {
+                            nullabilityQualifier = NullabilityQualifier.NOT_NULL;
+                            break;
+                        }
+                    }
+                    nullabilityQualifier = NullabilityQualifier.NULLABLE;
+                } else {
+                    nullabilityQualifier = NullabilityQualifier.NULLABLE;
+                }
+                return new C6931(nullabilityQualifier, list != upperBounds);
+            }
+        }
+        return null;
     }
 }

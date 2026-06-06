@@ -12,10 +12,10 @@ import com.android.dx.ssa.SsaInsn;
 import com.android.dx.ssa.SsaMethod;
 import com.android.dx.util.IntIterator;
 import java.util.ArrayList;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class RegisterAllocator {
     protected final InterferenceGraph interference;
@@ -49,11 +49,11 @@ public abstract class RegisterAllocator {
         ArrayList<SsaInsn> insns = block.getInsns();
         int iIndexOf = insns.indexOf(ssaInsn);
         if (iIndexOf < 0) {
-            C5919.m11249("specified insn is not in this block");
+            C5925.m11310("specified insn is not in this block");
             return null;
         }
         if (iIndexOf != insns.size() - 1) {
-            C7546.m12735(ssaInsn.toHuman(), "Adding move here not supported:");
+            C7547.m12764(ssaInsn.toHuman(), "Adding move here not supported:");
             return null;
         }
         RegisterSpec registerSpecMake = RegisterSpec.make(this.ssaMeth.makeNewSsaReg(), registerSpec.getTypeBearer());

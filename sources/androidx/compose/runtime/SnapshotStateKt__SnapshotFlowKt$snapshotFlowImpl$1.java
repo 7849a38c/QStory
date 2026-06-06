@@ -1,20 +1,20 @@
 package androidx.compose.runtime;
 
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import kotlinx.coroutines.flow.InterfaceC5317;
-import p052.InterfaceC6542;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import kotlinx.coroutines.flow.InterfaceC5318;
+import p052.InterfaceC6543;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1", f = "SnapshotFlow.kt", l = {476, 479, 484}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1", f = "SnapshotFlow.kt", l = {476, 479, 484}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u0002\"\u0004\b\u0000\u0010\u0000*\b\u0012\u0004\u0012\u00028\u00000\u0001H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"T", "Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLambda implements InterfaceC6553 {
-    final /* synthetic */ InterfaceC6542 $block;
+final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLambda implements InterfaceC6554 {
+    final /* synthetic */ InterfaceC6543 $block;
     final /* synthetic */ C1329 $externalManager;
     private /* synthetic */ Object L$0;
     Object L$1;
@@ -23,22 +23,22 @@ final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLa
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1(C1329 c1329, InterfaceC6542 interfaceC6542, InterfaceC4356<? super SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1> interfaceC4356) {
-        super(2, interfaceC4356);
+    public SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1(C1329 c1329, InterfaceC6543 interfaceC6543, InterfaceC4357<? super SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1> interfaceC4357) {
+        super(2, interfaceC4357);
         this.$externalManager = c1329;
-        this.$block = interfaceC6542;
+        this.$block = interfaceC6543;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 snapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 = new SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1(this.$externalManager, this.$block, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 snapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 = new SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1(this.$externalManager, this.$block, interfaceC4357);
         snapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1.L$0 = obj;
         return snapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(InterfaceC5317 interfaceC5317, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1) create(interfaceC5317, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(InterfaceC5318 interfaceC5318, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1) create(interfaceC5318, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -107,48 +107,48 @@ final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLa
         L10:
             java.lang.Object r1 = r9.L$3
             java.lang.Object r4 = r9.L$2
-            kotlinx.coroutines.channels.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.channels.InterfaceC5206) r4
+            kotlinx.coroutines.channels.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.channels.InterfaceC5207) r4
             java.lang.Object r6 = r9.L$1
             androidx.compose.runtime.飘花落叶言子哲世楪兰苏 r6 = (androidx.compose.runtime.C1329) r6
             java.lang.Object r7 = r9.L$0
-            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r7 = (kotlinx.coroutines.flow.InterfaceC5317) r7
-            kotlin.AbstractC5184.m10206(r10)     // Catch: java.lang.Throwable -> L22
+            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r7 = (kotlinx.coroutines.flow.InterfaceC5318) r7
+            kotlin.AbstractC5185.m10210(r10)     // Catch: java.lang.Throwable -> L22
             goto L73
         L22:
             r10 = move-exception
             goto La6
         L25:
             java.lang.String r9 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r9)
             return r5
         L2b:
             java.lang.Object r1 = r9.L$3
             java.lang.Object r4 = r9.L$2
-            kotlinx.coroutines.channels.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.channels.InterfaceC5206) r4
+            kotlinx.coroutines.channels.飘花落叶言子楪苏世兰哲 r4 = (kotlinx.coroutines.channels.InterfaceC5207) r4
             java.lang.Object r6 = r9.L$1
             androidx.compose.runtime.飘花落叶言子哲世楪兰苏 r6 = (androidx.compose.runtime.C1329) r6
             java.lang.Object r7 = r9.L$0
-            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r7 = (kotlinx.coroutines.flow.InterfaceC5317) r7
-            kotlin.AbstractC5184.m10206(r10)     // Catch: java.lang.Throwable -> L22
+            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r7 = (kotlinx.coroutines.flow.InterfaceC5318) r7
+            kotlin.AbstractC5185.m10210(r10)     // Catch: java.lang.Throwable -> L22
             goto L84
         L3d:
-            kotlin.AbstractC5184.m10206(r10)
+            kotlin.AbstractC5185.m10210(r10)
             java.lang.Object r10 = r9.L$0
             r7 = r10
-            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r7 = (kotlinx.coroutines.flow.InterfaceC5317) r7
+            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r7 = (kotlinx.coroutines.flow.InterfaceC5318) r7
             androidx.compose.runtime.飘花落叶言子哲世楪兰苏 r10 = r9.$externalManager
             if (r10 != 0) goto L55
             androidx.compose.runtime.飘花落叶言子哲世楪兰苏 r10 = new androidx.compose.runtime.飘花落叶言子哲世楪兰苏
             r10.<init>()
             androidx.compose.runtime.飘花落叶言子哲世楪苏兰 r1 = new androidx.compose.runtime.飘花落叶言子哲世楪苏兰
             r1.<init>()
-            r10.f3885 = r1
+            r10.f3886 = r1
         L55:
             r6 = r10
             r10 = 6
-            kotlinx.coroutines.channels.飘花落叶言子楪世兰苏哲 r10 = kotlinx.coroutines.channels.AbstractC5204.m10278(r4, r10, r5)
+            kotlinx.coroutines.channels.飘花落叶言子楪世兰苏哲 r10 = kotlinx.coroutines.channels.AbstractC5205.m10282(r4, r10, r5)
             飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰 r1 = r9.$block     // Catch: java.lang.Throwable -> La3
-            java.lang.Object r1 = r6.m2389(r10, r1)     // Catch: java.lang.Throwable -> La3
+            java.lang.Object r1 = r6.m2399(r10, r1)     // Catch: java.lang.Throwable -> La3
             r9.L$0 = r7     // Catch: java.lang.Throwable -> La3
             r9.L$1 = r6     // Catch: java.lang.Throwable -> La3
             r9.L$2 = r10     // Catch: java.lang.Throwable -> La3
@@ -165,13 +165,13 @@ final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLa
             r9.L$2 = r4     // Catch: java.lang.Throwable -> L22
             r9.L$3 = r1     // Catch: java.lang.Throwable -> L22
             r9.label = r3     // Catch: java.lang.Throwable -> L22
-            java.lang.Object r10 = r4.mo10240(r9)     // Catch: java.lang.Throwable -> L22
+            java.lang.Object r10 = r4.mo10244(r9)     // Catch: java.lang.Throwable -> L22
             if (r10 != r0) goto L84
             goto La0
         L84:
             飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰 r10 = r9.$block     // Catch: java.lang.Throwable -> L22
-            java.lang.Object r10 = r6.m2389(r4, r10)     // Catch: java.lang.Throwable -> L22
-            boolean r8 = kotlin.jvm.internal.AbstractC4394.m8917(r10, r1)     // Catch: java.lang.Throwable -> L22
+            java.lang.Object r10 = r6.m2399(r4, r10)     // Catch: java.lang.Throwable -> L22
+            boolean r8 = kotlin.jvm.internal.AbstractC4395.m8907(r10, r1)     // Catch: java.lang.Throwable -> L22
             if (r8 != 0) goto L73
             r9.L$0 = r7     // Catch: java.lang.Throwable -> L22
             r9.L$1 = r6     // Catch: java.lang.Throwable -> L22
@@ -190,21 +190,21 @@ final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLa
             r4 = r10
             r10 = r0
         La6:
-            androidx.compose.runtime.飘花落叶言子哲世苏楪兰 r0 = r6.f3885
+            androidx.compose.runtime.飘花落叶言子哲世苏楪兰 r0 = r6.f3886
             if (r0 == 0) goto Lad
-            r0.mo2390(r4)
+            r0.mo2400(r4)
         Lad:
             androidx.compose.runtime.飘花落叶言子哲世楪兰苏 r9 = r9.$externalManager
             if (r9 != 0) goto Lc0
-            androidx.compose.runtime.飘花落叶言子哲世苏楪兰 r9 = r6.f3885
+            androidx.compose.runtime.飘花落叶言子哲世苏楪兰 r9 = r6.f3886
             if (r9 == 0) goto Lb6
             goto Lbb
         Lb6:
             java.lang.String r0 = "Called dispose on a manager that has been disposed of"
-            androidx.compose.runtime.AbstractC1392.m2527(r0)
+            androidx.compose.runtime.AbstractC1392.m2537(r0)
         Lbb:
-            r9.mo2393()
-            r6.f3885 = r5
+            r9.mo2403()
+            r6.f3886 = r5
         Lc0:
             throw r10
         */

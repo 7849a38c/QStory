@@ -33,180 +33,180 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.UUID;
 import java.util.concurrent.atomic.AtomicInteger;
-import lin.xposed.hook.javaplugin.C5553;
-import p116.C7341;
-import p130.C7501;
-import p142.C7537;
+import lin.xposed.hook.javaplugin.C5554;
+import p116.C7342;
+import p130.C7502;
 import p142.C7538;
-import p142.InterfaceC7536;
-import p160.AbstractC7635;
-import p160.C7634;
-import p392.AbstractC9124;
-import top.suzhelan.qstory.hook.item.C5919;
+import p142.C7539;
+import p142.InterfaceC7537;
+import p160.AbstractC7636;
+import p160.C7635;
+import p251.AbstractC8175;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractComponentCallbacksC2338 implements ComponentCallbacks, View.OnCreateContextMenuListener, InterfaceC2388, InterfaceC2421, InterfaceC2405, InterfaceC7536 {
+public abstract class AbstractComponentCallbacksC2338 implements ComponentCallbacks, View.OnCreateContextMenuListener, InterfaceC2388, InterfaceC2421, InterfaceC2405, InterfaceC7537 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-    public static final Object f6875 = new Object();
+    public static final Object f6876 = new Object();
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-    public boolean f6876;
+    public boolean f6877;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public boolean f6878;
+    public boolean f6879;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-    public View f6880;
+    public View f6881;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public ViewGroup f6881;
+    public ViewGroup f6882;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public boolean f6882;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
     public boolean f6883;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-    public int f6884;
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
+    public boolean f6884;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
     public int f6885;
 
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+    public int f6886;
+
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public boolean f6886;
+    public boolean f6887;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public String f6887;
+    public String f6888;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public boolean f6888;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
     public boolean f6889;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
     public boolean f6890;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
     public boolean f6891;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
     public boolean f6892;
 
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public boolean f6893;
+
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public AbstractComponentCallbacksC2338 f6894;
+    public AbstractComponentCallbacksC2338 f6895;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public C2319 f6896;
+    public C2319 f6897;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public AbstractC2313 f6897;
+    public AbstractC2313 f6898;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public int f6898;
+    public int f6899;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public boolean f6899;
+    public boolean f6900;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public Bundle f6901;
+    public Bundle f6902;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public int f6903;
+    public int f6904;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public Bundle f6904;
+    public Bundle f6905;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public AbstractComponentCallbacksC2338 f6905;
+    public AbstractComponentCallbacksC2338 f6906;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public Bundle f6906;
+    public Bundle f6907;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public SparseArray f6907;
+    public SparseArray f6908;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
-    public final C2344 f6909;
+    public final C2344 f6910;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
-    public final ArrayList f6910;
+    public final ArrayList f6911;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲兰楪, reason: contains not printable characters */
-    public C7537 f6911;
+    public C7538 f6912;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-    public C2428 f6912;
+    public C2428 f6913;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-    public final C2374 f6913;
+    public final C2374 f6914;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-    public C2355 f6914;
+    public C2355 f6915;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-    public boolean f6915;
+    public boolean f6916;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-    public C2334 f6916;
+    public C2334 f6917;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-    public Lifecycle$State f6917;
+    public Lifecycle$State f6918;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-    public C2386 f6918;
+    public C2386 f6919;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-    public boolean f6919;
+    public boolean f6920;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-    public String f6920;
+    public String f6921;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int f6908 = -1;
+    public int f6909 = -1;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public String f6900 = UUID.randomUUID().toString();
+    public String f6901 = UUID.randomUUID().toString();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public String f6902 = null;
+    public String f6903 = null;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public Boolean f6893 = null;
+    public Boolean f6894 = null;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public C2309 f6895 = new C2309();
+    public C2309 f6896 = new C2309();
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-    public final boolean f6879 = true;
+    public final boolean f6880 = true;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-    public boolean f6877 = true;
+    public boolean f6878 = true;
 
     public AbstractComponentCallbacksC2338() {
         new RunnableC2350(this, 1);
-        this.f6917 = Lifecycle$State.RESUMED;
-        this.f6913 = new C2374();
+        this.f6918 = Lifecycle$State.RESUMED;
+        this.f6914 = new C2374();
         new AtomicInteger();
-        this.f6910 = new ArrayList();
-        this.f6909 = new C2344(this);
-        m4452();
+        this.f6911 = new ArrayList();
+        this.f6910 = new C2344(this);
+        m4462();
     }
 
     private void registerOnPreAttachListener(AbstractC2333 abstractC2333) {
-        if (this.f6908 < 0) {
-            this.f6910.add(abstractC2333);
+        if (this.f6909 < 0) {
+            this.f6911.add(abstractC2333);
             return;
         }
-        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = ((C2344) abstractC2333).f6941;
-        abstractComponentCallbacksC2338.f6911.m12730();
-        AbstractC2435.m4520(abstractComponentCallbacksC2338);
-        Bundle bundle = abstractComponentCallbacksC2338.f6906;
-        abstractComponentCallbacksC2338.f6911.m12729(bundle != null ? bundle.getBundle("registryState") : null);
+        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = ((C2344) abstractC2333).f6942;
+        abstractComponentCallbacksC2338.f6912.m12759();
+        AbstractC2435.m4530(abstractComponentCallbacksC2338);
+        Bundle bundle = abstractComponentCallbacksC2338.f6907;
+        abstractComponentCallbacksC2338.f6912.m12758(bundle != null ? bundle.getBundle("registryState") : null);
     }
 
     public final boolean equals(Object obj) {
@@ -214,9 +214,9 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
-    public final AbstractC7635 getDefaultViewModelCreationExtras() {
+    public final AbstractC7636 getDefaultViewModelCreationExtras() {
         Application application;
-        Context applicationContext = m4425().getApplicationContext();
+        Context applicationContext = m4435().getApplicationContext();
         while (true) {
             if (!(applicationContext instanceof ContextWrapper)) {
                 application = null;
@@ -228,32 +228,32 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
             }
             applicationContext = ((ContextWrapper) applicationContext).getBaseContext();
         }
-        if (application == null && AbstractC2313.m4352(3)) {
-            Log.d("FragmentManager", "Could not find Application instance from Context " + m4425().getApplicationContext() + ", you will not be able to use AndroidViewModel with the default ViewModelProvider.Factory");
+        if (application == null && AbstractC2313.m4362(3)) {
+            Log.d("FragmentManager", "Could not find Application instance from Context " + m4435().getApplicationContext() + ", you will not be able to use AndroidViewModel with the default ViewModelProvider.Factory");
         }
-        C7634 c7634 = new C7634(0);
-        LinkedHashMap linkedHashMap = c7634.f20729;
+        C7635 c7635 = new C7635(0);
+        LinkedHashMap linkedHashMap = c7635.f20724;
         if (application != null) {
-            linkedHashMap.put(C2424.f7067, application);
+            linkedHashMap.put(C2424.f7068, application);
         }
+        linkedHashMap.put(AbstractC2435.f7100, this);
         linkedHashMap.put(AbstractC2435.f7099, this);
-        linkedHashMap.put(AbstractC2435.f7098, this);
-        Bundle bundle = this.f6904;
+        Bundle bundle = this.f6905;
         if (bundle != null) {
-            linkedHashMap.put(AbstractC2435.f7097, bundle);
+            linkedHashMap.put(AbstractC2435.f7098, bundle);
         }
-        return c7634;
+        return c7635;
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
     public final InterfaceC2427 getDefaultViewModelProviderFactory() {
         Application application = null;
-        if (this.f6897 == null) {
-            C5919.m11250("Can't access ViewModels from detached fragment");
+        if (this.f6898 == null) {
+            C5925.m11311("Can't access ViewModels from detached fragment");
             return null;
         }
-        if (this.f6912 == null) {
-            Context applicationContext = m4425().getApplicationContext();
+        if (this.f6913 == null) {
+            Context applicationContext = m4435().getApplicationContext();
             while (true) {
                 if (!(applicationContext instanceof ContextWrapper)) {
                     break;
@@ -264,57 +264,57 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
                 }
                 applicationContext = ((ContextWrapper) applicationContext).getBaseContext();
             }
-            if (application == null && AbstractC2313.m4352(3)) {
-                Log.d("FragmentManager", "Could not find Application instance from Context " + m4425().getApplicationContext() + ", you will need CreationExtras to use AndroidViewModel with the default ViewModelProvider.Factory");
+            if (application == null && AbstractC2313.m4362(3)) {
+                Log.d("FragmentManager", "Could not find Application instance from Context " + m4435().getApplicationContext() + ", you will need CreationExtras to use AndroidViewModel with the default ViewModelProvider.Factory");
             }
-            this.f6912 = new C2428(application, this, this.f6904);
+            this.f6913 = new C2428(application, this, this.f6905);
         }
-        return this.f6912;
+        return this.f6913;
     }
 
     @Override // androidx.lifecycle.InterfaceC2388
     public final AbstractC2402 getLifecycle() {
-        return this.f6918;
+        return this.f6919;
     }
 
-    @Override // p142.InterfaceC7536
-    public final C7538 getSavedStateRegistry() {
-        return this.f6911.f20423;
+    @Override // p142.InterfaceC7537
+    public final C7539 getSavedStateRegistry() {
+        return this.f6912.f20418;
     }
 
     @Override // androidx.lifecycle.InterfaceC2421
     public final C2423 getViewModelStore() {
-        if (this.f6897 == null) {
-            C5919.m11250("Can't access ViewModels from detached fragment");
+        if (this.f6898 == null) {
+            C5925.m11311("Can't access ViewModels from detached fragment");
             return null;
         }
-        if (m4430() == Lifecycle$State.INITIALIZED.ordinal()) {
-            C5919.m11250("Calling getViewModelStore() before a Fragment reaches onCreate() when using setMaxLifecycle(INITIALIZED) is not supported");
+        if (m4440() == Lifecycle$State.INITIALIZED.ordinal()) {
+            C5925.m11311("Calling getViewModelStore() before a Fragment reaches onCreate() when using setMaxLifecycle(INITIALIZED) is not supported");
             return null;
         }
-        HashMap map = this.f6897.f6767.f6759;
-        C2423 c2423 = (C2423) map.get(this.f6900);
+        HashMap map = this.f6898.f6768.f6760;
+        C2423 c2423 = (C2423) map.get(this.f6901);
         if (c2423 != null) {
             return c2423;
         }
         C2423 c24232 = new C2423();
-        map.put(this.f6900, c24232);
+        map.put(this.f6901, c24232);
         return c24232;
     }
 
     @Override // android.content.ComponentCallbacks
     public final void onConfigurationChanged(Configuration configuration) {
-        this.f6878 = true;
+        this.f6879 = true;
     }
 
     @Override // android.view.View.OnCreateContextMenuListener
     public final void onCreateContextMenu(ContextMenu contextMenu, View view, ContextMenu.ContextMenuInfo contextMenuInfo) {
-        m4426().onCreateContextMenu(contextMenu, view, contextMenuInfo);
+        m4436().onCreateContextMenu(contextMenu, view, contextMenuInfo);
     }
 
     @Override // android.content.ComponentCallbacks
     public final void onLowMemory() {
-        this.f6878 = true;
+        this.f6879 = true;
     }
 
     public final String toString() {
@@ -323,287 +323,287 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         sb.append("{");
         sb.append(Integer.toHexString(System.identityHashCode(this)));
         sb.append("} (");
-        sb.append(this.f6900);
-        if (this.f6885 != 0) {
+        sb.append(this.f6901);
+        if (this.f6886 != 0) {
             sb.append(" id=0x");
-            sb.append(Integer.toHexString(this.f6885));
+            sb.append(Integer.toHexString(this.f6886));
         }
-        if (this.f6887 != null) {
+        if (this.f6888 != null) {
             sb.append(" tag=");
-            sb.append(this.f6887);
+            sb.append(this.f6888);
         }
         sb.append(")");
         return sb.toString();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public final void m4423(int i, int i2, int i3, int i4) {
-        if (this.f6916 == null && i == 0 && i2 == 0 && i3 == 0 && i4 == 0) {
+    public final void m4433(int i, int i2, int i3, int i4) {
+        if (this.f6917 == null && i == 0 && i2 == 0 && i3 == 0 && i4 == 0) {
             return;
         }
-        m4434().f6864 = i;
-        m4434().f6863 = i2;
-        m4434().f6862 = i3;
-        m4434().f6861 = i4;
+        m4444().f6865 = i;
+        m4444().f6864 = i2;
+        m4444().f6863 = i3;
+        m4444().f6862 = i4;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public final View m4424() {
-        View view = this.f6880;
+    public final View m4434() {
+        View view = this.f6881;
         if (view != null) {
             return view;
         }
-        C5553.m10826(this, "Fragment ", " did not return a View from onCreateView() or this was called before onCreateView().");
+        C5554.m10883(this, "Fragment ", " did not return a View from onCreateView() or this was called before onCreateView().");
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public final Context m4425() {
-        Context contextM4431 = m4431();
-        if (contextM4431 != null) {
-            return contextM4431;
+    public final Context m4435() {
+        Context contextM4441 = m4441();
+        if (contextM4441 != null) {
+            return contextM4441;
         }
-        C5553.m10826(this, "Fragment ", " not attached to a context.");
+        C5554.m10883(this, "Fragment ", " not attached to a context.");
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final FragmentActivity m4426() {
-        FragmentActivity fragmentActivityM4433 = m4433();
-        if (fragmentActivityM4433 != null) {
-            return fragmentActivityM4433;
+    public final FragmentActivity m4436() {
+        FragmentActivity fragmentActivityM4443 = m4443();
+        if (fragmentActivityM4443 != null) {
+            return fragmentActivityM4443;
         }
-        C5553.m10826(this, "Fragment ", " not attached to an activity.");
+        C5554.m10883(this, "Fragment ", " not attached to an activity.");
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public void mo4427(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        this.f6895.m4362();
-        this.f6899 = true;
-        this.f6914 = new C2355(this, getViewModelStore(), new RunnableC1107(this, 1));
-        View viewMo4445 = mo4445(layoutInflater, viewGroup, bundle);
-        this.f6880 = viewMo4445;
-        C2355 c2355 = this.f6914;
-        if (viewMo4445 == null) {
-            if (c2355.f6962 == null) {
-                this.f6914 = null;
+    public void mo4437(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
+        this.f6896.m4372();
+        this.f6900 = true;
+        this.f6915 = new C2355(this, getViewModelStore(), new RunnableC1107(this, 1));
+        View viewMo4455 = mo4455(layoutInflater, viewGroup, bundle);
+        this.f6881 = viewMo4455;
+        C2355 c2355 = this.f6915;
+        if (viewMo4455 == null) {
+            if (c2355.f6963 == null) {
+                this.f6915 = null;
                 return;
             } else {
-                C5919.m11250("Called getViewLifecycleOwner() but onCreateView() returned null");
+                C5925.m11311("Called getViewLifecycleOwner() but onCreateView() returned null");
                 return;
             }
         }
-        c2355.m4466();
-        if (AbstractC2313.m4352(3)) {
-            Log.d("FragmentManager", "Setting ViewLifecycleOwner on View " + this.f6880 + " for Fragment " + this);
+        c2355.m4476();
+        if (AbstractC2313.m4362(3)) {
+            Log.d("FragmentManager", "Setting ViewLifecycleOwner on View " + this.f6881 + " for Fragment " + this);
         }
-        View view = this.f6880;
-        C2355 c23552 = this.f6914;
+        View view = this.f6881;
+        C2355 c23552 = this.f6915;
         view.getClass();
         view.setTag(R.id.view_tree_lifecycle_owner, c23552);
-        View view2 = this.f6880;
-        C2355 c23553 = this.f6914;
+        View view2 = this.f6881;
+        C2355 c23553 = this.f6915;
         view2.getClass();
         view2.setTag(R.id.view_tree_view_model_store_owner, c23553);
-        View view3 = this.f6880;
-        C2355 c23554 = this.f6914;
+        View view3 = this.f6881;
+        C2355 c23554 = this.f6915;
         view3.getClass();
         view3.setTag(R.id.view_tree_saved_state_registry_owner, c23554);
-        C2374 c2374 = this.f6913;
-        C2355 c23555 = this.f6914;
+        C2374 c2374 = this.f6914;
+        C2355 c23555 = this.f6915;
         c2374.getClass();
-        AbstractC2375.m4482("setValue");
-        c2374.f7005++;
-        c2374.f6999 = c23555;
-        c2374.m4484(null);
+        AbstractC2375.m4492("setValue");
+        c2374.f7006++;
+        c2374.f7000 = c23555;
+        c2374.m4494(null);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public void mo4428(Bundle bundle) {
-        this.f6878 = true;
+    public void mo4438(Bundle bundle) {
+        this.f6879 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public final void m4429(Bundle bundle) {
-        AbstractC2313 abstractC2313 = this.f6897;
-        if (abstractC2313 == null || !(abstractC2313.f6778 || abstractC2313.f6777)) {
-            this.f6904 = bundle;
+    public final void m4439(Bundle bundle) {
+        AbstractC2313 abstractC2313 = this.f6898;
+        if (abstractC2313 == null || !(abstractC2313.f6779 || abstractC2313.f6778)) {
+            this.f6905 = bundle;
         } else {
-            C5919.m11250("Fragment already added and state has been saved");
+            C5925.m11311("Fragment already added and state has been saved");
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int m4430() {
-        Lifecycle$State lifecycle$State = this.f6917;
-        return (lifecycle$State == Lifecycle$State.INITIALIZED || this.f6894 == null) ? lifecycle$State.ordinal() : Math.min(lifecycle$State.ordinal(), this.f6894.m4430());
+    public final int m4440() {
+        Lifecycle$State lifecycle$State = this.f6918;
+        return (lifecycle$State == Lifecycle$State.INITIALIZED || this.f6895 == null) ? lifecycle$State.ordinal() : Math.min(lifecycle$State.ordinal(), this.f6895.m4440());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Context m4431() {
-        C2319 c2319 = this.f6896;
+    public final Context m4441() {
+        C2319 c2319 = this.f6897;
         if (c2319 == null) {
             return null;
         }
-        return c2319.f6819;
+        return c2319.f6816;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final AbstractC2313 m4432() {
-        if (this.f6896 != null) {
-            return this.f6895;
+    public final AbstractC2313 m4442() {
+        if (this.f6897 != null) {
+            return this.f6896;
         }
-        C5553.m10826(this, "Fragment ", " has not been attached yet.");
+        C5554.m10883(this, "Fragment ", " has not been attached yet.");
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final FragmentActivity m4433() {
-        C2319 c2319 = this.f6896;
+    public final FragmentActivity m4443() {
+        C2319 c2319 = this.f6897;
         if (c2319 == null) {
             return null;
         }
-        return c2319.f6818;
+        return c2319.f6817;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C2334 m4434() {
-        if (this.f6916 == null) {
+    public final C2334 m4444() {
+        if (this.f6917 == null) {
             C2334 c2334 = new C2334();
-            Object obj = f6875;
+            Object obj = f6876;
+            c2334.f6868 = obj;
             c2334.f6867 = obj;
-            c2334.f6866 = obj;
-            c2334.f6869 = obj;
-            c2334.f6870 = 1.0f;
-            c2334.f6868 = null;
-            this.f6916 = c2334;
+            c2334.f6870 = obj;
+            c2334.f6871 = 1.0f;
+            c2334.f6869 = null;
+            this.f6917 = c2334;
         }
-        return this.f6916;
+        return this.f6917;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public AbstractC9124 mo4435() {
+    public AbstractC8175 mo4445() {
         return new C2341(this);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public void mo4436() {
-        this.f6878 = true;
+    public void mo4446() {
+        this.f6879 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public void mo4437() {
-        this.f6878 = true;
+    public void mo4447() {
+        this.f6879 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public void mo4438() {
-        this.f6878 = true;
+    public void mo4448() {
+        this.f6879 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public void mo4439() {
-        this.f6878 = true;
+    public void mo4449() {
+        this.f6879 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public LayoutInflater mo4440(Bundle bundle) {
-        C2319 c2319 = this.f6896;
+    public LayoutInflater mo4450(Bundle bundle) {
+        C2319 c2319 = this.f6897;
         if (c2319 == null) {
-            C5919.m11250("onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager.");
+            C5925.m11311("onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager.");
             return null;
         }
-        FragmentActivity fragmentActivity = c2319.f6817;
+        FragmentActivity fragmentActivity = c2319.f6818;
         LayoutInflater layoutInflaterCloneInContext = fragmentActivity.getLayoutInflater().cloneInContext(fragmentActivity);
-        layoutInflaterCloneInContext.setFactory2(this.f6895.f6780);
+        layoutInflaterCloneInContext.setFactory2(this.f6896.f6781);
         return layoutInflaterCloneInContext;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public void mo4442() {
-        this.f6878 = true;
+    public void mo4452() {
+        this.f6879 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final boolean m4443() {
-        return this.f6898 > 0;
+    public final boolean m4453() {
+        return this.f6899 > 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public void mo4444(Bundle bundle) {
+    public void mo4454(Bundle bundle) {
         Bundle bundle2;
-        this.f6878 = true;
-        Bundle bundle3 = this.f6906;
+        this.f6879 = true;
+        Bundle bundle3 = this.f6907;
         if (bundle3 != null && (bundle2 = bundle3.getBundle("childFragmentManager")) != null) {
-            this.f6895.m4358(bundle2);
-            C2309 c2309 = this.f6895;
+            this.f6896.m4368(bundle2);
+            C2309 c2309 = this.f6896;
+            c2309.f6779 = false;
             c2309.f6778 = false;
-            c2309.f6777 = false;
-            c2309.f6767.f6762 = false;
-            c2309.m4380(1);
+            c2309.f6768.f6763 = false;
+            c2309.m4390(1);
         }
-        C2309 c23092 = this.f6895;
-        if (c23092.f6786 >= 1) {
+        C2309 c23092 = this.f6896;
+        if (c23092.f6787 >= 1) {
             return;
         }
+        c23092.f6779 = false;
         c23092.f6778 = false;
-        c23092.f6777 = false;
-        c23092.f6767.f6762 = false;
-        c23092.m4380(1);
+        c23092.f6768.f6763 = false;
+        c23092.m4390(1);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public View mo4445(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
+    public View mo4455(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final void m4446(int i, int i2, Intent intent) {
-        if (AbstractC2313.m4352(2)) {
+    public final void m4456(int i, int i2, Intent intent) {
+        if (AbstractC2313.m4362(2)) {
             Log.v("FragmentManager", "Fragment " + this + " received the following in onActivityResult(): requestCode: " + i + " resultCode: " + i2 + " data: " + intent);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public void mo4447(Context context) {
-        this.f6878 = true;
-        C2319 c2319 = this.f6896;
-        if ((c2319 == null ? null : c2319.f6818) != null) {
-            this.f6878 = true;
+    public void mo4457(Context context) {
+        this.f6879 = true;
+        C2319 c2319 = this.f6897;
+        if ((c2319 == null ? null : c2319.f6817) != null) {
+            this.f6879 = true;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final String m4448(int i) {
-        return m4425().getResources().getString(i);
+    public final String m4458(int i) {
+        return m4435().getResources().getString(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final AbstractC2313 m4449() {
-        AbstractC2313 abstractC2313 = this.f6897;
+    public final AbstractC2313 m4459() {
+        AbstractC2313 abstractC2313 = this.f6898;
         if (abstractC2313 != null) {
             return abstractC2313;
         }
-        C5553.m10826(this, "Fragment ", " not associated with a fragment manager.");
+        C5554.m10883(this, "Fragment ", " not associated with a fragment manager.");
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final boolean m4450() {
-        return this.f6896 != null && this.f6892;
+    public final boolean m4460() {
+        return this.f6897 != null && this.f6893;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final boolean m4451() {
-        if (this.f6886) {
+    public final boolean m4461() {
+        if (this.f6887) {
             return true;
         }
-        AbstractC2313 abstractC2313 = this.f6897;
+        AbstractC2313 abstractC2313 = this.f6898;
         if (abstractC2313 != null) {
-            AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f6894;
+            AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f6895;
             abstractC2313.getClass();
-            if (abstractComponentCallbacksC2338 == null ? false : abstractComponentCallbacksC2338.m4451()) {
+            if (abstractComponentCallbacksC2338 == null ? false : abstractComponentCallbacksC2338.m4461()) {
                 return true;
             }
         }
@@ -611,12 +611,12 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final void m4452() {
-        this.f6918 = new C2386(this, true);
-        this.f6911 = new C7537(new C7501(this, new C7341(this, 4)));
-        this.f6912 = null;
-        ArrayList arrayList = this.f6910;
-        C2344 c2344 = this.f6909;
+    public final void m4462() {
+        this.f6919 = new C2386(this, true);
+        this.f6912 = new C7538(new C7502(this, new C7342(this, 4)));
+        this.f6913 = null;
+        ArrayList arrayList = this.f6911;
+        C2344 c2344 = this.f6910;
         if (arrayList.contains(c2344)) {
             return;
         }
@@ -624,27 +624,27 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final void m4453() {
-        m4452();
-        this.f6920 = this.f6900;
-        this.f6900 = UUID.randomUUID().toString();
+    public final void m4463() {
+        m4462();
+        this.f6921 = this.f6901;
+        this.f6901 = UUID.randomUUID().toString();
+        this.f6893 = false;
         this.f6892 = false;
         this.f6891 = false;
         this.f6890 = false;
         this.f6889 = false;
-        this.f6888 = false;
-        this.f6898 = 0;
+        this.f6899 = 0;
+        this.f6898 = null;
+        this.f6896 = new C2309();
         this.f6897 = null;
-        this.f6895 = new C2309();
-        this.f6896 = null;
+        this.f6886 = 0;
         this.f6885 = 0;
-        this.f6884 = 0;
-        this.f6887 = null;
-        this.f6886 = false;
-        this.f6882 = false;
+        this.f6888 = null;
+        this.f6887 = false;
+        this.f6883 = false;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public void mo4441(Bundle bundle) {
+    public void mo4451(Bundle bundle) {
     }
 }

@@ -1,9 +1,9 @@
 package org.slf4j.event;
 
 import androidx.activity.AbstractC0053;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum Level {
     ERROR(40, "ERROR"),
@@ -36,7 +36,7 @@ public enum Level {
         if (i == 40) {
             return ERROR;
         }
-        C5919.m11249(AbstractC0053.m161(i, "Level integer [", "] not recognized."));
+        C5925.m11310(AbstractC0053.m162(i, "Level integer [", "] not recognized."));
         return null;
     }
 

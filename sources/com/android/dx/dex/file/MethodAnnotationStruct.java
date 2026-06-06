@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.annotation.Annotations;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstMethodRef;
@@ -9,7 +9,7 @@ import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import com.android.dx.util.ToHuman;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MethodAnnotationStruct implements ToHuman, Comparable<MethodAnnotationStruct> {
     private AnnotationSetItem annotations;
@@ -17,11 +17,11 @@ public final class MethodAnnotationStruct implements ToHuman, Comparable<MethodA
 
     public MethodAnnotationStruct(CstMethodRef cstMethodRef, AnnotationSetItem annotationSetItem) {
         if (cstMethodRef == null) {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
             throw null;
         }
         if (annotationSetItem == null) {
-            C2632.m5298("annotations == null");
+            C2633.m5343("annotations == null");
             throw null;
         }
         this.method = cstMethodRef;
@@ -70,7 +70,7 @@ public final class MethodAnnotationStruct implements ToHuman, Comparable<MethodA
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(0, "    " + this.method.toHuman());
             annotatedOutput.annotate(4, "      method_idx:      " + Hex.u4(iIndexOf));
-            AbstractC2442.m4552(absoluteOffset, new StringBuilder("      annotations_off: "), annotatedOutput, 4);
+            AbstractC2442.m4563(absoluteOffset, new StringBuilder("      annotations_off: "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(iIndexOf);
         annotatedOutput.writeInt(absoluteOffset);

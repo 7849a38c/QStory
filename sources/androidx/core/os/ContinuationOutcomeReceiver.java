@@ -3,33 +3,33 @@ package androidx.core.os;
 import android.os.OutcomeReceiver;
 import java.lang.Throwable;
 import java.util.concurrent.atomic.AtomicBoolean;
-import kotlin.AbstractC5184;
+import kotlin.AbstractC5185;
 import kotlin.Metadata;
 import kotlin.Result;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import net.bytebuddy.description.method.MethodDescription;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0003\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\u0004\b\u0003\u0018\u0000*\u0004\b\u0000\u0010\u0001*\b\b\u0001\u0010\u0003*\u00020\u00022\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u00042\u00020\u0005B\u0015\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00028\u00000\u0006¢\u0006\u0004\b\b\u0010\tJ\u0017\u0010\f\u001a\u00020\u000b2\u0006\u0010\n\u001a\u00028\u0000H\u0016¢\u0006\u0004\b\f\u0010\rJ\u0017\u0010\u000f\u001a\u00020\u000b2\u0006\u0010\u000e\u001a\u00028\u0001H\u0016¢\u0006\u0004\b\u000f\u0010\u0010J\u000f\u0010\u0012\u001a\u00020\u0011H\u0016¢\u0006\u0004\b\u0012\u0010\u0013R\u001a\u0010\u0007\u001a\b\u0012\u0004\u0012\u00028\u00000\u00068\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0007\u0010\u0014¨\u0006\u0015"}, d2 = {"Landroidx/core/os/ContinuationOutcomeReceiver;", "R", "", "E", "Landroid/os/OutcomeReceiver;", "Ljava/util/concurrent/atomic/AtomicBoolean;", "Lkotlin/coroutines/飘花落叶言子楪世哲苏兰;", "continuation", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Lkotlin/coroutines/飘花落叶言子楪世哲苏兰;)V", "result", "Lkotlin/飘花落叶言子楪兰苏哲世;", "onResult", "(Ljava/lang/Object;)V", "error", "onError", "(Ljava/lang/Throwable;)V", "", "toString", "()Ljava/lang/String;", "Lkotlin/coroutines/飘花落叶言子楪世哲苏兰;", "core-ktx"}, k = 1, mv = {2, 1, 0}, xi = 48)
 final class ContinuationOutcomeReceiver<R, E extends Throwable> extends AtomicBoolean implements OutcomeReceiver {
-    private final InterfaceC4356<R> continuation;
+    private final InterfaceC4357<R> continuation;
 
     /* JADX WARN: Multi-variable type inference failed */
-    public ContinuationOutcomeReceiver(InterfaceC4356<? super R> interfaceC4356) {
+    public ContinuationOutcomeReceiver(InterfaceC4357<? super R> interfaceC4357) {
         super(false);
-        this.continuation = interfaceC4356;
+        this.continuation = interfaceC4357;
     }
 
     public void onError(E error) {
         if (compareAndSet(false, true)) {
-            this.continuation.resumeWith(Result.m8755constructorimpl(AbstractC5184.m10207(error)));
+            this.continuation.resumeWith(Result.m8745constructorimpl(AbstractC5185.m10211(error)));
         }
     }
 
     public void onResult(R result) {
         if (compareAndSet(false, true)) {
-            this.continuation.resumeWith(Result.m8755constructorimpl(result));
+            this.continuation.resumeWith(Result.m8745constructorimpl(result));
         }
     }
 

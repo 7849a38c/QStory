@@ -8,9 +8,9 @@ import java.lang.reflect.Method;
 import java.nio.ByteBuffer;
 import sun.misc.Unsafe;
 import sun.nio.ch.DirectBuffer;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class UnsafeUtil {
     public static final long booleanArrayBaseOffset;
@@ -23,7 +23,7 @@ public class UnsafeUtil {
     public static final long shortArrayBaseOffset;
     public static final Unsafe unsafe;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class DirectBuffers {
         private static Method cleanMethod;
         private static Method cleanerMethod;
@@ -72,13 +72,13 @@ public class UnsafeUtil {
 
     public static ByteBuffer newDirectBuffer(long j, int i) {
         if (!isNewDirectBufferAvailable()) {
-            C5919.m11247("No direct ByteBuffer constructor is available.");
+            C5925.m11308("No direct ByteBuffer constructor is available.");
             return null;
         }
         try {
             return (ByteBuffer) DirectBuffers.directByteBufferConstructor.newInstance(Long.valueOf(j), Integer.valueOf(i));
         } catch (Exception e) {
-            throw new KryoException(AbstractC2442.m4572(j, "Error creating a ByteBuffer at address: "), e);
+            throw new KryoException(AbstractC2442.m4583(j, "Error creating a ByteBuffer at address: "), e);
         }
     }
 

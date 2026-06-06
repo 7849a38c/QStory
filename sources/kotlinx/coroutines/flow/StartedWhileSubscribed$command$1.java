@@ -1,33 +1,33 @@
 package kotlinx.coroutines.flow;
 
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6861;
+import p052.InterfaceC6551;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "kotlinx.coroutines.flow.StartedWhileSubscribed$command$1", f = "SharingStarted.kt", l = {175, 177, 179, 180, 182}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "kotlinx.coroutines.flow.StartedWhileSubscribed$command$1", f = "SharingStarted.kt", l = {175, 177, 179, 180, 182}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0005\u001a\u00020\u0004*\b\u0012\u0004\u0012\u00020\u00010\u00002\u0006\u0010\u0003\u001a\u00020\u0002H\n¢\u0006\u0004\b\u0005\u0010\u0006"}, d2 = {"Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;", "Lkotlinx/coroutines/flow/SharingCommand;", "", "count", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;I)V"}, k = 3, mv = {2, 2, 0})
-final class StartedWhileSubscribed$command$1 extends SuspendLambda implements InterfaceC6550 {
+final class StartedWhileSubscribed$command$1 extends SuspendLambda implements InterfaceC6551 {
     /* synthetic */ int I$0;
     private /* synthetic */ Object L$0;
     int label;
-    final /* synthetic */ C5264 this$0;
+    final /* synthetic */ C5265 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public StartedWhileSubscribed$command$1(C5264 c5264, InterfaceC4356<? super StartedWhileSubscribed$command$1> interfaceC4356) {
-        super(3, interfaceC4356);
-        this.this$0 = c5264;
+    public StartedWhileSubscribed$command$1(C5265 c5265, InterfaceC4357<? super StartedWhileSubscribed$command$1> interfaceC4357) {
+        super(3, interfaceC4357);
+        this.this$0 = c5265;
     }
 
-    public final Object invoke(InterfaceC5317 interfaceC5317, int i, InterfaceC4356<? super C5175> interfaceC4356) {
-        StartedWhileSubscribed$command$1 startedWhileSubscribed$command$1 = new StartedWhileSubscribed$command$1(this.this$0, interfaceC4356);
-        startedWhileSubscribed$command$1.L$0 = interfaceC5317;
+    public final Object invoke(InterfaceC5318 interfaceC5318, int i, InterfaceC4357<? super C5176> interfaceC4357) {
+        StartedWhileSubscribed$command$1 startedWhileSubscribed$command$1 = new StartedWhileSubscribed$command$1(this.this$0, interfaceC4357);
+        startedWhileSubscribed$command$1.L$0 = interfaceC5318;
         startedWhileSubscribed$command$1.I$0 = i;
-        return startedWhileSubscribed$command$1.invokeSuspend(C5175.f14739);
+        return startedWhileSubscribed$command$1.invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:19:0x0044, code lost:
@@ -49,7 +49,7 @@ final class StartedWhileSubscribed$command$1 extends SuspendLambda implements In
         /*
             r10 = this;
             java.lang.Object r0 = r10.L$0
-            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r0 = (kotlinx.coroutines.flow.InterfaceC5317) r0
+            kotlinx.coroutines.flow.飘花落叶言子楪苏世兰哲 r0 = (kotlinx.coroutines.flow.InterfaceC5318) r0
             int r1 = r10.I$0
             kotlin.coroutines.intrinsics.CoroutineSingletons r2 = kotlin.coroutines.intrinsics.CoroutineSingletons.COROUTINE_SUSPENDED
             int r3 = r10.label
@@ -68,22 +68,22 @@ final class StartedWhileSubscribed$command$1 extends SuspendLambda implements In
             goto L2f
         L1d:
             java.lang.String r10 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r10)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r10)
             return r4
         L23:
-            kotlin.AbstractC5184.m10206(r11)
+            kotlin.AbstractC5185.m10210(r11)
             goto L86
         L27:
-            kotlin.AbstractC5184.m10206(r11)
+            kotlin.AbstractC5185.m10210(r11)
             goto L6f
         L2b:
-            kotlin.AbstractC5184.m10206(r11)
+            kotlin.AbstractC5185.m10210(r11)
             goto L5b
         L2f:
-            kotlin.AbstractC5184.m10206(r11)
+            kotlin.AbstractC5185.m10210(r11)
             goto L95
         L33:
-            kotlin.AbstractC5184.m10206(r11)
+            kotlin.AbstractC5185.m10210(r11)
             if (r1 <= 0) goto L47
             kotlinx.coroutines.flow.SharingCommand r11 = kotlinx.coroutines.flow.SharingCommand.START
             r10.L$0 = r4
@@ -99,7 +99,7 @@ final class StartedWhileSubscribed$command$1 extends SuspendLambda implements In
             r10.I$0 = r1
             r10.label = r8
             r8 = 0
-            java.lang.Object r11 = kotlinx.coroutines.AbstractC5398.m10495(r8, r10)
+            java.lang.Object r11 = kotlinx.coroutines.AbstractC5399.m10499(r8, r10)
             if (r11 != r2) goto L5b
             goto L94
         L5b:
@@ -119,7 +119,7 @@ final class StartedWhileSubscribed$command$1 extends SuspendLambda implements In
             r10.I$0 = r1
             r10.label = r6
             r6 = 9223372036854775807(0x7fffffffffffffff, double:NaN)
-            java.lang.Object r11 = kotlinx.coroutines.AbstractC5398.m10495(r6, r10)
+            java.lang.Object r11 = kotlinx.coroutines.AbstractC5399.m10499(r6, r10)
             if (r11 != r2) goto L86
             goto L94
         L86:
@@ -132,14 +132,14 @@ final class StartedWhileSubscribed$command$1 extends SuspendLambda implements In
         L94:
             return r2
         L95:
-            kotlin.飘花落叶言子楪兰苏哲世 r10 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r10 = kotlin.C5176.f14739
             return r10
         */
         throw new UnsupportedOperationException("Method not decompiled: kotlinx.coroutines.flow.StartedWhileSubscribed$command$1.invokeSuspend(java.lang.Object):java.lang.Object");
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6551
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2, Object obj3) {
-        return invoke((InterfaceC5317) obj, ((Number) obj2).intValue(), (InterfaceC4356<? super C5175>) obj3);
+        return invoke((InterfaceC5318) obj, ((Number) obj2).intValue(), (InterfaceC4357<? super C5176>) obj3);
     }
 }

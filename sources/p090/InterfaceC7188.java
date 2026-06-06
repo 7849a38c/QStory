@@ -1,56 +1,55 @@
 package p090;
 
-import androidx.compose.runtime.internal.C1245;
-import p087.C7126;
-import p089.InterfaceC7183;
-import p091.InterfaceC7190;
+import p087.C7127;
+import p089.InterfaceC7184;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰楪哲子.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰楪哲子.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface InterfaceC7188 {
-    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪 */
-    boolean mo6861(InterfaceC7190 interfaceC7190, int i);
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏 */
+    void mo10719(InterfaceC7191 interfaceC7191, int i, InterfaceC7184 interfaceC7184, Object obj);
 
-    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏 */
-    byte mo6862(C7126 c7126, int i);
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰 */
+    void mo10720(C7127 c7127, int i, char c);
 
-    /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲 */
-    InterfaceC7186 mo6863(C7126 c7126, int i);
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
+    void mo10721(C7127 c7127, int i, byte b);
 
-    /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪 */
-    double mo6864(C7126 c7126, int i);
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪 */
-    char mo6866(C7126 c7126, int i);
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪 */
-    short mo6870(C7126 c7126, int i);
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰 */
-    float mo6871(C7126 c7126, int i);
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲 */
-    int mo6872(InterfaceC7190 interfaceC7190, int i);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    Object mo6874(InterfaceC7190 interfaceC7190, int i, InterfaceC7183 interfaceC7183, Object obj);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    Object mo6875(InterfaceC7190 interfaceC7190, int i, InterfaceC7183 interfaceC7183, Object obj);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    C1245 mo10652();
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪 */
+    void mo10722(InterfaceC7191 interfaceC7191, int i, long j);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    void mo6877(InterfaceC7190 interfaceC7190);
+    void mo10711(InterfaceC7191 interfaceC7191);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    int mo10672(InterfaceC7190 interfaceC7190);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    void mo10725(C7127 c7127, int i, short s);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
-    String mo6878(InterfaceC7190 interfaceC7190, int i);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
+    void mo10726(C7127 c7127, int i, float f);
 
-    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲 */
-    long mo6886(InterfaceC7190 interfaceC7190, int i);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
+    default boolean mo10713(InterfaceC7191 interfaceC7191) {
+        interfaceC7191.getClass();
+        return true;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
+    void mo10729(int i, int i2, InterfaceC7191 interfaceC7191);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世 */
+    void mo10715(InterfaceC7191 interfaceC7191, int i, InterfaceC7184 interfaceC7184, Object obj);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    InterfaceC7186 mo10734(C7127 c7127, int i);
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
+    void mo10735(InterfaceC7191 interfaceC7191, int i, String str);
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰 */
+    void mo10736(C7127 c7127, int i, double d);
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世 */
+    void mo10737(InterfaceC7191 interfaceC7191, int i, boolean z);
 }

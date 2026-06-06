@@ -8,10 +8,10 @@ import com.esotericsoftware.kryo.Registration;
 import com.esotericsoftware.kryo.io.Input;
 import com.esotericsoftware.kryo.io.Output;
 import com.esotericsoftware.minlog.Log;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DefaultClassResolver implements ClassResolver {
     public static final byte NAME = -1;
@@ -74,13 +74,13 @@ public class DefaultClassResolver implements ClassResolver {
         int i = varInt - 2;
         Registration registration = this.idToRegistration.get(i);
         if (registration == null) {
-            throw new KryoException(AbstractC6136.m11556(i, "Encountered unregistered class ID: "));
+            throw new KryoException(AbstractC6183.m11588(i, "Encountered unregistered class ID: "));
         }
         if (Log.TRACE) {
-            StringBuilder sbM148 = AbstractC0053.m148(i, "Read class ", ": ");
-            sbM148.append(Util.className(registration.getType()));
-            sbM148.append(Util.pos(input.position()));
-            Log.trace("kryo", sbM148.toString());
+            StringBuilder sbM150 = AbstractC0053.m150(i, "Read class ", ": ");
+            sbM150.append(Util.className(registration.getType()));
+            sbM150.append(Util.pos(input.position()));
+            Log.trace("kryo", sbM150.toString());
         }
         this.memoizedClassId = varInt;
         this.memoizedClassIdValue = registration;
@@ -103,7 +103,7 @@ public class DefaultClassResolver implements ClassResolver {
                     try {
                         typeByName = Class.forName(string, false, Kryo.class.getClassLoader());
                     } catch (ClassNotFoundException unused) {
-                        throw new KryoException(AbstractC0053.m152("Unable to find class: ", string), e);
+                        throw new KryoException(AbstractC0053.m157("Unable to find class: ", string), e);
                     }
                 }
                 if (this.nameToClass == null) {
@@ -117,10 +117,10 @@ public class DefaultClassResolver implements ClassResolver {
             }
             cls = typeByName;
         } else if (Log.TRACE) {
-            StringBuilder sbM148 = AbstractC0053.m148(varInt, "Read class name reference ", ": ");
-            sbM148.append(Util.className(cls));
-            sbM148.append(Util.pos(input.position()));
-            Log.trace("kryo", sbM148.toString());
+            StringBuilder sbM150 = AbstractC0053.m150(varInt, "Read class name reference ", ": ");
+            sbM150.append(Util.className(cls));
+            sbM150.append(Util.pos(input.position()));
+            Log.trace("kryo", sbM150.toString());
         }
         return this.kryo.getRegistration(cls);
     }
@@ -130,7 +130,7 @@ public class DefaultClassResolver implements ClassResolver {
         this.memoizedClassId = -1;
         this.memoizedClass = null;
         if (registration == null) {
-            C5919.m11249("registration cannot be null.");
+            C5925.m11310("registration cannot be null.");
             return null;
         }
         if (registration.getId() != -1) {
@@ -217,10 +217,10 @@ public class DefaultClassResolver implements ClassResolver {
         IdentityObjectIntMap<Class> identityObjectIntMap = this.classToNameId;
         if (identityObjectIntMap != null && (i = identityObjectIntMap.get(cls, -1)) != -1) {
             if (Log.TRACE) {
-                StringBuilder sbM148 = AbstractC0053.m148(i, "Write class name reference ", ": ");
-                sbM148.append(Util.className(cls));
-                sbM148.append(Util.pos(output.position()));
-                Log.trace("kryo", sbM148.toString());
+                StringBuilder sbM150 = AbstractC0053.m150(i, "Write class name reference ", ": ");
+                sbM150.append(Util.className(cls));
+                sbM150.append(Util.pos(output.position()));
+                Log.trace("kryo", sbM150.toString());
             }
             output.writeVarInt(i, true);
             return;

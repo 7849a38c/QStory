@@ -1,54 +1,39 @@
 package p087;
 
-import java.util.Arrays;
-import kotlin.jvm.internal.AbstractC4394;
-import p091.InterfaceC7190;
+import p089.InterfaceC7184;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7087 extends C7128 {
+public final class C7087 implements InterfaceC7079 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final boolean f19009;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ InterfaceC7184 f19003;
 
-    public C7087(String str, InterfaceC7078 interfaceC7078) {
-        super(str, interfaceC7078, 1);
-        this.f19009 = true;
+    public C7087(InterfaceC7184 interfaceC7184) {
+        this.f19003 = interfaceC7184;
     }
 
-    @Override // p087.C7128
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof C7087) {
-            InterfaceC7190 interfaceC7190 = (InterfaceC7190) obj;
-            if (this.f19076.equals(interfaceC7190.mo12355())) {
-                C7087 c7087 = (C7087) obj;
-                if (c7087.f19009 && Arrays.equals((InterfaceC7190[]) this.f19081.getValue(), (InterfaceC7190[]) c7087.f19081.getValue())) {
-                    int iMo12353 = interfaceC7190.mo12353();
-                    int i = this.f19074;
-                    if (i == iMo12353) {
-                        for (int i2 = 0; i2 < i; i2++) {
-                            if (AbstractC4394.m8917(mo12356(i2).mo12355(), interfaceC7190.mo12356(i2).mo12355()) && AbstractC4394.m8917(mo12356(i2).getKind(), interfaceC7190.mo12356(i2).getKind())) {
-                            }
-                        }
-                        return true;
-                    }
-                }
-            }
-        }
-        return false;
+    @Override // p087.InterfaceC7079
+    public final InterfaceC7184[] childSerializers() {
+        return new InterfaceC7184[]{this.f19003};
     }
 
-    @Override // p087.C7128
-    public final int hashCode() {
-        return super.hashCode() * 31;
+    @Override // p089.InterfaceC7184
+    public final Object deserialize(InterfaceC7187 interfaceC7187) {
+        throw new IllegalStateException("unsupported");
     }
 
-    @Override // p091.InterfaceC7190
-    public final boolean isInline() {
-        return this.f19009;
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        throw new IllegalStateException("unsupported");
+    }
+
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 interfaceC7186, Object obj) {
+        throw new IllegalStateException("unsupported");
     }
 }

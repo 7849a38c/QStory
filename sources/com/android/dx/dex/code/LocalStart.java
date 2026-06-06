@@ -1,12 +1,12 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.code.SourcePosition;
 import com.android.dx.ssa.RegisterMapper;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class LocalStart extends ZeroSizeInsn {
     private final RegisterSpec local;
@@ -16,7 +16,7 @@ public final class LocalStart extends ZeroSizeInsn {
         if (registerSpec != null) {
             this.local = registerSpec;
         } else {
-            C2632.m5298("local == null");
+            C2633.m5343("local == null");
             throw null;
         }
     }

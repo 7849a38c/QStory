@@ -1,62 +1,62 @@
 package androidx.compose.foundation.selection;
 
 import androidx.compose.foundation.text.input.internal.C0860;
-import kotlin.C5175;
-import kotlinx.coroutines.flow.C5286;
-import kotlinx.coroutines.flow.InterfaceC5293;
-import p052.InterfaceC6542;
-import p052.InterfaceC6557;
+import kotlin.C5176;
+import kotlinx.coroutines.flow.C5287;
+import kotlinx.coroutines.flow.InterfaceC5294;
+import p052.InterfaceC6543;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.selection.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0778 implements InterfaceC6542 {
+public final /* synthetic */ class C0778 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ boolean f2248;
+    public final /* synthetic */ boolean f2249;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ Object f2249;
+    public final /* synthetic */ Object f2250;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f2250;
+    public final /* synthetic */ int f2251;
 
-    public /* synthetic */ C0778(InterfaceC6557 interfaceC6557, boolean z) {
-        this.f2250 = 0;
-        this.f2249 = interfaceC6557;
-        this.f2248 = z;
+    public /* synthetic */ C0778(InterfaceC6558 interfaceC6558, boolean z) {
+        this.f2251 = 0;
+        this.f2250 = interfaceC6558;
+        this.f2249 = z;
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public final Object invoke() {
-        InterfaceC5293 interfaceC5293M1680;
-        int i = this.f2250;
-        C5175 c5175 = C5175.f14739;
-        Object obj = this.f2249;
-        boolean z = this.f2248;
+        InterfaceC5294 interfaceC5294M1690;
+        int i = this.f2251;
+        C5176 c5176 = C5176.f14739;
+        Object obj = this.f2250;
+        boolean z = this.f2249;
         switch (i) {
             case 0:
-                ((InterfaceC6557) obj).invoke(Boolean.valueOf(!z));
+                ((InterfaceC6558) obj).invoke(Boolean.valueOf(!z));
                 break;
             case 1:
                 C0860 c0860 = (C0860) obj;
-                if (z && (interfaceC5293M1680 = c0860.m1680()) != null) {
-                    ((C5286) interfaceC5293M1680).mo10305(c5175);
+                if (z && (interfaceC5294M1690 = c0860.m1690()) != null) {
+                    ((C5287) interfaceC5294M1690).mo10309(c5176);
                 }
                 break;
             default:
-                InterfaceC6542 interfaceC6542 = (InterfaceC6542) obj;
+                InterfaceC6543 interfaceC6543 = (InterfaceC6543) obj;
                 if (z) {
-                    interfaceC6542.invoke();
+                    interfaceC6543.invoke();
                 }
                 break;
         }
-        return c5175;
+        return c5176;
     }
 
     public /* synthetic */ C0778(Object obj, int i, boolean z) {
-        this.f2250 = i;
-        this.f2248 = z;
-        this.f2249 = obj;
+        this.f2251 = i;
+        this.f2249 = z;
+        this.f2250 = obj;
     }
 }

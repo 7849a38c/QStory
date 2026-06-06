@@ -1,17 +1,17 @@
 package kotlinx.coroutines.channels;
 
 import java.util.Collection;
-import kotlin.AbstractC5184;
+import kotlin.AbstractC5185;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
-import top.suzhelan.qstory.hook.item.C5919;
+import p063.InterfaceC6862;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "kotlinx.coroutines.channels.ChannelsKt__Channels_commonKt", f = "Channels.common.kt", l = {277}, m = "consumeTo", v = 1)
+@InterfaceC6862(c = "kotlinx.coroutines.channels.ChannelsKt__Channels_commonKt", f = "Channels.common.kt", l = {277}, m = "consumeTo", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 final class ChannelsKt__Channels_commonKt$consumeTo$1<E, C extends Collection<E>> extends ContinuationImpl {
     int I$0;
@@ -26,8 +26,8 @@ final class ChannelsKt__Channels_commonKt$consumeTo$1<E, C extends Collection<E>
     int label;
     /* synthetic */ Object result;
 
-    public ChannelsKt__Channels_commonKt$consumeTo$1(InterfaceC4356<? super ChannelsKt__Channels_commonKt$consumeTo$1> interfaceC4356) {
-        super(interfaceC4356);
+    public ChannelsKt__Channels_commonKt$consumeTo$1(InterfaceC4357<? super ChannelsKt__Channels_commonKt$consumeTo$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -45,12 +45,12 @@ final class ChannelsKt__Channels_commonKt$consumeTo$1<E, C extends Collection<E>
         } else {
             this = new ChannelsKt__Channels_commonKt$consumeTo$1<>(this);
         }
-        Object objM10260 = this.result;
+        Object objM10264 = this.result;
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         int i2 = this.label;
-        InterfaceC5198 interfaceC5198 = null;
+        InterfaceC5199 interfaceC5199 = null;
         if (i2 == 0) {
-            AbstractC5184.m10206(objM10260);
+            AbstractC5185.m10210(objM10264);
             try {
                 throw null;
             } catch (Throwable th) {
@@ -58,46 +58,46 @@ final class ChannelsKt__Channels_commonKt$consumeTo$1<E, C extends Collection<E>
             }
         } else {
             if (i2 != 1) {
-                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
+                C5925.m11311("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             int i3 = this.I$2;
             int i4 = this.I$1;
             int i5 = this.I$0;
-            ?? r6 = (InterfaceC5211) this.L$5;
-            InterfaceC5198 interfaceC51982 = (InterfaceC5198) this.L$3;
+            ?? r6 = (InterfaceC5212) this.L$5;
+            InterfaceC5199 interfaceC51992 = (InterfaceC5199) this.L$3;
             ?? r8 = (Collection) this.L$1;
             try {
-                AbstractC5184.m10206(objM10260);
-                while (((Boolean) objM10260).booleanValue()) {
-                    r6 = (C5190) r6;
-                    r8.add(r6.m10258());
+                AbstractC5185.m10210(objM10264);
+                while (((Boolean) objM10264).booleanValue()) {
+                    r6 = (C5191) r6;
+                    r8.add(r6.m10262());
                     this.L$0 = null;
                     this.L$1 = r8;
                     this.L$2 = null;
-                    this.L$3 = interfaceC51982;
+                    this.L$3 = interfaceC51992;
                     this.L$4 = null;
                     this.L$5 = r6;
                     this.I$0 = i5;
                     this.I$1 = i4;
                     this.I$2 = i3;
                     this.label = 1;
-                    objM10260 = r6.m10260(this);
-                    if (objM10260 == coroutineSingletons) {
+                    objM10264 = r6.m10264(this);
+                    if (objM10264 == coroutineSingletons) {
                         return coroutineSingletons;
                     }
                 }
-                interfaceC51982.mo10252(null);
+                interfaceC51992.mo10256(null);
                 return r8;
             } catch (Throwable th2) {
                 th = th2;
-                interfaceC5198 = interfaceC51982;
+                interfaceC5199 = interfaceC51992;
             }
         }
         try {
             throw th;
         } catch (Throwable th3) {
-            AbstractC5204.m10274(interfaceC5198, th);
+            AbstractC5205.m10278(interfaceC5199, th);
             throw th3;
         }
     }

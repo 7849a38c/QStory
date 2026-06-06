@@ -5,9 +5,9 @@ import java.lang.reflect.Method;
 import java.security.ProtectionDomain;
 import java.util.HashSet;
 import java.util.WeakHashMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class AccessClassLoader extends ClassLoader {
     private static final WeakHashMap<ClassLoader, WeakReference<AccessClassLoader>> accessClassLoaders = new WeakHashMap<>();
@@ -129,7 +129,7 @@ class AccessClassLoader extends ClassLoader {
         try {
             return loadClass(str, false);
         } catch (ClassNotFoundException e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
             return null;
         }
     }

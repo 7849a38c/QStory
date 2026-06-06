@@ -1,30 +1,30 @@
 package io.ktor.network.sockets;
 
-import io.ktor.network.selector.InterfaceC4005;
-import io.ktor.network.selector.InterfaceC4007;
-import io.ktor.network.util.AbstractC4046;
-import io.ktor.utils.io.C4228;
-import io.ktor.utils.io.C4248;
+import io.ktor.network.selector.InterfaceC4006;
+import io.ktor.network.selector.InterfaceC4008;
+import io.ktor.network.util.AbstractC4047;
+import io.ktor.utils.io.C4229;
+import io.ktor.utils.io.C4249;
 import java.nio.ByteBuffer;
 import java.nio.channels.WritableByteChannel;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$IntRef;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.ktor.network.sockets.CIOWriterKt$attachForWritingDirectImpl$1", f = "CIOWriter.kt", l = {33, 79, 50}, m = "invokeSuspend")
+@InterfaceC6862(c = "io.ktor.network.sockets.CIOWriterKt$attachForWritingDirectImpl$1", f = "CIOWriter.kt", l = {33, 79, 50}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lio/ktor/utils/io/飘花落叶言子世楪苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lio/ktor/utils/io/飘花落叶言子世楪苏兰哲;)V"}, k = 3, mv = {2, 0, 0})
-final class CIOWriterKt$attachForWritingDirectImpl$1 extends SuspendLambda implements InterfaceC6553 {
-    final /* synthetic */ C4248 $channel;
+final class CIOWriterKt$attachForWritingDirectImpl$1 extends SuspendLambda implements InterfaceC6554 {
+    final /* synthetic */ C4249 $channel;
     final /* synthetic */ WritableByteChannel $nioChannel;
-    final /* synthetic */ InterfaceC4007 $selectable;
-    final /* synthetic */ InterfaceC4005 $selector;
-    final /* synthetic */ AbstractC4017 $socketOptions;
+    final /* synthetic */ InterfaceC4008 $selectable;
+    final /* synthetic */ InterfaceC4006 $selector;
+    final /* synthetic */ AbstractC4018 $socketOptions;
     int I$0;
     private /* synthetic */ Object L$0;
     Object L$1;
@@ -33,16 +33,16 @@ final class CIOWriterKt$attachForWritingDirectImpl$1 extends SuspendLambda imple
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public CIOWriterKt$attachForWritingDirectImpl$1(InterfaceC4007 interfaceC4007, AbstractC4017 abstractC4017, C4248 c4248, InterfaceC4005 interfaceC4005, WritableByteChannel writableByteChannel, InterfaceC4356<? super CIOWriterKt$attachForWritingDirectImpl$1> interfaceC4356) {
-        super(2, interfaceC4356);
-        this.$selectable = interfaceC4007;
-        this.$channel = c4248;
-        this.$selector = interfaceC4005;
+    public CIOWriterKt$attachForWritingDirectImpl$1(InterfaceC4008 interfaceC4008, AbstractC4018 abstractC4018, C4249 c4249, InterfaceC4006 interfaceC4006, WritableByteChannel writableByteChannel, InterfaceC4357<? super CIOWriterKt$attachForWritingDirectImpl$1> interfaceC4357) {
+        super(2, interfaceC4357);
+        this.$selectable = interfaceC4008;
+        this.$channel = c4249;
+        this.$selector = interfaceC4006;
         this.$nioChannel = writableByteChannel;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final C5175 invokeSuspend$lambda$1(AbstractC4046 abstractC4046, Ref$IntRef ref$IntRef, WritableByteChannel writableByteChannel, ByteBuffer byteBuffer) {
+    public static final C5176 invokeSuspend$lambda$1(AbstractC4047 abstractC4047, Ref$IntRef ref$IntRef, WritableByteChannel writableByteChannel, ByteBuffer byteBuffer) {
         while (byteBuffer.hasRemaining()) {
             do {
                 ref$IntRef.element = writableByteChannel.write(byteBuffer);
@@ -50,19 +50,19 @@ final class CIOWriterKt$attachForWritingDirectImpl$1 extends SuspendLambda imple
                 }
             } while (ref$IntRef.element > 0);
         }
-        return C5175.f14739;
+        return C5176.f14739;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        CIOWriterKt$attachForWritingDirectImpl$1 cIOWriterKt$attachForWritingDirectImpl$1 = new CIOWriterKt$attachForWritingDirectImpl$1(this.$selectable, null, this.$channel, this.$selector, this.$nioChannel, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        CIOWriterKt$attachForWritingDirectImpl$1 cIOWriterKt$attachForWritingDirectImpl$1 = new CIOWriterKt$attachForWritingDirectImpl$1(this.$selectable, null, this.$channel, this.$selector, this.$nioChannel, interfaceC4357);
         cIOWriterKt$attachForWritingDirectImpl$1.L$0 = obj;
         return cIOWriterKt$attachForWritingDirectImpl$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(C4228 c4228, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((CIOWriterKt$attachForWritingDirectImpl$1) create(c4228, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(C4229 c4229, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((CIOWriterKt$attachForWritingDirectImpl$1) create(c4229, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Path cross not found for [B:47:0x00eb, B:78:?], limit reached: 77 */

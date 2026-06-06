@@ -1,20 +1,20 @@
 package androidx.compose.foundation;
 
-import kotlinx.coroutines.InterfaceC5451;
+import kotlinx.coroutines.InterfaceC5452;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1091 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC5451 f3218;
+    public final InterfaceC5452 f3219;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final MutatePriority f3219;
+    public final MutatePriority f3220;
 
-    public C1091(MutatePriority mutatePriority, InterfaceC5451 interfaceC5451) {
-        this.f3219 = mutatePriority;
-        this.f3218 = interfaceC5451;
+    public C1091(MutatePriority mutatePriority, InterfaceC5452 interfaceC5452) {
+        this.f3220 = mutatePriority;
+        this.f3219 = interfaceC5452;
     }
 }

@@ -1,12 +1,12 @@
 package kotlinx.coroutines.flow;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "kotlinx.coroutines.flow.FlowKt__EmittersKt$onEmpty$$inlined$unsafeFlow$1", f = "Emitters.kt", l = {113, 121}, m = "collect", v = 1)
+@InterfaceC6862(c = "kotlinx.coroutines.flow.FlowKt__EmittersKt$onEmpty$$inlined$unsafeFlow$1", f = "Emitters.kt", l = {113, 121}, m = "collect", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 public final class FlowKt__EmittersKt$onEmpty$$inlined$unsafeFlow$1$1 extends ContinuationImpl {
     int I$0;
@@ -17,10 +17,10 @@ public final class FlowKt__EmittersKt$onEmpty$$inlined$unsafeFlow$1$1 extends Co
     Object L$4;
     int label;
     /* synthetic */ Object result;
-    final /* synthetic */ AbstractC5259 this$0;
+    final /* synthetic */ AbstractC5260 this$0;
 
-    public FlowKt__EmittersKt$onEmpty$$inlined$unsafeFlow$1$1(AbstractC5259 abstractC5259, InterfaceC4356 interfaceC4356) {
-        super(interfaceC4356);
+    public FlowKt__EmittersKt$onEmpty$$inlined$unsafeFlow$1$1(AbstractC5260 abstractC5260, InterfaceC4357 interfaceC4357) {
+        super(interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl

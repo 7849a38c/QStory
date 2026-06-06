@@ -6,7 +6,7 @@ import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class BeanUtils$ParameterizedTypeImpl implements ParameterizedType, Serializable {
     private static final long serialVersionUID = 0;
@@ -22,22 +22,22 @@ final class BeanUtils$ParameterizedTypeImpl implements ParameterizedType, Serial
             if (type == null && !z2) {
                 z = false;
             }
-            AbstractC2864.m5763(z);
+            AbstractC2865.m5808(z);
         }
-        this.ownerType = type == null ? null : AbstractC2864.m5764(type);
-        this.rawType = AbstractC2864.m5764(type2);
+        this.ownerType = type == null ? null : AbstractC2865.m5809(type);
+        this.rawType = AbstractC2865.m5809(type2);
         Type[] typeArr2 = (Type[]) typeArr.clone();
         this.typeArguments = typeArr2;
         int length = typeArr2.length;
         for (int i = 0; i < length; i++) {
-            AbstractC2864.m5762(this.typeArguments[i]);
+            AbstractC2865.m5807(this.typeArguments[i]);
             Type[] typeArr3 = this.typeArguments;
-            typeArr3[i] = AbstractC2864.m5764(typeArr3[i]);
+            typeArr3[i] = AbstractC2865.m5809(typeArr3[i]);
         }
     }
 
     public boolean equals(Object obj) {
-        return (obj instanceof ParameterizedType) && AbstractC2864.m5784(this, (ParameterizedType) obj);
+        return (obj instanceof ParameterizedType) && AbstractC2865.m5829(this, (ParameterizedType) obj);
     }
 
     @Override // java.lang.reflect.ParameterizedType
@@ -58,22 +58,22 @@ final class BeanUtils$ParameterizedTypeImpl implements ParameterizedType, Serial
     public int hashCode() {
         int iHashCode = Arrays.hashCode(this.typeArguments) ^ this.rawType.hashCode();
         Type type = this.ownerType;
-        Type[] typeArr = AbstractC2864.f9015;
+        Type[] typeArr = AbstractC2865.f9017;
         return (type != null ? type.hashCode() : 0) ^ iHashCode;
     }
 
     public String toString() {
         int length = this.typeArguments.length;
         if (length == 0) {
-            return AbstractC2864.m5738(this.rawType);
+            return AbstractC2865.m5783(this.rawType);
         }
         StringBuilder sb = new StringBuilder((length + 1) * 30);
-        sb.append(AbstractC2864.m5738(this.rawType));
+        sb.append(AbstractC2865.m5783(this.rawType));
         sb.append("<");
-        sb.append(AbstractC2864.m5738(this.typeArguments[0]));
+        sb.append(AbstractC2865.m5783(this.typeArguments[0]));
         for (int i = 1; i < length; i++) {
             sb.append(", ");
-            sb.append(AbstractC2864.m5738(this.typeArguments[i]));
+            sb.append(AbstractC2865.m5783(this.typeArguments[i]));
         }
         sb.append(">");
         return sb.toString();

@@ -4,9 +4,9 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
 import org.slf4j.Marker;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class BasicMarker implements Marker {
     private static final String CLOSE = " ]";
@@ -20,7 +20,7 @@ public class BasicMarker implements Marker {
         if (str != null) {
             this.name = str;
         } else {
-            C5919.m11249("A marker name cannot be null");
+            C5925.m11310("A marker name cannot be null");
             throw null;
         }
     }
@@ -28,7 +28,7 @@ public class BasicMarker implements Marker {
     @Override // org.slf4j.Marker
     public void add(Marker marker) {
         if (marker == null) {
-            C5919.m11249("A null value cannot be added to a Marker as reference.");
+            C5925.m11310("A null value cannot be added to a Marker as reference.");
         } else {
             if (contains(marker) || marker.contains(this)) {
                 return;
@@ -40,7 +40,7 @@ public class BasicMarker implements Marker {
     @Override // org.slf4j.Marker
     public boolean contains(String str) {
         if (str == null) {
-            C5919.m11249("Other cannot be null");
+            C5925.m11310("Other cannot be null");
             return false;
         }
         if (this.name.equals(str)) {
@@ -132,7 +132,7 @@ public class BasicMarker implements Marker {
             }
             return false;
         }
-        C5919.m11249("Other cannot be null");
+        C5925.m11310("Other cannot be null");
         return false;
     }
 }

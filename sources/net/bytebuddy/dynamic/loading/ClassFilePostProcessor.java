@@ -13,13 +13,13 @@ import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
+import p336.C8791;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ClassFilePostProcessor {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForClassFileTransformer implements ClassFilePostProcessor {
         protected static final ProtectionDomain ALL_PRIVILEGES = new ProtectionDomain(null, new AllPermissionsCollection());
@@ -28,7 +28,7 @@ public interface ClassFilePostProcessor {
         private static final Class<?> UNLOADED_TYPE = null;
         private final ClassFileTransformer classFileTransformer;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class AllPermissionsCollection extends PermissionCollection {
             private static final long serialVersionUID = 1;
@@ -87,7 +87,7 @@ public interface ClassFilePostProcessor {
                 byte[] bArrTransform = classFileTransformer.transform(classLoader, strReplace, cls, protectionDomain, bArr);
                 return bArrTransform == null ? bArr : bArrTransform;
             } catch (IllegalClassFormatException e) {
-                C8796.m14449(AbstractC0053.m152("Failed to transform ", str), e);
+                C8791.m14473(AbstractC0053.m157("Failed to transform ", str), e);
                 return null;
             }
         }
@@ -95,7 +95,7 @@ public interface ClassFilePostProcessor {
 
     byte[] transform(@MaybeNull ClassLoader classLoader, String str, @MaybeNull ProtectionDomain protectionDomain, byte[] bArr);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum NoOp implements ClassFilePostProcessor {
         INSTANCE;
 

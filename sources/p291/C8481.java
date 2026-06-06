@@ -1,71 +1,68 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.C2894;
-import java.lang.reflect.Type;
-import java.time.Instant;
-import java.time.ZonedDateTime;
-import java.time.format.DateTimeFormatter;
-import java.util.Calendar;
-import p278.AbstractC8363;
+import java.util.LinkedHashMap;
+import java.util.function.Consumer;
+import p278.C8363;
+import p278.C8365;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子哲兰楪世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子哲楪苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8481 extends AbstractC8363 implements InterfaceC8531 {
+public final /* synthetic */ class C8481 implements Consumer {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final /* synthetic */ C8539 f23540;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final /* synthetic */ C8365 f23541;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final /* synthetic */ LinkedHashMap f23542;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final /* synthetic */ C8479 f23543;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final /* synthetic */ Class f23544;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final /* synthetic */ boolean f23545;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C8481 f23515 = new C8481(null, null);
+    public final /* synthetic */ C8363 f23546;
 
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo5633(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        if (obj == null) {
-            abstractC2896.mo5922();
-        } else {
-            abstractC2896.mo5987(((Calendar) obj).getTimeInMillis());
-        }
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ long f23547;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f23548;
+
+    public /* synthetic */ C8481(C8479 c8479, C8363 c8363, long j, C8365 c8365, C8539 c8539, Class cls, boolean z, LinkedHashMap linkedHashMap, int i) {
+        this.f23548 = i;
+        this.f23543 = c8479;
+        this.f23546 = c8363;
+        this.f23547 = j;
+        this.f23541 = c8365;
+        this.f23540 = c8539;
+        this.f23544 = cls;
+        this.f23545 = z;
+        this.f23542 = linkedHashMap;
     }
 
-    @Override // p291.InterfaceC8531
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        if (obj == null) {
-            abstractC2896.mo5922();
-            return;
-        }
-        C2894 c2894 = abstractC2896.f9176;
-        long timeInMillis = ((Calendar) obj).getTimeInMillis();
-        if (this.f23070) {
-            abstractC2896.mo5918(timeInMillis / 1000);
-            return;
-        }
-        ZonedDateTime zonedDateTimeOfInstant = ZonedDateTime.ofInstant(Instant.ofEpochMilli(timeInMillis), c2894.m5980());
-        int totalSeconds = zonedDateTimeOfInstant.getOffset().getTotalSeconds();
-        int year = zonedDateTimeOfInstant.getYear();
-        String str = this.f23071;
-        if (year >= 0 && year <= 9999) {
-            if ((str == null ? null : str) == null) {
-                int monthValue = zonedDateTimeOfInstant.getMonthValue();
-                int dayOfMonth = zonedDateTimeOfInstant.getDayOfMonth();
-                int hour = zonedDateTimeOfInstant.getHour();
-                int minute = zonedDateTimeOfInstant.getMinute();
-                int second = zonedDateTimeOfInstant.getSecond();
-                int nano = zonedDateTimeOfInstant.getNano();
-                if (nano == 0) {
-                    abstractC2896.mo5932(year, monthValue, dayOfMonth, hour, minute, second);
-                    return;
-                } else {
-                    abstractC2896.mo5933(year, monthValue, dayOfMonth, hour, minute, second, nano / 1000000, totalSeconds, false);
-                    return;
-                }
-            }
-        }
-        DateTimeFormatter dateTimeFormatterM13852 = str != null ? m13852() : null;
-        if (dateTimeFormatterM13852 == null) {
-            abstractC2896.mo5956(zonedDateTimeOfInstant);
-        } else {
-            abstractC2896.mo5972(dateTimeFormatterM13852.format(zonedDateTimeOfInstant));
-        }
+    /* JADX WARN: Removed duplicated region for block: B:151:0x02b3  */
+    /* JADX WARN: Removed duplicated region for block: B:163:0x02f5  */
+    /* JADX WARN: Removed duplicated region for block: B:63:0x0126  */
+    /* JADX WARN: Removed duplicated region for block: B:75:0x0168  */
+    @Override // java.util.function.Consumer
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void accept(java.lang.Object r31) {
+        /*
+            Method dump skipped, instruction units count: 854
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p291.C8481.accept(java.lang.Object):void");
     }
 }

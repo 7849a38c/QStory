@@ -1,14 +1,14 @@
 package kotlin.reflect.jvm.internal.impl.types;
 
-import kotlin.enums.AbstractC4363;
-import kotlin.enums.InterfaceC4364;
+import kotlin.enums.AbstractC4364;
+import kotlin.enums.InterfaceC4365;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class Variance {
-    private static final /* synthetic */ InterfaceC4364 $ENTRIES;
+    private static final /* synthetic */ InterfaceC4365 $ENTRIES;
     private static final /* synthetic */ Variance[] $VALUES;
     public static final Variance INVARIANT = new Variance("INVARIANT", 0, "", true, true, 0);
     public static final Variance IN_VARIANCE = new Variance("IN_VARIANCE", 1, "in", true, false, -1);
@@ -25,7 +25,7 @@ public final class Variance {
     static {
         Variance[] varianceArr$values = $values();
         $VALUES = varianceArr$values;
-        $ENTRIES = AbstractC4363.m8876(varianceArr$values);
+        $ENTRIES = AbstractC4364.m8866(varianceArr$values);
     }
 
     private Variance(String str, int i, String str2, boolean z, boolean z2, int i2) {

@@ -5,7 +5,7 @@ import java.lang.reflect.Array;
 import java.lang.reflect.InvocationTargetException;
 import java.util.concurrent.CompletionException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHAllocationExpression extends SimpleNode {
     private static int innerClassCount;
@@ -35,27 +35,27 @@ class BSHAllocationExpression extends SimpleNode {
 
     /* JADX WARN: Multi-variable type inference failed */
     private Object constructObject(Class<?> cls, Object[] objArr, CallStack callStack, Interpreter interpreter) {
-        boolean zM5387 = AbstractC2666.m5387(cls);
-        if (zM5387) {
+        boolean zM5432 = AbstractC2667.m5432(cls);
+        if (zM5432) {
             This.registerConstructorContext(callStack, interpreter);
         }
         try {
             try {
-                Object objM5397 = AbstractC2666.m5397(cls, null, objArr);
-                if (zM5387) {
+                Object objM5442 = AbstractC2667.m5442(cls, null, objArr);
+                if (zM5432) {
                     This.registerConstructorContext(null, null);
                 }
                 if (cls.getName().indexOf("$") != -1) {
                     NameSpace nameSpace = callStack.top().getThis(null).getNameSpace();
-                    if (Name.getClassNameSpace(nameSpace) != null && !AbstractC2666.m5412(objM5397.getClass()).hasModifier("static")) {
-                        AbstractC2666.m5399(objM5397).setParent(nameSpace);
-                        return objM5397;
+                    if (Name.getClassNameSpace(nameSpace) != null && !AbstractC2667.m5457(objM5442.getClass()).hasModifier("static")) {
+                        AbstractC2667.m5444(objM5442).setParent(nameSpace);
+                        return objM5442;
                     }
-                    if (AbstractC2666.m5412(objM5397.getClass()).hasModifier("static")) {
-                        AbstractC2666.m5399(objM5397).setParent(AbstractC2666.m5400(objM5397.getClass()).getParent());
+                    if (AbstractC2667.m5457(objM5442.getClass()).hasModifier("static")) {
+                        AbstractC2667.m5444(objM5442).setParent(AbstractC2667.m5445(objM5442.getClass()).getParent());
                     }
                 }
-                return objM5397;
+                return objM5442;
             } catch (ReflectError e) {
                 throw new EvalException("Constructor error: " + e.getMessage(), this, callStack, e);
             } catch (InvocationTargetException e2) {
@@ -82,14 +82,14 @@ class BSHAllocationExpression extends SimpleNode {
         String str = callStack.top().getName().replace('/', '_') + "$" + string;
         This.CONTEXT_ARGS.get().put(string, objArr);
         Modifiers modifiers = new Modifiers(0);
-        if (C2652.f7942 == null) {
-            C2652.f7942 = new C2652();
+        if (C2653.f7944 == null) {
+            C2653.f7944 = new C2653();
         }
-        C2652 c2652 = C2652.f7942;
+        C2653 c2653 = C2653.f7944;
         ClassGenerator$Type classGenerator$Type = ClassGenerator$Type.CLASS;
-        c2652.getClass();
+        c2653.getClass();
         try {
-            return AbstractC2666.m5397(C2652.m5314(str, modifiers, null, cls, bSHBlock, classGenerator$Type, callStack, interpreter), null, objArr);
+            return AbstractC2667.m5442(C2653.m5359(str, modifiers, null, cls, bSHBlock, classGenerator$Type, callStack, interpreter), null, objArr);
         } catch (Exception e) {
             throw new EvalException("Error constructing inner class instance: " + e, this, callStack, e instanceof InvocationTargetException ? e.getCause() : e);
         }
@@ -115,13 +115,13 @@ class BSHAllocationExpression extends SimpleNode {
             throw new EvalError("Null args in new.", this, callStack);
         }
         Object object = bSHAmbiguousName.toObject(callStack, interpreter, true);
-        if (!(object instanceof C2645)) {
+        if (!(object instanceof C2646)) {
             throw new EvalException("Unknown class: " + bSHAmbiguousName.text, this, callStack);
         }
-        Class<?> cls = ((C2645) object).f7917;
+        Class<?> cls = ((C2646) object).f7919;
         boolean z = jjtGetNumChildren() > 2;
         try {
-            Interpreter.mainSecurityGuard.m13859(cls, arguments);
+            Interpreter.mainSecurityGuard.m13876(cls, arguments);
             if (!z) {
                 return constructObject(cls, arguments, callStack, interpreter);
             }
@@ -150,7 +150,7 @@ class BSHAllocationExpression extends SimpleNode {
         while (true) {
             if (i < length) {
                 Class<?> cls2 = declaredClasses[i];
-                if (AbstractC2661.m5347(cls2.getName()).equals(str)) {
+                if (AbstractC2662.m5392(cls2.getName()).equals(str)) {
                     cls = cls2;
                     break;
                 }
@@ -158,23 +158,23 @@ class BSHAllocationExpression extends SimpleNode {
             }
         }
         try {
-            return AbstractC2666.m5397(cls, obj, arguments);
+            return AbstractC2667.m5442(cls, obj, arguments);
         } catch (InvocationTargetException e) {
             throw new TargetError("Object constructor", e.getCause(), this, callStack, true);
         }
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) {
         if (jjtGetNumChildren() == 1 && (jjtGetChild(0) instanceof BSHArrayDimensions)) {
             return arrayAllocation((BSHArrayDimensions) jjtGetChild(0), Void.TYPE, callStack, interpreter);
         }
-        InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
-        InterfaceC2618 interfaceC2618JjtGetChild2 = jjtGetChild(1);
-        if (!(interfaceC2618JjtGetChild instanceof BSHAmbiguousName)) {
-            return primitiveArrayAllocation((BSHPrimitiveType) interfaceC2618JjtGetChild, (BSHArrayDimensions) interfaceC2618JjtGetChild2, callStack, interpreter);
+        InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
+        InterfaceC2619 interfaceC2619JjtGetChild2 = jjtGetChild(1);
+        if (!(interfaceC2619JjtGetChild instanceof BSHAmbiguousName)) {
+            return primitiveArrayAllocation((BSHPrimitiveType) interfaceC2619JjtGetChild, (BSHArrayDimensions) interfaceC2619JjtGetChild2, callStack, interpreter);
         }
-        BSHAmbiguousName bSHAmbiguousName = (BSHAmbiguousName) interfaceC2618JjtGetChild;
-        return interfaceC2618JjtGetChild2 instanceof BSHArguments ? objectAllocation(bSHAmbiguousName, (BSHArguments) interfaceC2618JjtGetChild2, callStack, interpreter) : objectArrayAllocation(bSHAmbiguousName, (BSHArrayDimensions) interfaceC2618JjtGetChild2, callStack, interpreter);
+        BSHAmbiguousName bSHAmbiguousName = (BSHAmbiguousName) interfaceC2619JjtGetChild;
+        return interfaceC2619JjtGetChild2 instanceof BSHArguments ? objectAllocation(bSHAmbiguousName, (BSHArguments) interfaceC2619JjtGetChild2, callStack, interpreter) : objectArrayAllocation(bSHAmbiguousName, (BSHArrayDimensions) interfaceC2619JjtGetChild2, callStack, interpreter);
     }
 }

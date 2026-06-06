@@ -1,51 +1,26 @@
 package kotlin.reflect.jvm.internal;
 
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4472;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property;
-import kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmPropertySignature;
-import p015.C6230;
-import p070.InterfaceC6907;
-import p253.AbstractC8189;
+import p034.AbstractC6344;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5048 extends AbstractC8189 {
+public final class C5048 extends AbstractC6344 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final InterfaceC6907 f14564;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C5036 f14564;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final JvmProtoBuf$JvmPropertySignature f14565;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C5036 f14565;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final C6230 f14566;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final String f14567;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final InterfaceC4472 f14568;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final ProtoBuf$Property f14569;
-
-    /* JADX WARN: Removed duplicated region for block: B:25:0x00df  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public C5048(kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4472 r3, kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property r4, kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmPropertySignature r5, p070.InterfaceC6907 r6, p015.C6230 r7) {
-        /*
-            Method dump skipped, instruction units count: 250
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.C5048.<init>(kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子世苏哲兰楪, kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property, kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmPropertySignature, 飘花落叶言世楪哲兰子苏.飘花落叶言子楪苏世哲兰, 飘花落叶言世兰楪子苏哲.飘花落叶言子楪苏哲兰世):void");
+    public C5048(C5036 c5036, C5036 c50362) {
+        this.f14565 = c5036;
+        this.f14564 = c50362;
     }
 
-    @Override // p253.AbstractC8189
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final String mo10004() {
-        return this.f14567;
+    @Override // p034.AbstractC6344
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final String mo10001() {
+        return this.f14565.f14520;
     }
 }

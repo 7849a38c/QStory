@@ -1,129 +1,107 @@
 package com.google.protobuf;
 
-import bsh.C2632;
+import java.util.Collection;
 import java.util.Iterator;
-import java.util.Stack;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4696;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4715;
+import java.util.Set;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世楪兰苏子哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世楪兰苏哲子, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3411 implements Iterator {
+public final class C3411 implements Set {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Object f11069;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public Object f11070;
+    public final Set f11072;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f11071;
+    public final InterfaceC3370 f11073;
 
-    public C3411(AbstractC4709 abstractC4709) {
-        this.f11071 = 1;
-        this.f11069 = new Stack();
-        while (abstractC4709 instanceof C4696) {
-            C4696 c4696 = (C4696) abstractC4709;
-            ((Stack) this.f11069).push(c4696);
-            abstractC4709 = c4696.f13749;
-        }
-        this.f11070 = (C4715) abstractC4709;
+    public C3411(InterfaceC3370 interfaceC3370, Set set) {
+        this.f11073 = interfaceC3370;
+        this.f11072 = set;
     }
 
-    public boolean equals(Object obj) {
-        switch (this.f11071) {
-            case 0:
-                return ((Iterator) this.f11070).equals(obj);
-            default:
-                return super.equals(obj);
-        }
+    @Override // java.util.Set, java.util.Collection
+    public final boolean add(Object obj) {
+        this.f11073.mo7479();
+        return this.f11072.add(obj);
     }
 
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        switch (this.f11071) {
-            case 0:
-                return ((Iterator) this.f11070).hasNext();
-            default:
-                return ((C4715) this.f11070) != null;
-        }
+    @Override // java.util.Set, java.util.Collection
+    public final boolean addAll(Collection collection) {
+        this.f11073.mo7479();
+        return this.f11072.addAll(collection);
     }
 
-    public int hashCode() {
-        switch (this.f11071) {
-            case 0:
-                return ((Iterator) this.f11070).hashCode();
-            default:
-                return super.hashCode();
-        }
+    @Override // java.util.Set, java.util.Collection
+    public final void clear() {
+        this.f11073.mo7479();
+        this.f11072.clear();
     }
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        switch (this.f11071) {
-            case 0:
-                return ((Iterator) this.f11070).next();
-            default:
-                return m7526();
-        }
+    @Override // java.util.Set, java.util.Collection
+    public final boolean contains(Object obj) {
+        return this.f11072.contains(obj);
     }
 
-    @Override // java.util.Iterator
-    public final void remove() {
-        switch (this.f11071) {
-            case 0:
-                ((InterfaceC3369) this.f11069).mo7492();
-                ((Iterator) this.f11070).remove();
-                return;
-            default:
-                throw new UnsupportedOperationException();
-        }
+    @Override // java.util.Set, java.util.Collection
+    public final boolean containsAll(Collection collection) {
+        return this.f11072.containsAll(collection);
     }
 
-    public String toString() {
-        switch (this.f11071) {
-            case 0:
-                return ((Iterator) this.f11070).toString();
-            default:
-                return super.toString();
-        }
+    @Override // java.util.Set, java.util.Collection
+    public final boolean equals(Object obj) {
+        return this.f11072.equals(obj);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public C4715 m7526() {
-        Stack stack = (Stack) this.f11069;
-        C4715 c4715 = (C4715) this.f11070;
-        C4715 c47152 = null;
-        if (c4715 == null) {
-            C2632.m5291();
-            return null;
-        }
-        while (true) {
-            if (!stack.isEmpty()) {
-                AbstractC4709 abstractC4709 = ((C4696) stack.pop()).f13745;
-                while (abstractC4709 instanceof C4696) {
-                    C4696 c4696 = (C4696) abstractC4709;
-                    stack.push(c4696);
-                    abstractC4709 = c4696.f13749;
-                }
-                C4715 c47153 = (C4715) abstractC4709;
-                if (c47153.f13780.length != 0) {
-                    c47152 = c47153;
-                    break;
-                }
-            } else {
-                break;
-            }
-        }
-        this.f11070 = c47152;
-        return c4715;
+    @Override // java.util.Set, java.util.Collection
+    public final int hashCode() {
+        return this.f11072.hashCode();
     }
 
-    public C3411(InterfaceC3369 interfaceC3369, Iterator it) {
-        this.f11071 = 0;
-        this.f11069 = interfaceC3369;
-        this.f11070 = it;
+    @Override // java.util.Set, java.util.Collection
+    public final boolean isEmpty() {
+        return this.f11072.isEmpty();
+    }
+
+    @Override // java.util.Set, java.util.Collection, java.lang.Iterable
+    public final Iterator iterator() {
+        return new C3412(this.f11073, this.f11072.iterator());
+    }
+
+    @Override // java.util.Set, java.util.Collection
+    public final boolean remove(Object obj) {
+        this.f11073.mo7479();
+        return this.f11072.remove(obj);
+    }
+
+    @Override // java.util.Set, java.util.Collection
+    public final boolean removeAll(Collection collection) {
+        this.f11073.mo7479();
+        return this.f11072.removeAll(collection);
+    }
+
+    @Override // java.util.Set, java.util.Collection
+    public final boolean retainAll(Collection collection) {
+        this.f11073.mo7479();
+        return this.f11072.retainAll(collection);
+    }
+
+    @Override // java.util.Set, java.util.Collection
+    public final int size() {
+        return this.f11072.size();
+    }
+
+    @Override // java.util.Set, java.util.Collection
+    public final Object[] toArray() {
+        return this.f11072.toArray();
+    }
+
+    public final String toString() {
+        return this.f11072.toString();
+    }
+
+    @Override // java.util.Set, java.util.Collection
+    public final Object[] toArray(Object[] objArr) {
+        return this.f11072.toArray(objArr);
     }
 }

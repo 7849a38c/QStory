@@ -1,27 +1,27 @@
 package androidx.compose.foundation;
 
 import android.os.Bundle;
-import p052.InterfaceC6542;
-import top.suzhelan.qstory.hook.item.C5931;
+import p052.InterfaceC6543;
+import top.suzhelan.qstory.hook.item.C5936;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C1030 implements InterfaceC6542 {
+public final /* synthetic */ class C1030 implements InterfaceC6543 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ Object f3022;
+    public final /* synthetic */ Object f3023;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f3023;
+    public final /* synthetic */ int f3024;
 
-    public /* synthetic */ C1030(Bundle bundle, C5931 c5931) {
-        this.f3023 = 23;
-        this.f3022 = bundle;
+    public /* synthetic */ C1030(Bundle bundle, C5936 c5936) {
+        this.f3024 = 23;
+        this.f3023 = bundle;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Removed duplicated region for block: B:131:0x03b7  */
+    /* JADX WARN: Removed duplicated region for block: B:131:0x038f  */
     /* JADX WARN: Type inference failed for: r14v0 */
     /* JADX WARN: Type inference failed for: r14v1, types: [int] */
     /* JADX WARN: Type inference failed for: r14v3 */
@@ -41,21 +41,21 @@ public final /* synthetic */ class C1030 implements InterfaceC6542 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
     public final java.lang.Object invoke() {
         /*
-            Method dump skipped, instruction units count: 1184
+            Method dump skipped, instruction units count: 1144
             To view this dump add '--comments-level debug' option
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.C1030.invoke():java.lang.Object");
     }
 
     public /* synthetic */ C1030(Object obj, int i) {
-        this.f3023 = i;
-        this.f3022 = obj;
+        this.f3024 = i;
+        this.f3023 = obj;
     }
 }

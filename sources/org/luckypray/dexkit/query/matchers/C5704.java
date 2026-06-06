@@ -1,36 +1,36 @@
 package org.luckypray.dexkit.query.matchers;
 
-import com.google.flatbuffers.C3218;
+import com.google.flatbuffers.C3219;
 import java.nio.ByteBuffer;
-import p364.InterfaceC8942;
+import p367.InterfaceC8954;
 
-/* JADX INFO: renamed from: org.luckypray.dexkit.query.matchers.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: org.luckypray.dexkit.query.matchers.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5704 extends AbstractC5707 implements InterfaceC8942 {
+public final class C5704 extends AbstractC5708 implements InterfaceC8954 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float f15644;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int f15643;
 
-    public C5704(float f) {
-        this.f15644 = f;
+    public C5704(int i) {
+        this.f15643 = i;
     }
 
-    @Override // com.bumptech.glide.AbstractC3055
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final int mo6650(C3218 c3218) {
-        c3218.m7312(1);
-        float f = this.f15644;
-        if (f != 0.0d) {
-            c3218.m7311(4, 0);
-            ByteBuffer byteBuffer = c3218.f10856;
-            int i = c3218.f10855 - 4;
-            c3218.f10855 = i;
-            byteBuffer.putFloat(i, f);
-            c3218.m7310(0);
+    @Override // androidx.compose.foundation.draganddrop.AbstractC0455
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
+    public final int mo1181(C3219 c3219) {
+        c3219.m7299(1);
+        int i = this.f15643;
+        if (i != 0) {
+            c3219.m7298(4, 0);
+            ByteBuffer byteBuffer = c3219.f10861;
+            int i2 = c3219.f10860 - 4;
+            c3219.f10860 = i2;
+            byteBuffer.putInt(i2, i);
+            c3219.m7297(0);
         }
-        int iM7318 = c3218.m7318();
-        c3218.m7316(iM7318);
-        return iM7318;
+        int iM7305 = c3219.m7305();
+        c3219.m7303(iM7305);
+        return iM7305;
     }
 }

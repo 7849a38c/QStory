@@ -1,11 +1,11 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.MutabilityControl;
 import java.util.HashMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class LocalVariableInfo extends MutabilityControl {
     private final RegisterSpecSet[] blockStarts;
@@ -15,7 +15,7 @@ public final class LocalVariableInfo extends MutabilityControl {
 
     public LocalVariableInfo(RopMethod ropMethod) {
         if (ropMethod == null) {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
             throw null;
         }
         BasicBlockList blocks = ropMethod.getBlocks();
@@ -33,7 +33,7 @@ public final class LocalVariableInfo extends MutabilityControl {
         try {
             return this.blockStarts[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("bogus label");
+            C5925.m11310("bogus label");
             return null;
         }
     }
@@ -41,11 +41,11 @@ public final class LocalVariableInfo extends MutabilityControl {
     public void addAssignment(Insn insn, RegisterSpec registerSpec) {
         throwIfImmutable();
         if (insn == null) {
-            C2632.m5298("insn == null");
+            C2633.m5343("insn == null");
         } else if (registerSpec != null) {
             this.insnAssignments.put(insn, registerSpec);
         } else {
-            C2632.m5298("spec == null");
+            C2633.m5343("spec == null");
         }
     }
 
@@ -109,13 +109,13 @@ public final class LocalVariableInfo extends MutabilityControl {
     public void setStarts(int i, RegisterSpecSet registerSpecSet) {
         throwIfImmutable();
         if (registerSpecSet == null) {
-            C2632.m5298("specs == null");
+            C2633.m5343("specs == null");
             return;
         }
         try {
             this.blockStarts[i] = registerSpecSet;
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("bogus label");
+            C5925.m11310("bogus label");
         }
     }
 

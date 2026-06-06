@@ -1,34 +1,45 @@
 package p324;
 
+import android.content.Context;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.ImageView;
+import androidx.recyclerview.widget.AbstractC2484;
+import com.bumptech.glide.C3062;
+import com.bumptech.glide.ComponentCallbacks2C3058;
+import com.davemorrissey.labs.subscaleview.R;
 import java.io.File;
-import java.util.Comparator;
-import p175.AbstractC7738;
+import p036.AbstractC6358;
+import p217.AbstractC7969;
+import p287.AbstractC8405;
+import p315.C8663;
+import p321.C8694;
 
-/* JADX INFO: renamed from: 飘花落叶言苏世兰楪子哲.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言苏世兰楪子哲.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C8739 implements Comparator {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ File f24640;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f24641;
-
-    public /* synthetic */ C8739(File file, int i) {
-        this.f24641 = i;
-        this.f24640 = file;
+public final class C8739 extends AbstractC7969 {
+    @Override // p217.AbstractC7969
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
+    public final AbstractC2484 mo13455(Context context, ViewGroup viewGroup, int i) {
+        AbstractC8405.m13973("喵喵喵呜喵喵喵喵~喵喵喵呜呜喵呜喵~喵喵喵呜喵呜喵喵~喵喵喵呜呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵呜喵呜喵喵~喵喵喵呜喵呜喵呜");
+        AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜喵喵喵~喵喵喵喵呜呜喵呜~喵喵喵喵呜喵呜呜~喵喵喵呜呜喵喵喵");
+        View viewInflate = LayoutInflater.from(context).inflate(R.layout.item_sticker_image, viewGroup, false);
+        AbstractC8405.m13972(2632);
+        viewInflate.getClass();
+        return new C8663(viewInflate);
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        int i = this.f24641;
-        File file = this.f24640;
-        switch (i) {
-            case 0:
-                return AbstractC7738.m13040(Long.valueOf(new File(file, (String) obj).lastModified()), Long.valueOf(new File(file, (String) obj2).lastModified()));
-            default:
-                return AbstractC7738.m13040(Long.valueOf(new File(file, (String) obj2).lastModified()), Long.valueOf(new File(file, (String) obj).lastModified()));
+    @Override // p217.AbstractC7969
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
+    public final void mo13457(AbstractC2484 abstractC2484, int i, Object obj) {
+        C8663 c8663 = (C8663) abstractC2484;
+        C8694 c8694 = (C8694) obj;
+        AbstractC8405.m13973("喵喵喵呜呜喵呜呜~喵喵喵呜呜喵呜喵~喵喵喵呜喵呜呜喵~喵喵喵喵呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵呜呜呜呜喵");
+        if (c8694 == null) {
+            return;
         }
+        ((C3062) ComponentCallbacks2C3058.m6765(AbstractC6358.f17507).m6799(new File(c8694.f24516)).m6614()).m6789((ImageView) c8663.m14360(R.id.iv_sticker_img));
     }
 }

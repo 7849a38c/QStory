@@ -1,10 +1,10 @@
 package com.android.dx.cf.attrib;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.ConstantPool;
 import com.android.dx.util.ByteArray;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RawAttribute extends BaseAttribute {
     private final ByteArray data;
@@ -13,7 +13,7 @@ public final class RawAttribute extends BaseAttribute {
     public RawAttribute(String str, ByteArray byteArray, ConstantPool constantPool) {
         super(str);
         if (byteArray == null) {
-            C2632.m5298("data == null");
+            C2633.m5343("data == null");
             throw null;
         }
         this.data = byteArray;

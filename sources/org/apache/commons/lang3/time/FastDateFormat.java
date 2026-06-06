@@ -8,10 +8,10 @@ import java.util.Date;
 import java.util.Locale;
 import java.util.TimeZone;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FastDateFormat extends Format {
-    private static final AbstractC5663 CACHE = new C5660();
+    private static final AbstractC5664 CACHE = new C5661();
     public static final int FULL = 0;
     public static final int LONG = 1;
     public static final int MEDIUM = 2;
@@ -26,26 +26,26 @@ public class FastDateFormat extends Format {
     }
 
     public static void clear() {
-        AbstractC5663.f15572.clear();
+        AbstractC5664.f15572.clear();
         CACHE.f15573.clear();
     }
 
     public static FastDateFormat getDateInstance(int i) {
-        return (FastDateFormat) CACHE.m10990(Integer.valueOf(i), null, null, null);
+        return (FastDateFormat) CACHE.m11047(Integer.valueOf(i), null, null, null);
     }
 
     public static FastDateFormat getDateTimeInstance(int i, int i2) {
-        return (FastDateFormat) CACHE.m10990(Integer.valueOf(i), Integer.valueOf(i2), null, null);
+        return (FastDateFormat) CACHE.m11047(Integer.valueOf(i), Integer.valueOf(i2), null, null);
     }
 
     public static FastDateFormat getInstance() {
-        AbstractC5663 abstractC5663 = CACHE;
-        abstractC5663.getClass();
-        return (FastDateFormat) abstractC5663.m10990(3, 3, TimeZone.getDefault(), Locale.getDefault());
+        AbstractC5664 abstractC5664 = CACHE;
+        abstractC5664.getClass();
+        return (FastDateFormat) abstractC5664.m11047(3, 3, TimeZone.getDefault(), Locale.getDefault());
     }
 
     public static FastDateFormat getTimeInstance(int i) {
-        return (FastDateFormat) CACHE.m10990(null, Integer.valueOf(i), null, null);
+        return (FastDateFormat) CACHE.m11047(null, Integer.valueOf(i), null, null);
     }
 
     @Deprecated
@@ -125,11 +125,11 @@ public class FastDateFormat extends Format {
     }
 
     public static FastDateFormat getDateInstance(int i, Locale locale) {
-        return (FastDateFormat) CACHE.m10990(Integer.valueOf(i), null, null, locale);
+        return (FastDateFormat) CACHE.m11047(Integer.valueOf(i), null, null, locale);
     }
 
     public static FastDateFormat getTimeInstance(int i, Locale locale) {
-        return (FastDateFormat) CACHE.m10990(null, Integer.valueOf(i), null, locale);
+        return (FastDateFormat) CACHE.m11047(null, Integer.valueOf(i), null, locale);
     }
 
     @Deprecated
@@ -155,15 +155,15 @@ public class FastDateFormat extends Format {
     }
 
     public static FastDateFormat getDateInstance(int i, TimeZone timeZone) {
-        return (FastDateFormat) CACHE.m10990(Integer.valueOf(i), null, timeZone, null);
+        return (FastDateFormat) CACHE.m11047(Integer.valueOf(i), null, timeZone, null);
     }
 
     public static FastDateFormat getDateTimeInstance(int i, int i2, Locale locale) {
-        return (FastDateFormat) CACHE.m10990(Integer.valueOf(i), Integer.valueOf(i2), null, locale);
+        return (FastDateFormat) CACHE.m11047(Integer.valueOf(i), Integer.valueOf(i2), null, locale);
     }
 
     public static FastDateFormat getTimeInstance(int i, TimeZone timeZone) {
-        return (FastDateFormat) CACHE.m10990(null, Integer.valueOf(i), timeZone, null);
+        return (FastDateFormat) CACHE.m11047(null, Integer.valueOf(i), timeZone, null);
     }
 
     public String format(Calendar calendar) {
@@ -171,7 +171,7 @@ public class FastDateFormat extends Format {
     }
 
     public static FastDateFormat getDateInstance(int i, TimeZone timeZone, Locale locale) {
-        return (FastDateFormat) CACHE.m10990(Integer.valueOf(i), null, timeZone, locale);
+        return (FastDateFormat) CACHE.m11047(Integer.valueOf(i), null, timeZone, locale);
     }
 
     public static FastDateFormat getDateTimeInstance(int i, int i2, TimeZone timeZone) {
@@ -179,26 +179,26 @@ public class FastDateFormat extends Format {
     }
 
     public static FastDateFormat getTimeInstance(int i, TimeZone timeZone, Locale locale) {
-        return (FastDateFormat) CACHE.m10990(null, Integer.valueOf(i), timeZone, locale);
+        return (FastDateFormat) CACHE.m11047(null, Integer.valueOf(i), timeZone, locale);
     }
 
     public static FastDateFormat getDateTimeInstance(int i, int i2, TimeZone timeZone, Locale locale) {
-        return (FastDateFormat) CACHE.m10990(Integer.valueOf(i), Integer.valueOf(i2), timeZone, locale);
+        return (FastDateFormat) CACHE.m11047(Integer.valueOf(i), Integer.valueOf(i2), timeZone, locale);
     }
 
     public static FastDateFormat getInstance(String str) {
-        return (FastDateFormat) CACHE.m10989(str, null, null);
+        return (FastDateFormat) CACHE.m11046(str, null, null);
     }
 
     public static FastDateFormat getInstance(String str, Locale locale) {
-        return (FastDateFormat) CACHE.m10989(str, null, locale);
+        return (FastDateFormat) CACHE.m11046(str, null, locale);
     }
 
     public static FastDateFormat getInstance(String str, TimeZone timeZone) {
-        return (FastDateFormat) CACHE.m10989(str, timeZone, null);
+        return (FastDateFormat) CACHE.m11046(str, timeZone, null);
     }
 
     public static FastDateFormat getInstance(String str, TimeZone timeZone, Locale locale) {
-        return (FastDateFormat) CACHE.m10989(str, timeZone, locale);
+        return (FastDateFormat) CACHE.m11046(str, timeZone, locale);
     }
 }

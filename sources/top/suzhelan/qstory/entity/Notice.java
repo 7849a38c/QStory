@@ -1,15 +1,15 @@
 package top.suzhelan.qstory.entity;
 
 import androidx.activity.AbstractC0053;
-import com.bumptech.glide.AbstractC3056;
 import java.time.LocalDateTime;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4384;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4385;
+import kotlin.jvm.internal.AbstractC4395;
 import net.bytebuddy.description.method.MethodDescription;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0011\n\u0002\u0010\u000b\n\u0002\b\u0004\b\u0087\b\u0018\u00002\u00020\u0001B9\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0003\u0012\b\b\u0002\u0010\b\u001a\u00020\t¢\u0006\u0004\b\n\u0010\u000bJ\t\u0010\u0014\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0005HÆ\u0003J\t\u0010\u0016\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0017\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0018\u001a\u00020\tHÆ\u0003J;\u0010\u0019\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00032\b\b\u0002\u0010\u0007\u001a\u00020\u00032\b\b\u0002\u0010\b\u001a\u00020\tHÆ\u0001J\u0014\u0010\u001a\u001a\u00020\u001b2\b\u0010\u001c\u001a\u0004\u0018\u00010\u0001HÖ\u0083\u0004J\n\u0010\u001d\u001a\u00020\tHÖ\u0081\u0004J\n\u0010\u001e\u001a\u00020\u0003HÖ\u0081\u0004R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\f\u0010\rR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\u0006\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\rR\u0011\u0010\u0007\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\rR\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0012\u0010\u0013¨\u0006\u001f"}, d2 = {"Ltop/suzhelan/qstory/entity/Notice;", "", "content", "", "createTime", "Ljava/time/LocalDateTime;", "operator", "title", "version", "", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;Ljava/time/LocalDateTime;Ljava/lang/String;Ljava/lang/String;I)V", "getContent", "()Ljava/lang/String;", "getCreateTime", "()Ljava/time/LocalDateTime;", "getOperator", "getTitle", "getVersion", "()I", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "", "other", "hashCode", "toString", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
 public final /* data */ class Notice {
@@ -20,15 +20,20 @@ public final /* data */ class Notice {
     private final String title;
     private final int version;
 
-    /* JADX WARN: Illegal instructions before constructor call */
-    public /* synthetic */ Notice(String str, LocalDateTime localDateTime, String str2, String str3, int i, int i2, AbstractC4384 abstractC4384) {
-        str = (i2 & 1) != 0 ? AbstractC3056.m6668(-3937561979095614887L) : str;
-        if ((i2 & 2) != 0) {
-            localDateTime = LocalDateTime.now();
-            AbstractC3056.m6668(-3937706461795452327L);
-            localDateTime.getClass();
-        }
-        this(str, localDateTime, (i2 & 4) != 0 ? AbstractC3056.m6668(-3937561979095614887L) : str2, (i2 & 8) != 0 ? AbstractC3056.m6668(-3937561979095614887L) : str3, (i2 & 16) != 0 ? 0 : i);
+    public Notice(String str, LocalDateTime localDateTime, String str2, String str3, int i) {
+        AbstractC8405.m13973("喵喵喵呜喵喵喵喵~喵喵喵呜呜喵呜喵~喵喵喵呜喵呜喵喵~喵喵喵呜呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵喵喵喵呜喵~喵喵喵呜喵呜喵呜");
+        str.getClass();
+        AbstractC8405.m13972(1495);
+        localDateTime.getClass();
+        AbstractC8405.m13972(1496);
+        str2.getClass();
+        AbstractC8405.m13973("喵喵喵喵喵呜呜呜~喵喵喵呜呜呜喵喵~喵喵喵喵呜呜呜喵~喵喵喵喵喵呜喵喵~喵喵喵喵喵喵喵喵");
+        str3.getClass();
+        this.content = str;
+        this.createTime = localDateTime;
+        this.operator = str2;
+        this.title = str3;
+        this.version = i;
     }
 
     public static /* synthetic */ Notice copy$default(Notice notice, String str, LocalDateTime localDateTime, String str2, String str3, int i, int i2, Object obj) {
@@ -78,11 +83,13 @@ public final /* data */ class Notice {
     }
 
     public final Notice copy(String content, LocalDateTime createTime, String operator, String title, int version) {
-        AbstractC6136.m11546(-3937565664177554855L, -3937706487565256103L, content);
+        AbstractC8405.m13973("喵喵喵呜喵喵喵喵~喵喵喵呜呜喵呜喵~喵喵喵呜喵呜喵喵~喵喵喵呜呜呜喵喵~喵喵喵喵喵喵喵喵~喵喵喵喵喵喵呜喵~喵喵喵呜喵呜喵呜");
+        content.getClass();
+        AbstractC8405.m13972(1495);
         createTime.getClass();
-        AbstractC3056.m6668(-3937706534809896359L);
+        AbstractC8405.m13972(1496);
         operator.getClass();
-        AbstractC3056.m6668(-3937706470385386919L);
+        AbstractC8405.m13973("喵喵喵喵喵呜呜呜~喵喵喵呜呜呜喵喵~喵喵喵喵呜呜呜喵~喵喵喵喵喵呜喵喵~喵喵喵喵喵喵喵喵");
         title.getClass();
         return new Notice(content, createTime, operator, title, version);
     }
@@ -95,7 +102,7 @@ public final /* data */ class Notice {
             return false;
         }
         Notice notice = (Notice) other;
-        return AbstractC4394.m8917(this.content, notice.content) && AbstractC4394.m8917(this.createTime, notice.createTime) && AbstractC4394.m8917(this.operator, notice.operator) && AbstractC4394.m8917(this.title, notice.title) && this.version == notice.version;
+        return AbstractC4395.m8907(this.content, notice.content) && AbstractC4395.m8907(this.createTime, notice.createTime) && AbstractC4395.m8907(this.operator, notice.operator) && AbstractC4395.m8907(this.title, notice.title) && this.version == notice.version;
     }
 
     public final String getContent() {
@@ -119,35 +126,32 @@ public final /* data */ class Notice {
     }
 
     public int hashCode() {
-        return Integer.hashCode(this.version) + AbstractC6136.m11539(AbstractC6136.m11539((this.createTime.hashCode() + (this.content.hashCode() * 31)) * 31, 31, this.operator), 31, this.title);
+        return Integer.hashCode(this.version) + AbstractC6183.m11572(AbstractC6183.m11572((this.createTime.hashCode() + (this.content.hashCode() * 31)) * 31, 31, this.operator), 31, this.title);
     }
 
     public String toString() {
         StringBuilder sb = new StringBuilder();
-        sb.append(AbstractC3056.m6668(-3937706363011204519L));
-        AbstractC6136.m11531(sb, this.content, -3937706294291727783L);
+        sb.append(AbstractC8405.m13972(1498));
+        AbstractC6183.m11579(sb, this.content, 1499);
         sb.append(this.createTime);
-        sb.append(AbstractC3056.m6668(-3937706216982316455L));
-        AbstractC6136.m11531(sb, this.operator, -3937706165442708903L);
-        AbstractC6136.m11531(sb, this.title, -3937706612119307687L);
-        return AbstractC0053.m154(sb, this.version, ')');
-    }
-
-    public Notice(String str, LocalDateTime localDateTime, String str2, String str3, int i) {
-        AbstractC6136.m11546(-3937565664177554855L, -3937706487565256103L, str);
-        localDateTime.getClass();
-        AbstractC3056.m6668(-3937706534809896359L);
-        str2.getClass();
-        AbstractC3056.m6668(-3937706470385386919L);
-        str3.getClass();
-        this.content = str;
-        this.createTime = localDateTime;
-        this.operator = str2;
-        this.title = str3;
-        this.version = i;
+        sb.append(AbstractC8405.m13972(1500));
+        AbstractC6183.m11579(sb, this.operator, 1501);
+        AbstractC6183.m11579(sb, this.title, 1494);
+        return AbstractC0053.m156(sb, this.version, ')');
     }
 
     public Notice() {
         this(null, null, null, null, 0, 31, null);
+    }
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public /* synthetic */ Notice(String str, LocalDateTime localDateTime, String str2, String str3, int i, int i2, AbstractC4385 abstractC4385) {
+        str = (i2 & 1) != 0 ? "" : str;
+        if ((i2 & 2) != 0) {
+            localDateTime = LocalDateTime.now();
+            AbstractC8405.m13972(1497);
+            localDateTime.getClass();
+        }
+        this(str, localDateTime, (i2 & 4) != 0 ? "" : str2, (i2 & 8) != 0 ? "" : str3, (i2 & 16) != 0 ? 0 : i);
     }
 }

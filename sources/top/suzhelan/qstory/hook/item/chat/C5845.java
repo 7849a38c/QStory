@@ -1,49 +1,54 @@
 package top.suzhelan.qstory.hook.item.chat;
 
-import android.app.Activity;
-import android.content.Intent;
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XC_MethodHook;
+import bsh.C2633;
+import java.lang.reflect.Method;
+import kotlin.Metadata;
+import kotlin.jvm.internal.AbstractC4395;
+import net.bytebuddy.description.method.MethodDescription;
+import p026.AbstractC6311;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5845 extends XC_MethodHook {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ C5844 f16003;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f16004;
-
-    public /* synthetic */ C5845(C5844 c5844, int i) {
-        this.f16004 = i;
-        this.f16003 = c5844;
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/chat/飘花落叶言子世苏楪兰哲;", "L飘花落叶言世哲兰苏子楪/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5845 extends AbstractC6311 {
+    @Override // p026.AbstractC6314
+    public final void loadHook(ClassLoader classLoader) throws ClassNotFoundException {
+        Method method;
+        AbstractC8405.m13972(1257);
+        classLoader.getClass();
+        Class<?> clsLoadClass = classLoader.loadClass(AbstractC8405.m13972(176));
+        AbstractC8405.m13972(1256);
+        clsLoadClass.getClass();
+        Method[] declaredMethods = clsLoadClass.getDeclaredMethods();
+        AbstractC8405.m13972(1555);
+        declaredMethods.getClass();
+        int length = declaredMethods.length;
+        int i = 0;
+        while (true) {
+            if (i >= length) {
+                method = null;
+                break;
+            }
+            method = declaredMethods[i];
+            Class<?>[] parameterTypes = method.getParameterTypes();
+            if (parameterTypes.length == 3 && AbstractC4395.m8907(parameterTypes[0], Integer.TYPE) && AbstractC4395.m8907(parameterTypes[1], String.class)) {
+                break;
+            } else {
+                i++;
+            }
+        }
+        if (method != null) {
+            m11830(method, new C5869(4));
+        } else {
+            C2633.m5339(AbstractC8405.m13972(177));
+        }
     }
 
-    public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
-        Intent intent;
-        int i = this.f16004;
-        C5844 c5844 = this.f16003;
-        AbstractC3056.m6668(-3937697365054719399L);
-        methodHookParam.getClass();
-        switch (i) {
-            case 0:
-                if (c5844.f17376.booleanValue()) {
-                    methodHookParam.setResult(Boolean.TRUE);
-                    break;
-                }
-                break;
-            default:
-                if (c5844.f17376.booleanValue()) {
-                    Object obj = methodHookParam.thisObject;
-                    Activity activity = obj instanceof Activity ? (Activity) obj : null;
-                    if (activity != null && (intent = activity.getIntent()) != null) {
-                        intent.putExtra(AbstractC3056.m6668(-3937790656039355815L), true);
-                        break;
-                    }
-                }
-                break;
-        }
+    @Override // p026.AbstractC6311
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo11235() {
+        return AbstractC8405.m13972(2197);
     }
 }

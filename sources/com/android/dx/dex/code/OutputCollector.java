@@ -2,9 +2,9 @@ package com.android.dx.dex.code;
 
 import com.android.dx.dex.DexOptions;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class OutputCollector {
     private final OutputFinisher finisher;
@@ -43,7 +43,7 @@ public final class OutputCollector {
             appendSuffixToOutput();
             return this.finisher;
         }
-        C5919.m11247("already processed");
+        C5925.m11308("already processed");
         return null;
     }
 

@@ -1,36 +1,36 @@
 package top.suzhelan.qstory.ui.activity;
 
-import com.bumptech.glide.AbstractC3056;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
 import kotlin.jvm.internal.FunctionReferenceImpl;
-import kotlinx.coroutines.flow.C5266;
-import p007.C6132;
-import p052.InterfaceC6542;
-import p354.C8885;
-import p354.C8891;
+import kotlinx.coroutines.flow.C5267;
+import p009.C6170;
+import p052.InterfaceC6543;
+import p287.AbstractC8405;
+import p350.C8853;
+import p350.C8859;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(k = 3, mv = {2, 3, 0}, xi = 50)
-final /* synthetic */ class SettingActivityKt$SettingRoute$1$2$1$2$1 extends FunctionReferenceImpl implements InterfaceC6542 {
+final /* synthetic */ class SettingActivityKt$SettingRoute$1$2$1$2$1 extends FunctionReferenceImpl implements InterfaceC6543 {
     public SettingActivityKt$SettingRoute$1$2$1$2$1(Object obj) {
-        super(0, obj, C8891.class, AbstractC3056.m6668(-3937272455350191527L), AbstractC3056.m6668(-3937272438170322343L), 0);
+        super(0, obj, C8859.class, AbstractC8405.m13972(2875), AbstractC8405.m13972(2876), 0);
     }
 
     /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
-    public final void m11273invoke() {
+    public final void m11333invoke() {
         Object value;
-        C5266 c5266 = ((C8891) this.receiver).f25055;
+        C5267 c5267 = ((C8859) this.receiver).f24979;
         do {
-            value = c5266.getValue();
-            C6132.f16715.getClass();
-        } while (!c5266.m10308(value, C8885.m14524((C8885) value, null, 0, 0, true, null, null, C6132.m11528(), null, 367)));
+            value = c5267.getValue();
+            C6170.f16967.getClass();
+        } while (!c5267.m10312(value, C8853.m14520((C8853) value, null, 0, 0, true, null, null, C6170.m11566(), null, 367)));
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public /* bridge */ /* synthetic */ Object invoke() {
-        m11273invoke();
-        return C5175.f14739;
+        m11333invoke();
+        return C5176.f14739;
     }
 }

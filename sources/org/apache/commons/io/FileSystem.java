@@ -6,10 +6,10 @@ import java.util.Locale;
 import java.util.Objects;
 import java.util.function.IntPredicate;
 import java.util.function.IntUnaryOperator;
-import p377.AbstractC8980;
-import top.suzhelan.qstory.hook.item.C5919;
+import p376.AbstractC8980;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum FileSystem {
     GENERIC(4096, false, false, Integer.MAX_VALUE, Integer.MAX_VALUE, new int[]{0}, new String[0], false, false, '/'),
@@ -47,11 +47,11 @@ public enum FileSystem {
         this.casePreserving = z2;
         this.supportsDriveLetter = z4;
         this.nameSeparator = c;
-        String[] strArr2 = AbstractC8980.f25228;
+        String[] strArr2 = AbstractC8980.f25207;
         char c2 = '\\';
         if (c != '/') {
             if (c != '\\') {
-                C5919.m11249(String.valueOf(c));
+                C5925.m11310(String.valueOf(c));
                 throw null;
             }
             c2 = '/';
@@ -186,10 +186,10 @@ public enum FileSystem {
         if (charSequence == null || charSequence.length() == 0 || charSequence.length() > this.maxFileNameLength || isReservedFileName(charSequence)) {
             return false;
         }
-        return charSequence.chars().noneMatch(new IntPredicate() { // from class: 飘花落叶言苏子楪兰哲世.飘花落叶言子楪世哲苏兰
+        return charSequence.chars().noneMatch(new IntPredicate() { // from class: 飘花落叶言苏子楪兰世哲.飘花落叶言子楪世哲苏兰
             @Override // java.util.function.IntPredicate
             public final boolean test(int i) {
-                return this.f25230.isIllegalFileNameChar(i);
+                return this.f25209.isIllegalFileNameChar(i);
             }
         });
     }
@@ -218,10 +218,10 @@ public enum FileSystem {
         if (length > i) {
             str = str.substring(0, i);
         }
-        int[] array = str.chars().map(new IntUnaryOperator() { // from class: 飘花落叶言苏子楪兰哲世.飘花落叶言子楪世苏兰哲
+        int[] array = str.chars().map(new IntUnaryOperator() { // from class: 飘花落叶言苏子楪兰世哲.飘花落叶言子楪世苏兰哲
             @Override // java.util.function.IntUnaryOperator
             public final int applyAsInt(int i2) {
-                return this.f25232.lambda$toLegalFileName$0(c, i2);
+                return this.f25211.lambda$toLegalFileName$0(c, i2);
             }
         }).toArray();
         return new String(array, 0, array.length);

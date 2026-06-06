@@ -1,6 +1,6 @@
 package com.google.protobuf;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.TypeVariable;
 import java.util.List;
@@ -18,7 +18,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'DOUBLE' use
 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
  */
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class FieldType {
     private static final /* synthetic */ FieldType[] $VALUES;
@@ -81,7 +81,7 @@ public final class FieldType {
     private final JavaType javaType;
     private final boolean primitiveScalar;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Collection {
         SCALAR(false),
         VECTOR(true),
@@ -187,7 +187,7 @@ public final class FieldType {
         } else {
             this.elementType = null;
         }
-        this.primitiveScalar = (collection != Collection.SCALAR || (i3 = AbstractC3681.f11476[javaType.ordinal()]) == 1 || i3 == 2 || i3 == 3) ? false : true;
+        this.primitiveScalar = (collection != Collection.SCALAR || (i3 = AbstractC3682.f11481[javaType.ordinal()]) == 1 || i3 == 2 || i3 == 3) ? false : true;
     }
 
     public static FieldType forId(int i) {
@@ -221,7 +221,7 @@ public final class FieldType {
                 if (typeArr.length == 1) {
                     return typeArr[0];
                 }
-                C2632.m5294("Unable to identify parameter type for List<T>");
+                C2633.m5339("Unable to identify parameter type for List<T>");
                 return null;
             }
             java.lang.reflect.Type genericSuperList = getGenericSuperList(cls);
@@ -249,7 +249,7 @@ public final class FieldType {
                     if (type instanceof TypeVariable) {
                         TypeVariable<Class<?>>[] typeParameters = cls.getTypeParameters();
                         if (typeArr.length != typeParameters.length) {
-                            C2632.m5294("Type array mismatch");
+                            C2633.m5339("Type array mismatch");
                             return null;
                         }
                         for (int i3 = 0; i3 < typeParameters.length; i3++) {
@@ -257,7 +257,7 @@ public final class FieldType {
                                 actualTypeArguments[i2] = typeArr[i3];
                             }
                         }
-                        C3682.m7938(type, "Unable to find replacement for ");
+                        C3683.m7925(type, "Unable to find replacement for ");
                         return null;
                     }
                 }

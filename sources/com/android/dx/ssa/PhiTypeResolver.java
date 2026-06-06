@@ -5,11 +5,11 @@ import com.android.dx.rop.code.LocalItem;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.code.RegisterSpecList;
 import com.android.dx.rop.type.TypeBearer;
-import com.google.protobuf.C3682;
+import com.google.protobuf.C3683;
 import java.util.BitSet;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PhiTypeResolver {
     SsaMethod ssaMeth;
@@ -101,7 +101,7 @@ public class PhiTypeResolver {
             sb.append(sources.get(i4).toString());
             sb.append(' ');
         }
-        C3682.m7938(sb, "Couldn't map types in phi insn:");
+        C3683.m7925(sb, "Couldn't map types in phi insn:");
         return false;
     }
 }

@@ -16,71 +16,71 @@ import java.lang.reflect.Method;
 import java.util.ArrayList;
 
 /* JADX INFO: renamed from: androidx.core.widget.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ActionModeCallbackC2299 implements ActionMode.Callback {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public boolean f6691 = false;
+    public boolean f6692 = false;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public boolean f6692;
+    public boolean f6693;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public Method f6693;
+    public Method f6694;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public Class f6694;
+    public Class f6695;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final TextView f6695;
+    public final TextView f6696;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final ActionMode.Callback f6696;
+    public final ActionMode.Callback f6697;
 
     public ActionModeCallbackC2299(ActionMode.Callback callback, TextView textView) {
-        this.f6696 = callback;
-        this.f6695 = textView;
+        this.f6697 = callback;
+        this.f6696 = textView;
     }
 
     @Override // android.view.ActionMode.Callback
     public final boolean onActionItemClicked(ActionMode actionMode, MenuItem menuItem) {
-        return this.f6696.onActionItemClicked(actionMode, menuItem);
+        return this.f6697.onActionItemClicked(actionMode, menuItem);
     }
 
     @Override // android.view.ActionMode.Callback
     public final boolean onCreateActionMode(ActionMode actionMode, Menu menu) {
-        return this.f6696.onCreateActionMode(actionMode, menu);
+        return this.f6697.onCreateActionMode(actionMode, menu);
     }
 
     @Override // android.view.ActionMode.Callback
     public final void onDestroyActionMode(ActionMode actionMode) {
-        this.f6696.onDestroyActionMode(actionMode);
+        this.f6697.onDestroyActionMode(actionMode);
     }
 
     @Override // android.view.ActionMode.Callback
     public final boolean onPrepareActionMode(ActionMode actionMode, Menu menu) {
         String str;
-        TextView textView = this.f6695;
+        TextView textView = this.f6696;
         Context context = textView.getContext();
         PackageManager packageManager = context.getPackageManager();
-        boolean z = this.f6691;
+        boolean z = this.f6692;
         Class cls = Integer.TYPE;
         if (!z) {
-            this.f6691 = true;
+            this.f6692 = true;
             try {
                 Class<?> cls2 = Class.forName("com.android.internal.view.menu.MenuBuilder");
-                this.f6694 = cls2;
-                this.f6693 = cls2.getDeclaredMethod("removeItemAt", cls);
-                this.f6692 = true;
+                this.f6695 = cls2;
+                this.f6694 = cls2.getDeclaredMethod("removeItemAt", cls);
+                this.f6693 = true;
             } catch (ClassNotFoundException | NoSuchMethodException unused) {
+                this.f6695 = null;
                 this.f6694 = null;
-                this.f6693 = null;
-                this.f6692 = false;
+                this.f6693 = false;
             }
         }
         try {
-            Method declaredMethod = (this.f6692 && this.f6694.isInstance(menu)) ? this.f6693 : menu.getClass().getDeclaredMethod("removeItemAt", cls);
+            Method declaredMethod = (this.f6693 && this.f6695.isInstance(menu)) ? this.f6694 : menu.getClass().getDeclaredMethod("removeItemAt", cls);
             for (int size = menu.size() - 1; size >= 0; size--) {
                 MenuItem item = menu.getItem(size);
                 if (item.getIntent() != null && "android.intent.action.PROCESS_TEXT".equals(item.getIntent().getAction())) {
@@ -107,6 +107,6 @@ public final class ActionModeCallbackC2299 implements ActionMode.Callback {
             }
         } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException unused2) {
         }
-        return this.f6696.onPrepareActionMode(actionMode, menu);
+        return this.f6697.onPrepareActionMode(actionMode, menu);
     }
 }

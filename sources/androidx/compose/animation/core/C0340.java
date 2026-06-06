@@ -3,7 +3,7 @@ package androidx.compose.animation.core;
 import androidx.activity.AbstractC0053;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0340 extends AbstractC0343 {
 
@@ -31,7 +31,7 @@ public final class C0340 extends AbstractC0343 {
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f1147) + AbstractC0053.m144(Float.hashCode(this.f1149) * 31, this.f1148, 31);
+        return Float.hashCode(this.f1147) + AbstractC0053.m145(Float.hashCode(this.f1149) * 31, this.f1148, 31);
     }
 
     public final String toString() {
@@ -40,7 +40,7 @@ public final class C0340 extends AbstractC0343 {
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final void mo1036(float f, int i) {
+    public final void mo1037(float f, int i) {
         if (i == 0) {
             this.f1149 = f;
         } else if (i == 1) {
@@ -55,7 +55,7 @@ public final class C0340 extends AbstractC0343 {
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo1037() {
+    public final void mo1038() {
         this.f1149 = 0.0f;
         this.f1148 = 0.0f;
         this.f1147 = 0.0f;
@@ -63,19 +63,19 @@ public final class C0340 extends AbstractC0343 {
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final AbstractC0343 mo1038() {
+    public final AbstractC0343 mo1039() {
         return new C0340(0.0f, 0.0f, 0.0f);
     }
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final int mo1039() {
+    public final int mo1040() {
         return 3;
     }
 
     @Override // androidx.compose.animation.core.AbstractC0343
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final float mo1040(int i) {
+    public final float mo1041(int i) {
         if (i == 0) {
             return this.f1149;
         }

@@ -1,7 +1,7 @@
 package androidx.compose.ui.text.font;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.font.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1978 implements InterfaceC1984 {
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -10,7 +10,7 @@ public final class C1978 implements InterfaceC1984 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object m3689(kotlin.coroutines.jvm.internal.ContinuationImpl r5) {
+    public final java.lang.Object m3699(kotlin.coroutines.jvm.internal.ContinuationImpl r5) {
         /*
             r4 = this;
             boolean r0 = r5 instanceof androidx.compose.ui.text.font.AndroidFontLoader$awaitLoad$1
@@ -39,25 +39,25 @@ public final class C1978 implements InterfaceC1984 {
             if (r5 != r2) goto L35
             java.lang.Object r5 = r0.L$0
             if (r5 == 0) goto L2f
-            com.alibaba.fastjson2.C2941.m6336()
+            com.alibaba.fastjson2.C2942.m6394()
             return r1
         L2f:
-            kotlin.AbstractC5184.m10206(r4)
+            kotlin.AbstractC5185.m10210(r4)
             android.graphics.Typeface r4 = (android.graphics.Typeface) r4
             throw r1
         L35:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r4)
             return r1
         L3b:
-            kotlin.AbstractC5184.m10206(r4)
+            kotlin.AbstractC5185.m10210(r4)
             return r4
         L3f:
-            kotlin.AbstractC5184.m10206(r4)
+            kotlin.AbstractC5185.m10210(r4)
             java.lang.String r4 = "Unknown font type: null"
-            top.suzhelan.qstory.hook.item.C5919.m11249(r4)
+            top.suzhelan.qstory.hook.item.C5925.m11310(r4)
             return r1
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.text.font.C1978.m3689(kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.text.font.C1978.m3699(kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
     }
 }

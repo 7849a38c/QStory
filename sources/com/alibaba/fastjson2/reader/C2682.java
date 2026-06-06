@@ -1,104 +1,97 @@
 package com.alibaba.fastjson2.reader;
 
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.AbstractC2932;
-import com.alibaba.fastjson2.PropertyNamingStrategy;
-import java.io.IOException;
-import java.lang.reflect.Type;
-import java.util.Collection;
-import java.util.Map;
-import java.util.function.BiConsumer;
+import androidx.activity.AbstractC0053;
+import androidx.collection.C0276;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.JSONReader$Feature;
+import com.alibaba.fastjson2.schema.JSONSchema;
+import com.alibaba.fastjson2.util.AbstractC2854;
+import com.alibaba.fastjson2.util.AbstractC2866;
+import java.lang.reflect.Method;
+import java.time.Instant;
+import java.time.LocalDateTime;
+import java.time.ZonedDateTime;
+import java.util.Date;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C2682 extends C2691 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public final Type f8149;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public final BiConsumer f8150;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public final PropertyNamingStrategy f8151;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public final String f8152;
-
-    /* JADX WARN: Removed duplicated region for block: B:7:0x002f  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public C2682(java.lang.String r15, java.lang.reflect.Type r16, java.lang.Class r17, int r18, long r19, java.lang.String r21, java.util.Locale r22, java.lang.Object r23, com.alibaba.fastjson2.schema.JSONSchema r24, java.lang.reflect.Method r25, java.lang.reflect.Field r26, java.lang.String r27, java.util.function.BiConsumer r28) {
-        /*
-            r14 = this;
-            r13 = 0
-            r0 = r14
-            r7 = r15
-            r11 = r16
-            r5 = r17
-            r1 = r18
-            r2 = r19
-            r8 = r21
-            r12 = r22
-            r6 = r23
-            r4 = r24
-            r10 = r25
-            r9 = r26
-            r0.<init>(r1, r2, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13)
-            java.lang.Class r15 = com.alibaba.fastjson2.util.AbstractC2866.f9049
-            boolean r15 = r11 instanceof java.lang.reflect.ParameterizedType
-            if (r15 == 0) goto L2f
-            r15 = r11
-            java.lang.reflect.ParameterizedType r15 = (java.lang.reflect.ParameterizedType) r15
-            java.lang.reflect.Type[] r15 = r15.getActualTypeArguments()
-            int r1 = r15.length
-            r2 = 2
-            if (r1 != r2) goto L2f
-            r1 = 1
-            r15 = r15[r1]
-            goto L31
-        L2f:
-            java.lang.Class<java.lang.Object> r15 = java.lang.Object.class
-        L31:
-            r14.f8149 = r15
-            r15 = r27
-            r14.f8152 = r15
-            com.alibaba.fastjson2.PropertyNamingStrategy r15 = com.alibaba.fastjson2.PropertyNamingStrategy.of(r21)
-            r14.f8151 = r15
-            r15 = r28
-            r14.f8150 = r15
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.reader.C2682.<init>(java.lang.String, java.lang.reflect.Type, java.lang.Class, int, long, java.lang.String, java.util.Locale, java.lang.Object, com.alibaba.fastjson2.schema.JSONSchema, java.lang.reflect.Method, java.lang.reflect.Field, java.lang.String, java.util.function.BiConsumer):void");
+public final class C2682 extends AbstractC2758 {
+    @Override // com.alibaba.fastjson2.reader.AbstractC2758
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+    public final void mo5475(Object obj) {
+        mo5477(obj, null);
     }
 
-    @Override // com.alibaba.fastjson2.reader.AbstractC2761
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public void mo5437(long j, Object obj, Object obj2) throws IOException {
-        if (this.f8152 == null || !(obj2 instanceof Collection)) {
-            super.mo5437(j, obj, obj2);
-            return;
+    @Override // com.alibaba.fastjson2.reader.AbstractC2758
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public final void mo5476(Object obj, Date date) {
+        mo5477(obj, ZonedDateTime.ofInstant(date.toInstant(), AbstractC2866.f9027));
+    }
+
+    @Override // com.alibaba.fastjson2.reader.AbstractC2758
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    public final void mo5477(Object obj, ZonedDateTime zonedDateTime) {
+        JSONSchema jSONSchema = this.f8413;
+        if (jSONSchema != null) {
+            jSONSchema.m5656(zonedDateTime);
         }
-        Map map = (Map) mo5451(AbstractC2932.m6331()).mo5454(j);
-        C2691.m5448(map, (Collection) obj2, this.f8152, this.f8151, AbstractC2932.m6328(this.f8149, j | this.f8420), this.f8150);
-        mo5426(obj, map);
+        if (zonedDateTime != null || (JSONReader$Feature.IgnoreSetNullValue.mask & this.f8422) == 0) {
+            String str = this.f8428;
+            if (obj == null) {
+                C0276.m850(AbstractC0053.m158("set ", str, " error, object is null"));
+                return;
+            }
+            Method method = this.f8427;
+            if (method != null) {
+                try {
+                    method.invoke(obj, zonedDateTime);
+                    return;
+                } catch (Exception e) {
+                    C0276.m843(AbstractC0053.m158("set ", str, " error"), e);
+                    return;
+                }
+            }
+            long j = this.f8425;
+            if (j != -1) {
+                AbstractC2854.f8921.putObject(obj, j, zonedDateTime);
+                return;
+            }
+            try {
+                this.f8424.set(obj, zonedDateTime);
+            } catch (Exception e2) {
+                C0276.m843(AbstractC0053.m158("set ", str, " error"), e2);
+            }
+        }
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
+    @Override // com.alibaba.fastjson2.reader.AbstractC2758
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public final void mo5478(Object obj, LocalDateTime localDateTime) {
+        mo5477(obj, ZonedDateTime.of(localDateTime, AbstractC2866.f9027));
+    }
+
+    @Override // com.alibaba.fastjson2.reader.AbstractC2758
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final void mo5479(Object obj, Instant instant) {
+        mo5477(obj, ZonedDateTime.ofInstant(instant, AbstractC2866.f9027));
+    }
+
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void mo5480(Object obj, long j) {
+        mo5477(obj, ZonedDateTime.ofInstant(Instant.ofEpochMilli(j), AbstractC2866.f9027));
+    }
+
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public void mo5427(AbstractC2898 abstractC2898, Object obj) {
-        if (this.f8152 == null || !abstractC2898.mo6123()) {
-            super.mo5427(abstractC2898, obj);
-            return;
-        }
-        InterfaceC2787 interfaceC2787Mo5450 = mo5450(abstractC2898);
-        long j = this.f8420;
-        Map map = (Map) interfaceC2787Mo5450.mo5454(j);
-        Type type = this.f8149;
-        C2691.m5448(map, abstractC2898.mo6076(type), this.f8152, this.f8151, AbstractC2932.m6328(type, j), this.f8150);
-        mo5426(obj, map);
+    public final void mo5472(AbstractC2899 abstractC2899, Object obj) {
+        mo5477(obj, (ZonedDateTime) this.f8407.mo5463(abstractC2899, this.f8423, this.f8428, this.f8422));
+    }
+
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final void mo5481(AbstractC2899 abstractC2899, Object obj) {
+        mo5477(obj, abstractC2899.mo6241());
     }
 }

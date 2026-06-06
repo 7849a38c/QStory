@@ -1,13 +1,13 @@
 package org.apache.commons.compress.archivers.zip;
 
-import com.alibaba.fastjson2.reader.C2699;
+import com.alibaba.fastjson2.reader.C2700;
 import java.util.Collections;
 import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum ZipMethod {
     STORED(0),
@@ -33,7 +33,7 @@ public enum ZipMethod {
     UNKNOWN;
 
     static final int UNKNOWN_CODE = -1;
-    private static final Map<Integer, ZipMethod> codeToEnum = Collections.unmodifiableMap((Map) Stream.of((Object[]) values()).collect(Collectors.toMap(new C2699(13), Function.identity())));
+    private static final Map<Integer, ZipMethod> codeToEnum = Collections.unmodifiableMap((Map) Stream.of((Object[]) values()).collect(Collectors.toMap(new C2700(13), Function.identity())));
     private final int code;
 
     ZipMethod(int i) {

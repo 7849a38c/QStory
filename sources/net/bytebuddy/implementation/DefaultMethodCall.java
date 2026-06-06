@@ -9,7 +9,7 @@ import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.description.type.TypeDescription;
@@ -22,15 +22,15 @@ import net.bytebuddy.implementation.bytecode.member.MethodReturn;
 import net.bytebuddy.implementation.bytecode.member.MethodVariableAccess;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class DefaultMethodCall implements Implementation {
     private final List<TypeDescription> prioritizedInterfaces;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Appender implements ByteCodeAppender {
         private final Implementation.Target implementationTarget;
@@ -65,7 +65,7 @@ public class DefaultMethodCall implements Implementation {
                     sb.append(methodDescription);
                     sb.append(" has an ambiguous default method with ");
                     sb.append(specialMethodInvocationWithCheckedCompatibilityTo2.getMethodDescription());
-                    C5553.m10824(sb, " and ", specialMethodInvocationWithCheckedCompatibilityTo.getMethodDescription());
+                    C5554.m10881(sb, " and ", specialMethodInvocationWithCheckedCompatibilityTo.getMethodDescription());
                     return null;
                 }
                 specialMethodInvocationWithCheckedCompatibilityTo = specialMethodInvocationWithCheckedCompatibilityTo2;
@@ -79,7 +79,7 @@ public class DefaultMethodCall implements Implementation {
             if (stackManipulationLocateDefault.isValid()) {
                 return new ByteCodeAppender.Size(new StackManipulation.Compound(MethodVariableAccess.allArgumentsOf(methodDescription).prependThisReference(), stackManipulationLocateDefault, MethodReturn.of(methodDescription.getReturnType())).apply(methodVisitor, context).getMaximalSize(), methodDescription.getStackSize());
             }
-            C5919.m11250(AbstractC2442.m4562("Cannot invoke default method on ", methodDescription));
+            C5925.m11311(AbstractC2442.m4573("Cannot invoke default method on ", methodDescription));
             return null;
         }
 

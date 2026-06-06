@@ -1,53 +1,62 @@
 package p222;
 
-import androidx.collection.C0257;
+import java.io.FilterInputStream;
+import java.io.IOException;
+import java.io.InputStream;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世哲兰苏子.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪世哲兰苏子.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7982 extends C0257 {
+public final class C7982 extends FilterInputStream {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public int f22063;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public int f22058;
 
-    @Override // androidx.collection.C0283, java.util.Map
-    public final void clear() {
-        this.f22063 = 0;
-        super.clear();
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final long f22059;
+
+    public C7982(InputStream inputStream, long j) {
+        super(inputStream);
+        this.f22059 = j;
     }
 
-    @Override // androidx.collection.C0283, java.util.Map
-    public final int hashCode() {
-        if (this.f22063 == 0) {
-            this.f22063 = super.hashCode();
+    @Override // java.io.FilterInputStream, java.io.InputStream
+    public final synchronized int available() {
+        return (int) Math.max(this.f22059 - ((long) this.f22058), ((FilterInputStream) this).in.available());
+    }
+
+    @Override // java.io.FilterInputStream, java.io.InputStream
+    public final synchronized int read() {
+        int i;
+        i = super.read();
+        m13462(i >= 0 ? 1 : -1);
+        return i;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m13462(int i) throws IOException {
+        int i2 = this.f22058;
+        if (i >= 0) {
+            this.f22058 = i2 + i;
+            return;
         }
-        return this.f22063;
+        long j = this.f22059;
+        if (j - ((long) i2) <= 0) {
+            return;
+        }
+        throw new IOException("Failed to read all expected data, expected: " + j + ", but read: " + this.f22058);
     }
 
-    @Override // androidx.collection.C0283, java.util.Map
-    public final Object put(Object obj, Object obj2) {
-        this.f22063 = 0;
-        return super.put(obj, obj2);
+    @Override // java.io.FilterInputStream, java.io.InputStream
+    public final int read(byte[] bArr) {
+        return read(bArr, 0, bArr.length);
     }
 
-    @Override // androidx.collection.C0283
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final Object mo867(int i) {
-        this.f22063 = 0;
-        return super.mo867(i);
-    }
-
-    @Override // androidx.collection.C0283
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final void mo868(C0257 c0257) {
-        this.f22063 = 0;
-        super.mo868(c0257);
-    }
-
-    @Override // androidx.collection.C0283
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final Object mo869(int i, Object obj) {
-        this.f22063 = 0;
-        return super.mo869(i, obj);
+    @Override // java.io.FilterInputStream, java.io.InputStream
+    public final synchronized int read(byte[] bArr, int i, int i2) {
+        int i3;
+        i3 = super.read(bArr, i, i2);
+        m13462(i3);
+        return i3;
     }
 }

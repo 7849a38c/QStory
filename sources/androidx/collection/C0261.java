@@ -1,14 +1,14 @@
 package androidx.collection;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.util.Iterator;
-import p054.InterfaceC6566;
-import top.suzhelan.qstory.hook.item.C5919;
+import p054.InterfaceC6567;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0261 implements Iterator, InterfaceC6566 {
+public final class C0261 implements Iterator, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final /* synthetic */ Object f941;
@@ -47,9 +47,9 @@ public final class C0261 implements Iterator, InterfaceC6566 {
 
     @Override // java.util.Iterator
     public final Object next() {
-        Object objM861;
+        Object objM862;
         if (!hasNext()) {
-            C2632.m5291();
+            C2633.m5336();
             return null;
         }
         int i = this.f943;
@@ -57,24 +57,24 @@ public final class C0261 implements Iterator, InterfaceC6566 {
         Object obj = this.f941;
         switch (i2) {
             case 0:
-                objM861 = ((C0257) obj).m861(i);
+                objM862 = ((C0257) obj).m862(i);
                 break;
             case 1:
-                objM861 = ((C0257) obj).m870(i);
+                objM862 = ((C0257) obj).m871(i);
                 break;
             default:
-                objM861 = ((C0275) obj).f980[i];
+                objM862 = ((C0275) obj).f980[i];
                 break;
         }
         this.f943++;
         this.f944 = true;
-        return objM861;
+        return objM862;
     }
 
     @Override // java.util.Iterator
     public final void remove() {
         if (!this.f944) {
-            C5919.m11250("Call next() before removing an element.");
+            C5925.m11311("Call next() before removing an element.");
             return;
         }
         int i = this.f943 - 1;
@@ -83,13 +83,13 @@ public final class C0261 implements Iterator, InterfaceC6566 {
         Object obj = this.f941;
         switch (i2) {
             case 0:
-                ((C0257) obj).mo867(i);
+                ((C0257) obj).mo868(i);
                 break;
             case 1:
-                ((C0257) obj).mo867(i);
+                ((C0257) obj).mo868(i);
                 break;
             default:
-                ((C0275) obj).m836(i);
+                ((C0275) obj).m837(i);
                 break;
         }
         this.f945--;

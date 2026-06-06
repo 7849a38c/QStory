@@ -2,9 +2,9 @@ package net.bytebuddy.jar.asm;
 
 import androidx.activity.AbstractC0053;
 import com.android.dx.cf.attrib.AttBootstrapMethods;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class SymbolTable {
     private int bootstrapMethodCount;
@@ -23,7 +23,7 @@ final class SymbolTable {
     private int typeCount;
     private Entry[] typeTable;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class LabelEntry {
         final int index;
         final Label label;
@@ -277,7 +277,7 @@ final class SymbolTable {
     }
 
     private static /* synthetic */ String stringConcat$0(String str) {
-        return AbstractC0053.m152("value ", str);
+        return AbstractC0053.m157("value ", str);
     }
 
     public Symbol addBootstrapMethod(Handle handle, Object... objArr) {
@@ -346,7 +346,7 @@ final class SymbolTable {
             ConstantDynamic constantDynamic = (ConstantDynamic) obj;
             return addConstantDynamic(constantDynamic.getName(), constantDynamic.getDescriptor(), constantDynamic.getBootstrapMethod(), constantDynamic.getBootstrapMethodArgumentsUnsafe());
         }
-        C5919.m11249(stringConcat$0(String.valueOf(obj)));
+        C5925.m11310(stringConcat$0(String.valueOf(obj)));
         return null;
     }
 
@@ -557,7 +557,7 @@ final class SymbolTable {
         return addConstantClass(str).index;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class Entry extends Symbol {
         final int hashCode;
         Entry next;

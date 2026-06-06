@@ -4,9 +4,10 @@ import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.os.Environment;
-import androidx.compose.foundation.draganddrop.AbstractC0455;
-import com.bumptech.glide.AbstractC3056;
-import io.ktor.client.plugins.AbstractC3932;
+import com.alibaba.fastjson2.AbstractC2905;
+import com.android.dx.io.Opcodes;
+import com.bumptech.glide.AbstractC3065;
+import io.ktor.client.plugins.AbstractC3933;
 import java.io.BufferedOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
@@ -14,33 +15,33 @@ import java.io.FileOutputStream;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.UUID;
+import kotlin.reflect.jvm.internal.AbstractC5062;
 import lin.xposed.hook.util.qq.QQSessionUtils;
-import p000.AbstractC6087;
-import p010.AbstractC6157;
-import p032.AbstractC6314;
-import p032.AbstractC6317;
-import p032.AbstractC6318;
-import p035.AbstractC6340;
-import p253.AbstractC8189;
-import top.suzhelan.qstory.hook.item.C5919;
+import p010.AbstractC6188;
+import p033.AbstractC6333;
+import p033.AbstractC6336;
+import p033.AbstractC6337;
+import p036.AbstractC6358;
+import p287.AbstractC8405;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class LegacyQQSendTool {
-    static String TAG = AbstractC3056.m6668(-3937658684579251623L);
+    static String TAG = AbstractC8405.m13972(924);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class MsgBuilder {
         public static Object builderPic(Object obj, String str) {
             try {
-                Object objInvoke = AbstractC6314.m11815(AbstractC6318.m11838(AbstractC3056.m6668(-3937642196199802279L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937588625072719271L)), null, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937566175278663079L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937591309427279271L)), String.class}).invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), obj, str);
-                AbstractC6317.m11837(objInvoke, AbstractC3056.m6668(-3937641959976600999L), AbstractC8189.m13681(new File(str)));
-                AbstractC6317.m11837(objInvoke, AbstractC3056.m6668(-3937642011516208551L), AbstractC8189.m13681(new File(str)) + AbstractC3056.m6668(-3937561197411567015L));
-                AbstractC6317.m11837(objInvoke, AbstractC3056.m6668(-3937641998631306663L), UUID.randomUUID().toString());
-                AbstractC6314.m11818(Void.TYPE, AbstractC3056.m6668(-3937641904142026151L), objInvoke);
+                Object objInvoke = AbstractC6333.m11843(AbstractC6337.m11866(AbstractC8405.m13972(915)), AbstractC6337.m11866(AbstractC8405.m13972(Opcodes.OR_INT_LIT16)), null, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(122)), AbstractC6337.m11866(AbstractC8405.m13972(346)), String.class}).invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), obj, str);
+                AbstractC6336.m11865(objInvoke, AbstractC8405.m13973("喵喵喵呜呜呜呜喵~喵喵喵呜喵喵喵呜~喵呜喵喵呜呜呜呜"), AbstractC3065.m6824(new File(str)));
+                AbstractC6336.m11865(objInvoke, AbstractC8405.m13973("喵喵喵喵喵呜呜喵~喵喵喵喵喵喵喵喵~喵喵喵呜喵喵呜呜~喵喵喵喵呜呜喵喵"), AbstractC3065.m6824(new File(str)) + AbstractC8405.m13973("喵呜喵呜呜呜喵呜~喵喵喵呜呜呜呜呜~喵喵喵喵呜喵呜喵~喵喵喵喵呜呜呜呜"));
+                AbstractC6336.m11865(objInvoke, AbstractC8405.m13972(916), UUID.randomUUID().toString());
+                AbstractC6333.m11846(Void.TYPE, AbstractC8405.m13972(917), objInvoke);
                 return objInvoke;
             } catch (Exception e) {
-                C5919.m11252(e);
+                C5925.m11313(e);
                 return null;
             }
         }
@@ -56,7 +57,7 @@ public class LegacyQQSendTool {
                     fileInputStream.close();
                     if (bArr[0] == 82 && bArr[1] == 73 && bArr[2] == 70 && bArr[3] == 70) {
                         Bitmap bitmapDecodeFile = BitmapFactory.decodeFile(str);
-                        String str2 = AbstractC3932.m8321(AbstractC3056.m6668(-3937590274340160935L)) + AbstractC3056.m6668(-3937561854541563303L) + AbstractC8189.m13681(file);
+                        String str2 = AbstractC3933.m8311(AbstractC8405.m13973("喵喵喵呜呜喵呜喵~喵喵喵呜呜喵喵喵~喵喵喵呜呜呜喵呜")) + AbstractC8405.m13973("喵呜喵呜呜呜喵喵") + AbstractC3065.m6824(file);
                         bitmapDecodeFile.compress(Bitmap.CompressFormat.PNG, 100, new BufferedOutputStream(new FileOutputStream(str2)));
                         if (new File(str2).length() > 128) {
                             return str2;
@@ -74,49 +75,49 @@ public class LegacyQQSendTool {
     }
 
     public static void sendPic(Object obj, Object obj2) {
-        Method methodM11815 = AbstractC6314.m11815(AbstractC6318.m11838(AbstractC3056.m6668(-3937642196199802279L)), Void.TYPE, null, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937566175278663079L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937591309427279271L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937641560544642471L)), Integer.TYPE});
-        if (methodM11815 == null) {
-            AbstractC6157.m11575(new NullPointerException(AbstractC3056.m6668(-3937641457465427367L)));
+        Method methodM11843 = AbstractC6333.m11843(AbstractC6337.m11866(AbstractC8405.m13972(915)), Void.TYPE, null, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(122)), AbstractC6337.m11866(AbstractC8405.m13972(346)), AbstractC6337.m11866(AbstractC8405.m13972(921)), Integer.TYPE});
+        if (methodM11843 == null) {
+            AbstractC6188.m11606(new NullPointerException(AbstractC8405.m13972(922)));
         }
         try {
-            methodM11815.invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), obj, obj2, 0);
+            methodM11843.invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), obj, obj2, 0);
         } catch (Exception e) {
-            AbstractC6157.m11573(e, TAG);
+            AbstractC6188.m11604(e, TAG);
         }
     }
 
     public static void sendTextMsg(Object obj, String str, ArrayList arrayList) {
         try {
-            AbstractC6314.m11822(AbstractC3056.m6668(-3937642196199802279L), null, Void.TYPE, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937566175278663079L)), Context.class, AbstractC6318.m11838(AbstractC3056.m6668(-3937591309427279271L)), String.class, ArrayList.class}).invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), AbstractC6340.f17460, obj, str, arrayList);
+            AbstractC6333.m11850(AbstractC8405.m13972(915), null, Void.TYPE, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(122)), Context.class, AbstractC6337.m11866(AbstractC8405.m13972(346)), String.class, ArrayList.class}).invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), AbstractC6358.f17507, obj, str, arrayList);
         } catch (Exception e) {
-            AbstractC6157.m11573(e, TAG);
+            AbstractC6188.m11604(e, TAG);
         }
     }
 
     public static void sendVoice(Object obj, String str) {
         try {
-            if (!str.contains(AbstractC3056.m6668(-3937658929392387495L) + QQEnvTool.getCurrentUin())) {
-                String str2 = Environment.getExternalStorageDirectory() + AbstractC3056.m6668(-3937618457915557287L) + QQEnvTool.getCurrentUin() + AbstractC3056.m6668(-3937618307591701927L) + new File(str).getName();
-                AbstractC0455.m1170(str, str2);
+            if (!str.contains(AbstractC8405.m13972(923) + QQEnvTool.getCurrentUin())) {
+                String str2 = Environment.getExternalStorageDirectory() + AbstractC8405.m13972(597) + QQEnvTool.getCurrentUin() + AbstractC8405.m13973("喵呜喵呜呜呜喵喵~喵喵喵喵喵呜喵呜~喵喵喵喵呜呜呜喵~喵喵喵呜呜呜喵喵~喵呜喵喵呜喵呜喵") + new File(str).getName();
+                AbstractC5062.m10050(str, str2);
                 str = str2;
             }
-            AbstractC6314.m11815(AbstractC6318.m11838(AbstractC3056.m6668(-3937642196199802279L)), Long.TYPE, null, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937566175278663079L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937591309427279271L)), String.class}).invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), obj, str);
+            AbstractC6333.m11843(AbstractC6337.m11866(AbstractC8405.m13972(915)), Long.TYPE, null, new Class[]{AbstractC6337.m11866(AbstractC8405.m13972(122)), AbstractC6337.m11866(AbstractC8405.m13972(346)), String.class}).invoke(null, QQSessionUtils.LegacyQQ.getAppInterface(), obj, str);
         } catch (Exception e) {
-            AbstractC6157.m11573(e, TAG);
+            AbstractC6188.m11604(e, TAG);
         }
     }
 
     public static void setPicText(Object obj, String str) {
         try {
-            Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937641839717516711L));
-            Object objM11831 = AbstractC6317.m11831(clsM11838, AbstractC3056.m6668(-3937641728048367015L), obj);
-            if (objM11831 == null) {
-                AbstractC6317.m11837(obj, AbstractC3056.m6668(-3937641728048367015L), AbstractC6087.m11392(clsM11838, new Object[0]));
-                objM11831 = AbstractC6317.m11831(clsM11838, AbstractC3056.m6668(-3937641728048367015L), obj);
+            Class clsM11866 = AbstractC6337.m11866(AbstractC8405.m13972(918));
+            Object objM11859 = AbstractC6336.m11859(clsM11866, AbstractC8405.m13972(919), obj);
+            if (objM11859 == null) {
+                AbstractC6336.m11865(obj, AbstractC8405.m13972(919), AbstractC2905.m6286(clsM11866, new Object[0]));
+                objM11859 = AbstractC6336.m11859(clsM11866, AbstractC8405.m13972(919), obj);
             }
-            AbstractC6317.m11837(objM11831, AbstractC3056.m6668(-3937641680803726759L), str);
+            AbstractC6336.m11865(objM11859, AbstractC8405.m13972(920), str);
         } catch (Exception e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
         }
     }
 

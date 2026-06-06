@@ -1,29 +1,29 @@
 package top.suzhelan.qstory.ui.activity;
 
-import com.bumptech.glide.AbstractC3056;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
 import kotlin.jvm.internal.FunctionReferenceImpl;
-import p052.InterfaceC6557;
-import p354.C8891;
+import p052.InterfaceC6558;
+import p287.AbstractC8405;
+import p350.C8859;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(k = 3, mv = {2, 3, 0}, xi = 50)
-final /* synthetic */ class SettingActivityKt$SettingRoute$1$2$3$1 extends FunctionReferenceImpl implements InterfaceC6557 {
+final /* synthetic */ class SettingActivityKt$SettingRoute$1$2$3$1 extends FunctionReferenceImpl implements InterfaceC6558 {
     public SettingActivityKt$SettingRoute$1$2$3$1(Object obj) {
-        super(1, obj, C8891.class, AbstractC3056.m6668(-3937287839923045799L), AbstractC3056.m6668(-3937287663829386663L), 0);
+        super(1, obj, C8859.class, AbstractC8405.m13972(2889), AbstractC8405.m13972(2890), 0);
     }
 
     public final void invoke(String str) {
-        AbstractC3056.m6668(-3937677187298362791L);
+        AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵呜喵喵喵呜喵呜");
         str.getClass();
-        ((C8891) this.receiver).m14525(str);
+        ((C8859) this.receiver).m14521(str);
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
         invoke((String) obj);
-        return C5175.f14739;
+        return C5176.f14739;
     }
 }

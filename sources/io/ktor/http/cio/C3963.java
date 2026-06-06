@@ -1,31 +1,29 @@
 package io.ktor.http.cio;
 
-import androidx.compose.foundation.C1067;
-import io.ktor.utils.io.C4248;
-import kotlin.coroutines.EmptyCoroutineContext;
-import kotlinx.coroutines.AbstractC5398;
-import kotlinx.coroutines.C5437;
+import io.ktor.http.cio.internals.C3953;
 
-/* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3963 extends AbstractC3967 {
+public final class C3963 extends AbstractC3972 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C4248 f12194;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final CharSequence f12195;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C5437 f12195;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final int f12196;
 
-    public C3963(C5437 c5437, C4248 c4248) {
-        this.f12195 = c5437;
-        this.f12194 = c4248;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final CharSequence f12197;
 
-    @Override // io.ktor.http.cio.AbstractC3967
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void mo8367() throws Throwable {
-        this.f12195.mo10554(new C1067(this, 13));
-        AbstractC5398.m10481(EmptyCoroutineContext.INSTANCE, new MultipartEvent$MultipartPart$release$2(this, null));
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C3963(CharSequence charSequence, int i, CharSequence charSequence2, C3974 c3974, C3953 c3953) {
+        super(c3974, c3953);
+        charSequence.getClass();
+        charSequence2.getClass();
+        c3953.getClass();
+        this.f12197 = charSequence;
+        this.f12196 = i;
+        this.f12195 = charSequence2;
     }
 }

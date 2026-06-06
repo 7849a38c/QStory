@@ -1,7 +1,7 @@
 package com.android.dx.ssa.back;
 
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.BasicBlock;
 import com.android.dx.rop.code.BasicBlockList;
 import com.android.dx.rop.code.InsnList;
@@ -23,9 +23,9 @@ import java.util.Arrays;
 import java.util.BitSet;
 import java.util.Comparator;
 import java.util.Iterator;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SsaToRop {
     private static final boolean DEBUG = false;
@@ -33,7 +33,7 @@ public class SsaToRop {
     private final boolean minimizeRegisters;
     private final SsaMethod ssaMeth;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class PhiVisitor implements PhiInsn.Visitor {
         private final ArrayList<SsaBasicBlock> blocks;
 
@@ -79,7 +79,7 @@ public class SsaToRop {
         SsaBasicBlock exitBlock = this.ssaMeth.getExitBlock();
         if (ropLabelSuccessorList.contains(exitBlock == null ? -1 : exitBlock.getRopLabel())) {
             if (ropLabelSuccessorList.size() > 1) {
-                C2941.m6344(Hex.u2(ssaBasicBlock.getRopLabel()), "Exit predecessor must have no other successors");
+                C2942.m6402(Hex.u2(ssaBasicBlock.getRopLabel()), "Exit predecessor must have no other successors");
                 return null;
             }
             ropLabelSuccessorList = IntList.EMPTY;
@@ -109,7 +109,7 @@ public class SsaToRop {
         if (exitBlock == null || exitBlock.getInsns().isEmpty()) {
             return basicBlockList;
         }
-        C2632.m5294("Exit block must have no insns when leaving SSA form");
+        C2633.m5339("Exit block must have no insns when leaving SSA form");
         return null;
     }
 
@@ -176,11 +176,11 @@ public class SsaToRop {
     }
 
     private void verifyValidExitPredecessor(SsaBasicBlock ssaBasicBlock) {
-        Rop opcode = ((SsaInsn) AbstractC6136.m11555(1, ssaBasicBlock.getInsns())).getOpcode();
+        Rop opcode = ((SsaInsn) AbstractC6183.m11586(1, ssaBasicBlock.getInsns())).getOpcode();
         if (opcode.getBranchingness() == 2 || opcode == Rops.THROW) {
             return;
         }
-        C2632.m5294("Exit predecessor must end in valid exit statement.");
+        C2633.m5339("Exit predecessor must end in valid exit statement.");
     }
 
     public int[] getRegistersByFrequency() {

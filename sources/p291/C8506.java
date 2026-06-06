@@ -1,70 +1,77 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.C2942;
+import com.alibaba.fastjson2.JSONWriter$Feature;
+import com.alibaba.fastjson2.util.AbstractC2854;
 import java.lang.reflect.Field;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-import java.lang.reflect.Type;
-import java.util.Locale;
+import java.text.DecimalFormat;
+import p144.C7547;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8506 extends AbstractC8508 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public final /* synthetic */ int f23629;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ C8506(String str, int i, long j, String str2, Locale locale, String str3, Type type, Class cls, Field field, Method method, int i2) {
-        super(str, i, j, str2, locale, str3, type, cls, field, method, 0);
-        this.f23629 = i2;
+public final class C8506 extends AbstractC8494 {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C8506(String str, int i, String str2, String str3, Field field) {
+        Class cls = Double.TYPE;
+        super(str, i, 0L, str2, null, str3, cls, cls, field, null);
     }
 
-    @Override // p291.AbstractC8502
+    @Override // p291.AbstractC8494
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo13976(Object obj) {
-        switch (this.f23629) {
-            case 0:
-                try {
-                    return this.f23612.invoke(obj, null);
-                } catch (IllegalAccessException | IllegalArgumentException | InvocationTargetException e) {
-                    C2941.m6343("invoke getter method error, ", this.f23627, e);
-                    return null;
-                }
-            default:
-                throw null;
+    public final Object mo13995(Object obj) {
+        return Double.valueOf(m14087(obj));
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final double m14087(Object obj) {
+        String str = this.f23618;
+        if (obj == null) {
+            C2942.m6404(str, "field.get error, ");
+            return 0.0d;
+        }
+        try {
+            long j = this.f23602;
+            return j != -1 ? AbstractC2854.f8921.getDouble(obj, j) : this.f23613.getDouble(obj);
+        } catch (IllegalAccessException e) {
+            e = e;
+            C7547.m12775("field.get error, ", str, e);
+            return 0.0d;
+        } catch (IllegalArgumentException e2) {
+            e = e2;
+            C7547.m12775("field.get error, ", str, e);
+            return 0.0d;
         }
     }
 
-    @Override // p291.AbstractC8508, p291.AbstractC8502
+    @Override // p291.AbstractC8494
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public void mo13979(AbstractC2896 abstractC2896, Object obj) {
-        switch (this.f23629) {
-            case 1:
-                throw null;
-            default:
-                super.mo13979(abstractC2896, obj);
-                return;
+    public final void mo13998(AbstractC2897 abstractC2897, Object obj) {
+        double dM14087 = m14087(obj);
+        DecimalFormat decimalFormat = this.f23612;
+        if (decimalFormat != null) {
+            abstractC2897.m6070(dM14087, decimalFormat);
+        } else {
+            abstractC2897.mo5991(dM14087);
         }
     }
 
-    @Override // p291.AbstractC8508, p291.AbstractC8502
+    @Override // p291.AbstractC8494
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public boolean mo13980(AbstractC2896 abstractC2896, Object obj) {
-        switch (this.f23629) {
-            case 1:
-                try {
-                    throw null;
-                } catch (RuntimeException e) {
-                    if (abstractC2896.m6026()) {
-                        return false;
-                    }
-                    throw e;
-                }
-            default:
-                return super.mo13980(abstractC2896, obj);
+    public final boolean mo13999(AbstractC2897 abstractC2897, Object obj) {
+        double dM14087 = m14087(obj);
+        m14078(abstractC2897);
+        DecimalFormat decimalFormat = this.f23612;
+        if (decimalFormat != null) {
+            abstractC2897.m6070(dM14087, decimalFormat);
+            return true;
         }
+        if ((JSONWriter$Feature.WriteNonStringValueAsString.mask & this.f23611) != 0) {
+            abstractC2897.mo6017(Double.toString(dM14087));
+            return true;
+        }
+        abstractC2897.mo5991(dM14087);
+        return true;
     }
 }

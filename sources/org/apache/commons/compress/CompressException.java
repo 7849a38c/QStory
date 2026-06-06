@@ -1,10 +1,10 @@
 package org.apache.commons.compress;
 
-import com.bumptech.glide.AbstractC3054;
+import androidx.window.area.AbstractC2567;
 import java.io.IOException;
 import java.util.function.Supplier;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class CompressException extends IOException {
     private static final long serialVersionUID = 1;
@@ -15,10 +15,10 @@ public class CompressException extends IOException {
     public static <T, E extends Throwable> T requireNonNull(Class<? super E> cls, T t, Supplier<String> supplier) {
         if (t == null) {
             try {
-                cls.getConstructor(String.class).newInstance(AbstractC3054.m6608(supplier));
+                cls.getConstructor(String.class).newInstance(AbstractC2567.m5088(supplier));
                 return t;
             } catch (ReflectiveOperationException | SecurityException e) {
-                new CompressException((String) AbstractC3054.m6608(supplier), e);
+                new CompressException((String) AbstractC2567.m5088(supplier), e);
             }
         }
         return t;

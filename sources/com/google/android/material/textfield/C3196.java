@@ -1,33 +1,47 @@
 package com.google.android.material.textfield;
 
+import android.graphics.Canvas;
 import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
-import p305.C8648;
-import p305.C8649;
+import p305.C8643;
 
-/* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3196 extends C8649 {
+public final class C3196 extends C8643 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final RectF f10778;
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
+    public static final /* synthetic */ int f10781 = 0;
 
-    public C3196(C3196 c3196) {
-        super(c3196);
-        this.f10778 = c3196.f10778;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
+    public C3197 f10782;
+
+    @Override // p305.C8643, android.graphics.drawable.Drawable
+    public final Drawable mutate() {
+        this.f10782 = new C3197(this.f10782);
+        return this;
     }
 
-    @Override // p305.C8649, android.graphics.drawable.Drawable.ConstantState
-    public final Drawable newDrawable() {
-        C3195 c3195 = new C3195(this);
-        c3195.f10777 = this;
-        c3195.invalidateSelf();
-        return c3195;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final void m7274(float f, float f2, float f3, float f4) {
+        RectF rectF = this.f10782.f10783;
+        if (f == rectF.left && f2 == rectF.top && f3 == rectF.right && f4 == rectF.bottom) {
+            return;
+        }
+        rectF.set(f, f2, f3, f4);
+        invalidateSelf();
     }
 
-    public C3196(C8648 c8648, RectF rectF) {
-        super(c8648);
-        this.f10778 = rectF;
+    @Override // p305.C8643
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final void mo7275(Canvas canvas) {
+        if (this.f10782.f10783.isEmpty()) {
+            super.mo7275(canvas);
+            return;
+        }
+        canvas.save();
+        canvas.clipOutRect(this.f10782.f10783);
+        super.mo7275(canvas);
+        canvas.restore();
     }
 }

@@ -1,16 +1,16 @@
 package com.android.dx.util;
 
 import androidx.collection.C0276;
-import bsh.C2632;
+import bsh.C2633;
 import com.google.protobuf.DescriptorProtos$Edition;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.io.OutputStreamWriter;
 import java.io.StringWriter;
 import java.io.Writer;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class TwoColumnOutput {
     private final StringBuffer leftBuf;
@@ -22,19 +22,19 @@ public final class TwoColumnOutput {
 
     public TwoColumnOutput(Writer writer, int i, int i2, String str) {
         if (writer == null) {
-            C2632.m5298("out == null");
+            C2633.m5343("out == null");
             throw null;
         }
         if (i < 1) {
-            C5919.m11249("leftWidth < 1");
+            C5925.m11310("leftWidth < 1");
             throw null;
         }
         if (i2 < 1) {
-            C5919.m11249("rightWidth < 1");
+            C5925.m11310("rightWidth < 1");
             throw null;
         }
         if (str == null) {
-            C2632.m5298("spacer == null");
+            C2633.m5343("spacer == null");
             throw null;
         }
         StringWriter stringWriter = new StringWriter(DescriptorProtos$Edition.EDITION_2023_VALUE);
@@ -100,7 +100,7 @@ public final class TwoColumnOutput {
             twoColumnOutput.flush();
             return stringWriter.toString();
         } catch (IOException e) {
-            C0276.m847("shouldn't happen", e);
+            C0276.m848("shouldn't happen", e);
             return null;
         }
     }
@@ -120,7 +120,7 @@ public final class TwoColumnOutput {
             flushLeft();
             flushRight();
         } catch (IOException e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
         }
     }
 

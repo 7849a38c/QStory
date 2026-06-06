@@ -9,9 +9,9 @@ import java.util.ArrayList;
 import java.util.List;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DexMethodDescriptor implements Serializable {
     public final String declaringClass;
@@ -23,7 +23,7 @@ public class DexMethodDescriptor implements Serializable {
         int iIndexOf = str.indexOf("->");
         int iIndexOf2 = str.indexOf(40, iIndexOf);
         if (iIndexOf < 0 || iIndexOf2 < 0) {
-            C5919.m11249(str);
+            C5925.m11310(str);
             throw null;
         }
         this.declaringClass = str.substring(0, iIndexOf);
@@ -84,7 +84,7 @@ public class DexMethodDescriptor implements Serializable {
         if (Double.TYPE.equals(cls)) {
             return "D";
         }
-        C2308.m4344(cls.getName(), "Type: ", " is not a primitive type");
+        C2308.m4354(cls.getName(), "Type: ", " is not a primitive type");
         return null;
     }
 

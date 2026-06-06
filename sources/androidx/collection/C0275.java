@@ -4,25 +4,25 @@ import java.lang.reflect.Array;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.Set;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.AbstractC4346;
-import p054.InterfaceC6561;
-import p054.InterfaceC6565;
-import p187.AbstractC7771;
+import kotlin.collections.AbstractC4344;
+import kotlin.collections.AbstractC4347;
+import p054.InterfaceC6562;
+import p054.InterfaceC6566;
+import p187.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6561 {
+public final class C0275 implements Collection, Set, InterfaceC6566, InterfaceC6562 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public int f981;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int[] f982 = AbstractC7771.f21084;
+    public int[] f982 = AbstractC7772.f21081;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public Object[] f980 = AbstractC7771.f21082;
+    public Object[] f980 = AbstractC7772.f21079;
 
     public C0275(int i) {
     }
@@ -30,20 +30,20 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
     @Override // java.util.Collection, java.util.Set
     public final boolean add(Object obj) {
         int i;
-        int iM829;
+        int iM830;
         int i2 = this.f981;
         if (obj == null) {
-            iM829 = AbstractC0267.m829(this, null, 0);
+            iM830 = AbstractC0267.m830(this, null, 0);
             i = 0;
         } else {
             int iHashCode = obj.hashCode();
             i = iHashCode;
-            iM829 = AbstractC0267.m829(this, obj, iHashCode);
+            iM830 = AbstractC0267.m830(this, obj, iHashCode);
         }
-        if (iM829 >= 0) {
+        if (iM830 >= 0) {
             return false;
         }
-        int i3 = ~iM829;
+        int i3 = ~iM830;
         int[] iArr = this.f982;
         if (i2 >= iArr.length) {
             int i4 = 8;
@@ -57,20 +57,20 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
             this.f982 = iArr2;
             this.f980 = new Object[i4];
             if (i2 != this.f981) {
-                C0276.m839();
+                C0276.m840();
                 return false;
             }
             if (iArr2.length != 0) {
-                AbstractC4346.m8838(0, iArr.length, 6, iArr, iArr2);
-                AbstractC4346.m8837(0, objArr.length, objArr, 6, this.f980);
+                AbstractC4347.m8841(0, iArr.length, 6, iArr, iArr2);
+                AbstractC4347.m8840(0, objArr.length, objArr, 6, this.f980);
             }
         }
         if (i3 < i2) {
             int[] iArr3 = this.f982;
             int i5 = i3 + 1;
-            AbstractC4346.m8842(i5, i3, i2, iArr3, iArr3);
+            AbstractC4347.m8836(i5, i3, i2, iArr3, iArr3);
             Object[] objArr2 = this.f980;
-            AbstractC4346.m8839(i5, i3, objArr2, i2, objArr2);
+            AbstractC4347.m8835(i5, i3, objArr2, i2, objArr2);
         }
         int i6 = this.f981;
         if (i2 == i6) {
@@ -82,7 +82,7 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
                 return true;
             }
         }
-        C0276.m839();
+        C0276.m840();
         return false;
     }
 
@@ -99,12 +99,12 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
             this.f982 = iArr2;
             this.f980 = new Object[size];
             if (i > 0) {
-                AbstractC4346.m8838(0, i, 6, iArr, iArr2);
-                AbstractC4346.m8837(0, this.f981, objArr, 6, this.f980);
+                AbstractC4347.m8841(0, i, 6, iArr, iArr2);
+                AbstractC4347.m8840(0, this.f981, objArr, 6, this.f980);
             }
         }
         if (this.f981 != i) {
-            C0276.m839();
+            C0276.m840();
             return false;
         }
         Iterator it = collection.iterator();
@@ -117,19 +117,19 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
     @Override // java.util.Collection, java.util.Set
     public final void clear() {
         if (this.f981 != 0) {
-            this.f982 = AbstractC7771.f21084;
-            this.f980 = AbstractC7771.f21082;
+            this.f982 = AbstractC7772.f21081;
+            this.f980 = AbstractC7772.f21079;
             this.f981 = 0;
         }
         if (this.f981 == 0) {
             return;
         }
-        C0276.m839();
+        C0276.m840();
     }
 
     @Override // java.util.Collection, java.util.Set
     public final boolean contains(Object obj) {
-        return (obj == null ? AbstractC0267.m829(this, null, 0) : AbstractC0267.m829(this, obj, obj.hashCode())) >= 0;
+        return (obj == null ? AbstractC0267.m830(this, null, 0) : AbstractC0267.m830(this, obj, obj.hashCode())) >= 0;
     }
 
     @Override // java.util.Collection, java.util.Set
@@ -188,11 +188,11 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
 
     @Override // java.util.Collection, java.util.Set
     public final boolean remove(Object obj) {
-        int iM829 = obj == null ? AbstractC0267.m829(this, null, 0) : AbstractC0267.m829(this, obj, obj.hashCode());
-        if (iM829 < 0) {
+        int iM830 = obj == null ? AbstractC0267.m830(this, null, 0) : AbstractC0267.m830(this, obj, obj.hashCode());
+        if (iM830 < 0) {
             return false;
         }
-        m836(iM829);
+        m837(iM830);
         return true;
     }
 
@@ -212,8 +212,8 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
         collection.getClass();
         boolean z = false;
         for (int i = this.f981 - 1; -1 < i; i--) {
-            if (!AbstractC4343.m8789(collection, this.f980[i])) {
-                m836(i);
+            if (!AbstractC4344.m8806(collection, this.f980[i])) {
+                m837(i);
                 z = true;
             }
         }
@@ -234,7 +234,7 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
         } else if (objArr.length > i) {
             objArr[i] = null;
         }
-        AbstractC4346.m8839(0, 0, this.f980, this.f981, objArr);
+        AbstractC4347.m8835(0, 0, this.f980, this.f981, objArr);
         return objArr;
     }
 
@@ -261,7 +261,7 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object m836(int i) {
+    public final Object m837(int i) {
         int i2 = this.f981;
         Object[] objArr = this.f980;
         Object obj = objArr[i];
@@ -274,9 +274,9 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
         if (iArr.length <= 8 || i2 >= iArr.length / 3) {
             if (i < i3) {
                 int i4 = i + 1;
-                AbstractC4346.m8842(i, i4, i2, iArr, iArr);
+                AbstractC4347.m8836(i, i4, i2, iArr, iArr);
                 Object[] objArr2 = this.f980;
-                AbstractC4346.m8839(i, i4, objArr2, i2, objArr2);
+                AbstractC4347.m8835(i, i4, objArr2, i2, objArr2);
             }
             this.f980[i3] = null;
         } else {
@@ -285,25 +285,25 @@ public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6
             this.f982 = iArr2;
             this.f980 = new Object[i5];
             if (i > 0) {
-                AbstractC4346.m8838(0, i, 6, iArr, iArr2);
-                AbstractC4346.m8837(0, i, objArr, 6, this.f980);
+                AbstractC4347.m8841(0, i, 6, iArr, iArr2);
+                AbstractC4347.m8840(0, i, objArr, 6, this.f980);
             }
             if (i < i3) {
                 int i6 = i + 1;
-                AbstractC4346.m8842(i, i6, i2, iArr, this.f982);
-                AbstractC4346.m8839(i, i6, objArr, i2, this.f980);
+                AbstractC4347.m8836(i, i6, i2, iArr, this.f982);
+                AbstractC4347.m8835(i, i6, objArr, i2, this.f980);
             }
         }
         if (i2 == this.f981) {
             this.f981 = i3;
             return obj;
         }
-        C0276.m839();
+        C0276.m840();
         return null;
     }
 
     @Override // java.util.Collection, java.util.Set
     public final Object[] toArray() {
-        return AbstractC4346.m8862(this.f980, 0, this.f981);
+        return AbstractC4347.m8831(this.f980, 0, this.f981);
     }
 }

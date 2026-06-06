@@ -1,28 +1,28 @@
 package com.google.android.material.datepicker;
 
+import android.os.Parcel;
+import android.os.Parcelable;
 import com.google.android.material.datepicker.CalendarConstraints;
 import java.util.ArrayList;
-import java.util.Iterator;
 
-/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3126 implements InterfaceC3124 {
-    @Override // com.google.android.material.datepicker.InterfaceC3124
-    public final int getId() {
-        return 2;
+public final class C3126 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final Object createFromParcel(Parcel parcel) {
+        ArrayList arrayList = parcel.readArrayList(CalendarConstraints.DateValidator.class.getClassLoader());
+        int i = parcel.readInt();
+        InterfaceC3125 interfaceC3125 = CompositeDateValidator.f10241;
+        if (i != 2 && i == 1) {
+            interfaceC3125 = CompositeDateValidator.f10242;
+        }
+        arrayList.getClass();
+        return new CompositeDateValidator(arrayList, interfaceC3125);
     }
 
-    @Override // com.google.android.material.datepicker.InterfaceC3124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final boolean mo7151(ArrayList arrayList, long j) {
-        Iterator it = arrayList.iterator();
-        while (it.hasNext()) {
-            CalendarConstraints.DateValidator dateValidator = (CalendarConstraints.DateValidator) it.next();
-            if (dateValidator != null && !dateValidator.mo7104(j)) {
-                return false;
-            }
-        }
-        return true;
+    @Override // android.os.Parcelable.Creator
+    public final Object[] newArray(int i) {
+        return new CompositeDateValidator[i];
     }
 }

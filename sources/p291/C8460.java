@@ -1,77 +1,79 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.C2894;
-import com.alibaba.fastjson2.util.C2849;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.C2895;
 import java.lang.reflect.Type;
+import java.text.SimpleDateFormat;
+import java.time.LocalDateTime;
 import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
-import java.util.Locale;
-import java.util.function.Function;
-import p278.AbstractC8363;
+import java.util.Date;
+import p278.AbstractC8364;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子兰哲苏楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子兰苏世楪哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8460 extends AbstractC8363 implements InterfaceC8531 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final C8460 f23402 = new C8460(null, null, null);
+public final class C8460 extends AbstractC8364 implements InterfaceC8523 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Function f23403;
+    public static final C8460 f23423 = new C8460(null, null);
 
-    public C8460(String str, Locale locale, C2849 c2849) {
-        super(str, locale);
-        this.f23403 = c2849;
-    }
-
-    @Override // p291.InterfaceC8531
+    @Override // p291.InterfaceC8523
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo5633(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        Function function = this.f23403;
-        abstractC2896.mo5956(function != null ? (ZonedDateTime) function.apply(obj) : (ZonedDateTime) obj);
+    public final void mo5678(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        if (this.f23070 != null) {
+            mo5679(abstractC2897, obj, obj2, type, j);
+        } else {
+            abstractC2897.mo5975((LocalDateTime) obj);
+        }
     }
 
-    @Override // p291.InterfaceC8531
+    @Override // p291.InterfaceC8523
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
         if (obj == null) {
-            abstractC2896.mo5922();
+            abstractC2897.mo5967();
             return;
         }
-        Function function = this.f23403;
-        ZonedDateTime zonedDateTime = function != null ? (ZonedDateTime) function.apply(obj) : (ZonedDateTime) obj;
-        C2894 c2894 = abstractC2896.f9176;
-        if (this.f23070) {
-            abstractC2896.mo5918(zonedDateTime.toInstant().toEpochMilli() / 1000);
-            return;
-        }
+        C2895 c2895 = abstractC2897.f9178;
+        LocalDateTime localDateTime = (LocalDateTime) obj;
         if (this.f23069) {
-            abstractC2896.mo5918(zonedDateTime.toInstant().toEpochMilli());
+            abstractC2897.mo5963(localDateTime.atZone(c2895.m6025()).toInstant().toEpochMilli() / 1000);
             return;
         }
-        int year = zonedDateTime.getYear();
+        if (this.f23068) {
+            abstractC2897.mo5963(localDateTime.atZone(c2895.m6025()).toInstant().toEpochMilli());
+            return;
+        }
+        int year = localDateTime.getYear();
         if (year >= 0 && year <= 9999) {
-            if (this.f23068) {
-                abstractC2896.mo5933(year, zonedDateTime.getMonthValue(), zonedDateTime.getDayOfMonth(), zonedDateTime.getHour(), zonedDateTime.getMinute(), zonedDateTime.getSecond(), zonedDateTime.getNano() / 1000000, zonedDateTime.getOffset().getTotalSeconds(), true);
+            if (this.f23067) {
+                abstractC2897.mo5978(year, localDateTime.getMonthValue(), localDateTime.getDayOfMonth(), localDateTime.getHour(), localDateTime.getMinute(), localDateTime.getSecond(), localDateTime.getNano() / 1000000, c2895.m6025().getRules().getOffset(localDateTime).getTotalSeconds(), true);
                 return;
-            } else if (this.f23081) {
-                abstractC2896.mo5932(year, zonedDateTime.getMonthValue(), zonedDateTime.getDayOfMonth(), zonedDateTime.getHour(), zonedDateTime.getMinute(), zonedDateTime.getSecond());
+            }
+            if (this.f23080) {
+                abstractC2897.mo5977(year, localDateTime.getMonthValue(), localDateTime.getDayOfMonth(), localDateTime.getHour(), localDateTime.getMinute(), localDateTime.getSecond());
                 return;
-            } else if (this.f23079) {
-                abstractC2896.mo5936(year, zonedDateTime.getMonthValue(), zonedDateTime.getDayOfMonth(), zonedDateTime.getHour(), zonedDateTime.getMinute(), zonedDateTime.getSecond());
+            }
+            if (this.f23078) {
+                abstractC2897.mo5981(year, localDateTime.getMonthValue(), localDateTime.getDayOfMonth(), localDateTime.getHour(), localDateTime.getMinute(), localDateTime.getSecond());
+                return;
+            } else if (this.f23071) {
+                abstractC2897.mo5993(year, localDateTime.getMonthValue(), localDateTime.getDayOfMonth());
+                return;
+            } else if (this.f23072) {
+                abstractC2897.mo5992(year, localDateTime.getMonthValue(), localDateTime.getDayOfMonth());
                 return;
             }
         }
-        DateTimeFormatter dateTimeFormatterM13852 = m13852();
-        if (dateTimeFormatterM13852 == null) {
-            dateTimeFormatterM13852 = null;
+        DateTimeFormatter dateTimeFormatterM13869 = m13869();
+        if (dateTimeFormatterM13869 == null) {
+            dateTimeFormatterM13869 = null;
         }
-        if (dateTimeFormatterM13852 == null) {
-            abstractC2896.mo5956(zonedDateTime);
+        if (dateTimeFormatterM13869 == null) {
+            abstractC2897.mo5975(localDateTime);
         } else {
-            abstractC2896.mo5972(dateTimeFormatterM13852.format(zonedDateTime));
+            abstractC2897.mo6017(this.f23073 ? new SimpleDateFormat(this.f23070).format(new Date(localDateTime.toInstant(c2895.m6025().getRules().getOffset(localDateTime)).toEpochMilli())) : this.f23079 != null ? dateTimeFormatterM13869.format(ZonedDateTime.of(localDateTime, c2895.m6025())) : dateTimeFormatterM13869.format(localDateTime));
         }
     }
 }

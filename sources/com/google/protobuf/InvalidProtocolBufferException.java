@@ -2,14 +2,14 @@ package com.google.protobuf;
 
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class InvalidProtocolBufferException extends IOException {
     private static final long serialVersionUID = -1616151763072450476L;
-    private InterfaceC3440 unfinishedMessage;
+    private InterfaceC3441 unfinishedMessage;
     private boolean wasThrownFromInputStream;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class InvalidWireTypeException extends InvalidProtocolBufferException {
         private static final long serialVersionUID = 3283890091615336259L;
 
@@ -67,7 +67,7 @@ public class InvalidProtocolBufferException extends IOException {
         return this.wasThrownFromInputStream;
     }
 
-    public InterfaceC3440 getUnfinishedMessage() {
+    public InterfaceC3441 getUnfinishedMessage() {
         return this.unfinishedMessage;
     }
 
@@ -75,8 +75,8 @@ public class InvalidProtocolBufferException extends IOException {
         this.wasThrownFromInputStream = true;
     }
 
-    public InvalidProtocolBufferException setUnfinishedMessage(InterfaceC3440 interfaceC3440) {
-        this.unfinishedMessage = interfaceC3440;
+    public InvalidProtocolBufferException setUnfinishedMessage(InterfaceC3441 interfaceC3441) {
+        this.unfinishedMessage = interfaceC3441;
         return this;
     }
 

@@ -2,9 +2,9 @@ package org.apache.commons.lang3.tuple;
 
 import java.io.Serializable;
 import java.util.Objects;
-import org.apache.commons.lang3.builder.C5638;
+import org.apache.commons.lang3.builder.C5639;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class Triple<L, M, R> implements Comparable<Triple<L, M, R>>, Serializable {
     public static final Triple<?, ?, ?>[] EMPTY_ARRAY = new Triple[0];
@@ -25,11 +25,11 @@ public abstract class Triple<L, M, R> implements Comparable<Triple<L, M, R>>, Se
 
     @Override // java.lang.Comparable
     public int compareTo(Triple<L, M, R> triple) {
-        C5638 c5638 = new C5638();
-        c5638.m10970(getLeft(), triple.getLeft());
-        c5638.m10970(getMiddle(), triple.getMiddle());
-        c5638.m10970(getRight(), triple.getRight());
-        return c5638.f15521;
+        C5639 c5639 = new C5639();
+        c5639.m11027(getLeft(), triple.getLeft());
+        c5639.m11027(getMiddle(), triple.getMiddle());
+        c5639.m11027(getRight(), triple.getRight());
+        return c5639.f15521;
     }
 
     public boolean equals(Object obj) {

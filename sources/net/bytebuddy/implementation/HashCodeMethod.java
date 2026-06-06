@@ -2,7 +2,7 @@ package net.bytebuddy.implementation;
 
 import androidx.activity.AbstractC0053;
 import androidx.profileinstaller.AbstractC2442;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -29,9 +29,9 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class HashCodeMethod implements Implementation {
@@ -45,7 +45,7 @@ public class HashCodeMethod implements Implementation {
     private static final MethodDescription.InDefinedShape HASH_CODE = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Object.class).getDeclaredMethods().filter(ElementMatchers.isHashCode()).getOnly();
     private static final MethodDescription.InDefinedShape GET_CLASS = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Object.class).getDeclaredMethods().filter(ElementMatchers.named("getClass").and(ElementMatchers.takesArguments(0))).getOnly();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Appender implements ByteCodeAppender {
         private final List<FieldDescription.InDefinedShape> fieldDescriptions;
@@ -65,11 +65,11 @@ public class HashCodeMethod implements Implementation {
         @Override // net.bytebuddy.implementation.bytecode.ByteCodeAppender
         public ByteCodeAppender.Size apply(MethodVisitor methodVisitor, Implementation.Context context, MethodDescription methodDescription) {
             if (methodDescription.isStatic()) {
-                C5919.m11250(AbstractC2442.m4562("Hash code method must not be static: ", methodDescription));
+                C5925.m11311(AbstractC2442.m4573("Hash code method must not be static: ", methodDescription));
                 return null;
             }
             if (!methodDescription.getReturnType().represents(Integer.TYPE)) {
-                C5919.m11250(AbstractC2442.m4562("Hash code method does not return primitive integer: ", methodDescription));
+                C5925.m11311(AbstractC2442.m4573("Hash code method does not return primitive integer: ", methodDescription));
                 return null;
             }
             ArrayList arrayList = new ArrayList((this.fieldDescriptions.size() * 8) + 2);
@@ -108,14 +108,14 @@ public class HashCodeMethod implements Implementation {
         }
 
         public int hashCode() {
-            return this.identity.hashCode() + AbstractC2442.m4576(this.nonNullable, AbstractC0053.m159(this.fieldDescriptions, (AbstractC2442.m4578(this.initialValue, getClass().hashCode() * 31, 31) + this.multiplier) * 31, 31), 31);
+            return this.identity.hashCode() + AbstractC2442.m4586(this.nonNullable, AbstractC0053.m160(this.fieldDescriptions, (AbstractC2442.m4588(this.initialValue, getClass().hashCode() * 31, 31) + this.multiplier) * 31, 31), 31);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface NullValueGuard {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements NullValueGuard {
             INSTANCE;
 
@@ -135,13 +135,13 @@ public class HashCodeMethod implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class UsingJump implements NullValueGuard {
             private final MethodDescription instrumentedMethod;
             private final Label label = new Label();
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class AfterInstruction extends StackManipulation.AbstractBase {
                 public AfterInstruction() {
@@ -166,7 +166,7 @@ public class HashCodeMethod implements Implementation {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class BeforeInstruction extends StackManipulation.AbstractBase {
                 public BeforeInstruction() {
@@ -224,7 +224,7 @@ public class HashCodeMethod implements Implementation {
             }
 
             public int hashCode() {
-                return this.label.hashCode() + AbstractC2442.m4557(this.instrumentedMethod, getClass().hashCode() * 31, 31);
+                return this.label.hashCode() + AbstractC2442.m4567(this.instrumentedMethod, getClass().hashCode() * 31, 31);
             }
         }
 
@@ -235,10 +235,10 @@ public class HashCodeMethod implements Implementation {
         int getRequiredVariablePadding();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface OffsetProvider {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForDynamicTypeHash implements OffsetProvider {
             INSTANCE;
 
@@ -248,7 +248,7 @@ public class HashCodeMethod implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForFixedValue implements OffsetProvider {
             private final int value;
@@ -274,7 +274,7 @@ public class HashCodeMethod implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForStaticTypeHash implements OffsetProvider {
             INSTANCE;
 
@@ -284,7 +284,7 @@ public class HashCodeMethod implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForSuperMethodCall implements OffsetProvider {
             INSTANCE;
 
@@ -294,7 +294,7 @@ public class HashCodeMethod implements Implementation {
                 if (superClass != null) {
                     return new StackManipulation.Compound(MethodVariableAccess.loadThis(), MethodInvocation.invoke(HashCodeMethod.HASH_CODE).special(superClass.asErasure()));
                 }
-                C5919.m11250(AbstractC2442.m4554(typeDescription, " does not declare a super class"));
+                C5925.m11311(AbstractC2442.m4565(typeDescription, " does not declare a super class"));
                 return null;
             }
         }
@@ -302,7 +302,7 @@ public class HashCodeMethod implements Implementation {
         StackManipulation resolve(TypeDescription typeDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum ValueTransformer implements StackManipulation {
         LONG { // from class: net.bytebuddy.implementation.HashCodeMethod.ValueTransformer.1
             @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -447,7 +447,7 @@ public class HashCodeMethod implements Implementation {
         if (!target.getInstrumentedType().isInterface()) {
             return new Appender(this.offsetProvider.resolve(target.getInstrumentedType()), this.multiplier, target.getInstrumentedType().getDeclaredFields().filter(ElementMatchers.not(ElementMatchers.isStatic().or(this.ignored))), this.nonNullable, this.identity);
         }
-        C4210.m8615(target.getInstrumentedType(), "Cannot implement meaningful hash code method for ");
+        C4211.m8605(target.getInstrumentedType(), "Cannot implement meaningful hash code method for ");
         return null;
     }
 
@@ -478,7 +478,7 @@ public class HashCodeMethod implements Implementation {
         if (i != 0) {
             return new HashCodeMethod(this.offsetProvider, i, this.ignored, this.nonNullable, this.identity);
         }
-        C5919.m11249("Hash code multiplier must not be zero");
+        C5925.m11310("Hash code multiplier must not be zero");
         return null;
     }
 

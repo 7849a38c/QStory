@@ -1,49 +1,37 @@
 package kotlin.reflect.jvm.internal.impl.load.kotlin;
 
-import kotlin.reflect.jvm.internal.impl.builtins.PrimitiveType;
+import kotlin.reflect.jvm.internal.impl.resolve.jvm.JvmPrimitiveType;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract /* synthetic */ class AbstractC4645 {
+public abstract class AbstractC4645 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f13573;
+    public static final C4641 f13574 = new C4641(JvmPrimitiveType.BOOLEAN);
 
-    static {
-        int[] iArr = new int[PrimitiveType.values().length];
-        try {
-            iArr[PrimitiveType.BOOLEAN.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            iArr[PrimitiveType.CHAR.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            iArr[PrimitiveType.BYTE.ordinal()] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            iArr[PrimitiveType.SHORT.ordinal()] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        try {
-            iArr[PrimitiveType.INT.ordinal()] = 5;
-        } catch (NoSuchFieldError unused5) {
-        }
-        try {
-            iArr[PrimitiveType.FLOAT.ordinal()] = 6;
-        } catch (NoSuchFieldError unused6) {
-        }
-        try {
-            iArr[PrimitiveType.LONG.ordinal()] = 7;
-        } catch (NoSuchFieldError unused7) {
-        }
-        try {
-            iArr[PrimitiveType.DOUBLE.ordinal()] = 8;
-        } catch (NoSuchFieldError unused8) {
-        }
-        f13573 = iArr;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C4641 f13573 = new C4641(JvmPrimitiveType.CHAR);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C4641 f13572 = new C4641(JvmPrimitiveType.BYTE);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final C4641 f13571 = new C4641(JvmPrimitiveType.SHORT);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final C4641 f13570 = new C4641(JvmPrimitiveType.INT);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final C4641 f13569 = new C4641(JvmPrimitiveType.FLOAT);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public static final C4641 f13576 = new C4641(JvmPrimitiveType.LONG);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public static final C4641 f13575 = new C4641(JvmPrimitiveType.DOUBLE);
+
+    public final String toString() {
+        return C4652.m9265(this);
     }
 }

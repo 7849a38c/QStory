@@ -1,34 +1,34 @@
 package kotlin.jvm.internal;
 
-import kotlin.reflect.InterfaceC5093;
-import kotlin.reflect.InterfaceC5100;
+import kotlin.reflect.InterfaceC5094;
 import kotlin.reflect.InterfaceC5101;
+import kotlin.reflect.InterfaceC5102;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class PropertyReference1 extends PropertyReference implements InterfaceC5101 {
+public abstract class PropertyReference1 extends PropertyReference implements InterfaceC5102 {
     public PropertyReference1() {
     }
 
     @Override // kotlin.jvm.internal.CallableReference
-    public InterfaceC5093 computeReflected() {
-        return AbstractC4395.f12971.mo8936(this);
+    public InterfaceC5094 computeReflected() {
+        return AbstractC4396.f12975.mo8926(this);
     }
 
-    @Override // kotlin.reflect.InterfaceC5101
+    @Override // kotlin.reflect.InterfaceC5102
     public abstract /* synthetic */ Object get(Object obj);
 
-    @Override // kotlin.reflect.InterfaceC5101
+    @Override // kotlin.reflect.InterfaceC5102
     public Object getDelegate(Object obj) {
-        return ((InterfaceC5101) getReflected()).getDelegate(obj);
+        return ((InterfaceC5102) getReflected()).getDelegate(obj);
     }
 
-    @Override // kotlin.jvm.internal.PropertyReference, kotlin.reflect.InterfaceC5087
-    public InterfaceC5100 getGetter() {
-        return ((InterfaceC5101) getReflected()).getGetter();
+    @Override // kotlin.jvm.internal.PropertyReference, kotlin.reflect.InterfaceC5088
+    public InterfaceC5101 getGetter() {
+        return ((InterfaceC5102) getReflected()).getGetter();
     }
 
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     public Object invoke(Object obj) {
         return get(obj);
     }

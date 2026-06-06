@@ -1,14 +1,14 @@
 package net.bytebuddy.dynamic.loading;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.sun.jna.FunctionMapper;
 import com.sun.jna.JNIEnv;
 import com.sun.jna.Library;
 import com.sun.jna.Native;
 import com.sun.jna.NativeLibrary;
 import com.sun.jna.Platform;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
@@ -64,16 +64,16 @@ import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.nullability.UnknownNull;
 import net.bytebuddy.utility.privilege.GetMethodAction;
-import p007.AbstractC6136;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ClassInjector {
     public static final boolean ALLOW_EXISTING_TYPES = false;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class UsingInstrumentation extends AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
@@ -85,7 +85,7 @@ public interface ClassInjector {
         private final RandomString randomString;
         private final Target target;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.instrument.Instrumentation")
         public interface Dispatcher {
             @JavaDispatcher.Proxied("appendToBootstrapClassLoaderSearch")
@@ -101,7 +101,7 @@ public interface ClassInjector {
             void redefineModule(Instrumentation instrumentation, @JavaDispatcher.Proxied("java.lang.Module") Object obj, Set<?> set, Map<String, Set<?>> map, Map<String, Set<?>> map2, Set<Class<?>> set2, Map<Class<?>, List<Class<?>>> map3);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Target {
             BOOTSTRAP(null) { // from class: net.bytebuddy.dynamic.loading.ClassInjector.UsingInstrumentation.Target.1
                 @Override // net.bytebuddy.dynamic.loading.ClassInjector.UsingInstrumentation.Target
@@ -168,7 +168,7 @@ public interface ClassInjector {
 
         public static void redefineModule(Instrumentation instrumentation, JavaModule javaModule, Set<JavaModule> set, Map<String, Set<JavaModule>> map, Map<String, Set<JavaModule>> map2, Set<Class<?>> set2, Map<Class<?>, List<Class<?>>> map3) {
             if (!DISPATCHER.isModifiableModule(instrumentation, javaModule.unwrap())) {
-                C4210.m8614(javaModule, "Cannot modify module: ");
+                C4211.m8604(javaModule, "Cannot modify module: ");
                 return;
             }
             HashSet hashSet = new HashSet();
@@ -251,10 +251,10 @@ public interface ClassInjector {
                     }
                 }
             } catch (IOException e) {
-                C8796.m14449("Cannot write jar file to disk", e);
+                C8791.m14473("Cannot write jar file to disk", e);
                 return null;
             } catch (ClassNotFoundException e2) {
-                C8796.m14449("Cannot load injected class", e2);
+                C8791.m14473("Cannot load injected class", e2);
                 return null;
             }
         }
@@ -265,7 +265,7 @@ public interface ClassInjector {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class UsingLookup extends AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
@@ -274,11 +274,11 @@ public interface ClassInjector {
         private static final int PACKAGE_LOOKUP = 8;
         private final Object lookup;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.invoke.MethodHandles")
         public interface MethodHandles {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.invoke.MethodHandles$Lookup")
             public interface Lookup {
                 @JavaDispatcher.Proxied("defineClass")
@@ -326,17 +326,17 @@ public interface ClassInjector {
 
         public static UsingLookup of(Object obj) {
             if (!isAvailable()) {
-                C5919.m11250("The current VM does not support class definition via method handle lookups");
+                C5925.m11311("The current VM does not support class definition via method handle lookups");
                 return null;
             }
             if (!JavaType.METHOD_HANDLES_LOOKUP.isInstance(obj)) {
-                C5919.m11249(AbstractC0053.m153(obj, "Not a method handle lookup: "));
+                C5925.m11310(AbstractC0053.m153(obj, "Not a method handle lookup: "));
                 return null;
             }
             if ((METHOD_HANDLES_LOOKUP.lookupModes(obj) & 8) != 0) {
                 return new UsingLookup(obj);
             }
-            C5919.m11249(AbstractC0053.m153(obj, "Lookup does not imply package-access: "));
+            C5925.m11310(AbstractC0053.m153(obj, "Lookup does not imply package-access: "));
             return null;
         }
 
@@ -363,20 +363,20 @@ public interface ClassInjector {
         public Map<String, Class<?>> injectRaw(Set<String> set, ClassFileLocator classFileLocator) {
             PackageDescription packageDescription = TypeDescription.ForLoadedType.of(lookupType()).getPackage();
             if (packageDescription == null) {
-                C5919.m11249("Cannot inject array or primitive type");
+                C5925.m11310("Cannot inject array or primitive type");
                 return null;
             }
             HashMap map = new HashMap();
             for (String str : set) {
                 int iLastIndexOf = str.lastIndexOf(46);
                 if (!packageDescription.getName().equals(iLastIndexOf == -1 ? "" : str.substring(0, iLastIndexOf))) {
-                    C4210.m8613(this.lookup, AbstractC6136.m11553(str, " must be defined in the same package as "));
+                    C4211.m8603(this.lookup, AbstractC6183.m11584(str, " must be defined in the same package as "));
                     return null;
                 }
                 try {
                     map.put(str, METHOD_HANDLES_LOOKUP.defineClass(this.lookup, classFileLocator.locate(str).resolve()));
                 } catch (Exception e) {
-                    C2632.m5292(e);
+                    C2633.m5337(e);
                     return null;
                 }
             }
@@ -403,7 +403,7 @@ public interface ClassInjector {
 
     boolean isAlive();
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class UsingUnsafe extends AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
@@ -422,10 +422,10 @@ public interface ClassInjector {
         @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
         private final ProtectionDomain protectionDomain;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Dispatcher {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum CreationAction implements PrivilegedAction<Initializable> {
                 INSTANCE;
 
@@ -473,7 +473,7 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Enabled implements Dispatcher, Initializable {
                 private final Method defineClass;
@@ -489,10 +489,10 @@ public interface ClassInjector {
                     try {
                         return (Class) this.defineClass.invoke(this.unsafe, str, bArr, 0, Integer.valueOf(bArr.length), classLoader, protectionDomain);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -534,14 +534,14 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Initializable {
                 Dispatcher initialize();
 
                 boolean isAvailable();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Unavailable implements Dispatcher, Initializable {
                 private final String message;
@@ -580,7 +580,7 @@ public interface ClassInjector {
             Class<?> defineClass(@MaybeNull ClassLoader classLoader, String str, byte[] bArr, @MaybeNull ProtectionDomain protectionDomain);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.System")
         public interface System {
             @JavaDispatcher.IsStatic
@@ -755,15 +755,15 @@ public interface ClassInjector {
             return this.dispatcher.isAvailable();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Factory {
             private final Dispatcher.Initializable dispatcher;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface AccessResolver {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum Default implements AccessResolver {
                     INSTANCE;
 
@@ -871,7 +871,7 @@ public interface ClassInjector {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class UsingJna extends AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
@@ -886,10 +886,10 @@ public interface ClassInjector {
         @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
         private final ProtectionDomain protectionDomain;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Dispatcher {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum CreationAction implements PrivilegedAction<Dispatcher> {
                 INSTANCE;
 
@@ -911,7 +911,7 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Enabled implements Dispatcher {
                 private final Jvm jvm;
@@ -942,12 +942,12 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Jvm extends Library {
                 Class<?> JVM_DefineClass(JNIEnv jNIEnv, String str, @MaybeNull ClassLoader classLoader, byte[] bArr, int i, @MaybeNull ProtectionDomain protectionDomain);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Unavailable implements Dispatcher {
                 private final String error;
@@ -978,7 +978,7 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Windows32BitFunctionMapper implements FunctionMapper {
                 INSTANCE;
 
@@ -1132,7 +1132,7 @@ public interface ClassInjector {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class UsingReflection extends AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
@@ -1147,7 +1147,7 @@ public interface ClassInjector {
         @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
         private final ProtectionDomain protectionDomain;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @JavaDispatcher.Proxied("java.lang.System")
         public interface System {
             @JavaDispatcher.IsStatic
@@ -1175,7 +1175,7 @@ public interface ClassInjector {
 
         public UsingReflection(ClassLoader classLoader, @MaybeNull ProtectionDomain protectionDomain, PackageDefinitionStrategy packageDefinitionStrategy, boolean z) {
             if (classLoader == null) {
-                C5919.m11249("Cannot inject classes into the bootstrap class loader");
+                C5925.m11310("Cannot inject classes into the bootstrap class loader");
                 throw null;
             }
             this.classLoader = classLoader;
@@ -1377,13 +1377,13 @@ public interface ClassInjector {
             return isAvailable();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Dispatcher {
 
             @AlwaysNull
             public static final Class<?> UNDEFINED = null;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum CreationAction implements PrivilegedAction<Initializable> {
                 INSTANCE;
 
@@ -1399,7 +1399,7 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class UsingUnsafeInjection implements Dispatcher, Initializable {
                 private final Object accessor;
@@ -1478,10 +1478,10 @@ public interface ClassInjector {
                     try {
                         return (Class) this.defineClass.invoke(this.accessor, classLoader, str, bArr, 0, Integer.valueOf(bArr.length), protectionDomain);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1491,10 +1491,10 @@ public interface ClassInjector {
                     try {
                         return (Package) this.definePackage.invoke(this.accessor, classLoader, str, str2, str3, str4, str5, str6, str7, url);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1515,10 +1515,10 @@ public interface ClassInjector {
                     try {
                         return (Class) this.findLoadedClass.invoke(this.accessor, classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1528,10 +1528,10 @@ public interface ClassInjector {
                     try {
                         return this.getClassLoadingLock.invoke(this.accessor, classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1546,10 +1546,10 @@ public interface ClassInjector {
                     try {
                         return (Package) method.invoke(this.accessor, classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1559,10 +1559,10 @@ public interface ClassInjector {
                     try {
                         return (Package) this.getPackage.invoke(this.accessor, classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1608,13 +1608,13 @@ public interface ClassInjector {
             @MaybeNull
             Package getPackage(ClassLoader classLoader, String str);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Initializable {
                 Dispatcher initialize();
 
                 boolean isAvailable();
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Unavailable implements Dispatcher, Initializable {
                     private final String message;
@@ -1680,7 +1680,7 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Direct implements Dispatcher, Initializable {
                 protected final Method defineClass;
@@ -1691,7 +1691,7 @@ public interface ClassInjector {
                 protected final Method getDefinedPackage;
                 protected final Method getPackage;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForJava7CapableVm extends Direct {
                     private final Method getClassLoadingLock;
@@ -1717,10 +1717,10 @@ public interface ClassInjector {
                         try {
                             return this.getClassLoadingLock.invoke(classLoader, str);
                         } catch (IllegalAccessException e) {
-                            C2632.m5292(e);
+                            C2633.m5337(e);
                             return null;
                         } catch (InvocationTargetException e2) {
-                            C2632.m5292(e2.getTargetException());
+                            C2633.m5337(e2.getTargetException());
                             return null;
                         }
                     }
@@ -1771,10 +1771,10 @@ public interface ClassInjector {
                     try {
                         return (Class) this.defineClass.invoke(classLoader, str, bArr, 0, Integer.valueOf(bArr.length), protectionDomain);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1784,10 +1784,10 @@ public interface ClassInjector {
                     try {
                         return (Package) this.definePackage.invoke(classLoader, str, str2, str3, str4, str5, str6, str7, url);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1808,10 +1808,10 @@ public interface ClassInjector {
                     try {
                         return (Class) this.findLoadedClass.invoke(classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1826,10 +1826,10 @@ public interface ClassInjector {
                     try {
                         return (Package) method.invoke(classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1839,10 +1839,10 @@ public interface ClassInjector {
                     try {
                         return (Package) this.getPackage.invoke(classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -1872,7 +1872,7 @@ public interface ClassInjector {
                     return true;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForLegacyVm extends Direct {
                     public ForLegacyVm(Method method, Method method2, @MaybeNull Method method3, Method method4, Method method5) {
                         super(method, method2, method3, method4, method5);
@@ -1885,7 +1885,7 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class UsingUnsafeOverride implements Dispatcher, Initializable {
                 protected final Method defineClass;
                 protected final Method definePackage;
@@ -1895,7 +1895,7 @@ public interface ClassInjector {
                 protected final Method getDefinedPackage;
                 protected final Method getPackage;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForJava7CapableVm extends UsingUnsafeOverride {
                     private final Method getClassLoadingLock;
@@ -1917,10 +1917,10 @@ public interface ClassInjector {
                         try {
                             return this.getClassLoadingLock.invoke(classLoader, str);
                         } catch (IllegalAccessException e) {
-                            C2632.m5292(e);
+                            C2633.m5337(e);
                             return null;
                         } catch (InvocationTargetException e2) {
-                            C2632.m5292(e2.getTargetException());
+                            C2633.m5337(e2.getTargetException());
                             return null;
                         }
                     }
@@ -1987,10 +1987,10 @@ public interface ClassInjector {
                     try {
                         return (Class) this.defineClass.invoke(classLoader, str, bArr, 0, Integer.valueOf(bArr.length), protectionDomain);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -2000,10 +2000,10 @@ public interface ClassInjector {
                     try {
                         return (Package) this.definePackage.invoke(classLoader, str, str2, str3, str4, str5, str6, str7, url);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -2013,10 +2013,10 @@ public interface ClassInjector {
                     try {
                         return (Class) this.findLoadedClass.invoke(classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -2031,10 +2031,10 @@ public interface ClassInjector {
                     try {
                         return (Package) method.invoke(classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -2044,10 +2044,10 @@ public interface ClassInjector {
                     try {
                         return (Package) this.getPackage.invoke(classLoader, str);
                     } catch (IllegalAccessException e) {
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                         return null;
                     } catch (InvocationTargetException e2) {
-                        C2632.m5292(e2.getTargetException());
+                        C2633.m5337(e2.getTargetException());
                         return null;
                     }
                 }
@@ -2073,7 +2073,7 @@ public interface ClassInjector {
                     return true;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForLegacyVm extends UsingUnsafeOverride {
                     public ForLegacyVm(Method method, Method method2, @MaybeNull Method method3, Method method4, Method method5) {
                         super(method, method2, method3, method4, method5);
@@ -2086,7 +2086,7 @@ public interface ClassInjector {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Unavailable implements Dispatcher {
                 private final String message;
@@ -2151,7 +2151,7 @@ public interface ClassInjector {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase implements ClassInjector {
 
         @MaybeNull

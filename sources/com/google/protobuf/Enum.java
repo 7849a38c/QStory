@@ -1,7 +1,7 @@
 package com.google.protobuf;
 
 import androidx.profileinstaller.AbstractC2442;
-import com.google.protobuf.AbstractC3532;
+import com.google.protobuf.AbstractC3533;
 import com.google.protobuf.EnumValue;
 import com.google.protobuf.GeneratedMessage;
 import com.google.protobuf.Option;
@@ -12,15 +12,15 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class Enum extends GeneratedMessage implements InterfaceC3582 {
+public final class Enum extends GeneratedMessage implements InterfaceC3583 {
     private static final Enum DEFAULT_INSTANCE;
     public static final int EDITION_FIELD_NUMBER = 6;
     public static final int ENUMVALUE_FIELD_NUMBER = 2;
     public static final int NAME_FIELD_NUMBER = 1;
     public static final int OPTIONS_FIELD_NUMBER = 3;
-    private static final InterfaceC3374 PARSER;
+    private static final InterfaceC3375 PARSER;
     public static final int SOURCE_CONTEXT_FIELD_NUMBER = 4;
     public static final int SYNTAX_FIELD_NUMBER = 5;
     private static final long serialVersionUID = 0;
@@ -34,9 +34,9 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
     private int syntax_;
 
     static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "Enum");
+        AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "Enum");
         DEFAULT_INSTANCE = new Enum();
-        PARSER = new C3586();
+        PARSER = new C3587();
     }
 
     private Enum() {
@@ -62,11 +62,11 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return DEFAULT_INSTANCE;
     }
 
-    public static final C3662 getDescriptor() {
-        return AbstractC3700.f11501;
+    public static final C3663 getDescriptor() {
+        return AbstractC3701.f11506;
     }
 
-    public static C3298 newBuilder(Enum r1) {
+    public static C3299 newBuilder(Enum r1) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(r1);
     }
 
@@ -75,14 +75,14 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
     }
 
     public static Enum parseFrom(ByteBuffer byteBuffer) {
-        return (Enum) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+        return (Enum) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
     }
 
-    public static InterfaceC3374 parser() {
+    public static InterfaceC3375 parser() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -97,12 +97,12 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return false;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    public C3662 getDescriptorForType() {
-        return AbstractC3700.f11501;
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    public C3663 getDescriptorForType() {
+        return AbstractC3701.f11506;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public String getEdition() {
         Object obj = this.edition_;
         if (obj instanceof String) {
@@ -113,7 +113,7 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return stringUtf8;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public ByteString getEditionBytes() {
         Object obj = this.edition_;
         if (!(obj instanceof String)) {
@@ -124,32 +124,32 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return byteStringCopyFromUtf8;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public EnumValue getEnumvalue(int i) {
         return this.enumvalue_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public int getEnumvalueCount() {
         return this.enumvalue_.size();
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public List<EnumValue> getEnumvalueList() {
         return this.enumvalue_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
-    public InterfaceC3579 getEnumvalueOrBuilder(int i) {
+    @Override // com.google.protobuf.InterfaceC3583
+    public InterfaceC3580 getEnumvalueOrBuilder(int i) {
         return this.enumvalue_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
-    public List<? extends InterfaceC3579> getEnumvalueOrBuilderList() {
+    @Override // com.google.protobuf.InterfaceC3583
+    public List<? extends InterfaceC3580> getEnumvalueOrBuilderList() {
         return this.enumvalue_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public String getName() {
         Object obj = this.name_;
         if (obj instanceof String) {
@@ -160,7 +160,7 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return stringUtf8;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public ByteString getNameBytes() {
         Object obj = this.name_;
         if (!(obj instanceof String)) {
@@ -171,37 +171,37 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return byteStringCopyFromUtf8;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public Option getOptions(int i) {
         return this.options_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public int getOptionsCount() {
         return this.options_.size();
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public List<Option> getOptionsList() {
         return this.options_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
-    public InterfaceC3375 getOptionsOrBuilder(int i) {
+    @Override // com.google.protobuf.InterfaceC3583
+    public InterfaceC3376 getOptionsOrBuilder(int i) {
         return this.options_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
-    public List<? extends InterfaceC3375> getOptionsOrBuilderList() {
+    @Override // com.google.protobuf.InterfaceC3583
+    public List<? extends InterfaceC3376> getOptionsOrBuilderList() {
         return this.options_;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public InterfaceC3374 getParserForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public InterfaceC3375 getParserForType() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
     public int getSerializedSize() {
         int i = this.memoizedSize;
         if (i != -1) {
@@ -210,19 +210,19 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         int iComputeStringSize = !GeneratedMessage.isStringEmpty(this.name_) ? GeneratedMessage.computeStringSize(1, this.name_) : 0;
         int size = this.enumvalue_.size();
         for (int i2 = 0; i2 < size; i2++) {
-            iComputeStringSize += AbstractC3461.m7656(this.enumvalue_.get(i2));
+            iComputeStringSize += AbstractC3462.m7643(this.enumvalue_.get(i2));
         }
-        int iM7656 = iComputeStringSize + size;
+        int iM7643 = iComputeStringSize + size;
         int size2 = this.options_.size();
         for (int i3 = 0; i3 < size2; i3++) {
-            iM7656 += AbstractC3461.m7656(this.options_.get(i3));
+            iM7643 += AbstractC3462.m7643(this.options_.get(i3));
         }
-        int iComputeStringSize2 = iM7656 + size2;
+        int iComputeStringSize2 = iM7643 + size2;
         if ((this.bitField0_ & 1) != 0) {
-            iComputeStringSize2 += AbstractC3461.m7652(4, getSourceContext());
+            iComputeStringSize2 += AbstractC3462.m7639(4, getSourceContext());
         }
         if (this.syntax_ != Syntax.SYNTAX_PROTO2.getNumber()) {
-            iComputeStringSize2 += AbstractC3461.m7645(5, this.syntax_);
+            iComputeStringSize2 += AbstractC3462.m7632(5, this.syntax_);
         }
         if (!GeneratedMessage.isStringEmpty(this.edition_)) {
             iComputeStringSize2 += GeneratedMessage.computeStringSize(6, this.edition_);
@@ -232,35 +232,35 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return serializedSize;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public SourceContext getSourceContext() {
         SourceContext sourceContext = this.sourceContext_;
         return sourceContext == null ? SourceContext.getDefaultInstance() : sourceContext;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
-    public InterfaceC3355 getSourceContextOrBuilder() {
+    @Override // com.google.protobuf.InterfaceC3583
+    public InterfaceC3356 getSourceContextOrBuilder() {
         SourceContext sourceContext = this.sourceContext_;
         return sourceContext == null ? SourceContext.getDefaultInstance() : sourceContext;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public Syntax getSyntax() {
         Syntax syntaxForNumber = Syntax.forNumber(this.syntax_);
         return syntaxForNumber == null ? Syntax.UNRECOGNIZED : syntaxForNumber;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public int getSyntaxValue() {
         return this.syntax_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3582
+    @Override // com.google.protobuf.InterfaceC3583
     public boolean hasSourceContext() {
         return (this.bitField0_ & 1) != 0;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public int hashCode() {
         int i = this.memoizedHashCode;
         if (i != 0) {
@@ -268,27 +268,27 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         }
         int iHashCode = getName().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53);
         if (getEnumvalueCount() > 0) {
-            iHashCode = getEnumvalueList().hashCode() + AbstractC2442.m4561(iHashCode, 37, 2, 53);
+            iHashCode = getEnumvalueList().hashCode() + AbstractC2442.m4571(iHashCode, 37, 2, 53);
         }
         if (getOptionsCount() > 0) {
-            iHashCode = getOptionsList().hashCode() + AbstractC2442.m4561(iHashCode, 37, 3, 53);
+            iHashCode = getOptionsList().hashCode() + AbstractC2442.m4571(iHashCode, 37, 3, 53);
         }
         if (hasSourceContext()) {
-            iHashCode = getSourceContext().hashCode() + AbstractC2442.m4561(iHashCode, 37, 4, 53);
+            iHashCode = getSourceContext().hashCode() + AbstractC2442.m4571(iHashCode, 37, 4, 53);
         }
-        int iHashCode2 = getUnknownFields().hashCode() + ((getEdition().hashCode() + ((((AbstractC2442.m4561(iHashCode, 37, 5, 53) + this.syntax_) * 37) + 6) * 53)) * 29);
+        int iHashCode2 = getUnknownFields().hashCode() + ((getEdition().hashCode() + ((((AbstractC2442.m4571(iHashCode, 37, 5, 53) + this.syntax_) * 37) + 6) * 53)) * 29);
         this.memoizedHashCode = iHashCode2;
         return iHashCode2;
     }
 
     @Override // com.google.protobuf.GeneratedMessage
-    public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC3700.f11500;
-        c3618.m7840(Enum.class, C3298.class);
-        return c3618;
+    public C3619 internalGetFieldAccessorTable() {
+        C3619 c3619 = AbstractC3701.f11505;
+        c3619.m7827(Enum.class, C3299.class);
+        return c3619;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -301,55 +301,55 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return true;
     }
 
-    @Override // com.google.protobuf.AbstractC3532
-    public C3298 newBuilderForType(InterfaceC3531 interfaceC3531) {
-        return new C3298(interfaceC3531, null);
+    @Override // com.google.protobuf.AbstractC3533
+    public C3299 newBuilderForType(InterfaceC3532 interfaceC3532) {
+        return new C3299(interfaceC3532, null);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3298 toBuilder() {
-        C3586 c3586 = null;
-        return this == DEFAULT_INSTANCE ? new C3298(c3586) : new C3298(c3586).mergeFrom(this);
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3299 toBuilder() {
+        C3587 c3587 = null;
+        return this == DEFAULT_INSTANCE ? new C3299(c3587) : new C3299(c3587).mergeFrom(this);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public void writeTo(AbstractC3461 abstractC3461) {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public void writeTo(AbstractC3462 abstractC3462) {
         if (!GeneratedMessage.isStringEmpty(this.name_)) {
-            GeneratedMessage.writeString(abstractC3461, 1, this.name_);
+            GeneratedMessage.writeString(abstractC3462, 1, this.name_);
         }
         for (int i = 0; i < this.enumvalue_.size(); i++) {
-            abstractC3461.mo7662(2, this.enumvalue_.get(i));
+            abstractC3462.mo7649(2, this.enumvalue_.get(i));
         }
         for (int i2 = 0; i2 < this.options_.size(); i2++) {
-            abstractC3461.mo7662(3, this.options_.get(i2));
+            abstractC3462.mo7649(3, this.options_.get(i2));
         }
         if ((this.bitField0_ & 1) != 0) {
-            abstractC3461.mo7662(4, getSourceContext());
+            abstractC3462.mo7649(4, getSourceContext());
         }
         if (this.syntax_ != Syntax.SYNTAX_PROTO2.getNumber()) {
-            abstractC3461.mo7664(5, this.syntax_);
+            abstractC3462.mo7651(5, this.syntax_);
         }
         if (!GeneratedMessage.isStringEmpty(this.edition_)) {
-            GeneratedMessage.writeString(abstractC3461, 6, this.edition_);
+            GeneratedMessage.writeString(abstractC3462, 6, this.edition_);
         }
-        getUnknownFields().writeTo(abstractC3461);
+        getUnknownFields().writeTo(abstractC3462);
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.Enum$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class C3298 extends GeneratedMessage.AbstractC3304 implements InterfaceC3582 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class C3299 extends GeneratedMessage.AbstractC3305 implements InterfaceC3583 {
         private int bitField0_;
         private Object edition_;
-        private C3362 enumvalueBuilder_;
+        private C3363 enumvalueBuilder_;
         private List<EnumValue> enumvalue_;
         private Object name_;
-        private C3362 optionsBuilder_;
+        private C3363 optionsBuilder_;
         private List<Option> options_;
-        private C3341 sourceContextBuilder_;
+        private C3342 sourceContextBuilder_;
         private SourceContext sourceContext_;
         private int syntax_;
 
-        private C3298() {
+        private C3299() {
             this.name_ = "";
             List list = Collections.EMPTY_LIST;
             this.enumvalue_ = list;
@@ -366,8 +366,8 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
                 r4.name_ = this.name_;
             }
             if ((i2 & 8) != 0) {
-                C3341 c3341 = this.sourceContextBuilder_;
-                r4.sourceContext_ = c3341 == null ? this.sourceContext_ : (SourceContext) c3341.m7397();
+                C3342 c3342 = this.sourceContextBuilder_;
+                r4.sourceContext_ = c3342 == null ? this.sourceContext_ : (SourceContext) c3342.m7384();
                 i = 1;
             } else {
                 i = 0;
@@ -382,19 +382,19 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         }
 
         private void buildPartialRepeatedFields(Enum r2) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 == null) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 == null) {
                 if ((this.bitField0_ & 2) != 0) {
                     this.enumvalue_ = Collections.unmodifiableList(this.enumvalue_);
                     this.bitField0_ &= -3;
                 }
                 r2.enumvalue_ = this.enumvalue_;
             } else {
-                r2.enumvalue_ = c3362.m7485();
+                r2.enumvalue_ = c3363.m7472();
             }
-            C3362 c33622 = this.optionsBuilder_;
-            if (c33622 != null) {
-                r2.options_ = c33622.m7485();
+            C3363 c33632 = this.optionsBuilder_;
+            if (c33632 != null) {
+                r2.options_ = c33632.m7472();
                 return;
             }
             if ((this.bitField0_ & 4) != 0) {
@@ -418,29 +418,29 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             }
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3700.f11501;
+        public static final C3663 getDescriptor() {
+            return AbstractC3701.f11506;
         }
 
-        private C3362 internalGetEnumvalueFieldBuilder() {
+        private C3363 internalGetEnumvalueFieldBuilder() {
             if (this.enumvalueBuilder_ == null) {
-                this.enumvalueBuilder_ = new C3362(this.enumvalue_, getParentForChildren(), isClean());
+                this.enumvalueBuilder_ = new C3363(this.enumvalue_, getParentForChildren(), isClean());
                 this.enumvalue_ = null;
             }
             return this.enumvalueBuilder_;
         }
 
-        private C3362 internalGetOptionsFieldBuilder() {
+        private C3363 internalGetOptionsFieldBuilder() {
             if (this.optionsBuilder_ == null) {
-                this.optionsBuilder_ = new C3362(this.options_, getParentForChildren(), isClean());
+                this.optionsBuilder_ = new C3363(this.options_, getParentForChildren(), isClean());
                 this.options_ = null;
             }
             return this.optionsBuilder_;
         }
 
-        private C3341 internalGetSourceContextFieldBuilder() {
+        private C3342 internalGetSourceContextFieldBuilder() {
             if (this.sourceContextBuilder_ == null) {
-                this.sourceContextBuilder_ = new C3341(getSourceContext(), getParentForChildren(), isClean());
+                this.sourceContextBuilder_ = new C3342(getSourceContext(), getParentForChildren(), isClean());
                 this.sourceContext_ = null;
             }
             return this.sourceContextBuilder_;
@@ -454,72 +454,72 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             }
         }
 
-        public C3298 addAllEnumvalue(Iterable<? extends EnumValue> iterable) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 != null) {
-                c3362.m7475(iterable);
+        public C3299 addAllEnumvalue(Iterable<? extends EnumValue> iterable) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 != null) {
+                c3363.m7462(iterable);
                 return this;
             }
             ensureEnumvalueIsMutable();
-            AbstractC3529.addAll((Iterable) iterable, (List) this.enumvalue_);
+            AbstractC3530.addAll((Iterable) iterable, (List) this.enumvalue_);
             onChanged();
             return this;
         }
 
-        public C3298 addAllOptions(Iterable<? extends Option> iterable) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 != null) {
-                c3362.m7475(iterable);
+        public C3299 addAllOptions(Iterable<? extends Option> iterable) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 != null) {
+                c3363.m7462(iterable);
                 return this;
             }
             ensureOptionsIsMutable();
-            AbstractC3529.addAll((Iterable) iterable, (List) this.options_);
+            AbstractC3530.addAll((Iterable) iterable, (List) this.options_);
             onChanged();
             return this;
         }
 
-        public C3298 addEnumvalue(EnumValue.C3299 c3299) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 != null) {
-                c3362.m7471(c3299.build());
+        public C3299 addEnumvalue(EnumValue.C3300 c3300) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 != null) {
+                c3363.m7458(c3300.build());
                 return this;
             }
             ensureEnumvalueIsMutable();
-            this.enumvalue_.add(c3299.build());
+            this.enumvalue_.add(c3300.build());
             onChanged();
             return this;
         }
 
-        public EnumValue.C3299 addEnumvalueBuilder() {
-            return (EnumValue.C3299) internalGetEnumvalueFieldBuilder().m7473(EnumValue.getDefaultInstance());
+        public EnumValue.C3300 addEnumvalueBuilder() {
+            return (EnumValue.C3300) internalGetEnumvalueFieldBuilder().m7460(EnumValue.getDefaultInstance());
         }
 
-        public C3298 addOptions(Option.C3315 c3315) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 != null) {
-                c3362.m7471(c3315.build());
+        public C3299 addOptions(Option.C3316 c3316) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 != null) {
+                c3363.m7458(c3316.build());
                 return this;
             }
             ensureOptionsIsMutable();
-            this.options_.add(c3315.build());
+            this.options_.add(c3316.build());
             onChanged();
             return this;
         }
 
-        public Option.C3315 addOptionsBuilder() {
-            return (Option.C3315) internalGetOptionsFieldBuilder().m7473(Option.getDefaultInstance());
+        public Option.C3316 addOptionsBuilder() {
+            return (Option.C3316) internalGetOptionsFieldBuilder().m7460(Option.getDefaultInstance());
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public Enum build() {
             Enum enumBuildPartial = buildPartial();
             if (enumBuildPartial.isInitialized()) {
                 return enumBuildPartial;
             }
-            throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) enumBuildPartial);
+            throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) enumBuildPartial);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public Enum buildPartial() {
             Enum r0 = new Enum(this, null);
             buildPartialRepeatedFields(r0);
@@ -530,32 +530,32 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return r0;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
         /* JADX INFO: renamed from: clear */
-        public C3298 mo7355clear() {
-            super.mo7355clear();
+        public C3299 mo7342clear() {
+            super.mo7342clear();
             this.bitField0_ = 0;
             this.name_ = "";
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 == null) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 == null) {
                 this.enumvalue_ = Collections.EMPTY_LIST;
             } else {
                 this.enumvalue_ = null;
-                c3362.m7484();
+                c3363.m7471();
             }
             this.bitField0_ &= -3;
-            C3362 c33622 = this.optionsBuilder_;
-            if (c33622 == null) {
+            C3363 c33632 = this.optionsBuilder_;
+            if (c33632 == null) {
                 this.options_ = Collections.EMPTY_LIST;
             } else {
                 this.options_ = null;
-                c33622.m7484();
+                c33632.m7471();
             }
             this.bitField0_ &= -5;
             this.sourceContext_ = null;
-            C3341 c3341 = this.sourceContextBuilder_;
-            if (c3341 != null) {
-                c3341.f10966 = null;
+            C3342 c3342 = this.sourceContextBuilder_;
+            if (c3342 != null) {
+                c3342.f10971 = null;
                 this.sourceContextBuilder_ = null;
             }
             this.syntax_ = 0;
@@ -563,17 +563,17 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 clearEdition() {
+        public C3299 clearEdition() {
             this.edition_ = Enum.getDefaultInstance().getEdition();
             this.bitField0_ &= -33;
             onChanged();
             return this;
         }
 
-        public C3298 clearEnumvalue() {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 != null) {
-                c3362.m7484();
+        public C3299 clearEnumvalue() {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 != null) {
+                c3363.m7471();
                 return this;
             }
             this.enumvalue_ = Collections.EMPTY_LIST;
@@ -582,17 +582,17 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 clearName() {
+        public C3299 clearName() {
             this.name_ = Enum.getDefaultInstance().getName();
             this.bitField0_ &= -2;
             onChanged();
             return this;
         }
 
-        public C3298 clearOptions() {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 != null) {
-                c3362.m7484();
+        public C3299 clearOptions() {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 != null) {
+                c3363.m7471();
                 return this;
             }
             this.options_ = Collections.EMPTY_LIST;
@@ -601,31 +601,31 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 clearSourceContext() {
+        public C3299 clearSourceContext() {
             this.bitField0_ &= -9;
             this.sourceContext_ = null;
-            C3341 c3341 = this.sourceContextBuilder_;
-            if (c3341 != null) {
-                c3341.f10966 = null;
+            C3342 c3342 = this.sourceContextBuilder_;
+            if (c3342 != null) {
+                c3342.f10971 = null;
                 this.sourceContextBuilder_ = null;
             }
             onChanged();
             return this;
         }
 
-        public C3298 clearSyntax() {
+        public C3299 clearSyntax() {
             this.bitField0_ &= -17;
             this.syntax_ = 0;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3700.f11501;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3701.f11506;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public String getEdition() {
             Object obj = this.edition_;
             if (obj instanceof String) {
@@ -636,7 +636,7 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return stringUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public ByteString getEditionBytes() {
             Object obj = this.edition_;
             if (!(obj instanceof String)) {
@@ -647,45 +647,45 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return byteStringCopyFromUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public EnumValue getEnumvalue(int i) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            return c3362 == null ? this.enumvalue_.get(i) : (EnumValue) c3362.m7479(i, false);
+            C3363 c3363 = this.enumvalueBuilder_;
+            return c3363 == null ? this.enumvalue_.get(i) : (EnumValue) c3363.m7466(i, false);
         }
 
-        public EnumValue.C3299 getEnumvalueBuilder(int i) {
-            return (EnumValue.C3299) internalGetEnumvalueFieldBuilder().m7486(i);
+        public EnumValue.C3300 getEnumvalueBuilder(int i) {
+            return (EnumValue.C3300) internalGetEnumvalueFieldBuilder().m7473(i);
         }
 
-        public List<EnumValue.C3299> getEnumvalueBuilderList() {
-            return internalGetEnumvalueFieldBuilder().m7487();
+        public List<EnumValue.C3300> getEnumvalueBuilderList() {
+            return internalGetEnumvalueFieldBuilder().m7474();
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public int getEnumvalueCount() {
-            C3362 c3362 = this.enumvalueBuilder_;
-            return c3362 == null ? this.enumvalue_.size() : c3362.f11007.size();
+            C3363 c3363 = this.enumvalueBuilder_;
+            return c3363 == null ? this.enumvalue_.size() : c3363.f11012.size();
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public List<EnumValue> getEnumvalueList() {
-            C3362 c3362 = this.enumvalueBuilder_;
-            return c3362 == null ? Collections.unmodifiableList(this.enumvalue_) : c3362.m7478();
+            C3363 c3363 = this.enumvalueBuilder_;
+            return c3363 == null ? Collections.unmodifiableList(this.enumvalue_) : c3363.m7465();
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
-        public InterfaceC3579 getEnumvalueOrBuilder(int i) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            return c3362 == null ? this.enumvalue_.get(i) : (InterfaceC3579) c3362.m7482(i);
+        @Override // com.google.protobuf.InterfaceC3583
+        public InterfaceC3580 getEnumvalueOrBuilder(int i) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            return c3363 == null ? this.enumvalue_.get(i) : (InterfaceC3580) c3363.m7469(i);
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
-        public List<? extends InterfaceC3579> getEnumvalueOrBuilderList() {
-            C3362 c3362 = this.enumvalueBuilder_;
-            return c3362 != null ? c3362.m7483() : Collections.unmodifiableList(this.enumvalue_);
+        @Override // com.google.protobuf.InterfaceC3583
+        public List<? extends InterfaceC3580> getEnumvalueOrBuilderList() {
+            C3363 c3363 = this.enumvalueBuilder_;
+            return c3363 != null ? c3363.m7470() : Collections.unmodifiableList(this.enumvalue_);
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public String getName() {
             Object obj = this.name_;
             if (obj instanceof String) {
@@ -696,7 +696,7 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return stringUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public ByteString getNameBytes() {
             Object obj = this.name_;
             if (!(obj instanceof String)) {
@@ -707,99 +707,99 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return byteStringCopyFromUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public Option getOptions(int i) {
-            C3362 c3362 = this.optionsBuilder_;
-            return c3362 == null ? this.options_.get(i) : (Option) c3362.m7479(i, false);
+            C3363 c3363 = this.optionsBuilder_;
+            return c3363 == null ? this.options_.get(i) : (Option) c3363.m7466(i, false);
         }
 
-        public Option.C3315 getOptionsBuilder(int i) {
-            return (Option.C3315) internalGetOptionsFieldBuilder().m7486(i);
+        public Option.C3316 getOptionsBuilder(int i) {
+            return (Option.C3316) internalGetOptionsFieldBuilder().m7473(i);
         }
 
-        public List<Option.C3315> getOptionsBuilderList() {
-            return internalGetOptionsFieldBuilder().m7487();
+        public List<Option.C3316> getOptionsBuilderList() {
+            return internalGetOptionsFieldBuilder().m7474();
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public int getOptionsCount() {
-            C3362 c3362 = this.optionsBuilder_;
-            return c3362 == null ? this.options_.size() : c3362.f11007.size();
+            C3363 c3363 = this.optionsBuilder_;
+            return c3363 == null ? this.options_.size() : c3363.f11012.size();
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public List<Option> getOptionsList() {
-            C3362 c3362 = this.optionsBuilder_;
-            return c3362 == null ? Collections.unmodifiableList(this.options_) : c3362.m7478();
+            C3363 c3363 = this.optionsBuilder_;
+            return c3363 == null ? Collections.unmodifiableList(this.options_) : c3363.m7465();
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
-        public InterfaceC3375 getOptionsOrBuilder(int i) {
-            C3362 c3362 = this.optionsBuilder_;
-            return c3362 == null ? this.options_.get(i) : (InterfaceC3375) c3362.m7482(i);
+        @Override // com.google.protobuf.InterfaceC3583
+        public InterfaceC3376 getOptionsOrBuilder(int i) {
+            C3363 c3363 = this.optionsBuilder_;
+            return c3363 == null ? this.options_.get(i) : (InterfaceC3376) c3363.m7469(i);
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
-        public List<? extends InterfaceC3375> getOptionsOrBuilderList() {
-            C3362 c3362 = this.optionsBuilder_;
-            return c3362 != null ? c3362.m7483() : Collections.unmodifiableList(this.options_);
+        @Override // com.google.protobuf.InterfaceC3583
+        public List<? extends InterfaceC3376> getOptionsOrBuilderList() {
+            C3363 c3363 = this.optionsBuilder_;
+            return c3363 != null ? c3363.m7470() : Collections.unmodifiableList(this.options_);
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public SourceContext getSourceContext() {
-            C3341 c3341 = this.sourceContextBuilder_;
-            if (c3341 != null) {
-                return (SourceContext) c3341.m7393();
+            C3342 c3342 = this.sourceContextBuilder_;
+            if (c3342 != null) {
+                return (SourceContext) c3342.m7380();
             }
             SourceContext sourceContext = this.sourceContext_;
             return sourceContext == null ? SourceContext.getDefaultInstance() : sourceContext;
         }
 
-        public SourceContext.C3316 getSourceContextBuilder() {
+        public SourceContext.C3317 getSourceContextBuilder() {
             this.bitField0_ |= 8;
             onChanged();
-            return (SourceContext.C3316) internalGetSourceContextFieldBuilder().m7394();
+            return (SourceContext.C3317) internalGetSourceContextFieldBuilder().m7381();
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
-        public InterfaceC3355 getSourceContextOrBuilder() {
-            C3341 c3341 = this.sourceContextBuilder_;
-            if (c3341 != null) {
-                return (InterfaceC3355) c3341.m7392();
+        @Override // com.google.protobuf.InterfaceC3583
+        public InterfaceC3356 getSourceContextOrBuilder() {
+            C3342 c3342 = this.sourceContextBuilder_;
+            if (c3342 != null) {
+                return (InterfaceC3356) c3342.m7379();
             }
             SourceContext sourceContext = this.sourceContext_;
             return sourceContext == null ? SourceContext.getDefaultInstance() : sourceContext;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public Syntax getSyntax() {
             Syntax syntaxForNumber = Syntax.forNumber(this.syntax_);
             return syntaxForNumber == null ? Syntax.UNRECOGNIZED : syntaxForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public int getSyntaxValue() {
             return this.syntax_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3582
+        @Override // com.google.protobuf.InterfaceC3583
         public boolean hasSourceContext() {
             return (this.bitField0_ & 8) != 0;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3700.f11500;
-            c3618.m7840(Enum.class, C3298.class);
-            return c3618;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3701.f11505;
+            c3619.m7827(Enum.class, C3299.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             return true;
         }
 
-        public C3298 mergeFrom(Enum r4) {
+        public C3299 mergeFrom(Enum r4) {
             if (r4 == Enum.getDefaultInstance()) {
                 return this;
             }
@@ -820,16 +820,16 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
                     onChanged();
                 }
             } else if (!r4.enumvalue_.isEmpty()) {
-                boolean zIsEmpty = this.enumvalueBuilder_.f11007.isEmpty();
-                C3362 c3362 = this.enumvalueBuilder_;
+                boolean zIsEmpty = this.enumvalueBuilder_.f11012.isEmpty();
+                C3363 c3363 = this.enumvalueBuilder_;
                 if (zIsEmpty) {
-                    c3362.f11008 = null;
+                    c3363.f11013 = null;
                     this.enumvalueBuilder_ = null;
                     this.enumvalue_ = r4.enumvalue_;
                     this.bitField0_ &= -3;
                     this.enumvalueBuilder_ = GeneratedMessage.alwaysUseFieldBuilders ? internalGetEnumvalueFieldBuilder() : null;
                 } else {
-                    c3362.m7475(r4.enumvalue_);
+                    c3363.m7462(r4.enumvalue_);
                 }
             }
             if (this.optionsBuilder_ == null) {
@@ -844,16 +844,16 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
                     onChanged();
                 }
             } else if (!r4.options_.isEmpty()) {
-                boolean zIsEmpty2 = this.optionsBuilder_.f11007.isEmpty();
-                C3362 c33622 = this.optionsBuilder_;
+                boolean zIsEmpty2 = this.optionsBuilder_.f11012.isEmpty();
+                C3363 c33632 = this.optionsBuilder_;
                 if (zIsEmpty2) {
-                    c33622.f11008 = null;
+                    c33632.f11013 = null;
                     this.optionsBuilder_ = null;
                     this.options_ = r4.options_;
                     this.bitField0_ &= -5;
                     this.optionsBuilder_ = GeneratedMessage.alwaysUseFieldBuilders ? internalGetOptionsFieldBuilder() : null;
                 } else {
-                    c33622.m7475(r4.options_);
+                    c33632.m7462(r4.options_);
                 }
             }
             if (r4.hasSourceContext()) {
@@ -872,11 +872,11 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 mergeSourceContext(SourceContext sourceContext) {
+        public C3299 mergeSourceContext(SourceContext sourceContext) {
             SourceContext sourceContext2;
-            C3341 c3341 = this.sourceContextBuilder_;
-            if (c3341 != null) {
-                c3341.m7399(sourceContext);
+            C3342 c3342 = this.sourceContextBuilder_;
+            if (c3342 != null) {
+                c3342.m7386(sourceContext);
             } else if ((this.bitField0_ & 8) == 0 || (sourceContext2 = this.sourceContext_) == null || sourceContext2 == SourceContext.getDefaultInstance()) {
                 this.sourceContext_ = sourceContext;
             } else {
@@ -889,10 +889,10 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 removeEnumvalue(int i) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 != null) {
-                c3362.m7477(i);
+        public C3299 removeEnumvalue(int i) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 != null) {
+                c3363.m7464(i);
                 return this;
             }
             ensureEnumvalueIsMutable();
@@ -901,10 +901,10 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 removeOptions(int i) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 != null) {
-                c3362.m7477(i);
+        public C3299 removeOptions(int i) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 != null) {
+                c3363.m7464(i);
                 return this;
             }
             ensureOptionsIsMutable();
@@ -913,7 +913,7 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 setEdition(String str) {
+        public C3299 setEdition(String str) {
             str.getClass();
             this.edition_ = str;
             this.bitField0_ |= 32;
@@ -921,28 +921,28 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 setEditionBytes(ByteString byteString) {
+        public C3299 setEditionBytes(ByteString byteString) {
             byteString.getClass();
-            AbstractC3528.checkByteStringIsUtf8(byteString);
+            AbstractC3529.checkByteStringIsUtf8(byteString);
             this.edition_ = byteString;
             this.bitField0_ |= 32;
             onChanged();
             return this;
         }
 
-        public C3298 setEnumvalue(int i, EnumValue.C3299 c3299) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 != null) {
-                c3362.m7476(i, c3299.build());
+        public C3299 setEnumvalue(int i, EnumValue.C3300 c3300) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 != null) {
+                c3363.m7463(i, c3300.build());
                 return this;
             }
             ensureEnumvalueIsMutable();
-            this.enumvalue_.set(i, c3299.build());
+            this.enumvalue_.set(i, c3300.build());
             onChanged();
             return this;
         }
 
-        public C3298 setName(String str) {
+        public C3299 setName(String str) {
             str.getClass();
             this.name_ = str;
             this.bitField0_ |= 1;
@@ -950,40 +950,40 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 setNameBytes(ByteString byteString) {
+        public C3299 setNameBytes(ByteString byteString) {
             byteString.getClass();
-            AbstractC3528.checkByteStringIsUtf8(byteString);
+            AbstractC3529.checkByteStringIsUtf8(byteString);
             this.name_ = byteString;
             this.bitField0_ |= 1;
             onChanged();
             return this;
         }
 
-        public C3298 setOptions(int i, Option.C3315 c3315) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 != null) {
-                c3362.m7476(i, c3315.build());
+        public C3299 setOptions(int i, Option.C3316 c3316) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 != null) {
+                c3363.m7463(i, c3316.build());
                 return this;
             }
             ensureOptionsIsMutable();
-            this.options_.set(i, c3315.build());
+            this.options_.set(i, c3316.build());
             onChanged();
             return this;
         }
 
-        public C3298 setSourceContext(SourceContext.C3316 c3316) {
-            C3341 c3341 = this.sourceContextBuilder_;
-            if (c3341 == null) {
-                this.sourceContext_ = c3316.build();
+        public C3299 setSourceContext(SourceContext.C3317 c3317) {
+            C3342 c3342 = this.sourceContextBuilder_;
+            if (c3342 == null) {
+                this.sourceContext_ = c3317.build();
             } else {
-                c3341.m7400(c3316.build());
+                c3342.m7387(c3317.build());
             }
             this.bitField0_ |= 8;
             onChanged();
             return this;
         }
 
-        public C3298 setSyntax(Syntax syntax) {
+        public C3299 setSyntax(Syntax syntax) {
             syntax.getClass();
             this.bitField0_ |= 16;
             this.syntax_ = syntax.getNumber();
@@ -991,36 +991,36 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             return this;
         }
 
-        public C3298 setSyntaxValue(int i) {
+        public C3299 setSyntaxValue(int i) {
             this.syntax_ = i;
             this.bitField0_ |= 16;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public Enum getDefaultInstanceForType() {
             return Enum.getDefaultInstance();
         }
 
-        public EnumValue.C3299 addEnumvalueBuilder(int i) {
-            return (EnumValue.C3299) internalGetEnumvalueFieldBuilder().m7474(i, EnumValue.getDefaultInstance());
+        public EnumValue.C3300 addEnumvalueBuilder(int i) {
+            return (EnumValue.C3300) internalGetEnumvalueFieldBuilder().m7461(i, EnumValue.getDefaultInstance());
         }
 
-        public Option.C3315 addOptionsBuilder(int i) {
-            return (Option.C3315) internalGetOptionsFieldBuilder().m7474(i, Option.getDefaultInstance());
+        public Option.C3316 addOptionsBuilder(int i) {
+            return (Option.C3316) internalGetOptionsFieldBuilder().m7461(i, Option.getDefaultInstance());
         }
 
-        public /* synthetic */ C3298(C3586 c3586) {
+        public /* synthetic */ C3299(C3587 c3587) {
             this();
         }
 
-        public /* synthetic */ C3298(InterfaceC3531 interfaceC3531, C3586 c3586) {
-            this(interfaceC3531);
+        public /* synthetic */ C3299(InterfaceC3532 interfaceC3532, C3587 c3587) {
+            this(interfaceC3532);
         }
 
-        private C3298(InterfaceC3531 interfaceC3531) {
-            super(interfaceC3531);
+        private C3299(InterfaceC3532 interfaceC3532) {
+            super(interfaceC3532);
             this.name_ = "";
             List list = Collections.EMPTY_LIST;
             this.enumvalue_ = list;
@@ -1030,171 +1030,171 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
             maybeForceBuilderInitialization();
         }
 
-        public C3298 addEnumvalue(int i, EnumValue enumValue) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 == null) {
+        public C3299 addEnumvalue(int i, EnumValue enumValue) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 == null) {
                 enumValue.getClass();
                 ensureEnumvalueIsMutable();
                 this.enumvalue_.add(i, enumValue);
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, enumValue);
+            c3363.m7459(i, enumValue);
             return this;
         }
 
-        public C3298 addOptions(int i, Option option) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 == null) {
+        public C3299 addOptions(int i, Option option) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 == null) {
                 option.getClass();
                 ensureOptionsIsMutable();
                 this.options_.add(i, option);
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, option);
+            c3363.m7459(i, option);
             return this;
         }
 
-        public C3298 setEnumvalue(int i, EnumValue enumValue) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 == null) {
+        public C3299 setEnumvalue(int i, EnumValue enumValue) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 == null) {
                 enumValue.getClass();
                 ensureEnumvalueIsMutable();
                 this.enumvalue_.set(i, enumValue);
                 onChanged();
                 return this;
             }
-            c3362.m7476(i, enumValue);
+            c3363.m7463(i, enumValue);
             return this;
         }
 
-        public C3298 setOptions(int i, Option option) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 == null) {
+        public C3299 setOptions(int i, Option option) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 == null) {
                 option.getClass();
                 ensureOptionsIsMutable();
                 this.options_.set(i, option);
                 onChanged();
                 return this;
             }
-            c3362.m7476(i, option);
+            c3363.m7463(i, option);
             return this;
         }
 
-        public C3298 setSourceContext(SourceContext sourceContext) {
-            C3341 c3341 = this.sourceContextBuilder_;
-            if (c3341 == null) {
+        public C3299 setSourceContext(SourceContext sourceContext) {
+            C3342 c3342 = this.sourceContextBuilder_;
+            if (c3342 == null) {
                 sourceContext.getClass();
                 this.sourceContext_ = sourceContext;
             } else {
-                c3341.m7400(sourceContext);
+                c3342.m7387(sourceContext);
             }
             this.bitField0_ |= 8;
             onChanged();
             return this;
         }
 
-        public C3298 addEnumvalue(EnumValue enumValue) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 == null) {
+        public C3299 addEnumvalue(EnumValue enumValue) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 == null) {
                 enumValue.getClass();
                 ensureEnumvalueIsMutable();
                 this.enumvalue_.add(enumValue);
                 onChanged();
                 return this;
             }
-            c3362.m7471(enumValue);
+            c3363.m7458(enumValue);
             return this;
         }
 
-        public C3298 addOptions(Option option) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 == null) {
+        public C3299 addOptions(Option option) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 == null) {
                 option.getClass();
                 ensureOptionsIsMutable();
                 this.options_.add(option);
                 onChanged();
                 return this;
             }
-            c3362.m7471(option);
+            c3363.m7458(option);
             return this;
         }
 
-        public C3298 addEnumvalue(int i, EnumValue.C3299 c3299) {
-            C3362 c3362 = this.enumvalueBuilder_;
-            if (c3362 == null) {
+        public C3299 addEnumvalue(int i, EnumValue.C3300 c3300) {
+            C3363 c3363 = this.enumvalueBuilder_;
+            if (c3363 == null) {
                 ensureEnumvalueIsMutable();
-                this.enumvalue_.add(i, c3299.build());
+                this.enumvalue_.add(i, c3300.build());
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, c3299.build());
+            c3363.m7459(i, c3300.build());
             return this;
         }
 
-        public C3298 addOptions(int i, Option.C3315 c3315) {
-            C3362 c3362 = this.optionsBuilder_;
-            if (c3362 == null) {
+        public C3299 addOptions(int i, Option.C3316 c3316) {
+            C3363 c3363 = this.optionsBuilder_;
+            if (c3363 == null) {
                 ensureOptionsIsMutable();
-                this.options_.add(i, c3315.build());
+                this.options_.add(i, c3316.build());
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, c3315.build());
+            c3363.m7459(i, c3316.build());
             return this;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-        public C3298 mergeFrom(InterfaceC3452 interfaceC3452) {
-            if (interfaceC3452 instanceof Enum) {
-                return mergeFrom((Enum) interfaceC3452);
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+        public C3299 mergeFrom(InterfaceC3453 interfaceC3453) {
+            if (interfaceC3453 instanceof Enum) {
+                return mergeFrom((Enum) interfaceC3453);
             }
-            super.mergeFrom(interfaceC3452);
+            super.mergeFrom(interfaceC3453);
             return this;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-        public C3298 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            c3696.getClass();
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+        public C3299 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            c3697.getClass();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iMo7718 = abstractC3473.mo7718();
-                        if (iMo7718 != 0) {
-                            if (iMo7718 == 10) {
-                                this.name_ = abstractC3473.mo7719();
+                        int iMo7705 = abstractC3474.mo7705();
+                        if (iMo7705 != 0) {
+                            if (iMo7705 == 10) {
+                                this.name_ = abstractC3474.mo7706();
                                 this.bitField0_ |= 1;
-                            } else if (iMo7718 == 18) {
-                                EnumValue enumValue = (EnumValue) abstractC3473.mo7728(EnumValue.parser(), c3696);
-                                C3362 c3362 = this.enumvalueBuilder_;
-                                if (c3362 == null) {
+                            } else if (iMo7705 == 18) {
+                                EnumValue enumValue = (EnumValue) abstractC3474.mo7715(EnumValue.parser(), c3697);
+                                C3363 c3363 = this.enumvalueBuilder_;
+                                if (c3363 == null) {
                                     ensureEnumvalueIsMutable();
                                     this.enumvalue_.add(enumValue);
                                 } else {
-                                    c3362.m7471(enumValue);
+                                    c3363.m7458(enumValue);
                                 }
-                            } else if (iMo7718 == 26) {
-                                Option option = (Option) abstractC3473.mo7728(Option.parser(), c3696);
-                                C3362 c33622 = this.optionsBuilder_;
-                                if (c33622 == null) {
+                            } else if (iMo7705 == 26) {
+                                Option option = (Option) abstractC3474.mo7715(Option.parser(), c3697);
+                                C3363 c33632 = this.optionsBuilder_;
+                                if (c33632 == null) {
                                     ensureOptionsIsMutable();
                                     this.options_.add(option);
                                 } else {
-                                    c33622.m7471(option);
+                                    c33632.m7458(option);
                                 }
-                            } else if (iMo7718 == 34) {
-                                abstractC3473.mo7729(internalGetSourceContextFieldBuilder().m7394(), c3696);
+                            } else if (iMo7705 == 34) {
+                                abstractC3474.mo7716(internalGetSourceContextFieldBuilder().m7381(), c3697);
                                 this.bitField0_ |= 8;
-                            } else if (iMo7718 == 40) {
-                                this.syntax_ = abstractC3473.mo7737();
+                            } else if (iMo7705 == 40) {
+                                this.syntax_ = abstractC3474.mo7724();
                                 this.bitField0_ |= 16;
-                            } else if (iMo7718 != 50) {
-                                if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                            } else if (iMo7705 != 50) {
+                                if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                                 }
                             } else {
-                                this.edition_ = abstractC3473.mo7719();
+                                this.edition_ = abstractC3474.mo7706();
                                 this.bitField0_ |= 32;
                             }
                         }
@@ -1212,46 +1212,46 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         }
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
     public Enum getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
     }
 
-    public static Enum parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-        return (Enum) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+    public static Enum parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+        return (Enum) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3298 newBuilderForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3299 newBuilderForType() {
         return newBuilder();
     }
 
-    public static C3298 newBuilder() {
+    public static C3299 newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
     }
 
-    public static Enum parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-        return (Enum) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+    public static Enum parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+        return (Enum) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
     }
 
     public static Enum parseFrom(ByteString byteString) {
-        return (Enum) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+        return (Enum) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
     }
 
-    public static Enum parseFrom(ByteString byteString, C3696 c3696) {
-        return (Enum) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+    public static Enum parseFrom(ByteString byteString, C3697 c3697) {
+        return (Enum) ((AbstractC3528) PARSER).m7754(byteString, c3697);
     }
 
     public static Enum parseFrom(byte[] bArr) {
-        return (Enum) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+        return (Enum) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
     }
 
-    public static Enum parseFrom(byte[] bArr, C3696 c3696) {
-        return (Enum) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+    public static Enum parseFrom(byte[] bArr, C3697 c3697) {
+        return (Enum) ((AbstractC3528) PARSER).m7752(bArr, c3697);
     }
 
-    private Enum(GeneratedMessage.AbstractC3304 abstractC3304) {
-        super(abstractC3304);
+    private Enum(GeneratedMessage.AbstractC3305 abstractC3305) {
+        super(abstractC3305);
         this.name_ = "";
         this.syntax_ = 0;
         this.edition_ = "";
@@ -1262,19 +1262,19 @@ public final class Enum extends GeneratedMessage implements InterfaceC3582 {
         return (Enum) GeneratedMessage.parseWithIOException(PARSER, inputStream);
     }
 
-    public static Enum parseFrom(InputStream inputStream, C3696 c3696) {
-        return (Enum) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+    public static Enum parseFrom(InputStream inputStream, C3697 c3697) {
+        return (Enum) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
     }
 
-    public /* synthetic */ Enum(GeneratedMessage.AbstractC3304 abstractC3304, C3586 c3586) {
-        this(abstractC3304);
+    public /* synthetic */ Enum(GeneratedMessage.AbstractC3305 abstractC3305, C3587 c3587) {
+        this(abstractC3305);
     }
 
-    public static Enum parseFrom(AbstractC3473 abstractC3473) {
-        return (Enum) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+    public static Enum parseFrom(AbstractC3474 abstractC3474) {
+        return (Enum) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
     }
 
-    public static Enum parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-        return (Enum) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+    public static Enum parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+        return (Enum) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
     }
 }

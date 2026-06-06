@@ -1,9 +1,9 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class CstInsn extends Insn {
     private final Constant cst;
@@ -13,7 +13,7 @@ public abstract class CstInsn extends Insn {
         if (constant != null) {
             this.cst = constant;
         } else {
-            C2632.m5298("cst == null");
+            C2633.m5343("cst == null");
             throw null;
         }
     }

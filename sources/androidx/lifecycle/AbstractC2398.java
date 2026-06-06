@@ -1,12 +1,12 @@
 package androidx.lifecycle;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class AbstractC2398 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f7037;
+    public static final /* synthetic */ int[] f7038;
 
     static {
         int[] iArr = new int[Lifecycle$State.values().length];
@@ -30,6 +30,6 @@ public abstract /* synthetic */ class AbstractC2398 {
             iArr[Lifecycle$State.INITIALIZED.ordinal()] = 5;
         } catch (NoSuchFieldError unused5) {
         }
-        f7037 = iArr;
+        f7038 = iArr;
     }
 }

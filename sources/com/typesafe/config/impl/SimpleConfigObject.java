@@ -1,7 +1,7 @@
 package com.typesafe.config.impl;
 
 import androidx.appcompat.app.C0108;
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import com.typesafe.config.ConfigException;
 import java.io.Serializable;
 import java.math.BigInteger;
@@ -17,26 +17,26 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import p250.C8167;
-import p250.InterfaceC8160;
+import p250.C8168;
 import p250.InterfaceC8161;
 import p250.InterfaceC8162;
-import p250.InterfaceC8166;
+import p250.InterfaceC8163;
+import p250.InterfaceC8167;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class SimpleConfigObject extends AbstractC3845 implements Serializable {
+final class SimpleConfigObject extends AbstractC3846 implements Serializable {
     private static final String EMPTY_NAME = "empty config";
-    private static final SimpleConfigObject emptyInstance = empty(C3837.m8219(EMPTY_NAME));
+    private static final SimpleConfigObject emptyInstance = empty(C3838.m8206(EMPTY_NAME));
     private static final long serialVersionUID = 2;
     private final boolean ignoresFallbacks;
     private final boolean resolved;
-    private final Map<String, AbstractC3842> value;
+    private final Map<String, AbstractC3843> value;
 
-    public SimpleConfigObject(InterfaceC8160 interfaceC8160, Map<String, AbstractC3842> map, ResolveStatus resolveStatus, boolean z) {
-        super(interfaceC8160);
+    public SimpleConfigObject(InterfaceC8161 interfaceC8161, Map<String, AbstractC3843> map, ResolveStatus resolveStatus, boolean z) {
+        super(interfaceC8161);
         if (map == null) {
-            C2941.m6350("creating config object with null map");
+            C2942.m6408("creating config object with null map");
             throw null;
         }
         this.value = map;
@@ -45,19 +45,19 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         if (resolveStatus == ResolveStatus.fromValues(map.values())) {
             return;
         }
-        C2941.m6337(this, "Wrong resolved status on ");
+        C2942.m6395(this, "Wrong resolved status on ");
         throw null;
     }
 
-    public static final SimpleConfigObject empty(InterfaceC8160 interfaceC8160) {
-        return interfaceC8160 == null ? empty() : new SimpleConfigObject(interfaceC8160, Collections.EMPTY_MAP);
+    public static final SimpleConfigObject empty(InterfaceC8161 interfaceC8161) {
+        return interfaceC8161 == null ? empty() : new SimpleConfigObject(interfaceC8161, Collections.EMPTY_MAP);
     }
 
-    public static final SimpleConfigObject emptyMissing(InterfaceC8160 interfaceC8160) {
-        return new SimpleConfigObject(C3837.m8219(((C3837) interfaceC8160).m8223() + " (not found)"), Collections.EMPTY_MAP);
+    public static final SimpleConfigObject emptyMissing(InterfaceC8161 interfaceC8161) {
+        return new SimpleConfigObject(C3838.m8206(((C3838) interfaceC8161).m8210() + " (not found)"), Collections.EMPTY_MAP);
     }
 
-    private static boolean mapEquals(Map<String, InterfaceC8166> map, Map<String, InterfaceC8166> map2) {
+    private static boolean mapEquals(Map<String, InterfaceC8167> map, Map<String, InterfaceC8167> map2) {
         if (map == map2) {
             return true;
         }
@@ -73,7 +73,7 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         return true;
     }
 
-    private static int mapHash(Map<String, InterfaceC8166> map) {
+    private static int mapHash(Map<String, InterfaceC8167> map) {
         ArrayList arrayList = new ArrayList();
         arrayList.addAll(map.keySet());
         Collections.sort(arrayList);
@@ -85,9 +85,9 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         return ((arrayList.hashCode() + 41) * 41) + iHashCode;
     }
 
-    private SimpleConfigObject modify(AbstractC3843 abstractC3843) {
+    private SimpleConfigObject modify(AbstractC3844 abstractC3844) {
         try {
-            return modifyMayThrow(abstractC3843);
+            return modifyMayThrow(abstractC3844);
         } catch (RuntimeException e) {
             throw e;
         } catch (Exception e2) {
@@ -95,16 +95,16 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         }
     }
 
-    private SimpleConfigObject modifyMayThrow(InterfaceC3844 interfaceC3844) {
+    private SimpleConfigObject modifyMayThrow(InterfaceC3845 interfaceC3845) {
         HashMap map = null;
         for (String str : keySet()) {
-            AbstractC3842 abstractC3842 = this.value.get(str);
-            AbstractC3842 abstractC3842Mo291 = interfaceC3844.mo291(abstractC3842, str);
-            if (abstractC3842Mo291 != abstractC3842) {
+            AbstractC3843 abstractC3843 = this.value.get(str);
+            AbstractC3843 abstractC3843Mo300 = interfaceC3845.mo300(abstractC3843, str);
+            if (abstractC3843Mo300 != abstractC3843) {
                 if (map == null) {
                     map = new HashMap();
                 }
-                map.put(str, abstractC3842Mo291);
+                map.put(str, abstractC3843Mo300);
             }
         }
         if (map == null) {
@@ -114,17 +114,17 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         boolean z = false;
         for (String str2 : keySet()) {
             if (map.containsKey(str2)) {
-                AbstractC3842 abstractC38422 = (AbstractC3842) map.get(str2);
-                if (abstractC38422 != null) {
-                    map2.put(str2, abstractC38422);
-                    if (abstractC38422.resolveStatus() == ResolveStatus.UNRESOLVED) {
+                AbstractC3843 abstractC38432 = (AbstractC3843) map.get(str2);
+                if (abstractC38432 != null) {
+                    map2.put(str2, abstractC38432);
+                    if (abstractC38432.resolveStatus() == ResolveStatus.UNRESOLVED) {
                         z = true;
                     }
                 }
             } else {
-                AbstractC3842 abstractC38423 = this.value.get(str2);
-                map2.put(str2, abstractC38423);
-                if (abstractC38423.resolveStatus() == ResolveStatus.UNRESOLVED) {
+                AbstractC3843 abstractC38433 = this.value.get(str2);
+                map2.put(str2, abstractC38433);
+                if (abstractC38433.resolveStatus() == ResolveStatus.UNRESOLVED) {
                     z = true;
                 }
             }
@@ -132,22 +132,22 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         return new SimpleConfigObject(origin(), map2, z ? ResolveStatus.UNRESOLVED : ResolveStatus.RESOLVED, ignoresFallbacks());
     }
 
-    private SimpleConfigObject newCopy(ResolveStatus resolveStatus, InterfaceC8160 interfaceC8160, boolean z) {
-        return new SimpleConfigObject(interfaceC8160, this.value, resolveStatus, z);
+    private SimpleConfigObject newCopy(ResolveStatus resolveStatus, InterfaceC8161 interfaceC8161, boolean z) {
+        return new SimpleConfigObject(interfaceC8161, this.value, resolveStatus, z);
     }
 
     private Object writeReplace() {
         return new SerializedConfigValue(this);
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3845
-    public AbstractC3842 attemptPeekWithPartialResolve(String str) {
+    @Override // com.typesafe.config.impl.AbstractC3846
+    public AbstractC3843 attemptPeekWithPartialResolve(String str) {
         return this.value.get(str);
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public boolean canEqual(Object obj) {
-        return obj instanceof InterfaceC8161;
+        return obj instanceof InterfaceC8162;
     }
 
     @Override // java.util.Map
@@ -161,46 +161,46 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
     }
 
     @Override // java.util.Map
-    public Set<Map.Entry<String, InterfaceC8166>> entrySet() {
+    public Set<Map.Entry<String, InterfaceC8167>> entrySet() {
         HashSet hashSet = new HashSet();
-        for (Map.Entry<String, AbstractC3842> entry : this.value.entrySet()) {
+        for (Map.Entry<String, AbstractC3843> entry : this.value.entrySet()) {
             hashSet.add(new AbstractMap.SimpleImmutableEntry(entry.getKey(), entry.getValue()));
         }
         return hashSet;
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public boolean equals(Object obj) {
-        return (obj instanceof InterfaceC8161) && canEqual(obj) && mapEquals(this, (InterfaceC8161) obj);
+        return (obj instanceof InterfaceC8162) && canEqual(obj) && mapEquals(this, (InterfaceC8162) obj);
     }
 
     @Override // java.util.Map
-    public AbstractC3842 get(Object obj) {
+    public AbstractC3843 get(Object obj) {
         return this.value.get(obj);
     }
 
-    @Override // com.typesafe.config.impl.InterfaceC3860
-    public boolean hasDescendant(AbstractC3842 abstractC3842) {
-        Iterator<AbstractC3842> it = this.value.values().iterator();
+    @Override // com.typesafe.config.impl.InterfaceC3861
+    public boolean hasDescendant(AbstractC3843 abstractC3843) {
+        Iterator<AbstractC3843> it = this.value.values().iterator();
         while (it.hasNext()) {
-            if (it.next() == abstractC3842) {
+            if (it.next() == abstractC3843) {
                 return true;
             }
         }
-        for (InterfaceC8162 interfaceC8162 : this.value.values()) {
-            if ((interfaceC8162 instanceof InterfaceC3860) && ((InterfaceC3860) interfaceC8162).hasDescendant(abstractC3842)) {
+        for (InterfaceC8163 interfaceC8163 : this.value.values()) {
+            if ((interfaceC8163 instanceof InterfaceC3861) && ((InterfaceC3861) interfaceC8163).hasDescendant(abstractC3843)) {
                 return true;
             }
         }
         return false;
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public int hashCode() {
         return mapHash(this);
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public boolean ignoresFallbacks() {
         return this.ignoresFallbacks;
     }
@@ -215,14 +215,14 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         return this.value.keySet();
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
-    public SimpleConfigObject mergedWithObject(AbstractC3845 abstractC3845) {
+    @Override // com.typesafe.config.impl.AbstractC3843
+    public SimpleConfigObject mergedWithObject(AbstractC3846 abstractC3846) {
         requireNotIgnoringFallbacks();
-        if (!(abstractC3845 instanceof SimpleConfigObject)) {
-            C2941.m6350("should not be reached (merging non-SimpleConfigObject)");
+        if (!(abstractC3846 instanceof SimpleConfigObject)) {
+            C2942.m6408("should not be reached (merging non-SimpleConfigObject)");
             return null;
         }
-        SimpleConfigObject simpleConfigObject = (SimpleConfigObject) abstractC3845;
+        SimpleConfigObject simpleConfigObject = (SimpleConfigObject) abstractC3846;
         HashMap map = new HashMap();
         HashSet<String> hashSet = new HashSet();
         hashSet.addAll(keySet());
@@ -230,38 +230,38 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         boolean z = true;
         boolean z2 = false;
         for (String str : hashSet) {
-            AbstractC3842 abstractC3842 = this.value.get(str);
-            AbstractC3842 abstractC3842Mo8232withFallback = simpleConfigObject.value.get(str);
-            if (abstractC3842 != null) {
-                abstractC3842Mo8232withFallback = abstractC3842Mo8232withFallback == null ? abstractC3842 : abstractC3842.mo8233withFallback((InterfaceC8162) abstractC3842Mo8232withFallback);
+            AbstractC3843 abstractC3843 = this.value.get(str);
+            AbstractC3843 abstractC3843Mo8219withFallback = simpleConfigObject.value.get(str);
+            if (abstractC3843 != null) {
+                abstractC3843Mo8219withFallback = abstractC3843Mo8219withFallback == null ? abstractC3843 : abstractC3843.mo8220withFallback((InterfaceC8163) abstractC3843Mo8219withFallback);
             }
-            map.put(str, abstractC3842Mo8232withFallback);
-            if (abstractC3842 != abstractC3842Mo8232withFallback) {
+            map.put(str, abstractC3843Mo8219withFallback);
+            if (abstractC3843 != abstractC3843Mo8219withFallback) {
                 z2 = true;
             }
-            if (abstractC3842Mo8232withFallback.resolveStatus() == ResolveStatus.UNRESOLVED) {
+            if (abstractC3843Mo8219withFallback.resolveStatus() == ResolveStatus.UNRESOLVED) {
                 z = false;
             }
         }
         ResolveStatus resolveStatusFromBoolean = ResolveStatus.fromBoolean(z);
         boolean zIgnoresFallbacks = simpleConfigObject.ignoresFallbacks();
-        return z2 ? new SimpleConfigObject(AbstractC3845.mergeOrigins(this, simpleConfigObject), map, resolveStatusFromBoolean, zIgnoresFallbacks) : (resolveStatusFromBoolean == resolveStatus() && zIgnoresFallbacks == ignoresFallbacks()) ? this : newCopy(resolveStatusFromBoolean, origin(), zIgnoresFallbacks);
+        return z2 ? new SimpleConfigObject(AbstractC3846.mergeOrigins(this, simpleConfigObject), map, resolveStatusFromBoolean, zIgnoresFallbacks) : (resolveStatusFromBoolean == resolveStatus() && zIgnoresFallbacks == ignoresFallbacks()) ? this : newCopy(resolveStatusFromBoolean, origin(), zIgnoresFallbacks);
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
-    public SimpleConfigObject relativized(C3857 c3857) {
-        return modify(new C3839(c3857));
+    @Override // com.typesafe.config.impl.AbstractC3843
+    public SimpleConfigObject relativized(C3858 c3858) {
+        return modify(new C3840(c3858));
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
-    public void render(StringBuilder sb, int i, boolean z, C8167 c8167) {
+    @Override // com.typesafe.config.impl.AbstractC3843
+    public void render(StringBuilder sb, int i, boolean z, C8168 c8168) {
         char c;
         if (isEmpty()) {
             sb.append("{}");
             c = '\n';
         } else {
-            c8167.getClass();
-            boolean z2 = c8167.f22503;
+            c8168.getClass();
+            boolean z2 = c8168.f22501;
             int i2 = i + 1;
             sb.append("{");
             if (z2) {
@@ -271,15 +271,15 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
             Arrays.sort(strArr, new RenderComparator(null));
             int i3 = 0;
             for (String str : strArr) {
-                AbstractC3842 abstractC3842 = this.value.get(str);
-                if (c8167.f22505) {
-                    String[] strArrSplit = abstractC3842.origin().m8223().split("\n");
+                AbstractC3843 abstractC3843 = this.value.get(str);
+                if (c8168.f22503) {
+                    String[] strArrSplit = abstractC3843.origin().m8210().split("\n");
                     int length = strArrSplit.length;
                     int i4 = 0;
                     while (i4 < length) {
                         String str2 = strArrSplit[i4];
-                        AbstractC3842.indent(sb, i2, c8167);
-                        AbstractC3842 abstractC38422 = abstractC3842;
+                        AbstractC3843.indent(sb, i2, c8168);
+                        AbstractC3843 abstractC38432 = abstractC3843;
                         sb.append('#');
                         if (!str2.isEmpty()) {
                             sb.append(' ');
@@ -287,14 +287,14 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
                         sb.append(str2);
                         sb.append("\n");
                         i4++;
-                        abstractC3842 = abstractC38422;
+                        abstractC3843 = abstractC38432;
                     }
                 }
-                AbstractC3842 abstractC38423 = abstractC3842;
-                if (c8167.f22504) {
-                    List list = abstractC38423.origin().f12055;
+                AbstractC3843 abstractC38433 = abstractC3843;
+                if (c8168.f22502) {
+                    List list = abstractC38433.origin().f12060;
                     for (String str3 : list != null ? Collections.unmodifiableList(list) : Collections.EMPTY_LIST) {
-                        AbstractC3842.indent(sb, i2, c8167);
+                        AbstractC3843.indent(sb, i2, c8168);
                         sb.append("#");
                         if (!str3.startsWith(" ")) {
                             sb.append(' ');
@@ -303,8 +303,8 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
                         sb.append("\n");
                     }
                 }
-                AbstractC3842.indent(sb, i2, c8167);
-                abstractC38423.render(sb, i2, false, str, c8167);
+                AbstractC3843.indent(sb, i2, c8168);
+                abstractC38433.render(sb, i2, false, str, c8168);
                 if (z2) {
                     sb.append(",");
                     sb.append('\n');
@@ -318,48 +318,48 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
             c = '\n';
             if (z2) {
                 sb.append('\n');
-                AbstractC3842.indent(sb, i, c8167);
+                AbstractC3843.indent(sb, i, c8168);
             }
             sb.append("}");
         }
-        if (z && c8167.f22503) {
+        if (z && c8168.f22501) {
             sb.append(c);
         }
     }
 
-    @Override // com.typesafe.config.impl.InterfaceC3860
-    public SimpleConfigObject replaceChild(AbstractC3842 abstractC3842, AbstractC3842 abstractC38422) {
+    @Override // com.typesafe.config.impl.InterfaceC3861
+    public SimpleConfigObject replaceChild(AbstractC3843 abstractC3843, AbstractC3843 abstractC38432) {
         HashMap map = new HashMap(this.value);
         for (Map.Entry entry : map.entrySet()) {
-            if (entry.getValue() == abstractC3842) {
-                if (abstractC38422 != null) {
-                    entry.setValue(abstractC38422);
+            if (entry.getValue() == abstractC3843) {
+                if (abstractC38432 != null) {
+                    entry.setValue(abstractC38432);
                 } else {
                     map.remove(entry.getKey());
                 }
                 return new SimpleConfigObject(origin(), map, ResolveStatus.fromValues(map.values()), this.ignoresFallbacks);
             }
         }
-        C2941.m6341("SimpleConfigObject.replaceChild did not find ", abstractC3842, " in ", this);
+        C2942.m6399("SimpleConfigObject.replaceChild did not find ", abstractC3843, " in ", this);
         return null;
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public ResolveStatus resolveStatus() {
         return ResolveStatus.fromBoolean(this.resolved);
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
-    public C3851 resolveSubstitutions(C3846 c3846, C3848 c3848) throws AbstractConfigValue$NotPossibleToResolve {
+    @Override // com.typesafe.config.impl.AbstractC3843
+    public C3852 resolveSubstitutions(C3847 c3847, C3849 c3849) throws AbstractConfigValue$NotPossibleToResolve {
         if (resolveStatus() == ResolveStatus.RESOLVED) {
-            return new C3851(c3846, this);
+            return new C3852(c3847, this);
         }
         try {
-            C0108 c0108 = new C0108(c3846, c3848.m8241(this));
+            C0108 c0108 = new C0108(c3847, c3849.m8228(this));
             SimpleConfigObject simpleConfigObjectModifyMayThrow = modifyMayThrow(c0108);
-            C3851 c3851 = new C3851((C3846) c0108.f320, simpleConfigObjectModifyMayThrow);
-            if (simpleConfigObjectModifyMayThrow instanceof AbstractC3845) {
-                return c3851;
+            C3852 c3852 = new C3852((C3847) c0108.f320, simpleConfigObjectModifyMayThrow);
+            if (simpleConfigObjectModifyMayThrow instanceof AbstractC3846) {
+                return c3852;
             }
             throw new ConfigException.BugOrBroken("Expecting a resolve result to be an object, but it was " + simpleConfigObjectModifyMayThrow);
         } catch (AbstractConfigValue$NotPossibleToResolve e) {
@@ -376,85 +376,85 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         return this.value.size();
     }
 
-    @Override // p250.InterfaceC8166
+    @Override // p250.InterfaceC8167
     public Map<String, Object> unwrapped() {
         HashMap map = new HashMap();
-        for (Map.Entry<String, AbstractC3842> entry : this.value.entrySet()) {
+        for (Map.Entry<String, AbstractC3843> entry : this.value.entrySet()) {
             map.put(entry.getKey(), entry.getValue().unwrapped());
         }
         return map;
     }
 
     @Override // java.util.Map
-    public Collection<InterfaceC8166> values() {
+    public Collection<InterfaceC8167> values() {
         return new HashSet(this.value.values());
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3842
+    @Override // com.typesafe.config.impl.AbstractC3843
     public SimpleConfigObject withFallbacksIgnored() {
         return this.ignoresFallbacks ? this : newCopy(resolveStatus(), origin(), true);
     }
 
     /* JADX INFO: renamed from: withOnlyKey, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-    public SimpleConfigObject m8203withOnlyKey(String str) {
-        return withOnlyPath(new C3857(str, null));
+    public SimpleConfigObject m8190withOnlyKey(String str) {
+        return withOnlyPath(new C3858(str, null));
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3845
-    public SimpleConfigObject withOnlyPath(C3857 c3857) {
-        SimpleConfigObject simpleConfigObjectWithOnlyPathOrNull = withOnlyPathOrNull(c3857);
+    @Override // com.typesafe.config.impl.AbstractC3846
+    public SimpleConfigObject withOnlyPath(C3858 c3858) {
+        SimpleConfigObject simpleConfigObjectWithOnlyPathOrNull = withOnlyPathOrNull(c3858);
         return simpleConfigObjectWithOnlyPathOrNull == null ? new SimpleConfigObject(origin(), Collections.EMPTY_MAP, ResolveStatus.RESOLVED, this.ignoresFallbacks) : simpleConfigObjectWithOnlyPathOrNull;
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3845
-    public SimpleConfigObject withOnlyPathOrNull(C3857 c3857) {
-        String str = c3857.f12081;
-        C3857 c38572 = c3857.f12080;
-        AbstractC3842 abstractC3842WithOnlyPathOrNull = this.value.get(str);
-        if (c38572 != null) {
-            abstractC3842WithOnlyPathOrNull = (abstractC3842WithOnlyPathOrNull == null || !(abstractC3842WithOnlyPathOrNull instanceof AbstractC3845)) ? null : ((AbstractC3845) abstractC3842WithOnlyPathOrNull).withOnlyPathOrNull(c38572);
+    @Override // com.typesafe.config.impl.AbstractC3846
+    public SimpleConfigObject withOnlyPathOrNull(C3858 c3858) {
+        String str = c3858.f12086;
+        C3858 c38582 = c3858.f12085;
+        AbstractC3843 abstractC3843WithOnlyPathOrNull = this.value.get(str);
+        if (c38582 != null) {
+            abstractC3843WithOnlyPathOrNull = (abstractC3843WithOnlyPathOrNull == null || !(abstractC3843WithOnlyPathOrNull instanceof AbstractC3846)) ? null : ((AbstractC3846) abstractC3843WithOnlyPathOrNull).withOnlyPathOrNull(c38582);
         }
-        if (abstractC3842WithOnlyPathOrNull == null) {
+        if (abstractC3843WithOnlyPathOrNull == null) {
             return null;
         }
-        return new SimpleConfigObject(origin(), Collections.singletonMap(str, abstractC3842WithOnlyPathOrNull), abstractC3842WithOnlyPathOrNull.resolveStatus(), this.ignoresFallbacks);
+        return new SimpleConfigObject(origin(), Collections.singletonMap(str, abstractC3843WithOnlyPathOrNull), abstractC3843WithOnlyPathOrNull.resolveStatus(), this.ignoresFallbacks);
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3845
-    public SimpleConfigObject withValue(C3857 c3857, InterfaceC8166 interfaceC8166) {
-        String str = c3857.f12081;
-        C3857 c38572 = c3857.f12080;
-        if (c38572 == null) {
-            return m8205withValue(str, interfaceC8166);
+    @Override // com.typesafe.config.impl.AbstractC3846
+    public SimpleConfigObject withValue(C3858 c3858, InterfaceC8167 interfaceC8167) {
+        String str = c3858.f12086;
+        C3858 c38582 = c3858.f12085;
+        if (c38582 == null) {
+            return m8192withValue(str, interfaceC8167);
         }
-        AbstractC3842 abstractC3842 = this.value.get(str);
-        if (abstractC3842 != null && (abstractC3842 instanceof AbstractC3845)) {
-            return m8205withValue(str, (InterfaceC8166) ((AbstractC3845) abstractC3842).withValue(c38572, interfaceC8166));
+        AbstractC3843 abstractC3843 = this.value.get(str);
+        if (abstractC3843 != null && (abstractC3843 instanceof AbstractC3846)) {
+            return m8192withValue(str, (InterfaceC8167) ((AbstractC3846) abstractC3843).withValue(c38582, interfaceC8167));
         }
-        return m8205withValue(str, (InterfaceC8166) ((AbstractC3842) interfaceC8166).atPath(C3837.m8219("withValue(" + c38572.m8249() + ")"), c38572).root());
+        return m8192withValue(str, (InterfaceC8167) ((AbstractC3843) interfaceC8167).atPath(C3838.m8206("withValue(" + c38582.m8236() + ")"), c38582).root());
     }
 
     /* JADX INFO: renamed from: withoutKey, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-    public SimpleConfigObject m8207withoutKey(String str) {
-        return withoutPath(new C3857(str, null));
+    public SimpleConfigObject m8194withoutKey(String str) {
+        return withoutPath(new C3858(str, null));
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3845
-    public SimpleConfigObject withoutPath(C3857 c3857) {
-        String str = c3857.f12081;
-        C3857 c38572 = c3857.f12080;
-        AbstractC3842 abstractC3842 = this.value.get(str);
-        if (abstractC3842 != null && c38572 != null && (abstractC3842 instanceof AbstractC3845)) {
-            AbstractC3845 abstractC3845WithoutPath = ((AbstractC3845) abstractC3842).withoutPath(c38572);
+    @Override // com.typesafe.config.impl.AbstractC3846
+    public SimpleConfigObject withoutPath(C3858 c3858) {
+        String str = c3858.f12086;
+        C3858 c38582 = c3858.f12085;
+        AbstractC3843 abstractC3843 = this.value.get(str);
+        if (abstractC3843 != null && c38582 != null && (abstractC3843 instanceof AbstractC3846)) {
+            AbstractC3846 abstractC3846WithoutPath = ((AbstractC3846) abstractC3843).withoutPath(c38582);
             HashMap map = new HashMap(this.value);
-            map.put(str, abstractC3845WithoutPath);
+            map.put(str, abstractC3846WithoutPath);
             return new SimpleConfigObject(origin(), map, ResolveStatus.fromValues(map.values()), this.ignoresFallbacks);
         }
-        if (c38572 != null || abstractC3842 == null) {
+        if (c38582 != null || abstractC3843 == null) {
             return this;
         }
         HashMap map2 = new HashMap(this.value.size() - 1);
-        for (Map.Entry<String, AbstractC3842> entry : this.value.entrySet()) {
+        for (Map.Entry<String, AbstractC3843> entry : this.value.entrySet()) {
             if (!entry.getKey().equals(str)) {
                 map2.put(entry.getKey(), entry.getValue());
             }
@@ -462,7 +462,7 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
         return new SimpleConfigObject(origin(), map2, ResolveStatus.fromValues(map2.values()), this.ignoresFallbacks);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class RenderComparator implements Comparator<String>, Serializable {
         private static final long serialVersionUID = 1;
 
@@ -498,38 +498,38 @@ final class SimpleConfigObject extends AbstractC3845 implements Serializable {
             return str.compareTo(str2);
         }
 
-        public /* synthetic */ RenderComparator(C3839 c3839) {
+        public /* synthetic */ RenderComparator(C3840 c3840) {
             this();
         }
     }
 
-    @Override // com.typesafe.config.impl.AbstractC3845
-    public SimpleConfigObject newCopy(ResolveStatus resolveStatus, InterfaceC8160 interfaceC8160) {
-        return newCopy(resolveStatus, interfaceC8160, this.ignoresFallbacks);
+    @Override // com.typesafe.config.impl.AbstractC3846
+    public SimpleConfigObject newCopy(ResolveStatus resolveStatus, InterfaceC8161 interfaceC8161) {
+        return newCopy(resolveStatus, interfaceC8161, this.ignoresFallbacks);
     }
 
     public static final SimpleConfigObject empty() {
         return emptyInstance;
     }
 
-    public SimpleConfigObject(InterfaceC8160 interfaceC8160, Map<String, AbstractC3842> map) {
-        this(interfaceC8160, map, ResolveStatus.fromValues(map.values()), false);
+    public SimpleConfigObject(InterfaceC8161 interfaceC8161, Map<String, AbstractC3843> map) {
+        this(interfaceC8161, map, ResolveStatus.fromValues(map.values()), false);
     }
 
     /* JADX INFO: renamed from: withValue, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-    public SimpleConfigObject m8205withValue(String str, InterfaceC8166 interfaceC8166) {
+    public SimpleConfigObject m8192withValue(String str, InterfaceC8167 interfaceC8167) {
         Map mapSingletonMap;
-        if (interfaceC8166 != null) {
+        if (interfaceC8167 != null) {
             if (this.value.isEmpty()) {
-                mapSingletonMap = Collections.singletonMap(str, (AbstractC3842) interfaceC8166);
+                mapSingletonMap = Collections.singletonMap(str, (AbstractC3843) interfaceC8167);
             } else {
                 HashMap map = new HashMap(this.value);
-                map.put(str, (AbstractC3842) interfaceC8166);
+                map.put(str, (AbstractC3843) interfaceC8167);
                 mapSingletonMap = map;
             }
             return new SimpleConfigObject(origin(), mapSingletonMap, ResolveStatus.fromValues(mapSingletonMap.values()), this.ignoresFallbacks);
         }
-        C2941.m6350("Trying to store null ConfigValue in a ConfigObject");
+        C2942.m6408("Trying to store null ConfigValue in a ConfigObject");
         return null;
     }
 }

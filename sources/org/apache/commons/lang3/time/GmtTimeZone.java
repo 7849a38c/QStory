@@ -5,10 +5,10 @@ import androidx.profileinstaller.AbstractC2442;
 import java.util.Date;
 import java.util.Objects;
 import java.util.TimeZone;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class GmtTimeZone extends TimeZone {
     private static final int HOURS_PER_DAY = 24;
@@ -20,15 +20,15 @@ final class GmtTimeZone extends TimeZone {
 
     public GmtTimeZone(boolean z, int i, int i2) {
         if (i >= 24) {
-            C5553.m10812(i, " hours out of range");
+            C5554.m10869(i, " hours out of range");
             throw null;
         }
         if (i2 >= 60) {
-            C5553.m10812(i2, " minutes out of range");
+            C5554.m10869(i2, " minutes out of range");
             throw null;
         }
-        int iM4561 = AbstractC2442.m4561(i, 60, i2, MILLISECONDS_PER_MINUTE);
-        this.offset = z ? -iM4561 : iM4561;
+        int iM4571 = AbstractC2442.m4571(i, 60, i2, MILLISECONDS_PER_MINUTE);
+        this.offset = z ? -iM4571 : iM4571;
         StringBuilder sb = new StringBuilder(9);
         sb.append("GMT");
         sb.append(z ? SignatureVisitor.SUPER : SignatureVisitor.EXTENDS);
@@ -87,7 +87,7 @@ final class GmtTimeZone extends TimeZone {
         StringBuilder sb = new StringBuilder("[GmtTimeZone id=\"");
         sb.append(this.zoneId);
         sb.append("\",offset=");
-        return AbstractC0053.m154(sb, this.offset, ']');
+        return AbstractC0053.m156(sb, this.offset, ']');
     }
 
     @Override // java.util.TimeZone

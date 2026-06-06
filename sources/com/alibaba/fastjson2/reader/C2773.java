@@ -1,23 +1,25 @@
 package com.alibaba.fastjson2.reader;
 
-import java.util.List;
-import java.util.function.ToIntFunction;
+import java.lang.invoke.MethodType;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏兰世楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏兰世哲楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C2773 implements ToIntFunction {
+public final class C2773 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final MethodType f8469;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final MethodType f8470;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f8470;
+    public final MethodType f8471;
 
-    @Override // java.util.function.ToIntFunction
-    public final int applyAsInt(Object obj) {
-        switch (this.f8470) {
-            case 0:
-                return ((List) obj).size();
-            default:
-                return ((StackTraceElement) obj).getLineNumber();
-        }
+    public C2773(Class cls, Class cls2) {
+        Class cls3 = Void.TYPE;
+        this.f8471 = MethodType.methodType(cls3, Object.class, cls);
+        this.f8470 = MethodType.methodType((Class<?>) cls3, (Class<?>) cls);
+        this.f8469 = MethodType.methodType(cls2);
     }
 }

@@ -1,8 +1,8 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHFormalParameters extends SimpleNode implements InterfaceC2656 {
+class BSHFormalParameters extends SimpleNode implements InterfaceC2657 {
     boolean isVarArgs;
     private boolean listener;
     int numArgs;
@@ -15,12 +15,12 @@ class BSHFormalParameters extends SimpleNode implements InterfaceC2656 {
         super(i);
     }
 
-    @Override // bsh.InterfaceC2656
+    @Override // bsh.InterfaceC2657
     public void classLoaderChanged() {
         this.paramTypes = null;
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Class<?>[] eval(CallStack callStack, Interpreter interpreter) {
         Class<?>[] clsArr = this.paramTypes;
         if (clsArr != null) {

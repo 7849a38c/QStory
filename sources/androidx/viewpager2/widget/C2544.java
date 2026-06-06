@@ -5,21 +5,21 @@ import android.view.View;
 import android.view.ViewGroup;
 
 /* JADX INFO: renamed from: androidx.viewpager2.widget.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2544 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final ViewGroup.MarginLayoutParams f7666;
+    public static final ViewGroup.MarginLayoutParams f7667;
 
     static {
         ViewGroup.MarginLayoutParams marginLayoutParams = new ViewGroup.MarginLayoutParams(-1, -1);
-        f7666 = marginLayoutParams;
+        f7667 = marginLayoutParams;
         marginLayoutParams.setMargins(0, 0, 0, 0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static boolean m5042(View view) {
+    public static boolean m5052(View view) {
         if (view instanceof ViewGroup) {
             ViewGroup viewGroup = (ViewGroup) view;
             LayoutTransition layoutTransition = viewGroup.getLayoutTransition();
@@ -28,7 +28,7 @@ public final class C2544 {
             }
             int childCount = viewGroup.getChildCount();
             for (int i = 0; i < childCount; i++) {
-                if (m5042(viewGroup.getChildAt(i))) {
+                if (m5052(viewGroup.getChildAt(i))) {
                     return true;
                 }
             }

@@ -1,8 +1,8 @@
 package com.android.dx.cf.code;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.LocalItem;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.cst.Constant;
@@ -11,9 +11,9 @@ import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class BaseMachine implements Machine {
     private int argCount;
@@ -33,7 +33,7 @@ public abstract class BaseMachine implements Machine {
 
     public BaseMachine(Prototype prototype) {
         if (prototype == null) {
-            C2632.m5298("prototype == null");
+            C2633.m5343("prototype == null");
             throw null;
         }
         this.prototype = prototype;
@@ -48,7 +48,7 @@ public abstract class BaseMachine implements Machine {
 
     public final void addResult(TypeBearer typeBearer) {
         if (typeBearer == null) {
-            C2632.m5298("result == null");
+            C2633.m5343("result == null");
             return;
         }
         TypeBearer[] typeBearerArr = this.results;
@@ -59,13 +59,13 @@ public abstract class BaseMachine implements Machine {
 
     public final TypeBearer arg(int i) {
         if (i >= this.argCount) {
-            C5919.m11249("n >= argCount");
+            C5925.m11310("n >= argCount");
             return null;
         }
         try {
             return this.args[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("n < 0");
+            C5925.m11310("n < 0");
             return null;
         }
     }
@@ -87,7 +87,7 @@ public abstract class BaseMachine implements Machine {
         if (constant != null) {
             this.auxCst = constant;
         } else {
-            C2632.m5298("cst == null");
+            C2633.m5343("cst == null");
         }
     }
 
@@ -106,7 +106,7 @@ public abstract class BaseMachine implements Machine {
         if (switchList != null) {
             this.auxCases = switchList;
         } else {
-            C2632.m5298("cases == null");
+            C2633.m5343("cases == null");
         }
     }
 
@@ -176,7 +176,7 @@ public abstract class BaseMachine implements Machine {
             return null;
         }
         if (this.resultCount != 1) {
-            throw new SimException(AbstractC0053.m146(new StringBuilder("local target with "), this.resultCount == 0 ? "no" : "multiple", " results"));
+            throw new SimException(AbstractC0053.m151(new StringBuilder("local target with "), this.resultCount == 0 ? "no" : "multiple", " results"));
         }
         TypeBearer typeBearer = this.results[0];
         Type type = typeBearer.getType();
@@ -222,26 +222,26 @@ public abstract class BaseMachine implements Machine {
     public final void popArgs(Frame frame, Type type, Type type2, Type type3) {
         popArgs(frame, 3);
         if (!Merger.isPossiblyAssignableFrom(type, this.args[0])) {
-            C2941.m6332(type.toHuman(), this.args[0].getType().toHuman());
+            C2942.m6390(type.toHuman(), this.args[0].getType().toHuman());
         } else if (!Merger.isPossiblyAssignableFrom(type2, this.args[1])) {
-            C2941.m6332(type2.toHuman(), this.args[1].getType().toHuman());
+            C2942.m6390(type2.toHuman(), this.args[1].getType().toHuman());
         } else {
             if (Merger.isPossiblyAssignableFrom(type3, this.args[2])) {
                 return;
             }
-            C2941.m6332(type3.toHuman(), this.args[2].getType().toHuman());
+            C2942.m6390(type3.toHuman(), this.args[2].getType().toHuman());
         }
     }
 
     public final TypeBearer result(int i) {
         if (i >= this.resultCount) {
-            C5919.m11249("n >= resultCount");
+            C5925.m11310("n >= resultCount");
             return null;
         }
         try {
             return this.results[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5919.m11249("n < 0");
+            C5925.m11310("n < 0");
             return null;
         }
     }
@@ -264,7 +264,7 @@ public abstract class BaseMachine implements Machine {
 
     public final void setResult(TypeBearer typeBearer) {
         if (typeBearer == null) {
-            C2632.m5298("result == null");
+            C2633.m5343("result == null");
         } else {
             this.results[0] = typeBearer;
             this.resultCount = 1;
@@ -310,7 +310,7 @@ public abstract class BaseMachine implements Machine {
         if (Merger.isPossiblyAssignableFrom(type, this.args[0])) {
             return;
         }
-        C2941.m6332(type.toHuman(), this.args[0].getType().toHuman());
+        C2942.m6390(type.toHuman(), this.args[0].getType().toHuman());
     }
 
     @Override // com.android.dx.cf.code.Machine
@@ -320,10 +320,10 @@ public abstract class BaseMachine implements Machine {
             if (Merger.isPossiblyAssignableFrom(type2, this.args[1])) {
                 return;
             }
-            C2941.m6332(type2.toHuman(), this.args[1].getType().toHuman());
+            C2942.m6390(type2.toHuman(), this.args[1].getType().toHuman());
             return;
         }
-        C2941.m6332(type.toHuman(), this.args[0].getType().toHuman());
+        C2942.m6390(type.toHuman(), this.args[0].getType().toHuman());
     }
 
     @Override // com.android.dx.cf.code.Machine

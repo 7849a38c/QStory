@@ -1,42 +1,49 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.view.View;
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedBridge;
-import java.lang.reflect.Method;
-import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4394;
-import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6293;
-import top.suzhelan.qstory.hook.api.C5811;
+import de.robv.android.xposed.XC_MethodHook;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏哲兰世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏兰哲世楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子苏哲兰世楪;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5942 extends AbstractC6293 {
-    @Override // p026.AbstractC6296
-    public final void loadHook(ClassLoader classLoader) {
-        AbstractC3056.m6668(-3937615941064721831L);
-        classLoader.getClass();
-        try {
-            Method[] declaredMethods = classLoader.loadClass(AbstractC3056.m6668(-3937564998457623975L)).getDeclaredMethods();
-            AbstractC3056.m6668(-3937714304405734823L);
-            declaredMethods.getClass();
-            for (Method method : declaredMethods) {
-                Class<?>[] parameterTypes = method.getParameterTypes();
-                if (AbstractC4394.m8917(method.getReturnType(), View.class) && parameterTypes.length == 4 && AbstractC4394.m8917(parameterTypes[0], Integer.TYPE) && AbstractC4394.m8917(parameterTypes[2], Boolean.TYPE) && AbstractC4394.m8917(parameterTypes[3], float[].class)) {
-                    XposedBridge.hookMethod(method, new C5811(this, 7));
-                    return;
-                }
-            }
-        } catch (Exception unused) {
-        }
+public final class C5942 extends XC_MethodHook {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ C5905 f16138;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f16139;
+
+    public /* synthetic */ C5942(C5905 c5905, int i) {
+        this.f16139 = i;
+        this.f16138 = c5905;
     }
 
-    @Override // p026.AbstractC6293
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11178() {
-        return AbstractC3056.m6668(-3937766655762105767L);
+    public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        int i = this.f16139;
+        C5905 c5905 = this.f16138;
+        switch (i) {
+            case 0:
+                AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜喵喵喵~喵喵喵喵呜喵喵呜~喵喵喵喵呜喵喵喵");
+                methodHookParam.getClass();
+                if (c5905.f17425.booleanValue()) {
+                    Object[] objArr = methodHookParam.args;
+                    if (objArr.length > 2) {
+                        objArr[1] = 0L;
+                        objArr[2] = 0L;
+                    }
+                }
+                break;
+            default:
+                AbstractC8405.m13973("喵喵喵喵喵喵呜呜~喵喵喵呜喵呜喵喵~喵喵喵喵呜喵喵喵~喵喵喵喵呜喵喵呜~喵喵喵喵呜喵喵喵");
+                methodHookParam.getClass();
+                if (c5905.f17425.booleanValue()) {
+                    Object[] objArr2 = methodHookParam.args;
+                    if (objArr2.length > 6) {
+                        objArr2[6] = 0;
+                    }
+                }
+                break;
+        }
     }
 }

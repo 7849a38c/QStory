@@ -1,14 +1,14 @@
 package top.suzhelan.qstory.entity;
 
 import androidx.activity.AbstractC0053;
-import com.bumptech.glide.AbstractC3056;
 import java.time.LocalDateTime;
 import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 import net.bytebuddy.description.method.MethodDescription;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u001d\b\u0087\b\u0018\u00002\u00020\u0001B?\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0007\u0012\u0006\u0010\b\u001a\u00020\t\u0012\u0006\u0010\n\u001a\u00020\u0003\u0012\u0006\u0010\u000b\u001a\u00020\u0007\u0012\u0006\u0010\f\u001a\u00020\u0003¢\u0006\u0004\b\r\u0010\u000eJ\t\u0010\u001a\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001b\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0007HÆ\u0003J\t\u0010\u001d\u001a\u00020\tHÆ\u0003J\t\u0010\u001e\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001f\u001a\u00020\u0007HÆ\u0003J\t\u0010 \u001a\u00020\u0003HÆ\u0003JO\u0010!\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\t2\b\b\u0002\u0010\n\u001a\u00020\u00032\b\b\u0002\u0010\u000b\u001a\u00020\u00072\b\b\u0002\u0010\f\u001a\u00020\u0003HÆ\u0001J\u0014\u0010\"\u001a\u00020\u00052\b\u0010#\u001a\u0004\u0018\u00010\u0001HÖ\u0083\u0004J\n\u0010$\u001a\u00020\u0007HÖ\u0081\u0004J\n\u0010%\u001a\u00020\u0003HÖ\u0081\u0004R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010R\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0011\u0010\b\u001a\u00020\t¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u0016R\u0011\u0010\n\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u0010R\u0011\u0010\u000b\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u0014R\u0011\u0010\f\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0019\u0010\u0010¨\u0006&"}, d2 = {"Ltop/suzhelan/qstory/entity/UpdateInfo;", "", "fileName", "", "forceUpdate", "", "id", "", "time", "Ljava/time/LocalDateTime;", "updateLog", "versionCode", "versionName", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;ZILjava/time/LocalDateTime;Ljava/lang/String;ILjava/lang/String;)V", "getFileName", "()Ljava/lang/String;", "getForceUpdate", "()Z", "getId", "()I", "getTime", "()Ljava/time/LocalDateTime;", "getUpdateLog", "getVersionCode", "getVersionName", "component1", "component2", "component3", "component4", "component5", "component6", "component7", "copy", "equals", "other", "hashCode", "toString", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
 public final /* data */ class UpdateInfo {
@@ -22,11 +22,13 @@ public final /* data */ class UpdateInfo {
     private final String versionName;
 
     public UpdateInfo(String str, boolean z, int i, LocalDateTime localDateTime, String str2, int i2, String str3) {
-        AbstractC6136.m11546(-3937619432873133479L, -3937637978541917607L, str);
+        AbstractC8405.m13972(587);
+        str.getClass();
+        AbstractC8405.m13973("喵喵喵喵喵呜呜呜~喵喵喵呜呜呜喵喵~喵喵喵呜喵呜呜呜~喵喵喵喵呜呜喵呜");
         localDateTime.getClass();
-        AbstractC3056.m6668(-3937706204097414567L);
+        AbstractC8405.m13972(1502);
         str2.getClass();
-        AbstractC3056.m6668(-3937706075248395687L);
+        AbstractC8405.m13972(1503);
         str3.getClass();
         this.fileName = str;
         this.forceUpdate = z;
@@ -102,11 +104,13 @@ public final /* data */ class UpdateInfo {
     }
 
     public final UpdateInfo copy(String fileName, boolean forceUpdate, int id, LocalDateTime time, String updateLog, int versionCode, String versionName) {
-        AbstractC6136.m11546(-3937619432873133479L, -3937637978541917607L, fileName);
+        AbstractC8405.m13972(587);
+        fileName.getClass();
+        AbstractC8405.m13973("喵喵喵喵喵呜呜呜~喵喵喵呜呜呜喵喵~喵喵喵呜喵呜呜呜~喵喵喵喵呜呜喵呜");
         time.getClass();
-        AbstractC3056.m6668(-3937706204097414567L);
+        AbstractC8405.m13972(1502);
         updateLog.getClass();
-        AbstractC3056.m6668(-3937706075248395687L);
+        AbstractC8405.m13972(1503);
         versionName.getClass();
         return new UpdateInfo(fileName, forceUpdate, id, time, updateLog, versionCode, versionName);
     }
@@ -119,7 +123,7 @@ public final /* data */ class UpdateInfo {
             return false;
         }
         UpdateInfo updateInfo = (UpdateInfo) other;
-        return AbstractC4394.m8917(this.fileName, updateInfo.fileName) && this.forceUpdate == updateInfo.forceUpdate && this.id == updateInfo.id && AbstractC4394.m8917(this.time, updateInfo.time) && AbstractC4394.m8917(this.updateLog, updateInfo.updateLog) && this.versionCode == updateInfo.versionCode && AbstractC4394.m8917(this.versionName, updateInfo.versionName);
+        return AbstractC4395.m8907(this.fileName, updateInfo.fileName) && this.forceUpdate == updateInfo.forceUpdate && this.id == updateInfo.id && AbstractC4395.m8907(this.time, updateInfo.time) && AbstractC4395.m8907(this.updateLog, updateInfo.updateLog) && this.versionCode == updateInfo.versionCode && AbstractC4395.m8907(this.versionName, updateInfo.versionName);
     }
 
     public final String getFileName() {
@@ -151,20 +155,21 @@ public final /* data */ class UpdateInfo {
     }
 
     public int hashCode() {
-        return this.versionName.hashCode() + AbstractC0053.m143(this.versionCode, AbstractC6136.m11539((this.time.hashCode() + AbstractC0053.m143(this.id, AbstractC0053.m140(this.fileName.hashCode() * 31, 31, this.forceUpdate), 31)) * 31, 31, this.updateLog), 31);
+        return this.versionName.hashCode() + AbstractC0053.m144(this.versionCode, AbstractC6183.m11572((this.time.hashCode() + AbstractC0053.m144(this.id, AbstractC0053.m141(this.fileName.hashCode() * 31, 31, this.forceUpdate), 31)) * 31, 31, this.updateLog), 31);
     }
 
     public String toString() {
         StringBuilder sb = new StringBuilder();
-        sb.append(AbstractC3056.m6668(-3937706023708788135L));
-        AbstractC6136.m11531(sb, this.fileName, -3937705942104409511L);
+        sb.append(AbstractC8405.m13972(1504));
+        AbstractC6183.m11579(sb, this.fileName, 1505);
         sb.append(this.forceUpdate);
-        sb.append(AbstractC3056.m6668(-3937705869089965479L));
-        AbstractC6136.m11533(sb, this.id, -3937705929219507623L);
+        sb.append(AbstractC8405.m13973("喵呜喵呜呜呜呜呜~喵呜喵呜喵呜喵呜~喵喵喵呜喵喵呜呜~喵喵喵喵呜呜喵喵~喵呜喵呜呜喵喵喵"));
+        sb.append(this.id);
+        sb.append(AbstractC8405.m13973("喵呜喵呜呜呜呜呜~喵呜喵呜喵呜喵呜~喵喵喵喵呜呜呜喵~喵喵喵喵喵喵喵呜~喵喵喵喵呜喵喵喵~喵喵喵喵呜喵喵呜~喵呜喵呜呜呜喵喵"));
         sb.append(this.time);
-        sb.append(AbstractC3056.m6668(-3937705826140292519L));
-        AbstractC6136.m11531(sb, this.updateLog, -3937705847615128999L);
-        AbstractC6136.m11533(sb, this.versionCode, -3937705774600684967L);
-        return AbstractC0053.m155(sb, this.versionName, ')');
+        sb.append(AbstractC8405.m13972(1506));
+        AbstractC6183.m11579(sb, this.updateLog, 1507);
+        AbstractC6183.m11578(sb, this.versionCode, 1508);
+        return AbstractC0053.m148(sb, this.versionName, ')');
     }
 }

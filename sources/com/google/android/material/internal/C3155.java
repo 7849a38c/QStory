@@ -1,71 +1,49 @@
 package com.google.android.material.internal;
 
-import android.graphics.Typeface;
-import com.google.android.material.chip.Chip;
-import p301.C8613;
-import p392.AbstractC9124;
+import android.text.TextPaint;
+import java.lang.ref.WeakReference;
+import p301.C8605;
+import p310.C8654;
 
-/* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3155 extends AbstractC9124 {
+public final class C3155 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ int f10503;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public C8654 f10502;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ Object f10504;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final WeakReference f10503;
 
-    public /* synthetic */ C3155(Object obj, int i) {
-        this.f10503 = i;
-        this.f10504 = obj;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public float f10505;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final TextPaint f10507 = new TextPaint(1);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C3156 f10506 = new C3156(this, 0);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public boolean f10504 = true;
+
+    public C3155(C8605 c8605) {
+        this.f10503 = new WeakReference(null);
+        this.f10503 = new WeakReference(c8605);
     }
 
-    @Override // p392.AbstractC9124
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final void mo7192(Typeface typeface, boolean z) {
-        int i = this.f10503;
-        Object obj = this.f10504;
-        switch (i) {
-            case 0:
-                if (!z) {
-                    C3154 c3154 = (C3154) obj;
-                    c3154.f10499 = true;
-                    C8613 c8613 = (C8613) c3154.f10498.get();
-                    if (c8613 != null) {
-                        c8613.m14243();
-                        c8613.invalidateSelf();
-                    }
-                    break;
-                }
-                break;
-            default:
-                Chip chip = (Chip) obj;
-                C8613 c86132 = chip.f10224;
-                chip.setText(c86132.f24094 ? c86132.f24130 : chip.getText());
-                chip.requestLayout();
-                chip.invalidate();
-                break;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final float m7177(String str) {
+        if (!this.f10504) {
+            return this.f10505;
         }
-    }
-
-    @Override // p392.AbstractC9124
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final void mo7193(int i) {
-        switch (this.f10503) {
-            case 0:
-                C3154 c3154 = (C3154) this.f10504;
-                c3154.f10499 = true;
-                C8613 c8613 = (C8613) c3154.f10498.get();
-                if (c8613 != null) {
-                    c8613.m14243();
-                    c8613.invalidateSelf();
-                }
-                break;
+        TextPaint textPaint = this.f10507;
+        this.f10505 = str == null ? 0.0f : textPaint.measureText((CharSequence) str, 0, str.length());
+        if (str != null) {
+            Math.abs(textPaint.getFontMetrics().ascent);
         }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    private final void m7191(int i) {
+        this.f10504 = false;
+        return this.f10505;
     }
 }

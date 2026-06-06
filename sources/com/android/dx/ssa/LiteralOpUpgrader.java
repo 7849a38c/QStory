@@ -14,9 +14,9 @@ import com.android.dx.rop.cst.CstLiteralBits;
 import com.android.dx.rop.type.TypeBearer;
 import com.android.dx.ssa.SsaInsn;
 import java.util.ArrayList;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LiteralOpUpgrader {
     private final SsaMethod ssaMeth;
@@ -102,7 +102,7 @@ public class LiteralOpUpgrader {
                 RegisterSpecList registerSpecList = RegisterSpecList.EMPTY;
                 replacePlainInsn(normalSsaInsn, registerSpecList, 5, (Constant) typeBearer);
                 if (opcode.getOpcode() == 56) {
-                    replacePlainInsn((NormalSsaInsn) AbstractC6136.m11555(1, this.ssaMeth.getBlocks().get(normalSsaInsn.getBlock().getPredecessors().nextSetBit(0)).getInsns()), registerSpecList, 6, null);
+                    replacePlainInsn((NormalSsaInsn) AbstractC6183.m11586(1, this.ssaMeth.getBlocks().get(normalSsaInsn.getBlock().getPredecessors().nextSetBit(0)).getInsns()), registerSpecList, 6, null);
                 }
                 return true;
             }

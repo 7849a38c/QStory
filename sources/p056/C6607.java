@@ -1,45 +1,81 @@
 package p056;
 
-import kotlin.jvm.internal.AbstractC4394;
-import p087.AbstractC7143;
-import p089.InterfaceC7180;
+import p087.AbstractC7144;
+import p087.C7129;
+import p087.C7135;
+import p087.InterfaceC7079;
+import p089.InterfaceC7184;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p090.InterfaceC7188;
+import p090.InterfaceC7189;
+import p091.InterfaceC7191;
+import p144.C7547;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世楪苏哲子兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世楪苏哲兰子, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7180
-public final class C6607 implements InterfaceC6812, InterfaceC6839 {
-    public static final C6608 Companion = new C6608();
+public final /* synthetic */ class C6607 implements InterfaceC7079 {
+    private static final InterfaceC7191 descriptor;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6815 f17987;
+    public static final C6607 f17981;
 
-    public /* synthetic */ C6607(int i, InterfaceC6815 interfaceC6815) {
-        if (1 == (i & 1)) {
-            this.f17987 = interfaceC6815;
-        } else {
-            AbstractC7143.m12393(i, 1, C6609.f17988.getDescriptor());
-            throw null;
+    static {
+        C6607 c6607 = new C6607();
+        f17981 = c6607;
+        C7129 c7129 = new C7129("io.modelcontextprotocol.kotlin.sdk.UnknownReference", c6607, 1);
+        c7129.m12409("type", false);
+        descriptor = c7129;
+    }
+
+    @Override // p087.InterfaceC7079
+    public final InterfaceC7184[] childSerializers() {
+        return new InterfaceC7184[]{C7135.f19089};
+    }
+
+    @Override // p089.InterfaceC7184
+    public final Object deserialize(InterfaceC7187 interfaceC7187) {
+        InterfaceC7191 interfaceC7191 = descriptor;
+        InterfaceC7189 interfaceC7189Mo10676 = interfaceC7187.mo10676(interfaceC7191);
+        interfaceC7189Mo10676.getClass();
+        boolean z = true;
+        int i = 0;
+        String strMo10686 = null;
+        while (z) {
+            int iMo10718 = interfaceC7189Mo10676.mo10718(interfaceC7191);
+            if (iMo10718 == -1) {
+                z = false;
+            } else {
+                if (iMo10718 != 0) {
+                    C7547.m12767(iMo10718);
+                    return null;
+                }
+                strMo10686 = interfaceC7189Mo10676.mo10686(interfaceC7191, 0);
+                i = 1;
+            }
         }
+        interfaceC7189Mo10676.mo10678(interfaceC7191);
+        return new C6605(i, strMo10686);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        return (obj instanceof C6607) && AbstractC4394.m8917(this.f17987, ((C6607) obj).f17987);
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
+        return descriptor;
     }
 
-    @Override // p056.InterfaceC6839
-    public final InterfaceC6815 getMethod() {
-        return this.f17987;
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 interfaceC7186, Object obj) {
+        C6605 c6605 = (C6605) obj;
+        c6605.getClass();
+        InterfaceC7191 interfaceC7191 = descriptor;
+        InterfaceC7188 interfaceC7188Mo10710 = interfaceC7186.mo10710(interfaceC7191);
+        interfaceC7188Mo10710.mo10735(interfaceC7191, 0, c6605.f17980);
+        interfaceC7188Mo10710.mo10711(interfaceC7191);
     }
 
-    public final int hashCode() {
-        return this.f17987.hashCode();
-    }
-
-    public final String toString() {
-        return "UnknownMethodRequestOrNotification(method=" + this.f17987 + ')';
+    @Override // p087.InterfaceC7079
+    public final InterfaceC7184[] typeParametersSerializers() {
+        return AbstractC7144.f19103;
     }
 }

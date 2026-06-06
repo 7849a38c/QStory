@@ -1,10 +1,10 @@
 package androidx.compose.animation;
 
 import androidx.compose.animation.core.InterfaceC0311;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.AbstractC4395;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0384 {
 
@@ -20,7 +20,7 @@ public final class C0384 {
             return true;
         }
         if (obj instanceof C0384) {
-            return Float.compare(0.0f, 0.0f) == 0 && AbstractC4394.m8917(this.f1295, ((C0384) obj).f1295);
+            return Float.compare(0.0f, 0.0f) == 0 && AbstractC4395.m8907(this.f1295, ((C0384) obj).f1295);
         }
         return false;
     }

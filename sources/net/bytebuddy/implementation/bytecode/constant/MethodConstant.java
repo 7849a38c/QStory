@@ -21,10 +21,10 @@ import net.bytebuddy.implementation.bytecode.member.MethodInvocation;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class MethodConstant extends StackManipulation.AbstractBase {
 
@@ -32,7 +32,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
     protected static final MethodDescription.InDefinedShape DO_PRIVILEGED = doPrivileged();
     protected final MethodDescription.InDefinedShape methodDescription;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CachedConstructor implements StackManipulation {
         private static final TypeDescription CONSTRUCTOR_TYPE = TypeDescription.ForLoadedType.of(Constructor.class);
         private final StackManipulation constructorConstant;
@@ -66,7 +66,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class CachedMethod implements StackManipulation {
         private static final TypeDescription METHOD_TYPE = TypeDescription.ForLoadedType.of(Method.class);
         private final StackManipulation methodConstant;
@@ -100,12 +100,12 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface CanCache extends StackManipulation {
         StackManipulation cached();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum CanCacheIllegal implements CanCache {
         INSTANCE;
 
@@ -125,7 +125,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForConstructor extends MethodConstant implements CanCache {
         private static final MethodDescription.InDefinedShape GET_CONSTRUCTOR;
         private static final MethodDescription.InDefinedShape GET_DECLARED_CONSTRUCTOR;
@@ -135,7 +135,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
                 GET_CONSTRUCTOR = new MethodDescription.ForLoadedMethod(Class.class.getMethod("getConstructor", Class[].class));
                 GET_DECLARED_CONSTRUCTOR = new MethodDescription.ForLoadedMethod(Class.class.getMethod(TypeProxy.SilentConstruction.Appender.GET_DECLARED_CONSTRUCTOR_METHOD_NAME, Class[].class));
             } catch (NoSuchMethodException e) {
-                C8796.m14449("Could not locate Class::getDeclaredConstructor", e);
+                C8791.m14473("Could not locate Class::getDeclaredConstructor", e);
             }
         }
 
@@ -159,7 +159,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForMethod extends MethodConstant implements CanCache {
         private static final MethodDescription.InDefinedShape GET_DECLARED_METHOD;
         private static final MethodDescription.InDefinedShape GET_METHOD;
@@ -169,7 +169,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
                 GET_METHOD = new MethodDescription.ForLoadedMethod(Class.class.getMethod("getMethod", String.class, Class[].class));
                 GET_DECLARED_METHOD = new MethodDescription.ForLoadedMethod(Class.class.getMethod("getDeclaredMethod", String.class, Class[].class));
             } catch (NoSuchMethodException e) {
-                C8796.m14449("Could not locate method lookup", e);
+                C8791.m14473("Could not locate method lookup", e);
             }
         }
 
@@ -193,7 +193,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class PrivilegedLookup implements StackManipulation, CanCache {
         private final MethodDescription.InDefinedShape methodDescription;
         private final StackManipulation methodName;
@@ -210,7 +210,7 @@ public abstract class MethodConstant extends StackManipulation.AbstractBase {
                 TypeDescription typeDescriptionRegister = context.register(PrivilegedMemberLookupAction.of(this.methodDescription));
                 return new StackManipulation.Compound(TypeCreation.of(typeDescriptionRegister), Duplication.SINGLE, ClassConstant.of(this.methodDescription.getDeclaringType()), this.methodName, ArrayFactory.forType(TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Class.class)).withValues(MethodConstant.typeConstantsFor(this.methodDescription.getParameters().asTypeList().asErasures())), MethodInvocation.invoke((MethodDescription.InDefinedShape) typeDescriptionRegister.getDeclaredMethods().filter(ElementMatchers.isConstructor()).getOnly()), MethodInvocation.invoke(inDefinedShape), TypeCasting.to(TypeDescription.ForLoadedType.of(this.methodDescription.isConstructor() ? Constructor.class : Method.class))).apply(methodVisitor, context);
             }
-            C5919.m11250("Privileged method invocation is not supported on the current VM");
+            C5925.m11311("Privileged method invocation is not supported on the current VM");
             return null;
         }
 

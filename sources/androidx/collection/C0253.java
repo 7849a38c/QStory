@@ -1,10 +1,10 @@
 package androidx.collection;
 
 import java.util.Arrays;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0253 {
 
@@ -25,9 +25,9 @@ public final class C0253 {
 
     public C0253(int i) {
         if (i >= 0) {
-            m808(AbstractC0290.m882(i));
+            m809(AbstractC0290.m883(i));
         } else {
-            C5919.m11249("Capacity must be a positive value.");
+            C5925.m11310("Capacity must be a positive value.");
             throw null;
         }
     }
@@ -87,7 +87,7 @@ public final class C0253 {
             int r10 = r4 << 3
             int r10 = r10 + r9
             r10 = r1[r10]
-            boolean r10 = r15.m810(r10)
+            boolean r10 = r15.m811(r10)
             if (r10 != 0) goto L4e
             return r2
         L4e:
@@ -216,9 +216,9 @@ public final class C0253 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m808(int i) {
+    public final void m809(int i) {
         long[] jArr;
-        int iMax = i > 0 ? Math.max(7, AbstractC0290.m883(i)) : 0;
+        int iMax = i > 0 ? Math.max(7, AbstractC0290.m884(i)) : 0;
         this.f921 = iMax;
         if (iMax == 0) {
             jArr = AbstractC0290.f1007;
@@ -232,12 +232,12 @@ public final class C0253 {
         int i3 = iMax >> 3;
         long j = 255 << ((iMax & 7) << 3);
         jArr[i3] = (jArr[i3] & (~j)) | j;
-        this.f919 = AbstractC0290.m885(this.f921) - this.f920;
+        this.f919 = AbstractC0290.m886(this.f921) - this.f920;
         this.f922 = new long[iMax];
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m809(int i) {
+    public final int m810(int i) {
         int i2 = this.f921;
         int i3 = i & i2;
         int i4 = 0;
@@ -268,7 +268,7 @@ public final class C0253 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m810(long r18) {
+    public final boolean m811(long r18) {
         /*
             r17 = this;
             r0 = r17
@@ -348,6 +348,6 @@ public final class C0253 {
             r1 = r1 & r3
             goto L16
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0253.m810(long):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.collection.C0253.m811(long):boolean");
     }
 }

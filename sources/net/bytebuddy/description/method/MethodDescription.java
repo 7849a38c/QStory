@@ -45,7 +45,7 @@ import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface MethodDescription extends TypeVariableSource, ModifierReviewable.ForMethodDescription, DeclaredByType.WithMandatoryDeclaration, ByteCodeElement.Member, ByteCodeElement.TypeDependant<InDefinedShape, Token> {
     public static final String CONSTRUCTOR_INTERNAL_NAME = "<init>";
@@ -55,7 +55,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
     @AlwaysNull
     public static final InDefinedShape UNDEFINED = null;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InGenericShape extends MethodDescription {
         @Override // net.bytebuddy.description.method.MethodDescription, net.bytebuddy.description.DeclaredByType.WithMandatoryDeclaration, net.bytebuddy.description.DeclaredByType
         @Nonnull
@@ -65,7 +65,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         ParameterList<ParameterDescription.InGenericShape> getParameters();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeToken {
         private transient /* synthetic */ int hashCode;
         private final List<? extends TypeDescription> parameterTypes;
@@ -180,7 +180,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
 
     boolean represents(Method method);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface InDefinedShape extends MethodDescription {
         @Override // net.bytebuddy.description.method.MethodDescription, net.bytebuddy.description.DeclaredByType.WithMandatoryDeclaration, net.bytebuddy.description.DeclaredByType
         @Nonnull
@@ -188,10 +188,10 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
 
         ParameterList<ParameterDescription.InDefinedShape> getParameters();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase extends AbstractBase implements InDefinedShape {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @JavaDispatcher.Proxied("java.lang.reflect.Executable")
             public interface Executable {
                 @JavaDispatcher.Defaults
@@ -200,7 +200,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
                 AnnotatedElement getAnnotatedReceiverType(Object obj);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class ForLoadedExecutable<T extends AnnotatedElement> extends AbstractBase {
                 private static final boolean ACCESS_CONTROLLER;
                 protected static final Executable EXECUTABLE;
@@ -261,7 +261,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Latent extends InDefinedShape.AbstractBase {
         private final List<? extends AnnotationDescription> declaredAnnotations;
         private final TypeDescription declaringType;
@@ -330,7 +330,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
             return TypeList.Generic.ForDetachedTypes.attachVariables(this, this.typeVariables);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class TypeInitializer extends InDefinedShape.AbstractBase {
             private final TypeDescription typeDescription;
 
@@ -406,7 +406,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class TypeSubstituting extends AbstractBase implements InGenericShape {
         private final TypeDescription.Generic declaringType;
         private final MethodDescription methodDescription;
@@ -492,7 +492,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static abstract class AbstractBase extends TypeVariableSource.AbstractBase implements MethodDescription {
         private static final int SOURCE_MODIFIERS = 1343;
         private transient /* synthetic */ int hashCode;
@@ -965,7 +965,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SignatureToken {
         private transient /* synthetic */ int hashCode;
         private final String name;
@@ -1018,17 +1018,17 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
 
         @CachedReturnPlugin.Enhance("hashCode")
         public int hashCode() {
-            int iM4574;
+            int iM4584;
             if (this.hashCode != 0) {
-                iM4574 = 0;
+                iM4584 = 0;
             } else {
-                iM4574 = AbstractC2442.m4574(this.returnType, this.name.hashCode() * 31, 31) + this.parameterTypes.hashCode();
+                iM4584 = AbstractC2442.m4584(this.returnType, this.name.hashCode() * 31, 31) + this.parameterTypes.hashCode();
             }
-            if (iM4574 == 0) {
+            if (iM4584 == 0) {
                 return this.hashCode;
             }
-            this.hashCode = iM4574;
-            return iM4574;
+            this.hashCode = iM4584;
+            return iM4584;
         }
 
         public String toString() {
@@ -1055,7 +1055,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Token implements ByteCodeElement.Token<Token> {
         private final List<? extends AnnotationDescription> annotations;
 
@@ -1170,7 +1170,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         @CachedReturnPlugin.Enhance("hashCode")
         public int hashCode() {
             if (this.hashCode == 0) {
-                int iHashCode = (this.annotations.hashCode() + ((this.exceptionTypes.hashCode() + ((this.parameterTokens.hashCode() + AbstractC2442.m4575(this.returnType, (this.typeVariableTokens.hashCode() + (((this.name.hashCode() * 31) + this.modifiers) * 31)) * 31, 31)) * 31)) * 31)) * 31;
+                int iHashCode = (this.annotations.hashCode() + ((this.exceptionTypes.hashCode() + ((this.parameterTokens.hashCode() + AbstractC2442.m4585(this.returnType, (this.typeVariableTokens.hashCode() + (((this.name.hashCode() * 31) + this.modifiers) * 31)) * 31, 31)) * 31)) * 31)) * 31;
                 AnnotationValue<?, ?> annotationValue = this.defaultValue;
                 int iHashCode2 = (iHashCode + (annotationValue != null ? annotationValue.hashCode() : 0)) * 31;
                 TypeDescription.Generic generic = this.receiverType;
@@ -1207,7 +1207,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForLoadedConstructor extends InDefinedShape.AbstractBase.ForLoadedExecutable<Constructor<?>> implements ParameterDescription.ForLoadedParameter.ParameterAnnotationSource {
         private transient /* synthetic */ AnnotationList declaredAnnotations;
         private transient /* synthetic */ Annotation[][] parameterAnnotations;
@@ -1328,7 +1328,7 @@ public interface MethodDescription extends TypeVariableSource, ModifierReviewabl
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ForLoadedMethod extends InDefinedShape.AbstractBase.ForLoadedExecutable<Method> implements ParameterDescription.ForLoadedParameter.ParameterAnnotationSource {
         private transient /* synthetic */ AnnotationList declaredAnnotations;
         private transient /* synthetic */ Annotation[][] parameterAnnotations;

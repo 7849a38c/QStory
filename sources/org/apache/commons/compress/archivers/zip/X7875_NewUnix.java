@@ -1,17 +1,17 @@
 package org.apache.commons.compress.archivers.zip;
 
 import androidx.activity.AbstractC0053;
-import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.C2942;
 import java.io.Serializable;
 import java.math.BigInteger;
 import java.util.Arrays;
 import java.util.zip.ZipException;
-import org.apache.commons.lang3.AbstractC5685;
-import p376.AbstractC8977;
+import org.apache.commons.lang3.AbstractC5686;
+import p379.AbstractC8996;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
+public class X7875_NewUnix implements InterfaceC5589, Cloneable, Serializable {
     private static final long serialVersionUID = 1;
     private BigInteger gid;
     private BigInteger uid;
@@ -60,72 +60,72 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
         return false;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public byte[] getCentralDirectoryData() {
-        return AbstractC8977.f25219;
+        return AbstractC8996.f25259;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public ZipShort getCentralDirectoryLength() {
         return ZERO;
     }
 
     public long getGID() {
         BigInteger bigInteger = this.gid;
-        int i = AbstractC5580.f15357;
+        int i = AbstractC5581.f15357;
         try {
             return bigInteger.longValueExact();
         } catch (ArithmeticException unused) {
-            C2941.m6345(bigInteger, "The BigInteger cannot fit inside a 64 bit java long: [", "]");
+            C2942.m6403(bigInteger, "The BigInteger cannot fit inside a 64 bit java long: [", "]");
             return 0L;
         }
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public ZipShort getHeaderId() {
         return HEADER_ID;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public byte[] getLocalFileDataData() {
         byte[] byteArray = this.uid.toByteArray();
         byte[] byteArray2 = this.gid.toByteArray();
         byte[] bArrTrimLeadingZeroesForceMinLength = trimLeadingZeroesForceMinLength(byteArray);
-        int iM10996 = AbstractC5685.m10996(bArrTrimLeadingZeroesForceMinLength);
+        int iM11053 = AbstractC5686.m11053(bArrTrimLeadingZeroesForceMinLength);
         byte[] bArrTrimLeadingZeroesForceMinLength2 = trimLeadingZeroesForceMinLength(byteArray2);
-        int iM109962 = AbstractC5685.m10996(bArrTrimLeadingZeroesForceMinLength2);
-        int i = iM10996 + 3;
-        byte[] bArr = new byte[i + iM109962];
+        int iM110532 = AbstractC5686.m11053(bArrTrimLeadingZeroesForceMinLength2);
+        int i = iM11053 + 3;
+        byte[] bArr = new byte[i + iM110532];
         if (bArrTrimLeadingZeroesForceMinLength != null) {
-            AbstractC5580.m10886(bArrTrimLeadingZeroesForceMinLength);
+            AbstractC5581.m10943(bArrTrimLeadingZeroesForceMinLength);
         }
         if (bArrTrimLeadingZeroesForceMinLength2 != null) {
-            AbstractC5580.m10886(bArrTrimLeadingZeroesForceMinLength2);
+            AbstractC5581.m10943(bArrTrimLeadingZeroesForceMinLength2);
         }
-        bArr[0] = AbstractC5580.m10884(this.version);
-        bArr[1] = AbstractC5580.m10884(iM10996);
+        bArr[0] = AbstractC5581.m10941(this.version);
+        bArr[1] = AbstractC5581.m10941(iM11053);
         if (bArrTrimLeadingZeroesForceMinLength != null) {
-            System.arraycopy(bArrTrimLeadingZeroesForceMinLength, 0, bArr, 2, iM10996);
+            System.arraycopy(bArrTrimLeadingZeroesForceMinLength, 0, bArr, 2, iM11053);
         }
-        bArr[2 + iM10996] = AbstractC5580.m10884(iM109962);
+        bArr[2 + iM11053] = AbstractC5581.m10941(iM110532);
         if (bArrTrimLeadingZeroesForceMinLength2 != null) {
-            System.arraycopy(bArrTrimLeadingZeroesForceMinLength2, 0, bArr, i, iM109962);
+            System.arraycopy(bArrTrimLeadingZeroesForceMinLength2, 0, bArr, i, iM110532);
         }
         return bArr;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public ZipShort getLocalFileDataLength() {
-        return new ZipShort(AbstractC5685.m10996(trimLeadingZeroesForceMinLength(this.uid.toByteArray())) + 3 + AbstractC5685.m10996(trimLeadingZeroesForceMinLength(this.gid.toByteArray())));
+        return new ZipShort(AbstractC5686.m11053(trimLeadingZeroesForceMinLength(this.uid.toByteArray())) + 3 + AbstractC5686.m11053(trimLeadingZeroesForceMinLength(this.gid.toByteArray())));
     }
 
     public long getUID() {
         BigInteger bigInteger = this.uid;
-        int i = AbstractC5580.f15357;
+        int i = AbstractC5581.f15357;
         try {
             return bigInteger.longValueExact();
         } catch (ArithmeticException unused) {
-            C2941.m6345(bigInteger, "The BigInteger cannot fit inside a 64 bit java long: [", "]");
+            C2942.m6403(bigInteger, "The BigInteger cannot fit inside a 64 bit java long: [", "]");
             return 0L;
         }
     }
@@ -134,11 +134,11 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
         return this.gid.hashCode() ^ (Integer.rotateLeft(this.uid.hashCode(), 16) ^ (this.version * (-1234567)));
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public void parseFromLocalFileData(byte[] bArr, int i, int i2) throws ZipException {
         reset();
         if (i2 < 3) {
-            throw new ZipException(AbstractC0053.m161(i2, "X7875_NewUnix length is too short, only ", " bytes"));
+            throw new ZipException(AbstractC0053.m162(i2, "X7875_NewUnix length is too short, only ", " bytes"));
         }
         int i3 = i + 1;
         this.version = Byte.toUnsignedInt(bArr[i]);
@@ -150,13 +150,13 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
         }
         int i6 = unsignedInt + i4;
         byte[] bArrCopyOfRange = Arrays.copyOfRange(bArr, i4, i6);
-        AbstractC5580.m10886(bArrCopyOfRange);
+        AbstractC5581.m10943(bArrCopyOfRange);
         this.uid = new BigInteger(1, bArrCopyOfRange);
         int i7 = i6 + 1;
         int unsignedInt2 = Byte.toUnsignedInt(bArr[i6]);
         if (i5 + unsignedInt2 <= i2) {
             byte[] bArrCopyOfRange2 = Arrays.copyOfRange(bArr, i7, unsignedInt2 + i7);
-            AbstractC5580.m10886(bArrCopyOfRange2);
+            AbstractC5581.m10943(bArrCopyOfRange2);
             this.gid = new BigInteger(1, bArrCopyOfRange2);
         } else {
             throw new ZipException("X7875_NewUnix invalid: gidSize " + unsignedInt2 + " doesn't fit into " + i2 + " bytes");
@@ -164,18 +164,18 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
     }
 
     public void setGID(long j) {
-        this.gid = AbstractC5580.m10887(j);
+        this.gid = AbstractC5581.m10944(j);
     }
 
     public void setUID(long j) {
-        this.uid = AbstractC5580.m10887(j);
+        this.uid = AbstractC5581.m10944(j);
     }
 
     public String toString() {
         return "0x7875 Zip Extra Field: UID=" + this.uid + " GID=" + this.gid;
     }
 
-    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
+    @Override // org.apache.commons.compress.archivers.zip.InterfaceC5589
     public void parseFromCentralDirectoryData(byte[] bArr, int i, int i2) {
     }
 }

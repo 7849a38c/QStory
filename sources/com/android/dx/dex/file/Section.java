@@ -1,11 +1,11 @@
 package com.android.dx.dex.file;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.AnnotatedOutput;
 import java.util.Collection;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class Section {
     private final int alignment;
@@ -16,7 +16,7 @@ public abstract class Section {
 
     public Section(String str, DexFile dexFile, int i) {
         if (dexFile == null) {
-            C2632.m5298("file == null");
+            C2633.m5343("file == null");
             throw null;
         }
         validateAlignment(i);
@@ -29,7 +29,7 @@ public abstract class Section {
 
     public static void validateAlignment(int i) {
         if (i <= 0 || (i & (i - 1)) != 0) {
-            C5919.m11249("invalid alignment");
+            C5925.m11310("invalid alignment");
         }
     }
 
@@ -41,14 +41,14 @@ public abstract class Section {
 
     public final int getAbsoluteOffset(int i) {
         if (i < 0) {
-            C5919.m11249("relative < 0");
+            C5925.m11310("relative < 0");
             return 0;
         }
         int i2 = this.fileOffset;
         if (i2 >= 0) {
             return i2 + i;
         }
-        C2632.m5294("fileOffset not yet set");
+        C2633.m5339("fileOffset not yet set");
         return 0;
     }
 
@@ -65,7 +65,7 @@ public abstract class Section {
         if (i >= 0) {
             return i;
         }
-        C2632.m5294("fileOffset not set");
+        C2633.m5339("fileOffset not set");
         return 0;
     }
 
@@ -85,11 +85,11 @@ public abstract class Section {
 
     public final int setFileOffset(int i) {
         if (i < 0) {
-            C5919.m11249("fileOffset < 0");
+            C5925.m11310("fileOffset < 0");
             return 0;
         }
         if (this.fileOffset >= 0) {
-            C2632.m5294("fileOffset already set");
+            C2633.m5339("fileOffset already set");
             return 0;
         }
         int i2 = this.alignment - 1;
@@ -102,12 +102,12 @@ public abstract class Section {
         if (this.prepared) {
             return;
         }
-        C2632.m5294("not prepared");
+        C2633.m5339("not prepared");
     }
 
     public final void throwIfPrepared() {
         if (this.prepared) {
-            C2632.m5294("already prepared");
+            C2633.m5339("already prepared");
         }
     }
 

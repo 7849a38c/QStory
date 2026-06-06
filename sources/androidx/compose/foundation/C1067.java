@@ -1,21 +1,21 @@
 package androidx.compose.foundation;
 
-import p052.InterfaceC6557;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C1067 implements InterfaceC6557 {
+public final /* synthetic */ class C1067 implements InterfaceC6558 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ Object f3176;
+    public final /* synthetic */ Object f3177;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f3177;
+    public final /* synthetic */ int f3178;
 
     public /* synthetic */ C1067(Object obj, int i) {
-        this.f3177 = i;
-        this.f3176 = obj;
+        this.f3178 = i;
+        this.f3177 = obj;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -25,7 +25,7 @@ public final /* synthetic */ class C1067 implements InterfaceC6557 {
     /* JADX WARN: Removed duplicated region for block: B:307:0x0721  */
     /* JADX WARN: Type inference failed for: r19v3, types: [T, androidx.compose.ui.graphics.飘花落叶言子楪苏世哲兰] */
     /* JADX WARN: Type inference failed for: r1v61, types: [T, java.lang.Object, 飘花落叶言世苏兰哲楪子.飘花落叶言子楪苏兰哲世] */
-    @Override // p052.InterfaceC6557
+    @Override // p052.InterfaceC6558
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -39,7 +39,7 @@ public final /* synthetic */ class C1067 implements InterfaceC6557 {
     }
 
     public /* synthetic */ C1067(Object obj, int i, Object obj2) {
-        this.f3177 = i;
-        this.f3176 = obj;
+        this.f3178 = i;
+        this.f3177 = obj;
     }
 }

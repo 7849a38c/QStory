@@ -1,12 +1,12 @@
 package bsh;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RuntimeEvalError extends RuntimeException {
     private EvalError error;
 
-    public RuntimeEvalError(String str, InterfaceC2618 interfaceC2618, CallStack callStack, Throwable th) {
-        this.error = new EvalError(str, interfaceC2618, callStack);
+    public RuntimeEvalError(String str, InterfaceC2619 interfaceC2619, CallStack callStack, Throwable th) {
+        this.error = new EvalError(str, interfaceC2619, callStack);
     }
 
     public int getErrorLineNumber() {
@@ -26,7 +26,7 @@ public class RuntimeEvalError extends RuntimeException {
         return this.error.getMessage();
     }
 
-    public InterfaceC2618 getNode() {
+    public InterfaceC2619 getNode() {
         return this.error.getNode();
     }
 
@@ -42,12 +42,12 @@ public class RuntimeEvalError extends RuntimeException {
         return this.error.reThrow(str);
     }
 
-    public void setNode(InterfaceC2618 interfaceC2618) {
-        this.error.setNode(interfaceC2618);
+    public void setNode(InterfaceC2619 interfaceC2619) {
+        this.error.setNode(interfaceC2619);
     }
 
-    public RuntimeEvalError(String str, InterfaceC2618 interfaceC2618, CallStack callStack) {
-        this.error = new EvalError(str, interfaceC2618, callStack);
+    public RuntimeEvalError(String str, InterfaceC2619 interfaceC2619, CallStack callStack) {
+        this.error = new EvalError(str, interfaceC2619, callStack);
     }
 
     public RuntimeEvalError(EvalError evalError) {

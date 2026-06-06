@@ -4,24 +4,24 @@ import android.os.LocaleList;
 import java.util.Locale;
 
 /* JADX INFO: renamed from: androidx.core.os.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2178 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C2178 f6451 = new C2178(new C2182(new LocaleList(new Locale[0])));
+    public static final C2178 f6452 = new C2178(new C2182(new LocaleList(new Locale[0])));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C2182 f6452;
+    public final C2182 f6453;
 
     public C2178(C2182 c2182) {
-        this.f6452 = c2182;
+        this.f6453 = c2182;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C2178 m3964(String str) {
+    public static C2178 m3974(String str) {
         if (str == null || str.isEmpty()) {
-            return f6451;
+            return f6452;
         }
         String[] strArrSplit = str.split(",", -1);
         int length = strArrSplit.length;
@@ -34,16 +34,16 @@ public final class C2178 {
 
     public final boolean equals(Object obj) {
         if (obj instanceof C2178) {
-            return this.f6452.equals(((C2178) obj).f6452);
+            return this.f6453.equals(((C2178) obj).f6453);
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f6452.f6454.hashCode();
+        return this.f6453.f6455.hashCode();
     }
 
     public final String toString() {
-        return this.f6452.f6454.toString();
+        return this.f6453.f6455.toString();
     }
 }

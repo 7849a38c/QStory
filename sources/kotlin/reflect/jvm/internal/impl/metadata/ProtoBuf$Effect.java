@@ -4,24 +4,24 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4728;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4707;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4710;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4729;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4708;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4710;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4725;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4709;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4711;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4726;
 import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4723;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6916;
+import p071.C6917;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class ProtoBuf$Effect extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6916(9);
+public final class ProtoBuf$Effect extends GeneratedMessageLite implements InterfaceC4700 {
+    public static InterfaceC4699 PARSER = new C6917(9);
     private static final ProtoBuf$Effect defaultInstance;
     private int bitField0_;
     private ProtoBuf$Expression conclusionOfConditionalEffect_;
@@ -31,15 +31,15 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
     private InvocationKind kind_;
     private byte memoizedIsInitialized;
     private int memoizedSerializedSize;
-    private final AbstractC4709 unknownFields;
+    private final AbstractC4710 unknownFields;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum EffectConditionKind implements InterfaceC4721 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum EffectConditionKind implements InterfaceC4722 {
         CONCLUSION_CONDITION(0, 0),
         RETURNS_CONDITION(1, 1),
         HOLDSIN_CONDITION(2, 2);
 
-        private static InterfaceC4722 internalValueMap = new C4681();
+        private static InterfaceC4723 internalValueMap = new C4682();
         private final int value;
 
         EffectConditionKind(int i, int i2) {
@@ -59,19 +59,19 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
             return HOLDSIN_CONDITION;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722
         public final int getNumber() {
             return this.value;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum EffectType implements InterfaceC4721 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum EffectType implements InterfaceC4722 {
         RETURNS_CONSTANT(0, 0),
         CALLS(1, 1),
         RETURNS_NOT_NULL(2, 2);
 
-        private static InterfaceC4722 internalValueMap = new C4682();
+        private static InterfaceC4723 internalValueMap = new C4683();
         private final int value;
 
         EffectType(int i, int i2) {
@@ -91,19 +91,19 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
             return RETURNS_NOT_NULL;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722
         public final int getNumber() {
             return this.value;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum InvocationKind implements InterfaceC4721 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum InvocationKind implements InterfaceC4722 {
         AT_MOST_ONCE(0, 0),
         EXACTLY_ONCE(1, 1),
         AT_LEAST_ONCE(2, 2);
 
-        private static InterfaceC4722 internalValueMap = new C4679();
+        private static InterfaceC4723 internalValueMap = new C4680();
         private final int value;
 
         InvocationKind(int i, int i2) {
@@ -123,7 +123,7 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
             return AT_LEAST_ONCE;
         }
 
-        @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721
+        @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722
         public final int getNumber() {
             return this.value;
         }
@@ -135,65 +135,65 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
         protoBuf$Effect.initFields();
     }
 
-    private ProtoBuf$Effect(C4708 c4708, C4725 c4725) {
+    private ProtoBuf$Effect(C4709 c4709, C4726 c4726) {
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
         initFields();
-        C4710 c4710 = new C4710();
-        C4707 c4707M9375 = C4707.m9375(c4710, 1);
+        C4711 c4711 = new C4711();
+        C4708 c4708M9365 = C4708.m9365(c4711, 1);
         boolean z = false;
         char c = 0;
         while (!z) {
             try {
                 try {
-                    int iM9397 = c4708.m9397();
-                    if (iM9397 != 0) {
-                        if (iM9397 == 8) {
-                            int iM9407 = c4708.m9407();
-                            EffectType effectTypeValueOf = EffectType.valueOf(iM9407);
+                    int iM9387 = c4709.m9387();
+                    if (iM9387 != 0) {
+                        if (iM9387 == 8) {
+                            int iM9397 = c4709.m9397();
+                            EffectType effectTypeValueOf = EffectType.valueOf(iM9397);
                             if (effectTypeValueOf == null) {
-                                c4707M9375.m9376(iM9397);
-                                c4707M9375.m9376(iM9407);
+                                c4708M9365.m9366(iM9387);
+                                c4708M9365.m9366(iM9397);
                             } else {
                                 this.bitField0_ |= 1;
                                 this.effectType_ = effectTypeValueOf;
                             }
-                        } else if (iM9397 == 18) {
+                        } else if (iM9387 == 18) {
                             if ((c & 2) != 2) {
                                 this.effectConstructorArgument_ = new ArrayList();
                                 c = 2;
                             }
-                            this.effectConstructorArgument_.add((ProtoBuf$Expression) c4708.m9390(ProtoBuf$Expression.PARSER, c4725));
-                        } else if (iM9397 == 26) {
-                            C4680 builder = (this.bitField0_ & 2) == 2 ? this.conclusionOfConditionalEffect_.toBuilder() : null;
-                            ProtoBuf$Expression protoBuf$Expression = (ProtoBuf$Expression) c4708.m9390(ProtoBuf$Expression.PARSER, c4725);
+                            this.effectConstructorArgument_.add((ProtoBuf$Expression) c4709.m9380(ProtoBuf$Expression.PARSER, c4726));
+                        } else if (iM9387 == 26) {
+                            C4681 builder = (this.bitField0_ & 2) == 2 ? this.conclusionOfConditionalEffect_.toBuilder() : null;
+                            ProtoBuf$Expression protoBuf$Expression = (ProtoBuf$Expression) c4709.m9380(ProtoBuf$Expression.PARSER, c4726);
                             this.conclusionOfConditionalEffect_ = protoBuf$Expression;
                             if (builder != null) {
-                                builder.m9307(protoBuf$Expression);
-                                this.conclusionOfConditionalEffect_ = builder.m9308();
+                                builder.m9297(protoBuf$Expression);
+                                this.conclusionOfConditionalEffect_ = builder.m9298();
                             }
                             this.bitField0_ |= 2;
-                        } else if (iM9397 == 32) {
-                            int iM94072 = c4708.m9407();
-                            InvocationKind invocationKindValueOf = InvocationKind.valueOf(iM94072);
+                        } else if (iM9387 == 32) {
+                            int iM93972 = c4709.m9397();
+                            InvocationKind invocationKindValueOf = InvocationKind.valueOf(iM93972);
                             if (invocationKindValueOf == null) {
-                                c4707M9375.m9376(iM9397);
-                                c4707M9375.m9376(iM94072);
+                                c4708M9365.m9366(iM9387);
+                                c4708M9365.m9366(iM93972);
                             } else {
                                 this.bitField0_ |= 4;
                                 this.kind_ = invocationKindValueOf;
                             }
-                        } else if (iM9397 == 40) {
-                            int iM94073 = c4708.m9407();
-                            EffectConditionKind effectConditionKindValueOf = EffectConditionKind.valueOf(iM94073);
+                        } else if (iM9387 == 40) {
+                            int iM93973 = c4709.m9397();
+                            EffectConditionKind effectConditionKindValueOf = EffectConditionKind.valueOf(iM93973);
                             if (effectConditionKindValueOf == null) {
-                                c4707M9375.m9376(iM9397);
-                                c4707M9375.m9376(iM94073);
+                                c4708M9365.m9366(iM9387);
+                                c4708M9365.m9366(iM93973);
                             } else {
                                 this.bitField0_ |= 8;
                                 this.conditionKind_ = effectConditionKindValueOf;
                             }
-                        } else if (!parseUnknownField(c4708, c4707M9375, c4725, iM9397)) {
+                        } else if (!parseUnknownField(c4709, c4708M9365, c4726, iM9387)) {
                         }
                     }
                     z = true;
@@ -202,13 +202,13 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
                         this.effectConstructorArgument_ = Collections.unmodifiableList(this.effectConstructorArgument_);
                     }
                     try {
-                        c4707M9375.m9386();
+                        c4708M9365.m9376();
                     } catch (IOException unused) {
                     } catch (Throwable th2) {
-                        this.unknownFields = c4710.m9413();
+                        this.unknownFields = c4711.m9403();
                         throw th2;
                     }
-                    this.unknownFields = c4710.m9413();
+                    this.unknownFields = c4711.m9403();
                     makeExtensionsImmutable();
                     throw th;
                 }
@@ -222,13 +222,13 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
             this.effectConstructorArgument_ = Collections.unmodifiableList(this.effectConstructorArgument_);
         }
         try {
-            c4707M9375.m9386();
+            c4708M9365.m9376();
         } catch (IOException unused2) {
         } catch (Throwable th3) {
-            this.unknownFields = c4710.m9413();
+            this.unknownFields = c4711.m9403();
             throw th3;
         }
-        this.unknownFields = c4710.m9413();
+        this.unknownFields = c4711.m9403();
         makeExtensionsImmutable();
     }
 
@@ -244,14 +244,14 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
         this.conditionKind_ = EffectConditionKind.CONCLUSION_CONDITION;
     }
 
-    public static C4677 newBuilder() {
-        C4677 c4677 = new C4677();
-        c4677.f13675 = EffectType.RETURNS_CONSTANT;
-        c4677.f13671 = Collections.EMPTY_LIST;
-        c4677.f13670 = ProtoBuf$Expression.getDefaultInstance();
-        c4677.f13672 = InvocationKind.AT_MOST_ONCE;
-        c4677.f13673 = EffectConditionKind.CONCLUSION_CONDITION;
-        return c4677;
+    public static C4678 newBuilder() {
+        C4678 c4678 = new C4678();
+        c4678.f13679 = EffectType.RETURNS_CONSTANT;
+        c4678.f13675 = Collections.EMPTY_LIST;
+        c4678.f13674 = ProtoBuf$Expression.getDefaultInstance();
+        c4678.f13676 = InvocationKind.AT_MOST_ONCE;
+        c4678.f13677 = EffectConditionKind.CONCLUSION_CONDITION;
+        return c4678;
     }
 
     public ProtoBuf$Expression getConclusionOfConditionalEffect() {
@@ -283,30 +283,30 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
-    public InterfaceC4698 getParserForType() {
+    public InterfaceC4699 getParserForType() {
         return PARSER;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
     public int getSerializedSize() {
         int i = this.memoizedSerializedSize;
         if (i != -1) {
             return i;
         }
-        int iM9373 = (this.bitField0_ & 1) == 1 ? C4707.m9373(1, this.effectType_.getNumber()) : 0;
+        int iM9363 = (this.bitField0_ & 1) == 1 ? C4708.m9363(1, this.effectType_.getNumber()) : 0;
         for (int i2 = 0; i2 < this.effectConstructorArgument_.size(); i2++) {
-            iM9373 += C4707.m9370(2, this.effectConstructorArgument_.get(i2));
+            iM9363 += C4708.m9360(2, this.effectConstructorArgument_.get(i2));
         }
         if ((this.bitField0_ & 2) == 2) {
-            iM9373 += C4707.m9370(3, this.conclusionOfConditionalEffect_);
+            iM9363 += C4708.m9360(3, this.conclusionOfConditionalEffect_);
         }
         if ((this.bitField0_ & 4) == 4) {
-            iM9373 += C4707.m9373(4, this.kind_.getNumber());
+            iM9363 += C4708.m9363(4, this.kind_.getNumber());
         }
         if ((this.bitField0_ & 8) == 8) {
-            iM9373 += C4707.m9373(5, this.conditionKind_.getNumber());
+            iM9363 += C4708.m9363(5, this.conditionKind_.getNumber());
         }
-        int size = this.unknownFields.size() + iM9373;
+        int size = this.unknownFields.size() + iM9363;
         this.memoizedSerializedSize = size;
         return size;
     }
@@ -327,7 +327,7 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
         return (this.bitField0_ & 4) == 4;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -350,25 +350,25 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
         return false;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public void writeTo(C4707 c4707) throws IOException {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public void writeTo(C4708 c4708) throws IOException {
         getSerializedSize();
         if ((this.bitField0_ & 1) == 1) {
-            c4707.m9387(1, this.effectType_.getNumber());
+            c4708.m9377(1, this.effectType_.getNumber());
         }
         for (int i = 0; i < this.effectConstructorArgument_.size(); i++) {
-            c4707.m9380(2, this.effectConstructorArgument_.get(i));
+            c4708.m9370(2, this.effectConstructorArgument_.get(i));
         }
         if ((this.bitField0_ & 2) == 2) {
-            c4707.m9380(3, this.conclusionOfConditionalEffect_);
+            c4708.m9370(3, this.conclusionOfConditionalEffect_);
         }
         if ((this.bitField0_ & 4) == 4) {
-            c4707.m9387(4, this.kind_.getNumber());
+            c4708.m9377(4, this.kind_.getNumber());
         }
         if ((this.bitField0_ & 8) == 8) {
-            c4707.m9387(5, this.conditionKind_.getNumber());
+            c4708.m9377(5, this.conditionKind_.getNumber());
         }
-        c4707.m9385(this.unknownFields);
+        c4708.m9375(this.unknownFields);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
@@ -376,32 +376,32 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
         return defaultInstance;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C4677 newBuilderForType() {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public C4678 newBuilderForType() {
         return newBuilder();
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C4677 toBuilder() {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public C4678 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C4677 newBuilder(ProtoBuf$Effect protoBuf$Effect) {
-        C4677 c4677NewBuilder = newBuilder();
-        c4677NewBuilder.m9305(protoBuf$Effect);
-        return c4677NewBuilder;
+    public static C4678 newBuilder(ProtoBuf$Effect protoBuf$Effect) {
+        C4678 c4678NewBuilder = newBuilder();
+        c4678NewBuilder.m9295(protoBuf$Effect);
+        return c4678NewBuilder;
     }
 
-    private ProtoBuf$Effect(AbstractC4728 abstractC4728) {
-        super(abstractC4728);
+    private ProtoBuf$Effect(AbstractC4729 abstractC4729) {
+        super(abstractC4729);
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
-        this.unknownFields = abstractC4728.f13804;
+        this.unknownFields = abstractC4729.f13808;
     }
 
     private ProtoBuf$Effect(boolean z) {
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
-        this.unknownFields = AbstractC4709.f13770;
+        this.unknownFields = AbstractC4710.f13774;
     }
 }

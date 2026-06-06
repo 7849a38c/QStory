@@ -6,9 +6,9 @@ import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MapFieldLite<K, V> extends LinkedHashMap<K, V> {
     private static final MapFieldLite<?, ?> EMPTY_MAP_FIELD;
@@ -34,24 +34,24 @@ public final class MapFieldLite<K, V> extends LinkedHashMap<K, V> {
 
     private static int calculateHashCodeForObject(Object obj) {
         if (!(obj instanceof byte[])) {
-            if (!(obj instanceof InterfaceC3398)) {
+            if (!(obj instanceof InterfaceC3399)) {
                 return obj.hashCode();
             }
-            C5553.m10825();
+            C5554.m10882();
             return 0;
         }
         byte[] bArr = (byte[]) obj;
         int length = bArr.length;
-        int iM7514 = AbstractC3401.m7514(length, bArr, 0, length);
-        if (iM7514 == 0) {
+        int iM7501 = AbstractC3402.m7501(length, bArr, 0, length);
+        if (iM7501 == 0) {
             return 1;
         }
-        return iM7514;
+        return iM7501;
     }
 
     private static void checkForNullKeysAndValues(Map<?, ?> map) {
         for (Object obj : map.keySet()) {
-            Charset charset = AbstractC3401.f11054;
+            Charset charset = AbstractC3402.f11059;
             obj.getClass();
             map.get(obj).getClass();
         }
@@ -74,7 +74,7 @@ public final class MapFieldLite<K, V> extends LinkedHashMap<K, V> {
         if (isMutable()) {
             return;
         }
-        C5553.m10825();
+        C5554.m10882();
     }
 
     public static <K, V> boolean equals(Map<K, V> map, Map<K, V> map2) {
@@ -131,7 +131,7 @@ public final class MapFieldLite<K, V> extends LinkedHashMap<K, V> {
     @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
     public V put(K k, V v) {
         ensureMutable();
-        Charset charset = AbstractC3401.f11054;
+        Charset charset = AbstractC3402.f11059;
         k.getClass();
         v.getClass();
         return (V) super.put(k, v);

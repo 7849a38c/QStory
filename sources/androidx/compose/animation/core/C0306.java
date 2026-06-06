@@ -1,9 +1,9 @@
 package androidx.compose.animation.core;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0306 implements InterfaceC0349 {
 
@@ -28,7 +28,7 @@ public final class C0306 implements InterfaceC0349 {
         } else if (!(interfaceC0338 instanceof C0297)) {
             return;
         }
-        C5919.m11249("Animation to be infinitely repeated cannot have a 0-duration");
+        C5925.m11310("Animation to be infinitely repeated cannot have a 0-duration");
         throw null;
     }
 
@@ -48,7 +48,7 @@ public final class C0306 implements InterfaceC0349 {
 
     @Override // androidx.compose.animation.core.InterfaceC0349
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final InterfaceC0360 mo926(InterfaceC0358 interfaceC0358) {
-        return new C0323(this.f1042.mo926(interfaceC0358), this.f1041, this.f1040);
+    public final InterfaceC0360 mo927(InterfaceC0358 interfaceC0358) {
+        return new C0323(this.f1042.mo927(interfaceC0358), this.f1041, this.f1040);
     }
 }

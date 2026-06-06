@@ -1,102 +1,158 @@
 package com.alibaba.fastjson2;
 
-import bsh.classpath.C2603;
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.Iterator;
-import java.util.List;
-import java.util.stream.Collectors;
+import java.io.Serializable;
+import java.math.BigDecimal;
+import java.math.BigInteger;
+import java.util.function.Function;
+import lin.xposed.hook.javaplugin.C5554;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2883 extends AbstractC2951 implements InterfaceC2939 {
+public final class C2883 extends AbstractC2880 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final ArrayList f9116;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final /* synthetic */ int f9115;
 
-    public C2883(ArrayList arrayList) {
-        this.f9116 = arrayList;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final JSONPathFilter$Operator f9116;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public final Serializable f9117;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C2883(String str, long j, JSONPathFilter$Operator jSONPathFilter$Operator, BigDecimal bigDecimal) {
+        super(str, j);
+        this.f9115 = 1;
+        this.f9116 = jSONPathFilter$Operator;
+        this.f9117 = bigDecimal;
     }
 
-    @Override // com.alibaba.fastjson2.AbstractC2951
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo5908(C2925 c2925) {
-        C2925 c29252 = c2925.f9271;
-        Object obj = c29252 == null ? c2925.f9268 : c29252.f9267;
-        new ArrayList();
-        List list = (List) this.f9116.stream().sorted(Comparator.comparing(new C2603(2))).collect(Collectors.toList());
-        boolean z = false;
-        if (!(obj instanceof List)) {
-            Iterator it = list.iterator();
-            boolean z2 = false;
-            while (true) {
-                if (!it.hasNext()) {
-                    z = z2;
-                    break;
-                }
-                AbstractC2877 abstractC2877 = (AbstractC2877) it.next();
-                boolean z3 = abstractC2877.f9099;
-                boolean zMo5910 = abstractC2877.mo5910(c2925, obj);
-                if (!z3) {
-                    if (zMo5910) {
-                        z = true;
-                        break;
-                    }
-                    z2 = z3;
-                } else if (!zMo5910) {
-                    break;
-                } else {
-                    z2 = z3;
-                }
-            }
-            if (z) {
-                c2925.f9267 = obj;
-            }
-            c2925.f9273 = true;
-            return;
+    @Override // com.alibaba.fastjson2.AbstractC2880
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public boolean mo5956() {
+        int i = this.f9115;
+        JSONPathFilter$Operator jSONPathFilter$Operator = this.f9116;
+        switch (i) {
+            case 1:
+                return jSONPathFilter$Operator == JSONPathFilter$Operator.NE;
+            case 2:
+            default:
+                return super.mo5956();
+            case 3:
+                return jSONPathFilter$Operator == JSONPathFilter$Operator.NE;
         }
-        List list2 = (List) obj;
-        JSONArray jSONArray = new JSONArray(list2.size());
-        for (int i = 0; i < list2.size(); i++) {
-            Object obj2 = list2.get(i);
-            Iterator it2 = list.iterator();
-            boolean z4 = false;
-            while (true) {
-                if (!it2.hasNext()) {
-                    break;
-                }
-                AbstractC2877 abstractC28772 = (AbstractC2877) it2.next();
-                boolean z5 = abstractC28772.f9099;
-                boolean zMo59102 = abstractC28772.mo5910(c2925, obj2);
-                if (z5) {
-                    if (!zMo59102) {
-                        z4 = false;
-                        break;
-                    }
-                    z4 = z5;
-                } else {
-                    if (zMo59102) {
-                        z4 = true;
-                        break;
-                    }
-                    z4 = z5;
-                }
-            }
-            if (z4) {
-                jSONArray.add(obj2);
-            }
-        }
-        c2925.f9267 = jSONArray;
-        c2925.f9273 = true;
     }
 
-    @Override // com.alibaba.fastjson2.AbstractC2951
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo5909(AbstractC2898 abstractC2898, C2925 c2925) {
-        if (c2925.f9271 == null) {
-            c2925.f9268 = abstractC2898.mo6078();
+    @Override // com.alibaba.fastjson2.AbstractC2880
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final boolean mo5957(Object obj) {
+        BigDecimal bigDecimalValueOf;
+        int i = this.f9115;
+        JSONPathFilter$Operator jSONPathFilter$Operator = this.f9116;
+        Serializable serializable = this.f9117;
+        switch (i) {
+            case 0:
+                if (jSONPathFilter$Operator == JSONPathFilter$Operator.EQ) {
+                    return ((JSONArray) serializable).equals(obj);
+                }
+                C2942.m6404(jSONPathFilter$Operator, "not support operator : ");
+                return false;
+            case 1:
+                if (obj != null) {
+                    if (obj instanceof Boolean) {
+                        bigDecimalValueOf = ((Boolean) obj).booleanValue() ? BigDecimal.ONE : BigDecimal.ZERO;
+                    } else if ((obj instanceof Byte) || (obj instanceof Short) || (obj instanceof Integer) || (obj instanceof Long)) {
+                        bigDecimalValueOf = BigDecimal.valueOf(((Number) obj).longValue());
+                    } else if (obj instanceof BigDecimal) {
+                        bigDecimalValueOf = (BigDecimal) obj;
+                    } else if (obj instanceof BigInteger) {
+                        bigDecimalValueOf = new BigDecimal((BigInteger) obj);
+                    } else {
+                        C5554.m10882();
+                    }
+                    int iCompareTo = bigDecimalValueOf.compareTo((BigDecimal) serializable);
+                    int iOrdinal = jSONPathFilter$Operator.ordinal();
+                    if (iOrdinal != 0) {
+                        if (iOrdinal != 1) {
+                            if (iOrdinal != 2) {
+                                if (iOrdinal != 3) {
+                                    if (iOrdinal != 4) {
+                                        if (iOrdinal != 5) {
+                                            C5554.m10882();
+                                        } else if (iCompareTo <= 0) {
+                                            return true;
+                                        }
+                                    } else if (iCompareTo < 0) {
+                                        return true;
+                                    }
+                                } else if (iCompareTo >= 0) {
+                                    return true;
+                                }
+                            } else if (iCompareTo > 0) {
+                                return true;
+                            }
+                        } else if (iCompareTo != 0) {
+                            return true;
+                        }
+                    } else if (iCompareTo == 0) {
+                        return true;
+                    }
+                }
+                return false;
+            case 2:
+                if (jSONPathFilter$Operator == JSONPathFilter$Operator.EQ) {
+                    return ((JSONObject) serializable).equals(obj);
+                }
+                C2942.m6404(jSONPathFilter$Operator, "not support operator : ");
+                return false;
+            default:
+                String str = (String) serializable;
+                if (obj instanceof String) {
+                    String str2 = (String) obj;
+                    if (jSONPathFilter$Operator == JSONPathFilter$Operator.STARTS_WITH) {
+                        return str2.startsWith(str);
+                    }
+                    if (jSONPathFilter$Operator == JSONPathFilter$Operator.ENDS_WITH) {
+                        return str2.endsWith(str);
+                    }
+                    int iCompareTo2 = str2.compareTo(str);
+                    int iOrdinal2 = jSONPathFilter$Operator.ordinal();
+                    if (iOrdinal2 != 0) {
+                        if (iOrdinal2 != 1) {
+                            if (iOrdinal2 != 2) {
+                                if (iOrdinal2 != 3) {
+                                    if (iOrdinal2 != 4) {
+                                        if (iOrdinal2 != 5) {
+                                            C5554.m10882();
+                                        } else if (iCompareTo2 <= 0) {
+                                            return true;
+                                        }
+                                    } else if (iCompareTo2 < 0) {
+                                        return true;
+                                    }
+                                } else if (iCompareTo2 >= 0) {
+                                    return true;
+                                }
+                            } else if (iCompareTo2 > 0) {
+                                return true;
+                            }
+                        } else if (iCompareTo2 != 0) {
+                            return true;
+                        }
+                    } else if (iCompareTo2 == 0) {
+                        return true;
+                    }
+                }
+                return false;
         }
-        mo5908(c2925);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ C2883(String str, long j, String[] strArr, long[] jArr, Function function, JSONPathFilter$Operator jSONPathFilter$Operator, Serializable serializable, int i) {
+        super(str, j, strArr, jArr, function);
+        this.f9115 = i;
+        this.f9116 = jSONPathFilter$Operator;
+        this.f9117 = serializable;
     }
 }

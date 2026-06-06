@@ -1,58 +1,18 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.view.View;
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XC_MethodHook;
-import java.lang.reflect.Method;
+import kotlin.Metadata;
+import net.bytebuddy.description.method.MethodDescription;
+import p026.AbstractC6311;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5933 extends XC_MethodHook {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ Method f16125;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ Class f16126;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ Class f16127;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ C5932 f16128;
-
-    public C5933(C5932 c5932, Class cls, Class cls2, Method method) {
-        this.f16128 = c5932;
-        this.f16127 = cls;
-        this.f16126 = cls2;
-        this.f16125 = method;
-    }
-
-    public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
-        Method method;
-        AbstractC3056.m6668(-3937697365054719399L);
-        methodHookParam.getClass();
-        C5932 c5932 = this.f16128;
-        if (c5932.f17376.booleanValue()) {
-            try {
-                Object obj = methodHookParam.args[0];
-                AbstractC3056.m6668(-3937715665910367655L);
-                obj.getClass();
-                View view = (View) obj;
-                Object tag = view.getTag();
-                if (tag != null && this.f16127.isInstance(tag)) {
-                    Object obj2 = methodHookParam.thisObject;
-                    AbstractC3056.m6668(-3937749621921809831L);
-                    obj2.getClass();
-                    Object objM11262 = C5932.m11262(c5932, obj2, this.f16126);
-                    if (objM11262 == null || (method = this.f16125) == null) {
-                        return;
-                    }
-                    new Thread(new RunnableC5949(method, objM11262, tag, view, 0)).start();
-                }
-            } catch (Exception unused) {
-            }
-        }
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子楪苏哲兰世;", "L飘花落叶言世哲兰苏子楪/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5933 extends AbstractC6311 {
+    @Override // p026.AbstractC6314
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC8405.m13972(1257);
+        classLoader.getClass();
     }
 }

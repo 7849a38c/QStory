@@ -3,9 +3,9 @@ package bsh;
 import androidx.activity.AbstractC0053;
 import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class Variable implements Serializable, InterfaceC2656, Cloneable {
+public class Variable implements Serializable, InterfaceC2657, Cloneable {
     public static final int ASSIGNMENT = 1;
     public static final int DECLARATION = 0;
     LHS lhs;
@@ -26,22 +26,22 @@ public class Variable implements Serializable, InterfaceC2656, Cloneable {
         this.modifiers = modifiers;
     }
 
-    @Override // bsh.InterfaceC2656
+    @Override // bsh.InterfaceC2657
     public void classLoaderChanged() {
-        if (AbstractC2666.m5387(this.type)) {
+        if (AbstractC2667.m5432(this.type)) {
             try {
-                this.type = AbstractC2666.m5400(this.type).getClass(this.type.getName());
+                this.type = AbstractC2667.m5445(this.type).getClass(this.type.getName());
             } catch (UtilEvalError unused) {
             }
         }
     }
 
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public Variable m5087clone() {
+    public Variable m5132clone() {
         try {
             Variable variable = (Variable) super.clone();
             Modifiers modifiers = variable.modifiers;
-            variable.modifiers = modifiers != null ? modifiers.m5077clone() : null;
+            variable.modifiers = modifiers != null ? modifiers.m5122clone() : null;
             return variable;
         } catch (CloneNotSupportedException e) {
             throw new IllegalArgumentException(e.getMessage(), e);
@@ -85,7 +85,7 @@ public class Variable implements Serializable, InterfaceC2656, Cloneable {
 
     public void setConstant() {
         if (hasModifier("private") || hasModifier("protected")) {
-            C2632.m5295(getName(), "Illegal modifier for interface field ", ". Only public static & final are permitted.");
+            C2633.m5340(getName(), "Illegal modifier for interface field ", ". Only public static & final are permitted.");
         } else {
             getModifiers().setConstant();
         }
@@ -94,7 +94,7 @@ public class Variable implements Serializable, InterfaceC2656, Cloneable {
     public void setValue(Object obj, int i) {
         if (hasModifier("final")) {
             if (this.value != null) {
-                throw new UtilEvalError(AbstractC0053.m146(new StringBuilder("Cannot re-assign final variable "), this.name, "."));
+                throw new UtilEvalError(AbstractC0053.m151(new StringBuilder("Cannot re-assign final variable "), this.name, "."));
             }
             if (obj == null) {
                 return;
@@ -102,7 +102,7 @@ public class Variable implements Serializable, InterfaceC2656, Cloneable {
         }
         Class<?> cls = this.type;
         if (cls != null && cls != Object.class && obj != null) {
-            obj = AbstractC2661.m5328(obj, cls, i == 0 ? 0 : 1);
+            obj = AbstractC2662.m5373(obj, cls, i == 0 ? 0 : 1);
             this.value = obj;
         }
         this.value = obj;
@@ -116,7 +116,7 @@ public class Variable implements Serializable, InterfaceC2656, Cloneable {
     }
 
     public String toString() {
-        return "Variable: " + AbstractC2628.m5282(this) + ", value:" + this.value + ", lhs = " + this.lhs;
+        return "Variable: " + AbstractC2629.m5327(this) + ", value:" + this.value + ", lhs = " + this.lhs;
     }
 
     public void validateFinalIsSet(boolean z) {
@@ -124,7 +124,7 @@ public class Variable implements Serializable, InterfaceC2656, Cloneable {
             StringBuilder sb = new StringBuilder();
             sb.append(z ? "Static f" : "F");
             sb.append("inal variable ");
-            throw new RuntimeException(AbstractC0053.m146(sb, this.name, " is not initialized."));
+            throw new RuntimeException(AbstractC0053.m151(sb, this.name, " is not initialized."));
         }
     }
 

@@ -1,69 +1,28 @@
 package com.alibaba.fastjson2.reader;
 
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.C2942;
-import java.lang.reflect.Type;
-import java.time.Instant;
-import java.time.LocalDateTime;
-import java.time.LocalTime;
-import java.time.format.DateTimeFormatter;
-import p278.AbstractC8363;
-
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰苏楪世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰苏哲楪世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2716 extends AbstractC8363 implements InterfaceC2787 {
+public final class C2716 extends C2715 {
+    public C2716(Class cls, Class cls2, long j) {
+        super(cls, cls2, null, String.class, j, null);
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C2716 f8277 = new C2716(null, null);
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    /* JADX WARN: Code restructure failed: missing block: B:21:0x0050, code lost:
+    
+        if (r0.mo6137('\"', 'n', 'u', 'l', 'l', '\"') != false) goto L22;
+     */
+    @Override // com.alibaba.fastjson2.reader.C2715, com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        C2942 c2942 = abstractC2898.f9199;
-        if (abstractC2898.mo6073()) {
-            return null;
-        }
-        boolean zMo6135 = abstractC2898.mo6135();
-        boolean z = this.f23070;
-        if (zMo6135) {
-            long jMo6164 = abstractC2898.mo6164();
-            if (z) {
-                jMo6164 *= 1000;
-            }
-            return LocalDateTime.ofInstant(Instant.ofEpochMilli(jMo6164), c2942.m6351()).toLocalTime();
-        }
-        if (this.f23071 == null || abstractC2898.mo6132()) {
-            return abstractC2898.mo6174();
-        }
-        if (this.f23081 || this.f23068) {
-            return abstractC2898.mo6176().toLocalTime();
-        }
-        String strMo6139 = abstractC2898.mo6139();
-        if (strMo6139.isEmpty()) {
-            return null;
-        }
-        if (!this.f23069 && !z) {
-            c2942.getClass();
-            DateTimeFormatter dateTimeFormatterM13851 = m13851();
-            return this.f23067 ? LocalDateTime.parse(strMo6139, dateTimeFormatterM13851).toLocalTime() : LocalTime.parse(strMo6139, dateTimeFormatterM13851);
-        }
-        long j2 = Long.parseLong(strMo6139);
-        if (z) {
-            j2 *= 1000;
-        }
-        return LocalDateTime.ofInstant(Instant.ofEpochMilli(j2), c2942.m6351()).toLocalTime();
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Class mo5453() {
-        return LocalTime.class;
-    }
-
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        return abstractC2898.mo6174();
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final java.lang.Object mo5463(com.alibaba.fastjson2.AbstractC2899 r9, java.lang.reflect.Type r10, java.lang.Object r11, long r12) {
+        /*
+            Method dump skipped, instruction units count: 238
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.reader.C2716.mo5463(com.alibaba.fastjson2.飘花落叶言子哲楪世兰苏, java.lang.reflect.Type, java.lang.Object, long):java.lang.Object");
     }
 }

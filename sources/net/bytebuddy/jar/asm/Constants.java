@@ -7,10 +7,10 @@ import java.io.InputStream;
 import java.util.regex.Pattern;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.pool.TypePool;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class Constants {
     static final int ACC_CONSTRUCTOR = 262144;
@@ -127,7 +127,7 @@ final class Constants {
 
     public static void checkIsPreview(InputStream inputStream) {
         if (inputStream == null) {
-            C5919.m11250("Bytecode not available, can't check class version");
+            C5925.m11311("Bytecode not available, can't check class version");
             return;
         }
         try {
@@ -139,7 +139,7 @@ final class Constants {
                 if (unsignedShort == 65535) {
                     return;
                 }
-                C5919.m11250("ASM10_EXPERIMENTAL can only be used by classes compiled with --enable-preview");
+                C5925.m11311("ASM10_EXPERIMENTAL can only be used by classes compiled with --enable-preview");
             } catch (Throwable th) {
                 try {
                     dataInputStream.close();
@@ -148,7 +148,7 @@ final class Constants {
                 throw th;
             }
         } catch (IOException e) {
-            C8796.m14449("I/O error, can't check class version", e);
+            C8791.m14473("I/O error, can't check class version", e);
         }
     }
 
@@ -164,10 +164,10 @@ final class Constants {
     }
 
     private static /* synthetic */ String stringConcat$1(String str) {
-        return AbstractC0053.m156("net/bytebuddy/jar/asm/util/Trace", str, "Visitor(\\$.*)?");
+        return AbstractC0053.m158("net/bytebuddy/jar/asm/util/Trace", str, "Visitor(\\$.*)?");
     }
 
     private static /* synthetic */ String stringConcat$2(String str) {
-        return AbstractC0053.m156("net/bytebuddy/jar/asm/util/Check", str, "Adapter(\\$.*)?");
+        return AbstractC0053.m158("net/bytebuddy/jar/asm/util/Check", str, "Adapter(\\$.*)?");
     }
 }

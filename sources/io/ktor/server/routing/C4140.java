@@ -1,28 +1,39 @@
 package io.ktor.server.routing;
 
-import p236.C8096;
+import p236.InterfaceC8095;
 
-/* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4140 extends AbstractC4138 {
+public final class C4140 extends AbstractC4139 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C8096 f12545;
+    public final double f12547;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f12546;
+    public final InterfaceC8095 f12548;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C4140(C4153 c4153, String str, C8096 c8096) {
-        super(c4153);
-        c4153.getClass();
-        c8096.getClass();
-        this.f12546 = str;
-        this.f12545 = c8096;
+    public C4140(C4154 c4154, InterfaceC8095 interfaceC8095, double d) {
+        super(c4154);
+        c4154.getClass();
+        interfaceC8095.getClass();
+        this.f12548 = interfaceC8095;
+        this.f12547 = d;
     }
 
     public final String toString() {
-        return "FAILURE \"" + this.f12546 + "\" @ " + this.f12542;
+        String str;
+        StringBuilder sb = new StringBuilder("SUCCESS");
+        InterfaceC8095 interfaceC8095 = this.f12548;
+        if (interfaceC8095.isEmpty()) {
+            str = "";
+        } else {
+            str = "; " + interfaceC8095;
+        }
+        sb.append(str);
+        sb.append(" @ ");
+        sb.append(this.f12546);
+        return sb.toString();
     }
 }

@@ -274,7 +274,7 @@ final class AnnotationWriter extends AnnotationVisitor {
     }
 
     public static void a(AnnotationWriter[] annotationWriterArr, int i, ByteVector byteVector) {
-        int iM142 = AbstractC0053.m142(annotationWriterArr.length, i, 2, 1);
+        int iM143 = AbstractC0053.m143(annotationWriterArr.length, i, 2, 1);
         int i2 = i;
         while (true) {
             int iA = 0;
@@ -285,10 +285,10 @@ final class AnnotationWriter extends AnnotationVisitor {
             if (annotationWriter != null) {
                 iA = annotationWriter.a();
             }
-            iM142 += iA;
+            iM143 += iA;
             i2++;
         }
-        byteVector.putInt(iM142).putByte(annotationWriterArr.length - i);
+        byteVector.putInt(iM143).putByte(annotationWriterArr.length - i);
         while (i < annotationWriterArr.length) {
             AnnotationWriter annotationWriter2 = null;
             int i3 = 0;

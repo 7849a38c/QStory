@@ -5,13 +5,13 @@ import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.ViewOnTouchListenerC0179;
 import com.davemorrissey.labs.subscaleview.R;
-import com.kongzue.dialogx.interfaces.AbstractC3737;
-import com.kongzue.dialogx.interfaces.C3740;
+import com.kongzue.dialogx.interfaces.AbstractC3738;
+import com.kongzue.dialogx.interfaces.C3741;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DialogXFloatingWindowActivity extends AppCompatActivity {
     static WeakReference<DialogXFloatingWindowActivity> dialogXFloatingWindowActivity;
@@ -74,12 +74,12 @@ public class DialogXFloatingWindowActivity extends AppCompatActivity {
         }
         setFromActivityHashCode(getIntent().getIntExtra("from", 0));
         String stringExtra = getIntent().getStringExtra("dialogXKey");
-        C3740 c3740 = stringExtra == null ? null : (C3740) AbstractC3737.f11573.get(stringExtra);
-        if (c3740 == null) {
+        C3741 c3741 = stringExtra == null ? null : (C3741) AbstractC3738.f11578.get(stringExtra);
+        if (c3741 == null) {
             finish();
         } else {
             this.shownDialogXList.add(stringExtra);
-            c3740.m8074(this);
+            c3741.m8061(this);
         }
         getWindow().getDecorView().setOnTouchListener(new ViewOnTouchListenerC0179(this, 2));
     }
@@ -100,10 +100,10 @@ public class DialogXFloatingWindowActivity extends AppCompatActivity {
     }
 
     public void showDialogX(String str) {
-        C3740 c3740 = str == null ? null : (C3740) AbstractC3737.f11573.get(str);
-        if (c3740 != null) {
+        C3741 c3741 = str == null ? null : (C3741) AbstractC3738.f11578.get(str);
+        if (c3741 != null) {
             this.shownDialogXList.add(str);
-            c3740.m8074(this);
+            c3741.m8061(this);
         }
     }
 

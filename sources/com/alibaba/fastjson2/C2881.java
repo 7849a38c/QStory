@@ -1,104 +1,150 @@
 package com.alibaba.fastjson2;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import com.alibaba.fastjson2.util.AbstractC2860;
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import lin.xposed.hook.javaplugin.C5554;
+import net.bytebuddy.description.type.TypeDescription;
+import net.bytebuddy.pool.TypePool;
+
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2881 extends AbstractC2879 {
+public final class C2881 extends AbstractC2878 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final JSONPathFilter$Operator f9111;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final Serializable f9111;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final double f9112;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ int f9112 = 0;
 
-    public C2881(String str, long j, JSONPathFilter$Operator jSONPathFilter$Operator, Double d) {
-        super(str, j);
-        this.f9111 = jSONPathFilter$Operator;
-        this.f9112 = d.doubleValue();
+    /* JADX WARN: Type inference failed for: r5v2, types: [java.io.Serializable, java.lang.String[]] */
+    public C2881(ArrayList arrayList) {
+        ?? r5 = (String[]) arrayList.toArray(new String[0]);
+        this.f9111 = r5;
+        int length = r5.length;
+        long[] jArr = new long[length];
+        for (int i = 0; i < length; i++) {
+            jArr[i] = AbstractC2860.m5774(((String[]) this.f9111)[i]);
+        }
     }
 
-    @Override // com.alibaba.fastjson2.AbstractC2879
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final boolean mo5911() {
-        return this.f9111 == JSONPathFilter$Operator.NE;
+    public final String toString() {
+        int i = this.f9112;
+        Object obj = this.f9111;
+        switch (i) {
+            case 0:
+                return TypeDescription.Generic.OfWildcardType.SYMBOL + ((String) obj);
+            default:
+                StringBuilder sb = new StringBuilder("exists(@");
+                for (String str : (String[]) obj) {
+                    sb.append(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH);
+                    sb.append(str);
+                }
+                sb.append(')');
+                return sb.toString();
+        }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:39:0x005e A[RETURN] */
-    @Override // com.alibaba.fastjson2.AbstractC2879
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final boolean mo5912(java.lang.Object r4) {
-        /*
-            r3 = this;
-            r0 = 0
-            if (r4 != 0) goto L4
-            goto L5f
-        L4:
-            boolean r1 = r4 instanceof java.lang.Boolean
-            if (r1 == 0) goto L1a
-            java.lang.Boolean r4 = (java.lang.Boolean) r4
-            boolean r4 = r4.booleanValue()
-            if (r4 == 0) goto L13
-            r1 = 4607182418800017408(0x3ff0000000000000, double:1.0)
-            goto L15
-        L13:
-            r1 = 0
-        L15:
-            java.lang.Double r4 = java.lang.Double.valueOf(r1)
-            goto L28
-        L1a:
-            boolean r1 = r4 instanceof java.lang.Number
-            if (r1 == 0) goto L60
-            java.lang.Number r4 = (java.lang.Number) r4
-            double r1 = r4.doubleValue()
-            java.lang.Double r4 = java.lang.Double.valueOf(r1)
-        L28:
-            double r1 = r3.f9112
-            java.lang.Double r1 = java.lang.Double.valueOf(r1)
-            int r4 = r4.compareTo(r1)
-            com.alibaba.fastjson2.JSONPathFilter$Operator r3 = r3.f9111
-            int r3 = r3.ordinal()
-            r1 = 1
-            if (r3 == 0) goto L5c
-            if (r3 == r1) goto L59
-            r2 = 2
-            if (r3 == r2) goto L56
-            r2 = 3
-            if (r3 == r2) goto L53
-            r2 = 4
-            if (r3 == r2) goto L50
-            r2 = 5
-            if (r3 != r2) goto L4c
-            if (r4 > 0) goto L5f
-            goto L5e
-        L4c:
-            lin.xposed.hook.javaplugin.C5553.m10825()
-            return r0
-        L50:
-            if (r4 >= 0) goto L5f
-            goto L5e
-        L53:
-            if (r4 < 0) goto L5f
-            goto L5e
-        L56:
-            if (r4 <= 0) goto L5f
-            goto L5e
-        L59:
-            if (r4 == 0) goto L5f
-            goto L5e
-        L5c:
-            if (r4 != 0) goto L5f
-        L5e:
-            return r1
-        L5f:
-            return r0
-        L60:
-            lin.xposed.hook.javaplugin.C5553.m10825()
-            return r0
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.C2881.mo5912(java.lang.Object):boolean");
+    @Override // com.alibaba.fastjson2.AbstractC2878
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final boolean mo5955(C2926 c2926, Object obj) {
+        switch (this.f9112) {
+            case 0:
+                if (obj instanceof Map) {
+                    return ((Map) obj).containsKey((String) this.f9111);
+                }
+                C5554.m10882();
+                return false;
+            default:
+                throw new UnsupportedOperationException();
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.AbstractC2952
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final void mo5953(C2926 c2926) {
+        int i = this.f9112;
+        int i2 = 0;
+        Object obj = this.f9111;
+        switch (i) {
+            case 0:
+                String str = (String) obj;
+                C2926 c29262 = c2926.f9273;
+                Object obj2 = c29262 == null ? c2926.f9270 : c29262.f9269;
+                JSONArray jSONArray = new JSONArray();
+                if (obj2 instanceof List) {
+                    List list = (List) obj2;
+                    while (i2 < list.size()) {
+                        Object obj3 = list.get(i2);
+                        if (obj3 instanceof Map) {
+                            Map map = (Map) obj3;
+                            if (map.containsKey(str) && map.get(str) != null) {
+                                jSONArray.add(obj3);
+                            }
+                        }
+                        i2++;
+                    }
+                    c2926.f9269 = jSONArray;
+                } else if (obj2 instanceof Map) {
+                    c2926.f9269 = ((Map) obj2).get(str) != null ? obj2 : null;
+                } else if (!(obj2 instanceof C2921)) {
+                    C5554.m10882();
+                } else {
+                    List list2 = ((C2921) obj2).f9260;
+                    while (i2 < list2.size()) {
+                        Object obj4 = list2.get(i2);
+                        if (obj4 instanceof Map) {
+                            Map map2 = (Map) obj4;
+                            if (map2.containsKey(str) && map2.get(str) != null) {
+                                jSONArray.add(obj4);
+                            }
+                        }
+                        i2++;
+                    }
+                    if (c2926.f9271 == null) {
+                        c2926.f9269 = jSONArray;
+                    } else {
+                        c2926.f9269 = new C2921(jSONArray);
+                    }
+                }
+                break;
+            default:
+                String[] strArr = (String[]) obj;
+                C2926 c29263 = c2926.f9273;
+                Object obj5 = c29263 == null ? c2926.f9270 : c29263.f9269;
+                Object obj6 = obj5;
+                while (i2 < strArr.length) {
+                    String str2 = strArr[i2];
+                    if (obj6 instanceof Map) {
+                        obj6 = ((Map) obj6).get(str2);
+                        if (i2 == strArr.length - 1 || obj6 == null) {
+                            c2926.f9269 = obj6 != null ? obj5 : null;
+                            break;
+                        }
+                    }
+                    i2++;
+                }
+                break;
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.AbstractC2952
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final void mo5954(AbstractC2899 abstractC2899, C2926 c2926) {
+        switch (this.f9112) {
+            case 0:
+                mo5953(c2926);
+                break;
+            default:
+                mo5953(c2926);
+                break;
+        }
+    }
+
+    public C2881(String str) {
+        this.f9111 = str;
     }
 }

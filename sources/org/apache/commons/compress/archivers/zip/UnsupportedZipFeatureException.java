@@ -3,14 +3,14 @@ package org.apache.commons.compress.archivers.zip;
 import java.io.Serializable;
 import java.util.zip.ZipException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class UnsupportedZipFeatureException extends ZipException {
     private static final long serialVersionUID = 20161219;
-    private final transient C5584 entry;
+    private final transient C5585 entry;
     private final Feature reason;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Feature implements Serializable {
         private static final long serialVersionUID = 4112582948775420359L;
         private final String name;
@@ -29,13 +29,13 @@ public class UnsupportedZipFeatureException extends ZipException {
         }
     }
 
-    public UnsupportedZipFeatureException(ZipMethod zipMethod, C5584 c5584) {
-        super("Unsupported compression method " + c5584.f15371 + " (" + zipMethod.name() + ") used in entry " + c5584.getName());
+    public UnsupportedZipFeatureException(ZipMethod zipMethod, C5585 c5585) {
+        super("Unsupported compression method " + c5585.f15371 + " (" + zipMethod.name() + ") used in entry " + c5585.getName());
         this.reason = Feature.METHOD;
-        this.entry = c5584;
+        this.entry = c5585;
     }
 
-    public C5584 getEntry() {
+    public C5585 getEntry() {
         return this.entry;
     }
 
@@ -43,10 +43,10 @@ public class UnsupportedZipFeatureException extends ZipException {
         return this.reason;
     }
 
-    public UnsupportedZipFeatureException(Feature feature, C5584 c5584) {
-        super("Unsupported feature " + feature + " used in entry " + c5584.getName());
+    public UnsupportedZipFeatureException(Feature feature, C5585 c5585) {
+        super("Unsupported feature " + feature + " used in entry " + c5585.getName());
         this.reason = feature;
-        this.entry = c5584;
+        this.entry = c5585;
     }
 
     public UnsupportedZipFeatureException(Feature feature) {

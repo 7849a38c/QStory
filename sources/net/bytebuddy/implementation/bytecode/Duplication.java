@@ -1,7 +1,7 @@
 package net.bytebuddy.implementation.bytecode;
 
-import io.ktor.util.C4210;
-import lin.xposed.hook.javaplugin.C5553;
+import io.ktor.util.C4211;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.description.type.TypeDefinition;
 import net.bytebuddy.implementation.Implementation;
 import net.bytebuddy.implementation.bytecode.StackManipulation;
@@ -17,7 +17,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'ZERO' uses 
 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
  */
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class Duplication implements StackManipulation {
     private static final /* synthetic */ Duplication[] $VALUES;
@@ -28,7 +28,7 @@ public abstract class Duplication implements StackManipulation {
     protected final StackManipulation.Size size;
 
     /* JADX INFO: renamed from: net.bytebuddy.implementation.bytecode.Duplication$4, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static /* synthetic */ class AnonymousClass4 {
         static final /* synthetic */ int[] $SwitchMap$net$bytebuddy$implementation$bytecode$StackSize;
 
@@ -60,7 +60,7 @@ public abstract class Duplication implements StackManipulation {
     	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
      */
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static final class WithFlip implements StackManipulation {
         private static final /* synthetic */ WithFlip[] $VALUES;
         public static final WithFlip DOUBLE_DOUBLE;
@@ -133,7 +133,7 @@ public abstract class Duplication implements StackManipulation {
                 if (i2 == 2) {
                     return WithFlip.SINGLE_DOUBLE;
                 }
-                C4210.m8614(typeDefinition, "Cannot flip: ");
+                C4211.m8604(typeDefinition, "Cannot flip: ");
                 return null;
             }
         };
@@ -148,7 +148,7 @@ public abstract class Duplication implements StackManipulation {
                 if (i2 == 2) {
                     return WithFlip.DOUBLE_DOUBLE;
                 }
-                C4210.m8614(typeDefinition, "Cannot flip: ");
+                C4211.m8604(typeDefinition, "Cannot flip: ");
                 return null;
             }
         };
@@ -172,7 +172,7 @@ public abstract class Duplication implements StackManipulation {
         if (i == 3) {
             return ZERO;
         }
-        C5553.m10827(typeDefinition, "Unexpected type: ");
+        C5554.m10884(typeDefinition, "Unexpected type: ");
         return null;
     }
 

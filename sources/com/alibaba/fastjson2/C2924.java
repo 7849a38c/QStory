@@ -1,23 +1,10 @@
 package com.alibaba.fastjson2;
 
-import java.util.ArrayList;
+import kotlin.Metadata;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2924 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ArrayList f9265 = new ArrayList();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public String f9266;
-
-    public C2924(String str) {
-        this.f9266 = str;
-    }
-
-    public final String toString() {
-        return InterfaceC2915.m6317(this);
-    }
+@Metadata(d1 = {"\u0000\u000b\n\u0000\n\u0002\u0018\u0002\n\u0000*\u0001\u0000\b\n\u0018\u00002\b\u0012\u0004\u0012\u00028\u00000\u0001¨\u0006\u0002¸\u0006\u0000"}, d2 = {"com/alibaba/fastjson2/飘花落叶言子哲兰楪世苏", "Lcom/alibaba/fastjson2/飘花落叶言子哲苏兰世楪;", "fastjson2-kotlin"}, k = 1, mv = {2, 1, 0}, xi = 176)
+public final class C2924 extends AbstractC2907<Object> {
 }

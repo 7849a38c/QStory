@@ -1,82 +1,94 @@
 package bsh;
 
+import java.util.AbstractList;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
 import java.util.ListIterator;
+import java.util.RandomAccess;
 
-/* JADX INFO: renamed from: bsh.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: bsh.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2638 implements ListIterator {
+public final class C2638 extends AbstractList implements RandomAccess {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ ListIterator f7905;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ C2637 f7906;
+    public final List f7905;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int f7907 = 0;
+    public final List f7906;
 
-    public C2638(C2637 c2637, ListIterator listIterator) {
-        this.f7906 = c2637;
-        this.f7905 = listIterator;
+    public C2638(List list, List list2) {
+        this.f7906 = list;
+        this.f7905 = list2;
     }
 
-    @Override // java.util.ListIterator
-    public final void add(Object obj) {
-        int i = this.f7907;
-        C2637 c2637 = this.f7906;
-        c2637.add(i, obj);
-        this.f7905.add((Integer) c2637.f7903.get(this.f7907));
-        this.f7907 = -1;
+    @Override // java.util.AbstractList, java.util.List
+    public final void add(int i, Object obj) {
+        List list = this.f7905;
+        int iIntValue = i == list.size() ? ((Integer) list.get(i - 1)).intValue() + 1 : ((Integer) list.get(i)).intValue();
+        this.f7906.add(iIntValue, obj);
+        for (int i2 = i; i2 < list.size(); i2++) {
+            list.set(i2, Integer.valueOf(((Integer) list.get(i2)).intValue() + 1));
+        }
+        list.add(i, Integer.valueOf(iIntValue));
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final boolean hasNext() {
-        return this.f7905.hasNext();
+    @Override // java.util.AbstractList, java.util.List
+    public final boolean addAll(int i, Collection collection) {
+        Iterator it = collection.iterator();
+        int i2 = 0;
+        while (it.hasNext()) {
+            add(i2 + i, it.next());
+            i2++;
+        }
+        return i2 > 0;
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.f7905.hasPrevious();
+    @Override // java.util.AbstractList, java.util.List
+    public final Object get(int i) {
+        return this.f7906.get(((Integer) this.f7905.get(i)).intValue());
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final Object next() {
-        ListIterator listIterator = this.f7905;
-        listIterator.next();
-        int iPreviousIndex = listIterator.previousIndex();
-        this.f7907 = iPreviousIndex;
-        return this.f7906.get(iPreviousIndex);
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
+    public final Iterator iterator() {
+        return listIterator();
     }
 
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.f7905.nextIndex();
+    @Override // java.util.AbstractList, java.util.List
+    public final ListIterator listIterator(int i) {
+        return new C2639(this, new ArrayList(this.f7905).listIterator(i));
     }
 
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        ListIterator listIterator = this.f7905;
-        listIterator.previous();
-        int iNextIndex = listIterator.nextIndex();
-        this.f7907 = iNextIndex;
-        return this.f7906.get(iNextIndex);
+    @Override // java.util.AbstractList, java.util.List
+    public final Object remove(int i) {
+        List list = this.f7905;
+        int iIntValue = ((Integer) list.get(i)).intValue();
+        for (int i2 = i + 1; i2 < list.size(); i2++) {
+            list.set(i2, Integer.valueOf(((Integer) list.get(i2)).intValue() - 1));
+        }
+        list.remove(i);
+        return this.f7906.remove(iIntValue);
     }
 
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.f7905.previousIndex();
+    @Override // java.util.AbstractList, java.util.List
+    public final Object set(int i, Object obj) {
+        return this.f7906.set(((Integer) this.f7905.get(i)).intValue(), obj);
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final void remove() {
-        this.f7906.remove(this.f7907);
-        this.f7905.remove();
-        this.f7907 = -1;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.f7905.size();
     }
 
-    @Override // java.util.ListIterator
-    public final void set(Object obj) {
-        this.f7906.set(this.f7907, obj);
+    @Override // java.util.AbstractList, java.util.List
+    public final List subList(int i, int i2) {
+        return new C2638(this.f7906, this.f7905.subList(i, i2));
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final boolean addAll(Collection collection) {
+        return addAll(this.f7905.size(), collection);
     }
 }

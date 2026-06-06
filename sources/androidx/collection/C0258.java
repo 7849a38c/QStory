@@ -5,7 +5,7 @@ import java.util.Collection;
 import java.util.Iterator;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0258 implements Collection {
 
@@ -33,7 +33,7 @@ public final class C0258 implements Collection {
 
     @Override // java.util.Collection
     public final boolean contains(Object obj) {
-        return this.f935.m866(obj) >= 0;
+        return this.f935.m867(obj) >= 0;
     }
 
     @Override // java.util.Collection
@@ -60,11 +60,11 @@ public final class C0258 implements Collection {
     @Override // java.util.Collection
     public final boolean remove(Object obj) {
         C0257 c0257 = this.f935;
-        int iM866 = c0257.m866(obj);
-        if (iM866 < 0) {
+        int iM867 = c0257.m867(obj);
+        if (iM867 < 0) {
             return false;
         }
-        c0257.mo867(iM866);
+        c0257.mo868(iM867);
         return true;
     }
 
@@ -75,8 +75,8 @@ public final class C0258 implements Collection {
         int i2 = 0;
         boolean z = false;
         while (i2 < i) {
-            if (collection.contains(c0257.m870(i2))) {
-                c0257.mo867(i2);
+            if (collection.contains(c0257.m871(i2))) {
+                c0257.mo868(i2);
                 i2--;
                 i--;
                 z = true;
@@ -93,8 +93,8 @@ public final class C0258 implements Collection {
         int i2 = 0;
         boolean z = false;
         while (i2 < i) {
-            if (!collection.contains(c0257.m870(i2))) {
-                c0257.mo867(i2);
+            if (!collection.contains(c0257.m871(i2))) {
+                c0257.mo868(i2);
                 i2--;
                 i--;
                 z = true;
@@ -117,7 +117,7 @@ public final class C0258 implements Collection {
             objArr = (Object[]) Array.newInstance(objArr.getClass().getComponentType(), i);
         }
         for (int i2 = 0; i2 < i; i2++) {
-            objArr[i2] = c0257.m870(i2);
+            objArr[i2] = c0257.m871(i2);
         }
         if (objArr.length > i) {
             objArr[i] = null;
@@ -131,7 +131,7 @@ public final class C0258 implements Collection {
         int i = c0257.f994;
         Object[] objArr = new Object[i];
         for (int i2 = 0; i2 < i; i2++) {
-            objArr[i2] = c0257.m870(i2);
+            objArr[i2] = c0257.m871(i2);
         }
         return objArr;
     }

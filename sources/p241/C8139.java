@@ -1,92 +1,66 @@
 package p241;
 
-import io.ktor.client.engine.AbstractC3878;
-import io.ktor.client.engine.InterfaceC3879;
-import io.ktor.client.utils.C3946;
-import io.ktor.util.AbstractC4216;
-import io.ktor.util.C4203;
-import io.ktor.util.C4208;
+import io.ktor.client.engine.AbstractC3879;
+import io.ktor.client.plugins.C3926;
+import io.ktor.http.content.AbstractC3987;
+import io.ktor.util.C4204;
 import java.util.Map;
-import kotlinx.coroutines.AbstractC5398;
-import kotlinx.coroutines.C5421;
-import p059.C6856;
-import p088.C7166;
-import p236.C8091;
-import p236.C8098;
-import p236.C8100;
-import p236.C8104;
-import p236.C8115;
+import kotlin.collections.EmptySet;
+import kotlinx.coroutines.C5422;
+import kotlinx.coroutines.InterfaceC5452;
+import p236.C8093;
+import p236.C8099;
+import p236.C8117;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰世苏子哲.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪兰世苏子哲.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C8139 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C8100 f22462 = new C8100();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C8098 f22461 = C8098.f22372;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C8115 f22460 = new C8115(2);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public Object f22459 = C3946.f12155;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final C4204 f22449;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public C5421 f22458 = AbstractC5398.m10483();
+    public final InterfaceC5452 f22450;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final C4203 f22457 = AbstractC4216.m8637(true);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final AbstractC3987 f22451;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m13564(C8139 c8139) {
-        c8139.getClass();
-        this.f22461 = c8139.f22461;
-        this.f22459 = c8139.f22459;
-        C4203 c4203 = c8139.f22457;
-        m13566((C6856) c4203.m8597(AbstractC8135.f22447));
-        C8100 c8100 = c8139.f22462;
-        C8100 c81002 = this.f22462;
-        c81002.getClass();
-        c8100.getClass();
-        c81002.f22381 = c8100.f22381;
-        String str = c8100.f22384;
-        str.getClass();
-        c81002.f22384 = str;
-        c81002.m13541(c8100.f22382);
-        c81002.m13542(c8100.f22385);
-        c81002.f22380 = c8100.f22380;
-        c81002.f22379 = c8100.f22379;
-        C8104 c8104 = new C8104(2);
-        AbstractC4216.m8634(c8104, c8100.f22387);
-        c81002.f22387 = c8104;
-        c81002.f22388 = new C8091(c8104);
-        String str2 = c8100.f22386;
-        str2.getClass();
-        c81002.f22386 = str2;
-        c81002.f22383 = c8100.f22383;
-        c81002.m13542(c81002.f22385);
-        AbstractC4216.m8634(this.f22460, c8139.f22460);
-        AbstractC4216.m8645(this.f22457, c4203);
-    }
+    public final C8117 f22452;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m13565(InterfaceC3879 interfaceC3879, Object obj) {
-        ((Map) this.f22457.m8600(AbstractC3878.f12088, new C7166(17))).put(interfaceC3879, obj);
+    public final C8099 f22453;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C8093 f22454;
+
+    public C8139(C8093 c8093, C8099 c8099, C8117 c8117, AbstractC3987 abstractC3987, C5422 c5422, C4204 c4204) {
+        c8099.getClass();
+        c5422.getClass();
+        c4204.getClass();
+        this.f22454 = c8093;
+        this.f22453 = c8099;
+        this.f22452 = c8117;
+        this.f22451 = abstractC3987;
+        this.f22450 = c5422;
+        this.f22449 = c4204;
+        Map map = (Map) c4204.m8587(AbstractC3879.f12093);
+        if (map == null || map.keySet() == null) {
+            EmptySet emptySet = EmptySet.INSTANCE;
+        }
+    }
+
+    public final String toString() {
+        return "HttpRequestData(url=" + this.f22454 + ", method=" + this.f22453 + ')';
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m13566(C6856 c6856) {
-        C4203 c4203 = this.f22457;
-        if (c6856 != null) {
-            c4203.m8596(AbstractC8135.f22447, c6856);
-            return;
+    public final Object m13592() {
+        Map map = (Map) this.f22449.m8587(AbstractC3879.f12093);
+        if (map != null) {
+            return map.get(C3926.f12138);
         }
-        C4208 c4208 = AbstractC8135.f22447;
-        c4203.getClass();
-        c4208.getClass();
-        c4203.m8598().remove(c4208);
+        return null;
     }
 }

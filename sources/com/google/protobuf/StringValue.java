@@ -1,24 +1,24 @@
 package com.google.protobuf;
 
-import com.google.protobuf.AbstractC3532;
+import com.google.protobuf.AbstractC3533;
 import com.google.protobuf.GeneratedMessage;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class StringValue extends GeneratedMessage implements InterfaceC3356 {
+public final class StringValue extends GeneratedMessage implements InterfaceC3357 {
     private static final StringValue DEFAULT_INSTANCE;
-    private static final InterfaceC3374 PARSER;
+    private static final InterfaceC3375 PARSER;
     public static final int VALUE_FIELD_NUMBER = 1;
     private static final long serialVersionUID = 0;
     private byte memoizedIsInitialized;
     private volatile Object value_;
 
     static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "StringValue");
+        AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "StringValue");
         DEFAULT_INSTANCE = new StringValue();
-        PARSER = new C3357();
+        PARSER = new C3358();
     }
 
     private StringValue() {
@@ -31,11 +31,11 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
         return DEFAULT_INSTANCE;
     }
 
-    public static final C3662 getDescriptor() {
-        return AbstractC3729.f11559;
+    public static final C3663 getDescriptor() {
+        return AbstractC3730.f11564;
     }
 
-    public static C3317 newBuilder(StringValue stringValue) {
+    public static C3318 newBuilder(StringValue stringValue) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(stringValue);
     }
 
@@ -48,14 +48,14 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
     }
 
     public static StringValue parseFrom(ByteBuffer byteBuffer) {
-        return (StringValue) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+        return (StringValue) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
     }
 
-    public static InterfaceC3374 parser() {
+    public static InterfaceC3375 parser() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -67,17 +67,17 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
         return getValue().equals(stringValue.getValue()) && getUnknownFields().equals(stringValue.getUnknownFields());
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    public C3662 getDescriptorForType() {
-        return AbstractC3729.f11559;
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    public C3663 getDescriptorForType() {
+        return AbstractC3730.f11564;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public InterfaceC3374 getParserForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public InterfaceC3375 getParserForType() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
     public int getSerializedSize() {
         int i = this.memoizedSize;
         if (i != -1) {
@@ -88,7 +88,7 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
         return serializedSize;
     }
 
-    @Override // com.google.protobuf.InterfaceC3356
+    @Override // com.google.protobuf.InterfaceC3357
     public String getValue() {
         Object obj = this.value_;
         if (obj instanceof String) {
@@ -99,7 +99,7 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
         return stringUtf8;
     }
 
-    @Override // com.google.protobuf.InterfaceC3356
+    @Override // com.google.protobuf.InterfaceC3357
     public ByteString getValueBytes() {
         Object obj = this.value_;
         if (!(obj instanceof String)) {
@@ -110,7 +110,7 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
         return byteStringCopyFromUtf8;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public int hashCode() {
         int i = this.memoizedHashCode;
         if (i != 0) {
@@ -122,13 +122,13 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
     }
 
     @Override // com.google.protobuf.GeneratedMessage
-    public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC3729.f11560;
-        c3618.m7840(StringValue.class, C3317.class);
-        return c3618;
+    public C3619 internalGetFieldAccessorTable() {
+        C3619 c3619 = AbstractC3730.f11565;
+        c3619.m7827(StringValue.class, C3318.class);
+        return c3619;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -141,32 +141,32 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
         return true;
     }
 
-    @Override // com.google.protobuf.AbstractC3532
-    public C3317 newBuilderForType(InterfaceC3531 interfaceC3531) {
-        return new C3317(interfaceC3531, null);
+    @Override // com.google.protobuf.AbstractC3533
+    public C3318 newBuilderForType(InterfaceC3532 interfaceC3532) {
+        return new C3318(interfaceC3532, null);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3317 toBuilder() {
-        C3357 c3357 = null;
-        return this == DEFAULT_INSTANCE ? new C3317(c3357) : new C3317(c3357).mergeFrom(this);
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3318 toBuilder() {
+        C3358 c3358 = null;
+        return this == DEFAULT_INSTANCE ? new C3318(c3358) : new C3318(c3358).mergeFrom(this);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public void writeTo(AbstractC3461 abstractC3461) {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public void writeTo(AbstractC3462 abstractC3462) {
         if (!GeneratedMessage.isStringEmpty(this.value_)) {
-            GeneratedMessage.writeString(abstractC3461, 1, this.value_);
+            GeneratedMessage.writeString(abstractC3462, 1, this.value_);
         }
-        getUnknownFields().writeTo(abstractC3461);
+        getUnknownFields().writeTo(abstractC3462);
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.StringValue$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class C3317 extends GeneratedMessage.AbstractC3304 implements InterfaceC3356 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class C3318 extends GeneratedMessage.AbstractC3305 implements InterfaceC3357 {
         private int bitField0_;
         private Object value_;
 
-        private C3317() {
+        private C3318() {
             this.value_ = "";
         }
 
@@ -176,20 +176,20 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
             }
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3729.f11559;
+        public static final C3663 getDescriptor() {
+            return AbstractC3730.f11564;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public StringValue build() {
             StringValue stringValueBuildPartial = buildPartial();
             if (stringValueBuildPartial.isInitialized()) {
                 return stringValueBuildPartial;
             }
-            throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) stringValueBuildPartial);
+            throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) stringValueBuildPartial);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public StringValue buildPartial() {
             StringValue stringValue = new StringValue(this, null);
             if (this.bitField0_ != 0) {
@@ -199,28 +199,28 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
             return stringValue;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
         /* JADX INFO: renamed from: clear */
-        public C3317 mo7355clear() {
-            super.mo7355clear();
+        public C3318 mo7342clear() {
+            super.mo7342clear();
             this.bitField0_ = 0;
             this.value_ = "";
             return this;
         }
 
-        public C3317 clearValue() {
+        public C3318 clearValue() {
             this.value_ = StringValue.getDefaultInstance().getValue();
             this.bitField0_ &= -2;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3729.f11559;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3730.f11564;
         }
 
-        @Override // com.google.protobuf.InterfaceC3356
+        @Override // com.google.protobuf.InterfaceC3357
         public String getValue() {
             Object obj = this.value_;
             if (obj instanceof String) {
@@ -231,7 +231,7 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
             return stringUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3356
+        @Override // com.google.protobuf.InterfaceC3357
         public ByteString getValueBytes() {
             Object obj = this.value_;
             if (!(obj instanceof String)) {
@@ -242,31 +242,31 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
             return byteStringCopyFromUtf8;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3729.f11560;
-            c3618.m7840(StringValue.class, C3317.class);
-            return c3618;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3730.f11565;
+            c3619.m7827(StringValue.class, C3318.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             return true;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-        public C3317 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            c3696.getClass();
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+        public C3318 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            c3697.getClass();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iMo7718 = abstractC3473.mo7718();
-                        if (iMo7718 != 0) {
-                            if (iMo7718 == 10) {
-                                this.value_ = abstractC3473.mo7719();
+                        int iMo7705 = abstractC3474.mo7705();
+                        if (iMo7705 != 0) {
+                            if (iMo7705 == 10) {
+                                this.value_ = abstractC3474.mo7706();
                                 this.bitField0_ |= 1;
-                            } else if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                            } else if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                             }
                         }
                         z = true;
@@ -282,7 +282,7 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
             return this;
         }
 
-        public C3317 setValue(String str) {
+        public C3318 setValue(String str) {
             str.getClass();
             this.value_ = str;
             this.bitField0_ |= 1;
@@ -290,43 +290,43 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
             return this;
         }
 
-        public C3317 setValueBytes(ByteString byteString) {
+        public C3318 setValueBytes(ByteString byteString) {
             byteString.getClass();
-            AbstractC3528.checkByteStringIsUtf8(byteString);
+            AbstractC3529.checkByteStringIsUtf8(byteString);
             this.value_ = byteString;
             this.bitField0_ |= 1;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public StringValue getDefaultInstanceForType() {
             return StringValue.getDefaultInstance();
         }
 
-        public /* synthetic */ C3317(C3357 c3357) {
+        public /* synthetic */ C3318(C3358 c3358) {
             this();
         }
 
-        public /* synthetic */ C3317(InterfaceC3531 interfaceC3531, C3357 c3357) {
-            this(interfaceC3531);
+        public /* synthetic */ C3318(InterfaceC3532 interfaceC3532, C3358 c3358) {
+            this(interfaceC3532);
         }
 
-        private C3317(InterfaceC3531 interfaceC3531) {
-            super(interfaceC3531);
+        private C3318(InterfaceC3532 interfaceC3532) {
+            super(interfaceC3532);
             this.value_ = "";
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-        public C3317 mergeFrom(InterfaceC3452 interfaceC3452) {
-            if (interfaceC3452 instanceof StringValue) {
-                return mergeFrom((StringValue) interfaceC3452);
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+        public C3318 mergeFrom(InterfaceC3453 interfaceC3453) {
+            if (interfaceC3453 instanceof StringValue) {
+                return mergeFrom((StringValue) interfaceC3453);
             }
-            super.mergeFrom(interfaceC3452);
+            super.mergeFrom(interfaceC3453);
             return this;
         }
 
-        public C3317 mergeFrom(StringValue stringValue) {
+        public C3318 mergeFrom(StringValue stringValue) {
             if (stringValue == StringValue.getDefaultInstance()) {
                 return this;
             }
@@ -341,67 +341,67 @@ public final class StringValue extends GeneratedMessage implements InterfaceC335
         }
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
     public StringValue getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
     }
 
-    public static StringValue parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-        return (StringValue) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+    public static StringValue parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+        return (StringValue) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3317 newBuilderForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3318 newBuilderForType() {
         return newBuilder();
     }
 
-    public static C3317 newBuilder() {
+    public static C3318 newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
     }
 
-    private StringValue(GeneratedMessage.AbstractC3304 abstractC3304) {
-        super(abstractC3304);
+    private StringValue(GeneratedMessage.AbstractC3305 abstractC3305) {
+        super(abstractC3305);
         this.value_ = "";
         this.memoizedIsInitialized = (byte) -1;
     }
 
-    public static StringValue parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-        return (StringValue) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+    public static StringValue parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+        return (StringValue) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
     }
 
-    public /* synthetic */ StringValue(GeneratedMessage.AbstractC3304 abstractC3304, C3357 c3357) {
-        this(abstractC3304);
+    public /* synthetic */ StringValue(GeneratedMessage.AbstractC3305 abstractC3305, C3358 c3358) {
+        this(abstractC3305);
     }
 
     public static StringValue parseFrom(ByteString byteString) {
-        return (StringValue) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+        return (StringValue) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
     }
 
-    public static StringValue parseFrom(ByteString byteString, C3696 c3696) {
-        return (StringValue) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+    public static StringValue parseFrom(ByteString byteString, C3697 c3697) {
+        return (StringValue) ((AbstractC3528) PARSER).m7754(byteString, c3697);
     }
 
     public static StringValue parseFrom(byte[] bArr) {
-        return (StringValue) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+        return (StringValue) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
     }
 
-    public static StringValue parseFrom(byte[] bArr, C3696 c3696) {
-        return (StringValue) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+    public static StringValue parseFrom(byte[] bArr, C3697 c3697) {
+        return (StringValue) ((AbstractC3528) PARSER).m7752(bArr, c3697);
     }
 
     public static StringValue parseFrom(InputStream inputStream) {
         return (StringValue) GeneratedMessage.parseWithIOException(PARSER, inputStream);
     }
 
-    public static StringValue parseFrom(InputStream inputStream, C3696 c3696) {
-        return (StringValue) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+    public static StringValue parseFrom(InputStream inputStream, C3697 c3697) {
+        return (StringValue) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
     }
 
-    public static StringValue parseFrom(AbstractC3473 abstractC3473) {
-        return (StringValue) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+    public static StringValue parseFrom(AbstractC3474 abstractC3474) {
+        return (StringValue) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
     }
 
-    public static StringValue parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-        return (StringValue) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+    public static StringValue parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+        return (StringValue) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
     }
 }

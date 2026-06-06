@@ -7,25 +7,25 @@ import androidx.collection.C0243;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.function.Predicate;
-import kotlin.jvm.internal.AbstractC4381;
-import p054.InterfaceC6566;
+import kotlin.jvm.internal.AbstractC4382;
+import p054.InterfaceC6567;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子苏兰世哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1714 implements Collection, InterfaceC6566 {
+public final class C1714 implements Collection, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C0243 f4984;
+    public final C0243 f4985;
 
     public C1714() {
         int i = AbstractC0292.f1015;
-        this.f4984 = new C0243(6);
+        this.f4985 = new C0243(6);
     }
 
     @Override // java.util.Collection
     public final boolean add(Object obj) {
-        return this.f4984.m765(obj);
+        return this.f4985.m766(obj);
     }
 
     @Override // java.util.Collection
@@ -35,19 +35,19 @@ public final class C1714 implements Collection, InterfaceC6566 {
 
     @Override // java.util.Collection
     public final void clear() {
-        this.f4984.m764();
+        this.f4985.m765();
     }
 
     @Override // java.util.Collection
     public final boolean contains(Object obj) {
-        return this.f4984.m886(obj);
+        return this.f4985.m887(obj);
     }
 
     @Override // java.util.Collection
     public final boolean containsAll(Collection collection) {
         Iterator it = collection.iterator();
         while (it.hasNext()) {
-            if (!this.f4984.m886(it.next())) {
+            if (!this.f4985.m887(it.next())) {
                 return false;
             }
         }
@@ -56,24 +56,24 @@ public final class C1714 implements Collection, InterfaceC6566 {
 
     @Override // java.util.Collection
     public final boolean isEmpty() {
-        return this.f4984.f1014 == 0;
+        return this.f4985.f1014 == 0;
     }
 
     @Override // java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        C0243 c0243 = this.f4984;
+        C0243 c0243 = this.f4985;
         c0243.getClass();
         return new C0239(new C0240(c0243));
     }
 
     @Override // java.util.Collection
     public final boolean remove(Object obj) {
-        return this.f4984.m767(obj);
+        return this.f4985.m768(obj);
     }
 
     @Override // java.util.Collection
     public final boolean removeAll(Collection collection) {
-        return this.f4984.m767(collection);
+        return this.f4985.m768(collection);
     }
 
     @Override // java.util.Collection
@@ -83,21 +83,21 @@ public final class C1714 implements Collection, InterfaceC6566 {
 
     @Override // java.util.Collection
     public final boolean retainAll(Collection collection) {
-        return this.f4984.m768(collection);
+        return this.f4985.m769(collection);
     }
 
     @Override // java.util.Collection
     public final int size() {
-        return this.f4984.f1014;
+        return this.f4985.f1014;
     }
 
     @Override // java.util.Collection
     public final Object[] toArray() {
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     @Override // java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        return AbstractC4381.m8884(this, objArr);
+        return AbstractC4382.m8874(this, objArr);
     }
 }

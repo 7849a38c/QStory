@@ -1,34 +1,34 @@
 package lin.xposed.hook.javaplugin.controller;
 
 import androidx.compose.material.ripple.RunnableC1107;
-import com.bumptech.glide.AbstractC3056;
-import io.ktor.client.plugins.AbstractC3932;
+import io.ktor.client.plugins.AbstractC3933;
 import java.io.File;
 import java.util.ArrayList;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.util.qq.QQEnvTool;
-import p026.AbstractC6296;
-import p035.AbstractC6340;
-import p391.C9114;
+import p026.AbstractC6314;
+import p036.AbstractC6358;
+import p287.AbstractC8405;
+import p391.C9095;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class AutoLoadPlugin extends AbstractC6296 {
-    private static final String CONFIG_FILE_NAME = AbstractC3056.m6668(-3937617216670008743L);
-    private static final C9114 configUtils = new C9114(AbstractC3056.m6668(-3937617216670008743L), 0);
+public class AutoLoadPlugin extends AbstractC6314 {
+    private static final String CONFIG_FILE_NAME = AbstractC8405.m13972(612);
+    private static final C9095 configUtils = new C9095(AbstractC8405.m13972(612), 0);
 
     public static void addAutoLoadPlugin(PluginInfo pluginInfo) {
-        C9114 c9114 = configUtils;
-        ArrayList arrayListM14643 = c9114.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L));
-        if (arrayListM14643.contains(pluginInfo.getPluginID())) {
+        C9095 c9095 = configUtils;
+        ArrayList arrayListM14680 = c9095.m14680(String.class, AbstractC8405.m13972(612));
+        if (arrayListM14680.contains(pluginInfo.getPluginID())) {
             return;
         }
-        arrayListM14643.add(pluginInfo.getPluginID());
-        c9114.m14640(arrayListM14643, AbstractC3056.m6668(-3937617216670008743L));
+        arrayListM14680.add(pluginInfo.getPluginID());
+        c9095.m14677(arrayListM14680, AbstractC8405.m13972(612));
     }
 
     public static boolean isAutoLoading(PluginInfo pluginInfo) {
-        return configUtils.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L)).contains(pluginInfo.getPluginID());
+        return configUtils.m14680(String.class, AbstractC8405.m13972(612)).contains(pluginInfo.getPluginID());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -43,15 +43,15 @@ public class AutoLoadPlugin extends AbstractC6296 {
         try {
             startAutoLoadPlugin();
         } catch (Exception e) {
-            getExceptionCollectionToolInstance().m11804(e);
+            getExceptionCollectionToolInstance().m11832(e);
         }
     }
 
     public static void removeAutoloadPlugin(PluginInfo pluginInfo) {
-        C9114 c9114 = configUtils;
-        ArrayList arrayListM14643 = c9114.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L));
-        arrayListM14643.remove(pluginInfo.getPluginID());
-        c9114.m14640(arrayListM14643, AbstractC3056.m6668(-3937617216670008743L));
+        C9095 c9095 = configUtils;
+        ArrayList arrayListM14680 = c9095.m14680(String.class, AbstractC8405.m13972(612));
+        arrayListM14680.remove(pluginInfo.getPluginID());
+        c9095.m14677(arrayListM14680, AbstractC8405.m13972(612));
     }
 
     private ArrayList<PluginInfo> scanAllJavaPluginInfo() {
@@ -69,31 +69,31 @@ public class AutoLoadPlugin extends AbstractC6296 {
     }
 
     private File[] scanScriptDirectory() {
-        return new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L))).listFiles(new C5531(0));
+        return new File(AbstractC3933.m8315().concat(AbstractC8405.m13973("喵呜喵呜呜呜喵喵~喵喵呜喵喵呜喵呜~喵喵喵呜喵呜呜喵~喵喵喵呜呜呜喵呜~喵喵喵喵喵喵呜喵~喵喵喵喵喵呜喵呜~喵喵喵喵呜呜呜呜"))).listFiles(new C5532(0));
     }
 
-    @Override // p026.AbstractC6296
+    @Override // p026.AbstractC6314
     public boolean isLoadedByDefault() {
         return true;
     }
 
-    @Override // p026.AbstractC6296
+    @Override // p026.AbstractC6314
     public void loadHook(ClassLoader classLoader) {
-        if (AbstractC6340.m11895() || AbstractC6340.f17464.equals(AbstractC3056.m6668(-3937555257471796647L))) {
+        if (AbstractC6358.m11943() || AbstractC6358.f17511.equals(AbstractC8405.m13972(61))) {
             new Thread(new RunnableC1107(this, 8)).start();
         }
     }
 
     public void startAutoLoadPlugin() {
-        ArrayList arrayListM14643 = configUtils.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L));
+        ArrayList arrayListM14680 = configUtils.m14680(String.class, AbstractC8405.m13972(612));
         ArrayList arrayList = new ArrayList();
         for (PluginInfo pluginInfo : scanAllJavaPluginInfo()) {
             String pluginID = pluginInfo.getPluginID();
-            if (arrayListM14643.contains(pluginID)) {
+            if (arrayListM14680.contains(pluginID)) {
                 arrayList.add(pluginID);
                 PluginManager.loadPlugin(null, pluginInfo);
             }
         }
-        configUtils.m14640(arrayList, AbstractC3056.m6668(-3937617216670008743L));
+        configUtils.m14677(arrayList, AbstractC8405.m13972(612));
     }
 }

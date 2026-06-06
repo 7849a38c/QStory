@@ -1,100 +1,113 @@
 package p071;
 
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Class;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$CompilerPluginData;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Constructor;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Contract;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Effect;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Expression;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Function;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Package;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$PackageFragment;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$QualifiedNameTable;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$StringTable;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Type;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$TypeAlias;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$TypeParameter;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$TypeTable;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$ValueParameter;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirementTable;
 import kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmFieldSignature;
-import kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmMethodSignature;
-import kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmPropertySignature;
-import kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$StringTableTypes;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4711;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4708;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4725;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4729;
+import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701;
+import kotlin.reflect.jvm.internal.impl.protobuf.UninitializedMessageException;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪哲兰苏子.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世楪哲兰苏子.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6916 extends AbstractC4711 {
+public final class C6916 extends AbstractC4729 implements InterfaceC4700 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f18456;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public int f18448;
 
-    public /* synthetic */ C6916(int i) {
-        this.f18456 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public int f18449;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public int f18450;
+
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4717
+    public final InterfaceC4701 build() {
+        JvmProtoBuf$JvmFieldSignature jvmProtoBuf$JvmFieldSignatureM12211 = m12211();
+        if (jvmProtoBuf$JvmFieldSignatureM12211.isInitialized()) {
+            return jvmProtoBuf$JvmFieldSignatureM12211;
+        }
+        throw new UninitializedMessageException(jvmProtoBuf$JvmFieldSignatureM12211);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo9282(C4708 c4708, C4725 c4725) {
-        switch (this.f18456) {
-            case 0:
-                return new JvmProtoBuf$JvmFieldSignature(c4708, c4725);
-            case 1:
-                return new JvmProtoBuf$JvmMethodSignature(c4708, c4725);
-            case 2:
-                return new JvmProtoBuf$JvmPropertySignature(c4708, c4725);
-            case 3:
-                return new JvmProtoBuf$StringTableTypes(c4708, c4725);
-            case 4:
-                return new ProtoBuf$Annotation(c4708, c4725);
-            case 5:
-                return new ProtoBuf$Class(c4708, c4725);
-            case 6:
-                return new ProtoBuf$CompilerPluginData(c4708, c4725);
-            case 7:
-                return new ProtoBuf$Constructor(c4708, c4725);
-            case 8:
-                return new ProtoBuf$Contract(c4708, c4725);
-            case 9:
-                return new ProtoBuf$Effect(c4708, c4725);
-            case 10:
-                return new ProtoBuf$EnumEntry(c4708, c4725);
-            case 11:
-                return new ProtoBuf$Expression(c4708, c4725);
-            case 12:
-                return new ProtoBuf$Function(c4708, c4725);
-            case 13:
-                return new ProtoBuf$Package(c4708, c4725);
-            case 14:
-                return new ProtoBuf$PackageFragment(c4708, c4725);
-            case 15:
-                return new ProtoBuf$Property(c4708, c4725);
-            case 16:
-                return new ProtoBuf$QualifiedNameTable(c4708, c4725);
-            case 17:
-                return new ProtoBuf$StringTable(c4708, c4725);
-            case 18:
-                return new ProtoBuf$Type(c4708, c4725);
-            case 19:
-                return new ProtoBuf$TypeAlias(c4708, c4725);
-            case 20:
-                return new ProtoBuf$TypeParameter(c4708, c4725);
-            case 21:
-                return new ProtoBuf$TypeTable(c4708, c4725);
-            case 22:
-                return new ProtoBuf$ValueParameter(c4708, c4725);
-            case 23:
-                return new ProtoBuf$VersionRequirement(c4708, c4725);
-            default:
-                return new ProtoBuf$VersionRequirementTable(c4708, c4725);
+    public final Object clone() {
+        C6916 c6916 = new C6916();
+        c6916.m12210(m12211());
+        return c6916;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final void m12210(JvmProtoBuf$JvmFieldSignature jvmProtoBuf$JvmFieldSignature) {
+        if (jvmProtoBuf$JvmFieldSignature == JvmProtoBuf$JvmFieldSignature.getDefaultInstance()) {
+            return;
         }
+        if (jvmProtoBuf$JvmFieldSignature.hasName()) {
+            int name = jvmProtoBuf$JvmFieldSignature.getName();
+            this.f18449 |= 1;
+            this.f18450 = name;
+        }
+        if (jvmProtoBuf$JvmFieldSignature.hasDesc()) {
+            int desc = jvmProtoBuf$JvmFieldSignature.getDesc();
+            this.f18449 |= 2;
+            this.f18448 = desc;
+        }
+        this.f13808 = this.f13808.m9401(jvmProtoBuf$JvmFieldSignature.unknownFields);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final JvmProtoBuf$JvmFieldSignature m12211() {
+        JvmProtoBuf$JvmFieldSignature jvmProtoBuf$JvmFieldSignature = new JvmProtoBuf$JvmFieldSignature(this);
+        int i = this.f18449;
+        int i2 = (i & 1) != 1 ? 0 : 1;
+        jvmProtoBuf$JvmFieldSignature.name_ = this.f18450;
+        if ((i & 2) == 2) {
+            i2 |= 2;
+        }
+        jvmProtoBuf$JvmFieldSignature.desc_ = this.f18448;
+        jvmProtoBuf$JvmFieldSignature.bitField0_ = i2;
+        return jvmProtoBuf$JvmFieldSignature;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4729
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final /* bridge */ /* synthetic */ AbstractC4729 mo9270(GeneratedMessageLite generatedMessageLite) {
+        m12210((JvmProtoBuf$JvmFieldSignature) generatedMessageLite);
+        return this;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:14:0x001b  */
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4717
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4717 mo9271(kotlin.reflect.jvm.internal.impl.protobuf.C4709 r3, kotlin.reflect.jvm.internal.impl.protobuf.C4726 r4) throws java.lang.Throwable {
+        /*
+            r2 = this;
+            r0 = 0
+            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪哲苏兰 r1 = kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmFieldSignature.PARSER     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            java.lang.Object r3 = r1.mo9272(r3, r4)     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmFieldSignature r3 = (kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmFieldSignature) r3     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            r2.m12210(r3)
+            return r2
+        Ld:
+            r3 = move-exception
+            goto L19
+        Lf:
+            r3 = move-exception
+            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪苏哲兰 r4 = r3.getUnfinishedMessage()     // Catch: java.lang.Throwable -> Ld
+            kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmFieldSignature r4 = (kotlin.reflect.jvm.internal.impl.metadata.jvm.JvmProtoBuf$JvmFieldSignature) r4     // Catch: java.lang.Throwable -> Ld
+            throw r3     // Catch: java.lang.Throwable -> L17
+        L17:
+            r3 = move-exception
+            r0 = r4
+        L19:
+            if (r0 == 0) goto L1e
+            r2.m12210(r0)
+        L1e:
+            throw r3
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p071.C6916.mo9271(kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世兰苏哲, kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪苏世兰哲):kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪兰哲苏世");
     }
 }

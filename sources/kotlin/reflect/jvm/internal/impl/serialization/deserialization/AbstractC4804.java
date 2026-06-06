@@ -1,81 +1,19 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization;
 
-import kotlin.reflect.jvm.internal.impl.descriptors.CallableMemberDescriptor$Kind;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$MemberKind;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Visibility;
+import kotlin.reflect.jvm.internal.impl.name.C4687;
+import kotlin.reflect.jvm.internal.impl.name.C4689;
+import kotlin.reflect.jvm.internal.impl.name.C4691;
+import p049.AbstractC6526;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract /* synthetic */ class AbstractC4804 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f14007;
+public abstract class AbstractC4804 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f14008;
+    public static final C4687 f14010 = new C4687("kotlin.suspend");
 
     static {
-        int[] iArr = new int[ProtoBuf$MemberKind.values().length];
-        try {
-            iArr[ProtoBuf$MemberKind.DECLARATION.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            iArr[ProtoBuf$MemberKind.FAKE_OVERRIDE.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            iArr[ProtoBuf$MemberKind.DELEGATION.ordinal()] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            iArr[ProtoBuf$MemberKind.SYNTHESIZED.ordinal()] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        f14008 = iArr;
-        int[] iArr2 = new int[CallableMemberDescriptor$Kind.values().length];
-        try {
-            iArr2[CallableMemberDescriptor$Kind.DECLARATION.ordinal()] = 1;
-        } catch (NoSuchFieldError unused5) {
-        }
-        try {
-            iArr2[CallableMemberDescriptor$Kind.FAKE_OVERRIDE.ordinal()] = 2;
-        } catch (NoSuchFieldError unused6) {
-        }
-        try {
-            iArr2[CallableMemberDescriptor$Kind.DELEGATION.ordinal()] = 3;
-        } catch (NoSuchFieldError unused7) {
-        }
-        try {
-            iArr2[CallableMemberDescriptor$Kind.SYNTHESIZED.ordinal()] = 4;
-        } catch (NoSuchFieldError unused8) {
-        }
-        int[] iArr3 = new int[ProtoBuf$Visibility.values().length];
-        try {
-            iArr3[ProtoBuf$Visibility.INTERNAL.ordinal()] = 1;
-        } catch (NoSuchFieldError unused9) {
-        }
-        try {
-            iArr3[ProtoBuf$Visibility.PRIVATE.ordinal()] = 2;
-        } catch (NoSuchFieldError unused10) {
-        }
-        try {
-            iArr3[ProtoBuf$Visibility.PRIVATE_TO_THIS.ordinal()] = 3;
-        } catch (NoSuchFieldError unused11) {
-        }
-        try {
-            iArr3[ProtoBuf$Visibility.PROTECTED.ordinal()] = 4;
-        } catch (NoSuchFieldError unused12) {
-        }
-        try {
-            iArr3[ProtoBuf$Visibility.PUBLIC.ordinal()] = 5;
-        } catch (NoSuchFieldError unused13) {
-        }
-        try {
-            iArr3[ProtoBuf$Visibility.LOCAL.ordinal()] = 6;
-        } catch (NoSuchFieldError unused14) {
-        }
-        f14007 = iArr3;
+        new C4689(AbstractC6526.f17853, C4691.m9330("suspend"));
     }
 }

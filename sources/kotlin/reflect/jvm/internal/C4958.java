@@ -1,32 +1,34 @@
 package kotlin.reflect.jvm.internal;
 
-import com.bumptech.glide.AbstractC3056;
-import p052.InterfaceC6542;
+import kotlin.reflect.InterfaceC5088;
+import kotlin.reflect.InterfaceC5098;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4958 implements InterfaceC6542 {
+public final class C4958 extends AbstractC4963 implements InterfaceC5098 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C4948 f14335;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final C4949 f14336;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f14336;
-
-    public /* synthetic */ C4958(C4948 c4948, int i) {
-        this.f14336 = i;
-        this.f14335 = c4948;
+    public C4958(C4949 c4949) {
+        this.f14336 = c4949;
     }
 
-    @Override // p052.InterfaceC6542
+    @Override // p052.InterfaceC6543
     public final Object invoke() {
-        int i = this.f14336;
-        C4948 c4948 = this.f14335;
-        switch (i) {
-            case 0:
-                return new C4957(c4948);
-            default:
-                return AbstractC3056.m6687(c4948, c4948.m9941(), null, null);
-        }
+        return ((C4958) this.f14336.f14320.getValue()).call(new Object[0]);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.AbstractC4953
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏 */
+    public final AbstractC4942 mo9949() {
+        return this.f14336;
+    }
+
+    @Override // kotlin.reflect.InterfaceC5105
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final InterfaceC5088 mo9950() {
+        return this.f14336;
     }
 }

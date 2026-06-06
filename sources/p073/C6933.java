@@ -1,78 +1,88 @@
 package p073;
 
-import kotlin.C5175;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.impl.builtins.jvm.C4409;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4476;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
-import kotlin.reflect.jvm.internal.impl.name.C4686;
-import kotlin.reflect.jvm.internal.impl.name.C4690;
-import kotlin.reflect.jvm.internal.impl.resolve.ReturnValueStatus;
-import kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.AbstractC4772;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4913;
-import p052.InterfaceC6557;
-import p079.C7005;
-import p082.C7034;
+import androidx.compose.foundation.C1030;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import kotlin.Pair;
+import kotlin.collections.AbstractC4339;
+import kotlin.collections.AbstractC4345;
+import kotlin.collections.C4338;
+import kotlin.collections.C4341;
+import kotlin.collections.C4342;
+import kotlin.reflect.jvm.internal.impl.resolve.jvm.JvmPrimitiveType;
+import kotlin.reflect.jvm.internal.impl.types.C4871;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪哲子苏兰.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: renamed from: 飘花落叶言世楪哲子苏兰.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6933 implements InterfaceC6557 {
+public final class C6933 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f18506;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f18496;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C6933 f18504 = new C6933(0);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final ArrayList f18495 = new ArrayList();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final C6933 f18505 = new C6933(1);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public Pair f18494 = new Pair("V", null);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public static final C6933 f18503 = new C6933(2);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public static final C6933 f18502 = new C6933(3);
-
-    public /* synthetic */ C6933(int i) {
-        this.f18506 = i;
+    public C6933(C4871 c4871, String str, String str2) {
+        this.f18496 = str2;
     }
 
-    @Override // p052.InterfaceC6557
-    public final Object invoke(Object obj) {
-        switch (this.f18506) {
-            case 0:
-                InterfaceC4479 interfaceC4479 = (InterfaceC4479) obj;
-                interfaceC4479.getClass();
-                C7005 c7005Mo9042 = interfaceC4479.mo9042();
-                c7005Mo9042.getClass();
-                return c7005Mo9042.getType();
-            case 1:
-                InterfaceC4479 interfaceC44792 = (InterfaceC4479) obj;
-                interfaceC44792.getClass();
-                AbstractC4881 returnType = interfaceC44792.getReturnType();
-                returnType.getClass();
-                return returnType;
-            case 2:
-                AbstractC4913 abstractC4913 = (AbstractC4913) obj;
-                abstractC4913.getClass();
-                return Boolean.valueOf(abstractC4913 instanceof C7034);
-            case 3:
-                InterfaceC4476 interfaceC4476Mo9221 = ((AbstractC4913) obj).mo9732().mo9221();
-                if (interfaceC4476Mo9221 == null) {
-                    return Boolean.FALSE;
-                }
-                C4690 name = interfaceC4476Mo9221.getName();
-                C4686 c4686 = C4409.f12978;
-                return Boolean.valueOf(AbstractC4394.m8917(name, c4686.f13692.m9328()) && AbstractC4394.m8917(AbstractC4772.m9511(interfaceC4476Mo9221), c4686));
-            default:
-                C6932 c6932 = (C6932) obj;
-                c6932.getClass();
-                String strConcat = "java/util/".concat("Spliterator");
-                C6924 c6924 = AbstractC6940.f18520;
-                c6932.m12201(strConcat, c6924, c6924);
-                ReturnValueStatus returnValueStatus = ReturnValueStatus.MustUse;
-                return C5175.f14739;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final void m12228(JvmPrimitiveType jvmPrimitiveType) {
+        jvmPrimitiveType.getClass();
+        this.f18494 = new Pair(jvmPrimitiveType.getDesc(), null);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m12229(String str, C6925... c6925Arr) {
+        str.getClass();
+        C4342 c4342 = new C4342(new C1030(c6925Arr, 19), 1);
+        int iM8772 = AbstractC4339.m8772(AbstractC4345.m8822(c4342, 10));
+        if (iM8772 < 16) {
+            iM8772 = 16;
         }
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iM8772);
+        Iterator it = c4342.iterator();
+        while (true) {
+            C4338 c4338 = (C4338) it;
+            if (!c4338.f12919.hasNext()) {
+                this.f18494 = new Pair(str, new C6935(linkedHashMap));
+                return;
+            } else {
+                C4341 c4341 = (C4341) c4338.next();
+                linkedHashMap.put(Integer.valueOf(c4341.f12924), (C6925) c4341.f12923);
+            }
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void m12230(String str, C6925... c6925Arr) {
+        C6935 c6935;
+        str.getClass();
+        if (c6925Arr.length == 0) {
+            c6935 = null;
+        } else {
+            C4342 c4342 = new C4342(new C1030(c6925Arr, 19), 1);
+            int iM8772 = AbstractC4339.m8772(AbstractC4345.m8822(c4342, 10));
+            if (iM8772 < 16) {
+                iM8772 = 16;
+            }
+            LinkedHashMap linkedHashMap = new LinkedHashMap(iM8772);
+            Iterator it = c4342.iterator();
+            while (true) {
+                C4338 c4338 = (C4338) it;
+                if (!c4338.f12919.hasNext()) {
+                    break;
+                }
+                C4341 c4341 = (C4341) c4338.next();
+                linkedHashMap.put(Integer.valueOf(c4341.f12924), (C6925) c4341.f12923);
+            }
+            c6935 = new C6935(linkedHashMap);
+        }
+        this.f18495.add(new Pair(str, c6935));
     }
 }

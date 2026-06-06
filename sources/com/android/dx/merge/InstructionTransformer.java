@@ -6,7 +6,7 @@ import com.android.dx.io.CodeReader;
 import com.android.dx.io.instructions.DecodedInstruction;
 import com.android.dx.io.instructions.ShortArrayCodeOutput;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class InstructionTransformer {
     private IndexMap indexMap;
@@ -14,7 +14,7 @@ final class InstructionTransformer {
     private DecodedInstruction[] mappedInstructions;
     private final CodeReader reader;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class CallSiteVisitor implements CodeReader.Visitor {
         private CallSiteVisitor() {
         }
@@ -25,7 +25,7 @@ final class InstructionTransformer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class FieldVisitor implements CodeReader.Visitor {
         private FieldVisitor() {
         }
@@ -38,7 +38,7 @@ final class InstructionTransformer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class GenericVisitor implements CodeReader.Visitor {
         private GenericVisitor() {
         }
@@ -49,7 +49,7 @@ final class InstructionTransformer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class MethodAndProtoVisitor implements CodeReader.Visitor {
         private MethodAndProtoVisitor() {
         }
@@ -60,7 +60,7 @@ final class InstructionTransformer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class MethodVisitor implements CodeReader.Visitor {
         private MethodVisitor() {
         }
@@ -73,7 +73,7 @@ final class InstructionTransformer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class StringVisitor implements CodeReader.Visitor {
         private StringVisitor() {
         }
@@ -86,7 +86,7 @@ final class InstructionTransformer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class TypeVisitor implements CodeReader.Visitor {
         private TypeVisitor() {
         }
@@ -120,7 +120,7 @@ final class InstructionTransformer {
     /* JADX INFO: Access modifiers changed from: private */
     public static void jumboCheck(boolean z, int i) {
         if (!z && i > 65535) {
-            throw new DexIndexOverflowException(AbstractC0053.m161(i, "Cannot merge new index ", " into a non-jumbo instruction!"));
+            throw new DexIndexOverflowException(AbstractC0053.m162(i, "Cannot merge new index ", " into a non-jumbo instruction!"));
         }
     }
 

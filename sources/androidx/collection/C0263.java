@@ -1,14 +1,14 @@
 package androidx.collection;
 
 import java.util.Arrays;
-import kotlin.collections.AbstractC4346;
+import kotlin.collections.AbstractC4347;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6136;
-import p187.AbstractC7771;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p187.AbstractC7772;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0263 implements Cloneable {
 
@@ -26,8 +26,8 @@ public final class C0263 implements Cloneable {
 
     public C0263(int i) {
         if (i == 0) {
-            this.f949 = AbstractC7771.f21083;
-            this.f950 = AbstractC7771.f21082;
+            this.f949 = AbstractC7772.f21080;
+            this.f950 = AbstractC7772.f21079;
             return;
         }
         int i2 = i * 8;
@@ -58,7 +58,7 @@ public final class C0263 implements Cloneable {
     }
 
     public final String toString() {
-        if (m827() <= 0) {
+        if (m828() <= 0) {
             return "{}";
         }
         StringBuilder sb = new StringBuilder(this.f948 * 28);
@@ -68,11 +68,11 @@ public final class C0263 implements Cloneable {
             if (i2 > 0) {
                 sb.append(", ");
             }
-            sb.append(m823(i2));
+            sb.append(m824(i2));
             sb.append(SignatureVisitor.INSTANCEOF);
-            Object objM828 = m828(i2);
-            if (objM828 != sb) {
-                sb.append(objM828);
+            Object objM829 = m829(i2);
+            if (objM829 != sb) {
+                sb.append(objM829);
             } else {
                 sb.append("(this Map)");
             }
@@ -82,28 +82,28 @@ public final class C0263 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m821(long j) {
-        int iM13095 = AbstractC7771.m13095(this.f949, this.f948, j);
-        if (iM13095 >= 0) {
+    public final void m822(long j) {
+        int iM13123 = AbstractC7772.m13123(this.f949, this.f948, j);
+        if (iM13123 >= 0) {
             Object[] objArr = this.f950;
-            Object obj = objArr[iM13095];
+            Object obj = objArr[iM13123];
             Object obj2 = AbstractC0267.f962;
             if (obj != obj2) {
-                objArr[iM13095] = obj2;
+                objArr[iM13123] = obj2;
                 this.f951 = true;
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m822(Object obj, long j) {
+    public final void m823(Object obj, long j) {
         Object obj2 = AbstractC0267.f962;
-        int iM13095 = AbstractC7771.m13095(this.f949, this.f948, j);
-        if (iM13095 >= 0) {
-            this.f950[iM13095] = obj;
+        int iM13123 = AbstractC7772.m13123(this.f949, this.f948, j);
+        if (iM13123 >= 0) {
+            this.f950[iM13123] = obj;
             return;
         }
-        int i = ~iM13095;
+        int i = ~iM13123;
         int i2 = this.f948;
         if (i < i2) {
             Object[] objArr = this.f950;
@@ -131,7 +131,7 @@ public final class C0263 implements Cloneable {
                 }
                 this.f951 = false;
                 this.f948 = i3;
-                i = ~AbstractC7771.m13095(this.f949, i3, j);
+                i = ~AbstractC7772.m13123(this.f949, i3, j);
             }
         }
         int i5 = this.f948;
@@ -157,9 +157,9 @@ public final class C0263 implements Cloneable {
         if (i10 - i != 0) {
             long[] jArr2 = this.f949;
             int i11 = i + 1;
-            AbstractC4346.m8835(jArr2, jArr2, i11, i, i10);
+            AbstractC4347.m8842(jArr2, jArr2, i11, i, i10);
             Object[] objArr3 = this.f950;
-            AbstractC4346.m8839(i11, i, objArr3, this.f948, objArr3);
+            AbstractC4347.m8835(i11, i, objArr3, this.f948, objArr3);
         }
         this.f949[i] = j;
         this.f950[i] = obj;
@@ -167,10 +167,10 @@ public final class C0263 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final long m823(int i) {
+    public final long m824(int i) {
         int i2;
         if (i < 0 || i >= (i2 = this.f948)) {
-            C5919.m11249(AbstractC6136.m11556(i, "Expected index to be within 0..size()-1, but was "));
+            C5925.m11310(AbstractC6183.m11588(i, "Expected index to be within 0..size()-1, but was "));
             return 0L;
         }
         if (this.f951) {
@@ -195,7 +195,7 @@ public final class C0263 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int m824(long j) {
+    public final int m825(long j) {
         if (this.f951) {
             int i = this.f948;
             long[] jArr = this.f949;
@@ -215,21 +215,21 @@ public final class C0263 implements Cloneable {
             this.f951 = false;
             this.f948 = i2;
         }
-        return AbstractC7771.m13095(this.f949, this.f948, j);
+        return AbstractC7772.m13123(this.f949, this.f948, j);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object m825(long j) {
+    public final Object m826(long j) {
         Object obj;
-        int iM13095 = AbstractC7771.m13095(this.f949, this.f948, j);
-        if (iM13095 < 0 || (obj = this.f950[iM13095]) == AbstractC0267.f962) {
+        int iM13123 = AbstractC7772.m13123(this.f949, this.f948, j);
+        if (iM13123 < 0 || (obj = this.f950[iM13123]) == AbstractC0267.f962) {
             return null;
         }
         return obj;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m826() {
+    public final void m827() {
         int i = this.f948;
         Object[] objArr = this.f950;
         for (int i2 = 0; i2 < i; i2++) {
@@ -240,7 +240,7 @@ public final class C0263 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final int m827() {
+    public final int m828() {
         if (this.f951) {
             int i = this.f948;
             long[] jArr = this.f949;
@@ -264,10 +264,10 @@ public final class C0263 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final Object m828(int i) {
+    public final Object m829(int i) {
         int i2;
         if (i < 0 || i >= (i2 = this.f948)) {
-            C5919.m11249(AbstractC6136.m11556(i, "Expected index to be within 0..size()-1, but was "));
+            C5925.m11310(AbstractC6183.m11588(i, "Expected index to be within 0..size()-1, but was "));
             return null;
         }
         if (this.f951) {

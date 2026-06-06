@@ -1,9 +1,9 @@
 package kotlin.jvm.internal;
 
 import java.io.Serializable;
-import kotlin.reflect.InterfaceC5109;
+import kotlin.reflect.InterfaceC5110;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FunInterfaceConstructorReference extends FunctionReference implements Serializable {
     private final Class funInterface;
@@ -25,7 +25,7 @@ public class FunInterfaceConstructorReference extends FunctionReference implemen
     }
 
     @Override // kotlin.jvm.internal.FunctionReference, kotlin.jvm.internal.CallableReference
-    public InterfaceC5109 getReflected() {
+    public InterfaceC5110 getReflected() {
         throw new UnsupportedOperationException("Functional interface constructor does not support reflection");
     }
 

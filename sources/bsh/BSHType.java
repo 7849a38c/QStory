@@ -4,9 +4,9 @@ import androidx.activity.AbstractC0053;
 import java.lang.reflect.Array;
 import net.bytebuddy.pool.TypePool;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHType extends SimpleNode implements InterfaceC2656 {
+class BSHType extends SimpleNode implements InterfaceC2657 {
     private static final long serialVersionUID = 1;
     private int arrayDims;
     private Class<?> baseType;
@@ -23,7 +23,7 @@ class BSHType extends SimpleNode implements InterfaceC2656 {
         this.arrayDims++;
     }
 
-    @Override // bsh.InterfaceC2656
+    @Override // bsh.InterfaceC2657
     public void classLoaderChanged() {
         this.type = null;
         this.baseType = null;
@@ -42,7 +42,7 @@ class BSHType extends SimpleNode implements InterfaceC2656 {
         if (cls != null) {
             return cls;
         }
-        InterfaceC2618 typeNode = getTypeNode();
+        InterfaceC2619 typeNode = getTypeNode();
         Class<?> cls2 = Object.class;
         if (typeNode instanceof BSHPrimitiveType) {
             this.baseType = ((BSHPrimitiveType) typeNode).getType();
@@ -72,21 +72,21 @@ class BSHType extends SimpleNode implements InterfaceC2656 {
             this.type = this.baseType;
         }
         if (!this.isListener) {
-            interpreter.getClassManager().mo5090(this);
+            interpreter.getClassManager().mo5135(this);
             this.isListener = true;
         }
         return this.type;
     }
 
     public String getTypeDescriptor(CallStack callStack, Interpreter interpreter, String str) {
-        String strM146;
+        String strM151;
         String str2 = this.descriptor;
         if (str2 != null) {
             return str2;
         }
-        InterfaceC2618 typeNode = getTypeNode();
+        InterfaceC2619 typeNode = getTypeNode();
         if (typeNode instanceof BSHPrimitiveType) {
-            strM146 = getTypeDescriptor(((BSHPrimitiveType) typeNode).type);
+            strM151 = getTypeDescriptor(((BSHPrimitiveType) typeNode).type);
         } else {
             String strReplace = ((BSHAmbiguousName) typeNode).text;
             String str3 = callStack.top().importedClasses.get(strReplace);
@@ -103,24 +103,24 @@ class BSHType extends SimpleNode implements InterfaceC2656 {
                 strReplace = str3.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '$');
             }
             if (cls != null) {
-                strM146 = getTypeDescriptor(cls);
+                strM151 = getTypeDescriptor(cls);
             } else if (str == null || Name.isCompound(strReplace)) {
-                strM146 = "L" + strReplace.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/') + ";";
+                strM151 = "L" + strReplace.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/') + ";";
             } else {
                 StringBuilder sb = new StringBuilder("L");
                 sb.append(str.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/'));
                 sb.append("/");
-                strM146 = AbstractC0053.m146(sb, strReplace, ";");
+                strM151 = AbstractC0053.m151(sb, strReplace, ";");
             }
         }
         for (int i = 0; i < this.arrayDims; i++) {
-            strM146 = AbstractC0053.m152("[", strM146);
+            strM151 = AbstractC0053.m157("[", strM151);
         }
-        this.descriptor = strM146;
-        return strM146;
+        this.descriptor = strM151;
+        return strM151;
     }
 
-    public InterfaceC2618 getTypeNode() {
+    public InterfaceC2619 getTypeNode() {
         return jjtGetChild(0);
     }
 

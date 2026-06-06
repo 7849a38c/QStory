@@ -1,17 +1,17 @@
 package kotlin.reflect.jvm.internal.impl.metadata;
 
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
-import p075.C6960;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4723;
+import p075.C6961;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public enum ProtoBuf$ReturnValueStatus implements InterfaceC4721 {
+public enum ProtoBuf$ReturnValueStatus implements InterfaceC4722 {
     UNSPECIFIED(0, 0),
     MUST_USE(1, 1),
     EXPLICITLY_IGNORABLE(2, 2);
 
-    private static InterfaceC4722 internalValueMap = new C6960(0);
+    private static InterfaceC4723 internalValueMap = new C6961(0);
     private final int value;
 
     ProtoBuf$ReturnValueStatus(int i, int i2) {
@@ -31,7 +31,7 @@ public enum ProtoBuf$ReturnValueStatus implements InterfaceC4721 {
         return EXPLICITLY_IGNORABLE;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722
     public final int getNumber() {
         return this.value;
     }

@@ -4,7 +4,7 @@ import java.util.ArrayDeque;
 import java.util.concurrent.Executor;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ExecutorC0091 implements Executor {
 
@@ -30,7 +30,7 @@ public final class ExecutorC0091 implements Executor {
             try {
                 this.f260.add(new RunnableC0099(this, 0, runnable));
                 if (this.f259 == null) {
-                    m322();
+                    m323();
                 }
             } catch (Throwable th) {
                 throw th;
@@ -39,7 +39,7 @@ public final class ExecutorC0091 implements Executor {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m322() {
+    public final void m323() {
         synchronized (this.f262) {
             try {
                 Runnable runnable = (Runnable) this.f260.poll();

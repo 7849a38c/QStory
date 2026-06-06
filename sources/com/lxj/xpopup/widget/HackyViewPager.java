@@ -3,16 +3,16 @@ package com.lxj.xpopup.widget;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.view.MotionEvent;
-import p150.AbstractC7582;
+import p150.AbstractC7583;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class HackyViewPager extends AbstractC7582 {
+public class HackyViewPager extends AbstractC7583 {
     public HackyViewPager(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
     }
 
-    @Override // p150.AbstractC7582, android.view.ViewGroup
+    @Override // p150.AbstractC7583, android.view.ViewGroup
     public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
         try {
             return super.onInterceptTouchEvent(motionEvent);

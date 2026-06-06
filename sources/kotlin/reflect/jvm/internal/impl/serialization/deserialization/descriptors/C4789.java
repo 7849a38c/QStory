@@ -1,47 +1,20 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors;
 
-import java.util.List;
-import kotlin.collections.EmptyList;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.reflect.jvm.internal.impl.storage.C4845;
+import p052.InterfaceC6543;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4789 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final List f13944;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean f13945;
-
-    static {
-        new C4789(false);
+public final class C4789 extends C4786 {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C4789(C4845 c4845, InterfaceC6543 interfaceC6543) {
+        super(c4845, interfaceC6543);
+        c4845.getClass();
     }
 
-    public C4789(boolean z) {
-        EmptyList emptyList = EmptyList.INSTANCE;
-        emptyList.getClass();
-        this.f13945 = z;
-        this.f13944 = emptyList;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C4789)) {
-            return false;
-        }
-        C4789 c4789 = (C4789) obj;
-        return this.f13945 == c4789.f13945 && AbstractC4394.m8917(this.f13944, c4789.f13944);
-    }
-
-    public final int hashCode() {
-        return this.f13944.hashCode() + (Boolean.hashCode(this.f13945) * 31);
-    }
-
-    public final String toString() {
-        return "PreReleaseInfo(isInvisible=" + this.f13945 + ", poisoningFeatures=" + this.f13944 + ')';
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.C4786, p046.InterfaceC6481
+    public final boolean isEmpty() {
+        return false;
     }
 }

@@ -1,38 +1,74 @@
 package org.luckypray.dexkit.result;
 
-/* JADX INFO: renamed from: org.luckypray.dexkit.result.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import kotlin.collections.AbstractC4344;
+import org.luckypray.dexkit.query.enums.AnnotationEncodeValueType;
+
+/* JADX INFO: renamed from: org.luckypray.dexkit.result.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5725 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final FieldUsingType f15699;
+    public final AnnotationEncodeValueType f15697;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C5726 f15700;
+    public final Object f15698;
 
-    public C5725(C5726 c5726, FieldUsingType fieldUsingType) {
-        fieldUsingType.getClass();
-        this.f15700 = c5726;
-        this.f15699 = fieldUsingType;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C5725)) {
-            return false;
-        }
-        C5725 c5725 = (C5725) obj;
-        return this.f15700.equals(c5725.f15700) && this.f15699 == c5725.f15699;
-    }
-
-    public final int hashCode() {
-        return this.f15699.hashCode() + (this.f15700.f15701.hashCode() * 31);
+    public C5725(Object obj, AnnotationEncodeValueType annotationEncodeValueType) {
+        this.f15698 = obj;
+        this.f15697 = annotationEncodeValueType;
     }
 
     public final String toString() {
-        return "UsingFieldData(field=" + this.f15700 + ", usingType=" + this.f15699 + ")";
+        StringBuilder sb = new StringBuilder();
+        int i = AbstractC5718.f15680[this.f15697.ordinal()];
+        Object obj = this.f15698;
+        switch (i) {
+            case 7:
+                obj.getClass();
+                sb.append(((C5724) obj).m11124().f15727);
+                break;
+            case 8:
+                obj.getClass();
+                C5728 c5728 = (C5728) obj;
+                sb.append(c5728.m11127().f15719);
+                sb.append(" ");
+                sb.append(c5728.m11127().f15722);
+                sb.append(".");
+                sb.append(c5728.m11127().f15721);
+                sb.append("(");
+                sb.append(AbstractC4344.m8810(c5728.m11127().f15720, ", ", null, null, null, 62));
+                sb.append(")");
+                break;
+            case 9:
+                obj.getClass();
+                C5727 c5727 = (C5727) obj;
+                sb.append(c5727.m11125().f15724);
+                sb.append(".");
+                sb.append(c5727.m11125().f15725);
+                break;
+            case 10:
+                sb.append("{");
+                obj.getClass();
+                sb.append(AbstractC4344.m8810(((C5720) obj).f15682, ", ", null, null, null, 62));
+                sb.append("}");
+                break;
+            case 11:
+                obj.getClass();
+                sb.append(((C5723) obj).toString());
+                break;
+            case 12:
+                sb.append("\"");
+                sb.append(obj);
+                sb.append("\"");
+                break;
+            case 13:
+                sb.append("null");
+                break;
+            default:
+                sb.append(obj);
+                break;
+        }
+        return sb.toString();
     }
 }

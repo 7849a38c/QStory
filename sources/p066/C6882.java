@@ -1,81 +1,150 @@
 package p066;
 
-import java.util.Comparator;
-import kotlin.reflect.jvm.internal.impl.descriptors.ClassKind;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4472;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4483;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4494;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498;
-import kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.AbstractC4772;
-import p079.AbstractC6988;
-import p079.AbstractC6995;
-import p175.AbstractC7738;
+import kotlin.reflect.jvm.internal.impl.resolve.OverridingUtil$OverrideCompatibilityInfo$Result;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪兰子哲苏.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世楪兰子哲苏.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6882 implements Comparator {
+public final class C6882 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C6882 f18335 = new C6882(0);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C6882 f18327 = new C6882(OverridingUtil$OverrideCompatibilityInfo$Result.OVERRIDABLE, "SUCCESS");
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f18336;
-
-    public /* synthetic */ C6882(int i) {
-        this.f18336 = i;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final String f18328;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static int m12132(InterfaceC4498 interfaceC4498) {
-        if (interfaceC4498 == null) {
-            AbstractC6869.m12078(36);
+    public final OverridingUtil$OverrideCompatibilityInfo$Result f18329;
+
+    public C6882(OverridingUtil$OverrideCompatibilityInfo$Result overridingUtil$OverrideCompatibilityInfo$Result, String str) {
+        if (overridingUtil$OverrideCompatibilityInfo$Result == null) {
+            m12158(3);
             throw null;
         }
-        int i = AbstractC6869.f18317;
-        if (AbstractC6869.m12088(interfaceC4498, ClassKind.ENUM_ENTRY)) {
-            return 8;
-        }
-        if (interfaceC4498 instanceof InterfaceC4494) {
-            return 7;
-        }
-        if (interfaceC4498 instanceof InterfaceC4472) {
-            return ((InterfaceC4472) interfaceC4498).mo9042() == null ? 6 : 5;
-        }
-        if (interfaceC4498 instanceof InterfaceC4483) {
-            return ((InterfaceC4483) interfaceC4498).mo9042() == null ? 4 : 3;
-        }
-        if (interfaceC4498 instanceof AbstractC6988) {
-            return 2;
-        }
-        return interfaceC4498 instanceof AbstractC6995 ? 1 : 0;
+        this.f18329 = overridingUtil$OverrideCompatibilityInfo$Result;
+        this.f18328 = str;
     }
 
-    @Override // java.util.Comparator
-    public final int compare(Object obj, Object obj2) {
-        Integer numValueOf;
-        switch (this.f18336) {
-            case 0:
-                InterfaceC4498 interfaceC4498 = (InterfaceC4498) obj;
-                InterfaceC4498 interfaceC44982 = (InterfaceC4498) obj2;
-                int iM12132 = m12132(interfaceC44982) - m12132(interfaceC4498);
-                if (iM12132 != 0) {
-                    numValueOf = Integer.valueOf(iM12132);
-                } else {
-                    ClassKind classKind = ClassKind.ENUM_ENTRY;
-                    if (AbstractC6869.m12088(interfaceC4498, classKind) && AbstractC6869.m12088(interfaceC44982, classKind)) {
-                        numValueOf = 0;
-                    } else {
-                        int iCompareTo = interfaceC4498.getName().f13701.compareTo(interfaceC44982.getName().f13701);
-                        numValueOf = iCompareTo != 0 ? Integer.valueOf(iCompareTo) : null;
-                    }
-                }
-                if (numValueOf != null) {
-                    return numValueOf.intValue();
-                }
-                return 0;
-            default:
-                return AbstractC7738.m13040(AbstractC4772.m9515((AbstractC6988) obj).f13692.f13689, AbstractC4772.m9515((AbstractC6988) obj2).f13692.f13689);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static C6882 m12157(String str) {
+        return new C6882(OverridingUtil$OverrideCompatibilityInfo$Result.INCOMPATIBLE, str);
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:22:0x0031  */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static /* synthetic */ void m12158(int r10) {
+        /*
+            r0 = 4
+            r1 = 3
+            r2 = 2
+            r3 = 1
+            if (r10 == r3) goto Lf
+            if (r10 == r2) goto Lf
+            if (r10 == r1) goto Lf
+            if (r10 == r0) goto Lf
+            java.lang.String r4 = "@NotNull method %s.%s must not return null"
+            goto L11
+        Lf:
+            java.lang.String r4 = "Argument for @NotNull parameter '%s' of %s.%s must not be null"
+        L11:
+            if (r10 == r3) goto L1b
+            if (r10 == r2) goto L1b
+            if (r10 == r1) goto L1b
+            if (r10 == r0) goto L1b
+            r5 = r2
+            goto L1c
+        L1b:
+            r5 = r1
+        L1c:
+            java.lang.Object[] r5 = new java.lang.Object[r5]
+            java.lang.String r6 = "success"
+            java.lang.String r7 = "kotlin/reflect/jvm/internal/impl/resolve/OverridingUtil$OverrideCompatibilityInfo"
+            r8 = 0
+            if (r10 == r3) goto L31
+            if (r10 == r2) goto L31
+            if (r10 == r1) goto L2e
+            if (r10 == r0) goto L31
+            r5[r8] = r7
+            goto L35
+        L2e:
+            r5[r8] = r6
+            goto L35
+        L31:
+            java.lang.String r9 = "debugMessage"
+            r5[r8] = r9
+        L35:
+            switch(r10) {
+                case 1: goto L45;
+                case 2: goto L45;
+                case 3: goto L45;
+                case 4: goto L45;
+                case 5: goto L40;
+                case 6: goto L3b;
+                default: goto L38;
+            }
+        L38:
+            r5[r3] = r6
+            goto L47
+        L3b:
+            java.lang.String r6 = "getDebugMessage"
+            r5[r3] = r6
+            goto L47
+        L40:
+            java.lang.String r6 = "getResult"
+            r5[r3] = r6
+            goto L47
+        L45:
+            r5[r3] = r7
+        L47:
+            if (r10 == r3) goto L5a
+            if (r10 == r2) goto L55
+            if (r10 == r1) goto L50
+            if (r10 == r0) goto L50
+            goto L5e
+        L50:
+            java.lang.String r6 = "<init>"
+            r5[r2] = r6
+            goto L5e
+        L55:
+            java.lang.String r6 = "conflict"
+            r5[r2] = r6
+            goto L5e
+        L5a:
+            java.lang.String r6 = "incompatible"
+            r5[r2] = r6
+        L5e:
+            java.lang.String r4 = java.lang.String.format(r4, r5)
+            if (r10 == r3) goto L70
+            if (r10 == r2) goto L70
+            if (r10 == r1) goto L70
+            if (r10 == r0) goto L70
+            java.lang.IllegalStateException r10 = new java.lang.IllegalStateException
+            r10.<init>(r4)
+            goto L75
+        L70:
+            java.lang.IllegalArgumentException r10 = new java.lang.IllegalArgumentException
+            r10.<init>(r4)
+        L75:
+            throw r10
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p066.C6882.m12158(int):void");
+    }
+
+    public final String toString() {
+        return this.f18329 + ": " + this.f18328;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final OverridingUtil$OverrideCompatibilityInfo$Result m12159() {
+        OverridingUtil$OverrideCompatibilityInfo$Result overridingUtil$OverrideCompatibilityInfo$Result = this.f18329;
+        if (overridingUtil$OverrideCompatibilityInfo$Result != null) {
+            return overridingUtil$OverrideCompatibilityInfo$Result;
         }
+        m12158(5);
+        throw null;
     }
 }

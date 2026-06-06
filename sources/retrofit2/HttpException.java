@@ -2,30 +2,30 @@ package retrofit2;
 
 import java.util.Objects;
 import javax.annotation.Nullable;
-import p015.C6204;
+import p007.C6131;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class HttpException extends RuntimeException {
     private final int code;
     private final String message;
-    private final transient C5754<?> response;
+    private final transient C5755<?> response;
 
-    public HttpException(C5754<?> c5754) {
-        super(getMessage(c5754));
-        C6204 c6204 = c5754.f15757;
-        this.code = c6204.f17005;
-        this.message = c6204.f17011;
-        this.response = c5754;
+    public HttpException(C5755<?> c5755) {
+        super(getMessage(c5755));
+        C6131 c6131 = c5755.f15757;
+        this.code = c6131.f16766;
+        this.message = c6131.f16772;
+        this.response = c5755;
     }
 
-    private static String getMessage(C5754<?> c5754) {
-        Objects.requireNonNull(c5754, "response == null");
+    private static String getMessage(C5755<?> c5755) {
+        Objects.requireNonNull(c5755, "response == null");
         StringBuilder sb = new StringBuilder("HTTP ");
-        C6204 c6204 = c5754.f15757;
-        sb.append(c6204.f17005);
+        C6131 c6131 = c5755.f15757;
+        sb.append(c6131.f16766);
         sb.append(" ");
-        sb.append(c6204.f17011);
+        sb.append(c6131.f16772);
         return sb.toString();
     }
 
@@ -38,7 +38,7 @@ public class HttpException extends RuntimeException {
     }
 
     @Nullable
-    public C5754<?> response() {
+    public C5755<?> response() {
         return this.response;
     }
 }

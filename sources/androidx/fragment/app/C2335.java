@@ -7,48 +7,48 @@ import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import kotlin.Pair;
-import kotlin.collections.AbstractC4338;
-import kotlinx.coroutines.flow.C5266;
-import kotlinx.coroutines.flow.InterfaceC5296;
-import p000.AbstractC6087;
-import p142.InterfaceC7539;
+import kotlin.collections.AbstractC4339;
+import kotlin.reflect.jvm.internal.types.AbstractC4922;
+import kotlinx.coroutines.flow.C5267;
+import kotlinx.coroutines.flow.InterfaceC5297;
+import p142.InterfaceC7540;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C2335 implements InterfaceC7539 {
+public final /* synthetic */ class C2335 implements InterfaceC7540 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ Object f6871;
+    public final /* synthetic */ Object f6872;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f6872;
+    public final /* synthetic */ int f6873;
 
     public /* synthetic */ C2335(Object obj, int i) {
-        this.f6872 = i;
-        this.f6871 = obj;
+        this.f6873 = i;
+        this.f6872 = obj;
     }
 
-    @Override // p142.InterfaceC7539
+    @Override // p142.InterfaceC7540
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Bundle mo164() {
+    public final Bundle mo165() {
         Pair[] pairArr;
-        int i = this.f6872;
-        Object obj = this.f6871;
+        int i = this.f6873;
+        Object obj = this.f6872;
         switch (i) {
             case 0:
                 return ((FragmentActivity) obj).lambda$init$0();
             case 1:
-                return ((AbstractC2313) obj).m4354();
+                return ((AbstractC2313) obj).m4364();
             default:
                 C1245 c1245 = (C1245) obj;
-                for (Map.Entry entry : AbstractC4338.m8782((LinkedHashMap) c1245.f3616).entrySet()) {
-                    c1245.m2149((String) entry.getKey(), ((C5266) ((InterfaceC5296) entry.getValue())).getValue());
+                for (Map.Entry entry : AbstractC4339.m8769((LinkedHashMap) c1245.f3617).entrySet()) {
+                    c1245.m2159((String) entry.getKey(), ((C5267) ((InterfaceC5297) entry.getValue())).getValue());
                 }
-                for (Map.Entry entry2 : AbstractC4338.m8782((LinkedHashMap) c1245.f3620).entrySet()) {
-                    c1245.m2149((String) entry2.getKey(), ((InterfaceC7539) entry2.getValue()).mo164());
+                for (Map.Entry entry2 : AbstractC4339.m8769((LinkedHashMap) c1245.f3621).entrySet()) {
+                    c1245.m2159((String) entry2.getKey(), ((InterfaceC7540) entry2.getValue()).mo165());
                 }
-                LinkedHashMap linkedHashMap = (LinkedHashMap) c1245.f3619;
+                LinkedHashMap linkedHashMap = (LinkedHashMap) c1245.f3620;
                 if (linkedHashMap.isEmpty()) {
                     pairArr = new Pair[0];
                 } else {
@@ -58,7 +58,7 @@ public final /* synthetic */ class C2335 implements InterfaceC7539 {
                     }
                     pairArr = (Pair[]) arrayList.toArray(new Pair[0]);
                 }
-                return AbstractC6087.m11400((Pair[]) Arrays.copyOf(pairArr, pairArr.length));
+                return AbstractC4922.m9878((Pair[]) Arrays.copyOf(pairArr, pairArr.length));
         }
     }
 }

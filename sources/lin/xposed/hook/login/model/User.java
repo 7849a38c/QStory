@@ -1,9 +1,9 @@
 package lin.xposed.hook.login.model;
 
-import com.bumptech.glide.AbstractC3056;
 import java.io.Serializable;
+import p287.AbstractC8405;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class User implements Serializable {
     private static User currentUser;
@@ -21,8 +21,8 @@ public class User implements Serializable {
         }
         User user2 = new User();
         user2.setUserIdentity(0);
-        user2.setName(AbstractC3056.m6668(-3937634735841609127L));
-        user2.setUin(AbstractC3056.m6668(-3937634637057361319L));
+        user2.setName(AbstractC8405.m13972(813));
+        user2.setUin(AbstractC8405.m13972(814));
         return user2;
     }
 

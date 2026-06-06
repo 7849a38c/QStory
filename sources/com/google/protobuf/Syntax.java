@@ -1,10 +1,10 @@
 package com.google.protobuf;
 
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public enum Syntax implements InterfaceC3380 {
+public enum Syntax implements InterfaceC3381 {
     SYNTAX_PROTO2(0),
     SYNTAX_PROTO3(1),
     SYNTAX_EDITIONS(2),
@@ -14,12 +14,12 @@ public enum Syntax implements InterfaceC3380 {
     public static final int SYNTAX_PROTO2_VALUE = 0;
     public static final int SYNTAX_PROTO3_VALUE = 1;
     private static final Syntax[] VALUES;
-    private static final InterfaceC3397 internalValueMap;
+    private static final InterfaceC3398 internalValueMap;
     private final int value;
 
     static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "Syntax");
-        internalValueMap = new C3472(7);
+        AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "Syntax");
+        internalValueMap = new C3473(7);
         VALUES = values();
     }
 
@@ -40,43 +40,43 @@ public enum Syntax implements InterfaceC3380 {
         return SYNTAX_EDITIONS;
     }
 
-    public static C3665 getDescriptor() {
-        return AbstractC3700.f11508.f11329[0];
+    public static C3666 getDescriptor() {
+        return AbstractC3701.f11513.f11334[0];
     }
 
-    public static InterfaceC3397 internalGetValueMap() {
+    public static InterfaceC3398 internalGetValueMap() {
         return internalValueMap;
     }
 
-    public static Syntax valueOf(C3663 c3663) {
-        if (c3663.f11379 == getDescriptor()) {
-            int i = c3663.f11380;
+    public static Syntax valueOf(C3664 c3664) {
+        if (c3664.f11384 == getDescriptor()) {
+            int i = c3664.f11385;
             return i == -1 ? UNRECOGNIZED : VALUES[i];
         }
-        C5919.m11249("EnumValueDescriptor is not for this type.");
+        C5925.m11310("EnumValueDescriptor is not for this type.");
         return null;
     }
 
-    public final C3665 getDescriptorForType() {
+    public final C3666 getDescriptorForType() {
         return getDescriptor();
     }
 
-    @Override // com.google.protobuf.InterfaceC3398
+    @Override // com.google.protobuf.InterfaceC3399
     public final int getNumber() {
         if (this != UNRECOGNIZED) {
             return this.value;
         }
-        C5919.m11249("Can't get the number of an unknown enum value.");
+        C5925.m11310("Can't get the number of an unknown enum value.");
         return 0;
     }
 
-    public final C3663 getValueDescriptor() {
+    public final C3664 getValueDescriptor() {
         if (this == UNRECOGNIZED) {
-            C5919.m11250("Can't get the descriptor of an unrecognized enum value.");
+            C5925.m11311("Can't get the descriptor of an unrecognized enum value.");
             return null;
         }
-        C3665 descriptor = getDescriptor();
-        return descriptor.f11389[ordinal()];
+        C3666 descriptor = getDescriptor();
+        return descriptor.f11394[ordinal()];
     }
 
     @Deprecated

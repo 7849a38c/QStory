@@ -1,72 +1,53 @@
 package androidx.window.layout.adapter.extensions;
 
-import android.app.Activity;
 import android.content.Context;
 import androidx.core.util.InterfaceC2188;
 import androidx.window.extensions.layout.WindowLayoutComponent;
-import androidx.window.extensions.layout.WindowLayoutInfo;
 import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
 import java.util.concurrent.Executor;
 import java.util.concurrent.locks.ReentrantLock;
-import kotlin.collections.EmptyList;
-import kotlin.jvm.internal.AbstractC4395;
-import p077.C6970;
-import p147.C7563;
+import p077.C6971;
 
-/* JADX INFO: renamed from: androidx.window.layout.adapter.extensions.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: androidx.window.layout.adapter.extensions.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2582 extends C2583 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6970 f7741;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final LinkedHashMap f7736;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final WindowLayoutComponent f7742;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final ReentrantLock f7737;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final ReentrantLock f7740 = new ReentrantLock();
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final LinkedHashMap f7738;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final LinkedHashMap f7739 = new LinkedHashMap();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final LinkedHashMap f7738 = new LinkedHashMap();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final LinkedHashMap f7737 = new LinkedHashMap();
-
-    public C2582(WindowLayoutComponent windowLayoutComponent, C6970 c6970) {
-        this.f7742 = windowLayoutComponent;
-        this.f7741 = c6970;
+    public C2582(WindowLayoutComponent windowLayoutComponent, C6971 c6971) {
+        super(windowLayoutComponent, c6971);
+        this.f7737 = new ReentrantLock();
+        this.f7736 = new LinkedHashMap();
+        this.f7738 = new LinkedHashMap();
     }
 
-    @Override // androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7514
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public void mo5061(Context context, Executor executor, InterfaceC2188 interfaceC2188) {
-        LinkedHashMap linkedHashMap = this.f7739;
+    @Override // androidx.window.layout.adapter.extensions.C2583, androidx.window.layout.adapter.extensions.C2584, p135.InterfaceC7515
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void mo5106(Context context, Executor executor, InterfaceC2188 interfaceC2188) {
+        LinkedHashMap linkedHashMap = this.f7736;
         context.getClass();
-        ReentrantLock reentrantLock = this.f7740;
+        ReentrantLock reentrantLock = this.f7737;
         reentrantLock.lock();
         try {
-            MulticastConsumer multicastConsumer = (MulticastConsumer) linkedHashMap.get(context);
+            C2585 c2585 = (C2585) linkedHashMap.get(context);
             LinkedHashMap linkedHashMap2 = this.f7738;
-            if (multicastConsumer != null) {
-                multicastConsumer.m5057(interfaceC2188);
+            if (c2585 != null) {
+                c2585.m5108(interfaceC2188);
                 linkedHashMap2.put(interfaceC2188, context);
             } else {
-                MulticastConsumer multicastConsumer2 = new MulticastConsumer(context);
-                linkedHashMap.put(context, multicastConsumer2);
+                C2585 c25852 = new C2585(context);
+                linkedHashMap.put(context, c25852);
                 linkedHashMap2.put(interfaceC2188, context);
-                multicastConsumer2.m5057(interfaceC2188);
-                if (!(context instanceof Activity)) {
-                    multicastConsumer2.accept(new WindowLayoutInfo(EmptyList.INSTANCE));
-                    reentrantLock.unlock();
-                    return;
-                } else {
-                    this.f7737.put(multicastConsumer2, this.f7741.m12260(this.f7742, AbstractC4395.f12971.mo8927(WindowLayoutInfo.class), (Activity) context, new ExtensionWindowBackendApi1$registerLayoutChangeCallback$1$2$disposableToken$1(multicastConsumer2)));
-                }
+                c25852.m5108(interfaceC2188);
+                this.f7744.addWindowLayoutInfoListener(context, c25852);
             }
             reentrantLock.unlock();
         } catch (Throwable th) {
@@ -75,36 +56,32 @@ public class C2582 extends C2583 {
         }
     }
 
-    @Override // androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7514
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public void mo5062(InterfaceC2188 interfaceC2188) {
-        LinkedHashMap linkedHashMap = this.f7739;
+    @Override // androidx.window.layout.adapter.extensions.C2583, androidx.window.layout.adapter.extensions.C2584, p135.InterfaceC7515
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void mo5107(InterfaceC2188 interfaceC2188) {
+        LinkedHashMap linkedHashMap = this.f7736;
         LinkedHashMap linkedHashMap2 = this.f7738;
         interfaceC2188.getClass();
-        ReentrantLock reentrantLock = this.f7740;
+        ReentrantLock reentrantLock = this.f7737;
         reentrantLock.lock();
         try {
             Context context = (Context) linkedHashMap2.get(interfaceC2188);
             if (context == null) {
                 return;
             }
-            MulticastConsumer multicastConsumer = (MulticastConsumer) linkedHashMap.get(context);
-            if (multicastConsumer == null) {
+            C2585 c2585 = (C2585) linkedHashMap.get(context);
+            if (c2585 == null) {
                 return;
             }
-            LinkedHashSet linkedHashSet = multicastConsumer.f7730;
-            ReentrantLock reentrantLock2 = multicastConsumer.f7731;
+            ReentrantLock reentrantLock2 = c2585.f7746;
             reentrantLock2.lock();
             try {
-                linkedHashSet.remove(interfaceC2188);
+                c2585.f7745.remove(interfaceC2188);
                 reentrantLock2.unlock();
                 linkedHashMap2.remove(interfaceC2188);
-                if (linkedHashSet.isEmpty()) {
+                if (c2585.f7745.isEmpty()) {
                     linkedHashMap.remove(context);
-                    C7563 c7563 = (C7563) this.f7737.remove(multicastConsumer);
-                    if (c7563 != null) {
-                        c7563.f20480.invoke(c7563.f20479, c7563.f20478);
-                    }
+                    this.f7744.removeWindowLayoutInfoListener(c2585);
                 }
             } catch (Throwable th) {
                 reentrantLock2.unlock();

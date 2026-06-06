@@ -2,19 +2,19 @@ package androidx.compose.runtime;
 
 import java.util.ArrayList;
 import java.util.List;
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p063.InterfaceC6861;
+import kotlinx.coroutines.InterfaceC5401;
+import p052.InterfaceC6551;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2", f = "Recomposer.kt", l = {615, 626}, m = "invokeSuspend", v = 1)
+@InterfaceC6862(c = "androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2", f = "Recomposer.kt", l = {615, 626}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u00020\u0003*\u00020\u00002\u0006\u0010\u0002\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Landroidx/compose/runtime/飘花落叶言子世兰楪苏哲;", "parentFrameClock", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;Landroidx/compose/runtime/飘花落叶言子世兰楪苏哲;)V"}, k = 3, mv = {2, 1, 0})
-final class Recomposer$runRecomposeAndApplyChanges$2 extends SuspendLambda implements InterfaceC6550 {
+final class Recomposer$runRecomposeAndApplyChanges$2 extends SuspendLambda implements InterfaceC6551 {
     /* synthetic */ Object L$0;
     Object L$1;
     Object L$2;
@@ -28,8 +28,8 @@ final class Recomposer$runRecomposeAndApplyChanges$2 extends SuspendLambda imple
     final /* synthetic */ C1383 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public Recomposer$runRecomposeAndApplyChanges$2(C1383 c1383, InterfaceC4356<? super Recomposer$runRecomposeAndApplyChanges$2> interfaceC4356) {
-        super(3, interfaceC4356);
+    public Recomposer$runRecomposeAndApplyChanges$2(C1383 c1383, InterfaceC4357<? super Recomposer$runRecomposeAndApplyChanges$2> interfaceC4357) {
+        super(3, interfaceC4357);
         this.this$0 = c1383;
     }
 
@@ -50,14 +50,14 @@ final class Recomposer$runRecomposeAndApplyChanges$2 extends SuspendLambda imple
 
     private static final void invokeSuspend$fillToInsert(List<AbstractC1305> list, C1383 c1383) {
         list.clear();
-        synchronized (c1383.f3995) {
+        synchronized (c1383.f3996) {
             try {
-                ArrayList arrayList = c1383.f4012;
+                ArrayList arrayList = c1383.f4013;
                 int size = arrayList.size();
                 for (int i = 0; i < size; i++) {
                     list.add((AbstractC1305) arrayList.get(i));
                 }
-                c1383.f4012.clear();
+                c1383.f4013.clear();
             } catch (Throwable th) {
                 throw th;
             }
@@ -89,7 +89,7 @@ final class Recomposer$runRecomposeAndApplyChanges$2 extends SuspendLambda imple
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final kotlin.C5175 invokeSuspend$lambda$2(androidx.compose.runtime.C1383 r22, androidx.collection.C0235 r23, androidx.collection.C0235 r24, java.util.List r25, java.util.List r26, androidx.collection.C0235 r27, java.util.List r28, androidx.collection.C0235 r29, java.util.Set r30, long r31) {
+    public static final kotlin.C5176 invokeSuspend$lambda$2(androidx.compose.runtime.C1383 r22, androidx.collection.C0235 r23, androidx.collection.C0235 r24, java.util.List r25, java.util.List r26, androidx.collection.C0235 r27, java.util.List r28, androidx.collection.C0235 r29, java.util.Set r30, long r31) {
         /*
             Method dump skipped, instruction units count: 860
             To view this dump add '--comments-level debug' option
@@ -97,11 +97,11 @@ final class Recomposer$runRecomposeAndApplyChanges$2 extends SuspendLambda imple
         throw new UnsupportedOperationException("Method not decompiled: androidx.compose.runtime.Recomposer$runRecomposeAndApplyChanges$2.invokeSuspend$lambda$2(androidx.compose.runtime.飘花落叶言子苏兰哲世楪, androidx.collection.飘花落叶言子世兰楪哲苏, androidx.collection.飘花落叶言子世兰楪哲苏, java.util.List, java.util.List, androidx.collection.飘花落叶言子世兰楪哲苏, java.util.List, androidx.collection.飘花落叶言子世兰楪哲苏, java.util.Set, long):kotlin.飘花落叶言子楪兰苏哲世");
     }
 
-    @Override // p052.InterfaceC6550
-    public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC1304 interfaceC1304, InterfaceC4356<? super C5175> interfaceC4356) {
-        Recomposer$runRecomposeAndApplyChanges$2 recomposer$runRecomposeAndApplyChanges$2 = new Recomposer$runRecomposeAndApplyChanges$2(this.this$0, interfaceC4356);
+    @Override // p052.InterfaceC6551
+    public final Object invoke(InterfaceC5401 interfaceC5401, InterfaceC1304 interfaceC1304, InterfaceC4357<? super C5176> interfaceC4357) {
+        Recomposer$runRecomposeAndApplyChanges$2 recomposer$runRecomposeAndApplyChanges$2 = new Recomposer$runRecomposeAndApplyChanges$2(this.this$0, interfaceC4357);
         recomposer$runRecomposeAndApplyChanges$2.L$0 = interfaceC1304;
-        return recomposer$runRecomposeAndApplyChanges$2.invokeSuspend(C5175.f14739);
+        return recomposer$runRecomposeAndApplyChanges$2.invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:50:0x014a  */

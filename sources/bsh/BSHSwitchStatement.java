@@ -2,14 +2,14 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHSwitchStatement extends SimpleNode implements InterfaceC2614 {
+class BSHSwitchStatement extends SimpleNode implements InterfaceC2615 {
     public BSHSwitchStatement(int i) {
         super(i);
     }
 
-    private boolean primitiveEquals(Object obj, Object obj2, CallStack callStack, InterfaceC2618 interfaceC2618) throws EvalError {
+    private boolean primitiveEquals(Object obj, Object obj2, CallStack callStack, InterfaceC2619 interfaceC2619) throws EvalError {
         if (obj2 == Primitive.VOID) {
             return false;
         }
@@ -17,18 +17,18 @@ class BSHSwitchStatement extends SimpleNode implements InterfaceC2614 {
             return obj.equals(obj2);
         }
         try {
-            return Primitive.unwrap(AbstractC2617.m5243(obj, 92, obj2)).equals(Boolean.TRUE);
+            return Primitive.unwrap(AbstractC2618.m5288(obj, 92, obj2)).equals(Boolean.TRUE);
         } catch (UtilEvalError e) {
-            throw e.toEvalError("Switch value: " + interfaceC2618.getText() + ": ", this, callStack);
+            throw e.toEvalError("Switch value: " + interfaceC2619.getText() + ": ", this, callStack);
         }
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalException {
         int i;
         int iJjtGetNumChildren = jjtGetNumChildren();
-        InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
-        Object objEval = interfaceC2618JjtGetChild.eval(callStack, interpreter);
+        InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
+        Object objEval = interfaceC2619JjtGetChild.eval(callStack, interpreter);
         if (Primitive.unwrap(objEval) != null && objEval.getClass().isEnum()) {
             callStack.top().importStatic(objEval.getClass());
         }
@@ -36,17 +36,17 @@ class BSHSwitchStatement extends SimpleNode implements InterfaceC2614 {
             throw new EvalException("Empty switch statement.", this, callStack);
         }
         BSHSwitchLabel bSHSwitchLabel = (BSHSwitchLabel) jjtGetChild(1);
-        C2667 c2667 = null;
+        C2668 c2668 = null;
         int i2 = 2;
-        while (i2 < iJjtGetNumChildren && c2667 == null) {
-            if (bSHSwitchLabel.isDefault || primitiveEquals(objEval, bSHSwitchLabel.eval(callStack, interpreter), callStack, interfaceC2618JjtGetChild)) {
+        while (i2 < iJjtGetNumChildren && c2668 == null) {
+            if (bSHSwitchLabel.isDefault || primitiveEquals(objEval, bSHSwitchLabel.eval(callStack, interpreter), callStack, interfaceC2619JjtGetChild)) {
                 while (i2 < iJjtGetNumChildren) {
                     i = i2 + 1;
-                    InterfaceC2618 interfaceC2618JjtGetChild2 = jjtGetChild(i2);
-                    if (!(interfaceC2618JjtGetChild2 instanceof BSHSwitchLabel)) {
-                        Object objEval2 = interfaceC2618JjtGetChild2.eval(callStack, interpreter);
-                        if (objEval2 instanceof C2667) {
-                            c2667 = (C2667) objEval2;
+                    InterfaceC2619 interfaceC2619JjtGetChild2 = jjtGetChild(i2);
+                    if (!(interfaceC2619JjtGetChild2 instanceof BSHSwitchLabel)) {
+                        Object objEval2 = interfaceC2619JjtGetChild2.eval(callStack, interpreter);
+                        if (objEval2 instanceof C2668) {
+                            c2668 = (C2668) objEval2;
                             i2 = i;
                             break;
                         }
@@ -56,9 +56,9 @@ class BSHSwitchStatement extends SimpleNode implements InterfaceC2614 {
             } else {
                 while (i2 < iJjtGetNumChildren) {
                     i = i2 + 1;
-                    InterfaceC2618 interfaceC2618JjtGetChild3 = jjtGetChild(i2);
-                    if (interfaceC2618JjtGetChild3 instanceof BSHSwitchLabel) {
-                        bSHSwitchLabel = (BSHSwitchLabel) interfaceC2618JjtGetChild3;
+                    InterfaceC2619 interfaceC2619JjtGetChild3 = jjtGetChild(i2);
+                    if (interfaceC2619JjtGetChild3 instanceof BSHSwitchLabel) {
+                        bSHSwitchLabel = (BSHSwitchLabel) interfaceC2619JjtGetChild3;
                         i2 = i;
                         break;
                         break;
@@ -67,11 +67,11 @@ class BSHSwitchStatement extends SimpleNode implements InterfaceC2614 {
                 }
             }
         }
-        return (c2667 == null || c2667.f8004 != 47) ? Primitive.VOID : c2667;
+        return (c2668 == null || c2668.f8006 != 47) ? Primitive.VOID : c2668;
     }
 
     @Override // bsh.SimpleNode
     public String toString() {
-        return AbstractC0053.m146(new StringBuilder(), super.toString(), ": switch");
+        return AbstractC0053.m151(new StringBuilder(), super.toString(), ": switch");
     }
 }

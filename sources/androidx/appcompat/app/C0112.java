@@ -7,7 +7,7 @@ import androidx.core.view.AbstractC2270;
 import java.util.WeakHashMap;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0112 extends AbstractC2267 {
 
@@ -24,7 +24,7 @@ public final class C0112 extends AbstractC2267 {
 
     @Override // androidx.core.view.InterfaceC2283
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo323() {
+    public final void mo324() {
         View view;
         int i = this.f356;
         C0111 c0111 = this.f355;
@@ -39,13 +39,13 @@ public final class C0112 extends AbstractC2267 {
                 c0111.f338 = null;
                 C0076 c0076 = c0111.f351;
                 if (c0076 != null) {
-                    c0076.mo278(c0111.f354);
+                    c0076.mo279(c0111.f354);
                     c0111.f354 = null;
                     c0111.f351 = null;
                 }
                 ActionBarOverlayLayout actionBarOverlayLayout = c0111.f334;
                 if (actionBarOverlayLayout != null) {
-                    WeakHashMap weakHashMap = AbstractC2270.f6593;
+                    WeakHashMap weakHashMap = AbstractC2270.f6594;
                     actionBarOverlayLayout.requestApplyInsets();
                 }
                 break;

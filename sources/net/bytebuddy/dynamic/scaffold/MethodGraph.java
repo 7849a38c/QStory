@@ -12,7 +12,7 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.description.method.MethodList;
@@ -25,11 +25,11 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.matcher.FilterableList;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface MethodGraph {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Empty implements Linked, Compiler {
         INSTANCE;
 
@@ -76,10 +76,10 @@ public interface MethodGraph {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Linked extends MethodGraph {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Delegation implements Linked {
             private final Map<TypeDescription, MethodGraph> interfaceGraphs;
@@ -134,10 +134,10 @@ public interface MethodGraph {
         MethodGraph getSuperClassGraph();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Node {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Simple implements Node {
             private final MethodDescription methodDescription;
@@ -178,7 +178,7 @@ public interface MethodGraph {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Sort {
             VISIBLE(true, true, true),
             RESOLVED(true, true, false),
@@ -208,7 +208,7 @@ public interface MethodGraph {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Unresolved implements Node {
             INSTANCE;
 
@@ -242,7 +242,7 @@ public interface MethodGraph {
         Visibility getVisibility();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class NodeList extends FilterableList.AbstractBase<Node, NodeList> {
         private final List<? extends Node> nodes;
 
@@ -276,7 +276,7 @@ public interface MethodGraph {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Simple implements MethodGraph {
         private final LinkedHashMap<MethodDescription.SignatureToken, Node> nodes;
@@ -320,7 +320,7 @@ public interface MethodGraph {
 
     Node locate(MethodDescription.SignatureToken signatureToken);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Compiler {
         public static final Compiler DEFAULT = Default.forJavaHierarchy();
 
@@ -334,7 +334,7 @@ public interface MethodGraph {
         @Deprecated
         Linked compile(TypeDescription typeDescription, TypeDescription typeDescription2);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Default<T> extends AbstractBase {
             private final Harmonizer<T> harmonizer;
@@ -342,14 +342,14 @@ public interface MethodGraph {
             private final Merger merger;
             private final TypeDescription.Generic.Visitor<? extends TypeDescription.Generic> visitor;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Harmonizer<S> {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum ForJVMMethod implements Harmonizer<Token> {
                     INSTANCE;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class Token {
                         private final int hashCode;
                         private final MethodDescription.TypeToken typeToken;
@@ -385,11 +385,11 @@ public interface MethodGraph {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum ForJavaMethod implements Harmonizer<Token> {
                     INSTANCE;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class Token {
                         private final int hashCode;
                         private final MethodDescription.TypeToken typeToken;
@@ -424,10 +424,10 @@ public interface MethodGraph {
                 S harmonize(MethodDescription.TypeToken typeToken);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Merger {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum Directional implements Merger {
                     LEFT(true),
                     RIGHT(false);
@@ -496,7 +496,7 @@ public interface MethodGraph {
                             if (store2 == null) {
                                 StringBuilder sb = new StringBuilder("Failed to resolve super class ");
                                 sb.append(superClass);
-                                C5553.m10824(sb, " from ", map.keySet());
+                                C5554.m10881(sb, " from ", map.keySet());
                                 return null;
                             }
                             store = store2;
@@ -508,7 +508,7 @@ public interface MethodGraph {
                     if (store3 == null) {
                         StringBuilder sb2 = new StringBuilder("Failed to resolve interface type ");
                         sb2.append(next);
-                        C5553.m10824(sb2, " from ", map.keySet());
+                        C5554.m10881(sb2, " from ", map.keySet());
                         return null;
                     }
                     map2.put(next.asErasure(), store3.asGraph(this.merger));
@@ -539,12 +539,12 @@ public interface MethodGraph {
                 return this.matcher.hashCode() + ((this.visitor.hashCode() + ((this.merger.hashCode() + ((this.harmonizer.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31)) * 31);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class Key<S> {
                 protected final String internalName;
                 protected final int parameterCount;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Detached extends Key<MethodDescription.TypeToken> {
                     private final Set<MethodDescription.TypeToken> identifiers;
 
@@ -563,7 +563,7 @@ public interface MethodGraph {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Harmonized<V> extends Key<V> {
                     private final Map<V, Set<MethodDescription.TypeToken>> identifiers;
 
@@ -644,12 +644,12 @@ public interface MethodGraph {
                     return (this.parameterCount * 31) + this.internalName.hashCode();
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Store<V> {
                     private final LinkedHashMap<Harmonized<V>, Entry<V>> entries;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Graph implements MethodGraph {
                         private final LinkedHashMap<Key<MethodDescription.TypeToken>, Node> entries;
@@ -793,17 +793,17 @@ public interface MethodGraph {
                         this.entries = linkedHashMap;
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public interface Entry<W> {
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Ambiguous<U> implements Entry<U> {
                             private final Harmonized<U> key;
                             private final LinkedHashSet<MethodDescription> methodDescriptions;
                             private final Visibility visibility;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Node implements Node {
                                 private final Detached key;
@@ -848,7 +848,7 @@ public interface MethodGraph {
                                 }
 
                                 public int hashCode() {
-                                    return this.visibility.hashCode() + AbstractC2442.m4557(this.methodDescription, (this.key.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
+                                    return this.visibility.hashCode() + AbstractC2442.m4567(this.methodDescription, (this.key.hashCode() + (getClass().hashCode() * 31)) * 31, 31);
                                 }
                             }
 
@@ -965,7 +965,7 @@ public interface MethodGraph {
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         public static class Initial<U> implements Entry<U> {
                             private final Harmonized<U> key;
 
@@ -1030,7 +1030,7 @@ public interface MethodGraph {
 
                         Entry<W> inject(Entry<W> entry);
 
-                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                         @HashCodeAndEqualsPlugin.Enhance
                         public static class Resolved<U> implements Entry<U> {
                             private static final int MADE_VISIBLE = 5;
@@ -1040,7 +1040,7 @@ public interface MethodGraph {
                             private final MethodDescription methodDescription;
                             private final Visibility visibility;
 
-                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class Node implements Node {
                                 private final Detached key;
@@ -1087,7 +1087,7 @@ public interface MethodGraph {
                                 }
 
                                 public int hashCode() {
-                                    return ((this.visibility.hashCode() + AbstractC2442.m4557(this.methodDescription, (this.key.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31) + (this.visible ? 1 : 0);
+                                    return ((this.visibility.hashCode() + AbstractC2442.m4567(this.methodDescription, (this.key.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31) + (this.visible ? 1 : 0);
                                 }
                             }
 
@@ -1147,7 +1147,7 @@ public interface MethodGraph {
                             }
 
                             public int hashCode() {
-                                return ((this.visibility.hashCode() + AbstractC2442.m4557(this.methodDescription, (this.key.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31) + (this.madeVisible ? 1 : 0);
+                                return ((this.visibility.hashCode() + AbstractC2442.m4567(this.methodDescription, (this.key.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31) + (this.madeVisible ? 1 : 0);
                             }
 
                             @Override // net.bytebuddy.dynamic.scaffold.MethodGraph.Compiler.Default.Key.Store.Entry
@@ -1192,7 +1192,7 @@ public interface MethodGraph {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase implements Compiler {
             @Override // net.bytebuddy.dynamic.scaffold.MethodGraph.Compiler
             public Linked compile(TypeDefinition typeDefinition) {
@@ -1212,7 +1212,7 @@ public interface MethodGraph {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForDeclaredMethods implements Compiler {
             INSTANCE;
 

@@ -3,7 +3,7 @@ package com.android.dx.cf.direct;
 import androidx.activity.AbstractC0053;
 import androidx.collection.C0276;
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.iface.ParseException;
 import com.android.dx.cf.iface.ParseObserver;
 import com.android.dx.rop.annotation.Annotation;
@@ -31,9 +31,9 @@ import com.android.dx.rop.type.Type;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import java.io.IOException;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AnnotationParser {
     private final ByteArray bytes;
@@ -45,7 +45,7 @@ public final class AnnotationParser {
 
     public AnnotationParser(DirectClassFile directClassFile, int i, int i2, ParseObserver parseObserver) {
         if (directClassFile == null) {
-            C2632.m5298("cf == null");
+            C2633.m5343("cf == null");
             throw null;
         }
         this.cf = directClassFile;
@@ -68,12 +68,12 @@ public final class AnnotationParser {
         CstType cstType = new CstType(Type.intern(((CstString) this.pool.get(unsignedShort)).getString()));
         if (this.observer != null) {
             parsed(2, "type: " + cstType.toHuman());
-            parsed(2, AbstractC6136.m11556(unsignedShort2, "num_elements: "));
+            parsed(2, AbstractC6183.m11588(unsignedShort2, "num_elements: "));
         }
         Annotation annotation = new Annotation(cstType, annotationVisibility);
         for (int i = 0; i < unsignedShort2; i++) {
             if (this.observer != null) {
-                parsed(0, AbstractC0053.m161(i, "elements[", "]:"));
+                parsed(0, AbstractC0053.m162(i, "elements[", "]:"));
                 changeIndent(1);
             }
             annotation.add(parseElement());
@@ -88,12 +88,12 @@ public final class AnnotationParser {
     private Annotations parseAnnotations(AnnotationVisibility annotationVisibility) throws IOException {
         int unsignedShort = this.input.readUnsignedShort();
         if (this.observer != null) {
-            parsed(2, AbstractC2442.m4550(new StringBuilder("num_annotations: "), unsignedShort));
+            parsed(2, AbstractC2442.m4560(new StringBuilder("num_annotations: "), unsignedShort));
         }
         Annotations annotations = new Annotations();
         for (int i = 0; i < unsignedShort; i++) {
             if (this.observer != null) {
-                parsed(0, AbstractC0053.m161(i, "annotations[", "]:"));
+                parsed(0, AbstractC0053.m162(i, "annotations[", "]:"));
                 changeIndent(1);
             }
             annotations.add(parseAnnotation(annotationVisibility));
@@ -114,7 +114,7 @@ public final class AnnotationParser {
         AnnotationsList annotationsList = new AnnotationsList(unsignedByte);
         for (int i = 0; i < unsignedByte; i++) {
             if (this.observer != null) {
-                parsed(0, AbstractC0053.m161(i, "parameter_annotations[", "]:"));
+                parsed(0, AbstractC0053.m162(i, "parameter_annotations[", "]:"));
                 changeIndent(1);
             }
             annotationsList.set(i, parseAnnotations(annotationVisibility));
@@ -130,7 +130,7 @@ public final class AnnotationParser {
     private Constant parseConstant() {
         Constant constant = this.pool.get(this.input.readUnsignedShort());
         if (this.observer != null) {
-            parsed(2, AbstractC0053.m152("constant_value: ", constant instanceof CstString ? ((CstString) constant).toQuoted() : constant.toHuman()));
+            parsed(2, AbstractC0053.m157("constant_value: ", constant instanceof CstString ? ((CstString) constant).toQuoted() : constant.toHuman()));
         }
         return constant;
     }
@@ -214,7 +214,7 @@ public final class AnnotationParser {
         int unsignedShort3 = this.input.readUnsignedShort();
         CstArray.List list = new CstArray.List(unsignedShort3);
         if (this.observer != null) {
-            parsed(2, AbstractC6136.m11556(unsignedShort3, "num_values: "));
+            parsed(2, AbstractC6183.m11588(unsignedShort3, "num_values: "));
             changeIndent(1);
         }
         int i = 0;
@@ -225,7 +225,7 @@ public final class AnnotationParser {
             }
             if (parseObserver != null) {
                 changeIndent(-1);
-                parsed(0, AbstractC0053.m161(i, "element_value[", "]:"));
+                parsed(0, AbstractC0053.m162(i, "element_value[", "]:"));
                 changeIndent(1);
             }
             list.set(i, parseValue());
@@ -257,7 +257,7 @@ public final class AnnotationParser {
             }
             throw new ParseException("extra data in attribute");
         } catch (IOException e) {
-            C0276.m847("shouldn't happen", e);
+            C0276.m848("shouldn't happen", e);
             return null;
         }
     }
@@ -270,7 +270,7 @@ public final class AnnotationParser {
             }
             throw new ParseException("extra data in attribute");
         } catch (IOException e) {
-            C0276.m847("shouldn't happen", e);
+            C0276.m848("shouldn't happen", e);
             return null;
         }
     }
@@ -283,7 +283,7 @@ public final class AnnotationParser {
             }
             throw new ParseException("extra data in attribute");
         } catch (IOException e) {
-            C0276.m847("shouldn't happen", e);
+            C0276.m848("shouldn't happen", e);
             return null;
         }
     }

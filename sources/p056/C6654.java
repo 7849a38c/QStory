@@ -1,39 +1,33 @@
 package p056;
 
-import java.util.List;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.LazyThreadSafetyMode;
-import p087.AbstractC7143;
-import p088.C7151;
-import p089.InterfaceC7180;
+import io.modelcontextprotocol.kotlin.sdk.Method$Defined;
+import p088.C7152;
+import p089.InterfaceC7181;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子兰苏哲世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子兰苏世楪哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7180
-public final class C6654 implements InterfaceC6795 {
-    public static final C6655 Companion = new C6655();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final InterfaceC5183[] f18059 = {AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C6630(12)), null};
+@InterfaceC7181
+public final class C6654 implements InterfaceC6840 {
+    public static final C6658 Companion = new C6658();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7151 f18060;
+    public final InterfaceC6816 f18052;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List f18061;
+    public final C7152 f18053;
 
-    public C6654(int i, List list, C7151 c7151) {
-        if (1 != (i & 1)) {
-            AbstractC7143.m12393(i, 1, C6652.f18056.getDescriptor());
-            throw null;
-        }
-        this.f18061 = list;
+    public C6654(int i, C7152 c7152, InterfaceC6816 interfaceC6816) {
+        this.f18053 = (i & 1) == 0 ? AbstractC6602.f17976 : c7152;
         if ((i & 2) == 0) {
-            this.f18060 = AbstractC6601.f17981;
+            this.f18052 = Method$Defined.RootsList;
         } else {
-            this.f18060 = c7151;
+            this.f18052 = interfaceC6816;
         }
+    }
+
+    @Override // p056.InterfaceC6840
+    public final InterfaceC6816 getMethod() {
+        return this.f18052;
     }
 }

@@ -11,7 +11,7 @@ import android.util.Log;
 import androidx.core.view.C2242;
 import java.io.File;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ProfileInstallReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
@@ -22,7 +22,7 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
         }
         String action = intent.getAction();
         if ("androidx.profileinstaller.action.INSTALL_PROFILE".equals(action)) {
-            AbstractC2439.m4534(context, new ExecutorC2441(), new C2242(this, 4), true);
+            AbstractC2439.m4544(context, new ExecutorC2441(), new C2242(this, 4), true);
             return;
         }
         if ("androidx.profileinstaller.action.SKIP_FILE".equals(action)) {
@@ -40,11 +40,11 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
                 }
                 C2242 c2242 = new C2242(this, 4);
                 try {
-                    AbstractC2439.m4529(context.getPackageManager().getPackageInfo(context.getApplicationContext().getPackageName(), 0), context.getFilesDir());
-                    c2242.mo4155(10, null);
+                    AbstractC2439.m4539(context.getPackageManager().getPackageInfo(context.getApplicationContext().getPackageName(), 0), context.getFilesDir());
+                    c2242.mo4169(10, null);
                     return;
                 } catch (PackageManager.NameNotFoundException e) {
-                    c2242.mo4155(7, e);
+                    c2242.mo4169(7, e);
                     return;
                 }
             }
@@ -61,13 +61,13 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
             String string2 = extras.getString("EXTRA_BENCHMARK_OPERATION");
             C2242 c22422 = new C2242(this, 4);
             if (!"DROP_SHADER_CACHE".equals(string2)) {
-                c22422.mo4155(16, null);
+                c22422.mo4169(16, null);
                 return;
             }
-            if (AbstractC2439.m4531(Build.VERSION.SDK_INT >= 34 ? context.createDeviceProtectedStorageContext().getCacheDir() : context.createDeviceProtectedStorageContext().getCodeCacheDir())) {
-                c22422.mo4155(14, null);
+            if (AbstractC2439.m4541(Build.VERSION.SDK_INT >= 34 ? context.createDeviceProtectedStorageContext().getCacheDir() : context.createDeviceProtectedStorageContext().getCodeCacheDir())) {
+                c22422.mo4169(14, null);
             } else {
-                c22422.mo4155(15, null);
+                c22422.mo4169(15, null);
             }
         }
     }

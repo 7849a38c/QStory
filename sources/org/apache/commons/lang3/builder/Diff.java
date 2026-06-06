@@ -2,12 +2,12 @@ package org.apache.commons.lang3.builder;
 
 import java.lang.reflect.Type;
 import java.util.Objects;
-import org.apache.commons.lang3.AbstractC5691;
+import org.apache.commons.lang3.AbstractC5692;
 import org.apache.commons.lang3.ObjectUtils$Null;
 import org.apache.commons.lang3.tuple.Pair;
-import p372.AbstractC8972;
+import p368.AbstractC8956;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class Diff<T> extends Pair<T, T> {
     private static final long serialVersionUID = 1;
@@ -17,8 +17,8 @@ public abstract class Diff<T> extends Pair<T, T> {
     public Diff(String str) {
         Objects.requireNonNull(str);
         this.fieldName = str;
-        Class cls = (Type) AbstractC8972.m14555(getClass(), Diff.class, null).get(Diff.class.getTypeParameters()[0]);
-        ObjectUtils$Null objectUtils$Null = AbstractC5691.f15625;
+        Class cls = (Type) AbstractC8956.m14567(getClass(), Diff.class, null).get(Diff.class.getTypeParameters()[0]);
+        ObjectUtils$Null objectUtils$Null = AbstractC5692.f15625;
         this.type = cls == null ? Object.class : cls;
     }
 

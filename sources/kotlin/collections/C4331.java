@@ -1,61 +1,49 @@
 package kotlin.collections;
 
-import androidx.core.view.C2268;
-import bsh.C2632;
-import java.util.ListIterator;
+import java.util.List;
+import java.util.RandomAccess;
 
-/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4331 extends C2268 implements ListIterator {
+public final class C4331 extends AbstractC4330 implements RandomAccess {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final /* synthetic */ AbstractC4329 f12912;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final int f12913;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C4331(AbstractC4329 abstractC4329, int i) {
-        super(abstractC4329, 5);
-        this.f12912 = abstractC4329;
-        C4332 c4332 = AbstractC4329.Companion;
-        int size = abstractC4329.size();
-        c4332.getClass();
-        C4332.m8773(i, size);
-        this.f6584 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final int f12914;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final AbstractC4330 f12915;
+
+    public C4331(AbstractC4330 abstractC4330, int i, int i2) {
+        this.f12915 = abstractC4330;
+        this.f12913 = i;
+        C4333 c4333 = AbstractC4330.Companion;
+        int size = abstractC4330.size();
+        c4333.getClass();
+        C4333.m8762(i, i2, size);
+        this.f12914 = i2 - i;
     }
 
-    @Override // java.util.ListIterator
-    public final void add(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    @Override // java.util.List
+    public final Object get(int i) {
+        AbstractC4330.Companion.getClass();
+        C4333.m8764(i, this.f12914);
+        return this.f12915.get(this.f12913 + i);
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.f6584 > 0;
+    @Override // kotlin.collections.AbstractC4335
+    public final int getSize() {
+        return this.f12914;
     }
 
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.f6584;
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        if (!hasPrevious()) {
-            C2632.m5291();
-            return null;
-        }
-        int i = this.f6584 - 1;
-        this.f6584 = i;
-        return this.f12912.get(i);
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.f6584 - 1;
-    }
-
-    @Override // java.util.ListIterator
-    public final void set(Object obj) {
-        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    @Override // kotlin.collections.AbstractC4330, java.util.List
+    public final List subList(int i, int i2) {
+        AbstractC4330.Companion.getClass();
+        C4333.m8762(i, i2, this.f12914);
+        int i3 = this.f12913;
+        return new C4331(this.f12915, i + i3, i3 + i2);
     }
 }

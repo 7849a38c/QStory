@@ -3,52 +3,52 @@ package org.slf4j.event;
 import java.util.ArrayList;
 import java.util.Queue;
 import org.slf4j.Marker;
-import org.slf4j.helpers.C5748;
+import org.slf4j.helpers.C5749;
 import org.slf4j.helpers.LegacyAbstractLogger;
-import p397.InterfaceC9150;
+import p399.InterfaceC9144;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class EventRecordingLogger extends LegacyAbstractLogger {
     static final boolean RECORD_ALL_EVENTS = true;
     private static final long serialVersionUID = -176083308134819629L;
-    Queue<C5745> eventQueue;
-    C5748 logger;
+    Queue<C5746> eventQueue;
+    C5749 logger;
     String name;
 
-    public EventRecordingLogger(C5748 c5748, Queue<C5745> queue) {
-        this.logger = c5748;
-        this.name = c5748.f15749;
+    public EventRecordingLogger(C5749 c5749, Queue<C5746> queue) {
+        this.logger = c5749;
+        this.name = c5749.f15749;
         this.eventQueue = queue;
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
-    public /* bridge */ /* synthetic */ InterfaceC9150 atDebug() {
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
+    public /* bridge */ /* synthetic */ InterfaceC9144 atDebug() {
         return super.atDebug();
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
-    public /* bridge */ /* synthetic */ InterfaceC9150 atError() {
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
+    public /* bridge */ /* synthetic */ InterfaceC9144 atError() {
         return super.atError();
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
-    public /* bridge */ /* synthetic */ InterfaceC9150 atInfo() {
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
+    public /* bridge */ /* synthetic */ InterfaceC9144 atInfo() {
         return super.atInfo();
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
-    public /* bridge */ /* synthetic */ InterfaceC9150 atLevel(Level level) {
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
+    public /* bridge */ /* synthetic */ InterfaceC9144 atLevel(Level level) {
         return super.atLevel(level);
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
-    public /* bridge */ /* synthetic */ InterfaceC9150 atTrace() {
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
+    public /* bridge */ /* synthetic */ InterfaceC9144 atTrace() {
         return super.atTrace();
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
-    public /* bridge */ /* synthetic */ InterfaceC9150 atWarn() {
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
+    public /* bridge */ /* synthetic */ InterfaceC9144 atWarn() {
         return super.atWarn();
     }
 
@@ -64,53 +64,53 @@ public class EventRecordingLogger extends LegacyAbstractLogger {
 
     @Override // org.slf4j.helpers.AbstractLogger
     public void handleNormalizedLoggingCall(Level level, Marker marker, String str, Object[] objArr, Throwable th) {
-        C5745 c5745 = new C5745();
+        C5746 c5746 = new C5746();
         System.currentTimeMillis();
-        c5745.f15739 = level;
-        c5745.f15738 = this.logger;
+        c5746.f15739 = level;
+        c5746.f15738 = this.logger;
         if (marker != null) {
-            if (c5745.f15737 == null) {
-                c5745.f15737 = new ArrayList(2);
+            if (c5746.f15737 == null) {
+                c5746.f15737 = new ArrayList(2);
             }
-            c5745.f15737.add(marker);
+            c5746.f15737.add(marker);
         }
         Thread.currentThread().getName();
-        c5745.f15736 = objArr;
-        this.eventQueue.add(c5745);
+        c5746.f15736 = objArr;
+        this.eventQueue.add(c5746);
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
     public boolean isDebugEnabled() {
         return true;
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
     public /* bridge */ /* synthetic */ boolean isEnabledForLevel(Level level) {
         return super.isEnabledForLevel(level);
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
     public boolean isErrorEnabled() {
         return true;
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
     public boolean isInfoEnabled() {
         return true;
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
     public boolean isTraceEnabled() {
         return true;
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
     public boolean isWarnEnabled() {
         return true;
     }
 
-    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p400.InterfaceC9156
-    public /* bridge */ /* synthetic */ InterfaceC9150 makeLoggingEventBuilder(Level level) {
+    @Override // org.slf4j.helpers.LegacyAbstractLogger, org.slf4j.helpers.AbstractLogger, p398.InterfaceC9141
+    public /* bridge */ /* synthetic */ InterfaceC9144 makeLoggingEventBuilder(Level level) {
         return super.makeLoggingEventBuilder(level);
     }
 }

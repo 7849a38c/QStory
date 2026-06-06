@@ -2,13 +2,13 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DelayedEvalBshMethod extends BshMethod {
     private static final long serialVersionUID = 1;
     private BSHArguments argsNode;
     transient CallStack callstack;
-    private AbstractC2624 constructor;
+    private AbstractC2625 constructor;
     private Object[] constructorArgs;
     transient Interpreter interpreter;
     String[] paramTypeDescriptors;
@@ -16,9 +16,9 @@ public class DelayedEvalBshMethod extends BshMethod {
     String returnTypeDescriptor;
     BSHReturnType returnTypeNode;
 
-    public DelayedEvalBshMethod(String str, AbstractC2624 abstractC2624, NameSpace nameSpace) {
-        this(str, BSHType.getTypeDescriptor(abstractC2624.mo5251()), null, new String[abstractC2624.mo5265()], abstractC2624.m5266(), null, new BSHBlock(0), nameSpace, null, abstractC2624.mo5269(), null, null);
-        this.constructor = abstractC2624;
+    public DelayedEvalBshMethod(String str, AbstractC2625 abstractC2625, NameSpace nameSpace) {
+        this(str, BSHType.getTypeDescriptor(abstractC2625.mo5296()), null, new String[abstractC2625.mo5310()], abstractC2625.m5311(), null, new BSHBlock(0), nameSpace, null, abstractC2625.mo5314(), null, null);
+        this.constructor = abstractC2625;
         this.modifiers = new Modifiers(5);
         getModifiers().addModifier("public");
         getParameterModifiers();
@@ -61,16 +61,16 @@ public class DelayedEvalBshMethod extends BshMethod {
         if (this.methodBody.jjtGetNumChildren() == 0) {
             return null;
         }
-        InterfaceC2618 interfaceC2618JjtGetChild = this.methodBody.jjtGetChild(0);
+        InterfaceC2619 interfaceC2619JjtGetChild = this.methodBody.jjtGetChild(0);
         while (true) {
-            z = interfaceC2618JjtGetChild instanceof BSHMethodInvocation;
-            if (z || interfaceC2618JjtGetChild.jjtGetNumChildren() <= 0) {
+            z = interfaceC2619JjtGetChild instanceof BSHMethodInvocation;
+            if (z || interfaceC2619JjtGetChild.jjtGetNumChildren() <= 0) {
                 break;
             }
-            interfaceC2618JjtGetChild = interfaceC2618JjtGetChild.jjtGetChild(0);
+            interfaceC2619JjtGetChild = interfaceC2619JjtGetChild.jjtGetChild(0);
         }
         if (z) {
-            BSHMethodInvocation bSHMethodInvocation = (BSHMethodInvocation) interfaceC2618JjtGetChild;
+            BSHMethodInvocation bSHMethodInvocation = (BSHMethodInvocation) interfaceC2619JjtGetChild;
             String str = bSHMethodInvocation.getNameNode().text;
             if (str.equals("super") || str.equals("this")) {
                 this.argsNode = bSHMethodInvocation.getArgsNode();
@@ -94,14 +94,14 @@ public class DelayedEvalBshMethod extends BshMethod {
 
     @Override // bsh.BshMethod
     public Class<?>[] getParameterTypes() {
-        AbstractC2624 abstractC2624 = this.constructor;
-        if (abstractC2624 != null) {
-            return abstractC2624.mo5264();
+        AbstractC2625 abstractC2625 = this.constructor;
+        if (abstractC2625 != null) {
+            return abstractC2625.mo5309();
         }
         try {
             return this.paramTypesNode.eval(this.callstack, this.interpreter);
         } catch (EvalError e) {
-            C2632.m5293("can't eval param types: ", e);
+            C2633.m5338("can't eval param types: ", e);
             return null;
         }
     }
@@ -115,7 +115,7 @@ public class DelayedEvalBshMethod extends BshMethod {
         try {
             return bSHReturnType.evalReturnType(this.callstack, this.interpreter);
         } catch (EvalError e) {
-            C2632.m5293("can't eval return type: ", e);
+            C2633.m5338("can't eval return type: ", e);
             return null;
         }
     }
@@ -126,9 +126,9 @@ public class DelayedEvalBshMethod extends BshMethod {
 
     @Override // bsh.BshMethod
     public int hashCode() {
-        int iM140 = AbstractC0053.m140((getClass().hashCode() + getName().hashCode()) * 31, 31, this.isExtension);
+        int iM141 = AbstractC0053.m141((getClass().hashCode() + getName().hashCode()) * 31, 31, this.isExtension);
         Class<?> cls = this.receiverType;
-        int iHashCode = Boolean.hashCode(this.isVarArgs) + ((iM140 + (cls == null ? 0 : cls.hashCode())) * 31);
+        int iHashCode = Boolean.hashCode(this.isVarArgs) + ((iM141 + (cls == null ? 0 : cls.hashCode())) * 31);
         String[] paramTypeDescriptors = getParamTypeDescriptors();
         int length = paramTypeDescriptors.length;
         for (int i = 0; i < length; i++) {

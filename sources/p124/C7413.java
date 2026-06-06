@@ -1,73 +1,37 @@
 package p124;
 
-import bsh.C2632;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.accessibility.AccessibilityNodeInfo;
+import p234.C8078;
 
-/* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7413 extends AbstractC7415 {
+public final class C7413 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final Object f20105;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static C7413 f20098;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ int f20106 = 1;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public Object f20099;
 
-    public C7413(Object[] objArr, int i, int i2) {
-        super(i, i2);
-        this.f20105 = objArr;
+    public C7413() {
+        this.f20099 = new Object();
+        new Handler(Looper.getMainLooper(), new C8078(this, 1));
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final Object next() {
-        int i = this.f20106;
-        Object obj = this.f20105;
-        switch (i) {
-            case 0:
-                if (!hasNext()) {
-                    C2632.m5291();
-                } else {
-                    int i2 = this.f20108;
-                    this.f20108 = i2 + 1;
-                }
-                break;
-            default:
-                if (!hasNext()) {
-                    C2632.m5291();
-                } else {
-                    this.f20108++;
-                }
-                break;
-        }
-        return null;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static C7413 m12642(boolean z, int i, int i2, int i3, int i4) {
+        return new C7413(AccessibilityNodeInfo.CollectionItemInfo.obtain(i, i2, i3, i4, false, z));
     }
 
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        int i = this.f20106;
-        Object obj = this.f20105;
-        switch (i) {
-            case 0:
-                if (!hasPrevious()) {
-                    C2632.m5291();
-                } else {
-                    int i2 = this.f20108 - 1;
-                    this.f20108 = i2;
-                }
-                break;
-            default:
-                if (!hasPrevious()) {
-                    C2632.m5291();
-                } else {
-                    this.f20108--;
-                }
-                break;
-        }
-        return null;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static C7413 m12643(int i, int i2, int i3) {
+        return new C7413(AccessibilityNodeInfo.CollectionInfo.obtain(i, i2, false, i3));
     }
 
-    public C7413(Object obj, int i) {
-        super(i, 1);
-        this.f20105 = obj;
+    public /* synthetic */ C7413(Object obj) {
+        this.f20099 = obj;
     }
 }

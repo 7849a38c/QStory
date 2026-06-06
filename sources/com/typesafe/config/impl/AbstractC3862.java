@@ -1,51 +1,41 @@
 package com.typesafe.config.impl;
 
-import com.typesafe.config.ConfigException;
-import java.util.Collections;
+import com.typesafe.config.ConfigValueType;
 
-/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3862 {
-    static {
-        C3837 c3837M8219 = C3837.m8219("hardcoded value");
-        new ConfigBoolean(c3837M8219, true);
-        new ConfigBoolean(c3837M8219, false);
-        new ConfigNull(c3837M8219);
-        new SimpleConfigList(c3837M8219, Collections.EMPTY_LIST);
-        SimpleConfigObject.empty(c3837M8219);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static boolean m8253() {
-        try {
-            return AbstractC3858.f12082;
-        } catch (ExceptionInInitializerError e) {
-            Throwable cause = e.getCause();
-            if (cause == null || !(cause instanceof ConfigException)) {
-                throw e;
-            }
-            throw ((ConfigException) cause);
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static void m8254(String str) {
-        System.err.println(str);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m8255(int i, String str) {
-        while (i > 0) {
-            System.err.print("  ");
-            i--;
-        }
-        System.err.println(str);
-    }
+public abstract /* synthetic */ class AbstractC3862 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static ConfigException.NotResolved m8256(C3857 c3857, ConfigException.NotResolved notResolved) {
-        String strConcat = c3857.m8249().concat(" has not been resolved, you need to call Config#resolve(), see API docs for Config#resolve()");
-        return strConcat.equals(notResolved.getMessage()) ? notResolved : new ConfigException.NotResolved(strConcat, notResolved);
+    public static final /* synthetic */ int[] f12089;
+
+    static {
+        int[] iArr = new int[ConfigValueType.values().length];
+        f12089 = iArr;
+        try {
+            iArr[ConfigValueType.NUMBER.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            f12089[ConfigValueType.NULL.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            f12089[ConfigValueType.BOOLEAN.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            f12089[ConfigValueType.LIST.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            f12089[ConfigValueType.OBJECT.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            f12089[ConfigValueType.STRING.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
     }
 }

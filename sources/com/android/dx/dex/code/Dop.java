@@ -1,12 +1,12 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.io.OpcodeInfo;
 import com.android.dx.io.Opcodes;
-import io.ktor.util.C4210;
-import top.suzhelan.qstory.hook.item.C5919;
+import io.ktor.util.C4211;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Dop {
     private final int family;
@@ -17,19 +17,19 @@ public final class Dop {
 
     public Dop(int i, int i2, int i3, InsnFormat insnFormat, boolean z) {
         if (!Opcodes.isValidShape(i)) {
-            C5919.m11249("bogus opcode");
+            C5925.m11310("bogus opcode");
             throw null;
         }
         if (!Opcodes.isValidShape(i2)) {
-            C5919.m11249("bogus family");
+            C5925.m11310("bogus family");
             throw null;
         }
         if (!Opcodes.isValidShape(i3)) {
-            C5919.m11249("bogus nextOpcode");
+            C5925.m11310("bogus nextOpcode");
             throw null;
         }
         if (insnFormat == null) {
-            C2632.m5298("format == null");
+            C2633.m5343("format == null");
             throw null;
         }
         this.opcode = i;
@@ -86,7 +86,7 @@ public final class Dop {
             case 61:
                 return Dops.IF_GTZ;
             default:
-                C4210.m8614(this, "bogus opcode: ");
+                C4211.m8604(this, "bogus opcode: ");
                 return null;
         }
     }

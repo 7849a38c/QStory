@@ -5,15 +5,15 @@ import java.util.Collection;
 import kotlin.Metadata;
 import net.bytebuddy.description.method.MethodDescription;
 import org.luckypray.dexkit.query.enums.StringMatchType;
-import p052.InterfaceC6557;
-import p366.C8945;
+import p052.InterfaceC6558;
+import p362.C8926;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u001e\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0018\u00002\u0012\u0012\u0004\u0012\u00020\u00020\u0001j\b\u0012\u0004\u0012\u00020\u0002`\u00032\u00020\u0004B\t\b\u0016¢\u0006\u0004\b\u0005\u0010\u0006B\u0011\b\u0016\u0012\u0006\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\u0005\u0010\tB\u0017\b\u0016\u0012\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00020\n¢\u0006\u0004\b\u0005\u0010\fJ+\u0010\u0013\u001a\u00020\u00002\u0006\u0010\u000e\u001a\u00020\r2\b\b\u0002\u0010\u0010\u001a\u00020\u000f2\b\b\u0002\u0010\u0012\u001a\u00020\u0011H\u0007¢\u0006\u0004\b\u0013\u0010\u0014J\u0015\u0010\u0016\u001a\u00020\u00002\u0006\u0010\u0015\u001a\u00020\u0002¢\u0006\u0004\b\u0016\u0010\u0017J+\u0010\u0016\u001a\u00020\u00002\u0006\u0010\u000e\u001a\u00020\r2\b\b\u0002\u0010\u0010\u001a\u00020\u000f2\b\b\u0002\u0010\u0012\u001a\u00020\u0011H\u0007¢\u0006\u0004\b\u0016\u0010\u0014J!\u0010\u0013\u001a\u00020\u00002\u0012\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00190\u0018¢\u0006\u0004\b\u0013\u0010\u001bJ!\u0010\u0016\u001a\u00020\u00002\u0012\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00190\u0018¢\u0006\u0004\b\u0016\u0010\u001b¨\u0006\u001c"}, d2 = {"Lorg/luckypray/dexkit/query/StringMatcherList;", "Ljava/util/ArrayList;", "L飘花落叶言苏子兰哲楪世/飘花落叶言子楪世哲兰苏;", "Lkotlin/collections/ArrayList;", "", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "", "initialCapacity", "(I)V", "", "elements", "(Ljava/util/Collection;)V", "", "usingString", "Lorg/luckypray/dexkit/query/enums/StringMatchType;", "matchType", "", "ignoreCase", "add", "(Ljava/lang/String;Lorg/luckypray/dexkit/query/enums/StringMatchType;Z)Lorg/luckypray/dexkit/query/StringMatcherList;", "matcher", "match", "(L飘花落叶言苏子兰哲楪世/飘花落叶言子楪世哲兰苏;)Lorg/luckypray/dexkit/query/StringMatcherList;", "Lkotlin/Function1;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "init", "(L飘花落叶言世子哲楪兰苏/飘花落叶言子楪苏兰哲世;)Lorg/luckypray/dexkit/query/StringMatcherList;", "dexkit-android_release"}, k = 1, mv = {1, 5, 1}, xi = 48)
-public final class StringMatcherList extends ArrayList<C8945> {
+@Metadata(d1 = {"\u0000H\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u001e\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0018\u00002\u0012\u0012\u0004\u0012\u00020\u00020\u0001j\b\u0012\u0004\u0012\u00020\u0002`\u00032\u00020\u0004B\t\b\u0016¢\u0006\u0004\b\u0005\u0010\u0006B\u0011\b\u0016\u0012\u0006\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\u0005\u0010\tB\u0017\b\u0016\u0012\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00020\n¢\u0006\u0004\b\u0005\u0010\fJ+\u0010\u0013\u001a\u00020\u00002\u0006\u0010\u000e\u001a\u00020\r2\b\b\u0002\u0010\u0010\u001a\u00020\u000f2\b\b\u0002\u0010\u0012\u001a\u00020\u0011H\u0007¢\u0006\u0004\b\u0013\u0010\u0014J\u0015\u0010\u0016\u001a\u00020\u00002\u0006\u0010\u0015\u001a\u00020\u0002¢\u0006\u0004\b\u0016\u0010\u0017J+\u0010\u0016\u001a\u00020\u00002\u0006\u0010\u000e\u001a\u00020\r2\b\b\u0002\u0010\u0010\u001a\u00020\u000f2\b\b\u0002\u0010\u0012\u001a\u00020\u0011H\u0007¢\u0006\u0004\b\u0016\u0010\u0014J!\u0010\u0013\u001a\u00020\u00002\u0012\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00190\u0018¢\u0006\u0004\b\u0013\u0010\u001bJ!\u0010\u0016\u001a\u00020\u00002\u0012\u0010\u001a\u001a\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00190\u0018¢\u0006\u0004\b\u0016\u0010\u001b¨\u0006\u001c"}, d2 = {"Lorg/luckypray/dexkit/query/StringMatcherList;", "Ljava/util/ArrayList;", "L飘花落叶言苏子兰世哲楪/飘花落叶言子楪世哲兰苏;", "Lkotlin/collections/ArrayList;", "", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "", "initialCapacity", "(I)V", "", "elements", "(Ljava/util/Collection;)V", "", "usingString", "Lorg/luckypray/dexkit/query/enums/StringMatchType;", "matchType", "", "ignoreCase", "add", "(Ljava/lang/String;Lorg/luckypray/dexkit/query/enums/StringMatchType;Z)Lorg/luckypray/dexkit/query/StringMatcherList;", "matcher", "match", "(L飘花落叶言苏子兰世哲楪/飘花落叶言子楪世哲兰苏;)Lorg/luckypray/dexkit/query/StringMatcherList;", "Lkotlin/Function1;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "init", "(L飘花落叶言世子哲楪兰苏/飘花落叶言子楪苏兰哲世;)Lorg/luckypray/dexkit/query/StringMatcherList;", "dexkit-android_release"}, k = 1, mv = {1, 5, 1}, xi = 48)
+public final class StringMatcherList extends ArrayList<C8926> {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public StringMatcherList(Collection<C8945> collection) {
+    public StringMatcherList(Collection<C8926> collection) {
         super(collection);
         collection.getClass();
     }
@@ -46,8 +46,8 @@ public final class StringMatcherList extends ArrayList<C8945> {
 
     @Override // java.util.ArrayList, java.util.AbstractCollection, java.util.Collection, java.util.List
     public final /* bridge */ boolean contains(Object obj) {
-        if (obj instanceof C8945) {
-            return contains((C8945) obj);
+        if (obj instanceof C8926) {
+            return contains((C8926) obj);
         }
         return false;
     }
@@ -58,16 +58,16 @@ public final class StringMatcherList extends ArrayList<C8945> {
 
     @Override // java.util.ArrayList, java.util.AbstractList, java.util.List
     public final /* bridge */ int indexOf(Object obj) {
-        if (obj instanceof C8945) {
-            return indexOf((C8945) obj);
+        if (obj instanceof C8926) {
+            return indexOf((C8926) obj);
         }
         return -1;
     }
 
     @Override // java.util.ArrayList, java.util.AbstractList, java.util.List
     public final /* bridge */ int lastIndexOf(Object obj) {
-        if (obj instanceof C8945) {
-            return lastIndexOf((C8945) obj);
+        if (obj instanceof C8926) {
+            return lastIndexOf((C8926) obj);
         }
         return -1;
     }
@@ -80,13 +80,13 @@ public final class StringMatcherList extends ArrayList<C8945> {
 
     @Override // java.util.ArrayList, java.util.AbstractCollection, java.util.Collection, java.util.List
     public final /* bridge */ boolean remove(Object obj) {
-        if (obj instanceof C8945) {
-            return remove((C8945) obj);
+        if (obj instanceof C8926) {
+            return remove((C8926) obj);
         }
         return false;
     }
 
-    public /* bridge */ C8945 removeAt(int i) {
+    public /* bridge */ C8926 removeAt(int i) {
         return remove(i);
     }
 
@@ -102,25 +102,25 @@ public final class StringMatcherList extends ArrayList<C8945> {
     public StringMatcherList() {
     }
 
-    public /* bridge */ boolean contains(C8945 c8945) {
-        return super.contains((Object) c8945);
+    public /* bridge */ boolean contains(C8926 c8926) {
+        return super.contains((Object) c8926);
     }
 
-    public /* bridge */ int indexOf(C8945 c8945) {
-        return super.indexOf((Object) c8945);
+    public /* bridge */ int indexOf(C8926 c8926) {
+        return super.indexOf((Object) c8926);
     }
 
-    public /* bridge */ int lastIndexOf(C8945 c8945) {
-        return super.lastIndexOf((Object) c8945);
+    public /* bridge */ int lastIndexOf(C8926 c8926) {
+        return super.lastIndexOf((Object) c8926);
     }
 
     @Override // java.util.ArrayList, java.util.AbstractList, java.util.List
-    public final /* bridge */ C8945 remove(int i) {
+    public final /* bridge */ C8926 remove(int i) {
         return removeAt(i);
     }
 
-    public /* bridge */ boolean remove(C8945 c8945) {
-        return super.remove((Object) c8945);
+    public /* bridge */ boolean remove(C8926 c8926) {
+        return super.remove((Object) c8926);
     }
 
     public final StringMatcherList add(String str) {
@@ -136,36 +136,36 @@ public final class StringMatcherList extends ArrayList<C8945> {
     public final StringMatcherList add(String usingString, StringMatchType matchType, boolean ignoreCase) {
         usingString.getClass();
         matchType.getClass();
-        add(new C8945(usingString, matchType, ignoreCase));
+        add(new C8926(usingString, matchType, ignoreCase));
         return this;
     }
 
-    public final StringMatcherList match(C8945 matcher) {
+    public final StringMatcherList match(C8926 matcher) {
         matcher.getClass();
         add(matcher);
         return this;
     }
 
-    public final /* synthetic */ StringMatcherList add(InterfaceC6557 init) {
+    public final /* synthetic */ StringMatcherList add(InterfaceC6558 init) {
         init.getClass();
-        C8945 c8945 = new C8945();
-        init.invoke(c8945);
-        add(c8945);
+        C8926 c8926 = new C8926();
+        init.invoke(c8926);
+        add(c8926);
         return this;
     }
 
     public final StringMatcherList match(String usingString, StringMatchType matchType, boolean ignoreCase) {
         usingString.getClass();
         matchType.getClass();
-        add(new C8945(usingString, matchType, ignoreCase));
+        add(new C8926(usingString, matchType, ignoreCase));
         return this;
     }
 
-    public final /* synthetic */ StringMatcherList match(InterfaceC6557 init) {
+    public final /* synthetic */ StringMatcherList match(InterfaceC6558 init) {
         init.getClass();
-        C8945 c8945 = new C8945();
-        init.invoke(c8945);
-        add(c8945);
+        C8926 c8926 = new C8926();
+        init.invoke(c8926);
+        add(c8926);
         return this;
     }
 }

@@ -1,39 +1,48 @@
 package p056;
 
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.LazyThreadSafetyMode;
-import p089.InterfaceC7180;
-import p089.InterfaceC7183;
+import kotlin.jvm.internal.AbstractC4395;
+import p087.AbstractC7144;
+import p089.InterfaceC7181;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪兰哲苏世子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪兰哲子苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7180
-public final class C6764 implements InterfaceC6581 {
-    public static final C6764 INSTANCE = new C6764();
+@InterfaceC7181
+public final class C6764 {
+    public static final C6763 Companion = new C6763();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ InterfaceC5183 f18208 = AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C6630(26));
+    public final Boolean f18202;
 
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof C6764);
+    public /* synthetic */ C6764(int i, Boolean bool) {
+        if (1 == (i & 1)) {
+            this.f18202 = bool;
+        } else {
+            AbstractC7144.m12420(i, 1, C6775.f18211.getDescriptor());
+            throw null;
+        }
     }
 
-    @Override // p056.InterfaceC6581
-    public final String getValue() {
-        return "maxTokens";
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C6764) && AbstractC4395.m8907(this.f18202, ((C6764) obj).f18202);
     }
 
     public final int hashCode() {
-        return 613133167;
-    }
-
-    public final InterfaceC7183 serializer() {
-        return (InterfaceC7183) f18208.getValue();
+        Boolean bool = this.f18202;
+        if (bool == null) {
+            return 0;
+        }
+        return bool.hashCode();
     }
 
     public final String toString() {
-        return "MaxTokens";
+        return "Tools(listChanged=" + this.f18202 + ')';
+    }
+
+    public C6764() {
+        this.f18202 = null;
     }
 }

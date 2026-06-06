@@ -1,30 +1,65 @@
 package top.suzhelan.qstory.hook.item;
 
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedHelpers;
-import kotlin.Metadata;
-import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6293;
-import p032.AbstractC6318;
+import kotlin.jvm.internal.AbstractC4395;
+import p009.AbstractC6183;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏兰世楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子苏兰世楪哲;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5935 extends AbstractC6293 {
-    @Override // p026.AbstractC6296
-    public final void loadHook(ClassLoader classLoader) {
-        AbstractC3056.m6668(-3937615941064721831L);
-        classLoader.getClass();
-        try {
-            XposedHelpers.findAndHookMethod(AbstractC6318.m11838(AbstractC3056.m6668(-3937765728049169831L)), AbstractC3056.m6668(-3937765448876295591L), new Object[]{String.class, Integer.TYPE, new C5909(19)});
-        } catch (ClassNotFoundException | Exception unused) {
-        }
+public final class C5935 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final double f16123;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final double f16124;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final double f16125;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final double f16126;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f16127;
+
+    public C5935(String str, double d, double d2, double d3, double d4) {
+        AbstractC8405.m13973("喵喵喵呜呜呜喵呜~喵喵喵呜喵呜喵喵~喵喵喵呜喵呜呜呜~喵喵喵喵呜呜喵呜");
+        this.f16127 = str;
+        this.f16126 = d;
+        this.f16125 = d2;
+        this.f16124 = d3;
+        this.f16123 = d4;
     }
 
-    @Override // p026.AbstractC6293
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11178() {
-        return AbstractC3056.m6668(-3937765921322698151L);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C5935)) {
+            return false;
+        }
+        C5935 c5935 = (C5935) obj;
+        return AbstractC4395.m8907(this.f16127, c5935.f16127) && Double.compare(this.f16126, c5935.f16126) == 0 && Double.compare(this.f16125, c5935.f16125) == 0 && Double.compare(this.f16124, c5935.f16124) == 0 && Double.compare(this.f16123, c5935.f16123) == 0;
+    }
+
+    public final int hashCode() {
+        return Double.hashCode(this.f16123) + ((Double.hashCode(this.f16124) + ((Double.hashCode(this.f16125) + ((Double.hashCode(this.f16126) + (this.f16127.hashCode() * 31)) * 31)) * 31)) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append(AbstractC8405.m13972(2020));
+        AbstractC6183.m11579(sb, this.f16127, 2021);
+        sb.append(this.f16126);
+        sb.append(AbstractC8405.m13972(2022));
+        sb.append(this.f16125);
+        sb.append(AbstractC8405.m13972(2023));
+        sb.append(this.f16124);
+        sb.append(AbstractC8405.m13972(2024));
+        sb.append(this.f16123);
+        sb.append(')');
+        return sb.toString();
     }
 }

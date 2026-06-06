@@ -6,12 +6,12 @@ import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.net.Uri;
 import android.text.TextUtils;
-import bsh.C2632;
+import bsh.C2633;
 import com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView;
 import java.io.InputStream;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SkiaImageDecoder implements ImageDecoder {
     private static final String ASSET_PREFIX = "file:///android_asset/";
@@ -86,7 +86,7 @@ public class SkiaImageDecoder implements ImageDecoder {
         if (bitmapDecodeFile != null) {
             return bitmapDecodeFile;
         }
-        C2632.m5294("Skia image region decoder returned null bitmap - image format may not be supported");
+        C2633.m5339("Skia image region decoder returned null bitmap - image format may not be supported");
         return null;
     }
 

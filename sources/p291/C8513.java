@@ -1,79 +1,89 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.C2941;
-import com.alibaba.fastjson2.util.AbstractC2853;
-import java.lang.reflect.Field;
-import java.text.DecimalFormat;
-import p144.C7546;
+import com.alibaba.fastjson2.AbstractC2897;
+import com.alibaba.fastjson2.JSONWriter$Feature;
+import java.lang.reflect.Type;
+import java.util.List;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8513 extends AbstractC8502 {
-    public C8513(String str, int i, long j, String str2, String str3, Field field) {
-        super(str, i, j, str2, null, str3, Double.class, Double.class, field, null);
+public final class C8513 extends C8524 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final AbstractC8494 f23650;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final AbstractC8494 f23651;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final AbstractC8494 f23652;
+
+    public C8513(Class cls, String str, String str2, long j, List list) {
+        super(cls, str, str2, j, list);
+        this.f23650 = (AbstractC8494) list.get(0);
+        this.f23651 = (AbstractC8494) list.get(1);
+        this.f23652 = (AbstractC8494) list.get(2);
     }
 
-    @Override // p291.AbstractC8502
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo13976(Object obj) {
-        String str = this.f23627;
-        if (obj == null) {
-            C2941.m6346(str, "field.get error, ");
-            return null;
+    @Override // p291.C8524, p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final AbstractC8494 mo14091(long j) {
+        AbstractC8494 abstractC8494 = this.f23650;
+        if (j == abstractC8494.f23600) {
+            return abstractC8494;
         }
-        long j = this.f23611;
-        if (j != -1) {
-            try {
-                if (!this.f23626.isPrimitive()) {
-                    return AbstractC2853.f8919.getObject(obj, j);
-                }
-            } catch (IllegalAccessException e) {
-                e = e;
-                C7546.m12746("field.get error, ", str, e);
-                return null;
-            } catch (IllegalArgumentException e2) {
-                e = e2;
-                C7546.m12746("field.get error, ", str, e);
-                return null;
+        AbstractC8494 abstractC84942 = this.f23651;
+        if (j == abstractC84942.f23600) {
+            return abstractC84942;
+        }
+        AbstractC8494 abstractC84943 = this.f23652;
+        if (j == abstractC84943.f23600) {
+            return abstractC84943;
+        }
+        return null;
+    }
+
+    @Override // p291.C8524, p291.InterfaceC8523
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final void mo5679(AbstractC2897 abstractC2897, Object obj, Object obj2, Type type, long j) {
+        long j2 = j | this.f23718;
+        long j3 = abstractC2897.f9178.f9153 | j2;
+        boolean z = (JSONWriter$Feature.BeanToArray.mask & j3) != 0;
+        if (abstractC2897.f9171) {
+            if (z) {
+                mo14018(abstractC2897, obj, type, j);
+                return;
+            } else {
+                mo5678(abstractC2897, obj, obj2, type, j);
+                return;
             }
         }
-        return this.f23622.get(obj);
-    }
-
-    @Override // p291.AbstractC8502
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final void mo13979(AbstractC2896 abstractC2896, Object obj) {
-        Double d = (Double) mo13976(obj);
-        if (d == null) {
-            abstractC2896.m6019();
+        if (z) {
+            mo14019(abstractC2897, obj, obj2, type, j);
             return;
         }
-        double dDoubleValue = d.doubleValue();
-        DecimalFormat decimalFormat = this.f23621;
-        if (decimalFormat != null) {
-            abstractC2896.m6024(dDoubleValue, decimalFormat);
-        } else {
-            abstractC2896.mo5946(dDoubleValue);
+        if (!this.f23719) {
+            if ((JSONWriter$Feature.ErrorOnNoneSerializable.mask & j3) != 0) {
+                m14101();
+                throw null;
+            }
+            if ((j3 & JSONWriter$Feature.IgnoreNoneSerializable.mask) != 0) {
+                abstractC2897.mo5967();
+                return;
+            }
         }
-    }
-
-    @Override // p291.AbstractC8502
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final boolean mo13980(AbstractC2896 abstractC2896, Object obj) {
-        Double d = (Double) mo13976(obj);
-        if (d == null) {
-            return m14058(abstractC2896);
+        if (mo14097(abstractC2897)) {
+            m14099(abstractC2897, obj, obj2, type, 0L);
+            return;
         }
-        m14059(abstractC2896);
-        double dDoubleValue = d.doubleValue();
-        DecimalFormat decimalFormat = this.f23621;
-        if (decimalFormat != null) {
-            abstractC2896.m6024(dDoubleValue, decimalFormat);
-            return true;
+        abstractC2897.mo5997();
+        if ((j2 & JSONWriter$Feature.WriteClassName.mask) != 0 || abstractC2897.m6060(obj, j)) {
+            m14100(abstractC2897);
         }
-        abstractC2896.mo5946(dDoubleValue);
-        return true;
+        this.f23650.mo13999(abstractC2897, obj);
+        this.f23651.mo13999(abstractC2897, obj);
+        this.f23652.mo13999(abstractC2897, obj);
+        abstractC2897.mo5994();
     }
 }

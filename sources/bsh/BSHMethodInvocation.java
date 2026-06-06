@@ -2,14 +2,14 @@ package bsh;
 
 import java.lang.reflect.InvocationTargetException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHMethodInvocation extends SimpleNode {
     public BSHMethodInvocation(int i) {
         super(i);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
         NameSpace pVar = callStack.top();
         BSHAmbiguousName nameNode = getNameNode();
@@ -27,7 +27,7 @@ class BSHMethodInvocation extends SimpleNode {
         } catch (UtilEvalError e2) {
             throw e2.toEvalError(this, callStack);
         } catch (InvocationTargetException e3) {
-            throw AbstractC2666.m5389(e3, name.toString(), callStack, this);
+            throw AbstractC2667.m5434(e3, name.toString(), callStack, this);
         }
     }
 

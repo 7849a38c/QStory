@@ -13,11 +13,11 @@ import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.widget.MultiAutoCompleteTextView;
 import androidx.appcompat.app.C0108;
-import com.bumptech.glide.AbstractC3054;
-import p316.C8675;
+import androidx.window.area.AbstractC2567;
+import io.ktor.client.plugins.AbstractC3933;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0135 extends MultiAutoCompleteTextView {
 
@@ -36,23 +36,23 @@ public final class C0135 extends MultiAutoCompleteTextView {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public C0135(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
-        AbstractC0141.m596(context);
-        AbstractC0152.m606(getContext(), this);
-        C0108 c0108M353 = C0108.m353(com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle, 0, getContext(), attributeSet, f587);
-        if (((TypedArray) c0108M353.f320).hasValue(0)) {
-            setDropDownBackgroundDrawable(c0108M353.m389(0));
+        AbstractC0141.m597(context);
+        AbstractC0152.m607(getContext(), this);
+        C0108 c0108M354 = C0108.m354(com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle, 0, getContext(), attributeSet, f587);
+        if (((TypedArray) c0108M354.f320).hasValue(0)) {
+            setDropDownBackgroundDrawable(c0108M354.m390(0));
         }
-        c0108M353.m362();
+        c0108M354.m363();
         C0191 c0191 = new C0191(this);
         this.f590 = c0191;
-        c0191.m665(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
+        c0191.m666(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
         C0212 c0212 = new C0212(this);
         this.f588 = c0212;
-        c0212.m706(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
-        c0212.m709();
+        c0212.m707(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
+        c0212.m710();
         C0133 c0133 = new C0133(this);
         this.f589 = c0133;
-        c0133.mo530(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
+        c0133.mo531(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
         KeyListener keyListener = getKeyListener();
         if (keyListener instanceof NumberKeyListener) {
             return;
@@ -61,11 +61,11 @@ public final class C0135 extends MultiAutoCompleteTextView {
         boolean zIsClickable = isClickable();
         boolean zIsLongClickable = isLongClickable();
         int inputType = getInputType();
-        KeyListener keyListenerM558 = c0133.m558(keyListener);
-        if (keyListenerM558 == keyListener) {
+        KeyListener keyListenerM559 = c0133.m559(keyListener);
+        if (keyListenerM559 == keyListener) {
             return;
         }
-        super.setKeyListener(keyListenerM558);
+        super.setKeyListener(keyListenerM559);
         setRawInputType(inputType);
         setFocusable(zIsFocusable);
         setClickable(zIsClickable);
@@ -77,23 +77,15 @@ public final class C0135 extends MultiAutoCompleteTextView {
         super.drawableStateChanged();
         C0191 c0191 = this.f590;
         if (c0191 != null) {
-            c0191.m677();
+            c0191.m678();
         }
         C0212 c0212 = this.f588;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
     public ColorStateList getSupportBackgroundTintList() {
-        C0191 c0191 = this.f590;
-        if (c0191 != null) {
-            return c0191.m680();
-        }
-        return null;
-    }
-
-    public PorterDuff.Mode getSupportBackgroundTintMode() {
         C0191 c0191 = this.f590;
         if (c0191 != null) {
             return c0191.m681();
@@ -101,19 +93,27 @@ public final class C0135 extends MultiAutoCompleteTextView {
         return null;
     }
 
+    public PorterDuff.Mode getSupportBackgroundTintMode() {
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            return c0191.m682();
+        }
+        return null;
+    }
+
     public ColorStateList getSupportCompoundDrawablesTintList() {
-        return this.f588.m708();
+        return this.f588.m709();
     }
 
     public PorterDuff.Mode getSupportCompoundDrawablesTintMode() {
-        return this.f588.m707();
+        return this.f588.m708();
     }
 
     @Override // android.widget.TextView, android.view.View
     public final InputConnection onCreateInputConnection(EditorInfo editorInfo) {
         InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
-        C8675.m14348(editorInfo, inputConnectionOnCreateInputConnection, this);
-        return this.f589.m557(inputConnectionOnCreateInputConnection, editorInfo);
+        AbstractC2567.m5063(editorInfo, inputConnectionOnCreateInputConnection, this);
+        return this.f589.m558(inputConnectionOnCreateInputConnection, editorInfo);
     }
 
     @Override // android.view.View
@@ -121,7 +121,7 @@ public final class C0135 extends MultiAutoCompleteTextView {
         super.setBackgroundDrawable(drawable);
         C0191 c0191 = this.f590;
         if (c0191 != null) {
-            c0191.m663();
+            c0191.m664();
         }
     }
 
@@ -130,7 +130,7 @@ public final class C0135 extends MultiAutoCompleteTextView {
         super.setBackgroundResource(i);
         C0191 c0191 = this.f590;
         if (c0191 != null) {
-            c0191.m662(i);
+            c0191.m663(i);
         }
     }
 
@@ -139,7 +139,7 @@ public final class C0135 extends MultiAutoCompleteTextView {
         super.setCompoundDrawables(drawable, drawable2, drawable3, drawable4);
         C0212 c0212 = this.f588;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
@@ -148,48 +148,48 @@ public final class C0135 extends MultiAutoCompleteTextView {
         super.setCompoundDrawablesRelative(drawable, drawable2, drawable3, drawable4);
         C0212 c0212 = this.f588;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
     @Override // android.widget.AutoCompleteTextView
     public void setDropDownBackgroundResource(int i) {
-        setDropDownBackgroundDrawable(AbstractC3054.m6607(getContext(), i));
+        setDropDownBackgroundDrawable(AbstractC3933.m8312(getContext(), i));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
-        this.f589.m556(z);
+        this.f589.m557(z);
     }
 
     @Override // android.widget.TextView
     public void setKeyListener(KeyListener keyListener) {
-        super.setKeyListener(this.f589.m558(keyListener));
+        super.setKeyListener(this.f589.m559(keyListener));
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
         C0191 c0191 = this.f590;
         if (c0191 != null) {
-            c0191.m657(colorStateList);
+            c0191.m658(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
         C0191 c0191 = this.f590;
         if (c0191 != null) {
-            c0191.m660(mode);
+            c0191.m661(mode);
         }
     }
 
     public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
         C0212 c0212 = this.f588;
-        c0212.m711(colorStateList);
-        c0212.m709();
+        c0212.m712(colorStateList);
+        c0212.m710();
     }
 
     public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
         C0212 c0212 = this.f588;
-        c0212.m713(mode);
-        c0212.m709();
+        c0212.m714(mode);
+        c0212.m710();
     }
 
     @Override // android.widget.TextView
@@ -197,7 +197,7 @@ public final class C0135 extends MultiAutoCompleteTextView {
         super.setTextAppearance(context, i);
         C0212 c0212 = this.f588;
         if (c0212 != null) {
-            c0212.m712(context, i);
+            c0212.m713(context, i);
         }
     }
 }

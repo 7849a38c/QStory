@@ -6,168 +6,168 @@ import androidx.compose.ui.node.AbstractC1794;
 import androidx.compose.ui.node.C1790;
 import androidx.compose.ui.node.InterfaceC1787;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import kotlinx.coroutines.AbstractC5398;
-import kotlinx.coroutines.C5450;
-import kotlinx.coroutines.C5452;
-import kotlinx.coroutines.InterfaceC5400;
-import kotlinx.coroutines.InterfaceC5451;
-import kotlinx.coroutines.internal.C5350;
-import p052.InterfaceC6542;
-import p210.AbstractC7935;
+import kotlinx.coroutines.AbstractC5399;
+import kotlinx.coroutines.C5451;
+import kotlinx.coroutines.C5453;
+import kotlinx.coroutines.InterfaceC5401;
+import kotlinx.coroutines.InterfaceC5452;
+import kotlinx.coroutines.internal.C5351;
+import p052.InterfaceC6543;
+import p210.AbstractC7936;
 
 /* JADX INFO: renamed from: androidx.compose.ui.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2128 implements InterfaceC1787 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public boolean f6278;
+    public boolean f6279;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public InterfaceC6542 f6279;
+    public InterfaceC6543 f6280;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public boolean f6280;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     public boolean f6281;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     public boolean f6282;
 
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public boolean f6283;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public AbstractC2128 f6283;
+    public AbstractC2128 f6284;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public AbstractC1794 f6285;
+    public AbstractC1794 f6286;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public boolean f6286;
+    public boolean f6287;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public AbstractC2128 f6287;
+    public AbstractC2128 f6288;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public C1790 f6288;
+    public C1790 f6289;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public C5350 f6289;
+    public C5351 f6290;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public int f6290;
+    public int f6291;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public AbstractC2128 f6291 = this;
+    public AbstractC2128 f6292 = this;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public int f6284 = -1;
+    public int f6285 = -1;
 
     /* JADX INFO: renamed from: 飘花落叶言子哲世兰楪苏 */
-    public boolean mo1283() {
+    public boolean mo1293() {
         return !(this instanceof C1073);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲世兰苏楪 */
-    public void mo3352() {
-        if (this.f6278) {
-            AbstractC7935.m13395("node attached multiple times");
+    public void mo3362() {
+        if (this.f6279) {
+            AbstractC7936.m13423("node attached multiple times");
         }
-        if (this.f6285 == null) {
-            AbstractC7935.m13395("attach invoked on a node without a coordinator");
+        if (this.f6286 == null) {
+            AbstractC7936.m13423("attach invoked on a node without a coordinator");
         }
-        this.f6278 = true;
-        this.f6281 = true;
+        this.f6279 = true;
+        this.f6282 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
-    public final InterfaceC5400 m3857() {
-        C5350 c5350 = this.f6289;
-        if (c5350 != null) {
-            return c5350;
+    public final InterfaceC5401 m3867() {
+        C5351 c5351 = this.f6290;
+        if (c5351 != null) {
+            return c5351;
         }
-        C5350 c5350M10485 = AbstractC5398.m10485(((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(this)).getCoroutineContext().plus(new C5450((InterfaceC5451) ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(this)).getCoroutineContext().get(C5452.f15105))));
-        this.f6289 = c5350M10485;
-        return c5350M10485;
+        C5351 c5351M10489 = AbstractC5399.m10489(((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3347(this)).getCoroutineContext().plus(new C5451((InterfaceC5452) ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3347(this)).getCoroutineContext().get(C5453.f15105))));
+        this.f6290 = c5351M10489;
+        return c5351M10489;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲兰世楪苏 */
-    public void mo3353(AbstractC1794 abstractC1794) {
-        this.f6285 = abstractC1794;
+    public void mo3363(AbstractC1794 abstractC1794) {
+        this.f6286 = abstractC1794;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲兰楪世苏 */
-    public void mo3355() {
-        if (!this.f6278) {
-            AbstractC7935.m13395("node detached multiple times");
+    public void mo3365() {
+        if (!this.f6279) {
+            AbstractC7936.m13423("node detached multiple times");
         }
-        if (this.f6285 == null) {
-            AbstractC7935.m13395("detach invoked on a node without a coordinator");
+        if (this.f6286 == null) {
+            AbstractC7936.m13423("detach invoked on a node without a coordinator");
         }
-        if (!this.f6280) {
-            AbstractC7935.m13395("Must run runDetachLifecycle() once after runAttachLifecycle() and before markAsDetached()");
+        if (!this.f6281) {
+            AbstractC7936.m13423("Must run runDetachLifecycle() once after runAttachLifecycle() and before markAsDetached()");
         }
-        this.f6280 = false;
-        InterfaceC6542 interfaceC6542 = this.f6279;
-        if (interfaceC6542 != null) {
-            interfaceC6542.invoke();
+        this.f6281 = false;
+        InterfaceC6543 interfaceC6543 = this.f6280;
+        if (interfaceC6543 != null) {
+            interfaceC6543.invoke();
         }
-        mo1125();
+        mo1126();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲兰楪苏世 */
-    public void mo3356(AbstractC2128 abstractC2128) {
-        this.f6291 = abstractC2128;
+    public void mo3366(AbstractC2128 abstractC2128) {
+        this.f6292 = abstractC2128;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏兰世楪 */
-    public void mo3359() {
-        if (!this.f6278) {
-            AbstractC7935.m13395("Must run markAsAttached() prior to runAttachLifecycle");
+    public void mo3369() {
+        if (!this.f6279) {
+            AbstractC7936.m13423("Must run markAsAttached() prior to runAttachLifecycle");
         }
-        if (!this.f6281) {
-            AbstractC7935.m13395("Must run runAttachLifecycle() only once after markAsAttached()");
+        if (!this.f6282) {
+            AbstractC7936.m13423("Must run runAttachLifecycle() only once after markAsAttached()");
         }
-        this.f6281 = false;
-        mo1100();
-        this.f6280 = true;
+        this.f6282 = false;
+        mo1101();
+        this.f6281 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世 */
-    public void mo3360() {
-        if (!this.f6278) {
-            AbstractC7935.m13395("reset() called on an unattached node");
+    public void mo3370() {
+        if (!this.f6279) {
+            AbstractC7936.m13423("reset() called on an unattached node");
         }
-        mo1118();
+        mo1119();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪世兰 */
-    public void mo3361() {
-        if (!this.f6278) {
-            AbstractC7935.m13395("Cannot detach a node that is not attached");
+    public void mo3371() {
+        if (!this.f6279) {
+            AbstractC7936.m13423("Cannot detach a node that is not attached");
+        }
+        if (this.f6282) {
+            AbstractC7936.m13423("Must run runAttachLifecycle() before markAsDetached()");
         }
         if (this.f6281) {
-            AbstractC7935.m13395("Must run runAttachLifecycle() before markAsDetached()");
+            AbstractC7936.m13423("Must run runDetachLifecycle() before markAsDetached()");
         }
-        if (this.f6280) {
-            AbstractC7935.m13395("Must run runDetachLifecycle() before markAsDetached()");
-        }
-        this.f6278 = false;
-        C5350 c5350 = this.f6289;
-        if (c5350 != null) {
-            AbstractC5398.m10505(c5350, new ModifierNodeDetachedCancellationException());
-            this.f6289 = null;
+        this.f6279 = false;
+        C5351 c5351 = this.f6290;
+        if (c5351 != null) {
+            AbstractC5399.m10509(c5351, new ModifierNodeDetachedCancellationException());
+            this.f6290 = null;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏世兰楪 */
-    public void mo1118() {
+    public void mo1119() {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏世楪兰 */
-    public void mo1125() {
+    public void mo1126() {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪兰世 */
-    public void mo1100() {
+    public void mo1101() {
     }
 }

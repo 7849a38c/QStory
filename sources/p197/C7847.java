@@ -1,35 +1,31 @@
 package p197;
 
-import android.text.TextPaint;
-import io.ktor.client.plugins.AbstractC3932;
+import java.text.BreakIterator;
+import p018.AbstractC6253;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7847 extends AbstractC3932 {
+public final class C7847 extends AbstractC6253 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final TextPaint f21410;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final BreakIterator f21406;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final CharSequence f21411;
-
-    public C7847(CharSequence charSequence, TextPaint textPaint) {
-        this.f21411 = charSequence;
-        this.f21410 = textPaint;
+    public C7847(CharSequence charSequence) {
+        BreakIterator characterInstance = BreakIterator.getCharacterInstance();
+        characterInstance.setText(charSequence.toString());
+        this.f21406 = characterInstance;
     }
 
-    @Override // io.ktor.client.plugins.AbstractC3932
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏 */
-    public final int mo8326(int i) {
-        CharSequence charSequence = this.f21411;
-        return this.f21410.getTextRunCursor(charSequence, 0, charSequence.length(), false, i, 2);
+    @Override // p018.AbstractC6253
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    public final int mo11759(int i) {
+        return this.f21406.preceding(i);
     }
 
-    @Override // io.ktor.client.plugins.AbstractC3932
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-    public final int mo8332(int i) {
-        CharSequence charSequence = this.f21411;
-        return this.f21410.getTextRunCursor(charSequence, 0, charSequence.length(), false, i, 0);
+    @Override // p018.AbstractC6253
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
+    public final int mo11760(int i) {
+        return this.f21406.following(i);
     }
 }

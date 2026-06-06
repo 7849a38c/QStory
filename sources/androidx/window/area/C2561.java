@@ -3,36 +3,36 @@ package androidx.window.area;
 import android.os.Build;
 import androidx.window.extensions.WindowExtensions;
 import androidx.window.extensions.area.WindowAreaComponent;
-import p033.AbstractC6325;
-import p052.InterfaceC6542;
-import p145.C7560;
-import p147.AbstractC7562;
-import p148.AbstractC7572;
+import p052.InterfaceC6543;
+import p145.C7561;
+import p147.AbstractC7563;
+import p148.AbstractC7573;
+import p253.AbstractC8190;
 
 /* JADX INFO: renamed from: androidx.window.area.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2561 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final WindowExtensions f7711;
+    public final WindowExtensions f7712;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final ClassLoader f7712;
+    public final ClassLoader f7713;
 
     public C2561(ClassLoader classLoader) {
-        this.f7712 = classLoader;
-        this.f7711 = new C7560(classLoader).m12762();
+        this.f7713 = classLoader;
+        this.f7712 = new C7561(classLoader).m12791();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final WindowAreaComponent m5049() {
-        ClassLoader classLoader = this.f7712;
+    public final WindowAreaComponent m5059() {
+        ClassLoader classLoader = this.f7713;
         try {
-            final WindowExtensions windowExtensions = this.f7711;
-            if (windowExtensions == null || !AbstractC6325.m11840("WindowExtensions#getWindowAreaComponent is not valid", new InterfaceC6542() { // from class: androidx.window.area.飘花落叶言子楪世苏兰哲
+            final WindowExtensions windowExtensions = this.f7712;
+            if (windowExtensions == null || !AbstractC8190.m13682("WindowExtensions#getWindowAreaComponent is not valid", new InterfaceC6543() { // from class: androidx.window.area.飘花落叶言子楪世苏兰哲
                 /* JADX WARN: Removed duplicated region for block: B:7:0x0033  */
-                @Override // p052.InterfaceC6542
+                @Override // p052.InterfaceC6543
                 /*
                     Code decompiled incorrectly, please refer to instructions dump.
                     To view partially-correct add '--show-bad-code' argument
@@ -50,7 +50,7 @@ public final class C2561 {
                         boolean r1 = java.lang.reflect.Modifier.isPublic(r1)
                         if (r1 == 0) goto L33
                         androidx.window.area.飘花落叶言子楪世哲苏兰 r3 = r2
-                        java.lang.ClassLoader r3 = r3.f7712
+                        java.lang.ClassLoader r3 = r3.f7713
                         java.lang.String r1 = "androidx.window.extensions.area.WindowAreaComponent"
                         java.lang.Class r3 = r3.loadClass(r1)
                         r3.getClass()
@@ -72,18 +72,18 @@ public final class C2561 {
             }
             Class<?> clsLoadClass = classLoader.loadClass("androidx.window.extensions.area.WindowAreaComponent");
             clsLoadClass.getClass();
-            if (!AbstractC7572.m12766(AbstractC7562.m12763(), clsLoadClass)) {
+            if (!AbstractC7573.m12795(AbstractC7563.m12792(), clsLoadClass)) {
                 return null;
             }
             Class<?> clsLoadClass2 = classLoader.loadClass("androidx.window.extensions.area.ExtensionWindowAreaStatus");
             clsLoadClass2.getClass();
-            if (!AbstractC7572.m12767(AbstractC7562.m12763(), clsLoadClass2)) {
+            if (!AbstractC7573.m12796(AbstractC7563.m12792(), clsLoadClass2)) {
                 return null;
             }
             Class<?> clsLoadClass3 = classLoader.loadClass("androidx.window.extensions.area.ExtensionWindowAreaPresentation");
             clsLoadClass3.getClass();
-            if (AbstractC7572.m12768(AbstractC7562.m12763(), clsLoadClass3)) {
-                return this.f7711.getWindowAreaComponent();
+            if (AbstractC7573.m12797(AbstractC7563.m12792(), clsLoadClass3)) {
+                return this.f7712.getWindowAreaComponent();
             }
             return null;
         } catch (Throwable unused) {

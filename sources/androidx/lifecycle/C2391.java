@@ -1,29 +1,29 @@
 package androidx.lifecycle;
 
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.HashMap;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2391 implements InterfaceC2380 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Object f7028;
+    public final Object f7029;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f7029;
+    public final /* synthetic */ int f7030;
 
     public /* synthetic */ C2391(Object obj, int i) {
-        this.f7029 = i;
-        this.f7028 = obj;
+        this.f7030 = i;
+        this.f7029 = obj;
     }
 
     @Override // androidx.lifecycle.InterfaceC2380
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
     public final void mo18(InterfaceC2388 interfaceC2388, Lifecycle$Event lifecycle$Event) {
-        int i = this.f7029;
-        Object obj = this.f7028;
+        int i = this.f7030;
+        Object obj = this.f7029;
         switch (i) {
             case 0:
                 new HashMap();
@@ -39,11 +39,11 @@ public final class C2391 implements InterfaceC2380 {
                 throw null;
             default:
                 if (lifecycle$Event != Lifecycle$Event.ON_CREATE) {
-                    C4210.m8625(lifecycle$Event, "Next event must be ON_CREATE, it was ");
+                    C4211.m8615(lifecycle$Event, "Next event must be ON_CREATE, it was ");
                     return;
                 } else {
-                    interfaceC2388.getLifecycle().mo4492(this);
-                    ((C2416) obj).m4506();
+                    interfaceC2388.getLifecycle().mo4502(this);
+                    ((C2416) obj).m4516();
                     return;
                 }
         }

@@ -9,10 +9,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 import java.lang.ref.WeakReference;
-import p188.AbstractC7772;
-import top.suzhelan.qstory.hook.item.C5919;
+import p188.AbstractC7773;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewStubCompat extends View {
 
@@ -31,7 +31,7 @@ public final class ViewStubCompat extends View {
     public ViewStubCompat(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         this.f530 = 0;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7772.f21085, 0, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7773.f21082, 0, 0);
         this.f528 = typedArrayObtainStyledAttributes.getResourceId(2, -1);
         this.f530 = typedArrayObtainStyledAttributes.getResourceId(1, 0);
         setId(typedArrayObtainStyledAttributes.getResourceId(0, -1));
@@ -78,25 +78,25 @@ public final class ViewStubCompat extends View {
                 view.setVisibility(i);
                 return;
             } else {
-                C5919.m11250("setVisibility called on un-referenced view");
+                C5925.m11311("setVisibility called on un-referenced view");
                 return;
             }
         }
         super.setVisibility(i);
         if (i == 0 || i == 4) {
-            m510();
+            m511();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final View m510() {
+    public final View m511() {
         ViewParent parent = getParent();
         if (!(parent instanceof ViewGroup)) {
-            C5919.m11250("ViewStub must have a non-null ViewGroup viewParent");
+            C5925.m11311("ViewStub must have a non-null ViewGroup viewParent");
             return null;
         }
         if (this.f530 == 0) {
-            C5919.m11249("ViewStub must have a valid layoutResource");
+            C5925.m11310("ViewStub must have a valid layoutResource");
             return null;
         }
         ViewGroup viewGroup = (ViewGroup) parent;

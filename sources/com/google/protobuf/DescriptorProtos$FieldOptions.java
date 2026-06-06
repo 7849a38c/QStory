@@ -1,7 +1,7 @@
 package com.google.protobuf;
 
 import androidx.profileinstaller.AbstractC2442;
-import com.google.protobuf.AbstractC3532;
+import com.google.protobuf.AbstractC3533;
 import com.google.protobuf.DescriptorProtos$FeatureSet;
 import com.google.protobuf.DescriptorProtos$UninterpretedOption;
 import com.google.protobuf.GeneratedMessage;
@@ -10,11 +10,11 @@ import java.nio.ByteBuffer;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class DescriptorProtos$FieldOptions extends GeneratedMessage.ExtendableMessage<DescriptorProtos$FieldOptions> implements InterfaceC3514 {
+public final class DescriptorProtos$FieldOptions extends GeneratedMessage.ExtendableMessage<DescriptorProtos$FieldOptions> implements InterfaceC3515 {
     public static final int CTYPE_FIELD_NUMBER = 1;
     public static final int DEBUG_REDACT_FIELD_NUMBER = 16;
     private static final DescriptorProtos$FieldOptions DEFAULT_INSTANCE;
@@ -25,14 +25,14 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
     public static final int JSTYPE_FIELD_NUMBER = 6;
     public static final int LAZY_FIELD_NUMBER = 5;
     public static final int PACKED_FIELD_NUMBER = 2;
-    private static final InterfaceC3374 PARSER;
+    private static final InterfaceC3375 PARSER;
     public static final int RETENTION_FIELD_NUMBER = 17;
     public static final int TARGETS_FIELD_NUMBER = 19;
     public static final int UNINTERPRETED_OPTION_FIELD_NUMBER = 999;
     public static final int UNVERIFIED_LAZY_FIELD_NUMBER = 15;
     public static final int WEAK_FIELD_NUMBER = 10;
     private static final long serialVersionUID = 0;
-    private static final InterfaceC3405 targets_converter_;
+    private static final InterfaceC3406 targets_converter_;
     private int bitField0_;
     private int ctype_;
     private boolean debugRedact_;
@@ -45,16 +45,16 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
     private byte memoizedIsInitialized;
     private boolean packed_;
     private int retention_;
-    private InterfaceC3394 targets_;
+    private InterfaceC3395 targets_;
     private List<DescriptorProtos$UninterpretedOption> uninterpretedOption_;
     private boolean unverifiedLazy_;
     private boolean weak_;
 
     static {
-        AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "FieldOptions");
-        targets_converter_ = new C3525();
+        AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "FieldOptions");
+        targets_converter_ = new C3526();
         DEFAULT_INSTANCE = new DescriptorProtos$FieldOptions();
-        PARSER = new C3526();
+        PARSER = new C3527();
     }
 
     private DescriptorProtos$FieldOptions() {
@@ -88,11 +88,11 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         return DEFAULT_INSTANCE;
     }
 
-    public static final C3662 getDescriptor() {
-        return AbstractC3669.f11419;
+    public static final C3663 getDescriptor() {
+        return AbstractC3670.f11424;
     }
 
-    public static C3278 newBuilder(DescriptorProtos$FieldOptions descriptorProtos$FieldOptions) {
+    public static C3279 newBuilder(DescriptorProtos$FieldOptions descriptorProtos$FieldOptions) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(descriptorProtos$FieldOptions);
     }
 
@@ -101,14 +101,14 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
     }
 
     public static DescriptorProtos$FieldOptions parseFrom(ByteBuffer byteBuffer) {
-        return (DescriptorProtos$FieldOptions) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+        return (DescriptorProtos$FieldOptions) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
     }
 
-    public static InterfaceC3374 parser() {
+    public static InterfaceC3375 parser() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -153,293 +153,293 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         return false;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public CType getCtype() {
         CType cTypeForNumber = CType.forNumber(this.ctype_);
         return cTypeForNumber == null ? CType.STRING : cTypeForNumber;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean getDebugRedact() {
         return this.debugRedact_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean getDeprecated() {
         return this.deprecated_;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    public C3662 getDescriptorForType() {
-        return AbstractC3669.f11419;
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    public C3663 getDescriptorForType() {
+        return AbstractC3670.f11424;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public EditionDefault getEditionDefaults(int i) {
         return this.editionDefaults_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public int getEditionDefaultsCount() {
         return this.editionDefaults_.size();
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public List<EditionDefault> getEditionDefaultsList() {
         return this.editionDefaults_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
-    public InterfaceC3524 getEditionDefaultsOrBuilder(int i) {
+    @Override // com.google.protobuf.InterfaceC3515
+    public InterfaceC3525 getEditionDefaultsOrBuilder(int i) {
         return this.editionDefaults_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
-    public List<? extends InterfaceC3524> getEditionDefaultsOrBuilderList() {
+    @Override // com.google.protobuf.InterfaceC3515
+    public List<? extends InterfaceC3525> getEditionDefaultsOrBuilderList() {
         return this.editionDefaults_;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ Object getExtension(AbstractC3578 abstractC3578) {
-        return super.getExtension(abstractC3578);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ Object getExtension(AbstractC3579 abstractC3579) {
+        return super.getExtension(abstractC3579);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ int getExtensionCount(AbstractC3578 abstractC3578) {
-        return super.getExtensionCount(abstractC3578);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ int getExtensionCount(AbstractC3579 abstractC3579) {
+        return super.getExtensionCount(abstractC3579);
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public FeatureSupport getFeatureSupport() {
         FeatureSupport featureSupport = this.featureSupport_;
         return featureSupport == null ? FeatureSupport.getDefaultInstance() : featureSupport;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
-    public InterfaceC3511 getFeatureSupportOrBuilder() {
+    @Override // com.google.protobuf.InterfaceC3515
+    public InterfaceC3512 getFeatureSupportOrBuilder() {
         FeatureSupport featureSupport = this.featureSupport_;
         return featureSupport == null ? FeatureSupport.getDefaultInstance() : featureSupport;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public DescriptorProtos$FeatureSet getFeatures() {
         DescriptorProtos$FeatureSet descriptorProtos$FeatureSet = this.features_;
         return descriptorProtos$FeatureSet == null ? DescriptorProtos$FeatureSet.getDefaultInstance() : descriptorProtos$FeatureSet;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
-    public InterfaceC3505 getFeaturesOrBuilder() {
+    @Override // com.google.protobuf.InterfaceC3515
+    public InterfaceC3506 getFeaturesOrBuilder() {
         DescriptorProtos$FeatureSet descriptorProtos$FeatureSet = this.features_;
         return descriptorProtos$FeatureSet == null ? DescriptorProtos$FeatureSet.getDefaultInstance() : descriptorProtos$FeatureSet;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public JSType getJstype() {
         JSType jSTypeForNumber = JSType.forNumber(this.jstype_);
         return jSTypeForNumber == null ? JSType.JS_NORMAL : jSTypeForNumber;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean getLazy() {
         return this.lazy_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean getPacked() {
         return this.packed_;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public InterfaceC3374 getParserForType() {
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public InterfaceC3375 getParserForType() {
         return PARSER;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public OptionRetention getRetention() {
         OptionRetention optionRetentionForNumber = OptionRetention.forNumber(this.retention_);
         return optionRetentionForNumber == null ? OptionRetention.RETENTION_UNKNOWN : optionRetentionForNumber;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
     public int getSerializedSize() {
         int i;
         int i2 = this.memoizedSize;
         if (i2 != -1) {
             return i2;
         }
-        int iM7645 = (this.bitField0_ & 1) != 0 ? AbstractC3461.m7645(1, this.ctype_) : 0;
+        int iM7632 = (this.bitField0_ & 1) != 0 ? AbstractC3462.m7632(1, this.ctype_) : 0;
         if ((this.bitField0_ & 2) != 0) {
-            iM7645 += AbstractC3461.m7647(2);
+            iM7632 += AbstractC3462.m7634(2);
         }
         if ((this.bitField0_ & 32) != 0) {
-            iM7645 += AbstractC3461.m7647(3);
+            iM7632 += AbstractC3462.m7634(3);
         }
         if ((this.bitField0_ & 8) != 0) {
-            iM7645 += AbstractC3461.m7647(5);
+            iM7632 += AbstractC3462.m7634(5);
         }
         if ((this.bitField0_ & 4) != 0) {
-            iM7645 += AbstractC3461.m7645(6, this.jstype_);
+            iM7632 += AbstractC3462.m7632(6, this.jstype_);
         }
         if ((this.bitField0_ & 64) != 0) {
-            iM7645 += AbstractC3461.m7647(10);
+            iM7632 += AbstractC3462.m7634(10);
         }
         if ((this.bitField0_ & 16) != 0) {
-            iM7645 += AbstractC3461.m7647(15);
+            iM7632 += AbstractC3462.m7634(15);
         }
         if ((this.bitField0_ & 128) != 0) {
-            iM7645 += AbstractC3461.m7647(16);
+            iM7632 += AbstractC3462.m7634(16);
         }
         if ((this.bitField0_ & 256) != 0) {
-            iM7645 += AbstractC3461.m7645(17, this.retention_);
+            iM7632 += AbstractC3462.m7632(17, this.retention_);
         }
         int i3 = 0;
-        int iM7651 = 0;
+        int iM7638 = 0;
         while (true) {
-            i = ((C3612) this.targets_).f11247;
+            i = ((C3613) this.targets_).f11252;
             if (i3 >= i) {
                 break;
             }
-            iM7651 += AbstractC3461.m7651(r5.m7827(i3));
+            iM7638 += AbstractC3462.m7638(r5.m7814(i3));
             i3++;
         }
-        int iM7656 = (i * 2) + iM7645 + iM7651;
+        int iM7643 = (i * 2) + iM7632 + iM7638;
         int size = this.editionDefaults_.size();
         for (int i4 = 0; i4 < size; i4++) {
-            iM7656 += AbstractC3461.m7656(this.editionDefaults_.get(i4));
+            iM7643 += AbstractC3462.m7643(this.editionDefaults_.get(i4));
         }
-        int iM76562 = (size * 2) + iM7656;
+        int iM76432 = (size * 2) + iM7643;
         if ((this.bitField0_ & 512) != 0) {
-            iM76562 += AbstractC3461.m7652(21, getFeatures());
+            iM76432 += AbstractC3462.m7639(21, getFeatures());
         }
         if ((this.bitField0_ & 1024) != 0) {
-            iM76562 += AbstractC3461.m7652(22, getFeatureSupport());
+            iM76432 += AbstractC3462.m7639(22, getFeatureSupport());
         }
         int size2 = this.uninterpretedOption_.size();
         for (int i5 = 0; i5 < size2; i5++) {
-            iM76562 += AbstractC3461.m7656(this.uninterpretedOption_.get(i5));
+            iM76432 += AbstractC3462.m7643(this.uninterpretedOption_.get(i5));
         }
-        int serializedSize = getUnknownFields().getSerializedSize() + extensionsSerializedSize() + (size2 * 2) + iM76562;
+        int serializedSize = getUnknownFields().getSerializedSize() + extensionsSerializedSize() + (size2 * 2) + iM76432;
         this.memoizedSize = serializedSize;
         return serializedSize;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public OptionTargetType getTargets(int i) {
-        InterfaceC3405 interfaceC3405 = targets_converter_;
-        int iM7827 = ((C3612) this.targets_).m7827(i);
-        ((C3525) interfaceC3405).getClass();
-        OptionTargetType optionTargetTypeForNumber = OptionTargetType.forNumber(iM7827);
+        InterfaceC3406 interfaceC3406 = targets_converter_;
+        int iM7814 = ((C3613) this.targets_).m7814(i);
+        ((C3526) interfaceC3406).getClass();
+        OptionTargetType optionTargetTypeForNumber = OptionTargetType.forNumber(iM7814);
         return optionTargetTypeForNumber == null ? OptionTargetType.TARGET_TYPE_UNKNOWN : optionTargetTypeForNumber;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public int getTargetsCount() {
-        return ((C3612) this.targets_).size();
+        return ((C3613) this.targets_).size();
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public List<OptionTargetType> getTargetsList() {
-        return new C3404(this.targets_, targets_converter_);
+        return new C3405(this.targets_, targets_converter_);
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public DescriptorProtos$UninterpretedOption getUninterpretedOption(int i) {
         return this.uninterpretedOption_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public int getUninterpretedOptionCount() {
         return this.uninterpretedOption_.size();
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public List<DescriptorProtos$UninterpretedOption> getUninterpretedOptionList() {
         return this.uninterpretedOption_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
-    public InterfaceC3672 getUninterpretedOptionOrBuilder(int i) {
+    @Override // com.google.protobuf.InterfaceC3515
+    public InterfaceC3673 getUninterpretedOptionOrBuilder(int i) {
         return this.uninterpretedOption_.get(i);
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
-    public List<? extends InterfaceC3672> getUninterpretedOptionOrBuilderList() {
+    @Override // com.google.protobuf.InterfaceC3515
+    public List<? extends InterfaceC3673> getUninterpretedOptionOrBuilderList() {
         return this.uninterpretedOption_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean getUnverifiedLazy() {
         return this.unverifiedLazy_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     @Deprecated
     public boolean getWeak() {
         return this.weak_;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasCtype() {
         return (this.bitField0_ & 1) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasDebugRedact() {
         return (this.bitField0_ & 128) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasDeprecated() {
         return (this.bitField0_ & 32) != 0;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ boolean hasExtension(AbstractC3578 abstractC3578) {
-        return super.hasExtension(abstractC3578);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ boolean hasExtension(AbstractC3579 abstractC3579) {
+        return super.hasExtension(abstractC3579);
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasFeatureSupport() {
         return (this.bitField0_ & 1024) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasFeatures() {
         return (this.bitField0_ & 512) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasJstype() {
         return (this.bitField0_ & 4) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasLazy() {
         return (this.bitField0_ & 8) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasPacked() {
         return (this.bitField0_ & 2) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasRetention() {
         return (this.bitField0_ & 256) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     public boolean hasUnverifiedLazy() {
         return (this.bitField0_ & 16) != 0;
     }
 
-    @Override // com.google.protobuf.InterfaceC3514
+    @Override // com.google.protobuf.InterfaceC3515
     @Deprecated
     public boolean hasWeak() {
         return (this.bitField0_ & 64) != 0;
     }
 
-    @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+    @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
     public int hashCode() {
         int i = this.memoizedHashCode;
         if (i != 0) {
@@ -447,60 +447,60 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
         int iHashCode = getDescriptor().hashCode() + 779;
         if (hasCtype()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 1, 53) + this.ctype_;
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 1, 53) + this.ctype_;
         }
         if (hasPacked()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 2, 53) + AbstractC3401.m7516(getPacked());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 2, 53) + AbstractC3402.m7503(getPacked());
         }
         if (hasJstype()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 6, 53) + this.jstype_;
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 6, 53) + this.jstype_;
         }
         if (hasLazy()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 5, 53) + AbstractC3401.m7516(getLazy());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 5, 53) + AbstractC3402.m7503(getLazy());
         }
         if (hasUnverifiedLazy()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 15, 53) + AbstractC3401.m7516(getUnverifiedLazy());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 15, 53) + AbstractC3402.m7503(getUnverifiedLazy());
         }
         if (hasDeprecated()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 3, 53) + AbstractC3401.m7516(getDeprecated());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 3, 53) + AbstractC3402.m7503(getDeprecated());
         }
         if (hasWeak()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 10, 53) + AbstractC3401.m7516(getWeak());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 10, 53) + AbstractC3402.m7503(getWeak());
         }
         if (hasDebugRedact()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 16, 53) + AbstractC3401.m7516(getDebugRedact());
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 16, 53) + AbstractC3402.m7503(getDebugRedact());
         }
         if (hasRetention()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 17, 53) + this.retention_;
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 17, 53) + this.retention_;
         }
         if (getTargetsCount() > 0) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 19, 53) + this.targets_.hashCode();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 19, 53) + this.targets_.hashCode();
         }
         if (getEditionDefaultsCount() > 0) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 20, 53) + getEditionDefaultsList().hashCode();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 20, 53) + getEditionDefaultsList().hashCode();
         }
         if (hasFeatures()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 21, 53) + getFeatures().hashCode();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 21, 53) + getFeatures().hashCode();
         }
         if (hasFeatureSupport()) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 22, 53) + getFeatureSupport().hashCode();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 22, 53) + getFeatureSupport().hashCode();
         }
         if (getUninterpretedOptionCount() > 0) {
-            iHashCode = AbstractC2442.m4561(iHashCode, 37, 999, 53) + getUninterpretedOptionList().hashCode();
+            iHashCode = AbstractC2442.m4571(iHashCode, 37, 999, 53) + getUninterpretedOptionList().hashCode();
         }
-        int iHashCode2 = getUnknownFields().hashCode() + (AbstractC3532.hashFields(iHashCode, getExtensionFields()) * 29);
+        int iHashCode2 = getUnknownFields().hashCode() + (AbstractC3533.hashFields(iHashCode, getExtensionFields()) * 29);
         this.memoizedHashCode = iHashCode2;
         return iHashCode2;
     }
 
     @Override // com.google.protobuf.GeneratedMessage
-    public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC3669.f11418;
-        c3618.m7840(DescriptorProtos$FieldOptions.class, C3278.class);
-        return c3618;
+    public C3619 internalGetFieldAccessorTable() {
+        C3619 c3619 = AbstractC3670.f11423;
+        c3619.m7827(DescriptorProtos$FieldOptions.class, C3279.class);
+        return c3619;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -527,76 +527,76 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         return false;
     }
 
-    @Override // com.google.protobuf.AbstractC3532
-    public C3278 newBuilderForType(InterfaceC3531 interfaceC3531) {
-        return new C3278(interfaceC3531);
+    @Override // com.google.protobuf.AbstractC3533
+    public C3279 newBuilderForType(InterfaceC3532 interfaceC3532) {
+        return new C3279(interfaceC3532);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3278 toBuilder() {
-        return this == DEFAULT_INSTANCE ? new C3278() : new C3278().mergeFrom(this);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3279 toBuilder() {
+        return this == DEFAULT_INSTANCE ? new C3279() : new C3279().mergeFrom(this);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public void writeTo(AbstractC3461 abstractC3461) {
-        InterfaceC3628 interfaceC3628NewExtensionSerializer = newExtensionSerializer();
+    @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public void writeTo(AbstractC3462 abstractC3462) {
+        InterfaceC3629 interfaceC3629NewExtensionSerializer = newExtensionSerializer();
         if ((this.bitField0_ & 1) != 0) {
-            abstractC3461.mo7664(1, this.ctype_);
+            abstractC3462.mo7651(1, this.ctype_);
         }
         if ((this.bitField0_ & 2) != 0) {
-            abstractC3461.mo7676(2, this.packed_);
+            abstractC3462.mo7663(2, this.packed_);
         }
         if ((this.bitField0_ & 32) != 0) {
-            abstractC3461.mo7676(3, this.deprecated_);
+            abstractC3462.mo7663(3, this.deprecated_);
         }
         if ((this.bitField0_ & 8) != 0) {
-            abstractC3461.mo7676(5, this.lazy_);
+            abstractC3462.mo7663(5, this.lazy_);
         }
         if ((this.bitField0_ & 4) != 0) {
-            abstractC3461.mo7664(6, this.jstype_);
+            abstractC3462.mo7651(6, this.jstype_);
         }
         if ((this.bitField0_ & 64) != 0) {
-            abstractC3461.mo7676(10, this.weak_);
+            abstractC3462.mo7663(10, this.weak_);
         }
         if ((this.bitField0_ & 16) != 0) {
-            abstractC3461.mo7676(15, this.unverifiedLazy_);
+            abstractC3462.mo7663(15, this.unverifiedLazy_);
         }
         if ((this.bitField0_ & 128) != 0) {
-            abstractC3461.mo7676(16, this.debugRedact_);
+            abstractC3462.mo7663(16, this.debugRedact_);
         }
         if ((this.bitField0_ & 256) != 0) {
-            abstractC3461.mo7664(17, this.retention_);
+            abstractC3462.mo7651(17, this.retention_);
         }
         int i = 0;
         while (true) {
-            C3612 c3612 = (C3612) this.targets_;
-            if (i >= c3612.f11247) {
+            C3613 c3613 = (C3613) this.targets_;
+            if (i >= c3613.f11252) {
                 break;
             }
-            abstractC3461.mo7664(19, c3612.m7827(i));
+            abstractC3462.mo7651(19, c3613.m7814(i));
             i++;
         }
         for (int i2 = 0; i2 < this.editionDefaults_.size(); i2++) {
-            abstractC3461.mo7662(20, this.editionDefaults_.get(i2));
+            abstractC3462.mo7649(20, this.editionDefaults_.get(i2));
         }
         if ((this.bitField0_ & 512) != 0) {
-            abstractC3461.mo7662(21, getFeatures());
+            abstractC3462.mo7649(21, getFeatures());
         }
         if ((this.bitField0_ & 1024) != 0) {
-            abstractC3461.mo7662(22, getFeatureSupport());
+            abstractC3462.mo7649(22, getFeatureSupport());
         }
         for (int i3 = 0; i3 < this.uninterpretedOption_.size(); i3++) {
-            abstractC3461.mo7662(999, this.uninterpretedOption_.get(i3));
+            abstractC3462.mo7649(999, this.uninterpretedOption_.get(i3));
         }
-        interfaceC3628NewExtensionSerializer.mo7841(536870912, abstractC3461);
-        getUnknownFields().writeTo(abstractC3461);
+        interfaceC3629NewExtensionSerializer.mo7828(536870912, abstractC3462);
+        getUnknownFields().writeTo(abstractC3462);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class EditionDefault extends GeneratedMessage implements InterfaceC3524 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class EditionDefault extends GeneratedMessage implements InterfaceC3525 {
         private static final EditionDefault DEFAULT_INSTANCE;
         public static final int EDITION_FIELD_NUMBER = 3;
-        private static final InterfaceC3374 PARSER;
+        private static final InterfaceC3375 PARSER;
         public static final int VALUE_FIELD_NUMBER = 2;
         private static final long serialVersionUID = 0;
         private int bitField0_;
@@ -605,9 +605,9 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         private volatile Object value_;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "EditionDefault");
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "EditionDefault");
             DEFAULT_INSTANCE = new EditionDefault();
-            PARSER = new C3521();
+            PARSER = new C3522();
         }
 
         private EditionDefault() {
@@ -628,11 +628,11 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return DEFAULT_INSTANCE;
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3669.f11417;
+        public static final C3663 getDescriptor() {
+            return AbstractC3670.f11422;
         }
 
-        public static C3276 newBuilder(EditionDefault editionDefault) {
+        public static C3277 newBuilder(EditionDefault editionDefault) {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(editionDefault);
         }
 
@@ -641,14 +641,14 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         public static EditionDefault parseFrom(ByteBuffer byteBuffer) {
-            return (EditionDefault) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+            return (EditionDefault) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
         }
 
-        public static InterfaceC3374 parser() {
+        public static InterfaceC3375 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -666,23 +666,23 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return false;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3669.f11417;
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3670.f11422;
         }
 
-        @Override // com.google.protobuf.InterfaceC3524
+        @Override // com.google.protobuf.InterfaceC3525
         public DescriptorProtos$Edition getEdition() {
             DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.edition_);
             return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public InterfaceC3374 getParserForType() {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public InterfaceC3375 getParserForType() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
         public int getSerializedSize() {
             int i = this.memoizedSize;
             if (i != -1) {
@@ -690,14 +690,14 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
             int iComputeStringSize = (this.bitField0_ & 2) != 0 ? GeneratedMessage.computeStringSize(2, this.value_) : 0;
             if ((this.bitField0_ & 1) != 0) {
-                iComputeStringSize += AbstractC3461.m7645(3, this.edition_);
+                iComputeStringSize += AbstractC3462.m7632(3, this.edition_);
             }
             int serializedSize = getUnknownFields().getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
             return serializedSize;
         }
 
-        @Override // com.google.protobuf.InterfaceC3524
+        @Override // com.google.protobuf.InterfaceC3525
         public String getValue() {
             Object obj = this.value_;
             if (obj instanceof String) {
@@ -711,7 +711,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return stringUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3524
+        @Override // com.google.protobuf.InterfaceC3525
         public ByteString getValueBytes() {
             Object obj = this.value_;
             if (!(obj instanceof String)) {
@@ -722,17 +722,17 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return byteStringCopyFromUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3524
+        @Override // com.google.protobuf.InterfaceC3525
         public boolean hasEdition() {
             return (this.bitField0_ & 1) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3524
+        @Override // com.google.protobuf.InterfaceC3525
         public boolean hasValue() {
             return (this.bitField0_ & 2) != 0;
         }
 
-        @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
         public int hashCode() {
             int i = this.memoizedHashCode;
             if (i != 0) {
@@ -740,10 +740,10 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
             int iHashCode = getDescriptor().hashCode() + 779;
             if (hasEdition()) {
-                iHashCode = AbstractC2442.m4561(iHashCode, 37, 3, 53) + this.edition_;
+                iHashCode = AbstractC2442.m4571(iHashCode, 37, 3, 53) + this.edition_;
             }
             if (hasValue()) {
-                iHashCode = AbstractC2442.m4561(iHashCode, 37, 2, 53) + getValue().hashCode();
+                iHashCode = AbstractC2442.m4571(iHashCode, 37, 2, 53) + getValue().hashCode();
             }
             int iHashCode2 = getUnknownFields().hashCode() + (iHashCode * 29);
             this.memoizedHashCode = iHashCode2;
@@ -751,13 +751,13 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         @Override // com.google.protobuf.GeneratedMessage
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3669.f11416;
-            c3618.m7840(EditionDefault.class, C3276.class);
-            return c3618;
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3670.f11421;
+            c3619.m7827(EditionDefault.class, C3277.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             byte b = this.memoizedIsInitialized;
             if (b == 1) {
@@ -770,35 +770,35 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return true;
         }
 
-        @Override // com.google.protobuf.AbstractC3532
-        public C3276 newBuilderForType(InterfaceC3531 interfaceC3531) {
-            return new C3276(interfaceC3531);
+        @Override // com.google.protobuf.AbstractC3533
+        public C3277 newBuilderForType(InterfaceC3532 interfaceC3532) {
+            return new C3277(interfaceC3532);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public C3276 toBuilder() {
-            return this == DEFAULT_INSTANCE ? new C3276() : new C3276().mergeFrom(this);
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public C3277 toBuilder() {
+            return this == DEFAULT_INSTANCE ? new C3277() : new C3277().mergeFrom(this);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public void writeTo(AbstractC3461 abstractC3461) {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public void writeTo(AbstractC3462 abstractC3462) {
             if ((this.bitField0_ & 2) != 0) {
-                GeneratedMessage.writeString(abstractC3461, 2, this.value_);
+                GeneratedMessage.writeString(abstractC3462, 2, this.value_);
             }
             if ((this.bitField0_ & 1) != 0) {
-                abstractC3461.mo7664(3, this.edition_);
+                abstractC3462.mo7651(3, this.edition_);
             }
-            getUnknownFields().writeTo(abstractC3461);
+            getUnknownFields().writeTo(abstractC3462);
         }
 
         /* JADX INFO: renamed from: com.google.protobuf.DescriptorProtos$FieldOptions$EditionDefault$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-        public static final class C3276 extends GeneratedMessage.AbstractC3304 implements InterfaceC3524 {
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+        public static final class C3277 extends GeneratedMessage.AbstractC3305 implements InterfaceC3525 {
             private int bitField0_;
             private int edition_;
             private Object value_;
 
-            private C3276() {
+            private C3277() {
                 this.edition_ = 0;
                 this.value_ = "";
             }
@@ -819,20 +819,20 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 EditionDefault.access$20576(editionDefault, i);
             }
 
-            public static final C3662 getDescriptor() {
-                return AbstractC3669.f11417;
+            public static final C3663 getDescriptor() {
+                return AbstractC3670.f11422;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
             public EditionDefault build() {
                 EditionDefault editionDefaultBuildPartial = buildPartial();
                 if (editionDefaultBuildPartial.isInitialized()) {
                     return editionDefaultBuildPartial;
                 }
-                throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) editionDefaultBuildPartial);
+                throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) editionDefaultBuildPartial);
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
             public EditionDefault buildPartial() {
                 EditionDefault editionDefault = new EditionDefault(this);
                 if (this.bitField0_ != 0) {
@@ -842,42 +842,42 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return editionDefault;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
             /* JADX INFO: renamed from: clear */
-            public C3276 mo7355clear() {
-                super.mo7355clear();
+            public C3277 mo7342clear() {
+                super.mo7342clear();
                 this.bitField0_ = 0;
                 this.edition_ = 0;
                 this.value_ = "";
                 return this;
             }
 
-            public C3276 clearEdition() {
+            public C3277 clearEdition() {
                 this.bitField0_ &= -2;
                 this.edition_ = 0;
                 onChanged();
                 return this;
             }
 
-            public C3276 clearValue() {
+            public C3277 clearValue() {
                 this.value_ = EditionDefault.getDefaultInstance().getValue();
                 this.bitField0_ &= -3;
                 onChanged();
                 return this;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-            public C3662 getDescriptorForType() {
-                return AbstractC3669.f11417;
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+            public C3663 getDescriptorForType() {
+                return AbstractC3670.f11422;
             }
 
-            @Override // com.google.protobuf.InterfaceC3524
+            @Override // com.google.protobuf.InterfaceC3525
             public DescriptorProtos$Edition getEdition() {
                 DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.edition_);
                 return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
             }
 
-            @Override // com.google.protobuf.InterfaceC3524
+            @Override // com.google.protobuf.InterfaceC3525
             public String getValue() {
                 Object obj = this.value_;
                 if (obj instanceof String) {
@@ -891,7 +891,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return stringUtf8;
             }
 
-            @Override // com.google.protobuf.InterfaceC3524
+            @Override // com.google.protobuf.InterfaceC3525
             public ByteString getValueBytes() {
                 Object obj = this.value_;
                 if (!(obj instanceof String)) {
@@ -902,49 +902,49 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return byteStringCopyFromUtf8;
             }
 
-            @Override // com.google.protobuf.InterfaceC3524
+            @Override // com.google.protobuf.InterfaceC3525
             public boolean hasEdition() {
                 return (this.bitField0_ & 1) != 0;
             }
 
-            @Override // com.google.protobuf.InterfaceC3524
+            @Override // com.google.protobuf.InterfaceC3525
             public boolean hasValue() {
                 return (this.bitField0_ & 2) != 0;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-            public C3618 internalGetFieldAccessorTable() {
-                C3618 c3618 = AbstractC3669.f11416;
-                c3618.m7840(EditionDefault.class, C3276.class);
-                return c3618;
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+            public C3619 internalGetFieldAccessorTable() {
+                C3619 c3619 = AbstractC3670.f11421;
+                c3619.m7827(EditionDefault.class, C3277.class);
+                return c3619;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
             public final boolean isInitialized() {
                 return true;
             }
 
-            @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-            public C3276 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-                c3696.getClass();
+            @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+            public C3277 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+                c3697.getClass();
                 boolean z = false;
                 while (!z) {
                     try {
                         try {
-                            int iMo7718 = abstractC3473.mo7718();
-                            if (iMo7718 != 0) {
-                                if (iMo7718 == 18) {
-                                    this.value_ = abstractC3473.mo7732();
+                            int iMo7705 = abstractC3474.mo7705();
+                            if (iMo7705 != 0) {
+                                if (iMo7705 == 18) {
+                                    this.value_ = abstractC3474.mo7719();
                                     this.bitField0_ |= 2;
-                                } else if (iMo7718 == 24) {
-                                    int iMo7737 = abstractC3473.mo7737();
-                                    if (DescriptorProtos$Edition.forNumber(iMo7737) == null) {
-                                        mergeUnknownVarintField(3, iMo7737);
+                                } else if (iMo7705 == 24) {
+                                    int iMo7724 = abstractC3474.mo7724();
+                                    if (DescriptorProtos$Edition.forNumber(iMo7724) == null) {
+                                        mergeUnknownVarintField(3, iMo7724);
                                     } else {
-                                        this.edition_ = iMo7737;
+                                        this.edition_ = iMo7724;
                                         this.bitField0_ |= 1;
                                     }
-                                } else if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                                } else if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                                 }
                             }
                             z = true;
@@ -960,7 +960,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3276 setEdition(DescriptorProtos$Edition descriptorProtos$Edition) {
+            public C3277 setEdition(DescriptorProtos$Edition descriptorProtos$Edition) {
                 descriptorProtos$Edition.getClass();
                 this.bitField0_ |= 1;
                 this.edition_ = descriptorProtos$Edition.getNumber();
@@ -968,7 +968,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3276 setValue(String str) {
+            public C3277 setValue(String str) {
                 str.getClass();
                 this.value_ = str;
                 this.bitField0_ |= 2;
@@ -976,7 +976,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3276 setValueBytes(ByteString byteString) {
+            public C3277 setValueBytes(ByteString byteString) {
                 byteString.getClass();
                 this.value_ = byteString;
                 this.bitField0_ |= 2;
@@ -984,27 +984,27 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
             public EditionDefault getDefaultInstanceForType() {
                 return EditionDefault.getDefaultInstance();
             }
 
-            private C3276(InterfaceC3531 interfaceC3531) {
-                super(interfaceC3531);
+            private C3277(InterfaceC3532 interfaceC3532) {
+                super(interfaceC3532);
                 this.edition_ = 0;
                 this.value_ = "";
             }
 
-            @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-            public C3276 mergeFrom(InterfaceC3452 interfaceC3452) {
-                if (interfaceC3452 instanceof EditionDefault) {
-                    return mergeFrom((EditionDefault) interfaceC3452);
+            @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+            public C3277 mergeFrom(InterfaceC3453 interfaceC3453) {
+                if (interfaceC3453 instanceof EditionDefault) {
+                    return mergeFrom((EditionDefault) interfaceC3453);
                 }
-                super.mergeFrom(interfaceC3452);
+                super.mergeFrom(interfaceC3453);
                 return this;
             }
 
-            public C3276 mergeFrom(EditionDefault editionDefault) {
+            public C3277 mergeFrom(EditionDefault editionDefault) {
                 if (editionDefault == EditionDefault.getDefaultInstance()) {
                     return this;
                 }
@@ -1022,76 +1022,76 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public EditionDefault getDefaultInstanceForType() {
             return DEFAULT_INSTANCE;
         }
 
-        public static EditionDefault parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-            return (EditionDefault) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+        public static EditionDefault parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+            return (EditionDefault) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public C3276 newBuilderForType() {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public C3277 newBuilderForType() {
             return newBuilder();
         }
 
-        public static C3276 newBuilder() {
+        public static C3277 newBuilder() {
             return DEFAULT_INSTANCE.toBuilder();
         }
 
-        public static EditionDefault parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-            return (EditionDefault) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+        public static EditionDefault parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+            return (EditionDefault) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
         }
 
         public static EditionDefault parseFrom(ByteString byteString) {
-            return (EditionDefault) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+            return (EditionDefault) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
         }
 
-        private EditionDefault(GeneratedMessage.AbstractC3304 abstractC3304) {
-            super(abstractC3304);
+        private EditionDefault(GeneratedMessage.AbstractC3305 abstractC3305) {
+            super(abstractC3305);
             this.edition_ = 0;
             this.value_ = "";
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static EditionDefault parseFrom(ByteString byteString, C3696 c3696) {
-            return (EditionDefault) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+        public static EditionDefault parseFrom(ByteString byteString, C3697 c3697) {
+            return (EditionDefault) ((AbstractC3528) PARSER).m7754(byteString, c3697);
         }
 
         public static EditionDefault parseFrom(byte[] bArr) {
-            return (EditionDefault) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+            return (EditionDefault) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
         }
 
-        public static EditionDefault parseFrom(byte[] bArr, C3696 c3696) {
-            return (EditionDefault) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+        public static EditionDefault parseFrom(byte[] bArr, C3697 c3697) {
+            return (EditionDefault) ((AbstractC3528) PARSER).m7752(bArr, c3697);
         }
 
         public static EditionDefault parseFrom(InputStream inputStream) {
             return (EditionDefault) GeneratedMessage.parseWithIOException(PARSER, inputStream);
         }
 
-        public static EditionDefault parseFrom(InputStream inputStream, C3696 c3696) {
-            return (EditionDefault) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+        public static EditionDefault parseFrom(InputStream inputStream, C3697 c3697) {
+            return (EditionDefault) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
         }
 
-        public static EditionDefault parseFrom(AbstractC3473 abstractC3473) {
-            return (EditionDefault) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+        public static EditionDefault parseFrom(AbstractC3474 abstractC3474) {
+            return (EditionDefault) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
         }
 
-        public static EditionDefault parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            return (EditionDefault) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+        public static EditionDefault parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            return (EditionDefault) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class FeatureSupport extends GeneratedMessage implements InterfaceC3511 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class FeatureSupport extends GeneratedMessage implements InterfaceC3512 {
         private static final FeatureSupport DEFAULT_INSTANCE;
         public static final int DEPRECATION_WARNING_FIELD_NUMBER = 3;
         public static final int EDITION_DEPRECATED_FIELD_NUMBER = 2;
         public static final int EDITION_INTRODUCED_FIELD_NUMBER = 1;
         public static final int EDITION_REMOVED_FIELD_NUMBER = 4;
-        private static final InterfaceC3374 PARSER;
+        private static final InterfaceC3375 PARSER;
         public static final int REMOVAL_ERROR_FIELD_NUMBER = 5;
         private static final long serialVersionUID = 0;
         private int bitField0_;
@@ -1103,9 +1103,9 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         private volatile Object removalError_;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "FeatureSupport");
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "FeatureSupport");
             DEFAULT_INSTANCE = new FeatureSupport();
-            PARSER = new C3523();
+            PARSER = new C3524();
         }
 
         private FeatureSupport() {
@@ -1132,11 +1132,11 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return DEFAULT_INSTANCE;
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3669.f11407;
+        public static final C3663 getDescriptor() {
+            return AbstractC3670.f11412;
         }
 
-        public static C3277 newBuilder(FeatureSupport featureSupport) {
+        public static C3278 newBuilder(FeatureSupport featureSupport) {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(featureSupport);
         }
 
@@ -1145,14 +1145,14 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         public static FeatureSupport parseFrom(ByteBuffer byteBuffer) {
-            return (FeatureSupport) ((AbstractC3527) PARSER).m7766(byteBuffer, AbstractC3527.f11169);
+            return (FeatureSupport) ((AbstractC3528) PARSER).m7753(byteBuffer, AbstractC3528.f11174);
         }
 
-        public static InterfaceC3374 parser() {
+        public static InterfaceC3375 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -1179,7 +1179,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return false;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public String getDeprecationWarning() {
             Object obj = this.deprecationWarning_;
             if (obj instanceof String) {
@@ -1193,7 +1193,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return stringUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public ByteString getDeprecationWarningBytes() {
             Object obj = this.deprecationWarning_;
             if (!(obj instanceof String)) {
@@ -1204,35 +1204,35 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return byteStringCopyFromUtf8;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3669.f11407;
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3670.f11412;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public DescriptorProtos$Edition getEditionDeprecated() {
             DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.editionDeprecated_);
             return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public DescriptorProtos$Edition getEditionIntroduced() {
             DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.editionIntroduced_);
             return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public DescriptorProtos$Edition getEditionRemoved() {
             DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.editionRemoved_);
             return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public InterfaceC3374 getParserForType() {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public InterfaceC3375 getParserForType() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public String getRemovalError() {
             Object obj = this.removalError_;
             if (obj instanceof String) {
@@ -1246,7 +1246,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return stringUtf8;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public ByteString getRemovalErrorBytes() {
             Object obj = this.removalError_;
             if (!(obj instanceof String)) {
@@ -1257,56 +1257,56 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return byteStringCopyFromUtf8;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
         public int getSerializedSize() {
             int i = this.memoizedSize;
             if (i != -1) {
                 return i;
             }
-            int iM7645 = (this.bitField0_ & 1) != 0 ? AbstractC3461.m7645(1, this.editionIntroduced_) : 0;
+            int iM7632 = (this.bitField0_ & 1) != 0 ? AbstractC3462.m7632(1, this.editionIntroduced_) : 0;
             if ((this.bitField0_ & 2) != 0) {
-                iM7645 += AbstractC3461.m7645(2, this.editionDeprecated_);
+                iM7632 += AbstractC3462.m7632(2, this.editionDeprecated_);
             }
             if ((this.bitField0_ & 4) != 0) {
-                iM7645 += GeneratedMessage.computeStringSize(3, this.deprecationWarning_);
+                iM7632 += GeneratedMessage.computeStringSize(3, this.deprecationWarning_);
             }
             if ((this.bitField0_ & 8) != 0) {
-                iM7645 += AbstractC3461.m7645(4, this.editionRemoved_);
+                iM7632 += AbstractC3462.m7632(4, this.editionRemoved_);
             }
             if ((this.bitField0_ & 16) != 0) {
-                iM7645 += GeneratedMessage.computeStringSize(5, this.removalError_);
+                iM7632 += GeneratedMessage.computeStringSize(5, this.removalError_);
             }
-            int serializedSize = getUnknownFields().getSerializedSize() + iM7645;
+            int serializedSize = getUnknownFields().getSerializedSize() + iM7632;
             this.memoizedSize = serializedSize;
             return serializedSize;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public boolean hasDeprecationWarning() {
             return (this.bitField0_ & 4) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public boolean hasEditionDeprecated() {
             return (this.bitField0_ & 2) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public boolean hasEditionIntroduced() {
             return (this.bitField0_ & 1) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public boolean hasEditionRemoved() {
             return (this.bitField0_ & 8) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3511
+        @Override // com.google.protobuf.InterfaceC3512
         public boolean hasRemovalError() {
             return (this.bitField0_ & 16) != 0;
         }
 
-        @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452
+        @Override // com.google.protobuf.AbstractC3533, com.google.protobuf.InterfaceC3453
         public int hashCode() {
             int i = this.memoizedHashCode;
             if (i != 0) {
@@ -1314,19 +1314,19 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
             int iHashCode = getDescriptor().hashCode() + 779;
             if (hasEditionIntroduced()) {
-                iHashCode = AbstractC2442.m4561(iHashCode, 37, 1, 53) + this.editionIntroduced_;
+                iHashCode = AbstractC2442.m4571(iHashCode, 37, 1, 53) + this.editionIntroduced_;
             }
             if (hasEditionDeprecated()) {
-                iHashCode = AbstractC2442.m4561(iHashCode, 37, 2, 53) + this.editionDeprecated_;
+                iHashCode = AbstractC2442.m4571(iHashCode, 37, 2, 53) + this.editionDeprecated_;
             }
             if (hasDeprecationWarning()) {
-                iHashCode = AbstractC2442.m4561(iHashCode, 37, 3, 53) + getDeprecationWarning().hashCode();
+                iHashCode = AbstractC2442.m4571(iHashCode, 37, 3, 53) + getDeprecationWarning().hashCode();
             }
             if (hasEditionRemoved()) {
-                iHashCode = AbstractC2442.m4561(iHashCode, 37, 4, 53) + this.editionRemoved_;
+                iHashCode = AbstractC2442.m4571(iHashCode, 37, 4, 53) + this.editionRemoved_;
             }
             if (hasRemovalError()) {
-                iHashCode = AbstractC2442.m4561(iHashCode, 37, 5, 53) + getRemovalError().hashCode();
+                iHashCode = AbstractC2442.m4571(iHashCode, 37, 5, 53) + getRemovalError().hashCode();
             }
             int iHashCode2 = getUnknownFields().hashCode() + (iHashCode * 29);
             this.memoizedHashCode = iHashCode2;
@@ -1334,13 +1334,13 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         @Override // com.google.protobuf.GeneratedMessage
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3669.f11406;
-            c3618.m7840(FeatureSupport.class, C3277.class);
-            return c3618;
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3670.f11411;
+            c3619.m7827(FeatureSupport.class, C3278.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             byte b = this.memoizedIsInitialized;
             if (b == 1) {
@@ -1353,39 +1353,39 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return true;
         }
 
-        @Override // com.google.protobuf.AbstractC3532
-        public C3277 newBuilderForType(InterfaceC3531 interfaceC3531) {
-            return new C3277(interfaceC3531);
+        @Override // com.google.protobuf.AbstractC3533
+        public C3278 newBuilderForType(InterfaceC3532 interfaceC3532) {
+            return new C3278(interfaceC3532);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public C3277 toBuilder() {
-            return this == DEFAULT_INSTANCE ? new C3277() : new C3277().mergeFrom(this);
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public C3278 toBuilder() {
+            return this == DEFAULT_INSTANCE ? new C3278() : new C3278().mergeFrom(this);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public void writeTo(AbstractC3461 abstractC3461) {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public void writeTo(AbstractC3462 abstractC3462) {
             if ((this.bitField0_ & 1) != 0) {
-                abstractC3461.mo7664(1, this.editionIntroduced_);
+                abstractC3462.mo7651(1, this.editionIntroduced_);
             }
             if ((this.bitField0_ & 2) != 0) {
-                abstractC3461.mo7664(2, this.editionDeprecated_);
+                abstractC3462.mo7651(2, this.editionDeprecated_);
             }
             if ((this.bitField0_ & 4) != 0) {
-                GeneratedMessage.writeString(abstractC3461, 3, this.deprecationWarning_);
+                GeneratedMessage.writeString(abstractC3462, 3, this.deprecationWarning_);
             }
             if ((this.bitField0_ & 8) != 0) {
-                abstractC3461.mo7664(4, this.editionRemoved_);
+                abstractC3462.mo7651(4, this.editionRemoved_);
             }
             if ((this.bitField0_ & 16) != 0) {
-                GeneratedMessage.writeString(abstractC3461, 5, this.removalError_);
+                GeneratedMessage.writeString(abstractC3462, 5, this.removalError_);
             }
-            getUnknownFields().writeTo(abstractC3461);
+            getUnknownFields().writeTo(abstractC3462);
         }
 
         /* JADX INFO: renamed from: com.google.protobuf.DescriptorProtos$FieldOptions$FeatureSupport$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-        public static final class C3277 extends GeneratedMessage.AbstractC3304 implements InterfaceC3511 {
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+        public static final class C3278 extends GeneratedMessage.AbstractC3305 implements InterfaceC3512 {
             private int bitField0_;
             private Object deprecationWarning_;
             private int editionDeprecated_;
@@ -1393,7 +1393,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             private int editionRemoved_;
             private Object removalError_;
 
-            private C3277() {
+            private C3278() {
                 this.editionIntroduced_ = 0;
                 this.editionDeprecated_ = 0;
                 this.deprecationWarning_ = "";
@@ -1429,20 +1429,20 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 FeatureSupport.access$21676(featureSupport, i);
             }
 
-            public static final C3662 getDescriptor() {
-                return AbstractC3669.f11407;
+            public static final C3663 getDescriptor() {
+                return AbstractC3670.f11412;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
             public FeatureSupport build() {
                 FeatureSupport featureSupportBuildPartial = buildPartial();
                 if (featureSupportBuildPartial.isInitialized()) {
                     return featureSupportBuildPartial;
                 }
-                throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) featureSupportBuildPartial);
+                throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) featureSupportBuildPartial);
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
             public FeatureSupport buildPartial() {
                 FeatureSupport featureSupport = new FeatureSupport(this);
                 if (this.bitField0_ != 0) {
@@ -1452,10 +1452,10 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return featureSupport;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
             /* JADX INFO: renamed from: clear */
-            public C3277 mo7355clear() {
-                super.mo7355clear();
+            public C3278 mo7342clear() {
+                super.mo7342clear();
                 this.bitField0_ = 0;
                 this.editionIntroduced_ = 0;
                 this.editionDeprecated_ = 0;
@@ -1465,42 +1465,42 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 clearDeprecationWarning() {
+            public C3278 clearDeprecationWarning() {
                 this.deprecationWarning_ = FeatureSupport.getDefaultInstance().getDeprecationWarning();
                 this.bitField0_ &= -5;
                 onChanged();
                 return this;
             }
 
-            public C3277 clearEditionDeprecated() {
+            public C3278 clearEditionDeprecated() {
                 this.bitField0_ &= -3;
                 this.editionDeprecated_ = 0;
                 onChanged();
                 return this;
             }
 
-            public C3277 clearEditionIntroduced() {
+            public C3278 clearEditionIntroduced() {
                 this.bitField0_ &= -2;
                 this.editionIntroduced_ = 0;
                 onChanged();
                 return this;
             }
 
-            public C3277 clearEditionRemoved() {
+            public C3278 clearEditionRemoved() {
                 this.bitField0_ &= -9;
                 this.editionRemoved_ = 0;
                 onChanged();
                 return this;
             }
 
-            public C3277 clearRemovalError() {
+            public C3278 clearRemovalError() {
                 this.removalError_ = FeatureSupport.getDefaultInstance().getRemovalError();
                 this.bitField0_ &= -17;
                 onChanged();
                 return this;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public String getDeprecationWarning() {
                 Object obj = this.deprecationWarning_;
                 if (obj instanceof String) {
@@ -1514,7 +1514,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return stringUtf8;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public ByteString getDeprecationWarningBytes() {
                 Object obj = this.deprecationWarning_;
                 if (!(obj instanceof String)) {
@@ -1525,30 +1525,30 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return byteStringCopyFromUtf8;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-            public C3662 getDescriptorForType() {
-                return AbstractC3669.f11407;
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+            public C3663 getDescriptorForType() {
+                return AbstractC3670.f11412;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public DescriptorProtos$Edition getEditionDeprecated() {
                 DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.editionDeprecated_);
                 return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public DescriptorProtos$Edition getEditionIntroduced() {
                 DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.editionIntroduced_);
                 return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public DescriptorProtos$Edition getEditionRemoved() {
                 DescriptorProtos$Edition descriptorProtos$EditionForNumber = DescriptorProtos$Edition.forNumber(this.editionRemoved_);
                 return descriptorProtos$EditionForNumber == null ? DescriptorProtos$Edition.EDITION_UNKNOWN : descriptorProtos$EditionForNumber;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public String getRemovalError() {
                 Object obj = this.removalError_;
                 if (obj instanceof String) {
@@ -1562,7 +1562,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return stringUtf8;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public ByteString getRemovalErrorBytes() {
                 Object obj = this.removalError_;
                 if (!(obj instanceof String)) {
@@ -1573,83 +1573,83 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return byteStringCopyFromUtf8;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public boolean hasDeprecationWarning() {
                 return (this.bitField0_ & 4) != 0;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public boolean hasEditionDeprecated() {
                 return (this.bitField0_ & 2) != 0;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public boolean hasEditionIntroduced() {
                 return (this.bitField0_ & 1) != 0;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public boolean hasEditionRemoved() {
                 return (this.bitField0_ & 8) != 0;
             }
 
-            @Override // com.google.protobuf.InterfaceC3511
+            @Override // com.google.protobuf.InterfaceC3512
             public boolean hasRemovalError() {
                 return (this.bitField0_ & 16) != 0;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-            public C3618 internalGetFieldAccessorTable() {
-                C3618 c3618 = AbstractC3669.f11406;
-                c3618.m7840(FeatureSupport.class, C3277.class);
-                return c3618;
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+            public C3619 internalGetFieldAccessorTable() {
+                C3619 c3619 = AbstractC3670.f11411;
+                c3619.m7827(FeatureSupport.class, C3278.class);
+                return c3619;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
             public final boolean isInitialized() {
                 return true;
             }
 
-            @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-            public C3277 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-                c3696.getClass();
+            @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+            public C3278 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+                c3697.getClass();
                 boolean z = false;
                 while (!z) {
                     try {
                         try {
-                            int iMo7718 = abstractC3473.mo7718();
-                            if (iMo7718 != 0) {
-                                if (iMo7718 == 8) {
-                                    int iMo7737 = abstractC3473.mo7737();
-                                    if (DescriptorProtos$Edition.forNumber(iMo7737) == null) {
-                                        mergeUnknownVarintField(1, iMo7737);
+                            int iMo7705 = abstractC3474.mo7705();
+                            if (iMo7705 != 0) {
+                                if (iMo7705 == 8) {
+                                    int iMo7724 = abstractC3474.mo7724();
+                                    if (DescriptorProtos$Edition.forNumber(iMo7724) == null) {
+                                        mergeUnknownVarintField(1, iMo7724);
                                     } else {
-                                        this.editionIntroduced_ = iMo7737;
+                                        this.editionIntroduced_ = iMo7724;
                                         this.bitField0_ |= 1;
                                     }
-                                } else if (iMo7718 == 16) {
-                                    int iMo77372 = abstractC3473.mo7737();
-                                    if (DescriptorProtos$Edition.forNumber(iMo77372) == null) {
-                                        mergeUnknownVarintField(2, iMo77372);
+                                } else if (iMo7705 == 16) {
+                                    int iMo77242 = abstractC3474.mo7724();
+                                    if (DescriptorProtos$Edition.forNumber(iMo77242) == null) {
+                                        mergeUnknownVarintField(2, iMo77242);
                                     } else {
-                                        this.editionDeprecated_ = iMo77372;
+                                        this.editionDeprecated_ = iMo77242;
                                         this.bitField0_ |= 2;
                                     }
-                                } else if (iMo7718 == 26) {
-                                    this.deprecationWarning_ = abstractC3473.mo7732();
+                                } else if (iMo7705 == 26) {
+                                    this.deprecationWarning_ = abstractC3474.mo7719();
                                     this.bitField0_ |= 4;
-                                } else if (iMo7718 == 32) {
-                                    int iMo77373 = abstractC3473.mo7737();
-                                    if (DescriptorProtos$Edition.forNumber(iMo77373) == null) {
-                                        mergeUnknownVarintField(4, iMo77373);
+                                } else if (iMo7705 == 32) {
+                                    int iMo77243 = abstractC3474.mo7724();
+                                    if (DescriptorProtos$Edition.forNumber(iMo77243) == null) {
+                                        mergeUnknownVarintField(4, iMo77243);
                                     } else {
-                                        this.editionRemoved_ = iMo77373;
+                                        this.editionRemoved_ = iMo77243;
                                         this.bitField0_ |= 8;
                                     }
-                                } else if (iMo7718 == 42) {
-                                    this.removalError_ = abstractC3473.mo7732();
+                                } else if (iMo7705 == 42) {
+                                    this.removalError_ = abstractC3474.mo7719();
                                     this.bitField0_ |= 16;
-                                } else if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                                } else if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                                 }
                             }
                             z = true;
@@ -1665,7 +1665,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 setDeprecationWarning(String str) {
+            public C3278 setDeprecationWarning(String str) {
                 str.getClass();
                 this.deprecationWarning_ = str;
                 this.bitField0_ |= 4;
@@ -1673,7 +1673,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 setDeprecationWarningBytes(ByteString byteString) {
+            public C3278 setDeprecationWarningBytes(ByteString byteString) {
                 byteString.getClass();
                 this.deprecationWarning_ = byteString;
                 this.bitField0_ |= 4;
@@ -1681,7 +1681,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 setEditionDeprecated(DescriptorProtos$Edition descriptorProtos$Edition) {
+            public C3278 setEditionDeprecated(DescriptorProtos$Edition descriptorProtos$Edition) {
                 descriptorProtos$Edition.getClass();
                 this.bitField0_ |= 2;
                 this.editionDeprecated_ = descriptorProtos$Edition.getNumber();
@@ -1689,7 +1689,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 setEditionIntroduced(DescriptorProtos$Edition descriptorProtos$Edition) {
+            public C3278 setEditionIntroduced(DescriptorProtos$Edition descriptorProtos$Edition) {
                 descriptorProtos$Edition.getClass();
                 this.bitField0_ |= 1;
                 this.editionIntroduced_ = descriptorProtos$Edition.getNumber();
@@ -1697,7 +1697,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 setEditionRemoved(DescriptorProtos$Edition descriptorProtos$Edition) {
+            public C3278 setEditionRemoved(DescriptorProtos$Edition descriptorProtos$Edition) {
                 descriptorProtos$Edition.getClass();
                 this.bitField0_ |= 8;
                 this.editionRemoved_ = descriptorProtos$Edition.getNumber();
@@ -1705,7 +1705,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 setRemovalError(String str) {
+            public C3278 setRemovalError(String str) {
                 str.getClass();
                 this.removalError_ = str;
                 this.bitField0_ |= 16;
@@ -1713,7 +1713,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            public C3277 setRemovalErrorBytes(ByteString byteString) {
+            public C3278 setRemovalErrorBytes(ByteString byteString) {
                 byteString.getClass();
                 this.removalError_ = byteString;
                 this.bitField0_ |= 16;
@@ -1721,13 +1721,13 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 return this;
             }
 
-            @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+            @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
             public FeatureSupport getDefaultInstanceForType() {
                 return FeatureSupport.getDefaultInstance();
             }
 
-            private C3277(InterfaceC3531 interfaceC3531) {
-                super(interfaceC3531);
+            private C3278(InterfaceC3532 interfaceC3532) {
+                super(interfaceC3532);
                 this.editionIntroduced_ = 0;
                 this.editionDeprecated_ = 0;
                 this.deprecationWarning_ = "";
@@ -1735,16 +1735,16 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 this.removalError_ = "";
             }
 
-            @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-            public C3277 mergeFrom(InterfaceC3452 interfaceC3452) {
-                if (interfaceC3452 instanceof FeatureSupport) {
-                    return mergeFrom((FeatureSupport) interfaceC3452);
+            @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+            public C3278 mergeFrom(InterfaceC3453 interfaceC3453) {
+                if (interfaceC3453 instanceof FeatureSupport) {
+                    return mergeFrom((FeatureSupport) interfaceC3453);
                 }
-                super.mergeFrom(interfaceC3452);
+                super.mergeFrom(interfaceC3453);
                 return this;
             }
 
-            public C3277 mergeFrom(FeatureSupport featureSupport) {
+            public C3278 mergeFrom(FeatureSupport featureSupport) {
                 if (featureSupport == FeatureSupport.getDefaultInstance()) {
                     return this;
                 }
@@ -1773,46 +1773,46 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public FeatureSupport getDefaultInstanceForType() {
             return DEFAULT_INSTANCE;
         }
 
-        public static FeatureSupport parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-            return (FeatureSupport) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+        public static FeatureSupport parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+            return (FeatureSupport) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-        public C3277 newBuilderForType() {
+        @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+        public C3278 newBuilderForType() {
             return newBuilder();
         }
 
-        public static C3277 newBuilder() {
+        public static C3278 newBuilder() {
             return DEFAULT_INSTANCE.toBuilder();
         }
 
-        public static FeatureSupport parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-            return (FeatureSupport) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+        public static FeatureSupport parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+            return (FeatureSupport) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
         }
 
         public static FeatureSupport parseFrom(ByteString byteString) {
-            return (FeatureSupport) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+            return (FeatureSupport) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
         }
 
-        public static FeatureSupport parseFrom(ByteString byteString, C3696 c3696) {
-            return (FeatureSupport) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+        public static FeatureSupport parseFrom(ByteString byteString, C3697 c3697) {
+            return (FeatureSupport) ((AbstractC3528) PARSER).m7754(byteString, c3697);
         }
 
         public static FeatureSupport parseFrom(byte[] bArr) {
-            return (FeatureSupport) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+            return (FeatureSupport) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
         }
 
-        public static FeatureSupport parseFrom(byte[] bArr, C3696 c3696) {
-            return (FeatureSupport) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+        public static FeatureSupport parseFrom(byte[] bArr, C3697 c3697) {
+            return (FeatureSupport) ((AbstractC3528) PARSER).m7752(bArr, c3697);
         }
 
-        private FeatureSupport(GeneratedMessage.AbstractC3304 abstractC3304) {
-            super(abstractC3304);
+        private FeatureSupport(GeneratedMessage.AbstractC3305 abstractC3305) {
+            super(abstractC3305);
             this.editionIntroduced_ = 0;
             this.editionDeprecated_ = 0;
             this.deprecationWarning_ = "";
@@ -1825,43 +1825,43 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return (FeatureSupport) GeneratedMessage.parseWithIOException(PARSER, inputStream);
         }
 
-        public static FeatureSupport parseFrom(InputStream inputStream, C3696 c3696) {
-            return (FeatureSupport) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+        public static FeatureSupport parseFrom(InputStream inputStream, C3697 c3697) {
+            return (FeatureSupport) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
         }
 
-        public static FeatureSupport parseFrom(AbstractC3473 abstractC3473) {
-            return (FeatureSupport) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+        public static FeatureSupport parseFrom(AbstractC3474 abstractC3474) {
+            return (FeatureSupport) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
         }
 
-        public static FeatureSupport parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            return (FeatureSupport) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+        public static FeatureSupport parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            return (FeatureSupport) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
         }
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.DescriptorProtos$FieldOptions$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public static final class C3278 extends GeneratedMessage.AbstractC3303 implements InterfaceC3514 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public static final class C3279 extends GeneratedMessage.AbstractC3304 implements InterfaceC3515 {
         private int bitField0_;
         private int ctype_;
         private boolean debugRedact_;
         private boolean deprecated_;
-        private C3362 editionDefaultsBuilder_;
+        private C3363 editionDefaultsBuilder_;
         private List<EditionDefault> editionDefaults_;
-        private C3341 featureSupportBuilder_;
+        private C3342 featureSupportBuilder_;
         private FeatureSupport featureSupport_;
-        private C3341 featuresBuilder_;
+        private C3342 featuresBuilder_;
         private DescriptorProtos$FeatureSet features_;
         private int jstype_;
         private boolean lazy_;
         private boolean packed_;
         private int retention_;
-        private InterfaceC3394 targets_;
-        private C3362 uninterpretedOptionBuilder_;
+        private InterfaceC3395 targets_;
+        private C3363 uninterpretedOptionBuilder_;
         private List<DescriptorProtos$UninterpretedOption> uninterpretedOption_;
         private boolean unverifiedLazy_;
         private boolean weak_;
 
-        private C3278() {
+        private C3279() {
             this.ctype_ = 0;
             this.jstype_ = 0;
             this.retention_ = 0;
@@ -1914,36 +1914,36 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                 i |= 256;
             }
             if ((i2 & 512) != 0) {
-                ((AbstractC3547) this.targets_).m7800();
+                ((AbstractC3548) this.targets_).m7787();
                 descriptorProtos$FieldOptions.targets_ = this.targets_;
             }
             if ((i2 & 2048) != 0) {
-                C3341 c3341 = this.featuresBuilder_;
-                descriptorProtos$FieldOptions.features_ = c3341 == null ? this.features_ : (DescriptorProtos$FeatureSet) c3341.m7397();
+                C3342 c3342 = this.featuresBuilder_;
+                descriptorProtos$FieldOptions.features_ = c3342 == null ? this.features_ : (DescriptorProtos$FeatureSet) c3342.m7384();
                 i |= 512;
             }
             if ((i2 & 4096) != 0) {
-                C3341 c33412 = this.featureSupportBuilder_;
-                descriptorProtos$FieldOptions.featureSupport_ = c33412 == null ? this.featureSupport_ : (FeatureSupport) c33412.m7397();
+                C3342 c33422 = this.featureSupportBuilder_;
+                descriptorProtos$FieldOptions.featureSupport_ = c33422 == null ? this.featureSupport_ : (FeatureSupport) c33422.m7384();
                 i |= 1024;
             }
             DescriptorProtos$FieldOptions.access$23476(descriptorProtos$FieldOptions, i);
         }
 
         private void buildPartialRepeatedFields(DescriptorProtos$FieldOptions descriptorProtos$FieldOptions) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 == null) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 == null) {
                 if ((this.bitField0_ & 1024) != 0) {
                     this.editionDefaults_ = Collections.unmodifiableList(this.editionDefaults_);
                     this.bitField0_ &= -1025;
                 }
                 descriptorProtos$FieldOptions.editionDefaults_ = this.editionDefaults_;
             } else {
-                descriptorProtos$FieldOptions.editionDefaults_ = c3362.m7485();
+                descriptorProtos$FieldOptions.editionDefaults_ = c3363.m7472();
             }
-            C3362 c33622 = this.uninterpretedOptionBuilder_;
-            if (c33622 != null) {
-                descriptorProtos$FieldOptions.uninterpretedOption_ = c33622.m7485();
+            C3363 c33632 = this.uninterpretedOptionBuilder_;
+            if (c33632 != null) {
+                descriptorProtos$FieldOptions.uninterpretedOption_ = c33632.m7472();
                 return;
             }
             if ((this.bitField0_ & 8192) != 0) {
@@ -1961,9 +1961,9 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         private void ensureTargetsIsMutable() {
-            InterfaceC3402 interfaceC3402 = this.targets_;
-            if (!((AbstractC3547) interfaceC3402).f11194) {
-                this.targets_ = (InterfaceC3394) GeneratedMessage.makeMutableCopy(interfaceC3402);
+            InterfaceC3403 interfaceC3403 = this.targets_;
+            if (!((AbstractC3548) interfaceC3403).f11199) {
+                this.targets_ = (InterfaceC3395) GeneratedMessage.makeMutableCopy(interfaceC3403);
             }
             this.bitField0_ |= 512;
         }
@@ -1975,37 +1975,37 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
         }
 
-        public static final C3662 getDescriptor() {
-            return AbstractC3669.f11419;
+        public static final C3663 getDescriptor() {
+            return AbstractC3670.f11424;
         }
 
-        private C3362 internalGetEditionDefaultsFieldBuilder() {
+        private C3363 internalGetEditionDefaultsFieldBuilder() {
             if (this.editionDefaultsBuilder_ == null) {
-                this.editionDefaultsBuilder_ = new C3362(this.editionDefaults_, getParentForChildren(), isClean());
+                this.editionDefaultsBuilder_ = new C3363(this.editionDefaults_, getParentForChildren(), isClean());
                 this.editionDefaults_ = null;
             }
             return this.editionDefaultsBuilder_;
         }
 
-        private C3341 internalGetFeatureSupportFieldBuilder() {
+        private C3342 internalGetFeatureSupportFieldBuilder() {
             if (this.featureSupportBuilder_ == null) {
-                this.featureSupportBuilder_ = new C3341(getFeatureSupport(), getParentForChildren(), isClean());
+                this.featureSupportBuilder_ = new C3342(getFeatureSupport(), getParentForChildren(), isClean());
                 this.featureSupport_ = null;
             }
             return this.featureSupportBuilder_;
         }
 
-        private C3341 internalGetFeaturesFieldBuilder() {
+        private C3342 internalGetFeaturesFieldBuilder() {
             if (this.featuresBuilder_ == null) {
-                this.featuresBuilder_ = new C3341(getFeatures(), getParentForChildren(), isClean());
+                this.featuresBuilder_ = new C3342(getFeatures(), getParentForChildren(), isClean());
                 this.features_ = null;
             }
             return this.featuresBuilder_;
         }
 
-        private C3362 internalGetUninterpretedOptionFieldBuilder() {
+        private C3363 internalGetUninterpretedOptionFieldBuilder() {
             if (this.uninterpretedOptionBuilder_ == null) {
-                this.uninterpretedOptionBuilder_ = new C3362(this.uninterpretedOption_, getParentForChildren(), isClean());
+                this.uninterpretedOptionBuilder_ = new C3363(this.uninterpretedOption_, getParentForChildren(), isClean());
                 this.uninterpretedOption_ = null;
             }
             return this.uninterpretedOptionBuilder_;
@@ -2020,93 +2020,93 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
         }
 
-        public C3278 addAllEditionDefaults(Iterable<? extends EditionDefault> iterable) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 != null) {
-                c3362.m7475(iterable);
+        public C3279 addAllEditionDefaults(Iterable<? extends EditionDefault> iterable) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 != null) {
+                c3363.m7462(iterable);
                 return this;
             }
             ensureEditionDefaultsIsMutable();
-            AbstractC3529.addAll((Iterable) iterable, (List) this.editionDefaults_);
+            AbstractC3530.addAll((Iterable) iterable, (List) this.editionDefaults_);
             onChanged();
             return this;
         }
 
-        public C3278 addAllTargets(Iterable<? extends OptionTargetType> iterable) {
+        public C3279 addAllTargets(Iterable<? extends OptionTargetType> iterable) {
             ensureTargetsIsMutable();
             for (OptionTargetType optionTargetType : iterable) {
-                ((C3612) this.targets_).m7825(optionTargetType.getNumber());
+                ((C3613) this.targets_).m7812(optionTargetType.getNumber());
             }
             onChanged();
             return this;
         }
 
-        public C3278 addAllUninterpretedOption(Iterable<? extends DescriptorProtos$UninterpretedOption> iterable) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 != null) {
-                c3362.m7475(iterable);
+        public C3279 addAllUninterpretedOption(Iterable<? extends DescriptorProtos$UninterpretedOption> iterable) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 != null) {
+                c3363.m7462(iterable);
                 return this;
             }
             ensureUninterpretedOptionIsMutable();
-            AbstractC3529.addAll((Iterable) iterable, (List) this.uninterpretedOption_);
+            AbstractC3530.addAll((Iterable) iterable, (List) this.uninterpretedOption_);
             onChanged();
             return this;
         }
 
-        public C3278 addEditionDefaults(EditionDefault.C3276 c3276) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 != null) {
-                c3362.m7471(c3276.build());
+        public C3279 addEditionDefaults(EditionDefault.C3277 c3277) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 != null) {
+                c3363.m7458(c3277.build());
                 return this;
             }
             ensureEditionDefaultsIsMutable();
-            this.editionDefaults_.add(c3276.build());
+            this.editionDefaults_.add(c3277.build());
             onChanged();
             return this;
         }
 
-        public EditionDefault.C3276 addEditionDefaultsBuilder() {
-            return (EditionDefault.C3276) internalGetEditionDefaultsFieldBuilder().m7473(EditionDefault.getDefaultInstance());
+        public EditionDefault.C3277 addEditionDefaultsBuilder() {
+            return (EditionDefault.C3277) internalGetEditionDefaultsFieldBuilder().m7460(EditionDefault.getDefaultInstance());
         }
 
-        public <Type> C3278 addExtension(C3615 c3615, Type type) {
-            return (C3278) addExtension((AbstractC3578) c3615, type);
+        public <Type> C3279 addExtension(C3616 c3616, Type type) {
+            return (C3279) addExtension((AbstractC3579) c3616, type);
         }
 
-        public C3278 addTargets(OptionTargetType optionTargetType) {
+        public C3279 addTargets(OptionTargetType optionTargetType) {
             optionTargetType.getClass();
             ensureTargetsIsMutable();
-            ((C3612) this.targets_).m7825(optionTargetType.getNumber());
+            ((C3613) this.targets_).m7812(optionTargetType.getNumber());
             onChanged();
             return this;
         }
 
-        public C3278 addUninterpretedOption(DescriptorProtos$UninterpretedOption.C3294 c3294) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 != null) {
-                c3362.m7471(c3294.build());
+        public C3279 addUninterpretedOption(DescriptorProtos$UninterpretedOption.C3295 c3295) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 != null) {
+                c3363.m7458(c3295.build());
                 return this;
             }
             ensureUninterpretedOptionIsMutable();
-            this.uninterpretedOption_.add(c3294.build());
+            this.uninterpretedOption_.add(c3295.build());
             onChanged();
             return this;
         }
 
-        public DescriptorProtos$UninterpretedOption.C3294 addUninterpretedOptionBuilder() {
-            return (DescriptorProtos$UninterpretedOption.C3294) internalGetUninterpretedOptionFieldBuilder().m7473(DescriptorProtos$UninterpretedOption.getDefaultInstance());
+        public DescriptorProtos$UninterpretedOption.C3295 addUninterpretedOptionBuilder() {
+            return (DescriptorProtos$UninterpretedOption.C3295) internalGetUninterpretedOptionFieldBuilder().m7460(DescriptorProtos$UninterpretedOption.getDefaultInstance());
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public DescriptorProtos$FieldOptions build() {
             DescriptorProtos$FieldOptions descriptorProtos$FieldOptionsBuildPartial = buildPartial();
             if (descriptorProtos$FieldOptionsBuildPartial.isInitialized()) {
                 return descriptorProtos$FieldOptionsBuildPartial;
             }
-            throw AbstractC3532.AbstractC3533.newUninitializedMessageException((InterfaceC3452) descriptorProtos$FieldOptionsBuildPartial);
+            throw AbstractC3533.AbstractC3534.newUninitializedMessageException((InterfaceC3453) descriptorProtos$FieldOptionsBuildPartial);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
         public DescriptorProtos$FieldOptions buildPartial() {
             DescriptorProtos$FieldOptions descriptorProtos$FieldOptions = new DescriptorProtos$FieldOptions(this);
             buildPartialRepeatedFields(descriptorProtos$FieldOptions);
@@ -2117,10 +2117,10 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return descriptorProtos$FieldOptions;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
         /* JADX INFO: renamed from: clear */
-        public C3278 mo7355clear() {
-            super.mo7355clear();
+        public C3279 mo7342clear() {
+            super.mo7342clear();
             this.bitField0_ = 0;
             this.ctype_ = 0;
             this.packed_ = false;
@@ -2132,62 +2132,62 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             this.debugRedact_ = false;
             this.retention_ = 0;
             this.targets_ = GeneratedMessage.emptyIntList();
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 == null) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 == null) {
                 this.editionDefaults_ = Collections.EMPTY_LIST;
             } else {
                 this.editionDefaults_ = null;
-                c3362.m7484();
+                c3363.m7471();
             }
             this.bitField0_ &= -1025;
             this.features_ = null;
-            C3341 c3341 = this.featuresBuilder_;
-            if (c3341 != null) {
-                c3341.f10966 = null;
+            C3342 c3342 = this.featuresBuilder_;
+            if (c3342 != null) {
+                c3342.f10971 = null;
                 this.featuresBuilder_ = null;
             }
             this.featureSupport_ = null;
-            C3341 c33412 = this.featureSupportBuilder_;
-            if (c33412 != null) {
-                c33412.f10966 = null;
+            C3342 c33422 = this.featureSupportBuilder_;
+            if (c33422 != null) {
+                c33422.f10971 = null;
                 this.featureSupportBuilder_ = null;
             }
-            C3362 c33622 = this.uninterpretedOptionBuilder_;
-            if (c33622 == null) {
+            C3363 c33632 = this.uninterpretedOptionBuilder_;
+            if (c33632 == null) {
                 this.uninterpretedOption_ = Collections.EMPTY_LIST;
             } else {
                 this.uninterpretedOption_ = null;
-                c33622.m7484();
+                c33632.m7471();
             }
             this.bitField0_ &= -8193;
             return this;
         }
 
-        public C3278 clearCtype() {
+        public C3279 clearCtype() {
             this.bitField0_ &= -2;
             this.ctype_ = 0;
             onChanged();
             return this;
         }
 
-        public C3278 clearDebugRedact() {
+        public C3279 clearDebugRedact() {
             this.bitField0_ &= -129;
             this.debugRedact_ = false;
             onChanged();
             return this;
         }
 
-        public C3278 clearDeprecated() {
+        public C3279 clearDeprecated() {
             this.bitField0_ &= -33;
             this.deprecated_ = false;
             onChanged();
             return this;
         }
 
-        public C3278 clearEditionDefaults() {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 != null) {
-                c3362.m7484();
+        public C3279 clearEditionDefaults() {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 != null) {
+                c3363.m7471();
                 return this;
             }
             this.editionDefaults_ = Collections.EMPTY_LIST;
@@ -2196,73 +2196,73 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public <Type> C3278 clearExtension(C3615 c3615) {
-            return (C3278) clearExtension((AbstractC3578) c3615);
+        public <Type> C3279 clearExtension(C3616 c3616) {
+            return (C3279) clearExtension((AbstractC3579) c3616);
         }
 
-        public C3278 clearFeatureSupport() {
+        public C3279 clearFeatureSupport() {
             this.bitField0_ &= -4097;
             this.featureSupport_ = null;
-            C3341 c3341 = this.featureSupportBuilder_;
-            if (c3341 != null) {
-                c3341.f10966 = null;
+            C3342 c3342 = this.featureSupportBuilder_;
+            if (c3342 != null) {
+                c3342.f10971 = null;
                 this.featureSupportBuilder_ = null;
             }
             onChanged();
             return this;
         }
 
-        public C3278 clearFeatures() {
+        public C3279 clearFeatures() {
             this.bitField0_ &= -2049;
             this.features_ = null;
-            C3341 c3341 = this.featuresBuilder_;
-            if (c3341 != null) {
-                c3341.f10966 = null;
+            C3342 c3342 = this.featuresBuilder_;
+            if (c3342 != null) {
+                c3342.f10971 = null;
                 this.featuresBuilder_ = null;
             }
             onChanged();
             return this;
         }
 
-        public C3278 clearJstype() {
+        public C3279 clearJstype() {
             this.bitField0_ &= -5;
             this.jstype_ = 0;
             onChanged();
             return this;
         }
 
-        public C3278 clearLazy() {
+        public C3279 clearLazy() {
             this.bitField0_ &= -9;
             this.lazy_ = false;
             onChanged();
             return this;
         }
 
-        public C3278 clearPacked() {
+        public C3279 clearPacked() {
             this.bitField0_ &= -3;
             this.packed_ = false;
             onChanged();
             return this;
         }
 
-        public C3278 clearRetention() {
+        public C3279 clearRetention() {
             this.bitField0_ &= -257;
             this.retention_ = 0;
             onChanged();
             return this;
         }
 
-        public C3278 clearTargets() {
+        public C3279 clearTargets() {
             this.targets_ = GeneratedMessage.emptyIntList();
             this.bitField0_ &= -513;
             onChanged();
             return this;
         }
 
-        public C3278 clearUninterpretedOption() {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 != null) {
-                c3362.m7484();
+        public C3279 clearUninterpretedOption() {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 != null) {
+                c3363.m7471();
                 return this;
             }
             this.uninterpretedOption_ = Collections.EMPTY_LIST;
@@ -2271,7 +2271,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 clearUnverifiedLazy() {
+        public C3279 clearUnverifiedLazy() {
             this.bitField0_ &= -17;
             this.unverifiedLazy_ = false;
             onChanged();
@@ -2279,293 +2279,293 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         @Deprecated
-        public C3278 clearWeak() {
+        public C3279 clearWeak() {
             this.bitField0_ &= -65;
             this.weak_ = false;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public CType getCtype() {
             CType cTypeForNumber = CType.forNumber(this.ctype_);
             return cTypeForNumber == null ? CType.STRING : cTypeForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean getDebugRedact() {
             return this.debugRedact_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean getDeprecated() {
             return this.deprecated_;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-        public C3662 getDescriptorForType() {
-            return AbstractC3669.f11419;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+        public C3663 getDescriptorForType() {
+            return AbstractC3670.f11424;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public EditionDefault getEditionDefaults(int i) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            return c3362 == null ? this.editionDefaults_.get(i) : (EditionDefault) c3362.m7479(i, false);
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            return c3363 == null ? this.editionDefaults_.get(i) : (EditionDefault) c3363.m7466(i, false);
         }
 
-        public EditionDefault.C3276 getEditionDefaultsBuilder(int i) {
-            return (EditionDefault.C3276) internalGetEditionDefaultsFieldBuilder().m7486(i);
+        public EditionDefault.C3277 getEditionDefaultsBuilder(int i) {
+            return (EditionDefault.C3277) internalGetEditionDefaultsFieldBuilder().m7473(i);
         }
 
-        public List<EditionDefault.C3276> getEditionDefaultsBuilderList() {
-            return internalGetEditionDefaultsFieldBuilder().m7487();
+        public List<EditionDefault.C3277> getEditionDefaultsBuilderList() {
+            return internalGetEditionDefaultsFieldBuilder().m7474();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public int getEditionDefaultsCount() {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            return c3362 == null ? this.editionDefaults_.size() : c3362.f11007.size();
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            return c3363 == null ? this.editionDefaults_.size() : c3363.f11012.size();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public List<EditionDefault> getEditionDefaultsList() {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            return c3362 == null ? Collections.unmodifiableList(this.editionDefaults_) : c3362.m7478();
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            return c3363 == null ? Collections.unmodifiableList(this.editionDefaults_) : c3363.m7465();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
-        public InterfaceC3524 getEditionDefaultsOrBuilder(int i) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            return c3362 == null ? this.editionDefaults_.get(i) : (InterfaceC3524) c3362.m7482(i);
+        @Override // com.google.protobuf.InterfaceC3515
+        public InterfaceC3525 getEditionDefaultsOrBuilder(int i) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            return c3363 == null ? this.editionDefaults_.get(i) : (InterfaceC3525) c3363.m7469(i);
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
-        public List<? extends InterfaceC3524> getEditionDefaultsOrBuilderList() {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            return c3362 != null ? c3362.m7483() : Collections.unmodifiableList(this.editionDefaults_);
+        @Override // com.google.protobuf.InterfaceC3515
+        public List<? extends InterfaceC3525> getEditionDefaultsOrBuilderList() {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            return c3363 != null ? c3363.m7470() : Collections.unmodifiableList(this.editionDefaults_);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ Object getExtension(AbstractC3578 abstractC3578) {
-            return super.getExtension(abstractC3578);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ Object getExtension(AbstractC3579 abstractC3579) {
+            return super.getExtension(abstractC3579);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ int getExtensionCount(AbstractC3578 abstractC3578) {
-            return super.getExtensionCount(abstractC3578);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ int getExtensionCount(AbstractC3579 abstractC3579) {
+            return super.getExtensionCount(abstractC3579);
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public FeatureSupport getFeatureSupport() {
-            C3341 c3341 = this.featureSupportBuilder_;
-            if (c3341 != null) {
-                return (FeatureSupport) c3341.m7393();
+            C3342 c3342 = this.featureSupportBuilder_;
+            if (c3342 != null) {
+                return (FeatureSupport) c3342.m7380();
             }
             FeatureSupport featureSupport = this.featureSupport_;
             return featureSupport == null ? FeatureSupport.getDefaultInstance() : featureSupport;
         }
 
-        public FeatureSupport.C3277 getFeatureSupportBuilder() {
+        public FeatureSupport.C3278 getFeatureSupportBuilder() {
             this.bitField0_ |= 4096;
             onChanged();
-            return (FeatureSupport.C3277) internalGetFeatureSupportFieldBuilder().m7394();
+            return (FeatureSupport.C3278) internalGetFeatureSupportFieldBuilder().m7381();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
-        public InterfaceC3511 getFeatureSupportOrBuilder() {
-            C3341 c3341 = this.featureSupportBuilder_;
-            if (c3341 != null) {
-                return (InterfaceC3511) c3341.m7392();
+        @Override // com.google.protobuf.InterfaceC3515
+        public InterfaceC3512 getFeatureSupportOrBuilder() {
+            C3342 c3342 = this.featureSupportBuilder_;
+            if (c3342 != null) {
+                return (InterfaceC3512) c3342.m7379();
             }
             FeatureSupport featureSupport = this.featureSupport_;
             return featureSupport == null ? FeatureSupport.getDefaultInstance() : featureSupport;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public DescriptorProtos$FeatureSet getFeatures() {
-            C3341 c3341 = this.featuresBuilder_;
-            if (c3341 != null) {
-                return (DescriptorProtos$FeatureSet) c3341.m7393();
+            C3342 c3342 = this.featuresBuilder_;
+            if (c3342 != null) {
+                return (DescriptorProtos$FeatureSet) c3342.m7380();
             }
             DescriptorProtos$FeatureSet descriptorProtos$FeatureSet = this.features_;
             return descriptorProtos$FeatureSet == null ? DescriptorProtos$FeatureSet.getDefaultInstance() : descriptorProtos$FeatureSet;
         }
 
-        public DescriptorProtos$FeatureSet.C3272 getFeaturesBuilder() {
+        public DescriptorProtos$FeatureSet.C3273 getFeaturesBuilder() {
             this.bitField0_ |= 2048;
             onChanged();
-            return (DescriptorProtos$FeatureSet.C3272) internalGetFeaturesFieldBuilder().m7394();
+            return (DescriptorProtos$FeatureSet.C3273) internalGetFeaturesFieldBuilder().m7381();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
-        public InterfaceC3505 getFeaturesOrBuilder() {
-            C3341 c3341 = this.featuresBuilder_;
-            if (c3341 != null) {
-                return (InterfaceC3505) c3341.m7392();
+        @Override // com.google.protobuf.InterfaceC3515
+        public InterfaceC3506 getFeaturesOrBuilder() {
+            C3342 c3342 = this.featuresBuilder_;
+            if (c3342 != null) {
+                return (InterfaceC3506) c3342.m7379();
             }
             DescriptorProtos$FeatureSet descriptorProtos$FeatureSet = this.features_;
             return descriptorProtos$FeatureSet == null ? DescriptorProtos$FeatureSet.getDefaultInstance() : descriptorProtos$FeatureSet;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public JSType getJstype() {
             JSType jSTypeForNumber = JSType.forNumber(this.jstype_);
             return jSTypeForNumber == null ? JSType.JS_NORMAL : jSTypeForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean getLazy() {
             return this.lazy_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean getPacked() {
             return this.packed_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public OptionRetention getRetention() {
             OptionRetention optionRetentionForNumber = OptionRetention.forNumber(this.retention_);
             return optionRetentionForNumber == null ? OptionRetention.RETENTION_UNKNOWN : optionRetentionForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public OptionTargetType getTargets(int i) {
-            InterfaceC3405 interfaceC3405 = DescriptorProtos$FieldOptions.targets_converter_;
-            int iM7827 = ((C3612) this.targets_).m7827(i);
-            ((C3525) interfaceC3405).getClass();
-            OptionTargetType optionTargetTypeForNumber = OptionTargetType.forNumber(iM7827);
+            InterfaceC3406 interfaceC3406 = DescriptorProtos$FieldOptions.targets_converter_;
+            int iM7814 = ((C3613) this.targets_).m7814(i);
+            ((C3526) interfaceC3406).getClass();
+            OptionTargetType optionTargetTypeForNumber = OptionTargetType.forNumber(iM7814);
             return optionTargetTypeForNumber == null ? OptionTargetType.TARGET_TYPE_UNKNOWN : optionTargetTypeForNumber;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public int getTargetsCount() {
-            return ((C3612) this.targets_).size();
+            return ((C3613) this.targets_).size();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public List<OptionTargetType> getTargetsList() {
-            return new C3404(this.targets_, DescriptorProtos$FieldOptions.targets_converter_);
+            return new C3405(this.targets_, DescriptorProtos$FieldOptions.targets_converter_);
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public DescriptorProtos$UninterpretedOption getUninterpretedOption(int i) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            return c3362 == null ? this.uninterpretedOption_.get(i) : (DescriptorProtos$UninterpretedOption) c3362.m7479(i, false);
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            return c3363 == null ? this.uninterpretedOption_.get(i) : (DescriptorProtos$UninterpretedOption) c3363.m7466(i, false);
         }
 
-        public DescriptorProtos$UninterpretedOption.C3294 getUninterpretedOptionBuilder(int i) {
-            return (DescriptorProtos$UninterpretedOption.C3294) internalGetUninterpretedOptionFieldBuilder().m7486(i);
+        public DescriptorProtos$UninterpretedOption.C3295 getUninterpretedOptionBuilder(int i) {
+            return (DescriptorProtos$UninterpretedOption.C3295) internalGetUninterpretedOptionFieldBuilder().m7473(i);
         }
 
-        public List<DescriptorProtos$UninterpretedOption.C3294> getUninterpretedOptionBuilderList() {
-            return internalGetUninterpretedOptionFieldBuilder().m7487();
+        public List<DescriptorProtos$UninterpretedOption.C3295> getUninterpretedOptionBuilderList() {
+            return internalGetUninterpretedOptionFieldBuilder().m7474();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public int getUninterpretedOptionCount() {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            return c3362 == null ? this.uninterpretedOption_.size() : c3362.f11007.size();
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            return c3363 == null ? this.uninterpretedOption_.size() : c3363.f11012.size();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public List<DescriptorProtos$UninterpretedOption> getUninterpretedOptionList() {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            return c3362 == null ? Collections.unmodifiableList(this.uninterpretedOption_) : c3362.m7478();
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            return c3363 == null ? Collections.unmodifiableList(this.uninterpretedOption_) : c3363.m7465();
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
-        public InterfaceC3672 getUninterpretedOptionOrBuilder(int i) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            return c3362 == null ? this.uninterpretedOption_.get(i) : (InterfaceC3672) c3362.m7482(i);
+        @Override // com.google.protobuf.InterfaceC3515
+        public InterfaceC3673 getUninterpretedOptionOrBuilder(int i) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            return c3363 == null ? this.uninterpretedOption_.get(i) : (InterfaceC3673) c3363.m7469(i);
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
-        public List<? extends InterfaceC3672> getUninterpretedOptionOrBuilderList() {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            return c3362 != null ? c3362.m7483() : Collections.unmodifiableList(this.uninterpretedOption_);
+        @Override // com.google.protobuf.InterfaceC3515
+        public List<? extends InterfaceC3673> getUninterpretedOptionOrBuilderList() {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            return c3363 != null ? c3363.m7470() : Collections.unmodifiableList(this.uninterpretedOption_);
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean getUnverifiedLazy() {
             return this.unverifiedLazy_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         @Deprecated
         public boolean getWeak() {
             return this.weak_;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasCtype() {
             return (this.bitField0_ & 1) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasDebugRedact() {
             return (this.bitField0_ & 128) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasDeprecated() {
             return (this.bitField0_ & 32) != 0;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ boolean hasExtension(AbstractC3578 abstractC3578) {
-            return super.hasExtension(abstractC3578);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ boolean hasExtension(AbstractC3579 abstractC3579) {
+            return super.hasExtension(abstractC3579);
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasFeatureSupport() {
             return (this.bitField0_ & 4096) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasFeatures() {
             return (this.bitField0_ & 2048) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasJstype() {
             return (this.bitField0_ & 4) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasLazy() {
             return (this.bitField0_ & 8) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasPacked() {
             return (this.bitField0_ & 2) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasRetention() {
             return (this.bitField0_ & 256) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         public boolean hasUnverifiedLazy() {
             return (this.bitField0_ & 16) != 0;
         }
 
-        @Override // com.google.protobuf.InterfaceC3514
+        @Override // com.google.protobuf.InterfaceC3515
         @Deprecated
         public boolean hasWeak() {
             return (this.bitField0_ & 64) != 0;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
-        public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC3669.f11418;
-            c3618.m7840(DescriptorProtos$FieldOptions.class, C3278.class);
-            return c3618;
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3305
+        public C3619 internalGetFieldAccessorTable() {
+            C3619 c3619 = AbstractC3670.f11423;
+            c3619.m7827(DescriptorProtos$FieldOptions.class, C3279.class);
+            return c3619;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
         public final boolean isInitialized() {
             if (hasFeatures() && !getFeatures().isInitialized()) {
                 return false;
@@ -2578,11 +2578,11 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return extensionsAreInitialized();
         }
 
-        public C3278 mergeFeatureSupport(FeatureSupport featureSupport) {
+        public C3279 mergeFeatureSupport(FeatureSupport featureSupport) {
             FeatureSupport featureSupport2;
-            C3341 c3341 = this.featureSupportBuilder_;
-            if (c3341 != null) {
-                c3341.m7399(featureSupport);
+            C3342 c3342 = this.featureSupportBuilder_;
+            if (c3342 != null) {
+                c3342.m7386(featureSupport);
             } else if ((this.bitField0_ & 4096) == 0 || (featureSupport2 = this.featureSupport_) == null || featureSupport2 == FeatureSupport.getDefaultInstance()) {
                 this.featureSupport_ = featureSupport;
             } else {
@@ -2595,11 +2595,11 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 mergeFeatures(DescriptorProtos$FeatureSet descriptorProtos$FeatureSet) {
+        public C3279 mergeFeatures(DescriptorProtos$FeatureSet descriptorProtos$FeatureSet) {
             DescriptorProtos$FeatureSet descriptorProtos$FeatureSet2;
-            C3341 c3341 = this.featuresBuilder_;
-            if (c3341 != null) {
-                c3341.m7399(descriptorProtos$FeatureSet);
+            C3342 c3342 = this.featuresBuilder_;
+            if (c3342 != null) {
+                c3342.m7386(descriptorProtos$FeatureSet);
             } else if ((this.bitField0_ & 2048) == 0 || (descriptorProtos$FeatureSet2 = this.features_) == null || descriptorProtos$FeatureSet2 == DescriptorProtos$FeatureSet.getDefaultInstance()) {
                 this.features_ = descriptorProtos$FeatureSet;
             } else {
@@ -2613,7 +2613,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         /* JADX WARN: Multi-variable type inference failed */
-        public C3278 mergeFrom(DescriptorProtos$FieldOptions descriptorProtos$FieldOptions) {
+        public C3279 mergeFrom(DescriptorProtos$FieldOptions descriptorProtos$FieldOptions) {
             if (descriptorProtos$FieldOptions == DescriptorProtos$FieldOptions.getDefaultInstance()) {
                 return this;
             }
@@ -2646,13 +2646,13 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
             if (!descriptorProtos$FieldOptions.targets_.isEmpty()) {
                 if (this.targets_.isEmpty()) {
-                    InterfaceC3394 interfaceC3394 = descriptorProtos$FieldOptions.targets_;
-                    this.targets_ = interfaceC3394;
-                    ((AbstractC3547) interfaceC3394).m7800();
+                    InterfaceC3395 interfaceC3395 = descriptorProtos$FieldOptions.targets_;
+                    this.targets_ = interfaceC3395;
+                    ((AbstractC3548) interfaceC3395).m7787();
                     this.bitField0_ |= 512;
                 } else {
                     ensureTargetsIsMutable();
-                    ((C3612) this.targets_).addAll(descriptorProtos$FieldOptions.targets_);
+                    ((C3613) this.targets_).addAll(descriptorProtos$FieldOptions.targets_);
                 }
                 onChanged();
             }
@@ -2668,16 +2668,16 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                     onChanged();
                 }
             } else if (!descriptorProtos$FieldOptions.editionDefaults_.isEmpty()) {
-                boolean zIsEmpty = this.editionDefaultsBuilder_.f11007.isEmpty();
-                C3362 c3362 = this.editionDefaultsBuilder_;
+                boolean zIsEmpty = this.editionDefaultsBuilder_.f11012.isEmpty();
+                C3363 c3363 = this.editionDefaultsBuilder_;
                 if (zIsEmpty) {
-                    c3362.f11008 = null;
+                    c3363.f11013 = null;
                     this.editionDefaultsBuilder_ = null;
                     this.editionDefaults_ = descriptorProtos$FieldOptions.editionDefaults_;
                     this.bitField0_ &= -1025;
                     this.editionDefaultsBuilder_ = GeneratedMessage.alwaysUseFieldBuilders ? internalGetEditionDefaultsFieldBuilder() : null;
                 } else {
-                    c3362.m7475(descriptorProtos$FieldOptions.editionDefaults_);
+                    c3363.m7462(descriptorProtos$FieldOptions.editionDefaults_);
                 }
             }
             if (descriptorProtos$FieldOptions.hasFeatures()) {
@@ -2698,16 +2698,16 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
                     onChanged();
                 }
             } else if (!descriptorProtos$FieldOptions.uninterpretedOption_.isEmpty()) {
-                boolean zIsEmpty2 = this.uninterpretedOptionBuilder_.f11007.isEmpty();
-                C3362 c33622 = this.uninterpretedOptionBuilder_;
+                boolean zIsEmpty2 = this.uninterpretedOptionBuilder_.f11012.isEmpty();
+                C3363 c33632 = this.uninterpretedOptionBuilder_;
                 if (zIsEmpty2) {
-                    c33622.f11008 = null;
+                    c33632.f11013 = null;
                     this.uninterpretedOptionBuilder_ = null;
                     this.uninterpretedOption_ = descriptorProtos$FieldOptions.uninterpretedOption_;
                     this.bitField0_ &= -8193;
                     this.uninterpretedOptionBuilder_ = GeneratedMessage.alwaysUseFieldBuilders ? internalGetUninterpretedOptionFieldBuilder() : null;
                 } else {
-                    c33622.m7475(descriptorProtos$FieldOptions.uninterpretedOption_);
+                    c33632.m7462(descriptorProtos$FieldOptions.uninterpretedOption_);
                 }
             }
             mergeExtensionFields(descriptorProtos$FieldOptions);
@@ -2716,10 +2716,10 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 removeEditionDefaults(int i) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 != null) {
-                c3362.m7477(i);
+        public C3279 removeEditionDefaults(int i) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 != null) {
+                c3363.m7464(i);
                 return this;
             }
             ensureEditionDefaultsIsMutable();
@@ -2728,10 +2728,10 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 removeUninterpretedOption(int i) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 != null) {
-                c3362.m7477(i);
+        public C3279 removeUninterpretedOption(int i) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 != null) {
+                c3363.m7464(i);
                 return this;
             }
             ensureUninterpretedOptionIsMutable();
@@ -2740,7 +2740,7 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 setCtype(CType cType) {
+        public C3279 setCtype(CType cType) {
             cType.getClass();
             this.bitField0_ |= 1;
             this.ctype_ = cType.getNumber();
@@ -2748,61 +2748,61 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 setDebugRedact(boolean z) {
+        public C3279 setDebugRedact(boolean z) {
             this.debugRedact_ = z;
             this.bitField0_ |= 128;
             onChanged();
             return this;
         }
 
-        public C3278 setDeprecated(boolean z) {
+        public C3279 setDeprecated(boolean z) {
             this.deprecated_ = z;
             this.bitField0_ |= 32;
             onChanged();
             return this;
         }
 
-        public C3278 setEditionDefaults(int i, EditionDefault.C3276 c3276) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 != null) {
-                c3362.m7476(i, c3276.build());
+        public C3279 setEditionDefaults(int i, EditionDefault.C3277 c3277) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 != null) {
+                c3363.m7463(i, c3277.build());
                 return this;
             }
             ensureEditionDefaultsIsMutable();
-            this.editionDefaults_.set(i, c3276.build());
+            this.editionDefaults_.set(i, c3277.build());
             onChanged();
             return this;
         }
 
-        public <Type> C3278 setExtension(C3615 c3615, Type type) {
-            return (C3278) setExtension((AbstractC3578) c3615, type);
+        public <Type> C3279 setExtension(C3616 c3616, Type type) {
+            return (C3279) setExtension((AbstractC3579) c3616, type);
         }
 
-        public C3278 setFeatureSupport(FeatureSupport.C3277 c3277) {
-            C3341 c3341 = this.featureSupportBuilder_;
-            if (c3341 == null) {
-                this.featureSupport_ = c3277.build();
+        public C3279 setFeatureSupport(FeatureSupport.C3278 c3278) {
+            C3342 c3342 = this.featureSupportBuilder_;
+            if (c3342 == null) {
+                this.featureSupport_ = c3278.build();
             } else {
-                c3341.m7400(c3277.build());
+                c3342.m7387(c3278.build());
             }
             this.bitField0_ |= 4096;
             onChanged();
             return this;
         }
 
-        public C3278 setFeatures(DescriptorProtos$FeatureSet.C3272 c3272) {
-            C3341 c3341 = this.featuresBuilder_;
-            if (c3341 == null) {
-                this.features_ = c3272.build();
+        public C3279 setFeatures(DescriptorProtos$FeatureSet.C3273 c3273) {
+            C3342 c3342 = this.featuresBuilder_;
+            if (c3342 == null) {
+                this.features_ = c3273.build();
             } else {
-                c3341.m7400(c3272.build());
+                c3342.m7387(c3273.build());
             }
             this.bitField0_ |= 2048;
             onChanged();
             return this;
         }
 
-        public C3278 setJstype(JSType jSType) {
+        public C3279 setJstype(JSType jSType) {
             jSType.getClass();
             this.bitField0_ |= 4;
             this.jstype_ = jSType.getNumber();
@@ -2810,21 +2810,21 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 setLazy(boolean z) {
+        public C3279 setLazy(boolean z) {
             this.lazy_ = z;
             this.bitField0_ |= 8;
             onChanged();
             return this;
         }
 
-        public C3278 setPacked(boolean z) {
+        public C3279 setPacked(boolean z) {
             this.packed_ = z;
             this.bitField0_ |= 2;
             onChanged();
             return this;
         }
 
-        public C3278 setRetention(OptionRetention optionRetention) {
+        public C3279 setRetention(OptionRetention optionRetention) {
             optionRetention.getClass();
             this.bitField0_ |= 256;
             this.retention_ = optionRetention.getNumber();
@@ -2832,27 +2832,27 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return this;
         }
 
-        public C3278 setTargets(int i, OptionTargetType optionTargetType) {
+        public C3279 setTargets(int i, OptionTargetType optionTargetType) {
             optionTargetType.getClass();
             ensureTargetsIsMutable();
-            ((C3612) this.targets_).m7828(i, optionTargetType.getNumber());
+            ((C3613) this.targets_).m7815(i, optionTargetType.getNumber());
             onChanged();
             return this;
         }
 
-        public C3278 setUninterpretedOption(int i, DescriptorProtos$UninterpretedOption.C3294 c3294) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 != null) {
-                c3362.m7476(i, c3294.build());
+        public C3279 setUninterpretedOption(int i, DescriptorProtos$UninterpretedOption.C3295 c3295) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 != null) {
+                c3363.m7463(i, c3295.build());
                 return this;
             }
             ensureUninterpretedOptionIsMutable();
-            this.uninterpretedOption_.set(i, c3294.build());
+            this.uninterpretedOption_.set(i, c3295.build());
             onChanged();
             return this;
         }
 
-        public C3278 setUnverifiedLazy(boolean z) {
+        public C3279 setUnverifiedLazy(boolean z) {
             this.unverifiedLazy_ = z;
             this.bitField0_ |= 16;
             onChanged();
@@ -2860,57 +2860,57 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
 
         @Deprecated
-        public C3278 setWeak(boolean z) {
+        public C3279 setWeak(boolean z) {
             this.weak_ = z;
             this.bitField0_ |= 64;
             onChanged();
             return this;
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ Object getExtension(AbstractC3578 abstractC3578, int i) {
-            return super.getExtension(abstractC3578, i);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ Object getExtension(AbstractC3579 abstractC3579, int i) {
+            return super.getExtension(abstractC3579, i);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ int getExtensionCount(C3615 c3615) {
-            return super.getExtensionCount(c3615);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ int getExtensionCount(C3616 c3616) {
+            return super.getExtensionCount(c3616);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ boolean hasExtension(C3615 c3615) {
-            return super.hasExtension(c3615);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ boolean hasExtension(C3616 c3616) {
+            return super.hasExtension(c3616);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.GeneratedMessage.AbstractC3305, com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
         public DescriptorProtos$FieldOptions getDefaultInstanceForType() {
             return DescriptorProtos$FieldOptions.getDefaultInstance();
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ Object getExtension(C3615 c3615) {
-            return super.getExtension(c3615);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ Object getExtension(C3616 c3616) {
+            return super.getExtension(c3616);
         }
 
-        @Override // com.google.protobuf.GeneratedMessage.AbstractC3303, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-        public /* bridge */ /* synthetic */ Object getExtension(C3615 c3615, int i) {
-            return super.getExtension(c3615, i);
+        @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+        public /* bridge */ /* synthetic */ Object getExtension(C3616 c3616, int i) {
+            return super.getExtension(c3616, i);
         }
 
-        public <Type> C3278 setExtension(C3615 c3615, int i, Type type) {
-            return (C3278) setExtension((AbstractC3578) c3615, i, type);
+        public <Type> C3279 setExtension(C3616 c3616, int i, Type type) {
+            return (C3279) setExtension((AbstractC3579) c3616, i, type);
         }
 
-        public EditionDefault.C3276 addEditionDefaultsBuilder(int i) {
-            return (EditionDefault.C3276) internalGetEditionDefaultsFieldBuilder().m7474(i, EditionDefault.getDefaultInstance());
+        public EditionDefault.C3277 addEditionDefaultsBuilder(int i) {
+            return (EditionDefault.C3277) internalGetEditionDefaultsFieldBuilder().m7461(i, EditionDefault.getDefaultInstance());
         }
 
-        public DescriptorProtos$UninterpretedOption.C3294 addUninterpretedOptionBuilder(int i) {
-            return (DescriptorProtos$UninterpretedOption.C3294) internalGetUninterpretedOptionFieldBuilder().m7474(i, DescriptorProtos$UninterpretedOption.getDefaultInstance());
+        public DescriptorProtos$UninterpretedOption.C3295 addUninterpretedOptionBuilder(int i) {
+            return (DescriptorProtos$UninterpretedOption.C3295) internalGetUninterpretedOptionFieldBuilder().m7461(i, DescriptorProtos$UninterpretedOption.getDefaultInstance());
         }
 
-        private C3278(InterfaceC3531 interfaceC3531) {
-            super(interfaceC3531);
+        private C3279(InterfaceC3532 interfaceC3532) {
+            super(interfaceC3532);
             this.ctype_ = 0;
             this.jstype_ = 0;
             this.retention_ = 0;
@@ -2921,258 +2921,258 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             maybeForceBuilderInitialization();
         }
 
-        public C3278 addEditionDefaults(int i, EditionDefault editionDefault) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 == null) {
+        public C3279 addEditionDefaults(int i, EditionDefault editionDefault) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 == null) {
                 editionDefault.getClass();
                 ensureEditionDefaultsIsMutable();
                 this.editionDefaults_.add(i, editionDefault);
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, editionDefault);
+            c3363.m7459(i, editionDefault);
             return this;
         }
 
-        public C3278 addUninterpretedOption(int i, DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 == null) {
+        public C3279 addUninterpretedOption(int i, DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 == null) {
                 descriptorProtos$UninterpretedOption.getClass();
                 ensureUninterpretedOptionIsMutable();
                 this.uninterpretedOption_.add(i, descriptorProtos$UninterpretedOption);
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, descriptorProtos$UninterpretedOption);
+            c3363.m7459(i, descriptorProtos$UninterpretedOption);
             return this;
         }
 
-        public C3278 setEditionDefaults(int i, EditionDefault editionDefault) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 == null) {
+        public C3279 setEditionDefaults(int i, EditionDefault editionDefault) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 == null) {
                 editionDefault.getClass();
                 ensureEditionDefaultsIsMutable();
                 this.editionDefaults_.set(i, editionDefault);
                 onChanged();
                 return this;
             }
-            c3362.m7476(i, editionDefault);
+            c3363.m7463(i, editionDefault);
             return this;
         }
 
-        public C3278 setFeatureSupport(FeatureSupport featureSupport) {
-            C3341 c3341 = this.featureSupportBuilder_;
-            if (c3341 == null) {
+        public C3279 setFeatureSupport(FeatureSupport featureSupport) {
+            C3342 c3342 = this.featureSupportBuilder_;
+            if (c3342 == null) {
                 featureSupport.getClass();
                 this.featureSupport_ = featureSupport;
             } else {
-                c3341.m7400(featureSupport);
+                c3342.m7387(featureSupport);
             }
             this.bitField0_ |= 4096;
             onChanged();
             return this;
         }
 
-        public C3278 setFeatures(DescriptorProtos$FeatureSet descriptorProtos$FeatureSet) {
-            C3341 c3341 = this.featuresBuilder_;
-            if (c3341 == null) {
+        public C3279 setFeatures(DescriptorProtos$FeatureSet descriptorProtos$FeatureSet) {
+            C3342 c3342 = this.featuresBuilder_;
+            if (c3342 == null) {
                 descriptorProtos$FeatureSet.getClass();
                 this.features_ = descriptorProtos$FeatureSet;
             } else {
-                c3341.m7400(descriptorProtos$FeatureSet);
+                c3342.m7387(descriptorProtos$FeatureSet);
             }
             this.bitField0_ |= 2048;
             onChanged();
             return this;
         }
 
-        public C3278 setUninterpretedOption(int i, DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 == null) {
+        public C3279 setUninterpretedOption(int i, DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 == null) {
                 descriptorProtos$UninterpretedOption.getClass();
                 ensureUninterpretedOptionIsMutable();
                 this.uninterpretedOption_.set(i, descriptorProtos$UninterpretedOption);
                 onChanged();
                 return this;
             }
-            c3362.m7476(i, descriptorProtos$UninterpretedOption);
+            c3363.m7463(i, descriptorProtos$UninterpretedOption);
             return this;
         }
 
-        public C3278 addEditionDefaults(EditionDefault editionDefault) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 == null) {
+        public C3279 addEditionDefaults(EditionDefault editionDefault) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 == null) {
                 editionDefault.getClass();
                 ensureEditionDefaultsIsMutable();
                 this.editionDefaults_.add(editionDefault);
                 onChanged();
                 return this;
             }
-            c3362.m7471(editionDefault);
+            c3363.m7458(editionDefault);
             return this;
         }
 
-        public C3278 addUninterpretedOption(DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 == null) {
+        public C3279 addUninterpretedOption(DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 == null) {
                 descriptorProtos$UninterpretedOption.getClass();
                 ensureUninterpretedOptionIsMutable();
                 this.uninterpretedOption_.add(descriptorProtos$UninterpretedOption);
                 onChanged();
                 return this;
             }
-            c3362.m7471(descriptorProtos$UninterpretedOption);
+            c3363.m7458(descriptorProtos$UninterpretedOption);
             return this;
         }
 
-        public C3278 addEditionDefaults(int i, EditionDefault.C3276 c3276) {
-            C3362 c3362 = this.editionDefaultsBuilder_;
-            if (c3362 == null) {
+        public C3279 addEditionDefaults(int i, EditionDefault.C3277 c3277) {
+            C3363 c3363 = this.editionDefaultsBuilder_;
+            if (c3363 == null) {
                 ensureEditionDefaultsIsMutable();
-                this.editionDefaults_.add(i, c3276.build());
+                this.editionDefaults_.add(i, c3277.build());
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, c3276.build());
+            c3363.m7459(i, c3277.build());
             return this;
         }
 
-        public C3278 addUninterpretedOption(int i, DescriptorProtos$UninterpretedOption.C3294 c3294) {
-            C3362 c3362 = this.uninterpretedOptionBuilder_;
-            if (c3362 == null) {
+        public C3279 addUninterpretedOption(int i, DescriptorProtos$UninterpretedOption.C3295 c3295) {
+            C3363 c3363 = this.uninterpretedOptionBuilder_;
+            if (c3363 == null) {
                 ensureUninterpretedOptionIsMutable();
-                this.uninterpretedOption_.add(i, c3294.build());
+                this.uninterpretedOption_.add(i, c3295.build());
                 onChanged();
                 return this;
             }
-            c3362.m7472(i, c3294.build());
+            c3363.m7459(i, c3295.build());
             return this;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453
-        public C3278 mergeFrom(InterfaceC3452 interfaceC3452) {
-            if (interfaceC3452 instanceof DescriptorProtos$FieldOptions) {
-                return mergeFrom((DescriptorProtos$FieldOptions) interfaceC3452);
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3454
+        public C3279 mergeFrom(InterfaceC3453 interfaceC3453) {
+            if (interfaceC3453 instanceof DescriptorProtos$FieldOptions) {
+                return mergeFrom((DescriptorProtos$FieldOptions) interfaceC3453);
             }
-            super.mergeFrom(interfaceC3452);
+            super.mergeFrom(interfaceC3453);
             return this;
         }
 
-        @Override // com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
-        public C3278 mergeFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-            c3696.getClass();
+        @Override // com.google.protobuf.AbstractC3533.AbstractC3534, com.google.protobuf.InterfaceC3450, com.google.protobuf.InterfaceC3454
+        public C3279 mergeFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+            c3697.getClass();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iMo7718 = abstractC3473.mo7718();
-                        switch (iMo7718) {
+                        int iMo7705 = abstractC3474.mo7705();
+                        switch (iMo7705) {
                             case 0:
                                 z = true;
                                 break;
                             case 8:
-                                int iMo7737 = abstractC3473.mo7737();
-                                if (CType.forNumber(iMo7737) == null) {
-                                    mergeUnknownVarintField(1, iMo7737);
+                                int iMo7724 = abstractC3474.mo7724();
+                                if (CType.forNumber(iMo7724) == null) {
+                                    mergeUnknownVarintField(1, iMo7724);
                                 } else {
-                                    this.ctype_ = iMo7737;
+                                    this.ctype_ = iMo7724;
                                     this.bitField0_ |= 1;
                                 }
                                 break;
                             case 16:
-                                this.packed_ = abstractC3473.mo7733();
+                                this.packed_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 2;
                                 break;
                             case 24:
-                                this.deprecated_ = abstractC3473.mo7733();
+                                this.deprecated_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 32;
                                 break;
                             case 40:
-                                this.lazy_ = abstractC3473.mo7733();
+                                this.lazy_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 8;
                                 break;
                             case 48:
-                                int iMo77372 = abstractC3473.mo7737();
-                                if (JSType.forNumber(iMo77372) == null) {
-                                    mergeUnknownVarintField(6, iMo77372);
+                                int iMo77242 = abstractC3474.mo7724();
+                                if (JSType.forNumber(iMo77242) == null) {
+                                    mergeUnknownVarintField(6, iMo77242);
                                 } else {
-                                    this.jstype_ = iMo77372;
+                                    this.jstype_ = iMo77242;
                                     this.bitField0_ |= 4;
                                 }
                                 break;
                             case 80:
-                                this.weak_ = abstractC3473.mo7733();
+                                this.weak_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 64;
                                 break;
                             case 120:
-                                this.unverifiedLazy_ = abstractC3473.mo7733();
+                                this.unverifiedLazy_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 16;
                                 break;
                             case 128:
-                                this.debugRedact_ = abstractC3473.mo7733();
+                                this.debugRedact_ = abstractC3474.mo7720();
                                 this.bitField0_ |= 128;
                                 break;
                             case 136:
-                                int iMo77373 = abstractC3473.mo7737();
-                                if (OptionRetention.forNumber(iMo77373) == null) {
-                                    mergeUnknownVarintField(17, iMo77373);
+                                int iMo77243 = abstractC3474.mo7724();
+                                if (OptionRetention.forNumber(iMo77243) == null) {
+                                    mergeUnknownVarintField(17, iMo77243);
                                 } else {
-                                    this.retention_ = iMo77373;
+                                    this.retention_ = iMo77243;
                                     this.bitField0_ |= 256;
                                 }
                                 break;
                             case 152:
-                                int iMo77374 = abstractC3473.mo7737();
-                                if (OptionTargetType.forNumber(iMo77374) == null) {
-                                    mergeUnknownVarintField(19, iMo77374);
+                                int iMo77244 = abstractC3474.mo7724();
+                                if (OptionTargetType.forNumber(iMo77244) == null) {
+                                    mergeUnknownVarintField(19, iMo77244);
                                 } else {
                                     ensureTargetsIsMutable();
-                                    ((C3612) this.targets_).m7825(iMo77374);
+                                    ((C3613) this.targets_).m7812(iMo77244);
                                 }
                                 break;
                             case 154:
-                                int iMo7740 = abstractC3473.mo7740(abstractC3473.mo7714());
+                                int iMo7727 = abstractC3474.mo7727(abstractC3474.mo7701());
                                 ensureTargetsIsMutable();
-                                while (abstractC3473.mo7723() > 0) {
-                                    int iMo77375 = abstractC3473.mo7737();
-                                    if (OptionTargetType.forNumber(iMo77375) == null) {
-                                        mergeUnknownVarintField(19, iMo77375);
+                                while (abstractC3474.mo7710() > 0) {
+                                    int iMo77245 = abstractC3474.mo7724();
+                                    if (OptionTargetType.forNumber(iMo77245) == null) {
+                                        mergeUnknownVarintField(19, iMo77245);
                                     } else {
-                                        ((C3612) this.targets_).m7825(iMo77375);
+                                        ((C3613) this.targets_).m7812(iMo77245);
                                     }
                                 }
-                                abstractC3473.mo7739(iMo7740);
+                                abstractC3474.mo7726(iMo7727);
                                 break;
                             case 162:
-                                EditionDefault editionDefault = (EditionDefault) abstractC3473.mo7728(EditionDefault.parser(), c3696);
-                                C3362 c3362 = this.editionDefaultsBuilder_;
-                                if (c3362 == null) {
+                                EditionDefault editionDefault = (EditionDefault) abstractC3474.mo7715(EditionDefault.parser(), c3697);
+                                C3363 c3363 = this.editionDefaultsBuilder_;
+                                if (c3363 == null) {
                                     ensureEditionDefaultsIsMutable();
                                     this.editionDefaults_.add(editionDefault);
                                 } else {
-                                    c3362.m7471(editionDefault);
+                                    c3363.m7458(editionDefault);
                                 }
                                 break;
                             case 170:
-                                abstractC3473.mo7729(internalGetFeaturesFieldBuilder().m7394(), c3696);
+                                abstractC3474.mo7716(internalGetFeaturesFieldBuilder().m7381(), c3697);
                                 this.bitField0_ |= 2048;
                                 break;
                             case 178:
-                                abstractC3473.mo7729(internalGetFeatureSupportFieldBuilder().m7394(), c3696);
+                                abstractC3474.mo7716(internalGetFeatureSupportFieldBuilder().m7381(), c3697);
                                 this.bitField0_ |= 4096;
                                 break;
                             case 7994:
-                                DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption = (DescriptorProtos$UninterpretedOption) abstractC3473.mo7728(DescriptorProtos$UninterpretedOption.parser(), c3696);
-                                C3362 c33622 = this.uninterpretedOptionBuilder_;
-                                if (c33622 == null) {
+                                DescriptorProtos$UninterpretedOption descriptorProtos$UninterpretedOption = (DescriptorProtos$UninterpretedOption) abstractC3474.mo7715(DescriptorProtos$UninterpretedOption.parser(), c3697);
+                                C3363 c33632 = this.uninterpretedOptionBuilder_;
+                                if (c33632 == null) {
                                     ensureUninterpretedOptionIsMutable();
                                     this.uninterpretedOption_.add(descriptorProtos$UninterpretedOption);
                                 } else {
-                                    c33622.m7471(descriptorProtos$UninterpretedOption);
+                                    c33632.m7458(descriptorProtos$UninterpretedOption);
                                 }
                                 break;
                             default:
-                                if (!super.parseUnknownField(abstractC3473, c3696, iMo7718)) {
+                                if (!super.parseUnknownField(abstractC3474, c3697, iMo7705)) {
                                     z = true;
                                 }
                                 break;
@@ -3190,63 +3190,63 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ Object getExtension(AbstractC3578 abstractC3578, int i) {
-        return super.getExtension(abstractC3578, i);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ Object getExtension(AbstractC3579 abstractC3579, int i) {
+        return super.getExtension(abstractC3579, i);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ int getExtensionCount(C3615 c3615) {
-        return super.getExtensionCount(c3615);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ int getExtensionCount(C3616 c3616) {
+        return super.getExtensionCount(c3616);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ boolean hasExtension(C3615 c3615) {
-        return super.hasExtension(c3615);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ boolean hasExtension(C3616 c3616) {
+        return super.hasExtension(c3616);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
     public DescriptorProtos$FieldOptions getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ Object getExtension(C3615 c3615) {
-        return super.getExtension(c3615);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ Object getExtension(C3616 c3616) {
+        return super.getExtension(c3616);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    public /* bridge */ /* synthetic */ Object getExtension(C3615 c3615, int i) {
-        return super.getExtension(c3615, i);
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.InterfaceC3627, com.google.protobuf.InterfaceC3558
+    public /* bridge */ /* synthetic */ Object getExtension(C3616 c3616, int i) {
+        return super.getExtension(c3616, i);
     }
 
-    public static DescriptorProtos$FieldOptions parseDelimitedFrom(InputStream inputStream, C3696 c3696) {
-        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3696);
+    public static DescriptorProtos$FieldOptions parseDelimitedFrom(InputStream inputStream, C3697 c3697) {
+        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseDelimitedWithIOException(PARSER, inputStream, c3697);
     }
 
-    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.AbstractC3528, com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3452
-    public C3278 newBuilderForType() {
+    @Override // com.google.protobuf.GeneratedMessage.ExtendableMessage, com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3533, com.google.protobuf.AbstractC3529, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3453
+    public C3279 newBuilderForType() {
         return newBuilder();
     }
 
-    public static C3278 newBuilder() {
+    public static C3279 newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
     }
 
-    public static DescriptorProtos$FieldOptions parseFrom(ByteBuffer byteBuffer, C3696 c3696) {
-        return (DescriptorProtos$FieldOptions) ((AbstractC3527) PARSER).m7766(byteBuffer, c3696);
+    public static DescriptorProtos$FieldOptions parseFrom(ByteBuffer byteBuffer, C3697 c3697) {
+        return (DescriptorProtos$FieldOptions) ((AbstractC3528) PARSER).m7753(byteBuffer, c3697);
     }
 
     public static DescriptorProtos$FieldOptions parseFrom(ByteString byteString) {
-        return (DescriptorProtos$FieldOptions) ((AbstractC3527) PARSER).m7767(byteString, AbstractC3527.f11169);
+        return (DescriptorProtos$FieldOptions) ((AbstractC3528) PARSER).m7754(byteString, AbstractC3528.f11174);
     }
 
-    public static DescriptorProtos$FieldOptions parseFrom(ByteString byteString, C3696 c3696) {
-        return (DescriptorProtos$FieldOptions) ((AbstractC3527) PARSER).m7767(byteString, c3696);
+    public static DescriptorProtos$FieldOptions parseFrom(ByteString byteString, C3697 c3697) {
+        return (DescriptorProtos$FieldOptions) ((AbstractC3528) PARSER).m7754(byteString, c3697);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum CType implements InterfaceC3380 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum CType implements InterfaceC3381 {
         STRING(0),
         CORD(1),
         STRING_PIECE(2);
@@ -3255,12 +3255,12 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         public static final int STRING_PIECE_VALUE = 2;
         public static final int STRING_VALUE = 0;
         private static final CType[] VALUES;
-        private static final InterfaceC3397 internalValueMap;
+        private static final InterfaceC3398 internalValueMap;
         private final int value;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "CType");
-            internalValueMap = new C3522();
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "CType");
+            internalValueMap = new C3523();
             VALUES = values();
         }
 
@@ -3281,34 +3281,34 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return STRING_PIECE;
         }
 
-        public static C3665 getDescriptor() {
-            return DescriptorProtos$FieldOptions.getDescriptor().f11372[0];
+        public static C3666 getDescriptor() {
+            return DescriptorProtos$FieldOptions.getDescriptor().f11377[0];
         }
 
-        public static InterfaceC3397 internalGetValueMap() {
+        public static InterfaceC3398 internalGetValueMap() {
             return internalValueMap;
         }
 
-        public static CType valueOf(C3663 c3663) {
-            if (c3663.f11379 == getDescriptor()) {
-                return VALUES[c3663.f11380];
+        public static CType valueOf(C3664 c3664) {
+            if (c3664.f11384 == getDescriptor()) {
+                return VALUES[c3664.f11385];
             }
-            C5919.m11249("EnumValueDescriptor is not for this type.");
+            C5925.m11310("EnumValueDescriptor is not for this type.");
             return null;
         }
 
-        public final C3665 getDescriptorForType() {
+        public final C3666 getDescriptorForType() {
             return getDescriptor();
         }
 
-        @Override // com.google.protobuf.InterfaceC3398
+        @Override // com.google.protobuf.InterfaceC3399
         public final int getNumber() {
             return this.value;
         }
 
-        public final C3663 getValueDescriptor() {
-            C3665 descriptor = getDescriptor();
-            return descriptor.f11389[ordinal()];
+        public final C3664 getValueDescriptor() {
+            C3666 descriptor = getDescriptor();
+            return descriptor.f11394[ordinal()];
         }
 
         @Deprecated
@@ -3317,8 +3317,8 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum JSType implements InterfaceC3380 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum JSType implements InterfaceC3381 {
         JS_NORMAL(0),
         JS_STRING(1),
         JS_NUMBER(2);
@@ -3327,12 +3327,12 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         public static final int JS_NUMBER_VALUE = 2;
         public static final int JS_STRING_VALUE = 1;
         private static final JSType[] VALUES;
-        private static final InterfaceC3397 internalValueMap;
+        private static final InterfaceC3398 internalValueMap;
         private final int value;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "JSType");
-            internalValueMap = new C3512();
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "JSType");
+            internalValueMap = new C3513();
             VALUES = values();
         }
 
@@ -3353,34 +3353,34 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return JS_NUMBER;
         }
 
-        public static C3665 getDescriptor() {
-            return DescriptorProtos$FieldOptions.getDescriptor().f11372[1];
+        public static C3666 getDescriptor() {
+            return DescriptorProtos$FieldOptions.getDescriptor().f11377[1];
         }
 
-        public static InterfaceC3397 internalGetValueMap() {
+        public static InterfaceC3398 internalGetValueMap() {
             return internalValueMap;
         }
 
-        public static JSType valueOf(C3663 c3663) {
-            if (c3663.f11379 == getDescriptor()) {
-                return VALUES[c3663.f11380];
+        public static JSType valueOf(C3664 c3664) {
+            if (c3664.f11384 == getDescriptor()) {
+                return VALUES[c3664.f11385];
             }
-            C5919.m11249("EnumValueDescriptor is not for this type.");
+            C5925.m11310("EnumValueDescriptor is not for this type.");
             return null;
         }
 
-        public final C3665 getDescriptorForType() {
+        public final C3666 getDescriptorForType() {
             return getDescriptor();
         }
 
-        @Override // com.google.protobuf.InterfaceC3398
+        @Override // com.google.protobuf.InterfaceC3399
         public final int getNumber() {
             return this.value;
         }
 
-        public final C3663 getValueDescriptor() {
-            C3665 descriptor = getDescriptor();
-            return descriptor.f11389[ordinal()];
+        public final C3664 getValueDescriptor() {
+            C3666 descriptor = getDescriptor();
+            return descriptor.f11394[ordinal()];
         }
 
         @Deprecated
@@ -3389,8 +3389,8 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum OptionRetention implements InterfaceC3380 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum OptionRetention implements InterfaceC3381 {
         RETENTION_UNKNOWN(0),
         RETENTION_RUNTIME(1),
         RETENTION_SOURCE(2);
@@ -3399,12 +3399,12 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         public static final int RETENTION_SOURCE_VALUE = 2;
         public static final int RETENTION_UNKNOWN_VALUE = 0;
         private static final OptionRetention[] VALUES;
-        private static final InterfaceC3397 internalValueMap;
+        private static final InterfaceC3398 internalValueMap;
         private final int value;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "OptionRetention");
-            internalValueMap = new C3509();
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "OptionRetention");
+            internalValueMap = new C3510();
             VALUES = values();
         }
 
@@ -3425,34 +3425,34 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             return RETENTION_SOURCE;
         }
 
-        public static C3665 getDescriptor() {
-            return DescriptorProtos$FieldOptions.getDescriptor().f11372[2];
+        public static C3666 getDescriptor() {
+            return DescriptorProtos$FieldOptions.getDescriptor().f11377[2];
         }
 
-        public static InterfaceC3397 internalGetValueMap() {
+        public static InterfaceC3398 internalGetValueMap() {
             return internalValueMap;
         }
 
-        public static OptionRetention valueOf(C3663 c3663) {
-            if (c3663.f11379 == getDescriptor()) {
-                return VALUES[c3663.f11380];
+        public static OptionRetention valueOf(C3664 c3664) {
+            if (c3664.f11384 == getDescriptor()) {
+                return VALUES[c3664.f11385];
             }
-            C5919.m11249("EnumValueDescriptor is not for this type.");
+            C5925.m11310("EnumValueDescriptor is not for this type.");
             return null;
         }
 
-        public final C3665 getDescriptorForType() {
+        public final C3666 getDescriptorForType() {
             return getDescriptor();
         }
 
-        @Override // com.google.protobuf.InterfaceC3398
+        @Override // com.google.protobuf.InterfaceC3399
         public final int getNumber() {
             return this.value;
         }
 
-        public final C3663 getValueDescriptor() {
-            C3665 descriptor = getDescriptor();
-            return descriptor.f11389[ordinal()];
+        public final C3664 getValueDescriptor() {
+            C3666 descriptor = getDescriptor();
+            return descriptor.f11394[ordinal()];
         }
 
         @Deprecated
@@ -3461,8 +3461,8 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-    public enum OptionTargetType implements InterfaceC3380 {
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+    public enum OptionTargetType implements InterfaceC3381 {
         TARGET_TYPE_UNKNOWN(0),
         TARGET_TYPE_FILE(1),
         TARGET_TYPE_EXTENSION_RANGE(2),
@@ -3485,12 +3485,12 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
         public static final int TARGET_TYPE_SERVICE_VALUE = 8;
         public static final int TARGET_TYPE_UNKNOWN_VALUE = 0;
         private static final OptionTargetType[] VALUES;
-        private static final InterfaceC3397 internalValueMap;
+        private static final InterfaceC3398 internalValueMap;
         private final int value;
 
         static {
-            AbstractC3345.m7413(RuntimeVersion$RuntimeDomain.PUBLIC, "OptionTargetType");
-            internalValueMap = new C3510();
+            AbstractC3346.m7400(RuntimeVersion$RuntimeDomain.PUBLIC, "OptionTargetType");
+            internalValueMap = new C3511();
             VALUES = values();
         }
 
@@ -3525,34 +3525,34 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
             }
         }
 
-        public static C3665 getDescriptor() {
-            return DescriptorProtos$FieldOptions.getDescriptor().f11372[3];
+        public static C3666 getDescriptor() {
+            return DescriptorProtos$FieldOptions.getDescriptor().f11377[3];
         }
 
-        public static InterfaceC3397 internalGetValueMap() {
+        public static InterfaceC3398 internalGetValueMap() {
             return internalValueMap;
         }
 
-        public static OptionTargetType valueOf(C3663 c3663) {
-            if (c3663.f11379 == getDescriptor()) {
-                return VALUES[c3663.f11380];
+        public static OptionTargetType valueOf(C3664 c3664) {
+            if (c3664.f11384 == getDescriptor()) {
+                return VALUES[c3664.f11385];
             }
-            C5919.m11249("EnumValueDescriptor is not for this type.");
+            C5925.m11310("EnumValueDescriptor is not for this type.");
             return null;
         }
 
-        public final C3665 getDescriptorForType() {
+        public final C3666 getDescriptorForType() {
             return getDescriptor();
         }
 
-        @Override // com.google.protobuf.InterfaceC3398
+        @Override // com.google.protobuf.InterfaceC3399
         public final int getNumber() {
             return this.value;
         }
 
-        public final C3663 getValueDescriptor() {
-            C3665 descriptor = getDescriptor();
-            return descriptor.f11389[ordinal()];
+        public final C3664 getValueDescriptor() {
+            C3666 descriptor = getDescriptor();
+            return descriptor.f11394[ordinal()];
         }
 
         @Deprecated
@@ -3562,31 +3562,31 @@ public final class DescriptorProtos$FieldOptions extends GeneratedMessage.Extend
     }
 
     public static DescriptorProtos$FieldOptions parseFrom(byte[] bArr) {
-        return (DescriptorProtos$FieldOptions) ((AbstractC3527) PARSER).m7765(bArr, AbstractC3527.f11169);
+        return (DescriptorProtos$FieldOptions) ((AbstractC3528) PARSER).m7752(bArr, AbstractC3528.f11174);
     }
 
-    public static DescriptorProtos$FieldOptions parseFrom(byte[] bArr, C3696 c3696) {
-        return (DescriptorProtos$FieldOptions) ((AbstractC3527) PARSER).m7765(bArr, c3696);
+    public static DescriptorProtos$FieldOptions parseFrom(byte[] bArr, C3697 c3697) {
+        return (DescriptorProtos$FieldOptions) ((AbstractC3528) PARSER).m7752(bArr, c3697);
     }
 
     public static DescriptorProtos$FieldOptions parseFrom(InputStream inputStream) {
         return (DescriptorProtos$FieldOptions) GeneratedMessage.parseWithIOException(PARSER, inputStream);
     }
 
-    public static DescriptorProtos$FieldOptions parseFrom(InputStream inputStream, C3696 c3696) {
-        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3696);
+    public static DescriptorProtos$FieldOptions parseFrom(InputStream inputStream, C3697 c3697) {
+        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseWithIOException(PARSER, inputStream, c3697);
     }
 
-    public static DescriptorProtos$FieldOptions parseFrom(AbstractC3473 abstractC3473) {
-        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseWithIOException(PARSER, abstractC3473);
+    public static DescriptorProtos$FieldOptions parseFrom(AbstractC3474 abstractC3474) {
+        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseWithIOException(PARSER, abstractC3474);
     }
 
-    public static DescriptorProtos$FieldOptions parseFrom(AbstractC3473 abstractC3473, C3696 c3696) {
-        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseWithIOException(PARSER, abstractC3473, c3696);
+    public static DescriptorProtos$FieldOptions parseFrom(AbstractC3474 abstractC3474, C3697 c3697) {
+        return (DescriptorProtos$FieldOptions) GeneratedMessage.parseWithIOException(PARSER, abstractC3474, c3697);
     }
 
-    private DescriptorProtos$FieldOptions(GeneratedMessage.AbstractC3303 abstractC3303) {
-        super(abstractC3303);
+    private DescriptorProtos$FieldOptions(GeneratedMessage.AbstractC3304 abstractC3304) {
+        super(abstractC3304);
         this.ctype_ = 0;
         this.packed_ = false;
         this.jstype_ = 0;

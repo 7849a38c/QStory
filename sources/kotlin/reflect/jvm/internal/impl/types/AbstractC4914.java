@@ -1,27 +1,23 @@
 package kotlin.reflect.jvm.internal.impl.types;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import kotlin.reflect.jvm.internal.impl.types.checker.AbstractC4861;
+
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract /* synthetic */ class AbstractC4914 {
+public abstract class AbstractC4914 extends AbstractC4882 {
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
+    public abstract AbstractC4914 mo9730(AbstractC4861 abstractC4861);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f14238;
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰 */
+    public abstract AbstractC4914 mo9731(boolean z);
 
-    static {
-        int[] iArr = new int[TypeSubstitutor$VarianceConflictType.values().length];
-        f14238 = iArr;
-        try {
-            iArr[TypeSubstitutor$VarianceConflictType.OUT_IN_IN_POSITION.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
-        }
-        try {
-            f14238[TypeSubstitutor$VarianceConflictType.IN_IN_OUT_POSITION.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            f14238[TypeSubstitutor$VarianceConflictType.NO_CONFLICT.ordinal()] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰 */
+    public abstract AbstractC4914 mo9770(C4874 c4874);
+
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4882
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏 */
+    public final AbstractC4914 mo9772() {
+        return this;
     }
 }

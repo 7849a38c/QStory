@@ -2,43 +2,43 @@ package androidx.compose.runtime.snapshots;
 
 import androidx.appcompat.app.C0108;
 import androidx.compose.foundation.text.C0995;
-import p052.InterfaceC6557;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1286 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public int f3759;
+    public int f3760;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public boolean f3760;
+    public boolean f3761;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public long f3761;
+    public long f3762;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public C1287 f3762;
+    public C1287 f3763;
 
     public AbstractC1286(long j, C1287 c1287) {
-        int iM2287;
+        int iM2297;
         int iNumberOfTrailingZeros;
-        this.f3762 = c1287;
-        this.f3761 = j;
-        C0995 c0995 = AbstractC1280.f3746;
+        this.f3763 = c1287;
+        this.f3762 = j;
+        C0995 c0995 = AbstractC1280.f3747;
         if (j != 0) {
-            C1287 c1287Mo2194 = mo2194();
-            long j2 = c1287Mo2194.f3766;
-            long[] jArr = c1287Mo2194.f3764;
+            C1287 c1287Mo2204 = mo2204();
+            long j2 = c1287Mo2204.f3767;
+            long[] jArr = c1287Mo2204.f3765;
             if (jArr != null) {
                 j = jArr[0];
             } else {
-                long j3 = c1287Mo2194.f3765;
+                long j3 = c1287Mo2204.f3766;
                 if (j3 != 0) {
                     iNumberOfTrailingZeros = Long.numberOfTrailingZeros(j3);
                 } else {
-                    long j4 = c1287Mo2194.f3767;
+                    long j4 = c1287Mo2204.f3768;
                     if (j4 != 0) {
                         j2 += 64;
                         iNumberOfTrailingZeros = Long.numberOfTrailingZeros(j4);
@@ -46,109 +46,109 @@ public abstract class AbstractC1286 {
                 }
                 j = ((long) iNumberOfTrailingZeros) + j2;
             }
-            synchronized (AbstractC1280.f3744) {
-                iM2287 = AbstractC1280.f3741.m2287(j);
+            synchronized (AbstractC1280.f3745) {
+                iM2297 = AbstractC1280.f3742.m2297(j);
             }
         } else {
-            iM2287 = -1;
+            iM2297 = -1;
         }
-        this.f3759 = iM2287;
+        this.f3760 = iM2297;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static void m2274(AbstractC1286 abstractC1286) {
-        AbstractC1280.f3745.m361(abstractC1286);
+    public static void m2284(AbstractC1286 abstractC1286) {
+        AbstractC1280.f3746.m362(abstractC1286);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public abstract boolean mo2192();
+    public abstract boolean mo2202();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public abstract InterfaceC6557 mo2193();
+    public abstract InterfaceC6558 mo2203();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public C1287 mo2194() {
-        return this.f3762;
+    public C1287 mo2204() {
+        return this.f3763;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public abstract void mo2195();
+    public abstract void mo2205();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public void mo2218() {
-        AbstractC1280.f3743 = AbstractC1280.f3743.m2280(mo2200());
+    public void mo2228() {
+        AbstractC1280.f3744 = AbstractC1280.f3744.m2290(mo2210());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m2275() {
-        synchronized (AbstractC1280.f3744) {
-            mo2218();
-            mo2220();
+    public final void m2285() {
+        synchronized (AbstractC1280.f3745) {
+            mo2228();
+            mo2230();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
-    public void mo2208(int i) {
+    public void mo2218(int i) {
         throw new IllegalStateException("Updating write count is not supported for this snapshot");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
-    public void mo2209(long j) {
-        this.f3761 = j;
+    public void mo2219(long j) {
+        this.f3762 = j;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public abstract AbstractC1286 mo2196(InterfaceC6557 interfaceC6557);
+    public abstract AbstractC1286 mo2206(InterfaceC6558 interfaceC6558);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-    public abstract void mo2198(InterfaceC1257 interfaceC1257);
+    public abstract void mo2208(InterfaceC1257 interfaceC1257);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public abstract void mo2199();
+    public abstract void mo2209();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世 */
-    public void mo2212(C1287 c1287) {
-        this.f3762 = c1287;
+    public void mo2222(C1287 c1287) {
+        this.f3763 = c1287;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final void m2276() {
-        int i = this.f3759;
+    public final void m2286() {
+        int i = this.f3760;
         if (i >= 0) {
-            AbstractC1280.m2257(i);
-            this.f3759 = -1;
+            AbstractC1280.m2267(i);
+            this.f3760 = -1;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public void mo2220() {
-        m2276();
+    public void mo2230() {
+        m2286();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public int mo2213() {
+    public int mo2223() {
         return 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public long mo2200() {
-        return this.f3761;
+    public long mo2210() {
+        return this.f3762;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public abstract void mo2201();
+    public abstract void mo2211();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
-    public abstract void mo2202();
+    public abstract void mo2212();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public abstract InterfaceC6557 mo2203();
+    public abstract InterfaceC6558 mo2213();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final AbstractC1286 m2277() {
-        C0108 c0108 = AbstractC1280.f3745;
-        AbstractC1286 abstractC1286 = (AbstractC1286) c0108.m391();
-        c0108.m361(this);
+    public final AbstractC1286 m2287() {
+        C0108 c0108 = AbstractC1280.f3746;
+        AbstractC1286 abstractC1286 = (AbstractC1286) c0108.m393();
+        c0108.m362(this);
         return abstractC1286;
     }
 }

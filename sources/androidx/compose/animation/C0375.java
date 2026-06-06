@@ -5,7 +5,7 @@ import androidx.compose.animation.core.InterfaceC0311;
 import androidx.compose.ui.graphics.C1615;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0375 {
 
@@ -32,16 +32,16 @@ public final class C0375 {
             return false;
         }
         C0375 c0375 = (C0375) obj;
-        return Float.compare(this.f1285, c0375.f1285) == 0 && C1615.m2975(this.f1284, c0375.f1284) && this.f1283.equals(c0375.f1283);
+        return Float.compare(this.f1285, c0375.f1285) == 0 && C1615.m2985(this.f1284, c0375.f1284) && this.f1283.equals(c0375.f1283);
     }
 
     public final int hashCode() {
         int iHashCode = Float.hashCode(this.f1285) * 31;
-        int i = C1615.f4725;
-        return this.f1283.hashCode() + AbstractC0053.m141(iHashCode, 31, this.f1284);
+        int i = C1615.f4726;
+        return this.f1283.hashCode() + AbstractC0053.m142(iHashCode, 31, this.f1284);
     }
 
     public final String toString() {
-        return "Scale(scale=" + this.f1285 + ", transformOrigin=" + ((Object) C1615.m2974(this.f1284)) + ", animationSpec=" + this.f1283 + ')';
+        return "Scale(scale=" + this.f1285 + ", transformOrigin=" + ((Object) C1615.m2984(this.f1284)) + ", animationSpec=" + this.f1283 + ')';
     }
 }

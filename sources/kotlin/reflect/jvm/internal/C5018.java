@@ -1,57 +1,36 @@
 package kotlin.reflect.jvm.internal;
 
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.LazyThreadSafetyMode;
-import kotlin.reflect.InterfaceC5108;
-import kotlin.reflect.InterfaceC5112;
-import kotlin.reflect.InterfaceC5113;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4472;
+import kotlin.C5176;
+import kotlin.reflect.InterfaceC5088;
+import kotlin.reflect.InterfaceC5111;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5018 extends C4948 implements InterfaceC5113 {
+public final class C5018 extends AbstractC4960 implements InterfaceC5111 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public final InterfaceC5183 f14478;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final C5022 f14479;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5018(AbstractC5002 abstractC5002, InterfaceC4472 interfaceC4472, C5050 c5050) {
-        super(abstractC5002, interfaceC4472, c5050);
-        abstractC5002.getClass();
-        interfaceC4472.getClass();
-        c5050.getClass();
-        this.f14478 = AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C5011(this, 3));
+    public C5018(C5022 c5022) {
+        this.f14479 = c5022;
     }
 
-    @Override // kotlin.reflect.InterfaceC5106
-    public final InterfaceC5108 getSetter() {
-        return (C5026) this.f14478.getValue();
+    @Override // p052.InterfaceC6554
+    public final Object invoke(Object obj, Object obj2) {
+        this.f14479.set(obj, obj2);
+        return C5176.f14739;
     }
 
-    @Override // kotlin.reflect.jvm.internal.C4948
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
-    public final C4948 mo9950(C5050 c5050) {
-        return new C5018(this.f14306, mo9945(), c5050);
+    @Override // kotlin.reflect.jvm.internal.AbstractC4953
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏 */
+    public final AbstractC4942 mo9949() {
+        return this.f14479;
     }
 
-    @Override // kotlin.reflect.jvm.internal.C4948, kotlin.reflect.jvm.internal.AbstractC5023
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
-    public final AbstractC5023 mo9950(C5050 c5050) {
-        return new C5018(this.f14306, mo9945(), c5050);
-    }
-
-    @Override // kotlin.reflect.InterfaceC5113, kotlin.reflect.InterfaceC5106
-    public final InterfaceC5112 getSetter() {
-        return (C5026) this.f14478.getValue();
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5018(AbstractC5002 abstractC5002, String str, String str2, Object obj) {
-        super(abstractC5002, str, str2, obj);
-        str.getClass();
-        str2.getClass();
-        this.f14478 = AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C5011(this, 3));
+    @Override // kotlin.reflect.InterfaceC5105
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final InterfaceC5088 mo9950() {
+        return this.f14479;
     }
 }

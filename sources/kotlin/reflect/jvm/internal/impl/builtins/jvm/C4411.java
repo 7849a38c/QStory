@@ -1,27 +1,43 @@
 package kotlin.reflect.jvm.internal.impl.builtins.jvm;
 
-import kotlin.reflect.jvm.internal.impl.storage.C4844;
-import p049.AbstractC6529;
-import p080.C7023;
-import p080.InterfaceC7020;
+import kotlin.reflect.jvm.internal.impl.name.C4688;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.builtins.jvm.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.builtins.jvm.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4411 extends AbstractC6529 {
+public final class C4411 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C4411 f12996;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C4688 f12997;
 
-    static {
-        C4411 c4411 = new C4411(new C4844("FallbackBuiltIns"));
-        c4411.m11983(true);
-        f12996 = c4411;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C4688 f12998;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C4688 f12999;
+
+    public C4411(C4688 c4688, C4688 c46882, C4688 c46883) {
+        this.f12999 = c4688;
+        this.f12998 = c46882;
+        this.f12997 = c46883;
     }
 
-    @Override // p049.AbstractC6529
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* bridge */ /* synthetic */ InterfaceC7020 mo8958() {
-        return C7023.f18866;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C4411)) {
+            return false;
+        }
+        C4411 c4411 = (C4411) obj;
+        return this.f12999.equals(c4411.f12999) && this.f12998.equals(c4411.f12998) && this.f12997.equals(c4411.f12997);
+    }
+
+    public final int hashCode() {
+        return this.f12997.hashCode() + ((this.f12998.hashCode() + (this.f12999.hashCode() * 31)) * 31);
+    }
+
+    public final String toString() {
+        return "PlatformMutabilityMapping(javaClass=" + this.f12999 + ", kotlinReadOnly=" + this.f12998 + ", kotlinMutable=" + this.f12997 + ')';
     }
 }

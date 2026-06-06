@@ -6,17 +6,17 @@ import com.esotericsoftware.asm.ClassWriter;
 import com.esotericsoftware.asm.Label;
 import com.esotericsoftware.asm.MethodVisitor;
 import com.esotericsoftware.asm.Type;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
 import java.util.Arrays;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class MethodAccess {
     private String[] methodNames;
@@ -39,7 +39,7 @@ public abstract class MethodAccess {
         Class[] clsArr;
         boolean zIsInterface = cls.isInterface();
         if (!zIsInterface && cls.getSuperclass() == null && cls != Object.class) {
-            C5919.m11249("The type must not be an interface, a primitive type, or void.");
+            C5925.m11310("The type must not be an interface, a primitive type, or void.");
             return null;
         }
         ArrayList arrayList = new ArrayList();
@@ -281,7 +281,7 @@ public abstract class MethodAccess {
             methodAccess2.returnTypes = clsArr3;
             return methodAccess2;
         } catch (Throwable th2) {
-            C0276.m847("Error constructing method access class: ".concat(strConcat), th2);
+            C0276.m848("Error constructing method access class: ".concat(strConcat), th2);
             return methodAccess;
         }
     }
@@ -332,7 +332,7 @@ public abstract class MethodAccess {
                 return i;
             }
         }
-        C4210.m8613(Arrays.toString(clsArr), AbstractC6136.m11550("Unable to find non-private method: ", str, " "));
+        C4211.m8603(Arrays.toString(clsArr), AbstractC6183.m11585("Unable to find non-private method: ", str, " "));
         return 0;
     }
 
@@ -343,7 +343,7 @@ public abstract class MethodAccess {
                 return i;
             }
         }
-        C5919.m11249(AbstractC0053.m152("Unable to find non-private method: ", str));
+        C5925.m11310(AbstractC0053.m157("Unable to find non-private method: ", str));
         return 0;
     }
 }

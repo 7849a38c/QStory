@@ -1,146 +1,110 @@
 package p192;
 
 import android.content.Context;
+import android.view.ActionMode;
+import android.view.Menu;
 import android.view.MenuInflater;
-import android.view.MenuItem;
 import android.view.View;
-import androidx.appcompat.app.C0076;
-import androidx.appcompat.widget.ActionBarContextView;
-import androidx.appcompat.widget.C0197;
-import java.lang.ref.WeakReference;
-import p190.InterfaceC7796;
-import p190.MenuC7801;
+import p190.MenuC7778;
 
-/* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7806 extends AbstractC7809 implements InterfaceC7796 {
+public final class C7806 extends ActionMode {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public C0076 f21281;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final AbstractC7810 f21276;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public ActionBarContextView f21282;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Context f21277;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public MenuC7801 f21283;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public WeakReference f21284;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public boolean f21285;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public Context f21286;
-
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final CharSequence mo405() {
-        return this.f21282.getTitle();
+    public C7806(Context context, AbstractC7810 abstractC7810) {
+        this.f21277 = context;
+        this.f21276 = abstractC7810;
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final CharSequence mo406() {
-        return this.f21282.getSubtitle();
+    @Override // android.view.ActionMode
+    public final void finish() {
+        this.f21276.mo411();
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final MenuInflater mo407() {
-        return new C7816(this.f21282.getContext());
+    @Override // android.view.ActionMode
+    public final View getCustomView() {
+        return this.f21276.mo410();
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final MenuC7801 mo408() {
-        return this.f21283;
+    @Override // android.view.ActionMode
+    public final Menu getMenu() {
+        return new MenuC7778(this.f21277, this.f21276.mo409());
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final View mo409() {
-        WeakReference weakReference = this.f21284;
-        if (weakReference != null) {
-            return (View) weakReference.get();
-        }
-        return null;
+    @Override // android.view.ActionMode
+    public final MenuInflater getMenuInflater() {
+        return this.f21276.mo408();
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo410() {
-        if (this.f21285) {
-            return;
-        }
-        this.f21285 = true;
-        this.f21281.mo278(this);
+    @Override // android.view.ActionMode
+    public final CharSequence getSubtitle() {
+        return this.f21276.mo407();
     }
 
-    @Override // p190.InterfaceC7796
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-    public final void mo203(MenuC7801 menuC7801) {
-        mo415();
-        C0197 c0197 = this.f21282.f410;
-        if (c0197 != null) {
-            c0197.m702();
-        }
+    @Override // android.view.ActionMode
+    public final Object getTag() {
+        return this.f21276.f21291;
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public final void mo411(int i) {
-        mo412(this.f21286.getString(i));
+    @Override // android.view.ActionMode
+    public final CharSequence getTitle() {
+        return this.f21276.mo406();
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo412(CharSequence charSequence) {
-        this.f21282.setTitle(charSequence);
+    @Override // android.view.ActionMode
+    public final boolean getTitleOptionalHint() {
+        return this.f21276.f21290;
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final void mo413(boolean z) {
-        this.f21293 = z;
-        this.f21282.setTitleOptional(z);
+    @Override // android.view.ActionMode
+    public final void invalidate() {
+        this.f21276.mo416();
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final boolean mo414() {
-        return this.f21282.f405;
+    @Override // android.view.ActionMode
+    public final boolean isTitleOptional() {
+        return this.f21276.mo415();
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final void mo415() {
-        this.f21281.mo285(this, this.f21283);
+    @Override // android.view.ActionMode
+    public final void setCustomView(View view) {
+        this.f21276.mo419(view);
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final void mo416(int i) {
-        mo417(this.f21286.getString(i));
+    @Override // android.view.ActionMode
+    public final void setSubtitle(CharSequence charSequence) {
+        this.f21276.mo418(charSequence);
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
-    public final void mo417(CharSequence charSequence) {
-        this.f21282.setSubtitle(charSequence);
+    @Override // android.view.ActionMode
+    public final void setTag(Object obj) {
+        this.f21276.f21291 = obj;
     }
 
-    @Override // p192.AbstractC7809
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final void mo418(View view) {
-        this.f21282.setCustomView(view);
-        this.f21284 = view != null ? new WeakReference(view) : null;
+    @Override // android.view.ActionMode
+    public final void setTitle(CharSequence charSequence) {
+        this.f21276.mo413(charSequence);
     }
 
-    @Override // p190.InterfaceC7796
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final boolean mo204(MenuC7801 menuC7801, MenuItem menuItem) {
-        return ((InterfaceC7810) this.f21281.f227).mo297(this, menuItem);
+    @Override // android.view.ActionMode
+    public final void setTitleOptionalHint(boolean z) {
+        this.f21276.mo414(z);
+    }
+
+    @Override // android.view.ActionMode
+    public final void setSubtitle(int i) {
+        this.f21276.mo417(i);
+    }
+
+    @Override // android.view.ActionMode
+    public final void setTitle(int i) {
+        this.f21276.mo412(i);
     }
 }

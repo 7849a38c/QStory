@@ -1,10 +1,10 @@
 package androidx.compose.animation;
 
 import androidx.activity.AbstractC0053;
-import p000.AbstractC6087;
+import androidx.window.area.AbstractC2567;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0403 {
 
@@ -79,20 +79,20 @@ public abstract class AbstractC0403 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C0404 m1115(float f) {
+    public static C0404 m1116(float f) {
         float f2 = 0.0f;
         float f3 = 1.0f;
-        float fM11419 = AbstractC6087.m11419(f, 0.0f, 1.0f);
-        int i = (int) (100.0f * fM11419);
+        float fM5071 = AbstractC2567.m5071(f, 0.0f, 1.0f);
+        int i = (int) (100.0f * fM5071);
         if (i < 100) {
             float f4 = i / 100.0f;
             int i2 = i + 1;
             float[] fArr = f1345;
             float f5 = fArr[i];
             float f6 = (fArr[i2] - f5) / ((i2 / 100.0f) - f4);
-            float fM145 = AbstractC0053.m145(fM11419, f4, f6, f5);
+            float fM146 = AbstractC0053.m146(fM5071, f4, f6, f5);
             f2 = f6;
-            f3 = fM145;
+            f3 = fM146;
         }
         return new C0404(f3, f2);
     }

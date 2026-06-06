@@ -5,9 +5,9 @@ import java.math.BigDecimal;
 import java.math.BigInteger;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
+class BSHUnaryExpression extends SimpleNode implements InterfaceC2615 {
     public int kind;
     public boolean postfix;
 
@@ -32,10 +32,10 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
             obj = ((Boolean) obj).booleanValue() ? Primitive.TRUE : Primitive.FALSE;
         }
         if (!(obj instanceof Primitive)) {
-            throw new UtilEvalError(AbstractC0053.m146(new StringBuilder("Unary operation "), InterfaceC2614.f7846[i], " inappropriate for object"));
+            throw new UtilEvalError(AbstractC0053.m151(new StringBuilder("Unary operation "), InterfaceC2615.f7848[i], " inappropriate for object"));
         }
         Primitive primitive = (Primitive) obj;
-        List list = AbstractC2617.f7848;
+        List list = AbstractC2618.f7850;
         if (primitive == Primitive.NULL) {
             throw new UtilEvalError("illegal use of null object or 'null' literal");
         }
@@ -50,9 +50,9 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
             }
             throw new UtilEvalError("Operator inappropriate for boolean");
         }
-        Number numberM5241 = AbstractC2617.m5241(primitive.getValue());
-        if (numberM5241 instanceof Integer) {
-            int iIntValue = ((Integer) numberM5241).intValue();
+        Number numberM5286 = AbstractC2618.m5286(primitive.getValue());
+        if (numberM5286 instanceof Integer) {
+            int iIntValue = ((Integer) numberM5286).intValue();
             if (i != 91) {
                 switch (i) {
                     case 102:
@@ -67,7 +67,7 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
                         iIntValue = -iIntValue;
                         break;
                     default:
-                        C2632.m5297("bad integer unaryOperation");
+                        C2633.m5342("bad integer unaryOperation");
                         return null;
                 }
             } else {
@@ -86,8 +86,8 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
             }
             return new Primitive(iIntValue);
         }
-        if (numberM5241 instanceof Long) {
-            long jLongValue = numberM5241.longValue();
+        if (numberM5286 instanceof Long) {
+            long jLongValue = numberM5286.longValue();
             if (i != 91) {
                 switch (i) {
                     case 102:
@@ -102,7 +102,7 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
                         jLongValue = -jLongValue;
                         break;
                     default:
-                        C2632.m5297("bad long unaryOperation");
+                        C2633.m5342("bad long unaryOperation");
                         return null;
                 }
             } else {
@@ -110,8 +110,8 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
             }
             return new Primitive(jLongValue);
         }
-        if (numberM5241 instanceof Float) {
-            float fFloatValue = numberM5241.floatValue();
+        if (numberM5286 instanceof Float) {
+            float fFloatValue = numberM5286.floatValue();
             switch (i) {
                 case 102:
                     fFloatValue += 1.0f;
@@ -125,13 +125,13 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
                     fFloatValue = -fFloatValue;
                     break;
                 default:
-                    C2632.m5297("bad float unaryOperation");
+                    C2633.m5342("bad float unaryOperation");
                     return null;
             }
             return new Primitive(fFloatValue);
         }
-        if (numberM5241 instanceof Double) {
-            double dDoubleValue = numberM5241.doubleValue();
+        if (numberM5286 instanceof Double) {
+            double dDoubleValue = numberM5286.doubleValue();
             switch (i) {
                 case 102:
                     dDoubleValue += 1.0d;
@@ -145,13 +145,13 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
                     dDoubleValue = -dDoubleValue;
                     break;
                 default:
-                    C2632.m5297("bad double unaryOperation");
+                    C2633.m5342("bad double unaryOperation");
                     return null;
             }
             return new Primitive(dDoubleValue);
         }
-        if (numberM5241 instanceof BigInteger) {
-            BigInteger bigIntegerNot = (BigInteger) numberM5241;
+        if (numberM5286 instanceof BigInteger) {
+            BigInteger bigIntegerNot = (BigInteger) numberM5286;
             if (i != 91) {
                 switch (i) {
                     case 102:
@@ -166,7 +166,7 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
                         bigIntegerNot = bigIntegerNot.negate();
                         break;
                     default:
-                        C2632.m5297("bad big integer unaryOperation");
+                        C2633.m5342("bad big integer unaryOperation");
                         return null;
                 }
             } else {
@@ -174,11 +174,11 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
             }
             return new Primitive(bigIntegerNot);
         }
-        if (!(numberM5241 instanceof BigDecimal)) {
-            C2632.m5297("An error occurred.  Please call technical support.");
+        if (!(numberM5286 instanceof BigDecimal)) {
+            C2633.m5342("An error occurred.  Please call technical support.");
             return null;
         }
-        BigDecimal bigDecimalNegate = (BigDecimal) numberM5241;
+        BigDecimal bigDecimalNegate = (BigDecimal) numberM5286;
         if (i != 91) {
             switch (i) {
                 case 102:
@@ -193,7 +193,7 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
                     bigDecimalNegate = bigDecimalNegate.negate();
                     break;
                 default:
-                    C2632.m5297("bad big decimal unaryOperation");
+                    C2633.m5342("bad big decimal unaryOperation");
                     return null;
             }
         } else if (bigDecimalNegate.signum() == 1) {
@@ -202,15 +202,15 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
         return new Primitive(bigDecimalNegate);
     }
 
-    @Override // bsh.SimpleNode, bsh.InterfaceC2618
+    @Override // bsh.SimpleNode, bsh.InterfaceC2619
     public Object eval(CallStack callStack, Interpreter interpreter) throws EvalError {
-        InterfaceC2618 interfaceC2618JjtGetChild = jjtGetChild(0);
+        InterfaceC2619 interfaceC2619JjtGetChild = jjtGetChild(0);
         try {
             int i = this.kind;
             if (i != 102 && i != 103) {
-                return unaryOperation(interfaceC2618JjtGetChild.eval(callStack, interpreter), this.kind);
+                return unaryOperation(interfaceC2619JjtGetChild.eval(callStack, interpreter), this.kind);
             }
-            return lhsUnaryOperation(((BSHPrimaryExpression) interfaceC2618JjtGetChild).toLHS(callStack, interpreter), interpreter.getStrictJava());
+            return lhsUnaryOperation(((BSHPrimaryExpression) interfaceC2619JjtGetChild).toLHS(callStack, interpreter), interpreter.getStrictJava());
         } catch (UtilEvalError e) {
             throw e.toEvalError(this, callStack);
         }
@@ -218,6 +218,6 @@ class BSHUnaryExpression extends SimpleNode implements InterfaceC2614 {
 
     @Override // bsh.SimpleNode
     public String toString() {
-        return super.toString() + ": " + InterfaceC2614.f7846[this.kind];
+        return super.toString() + ": " + InterfaceC2615.f7848[this.kind];
     }
 }

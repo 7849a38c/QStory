@@ -1,91 +1,46 @@
 package kotlin.collections;
 
-import java.util.RandomAccess;
+import androidx.core.view.C2268;
+import java.util.Iterator;
+import kotlin.sequences.InterfaceC5127;
+import p052.InterfaceC6543;
+import p054.InterfaceC6567;
+import p087.C7108;
+import p091.InterfaceC7191;
 
-/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4342 extends AbstractC4329 implements RandomAccess {
+public final class C4342 implements Iterable, InterfaceC6567 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Object f12925;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int[] f12923;
+    public final /* synthetic */ int f12926;
 
-    public C4342(int[] iArr) {
-        this.f12923 = iArr;
+    public /* synthetic */ C4342(Object obj, int i) {
+        this.f12926 = i;
+        this.f12925 = obj;
     }
 
-    @Override // kotlin.collections.AbstractC4334, java.util.Collection, java.util.List
-    public final boolean contains(Object obj) {
-        if (!(obj instanceof Integer)) {
-            return false;
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        int i = this.f12926;
+        Object obj = this.f12925;
+        switch (i) {
+            case 0:
+                Object[] objArr = (Object[]) obj;
+                objArr.getClass();
+                return new C2268(objArr);
+            case 1:
+                return new C4338((Iterator) ((InterfaceC6543) obj).invoke());
+            case 2:
+                return ((InterfaceC5127) obj).iterator();
+            case 3:
+                return new C2268((InterfaceC7191) obj);
+            default:
+                return new C2268((C7108) obj);
         }
-        int iIntValue = ((Number) obj).intValue();
-        int[] iArr = this.f12923;
-        int length = iArr.length;
-        int i = 0;
-        while (true) {
-            if (i >= length) {
-                i = -1;
-                break;
-            }
-            if (iIntValue == iArr[i]) {
-                break;
-            }
-            i++;
-        }
-        return i >= 0;
-    }
-
-    @Override // java.util.List
-    public final Object get(int i) {
-        return Integer.valueOf(this.f12923[i]);
-    }
-
-    @Override // kotlin.collections.AbstractC4334
-    public final int getSize() {
-        return this.f12923.length;
-    }
-
-    @Override // kotlin.collections.AbstractC4329, java.util.List
-    public final int indexOf(Object obj) {
-        if (!(obj instanceof Integer)) {
-            return -1;
-        }
-        int iIntValue = ((Number) obj).intValue();
-        int[] iArr = this.f12923;
-        int length = iArr.length;
-        for (int i = 0; i < length; i++) {
-            if (iIntValue == iArr[i]) {
-                return i;
-            }
-        }
-        return -1;
-    }
-
-    @Override // kotlin.collections.AbstractC4334, java.util.Collection
-    public final boolean isEmpty() {
-        return this.f12923.length == 0;
-    }
-
-    @Override // kotlin.collections.AbstractC4329, java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (obj instanceof Integer) {
-            int iIntValue = ((Number) obj).intValue();
-            int[] iArr = this.f12923;
-            int length = iArr.length - 1;
-            if (length >= 0) {
-                while (true) {
-                    int i = length - 1;
-                    if (iIntValue == iArr[length]) {
-                        return length;
-                    }
-                    if (i < 0) {
-                        break;
-                    }
-                    length = i;
-                }
-            }
-        }
-        return -1;
     }
 }

@@ -6,29 +6,29 @@ import androidx.compose.foundation.interaction.C0575;
 import androidx.compose.foundation.interaction.C0576;
 import androidx.compose.foundation.interaction.InterfaceC0582;
 import androidx.compose.material3.internal.SwipeEdge;
-import kotlin.coroutines.InterfaceC4356;
-import kotlinx.coroutines.flow.InterfaceC5317;
-import p112.C7328;
+import kotlin.coroutines.InterfaceC4357;
+import kotlinx.coroutines.flow.InterfaceC5318;
+import p112.C7329;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0858 implements InterfaceC5317 {
+public final class C0858 implements InterfaceC5318 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f2405;
+    public final /* synthetic */ int f2406;
 
     public C0858(InterfaceC0875 interfaceC0875) {
-        this.f2405 = 0;
+        this.f2406 = 0;
     }
 
-    @Override // kotlinx.coroutines.flow.InterfaceC5317
-    public final Object emit(Object obj, InterfaceC4356 interfaceC4356) {
-        switch (this.f2405) {
+    @Override // kotlinx.coroutines.flow.InterfaceC5318
+    public final Object emit(Object obj, InterfaceC4357 interfaceC4357) {
+        switch (this.f2406) {
             case 0:
                 throw null;
             case 1:
-                long j = ((C7328) obj).f19546;
+                long j = ((C7329) obj).f19541;
                 throw null;
             case 2:
                 InterfaceC0582 interfaceC0582 = (InterfaceC0582) obj;
@@ -56,6 +56,6 @@ public final class C0858 implements InterfaceC5317 {
     }
 
     public /* synthetic */ C0858(int i) {
-        this.f2405 = i;
+        this.f2406 = i;
     }
 }

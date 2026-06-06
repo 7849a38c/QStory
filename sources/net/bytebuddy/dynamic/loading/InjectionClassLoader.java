@@ -1,18 +1,18 @@
 package net.bytebuddy.dynamic.loading;
 
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.lang.reflect.Method;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class InjectionClassLoader extends ClassLoader {
     private final AtomicBoolean sealed;
@@ -43,7 +43,7 @@ public abstract class InjectionClassLoader extends ClassLoader {
         if (!this.sealed.get()) {
             return doDefineClasses(map);
         }
-        C5919.m11250("Cannot inject classes into a sealed class loader");
+        C5925.m11311("Cannot inject classes into a sealed class loader");
         return null;
     }
 
@@ -57,13 +57,13 @@ public abstract class InjectionClassLoader extends ClassLoader {
         return !this.sealed.getAndSet(true);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public enum Strategy implements ClassLoadingStrategy<InjectionClassLoader> {
         INSTANCE;
 
         public Map<TypeDescription, Class<?>> load(@MaybeNull InjectionClassLoader injectionClassLoader, Map<TypeDescription, byte[]> map) {
             if (injectionClassLoader == null) {
-                C4210.m8614(map, "Cannot add types to bootstrap class loader: ");
+                C4211.m8604(map, "Cannot add types to bootstrap class loader: ");
                 return null;
             }
             LinkedHashMap linkedHashMap = new LinkedHashMap();
@@ -79,7 +79,7 @@ public abstract class InjectionClassLoader extends ClassLoader {
                 }
                 return map3;
             } catch (ClassNotFoundException e) {
-                C5553.m10818("Cannot load classes: ", map, e);
+                C5554.m10875("Cannot load classes: ", map, e);
                 return null;
             }
         }

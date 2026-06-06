@@ -3,13 +3,13 @@ package bsh;
 import java.io.PrintStream;
 import java.lang.reflect.InvocationTargetException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class TargetError extends EvalError {
     private final boolean inNativeCode;
 
-    public TargetError(Throwable th, InterfaceC2618 interfaceC2618, CallStack callStack) {
-        this("TargetError", th, interfaceC2618, callStack, false);
+    public TargetError(Throwable th, InterfaceC2619 interfaceC2619, CallStack callStack) {
+        this("TargetError", th, interfaceC2619, callStack, false);
     }
 
     private synchronized String printTargetError(Throwable th) {
@@ -57,8 +57,8 @@ public final class TargetError extends EvalError {
         }
     }
 
-    public TargetError(String str, Throwable th, InterfaceC2618 interfaceC2618, CallStack callStack, boolean z) {
-        super(str, interfaceC2618, callStack, th);
+    public TargetError(String str, Throwable th, InterfaceC2619 interfaceC2619, CallStack callStack, boolean z) {
+        super(str, interfaceC2619, callStack, th);
         this.inNativeCode = z;
     }
 }

@@ -15,10 +15,10 @@ import android.widget.TextView;
 import androidx.core.widget.NestedScrollView;
 import com.davemorrissey.labs.subscaleview.R;
 import java.lang.ref.WeakReference;
-import p188.AbstractC7772;
+import p188.AbstractC7773;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0106 {
 
@@ -98,7 +98,7 @@ public final class C0106 {
         HandlerC0103 handlerC0103 = new HandlerC0103();
         handlerC0103.f284 = new WeakReference(dialogInterfaceC0104);
         this.f301 = handlerC0103;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, AbstractC7772.f21088, R.attr.alertDialogStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, AbstractC7773.f21085, R.attr.alertDialogStyle, 0);
         this.f304 = typedArrayObtainStyledAttributes.getResourceId(0, 0);
         typedArrayObtainStyledAttributes.getResourceId(2, 0);
         this.f305 = typedArrayObtainStyledAttributes.getResourceId(4, 0);
@@ -108,11 +108,11 @@ public final class C0106 {
         this.f300 = typedArrayObtainStyledAttributes.getBoolean(6, true);
         typedArrayObtainStyledAttributes.getDimensionPixelSize(1, 0);
         typedArrayObtainStyledAttributes.recycle();
-        dialogInterfaceC0104.m332().mo240(1);
+        dialogInterfaceC0104.m333().mo241(1);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static ViewGroup m335(View view, View view2) {
+    public static ViewGroup m336(View view, View view2) {
         if (view == null) {
             if (view2 instanceof ViewStub) {
                 view2 = ((ViewStub) view2).inflate();

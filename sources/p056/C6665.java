@@ -1,109 +1,66 @@
 package p056;
 
-import java.util.List;
-import kotlin.InterfaceC5183;
-import kotlin.jvm.internal.AbstractC4394;
-import p087.AbstractC7143;
-import p087.C7128;
-import p087.C7134;
-import p087.InterfaceC7078;
-import p088.C7149;
-import p088.C7151;
-import p089.InterfaceC7183;
-import p090.InterfaceC7185;
-import p090.InterfaceC7186;
-import p090.InterfaceC7187;
-import p090.InterfaceC7188;
-import p091.InterfaceC7190;
-import p144.C7546;
-import p316.C8675;
+import io.modelcontextprotocol.kotlin.sdk.Method$Defined;
+import kotlin.jvm.internal.AbstractC4395;
+import p009.AbstractC6183;
+import p088.C7152;
+import p089.InterfaceC7181;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子哲兰世楪苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C6665 implements InterfaceC7078 {
-    private static final InterfaceC7190 descriptor;
+@InterfaceC7181
+public final class C6665 implements InterfaceC6840 {
+    public static final C6668 Companion = new C6668();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final InterfaceC6816 f18064;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C7152 f18065;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C6665 f18072;
+    public final String f18066;
 
-    static {
-        C6665 c6665 = new C6665();
-        f18072 = c6665;
-        C7128 c7128 = new C7128("io.modelcontextprotocol.kotlin.sdk.ListPromptsResult", c6665, 3);
-        c7128.m12382("prompts", false);
-        c7128.m12382("nextCursor", true);
-        c7128.m12382("_meta", true);
-        descriptor = c7128;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // p087.InterfaceC7078
-    public final InterfaceC7183[] childSerializers() {
-        return new InterfaceC7183[]{C6668.f18074[0].getValue(), C8675.m14355(C7134.f19094), C7149.f19117};
-    }
-
-    @Override // p089.InterfaceC7183
-    public final Object deserialize(InterfaceC7186 interfaceC7186) {
-        InterfaceC7190 interfaceC7190 = descriptor;
-        InterfaceC7188 interfaceC7188Mo6876 = interfaceC7186.mo6876(interfaceC7190);
-        InterfaceC5183[] interfaceC5183Arr = C6668.f18074;
-        interfaceC7188Mo6876.getClass();
-        boolean z = true;
-        int i = 0;
-        List list = null;
-        String str = null;
-        C7151 c7151 = null;
-        while (z) {
-            int iMo10672 = interfaceC7188Mo6876.mo10672(interfaceC7190);
-            if (iMo10672 == -1) {
-                z = false;
-            } else if (iMo10672 == 0) {
-                list = (List) interfaceC7188Mo6876.mo6874(interfaceC7190, 0, (InterfaceC7183) interfaceC5183Arr[0].getValue(), list);
-                i |= 1;
-            } else if (iMo10672 == 1) {
-                str = (String) interfaceC7188Mo6876.mo6875(interfaceC7190, 1, C7134.f19094, str);
-                i |= 2;
-            } else {
-                if (iMo10672 != 2) {
-                    C7546.m12738(iMo10672);
-                    return null;
-                }
-                c7151 = (C7151) interfaceC7188Mo6876.mo6874(interfaceC7190, 2, C7149.f19117, c7151);
-                i |= 4;
-            }
+    public C6665(int i, String str, C7152 c7152, InterfaceC6816 interfaceC6816) {
+        this.f18066 = (i & 1) == 0 ? null : str;
+        if ((i & 2) == 0) {
+            this.f18065 = AbstractC6602.f17976;
+        } else {
+            this.f18065 = c7152;
         }
-        interfaceC7188Mo6876.mo6877(interfaceC7190);
-        return new C6668(i, str, list, c7151);
-    }
-
-    @Override // p089.InterfaceC7183
-    public final InterfaceC7190 getDescriptor() {
-        return descriptor;
-    }
-
-    @Override // p089.InterfaceC7183
-    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
-        C6668 c6668 = (C6668) obj;
-        c6668.getClass();
-        InterfaceC7190 interfaceC7190 = descriptor;
-        InterfaceC7187 interfaceC7187Mo6800 = interfaceC7185.mo6800(interfaceC7190);
-        InterfaceC7183 interfaceC7183 = (InterfaceC7183) C6668.f18074[0].getValue();
-        List list = c6668.f18077;
-        C7151 c7151 = c6668.f18075;
-        String str = c6668.f18076;
-        interfaceC7187Mo6800.mo6791(interfaceC7190, 0, interfaceC7183, list);
-        if (interfaceC7187Mo6800.mo10671(interfaceC7190) || str != null) {
-            interfaceC7187Mo6800.mo6807(interfaceC7190, 1, C7134.f19094, str);
+        if ((i & 4) == 0) {
+            this.f18064 = Method$Defined.PromptsList;
+        } else {
+            this.f18064 = interfaceC6816;
         }
-        if (interfaceC7187Mo6800.mo10671(interfaceC7190) || !AbstractC4394.m8917(c7151, AbstractC6601.f17981)) {
-            interfaceC7187Mo6800.mo6791(interfaceC7190, 2, C7149.f19117, c7151);
-        }
-        interfaceC7187Mo6800.mo6801(interfaceC7190);
     }
 
-    @Override // p087.InterfaceC7078
-    public final InterfaceC7183[] typeParametersSerializers() {
-        return AbstractC7143.f19108;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C6665)) {
+            return false;
+        }
+        C6665 c6665 = (C6665) obj;
+        return AbstractC4395.m8907(this.f18066, c6665.f18066) && AbstractC4395.m8907(this.f18065, c6665.f18065);
+    }
+
+    @Override // p056.InterfaceC6840
+    public final InterfaceC6816 getMethod() {
+        return this.f18064;
+    }
+
+    public final int hashCode() {
+        String str = this.f18066;
+        return this.f18065.f19116.hashCode() + ((str == null ? 0 : str.hashCode()) * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("ListPromptsRequest(cursor=");
+        sb.append(this.f18066);
+        sb.append(", _meta=");
+        return AbstractC6183.m11580(sb, this.f18065, ')');
     }
 }

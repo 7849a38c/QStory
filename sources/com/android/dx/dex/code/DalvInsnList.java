@@ -1,7 +1,7 @@
 package com.android.dx.dex.code;
 
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstBaseMethodRef;
@@ -15,9 +15,9 @@ import java.io.OutputStream;
 import java.io.OutputStreamWriter;
 import java.io.Writer;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DalvInsnList extends FixedSizeList {
     private final int regCount;
@@ -56,7 +56,7 @@ public final class DalvInsnList extends FixedSizeList {
                     indentingWriter.write(strListingString);
                 }
             } catch (IOException e) {
-                C5919.m11252(e);
+                C5925.m11313(e);
                 return;
             }
         }
@@ -80,7 +80,7 @@ public final class DalvInsnList extends FixedSizeList {
                 continue;
             } else {
                 if (dalvInsn.getOpcode().getFamily() != 250) {
-                    C2632.m5294("Expecting invoke-polymorphic");
+                    C2633.m5339("Expecting invoke-polymorphic");
                     return 0;
                 }
                 wordCount = ((CstProtoRef) ((MultiCstInsn) dalvInsn).getConstant(1)).getPrototype().getParameterTypes().getWordCount() + 1;
@@ -128,7 +128,7 @@ public final class DalvInsnList extends FixedSizeList {
         if (cursor2 == codeSize()) {
             return;
         }
-        C2941.m6347("write length mismatch; expected ", codeSize(), " but actually wrote ", cursor2);
+        C2942.m6405("write length mismatch; expected ", codeSize(), " but actually wrote ", cursor2);
     }
 
     public void debugPrint(OutputStream outputStream, String str, boolean z) {
@@ -137,7 +137,7 @@ public final class DalvInsnList extends FixedSizeList {
         try {
             outputStreamWriter.flush();
         } catch (IOException e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
         }
     }
 }

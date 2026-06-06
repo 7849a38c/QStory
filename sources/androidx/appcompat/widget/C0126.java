@@ -10,10 +10,10 @@ import android.net.Uri;
 import android.util.AttributeSet;
 import android.widget.ImageButton;
 import android.widget.ImageView;
-import com.bumptech.glide.AbstractC3054;
+import io.ktor.client.plugins.AbstractC3933;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0126 extends ImageButton {
 
@@ -29,15 +29,15 @@ public class C0126 extends ImageButton {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public C0126(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        AbstractC0141.m596(context);
+        AbstractC0141.m597(context);
         this.f559 = false;
-        AbstractC0152.m606(getContext(), this);
+        AbstractC0152.m607(getContext(), this);
         C0191 c0191 = new C0191(this);
         this.f560 = c0191;
-        c0191.m665(attributeSet, i);
+        c0191.m666(attributeSet, i);
         C0137 c0137 = new C0137(this);
         this.f558 = c0137;
-        c0137.m577(attributeSet, i);
+        c0137.m578(attributeSet, i);
     }
 
     @Override // android.widget.ImageView, android.view.View
@@ -45,18 +45,18 @@ public class C0126 extends ImageButton {
         super.drawableStateChanged();
         C0191 c0191 = this.f560;
         if (c0191 != null) {
-            c0191.m677();
+            c0191.m678();
         }
         C0137 c0137 = this.f558;
         if (c0137 != null) {
-            c0137.m568();
+            c0137.m569();
         }
     }
 
     public ColorStateList getSupportBackgroundTintList() {
         C0191 c0191 = this.f560;
         if (c0191 != null) {
-            return c0191.m680();
+            return c0191.m681();
         }
         return null;
     }
@@ -64,7 +64,7 @@ public class C0126 extends ImageButton {
     public PorterDuff.Mode getSupportBackgroundTintMode() {
         C0191 c0191 = this.f560;
         if (c0191 != null) {
-            return c0191.m681();
+            return c0191.m682();
         }
         return null;
     }
@@ -97,7 +97,7 @@ public class C0126 extends ImageButton {
         super.setBackgroundDrawable(drawable);
         C0191 c0191 = this.f560;
         if (c0191 != null) {
-            c0191.m663();
+            c0191.m664();
         }
     }
 
@@ -106,7 +106,7 @@ public class C0126 extends ImageButton {
         super.setBackgroundResource(i);
         C0191 c0191 = this.f560;
         if (c0191 != null) {
-            c0191.m662(i);
+            c0191.m663(i);
         }
     }
 
@@ -115,7 +115,7 @@ public class C0126 extends ImageButton {
         super.setImageBitmap(bitmap);
         C0137 c0137 = this.f558;
         if (c0137 != null) {
-            c0137.m568();
+            c0137.m569();
         }
     }
 
@@ -127,7 +127,7 @@ public class C0126 extends ImageButton {
         }
         super.setImageDrawable(drawable);
         if (c0137 != null) {
-            c0137.m568();
+            c0137.m569();
             if (this.f559) {
                 return;
             }
@@ -149,15 +149,15 @@ public class C0126 extends ImageButton {
         C0137 c0137 = this.f558;
         ImageView imageView = (ImageView) c0137.f595;
         if (i != 0) {
-            Drawable drawableM6607 = AbstractC3054.m6607(imageView.getContext(), i);
-            if (drawableM6607 != null) {
-                AbstractC0216.m722(drawableM6607);
+            Drawable drawableM8312 = AbstractC3933.m8312(imageView.getContext(), i);
+            if (drawableM8312 != null) {
+                AbstractC0216.m723(drawableM8312);
             }
-            imageView.setImageDrawable(drawableM6607);
+            imageView.setImageDrawable(drawableM8312);
         } else {
             imageView.setImageDrawable(null);
         }
-        c0137.m568();
+        c0137.m569();
     }
 
     @Override // android.widget.ImageView
@@ -165,21 +165,21 @@ public class C0126 extends ImageButton {
         super.setImageURI(uri);
         C0137 c0137 = this.f558;
         if (c0137 != null) {
-            c0137.m568();
+            c0137.m569();
         }
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
         C0191 c0191 = this.f560;
         if (c0191 != null) {
-            c0191.m657(colorStateList);
+            c0191.m658(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
         C0191 c0191 = this.f560;
         if (c0191 != null) {
-            c0191.m660(mode);
+            c0191.m661(mode);
         }
     }
 
@@ -192,7 +192,7 @@ public class C0126 extends ImageButton {
             C0140 c0140 = (C0140) c0137.f594;
             c0140.f600 = colorStateList;
             c0140.f601 = true;
-            c0137.m568();
+            c0137.m569();
         }
     }
 
@@ -205,7 +205,7 @@ public class C0126 extends ImageButton {
             C0140 c0140 = (C0140) c0137.f594;
             c0140.f599 = mode;
             c0140.f602 = true;
-            c0137.m568();
+            c0137.m569();
         }
     }
 }

@@ -1,82 +1,81 @@
 package com.alibaba.fastjson2.reader;
 
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.C2942;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.C2943;
 import java.lang.reflect.Type;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.time.OffsetDateTime;
-import java.time.OffsetTime;
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
-import p278.AbstractC8363;
+import p278.AbstractC8364;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰哲世苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰哲世楪苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2701 extends AbstractC8363 implements InterfaceC2787 {
+public final class C2701 extends AbstractC8364 implements InterfaceC2788 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C2701 f8200 = new C2701(null, null);
+    public static final C2701 f8201 = new C2701(null, null);
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        C2942 c2942 = abstractC2898.f9199;
-        boolean zMo6135 = abstractC2898.mo6135();
-        boolean z = this.f23070;
-        if (zMo6135) {
-            long jMo6164 = abstractC2898.mo6164();
+    public final Object mo5463(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        C2943 c2943 = abstractC2899.f9201;
+        boolean zMo6181 = abstractC2899.mo6181();
+        boolean z = this.f23069;
+        if (zMo6181) {
+            long jMo6209 = abstractC2899.mo6209();
             if (z) {
-                jMo6164 *= 1000;
+                jMo6209 *= 1000;
             } else {
-                c2942.getClass();
+                c2943.getClass();
             }
-            Instant instantOfEpochMilli = Instant.ofEpochMilli(jMo6164);
-            ZoneId zoneIdM6351 = c2942.m6351();
-            return OffsetTime.of(LocalDateTime.ofInstant(instantOfEpochMilli, zoneIdM6351).toLocalTime(), zoneIdM6351.getRules().getOffset(instantOfEpochMilli));
+            Instant instantOfEpochMilli = Instant.ofEpochMilli(jMo6209);
+            ZoneId zoneIdM6409 = c2943.m6409();
+            return OffsetDateTime.of(LocalDateTime.ofInstant(instantOfEpochMilli, zoneIdM6409), zoneIdM6409.getRules().getOffset(instantOfEpochMilli));
         }
-        if (abstractC2898.mo6073()) {
+        if (abstractC2899.mo6119()) {
             return null;
         }
-        if (this.f23071 == null) {
-            return abstractC2898.mo6142();
+        if (this.f23070 == null || this.f23080 || this.f23067) {
+            return abstractC2899.mo6191();
         }
-        String strMo6139 = abstractC2898.mo6139();
-        ZoneId zoneIdM63512 = c2942.m6351();
-        if (this.f23069 || z) {
-            long j2 = Long.parseLong(strMo6139);
+        String strMo6184 = abstractC2899.mo6184();
+        ZoneId zoneIdM64092 = c2943.m6409();
+        if (this.f23068 || z) {
+            long j2 = Long.parseLong(strMo6184);
             if (z) {
                 j2 *= 1000;
             }
             Instant instantOfEpochMilli2 = Instant.ofEpochMilli(j2);
-            return OffsetDateTime.of(LocalDateTime.ofInstant(instantOfEpochMilli2, zoneIdM63512), zoneIdM63512.getRules().getOffset(instantOfEpochMilli2)).toOffsetTime();
+            return OffsetDateTime.of(LocalDateTime.ofInstant(instantOfEpochMilli2, zoneIdM64092), zoneIdM64092.getRules().getOffset(instantOfEpochMilli2));
         }
-        abstractC2898.m6061();
-        DateTimeFormatter dateTimeFormatterM13851 = m13851();
-        if (!this.f23077) {
-            LocalDateTime localDateTimeOf = LocalDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13851), LocalTime.MIN);
-            return OffsetDateTime.of(localDateTimeOf, zoneIdM63512.getRules().getOffset(localDateTimeOf)).toOffsetTime();
+        abstractC2899.m6107();
+        DateTimeFormatter dateTimeFormatterM13868 = m13868();
+        if (!this.f23076) {
+            LocalDateTime localDateTimeOf = LocalDateTime.of(LocalDate.parse(strMo6184, dateTimeFormatterM13868), LocalTime.MIN);
+            return OffsetDateTime.of(localDateTimeOf, zoneIdM64092.getRules().getOffset(localDateTimeOf));
         }
-        if (!this.f23067) {
-            return ZonedDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6139, dateTimeFormatterM13851), zoneIdM63512).toOffsetDateTime().toOffsetTime();
+        if (!this.f23066) {
+            return ZonedDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6184, dateTimeFormatterM13868), zoneIdM64092).toOffsetDateTime();
         }
-        LocalDateTime localDateTime = LocalDateTime.parse(strMo6139, dateTimeFormatterM13851);
-        return OffsetDateTime.of(localDateTime, zoneIdM63512.getRules().getOffset(localDateTime)).toOffsetTime();
+        LocalDateTime localDateTime = LocalDateTime.parse(strMo6184, dateTimeFormatterM13868);
+        return OffsetDateTime.of(localDateTime, zoneIdM64092.getRules().getOffset(localDateTime));
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Class mo5453() {
-        return OffsetTime.class;
+    public final Class mo5498() {
+        return OffsetDateTime.class;
     }
 
-    @Override // com.alibaba.fastjson2.reader.InterfaceC2787
+    @Override // com.alibaba.fastjson2.reader.InterfaceC2788
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final Object mo5422(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
-        return mo5418(abstractC2898, type, obj, j);
+    public final Object mo5467(AbstractC2899 abstractC2899, Type type, Object obj, long j) {
+        return mo5463(abstractC2899, type, obj, j);
     }
 }

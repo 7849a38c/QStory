@@ -25,9 +25,9 @@ import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import com.android.dx.util.IntList;
 import java.io.PrintStream;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BlockDumper extends BaseDumper {
     protected DirectClassFile classFile;
@@ -66,7 +66,7 @@ public class BlockDumper extends BaseDumper {
             sb.append(": ");
             sb.append(Hex.u2(start));
             sb.append("..");
-            parsed(bytes, start, 0, AbstractC2442.m4550(sb, end));
+            parsed(bytes, start, 0, AbstractC2442.m4560(sb, end));
             changeIndent(1);
             while (start < end) {
                 int instruction = code.parseInstruction(start, codeObserver);
@@ -79,7 +79,7 @@ public class BlockDumper extends BaseDumper {
                 parsed(bytes, end, 0, "returns");
             } else {
                 for (int i3 = 0; i3 < size2; i3++) {
-                    parsed(bytes, end, 0, AbstractC2442.m4550(new StringBuilder("next "), successors.get(i3)));
+                    parsed(bytes, end, 0, AbstractC2442.m4560(new StringBuilder("next "), successors.get(i3)));
                 }
             }
             ByteCatchList catches = byteBlock.getCatches();
@@ -213,7 +213,7 @@ public class BlockDumper extends BaseDumper {
             } else {
                 parsed(byteArray, i, 0, "\n");
             }
-            parsed(byteArray, i, 0, AbstractC6136.m11548("method ", str, " ", str2));
+            parsed(byteArray, i, 0, AbstractC6183.m11581("method ", str, " ", str2));
             this.suppressDump = true;
         }
     }

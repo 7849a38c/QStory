@@ -12,9 +12,9 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Stream;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class This implements Serializable, Runnable {
     transient Interpreter declaringInterpreter;
@@ -24,9 +24,9 @@ public final class This implements Serializable, Runnable {
     public static final Map<String, NameSpace> contextStore = new ConcurrentHashMap();
     private static final ThreadLocal<NameSpace> CONTEXT_NAMESPACE = new ThreadLocal<>();
     private static final ThreadLocal<Interpreter> CONTEXT_INTERPRETER = new ThreadLocal<>();
-    static final ThreadLocal<Map<String, Object[]>> CONTEXT_ARGS = ThreadLocal.withInitial(new C2631(1));
+    static final ThreadLocal<Map<String, Object[]>> CONTEXT_ARGS = ThreadLocal.withInitial(new C2632(1));
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class Handler implements InvocationHandler, Serializable {
         public Handler() {
         }
@@ -46,12 +46,12 @@ public final class This implements Serializable, Runnable {
 
         public Object invokeImpl(Object obj, Method method, Object[] objArr) {
             String name = method.getName();
-            BshMethod bshMethodM5405 = AbstractC2666.m5405(This.this.namespace, "equals", new Class[]{Object.class}, true);
-            if (name.equals("equals") && bshMethodM5405 == null) {
+            BshMethod bshMethodM5450 = AbstractC2667.m5450(This.this.namespace, "equals", new Class[]{Object.class}, true);
+            if (name.equals("equals") && bshMethodM5450 == null) {
                 return Boolean.valueOf(obj == objArr[0]);
             }
-            BshMethod bshMethodM54052 = AbstractC2666.m5405(This.this.namespace, "toString", new Class[0], true);
-            if (!name.equals("toString") || bshMethodM54052 != null) {
+            BshMethod bshMethodM54502 = AbstractC2667.m5450(This.this.namespace, "toString", new Class[0], true);
+            if (!name.equals("toString") || bshMethodM54502 != null) {
                 return Primitive.unwrap(This.this.invokeMethod(name, Primitive.wrap(objArr, method.getParameterTypes())));
             }
             Class<?>[] interfaces = obj.getClass().getInterfaces();
@@ -78,7 +78,7 @@ public final class This implements Serializable, Runnable {
 
     public static ConstructorArgs getConstructorArgs(Class<?> cls, This r17, Object[] objArr, int i) {
         if (r17 == null) {
-            C2632.m5297("Unititialized class: no static");
+            C2633.m5342("Unititialized class: no static");
             return null;
         }
         if (i == -1) {
@@ -103,7 +103,7 @@ public final class This implements Serializable, Runnable {
                 try {
                     nameSpace.setTypedVariable(parameterNames[i2], parameterTypes[i2], objArr[i2], (Modifiers) null);
                 } catch (UtilEvalError e) {
-                    C2632.m5293("err setting local cons arg:", e);
+                    C2633.m5338("err setting local cons arg:", e);
                     return null;
                 }
             }
@@ -115,34 +115,34 @@ public final class This implements Serializable, Runnable {
                 try {
                     constructorArgs = argsNode.getArguments(callStack, interpreter);
                 } catch (EvalError e2) {
-                    C2632.m5293("Error evaluating constructor args: ", e2);
+                    C2633.m5338("Error evaluating constructor args: ", e2);
                     return null;
                 }
             }
-            Class[] clsArrM5351 = AbstractC2661.m5351(constructorArgs);
+            Class[] clsArrM5396 = AbstractC2662.m5396(constructorArgs);
             Object[] objArrUnwrap = Primitive.unwrap(constructorArgs);
             if (altConstructor.equals("super")) {
-                int iM5395 = AbstractC2666.m5395(clsArrM5351, ((C2655) C2659.f7958.m13853(cls)).m5316(cls.getName()));
-                if (iM5395 != -1) {
-                    return new ConstructorArgs(iM5395, objArrUnwrap);
+                int iM5440 = AbstractC2667.m5440(clsArrM5396, ((C2656) C2660.f7960.m13870(cls)).m5361(cls.getName()));
+                if (iM5440 != -1) {
+                    return new ConstructorArgs(iM5440, objArrUnwrap);
                 }
-                C2632.m5297("can't find super constructor for args!");
+                C2633.m5342("can't find super constructor for args!");
                 return null;
             }
-            int iM5396 = AbstractC2666.m5396(clsArrM5351, Arrays.asList(delayedEvalBshMethodArr));
-            if (iM5396 == -1) {
-                C2632.m5297("can't find this constructor for args!");
+            int iM5441 = AbstractC2667.m5441(clsArrM5396, Arrays.asList(delayedEvalBshMethodArr));
+            if (iM5441 == -1) {
+                C2633.m5342("can't find this constructor for args!");
                 return null;
             }
-            int size = ((C2655) C2659.f7958.m13853(cls)).m5316(cls.getName()).size();
-            int i3 = iM5396 + size;
+            int size = ((C2656) C2660.f7960.m13870(cls)).m5361(cls.getName()).size();
+            int i3 = iM5441 + size;
             if (i3 != size + i) {
                 return new ConstructorArgs(i3, objArrUnwrap);
             }
-            C2632.m5297("Recursive constructor call.");
+            C2633.m5342("Recursive constructor call.");
             return null;
         } catch (Exception e3) {
-            C2632.m5293("Unable to get instance initializers: ", e3);
+            C2633.m5338("Unable to get instance initializers: ", e3);
             return null;
         }
     }
@@ -153,40 +153,40 @@ public final class This implements Serializable, Runnable {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static This initClassInstanceThis(Object obj, String str) {
-        This thisM5393 = AbstractC2666.m5393(obj, str);
-        if (thisM5393 != null) {
-            return thisM5393;
+        This thisM5438 = AbstractC2667.m5438(obj, str);
+        if (thisM5438 != null) {
+            return thisM5438;
         }
-        This thisM5411 = AbstractC2666.m5411(obj.getClass(), str);
-        NameSpace nameSpaceCopy = thisM5411.getNameSpace().copy();
+        This thisM5456 = AbstractC2667.m5456(obj.getClass(), str);
+        NameSpace nameSpaceCopy = thisM5456.getNameSpace().copy();
         ThreadLocal<NameSpace> threadLocal = CONTEXT_NAMESPACE;
         if (threadLocal.get() != null) {
             nameSpaceCopy.setParent(threadLocal.get());
         }
         ThreadLocal<Interpreter> threadLocal2 = CONTEXT_INTERPRETER;
-        This r2 = threadLocal2.get() != null ? nameSpaceCopy.getThis(threadLocal2.get()) : nameSpaceCopy.getThis(thisM5411.declaringInterpreter);
+        This r2 = threadLocal2.get() != null ? nameSpaceCopy.getThis(threadLocal2.get()) : nameSpaceCopy.getThis(thisM5456.declaringInterpreter);
         try {
-            AbstractC2666.m5414(obj, Keys.BSHTHIS + str).assign(r2, false);
+            AbstractC2667.m5459(obj, Keys.BSHTHIS + str).assign(r2, false);
             nameSpaceCopy.setClassInstance(obj);
             try {
-                BSHBlock bSHBlock = (BSHBlock) thisM5411.getNameSpace().getVariable(Keys.BSHINIT.toString());
+                BSHBlock bSHBlock = (BSHBlock) thisM5456.getNameSpace().getVariable(Keys.BSHINIT.toString());
                 try {
                     CallStack callStack = new CallStack(nameSpaceCopy);
                     Interpreter interpreter = r2.declaringInterpreter;
                     Boolean bool = Boolean.TRUE;
-                    bSHBlock.evalBlock(callStack, interpreter, bool, C2651.f7935);
-                    bSHBlock.evalBlock(new CallStack(nameSpaceCopy), r2.declaringInterpreter, bool, C2651.f7936);
+                    bSHBlock.evalBlock(callStack, interpreter, bool, C2652.f7937);
+                    bSHBlock.evalBlock(new CallStack(nameSpaceCopy), r2.declaringInterpreter, bool, C2652.f7938);
                     return r2;
                 } catch (Exception e) {
-                    C2632.m5293("Error in class instance This initialization: ", e);
+                    C2633.m5338("Error in class instance This initialization: ", e);
                     return null;
                 }
             } catch (Exception e2) {
-                C2632.m5293("unable to get instance initializer: ", e2);
+                C2633.m5338("unable to get instance initializer: ", e2);
                 return null;
             }
         } catch (Exception e3) {
-            C2632.m5293("Error in class gen setup: ", e3);
+            C2633.m5338("Error in class gen setup: ", e3);
             return null;
         }
     }
@@ -206,21 +206,21 @@ public final class This implements Serializable, Runnable {
                 arrayList.add(0, superclass.getSimpleName());
                 superclass = superclass.getSuperclass();
             }
-            arrayList.forEach(new C2663(generatedClass, i));
+            arrayList.forEach(new C2664(generatedClass, i));
             if (nameSpace.isEnum) {
                 ThreadLocal<Map<String, Object[]>> threadLocal = CONTEXT_ARGS;
                 if (threadLocal.get().containsKey(generatedClass.toString())) {
                     objArr = threadLocal.get().remove(generatedClass.toString());
                 }
             }
-            BshMethod method = nameSpace.getMethod(AbstractC2661.m5347(str), AbstractC2661.m5351(objArr), true);
+            BshMethod method = nameSpace.getMethod(AbstractC2662.m5392(str), AbstractC2662.m5396(objArr), true);
             if (objArr.length > 0 && method == null) {
-                throw new InterpreterError("Can't find constructor: " + AbstractC2628.m5289(str, AbstractC2661.m5351(objArr)));
+                throw new InterpreterError("Can't find constructor: " + AbstractC2629.m5334(str, AbstractC2662.m5396(objArr)));
             }
             if (method != null) {
                 method.invoke(objArr, thisInitClassInstanceThis.declaringInterpreter);
             }
-            for (Variable variable : AbstractC2666.m5403(AbstractC2666.m5399(generatedClass))) {
+            for (Variable variable : AbstractC2667.m5448(AbstractC2667.m5444(generatedClass))) {
                 variable.validateFinalIsSet(false);
             }
         } catch (Exception e) {
@@ -231,31 +231,31 @@ public final class This implements Serializable, Runnable {
             if (e instanceof InvocationTargetException) {
                 e = (Exception) e.getCause();
             }
-            C2632.m5293("Error in class instance initialization: ", e);
+            C2633.m5338("Error in class instance initialization: ", e);
         }
     }
 
     public static void initStatic(Class<?> cls) throws UtilEvalError {
         String simpleName = cls.getSimpleName();
         try {
-            This thisM5411 = AbstractC2666.m5411(cls, simpleName);
-            NameSpace nameSpace = thisM5411.getNameSpace();
-            Interpreter interpreter = thisM5411.declaringInterpreter;
+            This thisM5456 = AbstractC2667.m5456(cls, simpleName);
+            NameSpace nameSpace = thisM5456.getNameSpace();
+            Interpreter interpreter = thisM5456.declaringInterpreter;
             if (interpreter == null) {
                 throw new UtilEvalError("No namespace or interpreter for statitc This. Start interpreter for class not implemented yet.");
             }
             BSHBlock bSHBlock = (BSHBlock) nameSpace.getVariable(Keys.BSHINIT.toString());
             CallStack callStack = new CallStack(nameSpace);
             Boolean bool = Boolean.TRUE;
-            bSHBlock.evalBlock(callStack, interpreter, bool, C2651.f7937);
-            bSHBlock.evalBlock(callStack, interpreter, bool, C2651.f7938);
-            for (Variable variable : AbstractC2666.m5403(nameSpace)) {
+            bSHBlock.evalBlock(callStack, interpreter, bool, C2652.f7939);
+            bSHBlock.evalBlock(callStack, interpreter, bool, C2652.f7940);
+            for (Variable variable : AbstractC2667.m5448(nameSpace)) {
                 variable.validateFinalIsSet(true);
             }
         } catch (Exception e) {
-            StringBuilder sbM11550 = AbstractC6136.m11550("Exception in static init block <clinit> for class ", simpleName, ". With message: ");
-            sbM11550.append(e.getMessage());
-            throw new UtilEvalError(sbM11550.toString(), e);
+            StringBuilder sbM11585 = AbstractC6183.m11585("Exception in static init block <clinit> for class ", simpleName, ". With message: ");
+            sbM11585.append(e.getMessage());
+            throw new UtilEvalError(sbM11585.toString(), e);
         }
     }
 
@@ -286,7 +286,7 @@ public final class This implements Serializable, Runnable {
         }
     }
 
-    public Object cloneMethodImpl(InterfaceC2618 interfaceC2618, CallStack callStack, Object obj) throws EvalError {
+    public Object cloneMethodImpl(InterfaceC2619 interfaceC2619, CallStack callStack, Object obj) throws EvalError {
         NameSpace nameSpace = new NameSpace(this.namespace.getParent(), this.namespace.getName() + " clone");
         if (obj == null) {
             try {
@@ -296,25 +296,25 @@ public final class This implements Serializable, Runnable {
                 }
                 obj = cls.getConstructor(null).newInstance(null);
             } catch (UtilEvalError e) {
-                throw e.toEvalError("Unable to assign clone instance This: " + e.getMessage(), interfaceC2618, callStack);
+                throw e.toEvalError("Unable to assign clone instance This: " + e.getMessage(), interfaceC2619, callStack);
             } catch (IllegalAccessException e2) {
                 e = e2;
-                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2618, callStack);
+                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2619, callStack);
             } catch (IllegalArgumentException e3) {
                 e = e3;
-                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2618, callStack);
+                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2619, callStack);
             } catch (InstantiationException e4) {
                 e = e4;
-                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2618, callStack);
+                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2619, callStack);
             } catch (NoSuchMethodException e5) {
                 e = e5;
-                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2618, callStack);
+                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2619, callStack);
             } catch (SecurityException e6) {
                 e = e6;
-                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2618, callStack);
+                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2619, callStack);
             } catch (InvocationTargetException e7) {
                 e = e7;
-                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2618, callStack);
+                throw new EvalError("Unable to clone from This reference: " + e.getMessage(), interfaceC2619, callStack);
             }
         }
         nameSpace.setClassInstance(obj);
@@ -330,29 +330,29 @@ public final class This implements Serializable, Runnable {
         nameSpace2.isClass = true;
         nameSpace2.isMethod = true;
         for (BshMethod bshMethod : this.namespace.getMethods()) {
-            BshMethod bshMethodClone = bshMethod.m5074clone();
+            BshMethod bshMethodClone = bshMethod.m5119clone();
             bshMethodClone.declaringNameSpace = nameSpace2;
             nameSpace.setMethod(bshMethodClone);
         }
-        AbstractC2666.m5414(obj, Keys.BSHTHIS + nameSpace.classStatic.getSimpleName()).assign(nameSpace.getThis(this.declaringInterpreter));
+        AbstractC2667.m5459(obj, Keys.BSHTHIS + nameSpace.classStatic.getSimpleName()).assign(nameSpace.getThis(this.declaringInterpreter));
         return obj;
     }
 
     public Object[] enumValues() {
         Class<?> cls = getNameSpace().classStatic;
-        Object[] objArr = AbstractC2666.f8000;
-        return Stream.of((Object[]) cls.getFields()).filter(new C2643(cls, 1)).map(new C2640(14)).filter(new C2641(5)).toArray(new C2669(cls, 0));
+        Object[] objArr = AbstractC2667.f8002;
+        return Stream.of((Object[]) cls.getFields()).filter(new C2644(cls, 1)).map(new C2641(14)).filter(new C2642(5)).toArray(new C2670(cls, 0));
     }
 
     public Object getInterface(Class<?>[] clsArr) {
         if (this.interfaces == null) {
             this.interfaces = new HashMap();
         }
-        int iM4559 = 21;
+        int iM4569 = 21;
         for (Class<?> cls : clsArr) {
-            iM4559 = AbstractC2442.m4559(3, iM4559, cls);
+            iM4569 = AbstractC2442.m4569(3, iM4569, cls);
         }
-        Integer numValueOf = Integer.valueOf(iM4559);
+        Integer numValueOf = Integer.valueOf(iM4569);
         Object obj = this.interfaces.get(numValueOf);
         if (obj != null) {
             return obj;
@@ -366,9 +366,9 @@ public final class This implements Serializable, Runnable {
         return this.namespace;
     }
 
-    public Object invokeMethod(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2618 interfaceC2618, boolean z) throws EvalException {
+    public Object invokeMethod(String str, Object[] objArr, Interpreter interpreter, CallStack callStack, InterfaceC2619 interfaceC2619, boolean z) throws EvalException {
         if (objArr == null) {
-            objArr = AbstractC2666.f8000;
+            objArr = AbstractC2667.f8002;
         }
         Object[] objArr2 = objArr;
         if (interpreter == null) {
@@ -382,14 +382,14 @@ public final class This implements Serializable, Runnable {
             callStack = new CallStack(this.namespace);
         }
         CallStack callStack2 = callStack;
-        if (interfaceC2618 == null) {
-            interfaceC2618 = InterfaceC2618.f7849;
+        if (interfaceC2619 == null) {
+            interfaceC2619 = InterfaceC2619.f7851;
         }
-        InterfaceC2618 interfaceC26182 = interfaceC2618;
-        Class[] clsArrM5351 = AbstractC2661.m5351(objArr2);
-        BshMethod bshMethodM5405 = AbstractC2666.m5405(this.namespace, str, clsArrM5351, z);
-        if (bshMethodM5405 != null) {
-            return bshMethodM5405.invoke(objArr2, interpreter2, callStack2, interfaceC26182);
+        InterfaceC2619 interfaceC26192 = interfaceC2619;
+        Class[] clsArrM5396 = AbstractC2662.m5396(objArr2);
+        BshMethod bshMethodM5450 = AbstractC2667.m5450(this.namespace, str, clsArrM5396, z);
+        if (bshMethodM5450 != null) {
+            return bshMethodM5450.invoke(objArr2, interpreter2, callStack2, interfaceC26192);
         }
         if (str.equals("getClass") && objArr2.length == 0) {
             return This.class;
@@ -404,34 +404,34 @@ public final class This implements Serializable, Runnable {
             return this == objArr2[0] ? Boolean.TRUE : Boolean.FALSE;
         }
         if (str.equals("clone") && objArr2.length == 0) {
-            return cloneMethodImpl(interfaceC26182, callStack2);
+            return cloneMethodImpl(interfaceC26192, callStack2);
         }
         boolean[] zArr = new boolean[1];
-        Object objInvokeDefaultInvokeMethod = this.namespace.invokeDefaultInvokeMethod(str, objArr2, interpreter2, callStack2, interfaceC26182, zArr);
+        Object objInvokeDefaultInvokeMethod = this.namespace.invokeDefaultInvokeMethod(str, objArr2, interpreter2, callStack2, interfaceC26192, zArr);
         if (zArr[0]) {
             return objInvokeDefaultInvokeMethod;
         }
         try {
-            return this.namespace.invokeCommand(str, objArr2, interpreter2, callStack2, interfaceC26182, true);
+            return this.namespace.invokeCommand(str, objArr2, interpreter2, callStack2, interfaceC26192, true);
         } catch (EvalError e) {
-            throw new EvalException("Method " + AbstractC2628.m5289(str, clsArrM5351) + " not found in bsh scripted object: " + this.namespace.getName(), interfaceC26182, callStack2, e);
+            throw new EvalException("Method " + AbstractC2629.m5334(str, clsArrM5396) + " not found in bsh scripted object: " + this.namespace.getName(), interfaceC26192, callStack2, e);
         }
     }
 
     @Override // java.lang.Runnable
     public void run() {
         try {
-            invokeMethod("run", AbstractC2666.f8000);
+            invokeMethod("run", AbstractC2667.f8002);
         } catch (EvalError e) {
             this.declaringInterpreter.error("Exception in runnable:" + e);
         }
     }
 
     public String toString() {
-        BshMethod bshMethodM5405 = AbstractC2666.m5405(this.namespace, "toString", new Class[0], true);
-        if (bshMethodM5405 != null) {
+        BshMethod bshMethodM5450 = AbstractC2667.m5450(this.namespace, "toString", new Class[0], true);
+        if (bshMethodM5450 != null) {
             try {
-                return (String) bshMethodM5405.invoke(new Object[0], this.declaringInterpreter);
+                return (String) bshMethodM5450.invoke(new Object[0], this.declaringInterpreter);
             } catch (EvalError unused) {
             }
         }
@@ -440,7 +440,7 @@ public final class This implements Serializable, Runnable {
 
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
     /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Keys {
         public static final Keys BSHSTATIC = new AnonymousClass1();
         public static final Keys BSHTHIS = new AnonymousClass2();
@@ -471,7 +471,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$1, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum AnonymousClass1 extends Keys {
             public /* synthetic */ AnonymousClass1() {
                 this("BSHSTATIC", 0);
@@ -488,7 +488,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$2, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum AnonymousClass2 extends Keys {
             public /* synthetic */ AnonymousClass2() {
                 this("BSHTHIS", 1);
@@ -505,7 +505,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$3, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum AnonymousClass3 extends Keys {
             public /* synthetic */ AnonymousClass3() {
                 this("BSHSUPER", 2);
@@ -522,7 +522,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$4, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum AnonymousClass4 extends Keys {
             public /* synthetic */ AnonymousClass4() {
                 this("BSHINIT", 3);
@@ -539,7 +539,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$5, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum AnonymousClass5 extends Keys {
             public /* synthetic */ AnonymousClass5() {
                 this("BSHCONSTRUCTORS", 4);
@@ -556,7 +556,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$6, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum AnonymousClass6 extends Keys {
             public /* synthetic */ AnonymousClass6() {
                 this("BSHCLASSMODIFIERS", 5);
@@ -573,7 +573,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$7, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum AnonymousClass7 extends Keys {
             public /* synthetic */ AnonymousClass7() {
                 this("BSHEXTENSIONMETHODRECEIVER", 6);
@@ -590,7 +590,7 @@ public final class This implements Serializable, Runnable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ConstructorArgs {
         public static final ConstructorArgs DEFAULT = new ConstructorArgs();
         int arg;
@@ -656,7 +656,7 @@ public final class This implements Serializable, Runnable {
 
     public Object invokeMethod(String str, Object[] objArr, boolean z) throws EvalException {
         CallStack callStack = new CallStack(this.namespace);
-        InterfaceC2618 node = this.namespace.getNode();
+        InterfaceC2619 node = this.namespace.getNode();
         this.namespace.setNode(null);
         try {
             Object objInvokeMethod = invokeMethod(str, objArr, this.declaringInterpreter, callStack, node, z);
@@ -670,7 +670,7 @@ public final class This implements Serializable, Runnable {
         return invokeMethod(str, objArr, null, null, null, false);
     }
 
-    public Object cloneMethodImpl(InterfaceC2618 interfaceC2618, CallStack callStack) {
-        return cloneMethodImpl(interfaceC2618, callStack, null);
+    public Object cloneMethodImpl(InterfaceC2619 interfaceC2619, CallStack callStack) {
+        return cloneMethodImpl(interfaceC2619, callStack, null);
     }
 }

@@ -1,9 +1,9 @@
 package com.android.dx.util;
 
 import java.util.Arrays;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class FixedSizeList extends MutabilityControl implements ToHuman {
     private Object[] arr;
@@ -13,7 +13,7 @@ public class FixedSizeList extends MutabilityControl implements ToHuman {
         try {
             this.arr = new Object[i];
         } catch (NegativeArraySizeException unused) {
-            C5919.m11249("size < 0");
+            C5925.m11310("size < 0");
             throw null;
         }
     }

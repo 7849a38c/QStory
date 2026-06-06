@@ -2,7 +2,7 @@ package net.bytebuddy.implementation.bytecode.collection;
 
 import androidx.activity.AbstractC0053;
 import androidx.profileinstaller.AbstractC2442;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.Iterator;
 import java.util.List;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
@@ -15,7 +15,7 @@ import net.bytebuddy.implementation.bytecode.constant.IntegerConstant;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class ArrayFactory implements CollectionFactory {
@@ -25,11 +25,11 @@ public class ArrayFactory implements CollectionFactory {
     @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.IGNORE)
     private final StackManipulation.Size sizeDecrease;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface ArrayCreator extends StackManipulation {
         public static final StackManipulation.Size ARRAY_CREATION_SIZE_CHANGE = StackSize.ZERO.toDecreasingSize();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum ForPrimitiveType implements ArrayCreator {
             BOOLEAN(4, 84),
             BYTE(8, 84),
@@ -65,7 +65,7 @@ public class ArrayFactory implements CollectionFactory {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForReferenceType extends StackManipulation.AbstractBase implements ArrayCreator {
             private final String internalTypeName;
@@ -100,7 +100,7 @@ public class ArrayFactory implements CollectionFactory {
         int getStorageOpcode();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class ArrayStackManipulation implements StackManipulation {
         private final List<? extends StackManipulation> stackManipulations;
@@ -135,7 +135,7 @@ public class ArrayFactory implements CollectionFactory {
         }
 
         public int hashCode() {
-            return ArrayFactory.this.hashCode() + AbstractC0053.m159(this.stackManipulations, getClass().hashCode() * 31, 31);
+            return ArrayFactory.this.hashCode() + AbstractC0053.m160(this.stackManipulations, getClass().hashCode() * 31, 31);
         }
 
         @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -188,7 +188,7 @@ public class ArrayFactory implements CollectionFactory {
         if (typeDefinition.represents(Double.TYPE)) {
             return ArrayCreator.ForPrimitiveType.DOUBLE;
         }
-        C4210.m8614(typeDefinition, "Cannot create array of type ");
+        C4211.m8604(typeDefinition, "Cannot create array of type ");
         return null;
     }
 
@@ -209,7 +209,7 @@ public class ArrayFactory implements CollectionFactory {
     }
 
     public int hashCode() {
-        return this.arrayCreator.hashCode() + AbstractC2442.m4575(this.componentType, getClass().hashCode() * 31, 31);
+        return this.arrayCreator.hashCode() + AbstractC2442.m4585(this.componentType, getClass().hashCode() * 31, 31);
     }
 
     @Override // net.bytebuddy.implementation.bytecode.collection.CollectionFactory

@@ -1,48 +1,45 @@
 package org.apache.commons.lang3.time;
 
+import java.io.IOException;
+import java.util.Calendar;
 import java.util.Locale;
 import java.util.TimeZone;
-import org.apache.commons.lang3.AbstractC5692;
+import org.apache.commons.lang3.AbstractC5693;
 
-/* JADX INFO: renamed from: org.apache.commons.lang3.time.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: org.apache.commons.lang3.time.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5649 {
+public final class C5649 implements InterfaceC5653 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final String f15544;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Locale f15548;
+    public final String f15545;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int f15549;
+    public final int f15546;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final TimeZone f15550;
+    public final Locale f15547;
 
-    public C5649(TimeZone timeZone, boolean z, int i, Locale locale) {
-        this.f15550 = timeZone;
-        if (z) {
-            this.f15549 = Integer.MIN_VALUE | i;
-        } else {
-            this.f15549 = i;
-        }
-        int i2 = AbstractC5692.f15626;
-        this.f15548 = locale == null ? Locale.getDefault() : locale;
+    public C5649(int i, TimeZone timeZone, Locale locale) {
+        int i2 = AbstractC5693.f15626;
+        this.f15547 = locale != null ? locale : Locale.getDefault();
+        this.f15546 = i;
+        this.f15545 = FastDatePrinter.getTimeZoneDisplay(timeZone, false, i, locale);
+        this.f15544 = FastDatePrinter.getTimeZoneDisplay(timeZone, true, i, locale);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof C5649) {
-            C5649 c5649 = (C5649) obj;
-            if (this.f15550.equals(c5649.f15550) && this.f15549 == c5649.f15549 && this.f15548.equals(c5649.f15548)) {
-                return true;
-            }
-        }
-        return false;
+    @Override // org.apache.commons.lang3.time.InterfaceC5653
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void mo11042(Calendar calendar, Appendable appendable) throws IOException {
+        appendable.append(FastDatePrinter.getTimeZoneDisplay(calendar.getTimeZone(), calendar.get(16) != 0, this.f15546, this.f15547));
     }
 
-    public final int hashCode() {
-        return this.f15550.hashCode() + ((this.f15548.hashCode() + (this.f15549 * 31)) * 31);
+    @Override // org.apache.commons.lang3.time.InterfaceC5653
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final int mo11043() {
+        return Math.max(this.f15545.length(), this.f15544.length());
     }
 }

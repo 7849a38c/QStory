@@ -1,114 +1,222 @@
 package p007;
 
-import android.graphics.drawable.GradientDrawable;
-import android.view.View;
-import com.alibaba.fastjson2.AbstractC2904;
-import com.bumptech.glide.AbstractC3056;
-import com.davemorrissey.labs.subscaleview.R;
+import android.util.StateSet;
+import java.io.Serializable;
 import java.util.ArrayList;
-import java.util.Arrays;
-import kotlin.collections.AbstractC4343;
-import kotlin.jvm.internal.AbstractC4394;
-import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
-import lin.xposed.hook.view.main.itemview.info.ItemUiInfo;
-import lin.xposed.hook.view.main.itemview.info.ItemUiInfoGroupWrapper;
-import p217.AbstractC7964;
-import top.suzhelan.qstory.hook.item.C5919;
+import java.util.Iterator;
+import kotlin.collections.AbstractC4345;
+import kotlin.text.AbstractC5144;
+import net.bytebuddy.jar.asm.signature.SignatureVisitor;
+import p003.AbstractC6089;
+import p034.AbstractC6347;
+import p305.C8617;
+import p305.C8640;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世兰子哲苏楪.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6148 extends AbstractC7964 {
+public final class C6148 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final ArrayList f16765 = new ArrayList();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public Object f16870;
 
-    public C6148() {
-        this.f22041.put(1, new C6129(this, 0));
-        this.f22041.put(2, new C6129(this, 1));
-        this.f22041.put(3, new C6129(this, 2));
-        this.f22041.put(4, new C6129(this, 3));
-        this.f22042 = new C5919(24);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public Serializable f16871;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public Serializable f16872;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public Object f16873;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public int f16874;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f16875;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public Object f16876;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public Object f16877;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public Object f16878;
+
+    public C6148(int i) {
+        this.f16875 = i;
+        switch (i) {
+            case 1:
+                break;
+            default:
+                this.f16872 = "";
+                this.f16871 = "";
+                this.f16874 = -1;
+                this.f16876 = AbstractC6347.m11916("");
+                break;
+        }
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public static final void m11560(C6148 c6148, View view, int i, Object obj) {
-        boolean z;
-        GradientDrawable gradientDrawable;
-        int iM6267 = AbstractC2904.m6267(c6148.m13431(), 20.0f);
-        float[] fArr = {0.0f, 0.0f, 0.0f, 0.0f};
-        if (obj instanceof ItemUiInfoGroupWrapper) {
-            float f = iM6267;
-            fArr[0] = f;
-            fArr[1] = f;
-            z = true;
-        } else {
-            if ((obj instanceof ItemUiInfo) && i != 0) {
-                Object objM8831 = AbstractC4343.m8831(i - 1, c6148.f22045);
-                if (objM8831 instanceof ItemUiInfo) {
-                    ItemUiInfo itemUiInfo = (ItemUiInfo) objM8831;
-                    String groupPath = itemUiInfo.getGroupPath();
-                    String groupPath2 = itemUiInfo.getGroupPath();
-                    if (groupPath2 != null && !groupPath2.equals(groupPath)) {
-                        float f2 = iM6267;
-                        fArr[0] = f2;
-                        fArr[1] = f2;
-                    }
-                }
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public static ArrayList m11531(String str) {
+        ArrayList arrayList = new ArrayList();
+        int i = 0;
+        while (i <= str.length()) {
+            int iM10171 = AbstractC5144.m10171(str, '&', i, 4);
+            if (iM10171 == -1) {
+                iM10171 = str.length();
             }
-            z = false;
+            int iM101712 = AbstractC5144.m10171(str, SignatureVisitor.INSTANCEOF, i, 4);
+            if (iM101712 == -1 || iM101712 > iM10171) {
+                arrayList.add(str.substring(i, iM10171));
+                arrayList.add(null);
+            } else {
+                arrayList.add(str.substring(i, iM101712));
+                arrayList.add(str.substring(iM101712 + 1, iM10171));
+            }
+            i = iM10171 + 1;
         }
-        if (i == 0) {
-            float f3 = iM6267;
-            fArr[0] = f3;
-            fArr[1] = f3;
-        } else if ((obj instanceof OtherViewItemInfo) && !(AbstractC4343.m8831(i - 1, c6148.f22045) instanceof OtherViewItemInfo)) {
-            float f4 = iM6267;
-            fArr[0] = f4;
-            fArr[1] = f4;
+        return arrayList;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:38:0x00ab  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public java.lang.String toString() {
+        /*
+            Method dump skipped, instruction units count: 318
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p007.C6148.toString():java.lang.String");
+    }
+
+    /* JADX WARN: Type inference failed for: r0v2, types: [java.io.Serializable, 飘花落叶言楪苏兰世子哲.飘花落叶言子楪哲苏兰世[]] */
+    /* JADX WARN: Type inference failed for: r1v0, types: [int[][], java.io.Serializable] */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public void m11532() {
+        this.f16873 = new C8640();
+        this.f16872 = new int[10][];
+        this.f16871 = new C8640[10];
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public int m11533() {
+        int i = this.f16874;
+        if (i != -1) {
+            return i;
         }
-        boolean z2 = i == c6148.f22045.size() - 1;
-        int i2 = i + 1;
-        boolean z3 = AbstractC4343.m8831(i2, c6148.f22045) instanceof ItemUiInfoGroupWrapper;
-        boolean z4 = (AbstractC4343.m8831(i2, c6148.f22045) instanceof OtherViewItemInfo) && !(obj instanceof OtherViewItemInfo);
-        if (z2 || z3 || z4) {
-            float f5 = iM6267;
-            fArr[2] = f5;
-            fArr[3] = f5;
+        String str = (String) this.f16873;
+        str.getClass();
+        if (str.equals("http")) {
+            return 80;
         }
-        int color = z ? view.getContext().getColor(R.color.itemGroup_themeColors) : view.getContext().getColor(R.color.item_color);
-        StringBuilder sb = new StringBuilder();
-        String string = Arrays.toString(fArr);
-        AbstractC3056.m6668(-3937690351373125031L);
-        string.getClass();
-        sb.append(string);
-        sb.append('_');
-        sb.append(color);
-        String string2 = sb.toString();
-        Object tag = view.getTag();
-        C6144 c6144 = tag instanceof C6144 ? (C6144) tag : null;
-        if (c6144 != null && AbstractC4394.m8917(c6144.f16750, string2)) {
-            view.setBackground(c6144.f16754);
-            return;
+        return str.equals("https") ? 443 : -1;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public C8617 m11534() {
+        if (this.f16874 == 0) {
+            return null;
         }
-        view.getContext().getColor(R.color.white);
-        try {
-            gradientDrawable = new GradientDrawable();
-            gradientDrawable.setShape(0);
-            gradientDrawable.setColor(color);
-            float f6 = fArr[0];
-            float f7 = fArr[1];
-            float f8 = fArr[2];
-            float f9 = fArr[3];
-            gradientDrawable.setCornerRadii(new float[]{f6, f6, f7, f7, f8, f8, f9, f9});
-        } catch (Exception unused) {
-            gradientDrawable = new GradientDrawable();
+        return new C8617(this);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public C6149 m11535() {
+        ArrayList arrayList;
+        String str = (String) this.f16873;
+        if (str == null) {
+            C5925.m11311("scheme == null");
+            return null;
         }
-        view.setBackground(gradientDrawable);
-        if (c6144 != null) {
-            c6144.f16754 = gradientDrawable;
-            c6144.f16750 = string2;
-            view.setTag(c6144);
+        String strM11445 = AbstractC6089.m11445(0, 0, (String) this.f16872, 7);
+        String strM114452 = AbstractC6089.m11445(0, 0, (String) this.f16871, 7);
+        String str2 = (String) this.f16870;
+        if (str2 == null) {
+            C5925.m11311("host == null");
+            return null;
         }
+        int iM11533 = m11533();
+        ArrayList arrayList2 = (ArrayList) this.f16876;
+        ArrayList arrayList3 = new ArrayList(AbstractC4345.m8822(arrayList2, 10));
+        Iterator it = arrayList2.iterator();
+        while (it.hasNext()) {
+            arrayList3.add(AbstractC6089.m11445(0, 0, (String) it.next(), 7));
+        }
+        ArrayList<String> arrayList4 = (ArrayList) this.f16878;
+        if (arrayList4 != null) {
+            ArrayList arrayList5 = new ArrayList(AbstractC4345.m8822(arrayList4, 10));
+            for (String str3 : arrayList4) {
+                arrayList5.add(str3 != null ? AbstractC6089.m11445(0, 0, str3, 3) : null);
+            }
+            arrayList = arrayList5;
+        } else {
+            arrayList = null;
+        }
+        String str4 = (String) this.f16877;
+        return new C6149(str, strM11445, strM114452, str2, iM11533, arrayList3, arrayList, str4 != null ? AbstractC6089.m11445(0, 0, str4, 7) : null, toString());
+    }
+
+    /* JADX WARN: Type inference failed for: r1v4, types: [java.io.Serializable, java.lang.Object, 飘花落叶言楪苏兰世子哲.飘花落叶言子楪哲苏兰世[]] */
+    /* JADX WARN: Type inference failed for: r3v0, types: [int[][], java.io.Serializable, java.lang.Object] */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public void m11536(int[] iArr, C8640 c8640) {
+        int i = this.f16874;
+        if (i == 0 || iArr.length == 0) {
+            this.f16873 = c8640;
+        }
+        int[][] iArr2 = (int[][]) this.f16872;
+        if (i >= iArr2.length) {
+            int i2 = i + 10;
+            ?? r3 = new int[i2][];
+            System.arraycopy(iArr2, 0, r3, 0, i);
+            this.f16872 = r3;
+            ?? r1 = new C8640[i2];
+            System.arraycopy((C8640[]) this.f16871, 0, r1, 0, i);
+            this.f16871 = r1;
+        }
+        int[][] iArr3 = (int[][]) this.f16872;
+        int i3 = this.f16874;
+        iArr3[i3] = iArr;
+        ((C8640[]) this.f16871)[i3] = c8640;
+        this.f16874 = i3 + 1;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public void m11537(String str, String str2) {
+        str.getClass();
+        if (((ArrayList) this.f16878) == null) {
+            this.f16878 = new ArrayList();
+        }
+        ArrayList arrayList = (ArrayList) this.f16878;
+        arrayList.getClass();
+        arrayList.add(AbstractC6089.m11448(0, 0, str, " !\"#$&'(),/:;<=>?@[]\\^`{|}~", 91));
+        ArrayList arrayList2 = (ArrayList) this.f16878;
+        arrayList2.getClass();
+        arrayList2.add(str2 != null ? AbstractC6089.m11448(0, 0, str2, " !\"#$&'(),/:;<=>?@[]\\^`{|}~", 91) : null);
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:4:0x002c  */
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public void m11538(p007.C6149 r18, java.lang.String r19) {
+        /*
+            Method dump skipped, instruction units count: 909
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p007.C6148.m11538(飘花落叶言世兰子哲苏楪.飘花落叶言子楪哲兰苏世, java.lang.String):void");
+    }
+
+    public C6148(C8640 c8640) {
+        this.f16875 = 1;
+        m11532();
+        m11536(StateSet.WILD_CARD, c8640);
     }
 }

@@ -9,83 +9,83 @@ import androidx.compose.runtime.AbstractC1347;
 import androidx.compose.ui.text.AbstractC2048;
 import androidx.compose.ui.text.C2035;
 import androidx.compose.ui.text.input.InterfaceC2022;
-import p108.C7314;
-import p108.InterfaceC7316;
-import p112.C7328;
+import p108.C7315;
+import p108.InterfaceC7317;
+import p112.C7329;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0884 implements InterfaceC1013 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ C0882 f2510;
+    public final /* synthetic */ C0882 f2511;
 
     public C0884(C0882 c0882) {
-        this.f2510 = c0882;
+        this.f2511 = c0882;
     }
 
     @Override // androidx.compose.foundation.text.InterfaceC1013
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final void mo1734(long j) {
-        C0963 c0963M1855;
-        InterfaceC7316 interfaceC7316;
-        C0882 c0882 = this.f2510;
-        c0882.f2498 = C7328.m12498(c0882.f2498, j);
-        C0943 c0943 = c0882.f2486;
-        if (c0943 == null || (c0963M1855 = c0943.m1855()) == null) {
+    public final void mo1744(long j) {
+        C0963 c0963M1865;
+        InterfaceC7317 interfaceC7317;
+        C0882 c0882 = this.f2511;
+        c0882.f2499 = C7329.m12525(c0882.f2499, j);
+        C0943 c0943 = c0882.f2487;
+        if (c0943 == null || (c0963M1865 = c0943.m1865()) == null) {
             return;
         }
-        ((AbstractC1347) c0882.f2491).setValue(new C7328(C7328.m12498(c0882.f2500, c0882.f2498)));
-        InterfaceC2022 interfaceC2022 = c0882.f2488;
-        C7328 c7328M1759 = c0882.m1759();
-        c7328M1759.getClass();
-        int iM1868 = c0963M1855.m1868(c7328M1759.f19546, true);
-        interfaceC2022.mo1873(iM1868);
-        long jM3760 = AbstractC2048.m3760(iM1868, iM1868);
-        if (C2035.m3743(jM3760, c0882.m1749().f5945)) {
+        ((AbstractC1347) c0882.f2492).setValue(new C7329(C7329.m12525(c0882.f2501, c0882.f2499)));
+        InterfaceC2022 interfaceC2022 = c0882.f2489;
+        C7329 c7329M1769 = c0882.m1769();
+        c7329M1769.getClass();
+        int iM1878 = c0963M1865.m1878(c7329M1769.f19541, true);
+        interfaceC2022.mo1883(iM1878);
+        long jM3770 = AbstractC2048.m3770(iM1878, iM1878);
+        if (C2035.m3753(jM3770, c0882.m1759().f5946)) {
             return;
         }
-        C0943 c09432 = c0882.f2486;
-        if ((c09432 == null || ((Boolean) ((AbstractC1347) c09432.f2678).getValue()).booleanValue()) && (interfaceC7316 = c0882.f2504) != null) {
-            ((C7314) interfaceC7316).m12482(9);
+        C0943 c09432 = c0882.f2487;
+        if ((c09432 == null || ((Boolean) ((AbstractC1347) c09432.f2679).getValue()).booleanValue()) && (interfaceC7317 = c0882.f2505) != null) {
+            ((C7315) interfaceC7317).m12509(9);
         }
-        c0882.f2487.invoke(C0882.m1742(c0882.m1749().f5946, jM3760));
-        c0882.f2492 = new C2035(jM3760);
+        c0882.f2488.invoke(C0882.m1752(c0882.m1759().f5947, jM3770));
+        c0882.f2493 = new C2035(jM3770);
     }
 
     @Override // androidx.compose.foundation.text.InterfaceC1013
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo1736() {
-        C0882 c0882 = this.f2510;
-        ((AbstractC1347) c0882.f2499).setValue(null);
-        ((AbstractC1347) c0882.f2491).setValue(null);
+    public final void mo1746() {
+        C0882 c0882 = this.f2511;
+        ((AbstractC1347) c0882.f2500).setValue(null);
+        ((AbstractC1347) c0882.f2492).setValue(null);
     }
 
     @Override // androidx.compose.foundation.text.InterfaceC1013
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo1737(long j, C0276 c0276) {
-        C0963 c0963M1855;
-        C0882 c0882 = this.f2510;
-        long jM1810 = AbstractC0904.m1810(c0882.m1758(true));
-        C0943 c0943 = c0882.f2486;
-        if (c0943 == null || (c0963M1855 = c0943.m1855()) == null) {
+    public final void mo1747(long j, C0276 c0276) {
+        C0963 c0963M1865;
+        C0882 c0882 = this.f2511;
+        long jM1820 = AbstractC0904.m1820(c0882.m1768(true));
+        C0943 c0943 = c0882.f2487;
+        if (c0943 == null || (c0963M1865 = c0943.m1865()) == null) {
             return;
         }
-        long jM1865 = c0963M1855.m1865(jM1810);
-        c0882.f2500 = jM1865;
-        ((AbstractC1347) c0882.f2491).setValue(new C7328(jM1865));
-        c0882.f2498 = 0L;
-        ((AbstractC1347) c0882.f2499).setValue(Handle.Cursor);
-        c0882.m1743(false);
+        long jM1875 = c0963M1865.m1875(jM1820);
+        c0882.f2501 = jM1875;
+        ((AbstractC1347) c0882.f2492).setValue(new C7329(jM1875));
+        c0882.f2499 = 0L;
+        ((AbstractC1347) c0882.f2500).setValue(Handle.Cursor);
+        c0882.m1753(false);
     }
 
     @Override // androidx.compose.foundation.text.InterfaceC1013
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo1738() {
-        C0882 c0882 = this.f2510;
-        ((AbstractC1347) c0882.f2499).setValue(null);
-        ((AbstractC1347) c0882.f2491).setValue(null);
+    public final void mo1748() {
+        C0882 c0882 = this.f2511;
+        ((AbstractC1347) c0882.f2500).setValue(null);
+        ((AbstractC1347) c0882.f2492).setValue(null);
     }
 
     @Override // androidx.compose.foundation.text.InterfaceC1013
@@ -94,6 +94,6 @@ public final class C0884 implements InterfaceC1013 {
 
     @Override // androidx.compose.foundation.text.InterfaceC1013
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo1735() {
+    public final void mo1745() {
     }
 }

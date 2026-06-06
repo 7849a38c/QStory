@@ -2,32 +2,32 @@ package androidx.core.view;
 
 import android.view.View;
 import android.view.ViewTreeObserver;
-import bsh.C2632;
+import bsh.C2633;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewTreeObserverOnPreDrawListenerC2203 implements ViewTreeObserver.OnPreDrawListener, View.OnAttachStateChangeListener {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public ViewTreeObserver f6482;
+    public ViewTreeObserver f6483;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final Runnable f6483;
+    public final Runnable f6484;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final View f6484;
+    public final View f6485;
 
     public ViewTreeObserverOnPreDrawListenerC2203(View view, Runnable runnable) {
-        this.f6484 = view;
-        this.f6482 = view.getViewTreeObserver();
-        this.f6483 = runnable;
+        this.f6485 = view;
+        this.f6483 = view.getViewTreeObserver();
+        this.f6484 = runnable;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m4000(View view, Runnable runnable) {
+    public static void m4010(View view, Runnable runnable) {
         if (view == null) {
-            C2632.m5298("view == null");
+            C2633.m5343("view == null");
             return;
         }
         ViewTreeObserverOnPreDrawListenerC2203 viewTreeObserverOnPreDrawListenerC2203 = new ViewTreeObserverOnPreDrawListenerC2203(view, runnable);
@@ -37,29 +37,29 @@ public final class ViewTreeObserverOnPreDrawListenerC2203 implements ViewTreeObs
 
     @Override // android.view.ViewTreeObserver.OnPreDrawListener
     public final boolean onPreDraw() {
-        boolean zIsAlive = this.f6482.isAlive();
-        View view = this.f6484;
+        boolean zIsAlive = this.f6483.isAlive();
+        View view = this.f6485;
         if (zIsAlive) {
-            this.f6482.removeOnPreDrawListener(this);
+            this.f6483.removeOnPreDrawListener(this);
         } else {
             view.getViewTreeObserver().removeOnPreDrawListener(this);
         }
         view.removeOnAttachStateChangeListener(this);
-        this.f6483.run();
+        this.f6484.run();
         return true;
     }
 
     @Override // android.view.View.OnAttachStateChangeListener
     public final void onViewAttachedToWindow(View view) {
-        this.f6482 = view.getViewTreeObserver();
+        this.f6483 = view.getViewTreeObserver();
     }
 
     @Override // android.view.View.OnAttachStateChangeListener
     public final void onViewDetachedFromWindow(View view) {
-        boolean zIsAlive = this.f6482.isAlive();
-        View view2 = this.f6484;
+        boolean zIsAlive = this.f6483.isAlive();
+        View view2 = this.f6485;
         if (zIsAlive) {
-            this.f6482.removeOnPreDrawListener(this);
+            this.f6483.removeOnPreDrawListener(this);
         } else {
             view2.getViewTreeObserver().removeOnPreDrawListener(this);
         }

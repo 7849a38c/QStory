@@ -1,9 +1,9 @@
 package com.android.dx.io.instructions;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.io.EOFException;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ShortArrayCodeInput extends BaseCodeCursor implements CodeInput {
     private final short[] array;
@@ -12,7 +12,7 @@ public final class ShortArrayCodeInput extends BaseCodeCursor implements CodeInp
         if (sArr != null) {
             this.array = sArr;
         } else {
-            C2632.m5298("array == null");
+            C2633.m5343("array == null");
             throw null;
         }
     }

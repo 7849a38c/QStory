@@ -16,9 +16,9 @@ import net.bytebuddy.description.type.PackageDescription;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class JavaModule implements NamedElement.WithOptionalName, AnnotationSource {
     private static final boolean ACCESS_CONTROLLER;
@@ -29,7 +29,7 @@ public class JavaModule implements NamedElement.WithOptionalName, AnnotationSour
     public static final JavaModule UNSUPPORTED;
     private final AnnotatedElement module;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @JavaDispatcher.Proxied("java.lang.Module")
     public interface Module {
         @JavaDispatcher.Proxied("canRead")
@@ -63,7 +63,7 @@ public class JavaModule implements NamedElement.WithOptionalName, AnnotationSour
         boolean isOpen(Object obj, String str, @JavaDispatcher.Proxied("java.lang.Module") Object obj2);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @JavaDispatcher.Proxied("java.lang.Class")
     public interface Resolver {
         @JavaDispatcher.Defaults
@@ -105,7 +105,7 @@ public class JavaModule implements NamedElement.WithOptionalName, AnnotationSour
         if (MODULE.isInstance(obj)) {
             return new JavaModule((AnnotatedElement) obj);
         }
-        C5919.m11249(AbstractC0053.m153(obj, "Not a Java module: "));
+        C5925.m11310(AbstractC0053.m153(obj, "Not a Java module: "));
         return null;
     }
 

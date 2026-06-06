@@ -24,14 +24,14 @@ import androidx.collection.C0263;
 import androidx.core.os.C2178;
 import androidx.fragment.app.FragmentActivity;
 import java.util.ArrayList;
-import p162.AbstractC7652;
-import p162.C7657;
-import p192.AbstractC7809;
-import p192.C7816;
-import p192.InterfaceC7810;
-import top.suzhelan.qstory.hook.item.C5919;
+import p162.AbstractC7653;
+import p162.C7658;
+import p192.AbstractC7810;
+import p192.C7817;
+import p192.InterfaceC7811;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AppCompatActivity extends FragmentActivity implements InterfaceC0096 {
     private static final String DELEGATE_TAG = "androidx:appcompat";
@@ -43,7 +43,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     }
 
     private void initDelegate() {
-        getSavedStateRegistry().m12732(DELEGATE_TAG, new C0105(this));
+        getSavedStateRegistry().m12761(DELEGATE_TAG, new C0105(this));
         addOnContextAvailableListener(new C0097(this));
     }
 
@@ -55,9 +55,9 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     public void addContentView(View view, ViewGroup.LayoutParams layoutParams) {
         initializeViewTreeOwners();
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
-        layoutInflaterFactory2C0068.m233();
+        layoutInflaterFactory2C0068.m234();
         ((ViewGroup) layoutInflaterFactory2C0068.f160.findViewById(R.id.content)).addView(view, layoutParams);
-        layoutInflaterFactory2C0068.f167.m320(layoutInflaterFactory2C0068.f168.getCallback());
+        layoutInflaterFactory2C0068.f167.m321(layoutInflaterFactory2C0068.f168.getCallback());
     }
 
     /* JADX WARN: Removed duplicated region for block: B:165:0x0211 A[EXC_TOP_SPLITTER, SYNTHETIC] */
@@ -81,7 +81,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     public void closeOptionsMenu() {
         AbstractC0088 supportActionBar = getSupportActionBar();
         if (getWindow().hasFeature(0)) {
-            if (supportActionBar == null || !supportActionBar.mo172()) {
+            if (supportActionBar == null || !supportActionBar.mo173()) {
                 super.closeOptionsMenu();
             }
         }
@@ -91,7 +91,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     public boolean dispatchKeyEvent(KeyEvent keyEvent) {
         int keyCode = keyEvent.getKeyCode();
         AbstractC0088 supportActionBar = getSupportActionBar();
-        if (keyCode == 82 && supportActionBar != null && supportActionBar.mo181(keyEvent)) {
+        if (keyCode == 82 && supportActionBar != null && supportActionBar.mo182(keyEvent)) {
             return true;
         }
         return super.dispatchKeyEvent(keyEvent);
@@ -100,7 +100,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     @Override // android.app.Activity
     public <T extends View> T findViewById(int i) {
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
-        layoutInflaterFactory2C0068.m233();
+        layoutInflaterFactory2C0068.m234();
         return (T) layoutInflaterFactory2C0068.f168.findViewById(i);
     }
 
@@ -121,9 +121,9 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     public MenuInflater getMenuInflater() {
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
         if (layoutInflaterFactory2C0068.f176 == null) {
-            layoutInflaterFactory2C0068.m216();
+            layoutInflaterFactory2C0068.m217();
             AbstractC0088 abstractC0088 = layoutInflaterFactory2C0068.f165;
-            layoutInflaterFactory2C0068.f176 = new C7816(abstractC0088 != null ? abstractC0088.mo168() : layoutInflaterFactory2C0068.f169);
+            layoutInflaterFactory2C0068.f176 = new C7817(abstractC0088 != null ? abstractC0088.mo169() : layoutInflaterFactory2C0068.f169);
         }
         return layoutInflaterFactory2C0068.f176;
     }
@@ -139,17 +139,17 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
 
     public AbstractC0088 getSupportActionBar() {
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
-        layoutInflaterFactory2C0068.m216();
+        layoutInflaterFactory2C0068.m217();
         return layoutInflaterFactory2C0068.f165;
     }
 
     public Intent getSupportParentActivityIntent() {
-        return AbstractC7652.m12889(this);
+        return AbstractC7653.m12918(this);
     }
 
     @Override // android.app.Activity
     public void invalidateOptionsMenu() {
-        getDelegate().mo228();
+        getDelegate().mo229();
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity, android.content.ComponentCallbacks
@@ -157,25 +157,25 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
         super.onConfigurationChanged(configuration);
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
         if (layoutInflaterFactory2C0068.f153 && layoutInflaterFactory2C0068.f159) {
-            layoutInflaterFactory2C0068.m216();
+            layoutInflaterFactory2C0068.m217();
             AbstractC0088 abstractC0088 = layoutInflaterFactory2C0068.f165;
             if (abstractC0088 != null) {
-                abstractC0088.mo177();
+                abstractC0088.mo178();
             }
         }
-        C0130 c0130M539 = C0130.m539();
+        C0130 c0130M540 = C0130.m540();
         Context context = layoutInflaterFactory2C0068.f169;
-        synchronized (c0130M539) {
-            C0171 c0171 = c0130M539.f572;
+        synchronized (c0130M540) {
+            C0171 c0171 = c0130M540.f572;
             synchronized (c0171) {
                 C0263 c0263 = (C0263) c0171.f685.get(context);
                 if (c0263 != null) {
-                    c0263.m826();
+                    c0263.m827();
                 }
             }
         }
         layoutInflaterFactory2C0068.f180 = new Configuration(layoutInflaterFactory2C0068.f169.getResources().getConfiguration());
-        layoutInflaterFactory2C0068.m237(false, false);
+        layoutInflaterFactory2C0068.m238(false, false);
         if (this.mResources != null) {
             this.mResources.updateConfiguration(super.getResources().getConfiguration(), super.getResources().getDisplayMetrics());
         }
@@ -186,12 +186,12 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
         onSupportContentChanged();
     }
 
-    public void onCreateSupportNavigateUpTaskStack(C7657 c7657) {
-        ArrayList arrayList = c7657.f20793;
-        AppCompatActivity appCompatActivity = c7657.f20792;
+    public void onCreateSupportNavigateUpTaskStack(C7658 c7658) {
+        ArrayList arrayList = c7658.f20788;
+        AppCompatActivity appCompatActivity = c7658.f20787;
         Intent supportParentActivityIntent = getSupportParentActivityIntent();
         if (supportParentActivityIntent == null) {
-            supportParentActivityIntent = AbstractC7652.m12889(this);
+            supportParentActivityIntent = AbstractC7653.m12918(this);
         }
         if (supportParentActivityIntent != null) {
             ComponentName component = supportParentActivityIntent.getComponent();
@@ -200,8 +200,8 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
             }
             int size = arrayList.size();
             try {
-                for (Intent intentM12888 = AbstractC7652.m12888(appCompatActivity, component); intentM12888 != null; intentM12888 = AbstractC7652.m12888(appCompatActivity, intentM12888.getComponent())) {
-                    arrayList.add(size, intentM12888);
+                for (Intent intentM12917 = AbstractC7653.m12917(appCompatActivity, component); intentM12917 != null; intentM12917 = AbstractC7653.m12917(appCompatActivity, intentM12917.getComponent())) {
+                    arrayList.add(size, intentM12917);
                 }
                 arrayList.add(supportParentActivityIntent);
             } catch (PackageManager.NameNotFoundException e) {
@@ -214,7 +214,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     public void onDestroy() {
         super.onDestroy();
-        getDelegate().mo226();
+        getDelegate().mo227();
     }
 
     @Override // android.app.Activity, android.view.KeyEvent.Callback
@@ -231,7 +231,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
             return true;
         }
         AbstractC0088 supportActionBar = getSupportActionBar();
-        if (menuItem.getItemId() != 16908332 || supportActionBar == null || (supportActionBar.mo169() & 4) == 0) {
+        if (menuItem.getItemId() != 16908332 || supportActionBar == null || (supportActionBar.mo170() & 4) == 0) {
             return false;
         }
         return onSupportNavigateUp();
@@ -250,34 +250,34 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     @Override // android.app.Activity
     public void onPostCreate(Bundle bundle) {
         super.onPostCreate(bundle);
-        ((LayoutInflaterFactory2C0068) getDelegate()).m233();
+        ((LayoutInflaterFactory2C0068) getDelegate()).m234();
     }
 
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     public void onPostResume() {
         super.onPostResume();
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
-        layoutInflaterFactory2C0068.m216();
+        layoutInflaterFactory2C0068.m217();
         AbstractC0088 abstractC0088 = layoutInflaterFactory2C0068.f165;
         if (abstractC0088 != null) {
-            abstractC0088.mo174(true);
+            abstractC0088.mo175(true);
         }
     }
 
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     public void onStart() {
         super.onStart();
-        ((LayoutInflaterFactory2C0068) getDelegate()).m237(true, false);
+        ((LayoutInflaterFactory2C0068) getDelegate()).m238(true, false);
     }
 
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     public void onStop() {
         super.onStop();
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
-        layoutInflaterFactory2C0068.m216();
+        layoutInflaterFactory2C0068.m217();
         AbstractC0088 abstractC0088 = layoutInflaterFactory2C0068.f165;
         if (abstractC0088 != null) {
-            abstractC0088.mo174(false);
+            abstractC0088.mo175(false);
         }
     }
 
@@ -290,17 +290,17 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
             supportNavigateUpTo(supportParentActivityIntent);
             return true;
         }
-        C7657 c7657 = new C7657(this);
-        onCreateSupportNavigateUpTaskStack(c7657);
-        onPrepareSupportNavigateUpTaskStack(c7657);
-        ArrayList arrayList = c7657.f20793;
+        C7658 c7658 = new C7658(this);
+        onCreateSupportNavigateUpTaskStack(c7658);
+        onPrepareSupportNavigateUpTaskStack(c7658);
+        ArrayList arrayList = c7658.f20788;
         if (arrayList.isEmpty()) {
-            C5919.m11250("No intents added to TaskStackBuilder; cannot startActivities");
+            C5925.m11311("No intents added to TaskStackBuilder; cannot startActivities");
             return false;
         }
         Intent[] intentArr = (Intent[]) arrayList.toArray(new Intent[0]);
         intentArr[0] = new Intent(intentArr[0]).addFlags(268484608);
-        c7657.f20792.startActivities(intentArr, null);
+        c7658.f20787.startActivities(intentArr, null);
         try {
             finishAffinity();
             return true;
@@ -313,11 +313,11 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     @Override // android.app.Activity
     public void onTitleChanged(CharSequence charSequence, int i) {
         super.onTitleChanged(charSequence, i);
-        getDelegate().mo242(charSequence);
+        getDelegate().mo243(charSequence);
     }
 
     @Override // androidx.appcompat.app.InterfaceC0096
-    public AbstractC7809 onWindowStartingSupportActionMode(InterfaceC7810 interfaceC7810) {
+    public AbstractC7810 onWindowStartingSupportActionMode(InterfaceC7811 interfaceC7811) {
         return null;
     }
 
@@ -325,7 +325,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     public void openOptionsMenu() {
         AbstractC0088 supportActionBar = getSupportActionBar();
         if (getWindow().hasFeature(0)) {
-            if (supportActionBar == null || !supportActionBar.mo178()) {
+            if (supportActionBar == null || !supportActionBar.mo179()) {
                 super.openOptionsMenu();
             }
         }
@@ -334,21 +334,21 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void setContentView(int i) {
         initializeViewTreeOwners();
-        getDelegate().mo239(i);
+        getDelegate().mo240(i);
     }
 
     public void setSupportActionBar(Toolbar toolbar) {
         LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068 = (LayoutInflaterFactory2C0068) getDelegate();
         if (layoutInflaterFactory2C0068.f170 instanceof Activity) {
-            layoutInflaterFactory2C0068.m216();
+            layoutInflaterFactory2C0068.m217();
             AbstractC0088 abstractC0088 = layoutInflaterFactory2C0068.f165;
             if (abstractC0088 instanceof C0111) {
-                C5919.m11250("This Activity already has an action bar supplied by the window decor. Do not request Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme to use a Toolbar instead.");
+                C5925.m11311("This Activity already has an action bar supplied by the window decor. Do not request Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme to use a Toolbar instead.");
                 return;
             }
             layoutInflaterFactory2C0068.f176 = null;
             if (abstractC0088 != null) {
-                abstractC0088.mo176();
+                abstractC0088.mo177();
             }
             layoutInflaterFactory2C0068.f165 = null;
             if (toolbar != null) {
@@ -360,7 +360,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
             } else {
                 layoutInflaterFactory2C0068.f167.f242 = null;
             }
-            layoutInflaterFactory2C0068.mo228();
+            layoutInflaterFactory2C0068.mo229();
         }
     }
 
@@ -370,13 +370,13 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
         ((LayoutInflaterFactory2C0068) getDelegate()).f195 = i;
     }
 
-    public AbstractC7809 startSupportActionMode(InterfaceC7810 interfaceC7810) {
-        return getDelegate().mo235(interfaceC7810);
+    public AbstractC7810 startSupportActionMode(InterfaceC7811 interfaceC7811) {
+        return getDelegate().mo236(interfaceC7811);
     }
 
     @Override // androidx.fragment.app.FragmentActivity
     public void supportInvalidateOptionsMenu() {
-        getDelegate().mo228();
+        getDelegate().mo229();
     }
 
     public void supportNavigateUpTo(Intent intent) {
@@ -384,7 +384,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     }
 
     public boolean supportRequestWindowFeature(int i) {
-        return getDelegate().mo240(i);
+        return getDelegate().mo241(i);
     }
 
     public boolean supportShouldUpRecreateTask(Intent intent) {
@@ -399,13 +399,13 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void setContentView(View view) {
         initializeViewTreeOwners();
-        getDelegate().mo243(view);
+        getDelegate().mo244(view);
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
         initializeViewTreeOwners();
-        getDelegate().mo241(view, layoutParams);
+        getDelegate().mo242(view, layoutParams);
     }
 
     @Deprecated
@@ -418,15 +418,15 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     public void onNightModeChanged(int i) {
     }
 
-    public void onPrepareSupportNavigateUpTaskStack(C7657 c7657) {
+    public void onPrepareSupportNavigateUpTaskStack(C7658 c7658) {
     }
 
     @Override // androidx.appcompat.app.InterfaceC0096
-    public void onSupportActionModeFinished(AbstractC7809 abstractC7809) {
+    public void onSupportActionModeFinished(AbstractC7810 abstractC7810) {
     }
 
     @Override // androidx.appcompat.app.InterfaceC0096
-    public void onSupportActionModeStarted(AbstractC7809 abstractC7809) {
+    public void onSupportActionModeStarted(AbstractC7810 abstractC7810) {
     }
 
     @Deprecated

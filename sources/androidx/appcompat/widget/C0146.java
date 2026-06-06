@@ -11,10 +11,10 @@ import android.view.Window;
 import androidx.appcompat.app.C0108;
 import androidx.core.view.AbstractC2270;
 import com.davemorrissey.labs.subscaleview.R;
-import p188.AbstractC7772;
+import p188.AbstractC7773;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子兰哲楪世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0146 implements InterfaceC0220 {
 
@@ -71,10 +71,10 @@ public final class C0146 implements InterfaceC0220 {
         this.f620 = toolbar.getSubtitle();
         this.f617 = this.f616 != null;
         this.f607 = toolbar.getNavigationIcon();
-        C0108 c0108M353 = C0108.m353(R.attr.actionBarStyle, 0, toolbar.getContext(), null, AbstractC7772.f21092);
-        TypedArray typedArray = (TypedArray) c0108M353.f320;
+        C0108 c0108M354 = C0108.m354(R.attr.actionBarStyle, 0, toolbar.getContext(), null, AbstractC7773.f21089);
+        TypedArray typedArray = (TypedArray) c0108M354.f320;
         int i = 15;
-        this.f615 = c0108M353.m389(15);
+        this.f615 = c0108M354.m390(15);
         if (z) {
             CharSequence text = typedArray.getText(27);
             if (!TextUtils.isEmpty(text)) {
@@ -83,7 +83,7 @@ public final class C0146 implements InterfaceC0220 {
                 if ((this.f611 & 8) != 0) {
                     toolbar.setTitle(text);
                     if (this.f617) {
-                        AbstractC2270.m4231(toolbar.getRootView(), text);
+                        AbstractC2270.m4241(toolbar.getRootView(), text);
                     }
                 }
             }
@@ -94,15 +94,15 @@ public final class C0146 implements InterfaceC0220 {
                     toolbar.setSubtitle(text2);
                 }
             }
-            Drawable drawableM389 = c0108M353.m389(20);
-            if (drawableM389 != null) {
-                this.f608 = drawableM389;
-                m597();
+            Drawable drawableM390 = c0108M354.m390(20);
+            if (drawableM390 != null) {
+                this.f608 = drawableM390;
+                m598();
             }
-            Drawable drawableM3892 = c0108M353.m389(17);
-            if (drawableM3892 != null) {
-                this.f609 = drawableM3892;
-                m597();
+            Drawable drawableM3902 = c0108M354.m390(17);
+            if (drawableM3902 != null) {
+                this.f609 = drawableM3902;
+                m598();
             }
             if (this.f607 == null && (drawable = this.f615) != null) {
                 this.f607 = drawable;
@@ -112,7 +112,7 @@ public final class C0146 implements InterfaceC0220 {
                     toolbar.setNavigationIcon((Drawable) null);
                 }
             }
-            m599(typedArray.getInt(10, 0));
+            m600(typedArray.getInt(10, 0));
             int resourceId = typedArray.getResourceId(9, 0);
             if (resourceId != 0) {
                 View viewInflate = LayoutInflater.from(toolbar.getContext()).inflate(resourceId, (ViewGroup) toolbar, false);
@@ -124,7 +124,7 @@ public final class C0146 implements InterfaceC0220 {
                 if (viewInflate != null && (this.f611 & 16) != 0) {
                     toolbar.addView(viewInflate);
                 }
-                m599(this.f611 | 16);
+                m600(this.f611 | 16);
             }
             int layoutDimension = typedArray.getLayoutDimension(13, 0);
             if (layoutDimension > 0) {
@@ -137,8 +137,8 @@ public final class C0146 implements InterfaceC0220 {
             if (dimensionPixelOffset >= 0 || dimensionPixelOffset2 >= 0) {
                 int iMax = Math.max(dimensionPixelOffset, 0);
                 int iMax2 = Math.max(dimensionPixelOffset2, 0);
-                toolbar.m494();
-                toolbar.f498.m602(iMax, iMax2);
+                toolbar.m495();
+                toolbar.f498.m603(iMax, iMax2);
             }
             int resourceId2 = typedArray.getResourceId(28, 0);
             if (resourceId2 != 0) {
@@ -170,13 +170,13 @@ public final class C0146 implements InterfaceC0220 {
             }
             this.f611 = i;
         }
-        c0108M353.m362();
+        c0108M354.m363();
         if (R.string.abc_action_bar_up_description != this.f613) {
             this.f613 = R.string.abc_action_bar_up_description;
             if (TextUtils.isEmpty(toolbar.getNavigationContentDescription())) {
                 int i2 = this.f613;
                 this.f621 = i2 != 0 ? toolbar.getContext().getString(i2) : null;
-                m598();
+                m599();
             }
         }
         this.f621 = toolbar.getNavigationContentDescription();
@@ -184,7 +184,7 @@ public final class C0146 implements InterfaceC0220 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m597() {
+    public final void m598() {
         Drawable drawable;
         int i = this.f611;
         if ((i & 2) == 0) {
@@ -196,7 +196,7 @@ public final class C0146 implements InterfaceC0220 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m598() {
+    public final void m599() {
         if ((this.f611 & 4) != 0) {
             CharSequence charSequence = this.f621;
             boolean zIsEmpty = TextUtils.isEmpty(charSequence);
@@ -210,7 +210,7 @@ public final class C0146 implements InterfaceC0220 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m599(int i) {
+    public final void m600(int i) {
         View view;
         int i2 = this.f611 ^ i;
         this.f611 = i;
@@ -219,7 +219,7 @@ public final class C0146 implements InterfaceC0220 {
             Toolbar toolbar = this.f612;
             if (i3 != 0) {
                 if ((i & 4) != 0) {
-                    m598();
+                    m599();
                 }
                 if ((this.f611 & 4) != 0) {
                     Drawable drawable = this.f607;
@@ -232,7 +232,7 @@ public final class C0146 implements InterfaceC0220 {
                 }
             }
             if ((i2 & 3) != 0) {
-                m597();
+                m598();
             }
             if ((i2 & 8) != 0) {
                 if ((i & 8) != 0) {

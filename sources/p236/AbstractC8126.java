@@ -1,24 +1,33 @@
 package p236;
 
-import java.util.Set;
-import kotlin.collections.AbstractC4346;
-import kotlin.text.Regex;
-import net.bytebuddy.pool.TypePool;
+import io.ktor.http.CookieEncoding;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC8126 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final Set f22430;
+/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract /* synthetic */ class AbstractC8126 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final Regex f22431;
+    public static final /* synthetic */ int[] f22427;
 
     static {
-        AbstractC4346.m8852(new String[]{"max-age", "expires", "domain", "path", "secure", "httponly", "$x-enc"});
-        f22431 = new Regex("(^|;)\\s*([^;=\\{\\}\\s]+)\\s*(=\\s*(\"[^\"]*\"|[^;]*))?");
-        f22430 = AbstractC4346.m8852(new Character[]{Character.valueOf(TypePool.Default.LazyTypeDescription.GenericTypeToken.INDEXED_TYPE_DELIMITER), ',', '\"'});
+        int[] iArr = new int[CookieEncoding.values().length];
+        try {
+            iArr[CookieEncoding.RAW.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[CookieEncoding.DQUOTES.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[CookieEncoding.BASE64_ENCODING.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[CookieEncoding.URI_ENCODING.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        f22427 = iArr;
     }
 }

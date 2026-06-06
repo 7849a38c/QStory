@@ -1,17 +1,17 @@
 package kotlin.reflect.jvm.internal.impl.metadata;
 
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$QualifiedNameTable;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4711;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4708;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4725;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Type;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4712;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4709;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4726;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.metadata.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.metadata.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4675 extends AbstractC4711 {
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698
+public final class C4675 extends AbstractC4712 {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo9282(C4708 c4708, C4725 c4725) {
-        return new ProtoBuf$QualifiedNameTable.QualifiedName(c4708, c4725);
+    public final Object mo9272(C4709 c4709, C4726 c4726) {
+        return new ProtoBuf$Type.Argument(c4709, c4726);
     }
 }

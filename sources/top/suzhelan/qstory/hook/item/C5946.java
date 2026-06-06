@@ -1,86 +1,36 @@
 package top.suzhelan.qstory.hook.item;
 
-import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedBridge;
-import java.lang.reflect.Method;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Iterator;
+import androidx.compose.runtime.internal.C1245;
 import kotlin.Metadata;
 import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6293;
-import p392.AbstractC9121;
-import p392.C9125;
-import p394.C9127;
+import p026.AbstractC6311;
+import p033.AbstractC6337;
+import p033.C6335;
+import p287.AbstractC8405;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子苏楪世兰哲;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5946 extends AbstractC6293 {
-    @Override // p026.AbstractC6296
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子苏哲世兰楪;", "L飘花落叶言世哲兰苏子楪/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5946 extends AbstractC6311 {
+    @Override // p026.AbstractC6314
     public final void loadHook(ClassLoader classLoader) {
-        Class clsM14657;
-        Object next;
-        AbstractC3056.m6668(-3937693744397288871L);
+        AbstractC8405.m13972(1257);
         classLoader.getClass();
         try {
-            Class clsM146572 = AbstractC9121.m14657(AbstractC3056.m6668(-3937760634217956775L));
-            if (clsM146572 == null) {
-                clsM146572 = AbstractC9121.m14657(AbstractC3056.m6668(-3937760402289722791L));
-            }
-            if (clsM146572 != null) {
-                XposedBridge.hookAllConstructors(clsM146572, new C5947(this, 0));
-                C9127 c9127 = new C9127();
-                c9127.f25518 = clsM146572;
-                c9127.m14688(AbstractC3056.m6668(-3937760191836325287L), AbstractC3056.m6668(-3937760148886652327L), AbstractC3056.m6668(-3937760050102404519L));
-                ArrayList arrayListM14695 = c9127.m14695();
-                AbstractC3056.m6668(-3937741495843685799L);
-                Iterator it = arrayListM14695.iterator();
-                while (true) {
-                    if (!it.hasNext()) {
-                        next = null;
-                        break;
-                    } else {
-                        next = it.next();
-                        if (((Method) next).getParameterTypes().length == 3) {
-                            break;
-                        }
-                    }
-                }
-                Method method = (Method) next;
-                if (method != null) {
-                    XposedBridge.hookMethod(method, new C5947(this, 1));
-                }
-            }
-            Class clsM146573 = AbstractC9121.m14657(AbstractC3056.m6668(-3937577024366052775L));
-            if (clsM146573 != null) {
-                C9127 c91272 = new C9127();
-                c91272.f25518 = clsM146573;
-                c91272.m14688(AbstractC3056.m6668(-3937760054397371815L), AbstractC3056.m6668(-3937759882598679975L), AbstractC3056.m6668(-3937759852533908903L));
-                Method methodM14693 = c91272.m14693();
-                if (methodM14693 == null && (clsM14657 = AbstractC9121.m14657(AbstractC3056.m6668(-3937759702210053543L))) != null) {
-                    C9125 c9125M14680 = C9125.m14680(clsM14657);
-                    c9125M14680.f25504 = AbstractC3056.m6668(-3937759487461688743L);
-                    Method method2 = (Method) c9125M14680.m14686();
-                    if (method2 != null) {
-                        C9127 c91273 = new C9127();
-                        c91273.f25518 = clsM146573;
-                        c91273.f25523.addAll(Arrays.asList(method2));
-                        methodM14693 = c91273.m14693();
-                    }
-                }
-                if (methodM14693 != null) {
-                    XposedBridge.hookMethod(methodM14693, new C5947(this, 2));
-                }
-            }
+            C6335 c6335M11854 = C6335.m11854(AbstractC6337.m11866(AbstractC8405.m13972(2047)));
+            String strM13972 = AbstractC8405.m13972(2048);
+            C1245 c1245 = c6335M11854.f17458;
+            c1245.f3618 = strM13972;
+            c1245.f3617 = Void.TYPE;
+            m11831(c6335M11854.m11855(), new C5925(12));
         } catch (Exception unused) {
         }
     }
 
-    @Override // p026.AbstractC6293
+    @Override // p026.AbstractC6311
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11178() {
-        return AbstractC3056.m6668(-3937760599858218407L);
+    public final String mo11235() {
+        return AbstractC8405.m13972(2046);
     }
 }

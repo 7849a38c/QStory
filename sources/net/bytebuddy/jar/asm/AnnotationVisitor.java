@@ -1,9 +1,9 @@
 package net.bytebuddy.jar.asm;
 
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AnnotationVisitor {
     protected final int api;
@@ -11,7 +11,7 @@ public abstract class AnnotationVisitor {
 
     public AnnotationVisitor(int i, AnnotationVisitor annotationVisitor) {
         if (i != 589824 && i != 524288 && i != 458752 && i != 393216 && i != 327680 && i != 262144 && i != 17432576) {
-            C5919.m11249(stringConcat$0(i));
+            C5925.m11310(stringConcat$0(i));
             throw null;
         }
         if (i == 17432576) {
@@ -22,7 +22,7 @@ public abstract class AnnotationVisitor {
     }
 
     private static /* synthetic */ String stringConcat$0(int i) {
-        return AbstractC6136.m11556(i, "Unsupported api ");
+        return AbstractC6183.m11588(i, "Unsupported api ");
     }
 
     public AnnotationVisitor getDelegate() {

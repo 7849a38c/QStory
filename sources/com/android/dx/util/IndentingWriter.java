@@ -1,11 +1,11 @@
 package com.android.dx.util;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.io.FilterWriter;
 import java.io.Writer;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class IndentingWriter extends FilterWriter {
     private boolean collectingIndent;
@@ -18,15 +18,15 @@ public final class IndentingWriter extends FilterWriter {
     public IndentingWriter(Writer writer, int i, String str) {
         super(writer);
         if (writer == null) {
-            C2632.m5298("out == null");
+            C2633.m5343("out == null");
             throw null;
         }
         if (i < 0) {
-            C5919.m11249("width < 0");
+            C5925.m11310("width < 0");
             throw null;
         }
         if (str == null) {
-            C2632.m5298("prefix == null");
+            C2633.m5343("prefix == null");
             throw null;
         }
         this.width = i != 0 ? i : Integer.MAX_VALUE;

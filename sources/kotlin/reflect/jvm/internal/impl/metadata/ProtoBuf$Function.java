@@ -4,24 +4,24 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.Collections;
 import java.util.List;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4711;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4720;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4707;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4710;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4712;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4708;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4719;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4725;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4709;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4720;
+import kotlin.reflect.jvm.internal.impl.protobuf.C4726;
 import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6916;
-import p075.C6958;
+import p071.C6917;
+import p075.C6959;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMessage<ProtoBuf$Function> {
-    public static InterfaceC4698 PARSER = new C6916(12);
+    public static InterfaceC4699 PARSER = new C6917(12);
     private static final ProtoBuf$Function defaultInstance;
     private List<ProtoBuf$Annotation> annotation_;
     private int bitField0_;
@@ -43,7 +43,7 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
     private ProtoBuf$Type returnType_;
     private List<ProtoBuf$TypeParameter> typeParameter_;
     private ProtoBuf$TypeTable typeTable_;
-    private final AbstractC4709 unknownFields;
+    private final AbstractC4710 unknownFields;
     private List<ProtoBuf$ValueParameter> valueParameter_;
     private List<Integer> versionRequirement_;
 
@@ -80,7 +80,7 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    private ProtoBuf$Function(kotlin.reflect.jvm.internal.impl.protobuf.C4708 r22, kotlin.reflect.jvm.internal.impl.protobuf.C4725 r23) throws java.lang.Throwable {
+    private ProtoBuf$Function(kotlin.reflect.jvm.internal.impl.protobuf.C4709 r22, kotlin.reflect.jvm.internal.impl.protobuf.C4726 r23) throws java.lang.Throwable {
         /*
             Method dump skipped, instruction units count: 1170
             To view this dump add '--comments-level debug' option
@@ -114,25 +114,25 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
         this.extensionReceiverAnnotation_ = list;
     }
 
-    public static C6958 newBuilder(ProtoBuf$Function protoBuf$Function) {
-        C6958 c6958NewBuilder = newBuilder();
-        c6958NewBuilder.m12240(protoBuf$Function);
-        return c6958NewBuilder;
+    public static C6959 newBuilder(ProtoBuf$Function protoBuf$Function) {
+        C6959 c6959NewBuilder = newBuilder();
+        c6959NewBuilder.m12265(protoBuf$Function);
+        return c6959NewBuilder;
     }
 
-    public static ProtoBuf$Function parseFrom(InputStream inputStream, C4725 c4725) throws InvalidProtocolBufferException {
-        AbstractC4711 abstractC4711 = (AbstractC4711) PARSER;
-        abstractC4711.getClass();
-        C4708 c4708 = new C4708(inputStream);
-        InterfaceC4700 interfaceC4700 = (InterfaceC4700) abstractC4711.mo9282(c4708, c4725);
+    public static ProtoBuf$Function parseFrom(InputStream inputStream, C4726 c4726) throws InvalidProtocolBufferException {
+        AbstractC4712 abstractC4712 = (AbstractC4712) PARSER;
+        abstractC4712.getClass();
+        C4709 c4709 = new C4709(inputStream);
+        InterfaceC4701 interfaceC4701 = (InterfaceC4701) abstractC4712.mo9272(c4709, c4726);
         try {
-            if (c4708.f13761 != 0) {
+            if (c4709.f13765 != 0) {
                 throw InvalidProtocolBufferException.invalidEndTag();
             }
-            AbstractC4711.m9416(interfaceC4700);
-            return (ProtoBuf$Function) interfaceC4700;
+            AbstractC4712.m9406(interfaceC4701);
+            return (ProtoBuf$Function) interfaceC4701;
         } catch (InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(interfaceC4700);
+            throw e.setUnfinishedMessage(interfaceC4701);
         }
     }
 
@@ -213,7 +213,7 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
-    public InterfaceC4698 getParserForType() {
+    public InterfaceC4699 getParserForType() {
         return PARSER;
     }
 
@@ -233,71 +233,71 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
         return this.returnTypeId_;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
     public int getSerializedSize() {
         int i = this.memoizedSerializedSize;
         if (i != -1) {
             return i;
         }
-        int iM9372 = (this.bitField0_ & 2) == 2 ? C4707.m9372(1, this.oldFlags_) : 0;
+        int iM9362 = (this.bitField0_ & 2) == 2 ? C4708.m9362(1, this.oldFlags_) : 0;
         if ((this.bitField0_ & 4) == 4) {
-            iM9372 += C4707.m9372(2, this.name_);
+            iM9362 += C4708.m9362(2, this.name_);
         }
         if ((this.bitField0_ & 8) == 8) {
-            iM9372 += C4707.m9370(3, this.returnType_);
+            iM9362 += C4708.m9360(3, this.returnType_);
         }
         for (int i2 = 0; i2 < this.typeParameter_.size(); i2++) {
-            iM9372 += C4707.m9370(4, this.typeParameter_.get(i2));
+            iM9362 += C4708.m9360(4, this.typeParameter_.get(i2));
         }
         if ((this.bitField0_ & 32) == 32) {
-            iM9372 += C4707.m9370(5, this.receiverType_);
+            iM9362 += C4708.m9360(5, this.receiverType_);
         }
         for (int i3 = 0; i3 < this.valueParameter_.size(); i3++) {
-            iM9372 += C4707.m9370(6, this.valueParameter_.get(i3));
+            iM9362 += C4708.m9360(6, this.valueParameter_.get(i3));
         }
         if ((this.bitField0_ & 16) == 16) {
-            iM9372 += C4707.m9372(7, this.returnTypeId_);
+            iM9362 += C4708.m9362(7, this.returnTypeId_);
         }
         if ((this.bitField0_ & 64) == 64) {
-            iM9372 += C4707.m9372(8, this.receiverTypeId_);
+            iM9362 += C4708.m9362(8, this.receiverTypeId_);
         }
         if ((this.bitField0_ & 1) == 1) {
-            iM9372 += C4707.m9372(9, this.flags_);
+            iM9362 += C4708.m9362(9, this.flags_);
         }
         for (int i4 = 0; i4 < this.contextReceiverType_.size(); i4++) {
-            iM9372 += C4707.m9370(10, this.contextReceiverType_.get(i4));
+            iM9362 += C4708.m9360(10, this.contextReceiverType_.get(i4));
         }
-        int iM9371 = 0;
+        int iM9361 = 0;
         for (int i5 = 0; i5 < this.contextReceiverTypeId_.size(); i5++) {
-            iM9371 += C4707.m9371(this.contextReceiverTypeId_.get(i5).intValue());
+            iM9361 += C4708.m9361(this.contextReceiverTypeId_.get(i5).intValue());
         }
-        int iM9370 = iM9372 + iM9371;
+        int iM9360 = iM9362 + iM9361;
         if (!getContextReceiverTypeIdList().isEmpty()) {
-            iM9370 = iM9370 + 1 + C4707.m9371(iM9371);
+            iM9360 = iM9360 + 1 + C4708.m9361(iM9361);
         }
-        this.contextReceiverTypeIdMemoizedSerializedSize = iM9371;
+        this.contextReceiverTypeIdMemoizedSerializedSize = iM9361;
         for (int i6 = 0; i6 < this.annotation_.size(); i6++) {
-            iM9370 += C4707.m9370(12, this.annotation_.get(i6));
+            iM9360 += C4708.m9360(12, this.annotation_.get(i6));
         }
         for (int i7 = 0; i7 < this.contextParameter_.size(); i7++) {
-            iM9370 += C4707.m9370(13, this.contextParameter_.get(i7));
+            iM9360 += C4708.m9360(13, this.contextParameter_.get(i7));
         }
         if ((this.bitField0_ & 128) == 128) {
-            iM9370 += C4707.m9370(30, this.typeTable_);
+            iM9360 += C4708.m9360(30, this.typeTable_);
         }
-        int iM93712 = 0;
+        int iM93612 = 0;
         for (int i8 = 0; i8 < this.versionRequirement_.size(); i8++) {
-            iM93712 += C4707.m9371(this.versionRequirement_.get(i8).intValue());
+            iM93612 += C4708.m9361(this.versionRequirement_.get(i8).intValue());
         }
-        int size = (getVersionRequirementList().size() * 2) + iM9370 + iM93712;
+        int size = (getVersionRequirementList().size() * 2) + iM9360 + iM93612;
         if ((this.bitField0_ & 256) == 256) {
-            size += C4707.m9370(32, this.contract_);
+            size += C4708.m9360(32, this.contract_);
         }
         for (int i9 = 0; i9 < this.compilerPluginData_.size(); i9++) {
-            size += C4707.m9370(33, this.compilerPluginData_.get(i9));
+            size += C4708.m9360(33, this.compilerPluginData_.get(i9));
         }
         for (int i10 = 0; i10 < this.extensionReceiverAnnotation_.size(); i10++) {
-            size += C4707.m9370(34, this.extensionReceiverAnnotation_.get(i10));
+            size += C4708.m9360(34, this.extensionReceiverAnnotation_.get(i10));
         }
         int size2 = this.unknownFields.size() + extensionsSerializedSize() + size;
         this.memoizedSerializedSize = size2;
@@ -372,7 +372,7 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
         return (this.bitField0_ & 128) == 128;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
     public final boolean isInitialized() {
         byte b = this.memoizedIsInitialized;
         if (b == 1) {
@@ -451,70 +451,70 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
         return false;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public void writeTo(C4707 c4707) throws IOException {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public void writeTo(C4708 c4708) throws IOException {
         getSerializedSize();
-        C4719 c4719NewExtensionWriter = newExtensionWriter();
+        C4720 c4720NewExtensionWriter = newExtensionWriter();
         if ((this.bitField0_ & 2) == 2) {
-            c4707.m9388(1, this.oldFlags_);
+            c4708.m9378(1, this.oldFlags_);
         }
         if ((this.bitField0_ & 4) == 4) {
-            c4707.m9388(2, this.name_);
+            c4708.m9378(2, this.name_);
         }
         if ((this.bitField0_ & 8) == 8) {
-            c4707.m9380(3, this.returnType_);
+            c4708.m9370(3, this.returnType_);
         }
         for (int i = 0; i < this.typeParameter_.size(); i++) {
-            c4707.m9380(4, this.typeParameter_.get(i));
+            c4708.m9370(4, this.typeParameter_.get(i));
         }
         if ((this.bitField0_ & 32) == 32) {
-            c4707.m9380(5, this.receiverType_);
+            c4708.m9370(5, this.receiverType_);
         }
         for (int i2 = 0; i2 < this.valueParameter_.size(); i2++) {
-            c4707.m9380(6, this.valueParameter_.get(i2));
+            c4708.m9370(6, this.valueParameter_.get(i2));
         }
         if ((this.bitField0_ & 16) == 16) {
-            c4707.m9388(7, this.returnTypeId_);
+            c4708.m9378(7, this.returnTypeId_);
         }
         if ((this.bitField0_ & 64) == 64) {
-            c4707.m9388(8, this.receiverTypeId_);
+            c4708.m9378(8, this.receiverTypeId_);
         }
         if ((this.bitField0_ & 1) == 1) {
-            c4707.m9388(9, this.flags_);
+            c4708.m9378(9, this.flags_);
         }
         for (int i3 = 0; i3 < this.contextReceiverType_.size(); i3++) {
-            c4707.m9380(10, this.contextReceiverType_.get(i3));
+            c4708.m9370(10, this.contextReceiverType_.get(i3));
         }
         if (getContextReceiverTypeIdList().size() > 0) {
-            c4707.m9376(90);
-            c4707.m9376(this.contextReceiverTypeIdMemoizedSerializedSize);
+            c4708.m9366(90);
+            c4708.m9366(this.contextReceiverTypeIdMemoizedSerializedSize);
         }
         for (int i4 = 0; i4 < this.contextReceiverTypeId_.size(); i4++) {
-            c4707.m9381(this.contextReceiverTypeId_.get(i4).intValue());
+            c4708.m9371(this.contextReceiverTypeId_.get(i4).intValue());
         }
         for (int i5 = 0; i5 < this.annotation_.size(); i5++) {
-            c4707.m9380(12, this.annotation_.get(i5));
+            c4708.m9370(12, this.annotation_.get(i5));
         }
         for (int i6 = 0; i6 < this.contextParameter_.size(); i6++) {
-            c4707.m9380(13, this.contextParameter_.get(i6));
+            c4708.m9370(13, this.contextParameter_.get(i6));
         }
         if ((this.bitField0_ & 128) == 128) {
-            c4707.m9380(30, this.typeTable_);
+            c4708.m9370(30, this.typeTable_);
         }
         for (int i7 = 0; i7 < this.versionRequirement_.size(); i7++) {
-            c4707.m9388(31, this.versionRequirement_.get(i7).intValue());
+            c4708.m9378(31, this.versionRequirement_.get(i7).intValue());
         }
         if ((this.bitField0_ & 256) == 256) {
-            c4707.m9380(32, this.contract_);
+            c4708.m9370(32, this.contract_);
         }
         for (int i8 = 0; i8 < this.compilerPluginData_.size(); i8++) {
-            c4707.m9380(33, this.compilerPluginData_.get(i8));
+            c4708.m9370(33, this.compilerPluginData_.get(i8));
         }
         for (int i9 = 0; i9 < this.extensionReceiverAnnotation_.size(); i9++) {
-            c4707.m9380(34, this.extensionReceiverAnnotation_.get(i9));
+            c4708.m9370(34, this.extensionReceiverAnnotation_.get(i9));
         }
-        c4719NewExtensionWriter.m9420(19000, c4707);
-        c4707.m9385(this.unknownFields);
+        c4720NewExtensionWriter.m9410(19000, c4708);
+        c4708.m9375(this.unknownFields);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite
@@ -522,32 +522,32 @@ public final class ProtoBuf$Function extends GeneratedMessageLite.ExtendableMess
         return defaultInstance;
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6958 newBuilderForType() {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public C6959 newBuilderForType() {
         return newBuilder();
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6958 toBuilder() {
+    @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4701
+    public C6959 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6958 newBuilder() {
-        return C6958.m12239();
+    public static C6959 newBuilder() {
+        return C6959.m12264();
     }
 
-    private ProtoBuf$Function(AbstractC4720 abstractC4720) {
-        super(abstractC4720);
+    private ProtoBuf$Function(AbstractC4721 abstractC4721) {
+        super(abstractC4721);
         this.contextReceiverTypeIdMemoizedSerializedSize = -1;
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
-        this.unknownFields = abstractC4720.f13804;
+        this.unknownFields = abstractC4721.f13808;
     }
 
     private ProtoBuf$Function(boolean z) {
         this.contextReceiverTypeIdMemoizedSerializedSize = -1;
         this.memoizedIsInitialized = (byte) -1;
         this.memoizedSerializedSize = -1;
-        this.unknownFields = AbstractC4709.f13770;
+        this.unknownFields = AbstractC4710.f13774;
     }
 }

@@ -1,10 +1,10 @@
 package androidx.compose.animation;
 
 import androidx.compose.animation.core.InterfaceC0311;
-import p052.InterfaceC6557;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0433 {
 
@@ -12,10 +12,10 @@ public final class C0433 {
     public final InterfaceC0311 f1396;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6557 f1397;
+    public final InterfaceC6558 f1397;
 
-    public C0433(InterfaceC6557 interfaceC6557, InterfaceC0311 interfaceC0311) {
-        this.f1397 = interfaceC6557;
+    public C0433(InterfaceC6558 interfaceC6558, InterfaceC0311 interfaceC0311) {
+        this.f1397 = interfaceC6558;
         this.f1396 = interfaceC0311;
     }
 

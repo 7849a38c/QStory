@@ -1,14 +1,14 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.rop.code.RegisterSpec;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import com.android.dx.util.Hex;
-import p144.C7546;
+import p144.C7547;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class OneLocalsArray extends LocalsArray {
     private final TypeBearer[] locals;
@@ -120,7 +120,7 @@ public class OneLocalsArray extends LocalsArray {
         try {
             TypeBearer frameType = typeBearer.getFrameType();
             if (i < 0) {
-                C7546.m12743("idx < 0");
+                C7547.m12772("idx < 0");
                 return;
             }
             if (frameType.getType().isCategory2()) {
@@ -133,7 +133,7 @@ public class OneLocalsArray extends LocalsArray {
             }
             this.locals[i2] = null;
         } catch (NullPointerException unused) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
         }
     }
 

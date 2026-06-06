@@ -1,31 +1,44 @@
 package p205;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
-/* JADX INFO: loaded from: classes.dex */
-public final class C7900 {
+import androidx.activity.AbstractC0053;
+import p204.InterfaceC7892;
+
+/* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C7900 implements InterfaceC7892 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final long f21873;
+    public final float f21869;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final boolean m13318(long j, long j2) {
-        return j == j2;
+    public C7900(float f) {
+        this.f21869 = f;
     }
 
     public final boolean equals(Object obj) {
-        if (obj instanceof C7900) {
-            return this.f21873 == ((C7900) obj).f21873;
+        if (this == obj) {
+            return true;
         }
-        return false;
+        return (obj instanceof C7900) && Float.compare(this.f21869, ((C7900) obj).f21869) == 0;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f21873);
+        return Float.hashCode(this.f21869);
     }
 
     public final String toString() {
-        long j = this.f21873;
-        return m13318(j, 0L) ? "Unspecified" : m13318(j, 4294967296L) ? "Sp" : m13318(j, 8589934592L) ? "Em" : "Invalid";
+        return AbstractC0053.m155(new StringBuilder("LinearFontScaleConverter(fontScale="), this.f21869, ')');
+    }
+
+    @Override // p204.InterfaceC7892
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final float mo13313(float f) {
+        return f * this.f21869;
+    }
+
+    @Override // p204.InterfaceC7892
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final float mo13314(float f) {
+        return f / this.f21869;
     }
 }

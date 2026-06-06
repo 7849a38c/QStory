@@ -3,9 +3,9 @@ package com.android.dx.rop.cst;
 import androidx.profileinstaller.AbstractC2442;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.util.MutabilityControl;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class StdConstantPool extends MutabilityControl implements ConstantPool {
     private final Constant[] entries;
@@ -15,13 +15,13 @@ public final class StdConstantPool extends MutabilityControl implements Constant
         if (i >= 1) {
             this.entries = new Constant[i];
         } else {
-            C5919.m11249("size < 1");
+            C5925.m11310("size < 1");
             throw null;
         }
     }
 
     private static Constant throwInvalid(int i) {
-        throw new ExceptionWithContext(AbstractC2442.m4550(new StringBuilder("invalid constant pool index "), i));
+        throw new ExceptionWithContext(AbstractC2442.m4560(new StringBuilder("invalid constant pool index "), i));
     }
 
     @Override // com.android.dx.rop.cst.ConstantPool
@@ -65,13 +65,13 @@ public final class StdConstantPool extends MutabilityControl implements Constant
         throwIfImmutable();
         boolean z = constant != null && constant.isCategory2();
         if (i < 1) {
-            C5919.m11249("n < 1");
+            C5925.m11310("n < 1");
             return;
         }
         if (z) {
             Constant[] constantArr = this.entries;
             if (i == constantArr.length - 1) {
-                C5919.m11249("(n == size - 1) && cst.isCategory2()");
+                C5925.m11310("(n == size - 1) && cst.isCategory2()");
                 return;
             }
             constantArr[i + 1] = null;

@@ -8,12 +8,12 @@ import java.nio.file.FileVisitResult;
 import java.nio.file.Path;
 import java.nio.file.attribute.BasicFileAttributes;
 import java.util.Objects;
-import p359.AbstractC8925;
-import p359.InterfaceC8921;
+import p359.AbstractC8915;
+import p359.InterfaceC8911;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class DelegateFileFilter extends AbstractC8925 implements Serializable {
+public class DelegateFileFilter extends AbstractC8915 implements Serializable {
     private static final long serialVersionUID = -8723373124984771318L;
     private final transient FileFilter fileFilter;
     private final transient FilenameFilter fileNameFilter;
@@ -24,31 +24,31 @@ public class DelegateFileFilter extends AbstractC8925 implements Serializable {
         this.fileNameFilter = null;
     }
 
-    @Override // p359.InterfaceC8921
+    @Override // p359.InterfaceC8911
     public FileVisitResult accept(Path path, BasicFileAttributes basicFileAttributes) {
-        return AbstractC8925.toDefaultFileVisitResult(path != null && accept(path.toFile()));
+        return AbstractC8915.toDefaultFileVisitResult(path != null && accept(path.toFile()));
     }
 
-    @Override // p359.InterfaceC8921
-    public InterfaceC8921 and(InterfaceC8921 interfaceC8921) {
-        return new AndFileFilter(this, interfaceC8921);
+    @Override // p359.InterfaceC8911
+    public InterfaceC8911 and(InterfaceC8911 interfaceC8911) {
+        return new AndFileFilter(this, interfaceC8911);
     }
 
-    @Override // p359.InterfaceC8921, java.nio.file.PathMatcher
+    @Override // p359.InterfaceC8911, java.nio.file.PathMatcher
     public /* bridge */ /* synthetic */ boolean matches(Path path) {
         return super.matches(path);
     }
 
-    @Override // p359.InterfaceC8921
-    public InterfaceC8921 negate() {
+    @Override // p359.InterfaceC8911
+    public InterfaceC8911 negate() {
         return new NotFileFilter(this);
     }
 
-    public InterfaceC8921 or(InterfaceC8921 interfaceC8921) {
-        return new OrFileFilter(this, interfaceC8921);
+    public InterfaceC8911 or(InterfaceC8911 interfaceC8911) {
+        return new OrFileFilter(this, interfaceC8911);
     }
 
-    @Override // p359.AbstractC8925
+    @Override // p359.AbstractC8915
     public String toString() {
         return super.toString() + "(" + Objects.toString(this.fileFilter, Objects.toString(this.fileNameFilter, null)) + ")";
     }
@@ -59,7 +59,7 @@ public class DelegateFileFilter extends AbstractC8925 implements Serializable {
         this.fileFilter = null;
     }
 
-    @Override // p359.AbstractC8925, p359.InterfaceC8921, java.io.FileFilter
+    @Override // p359.AbstractC8915, p359.InterfaceC8911, java.io.FileFilter
     public boolean accept(File file) {
         FileFilter fileFilter = this.fileFilter;
         if (fileFilter != null) {
@@ -68,7 +68,7 @@ public class DelegateFileFilter extends AbstractC8925 implements Serializable {
         return super.accept(file);
     }
 
-    @Override // p359.AbstractC8925, p359.InterfaceC8921, java.io.FilenameFilter
+    @Override // p359.AbstractC8915, p359.InterfaceC8911, java.io.FilenameFilter
     public boolean accept(File file, String str) {
         FilenameFilter filenameFilter = this.fileNameFilter;
         if (filenameFilter != null) {

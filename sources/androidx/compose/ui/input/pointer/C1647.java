@@ -11,63 +11,63 @@ import androidx.compose.ui.node.AbstractC1794;
 import androidx.compose.ui.node.C1748;
 import androidx.compose.ui.node.InterfaceC1796;
 import java.util.List;
-import p232.C8064;
+import p232.C8065;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1647 extends C1651 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public AbstractC1794 f4826;
+    public AbstractC1794 f4827;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C0263 f4827;
+    public final C0263 f4828;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C0107 f4828;
+    public final C0107 f4829;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final AbstractC2128 f4829;
+    public final AbstractC2128 f4830;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public boolean f4830;
+    public boolean f4831;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public C1652 f4831;
+    public C1652 f4832;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public boolean f4832;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public boolean f4833;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public boolean f4834;
+
     public C1647(AbstractC2128 abstractC2128) {
-        this.f4829 = abstractC2128;
+        this.f4830 = abstractC2128;
         C0107 c0107 = new C0107((byte) 0, 10);
         c0107.f315 = new long[2];
-        this.f4828 = c0107;
-        this.f4827 = new C0263(2);
-        this.f4832 = true;
+        this.f4829 = c0107;
+        this.f4828 = new C0263(2);
         this.f4833 = true;
+        this.f4834 = true;
     }
 
     public final String toString() {
-        return "Node(modifierNode=" + this.f4829 + ", children=" + this.f4845 + ", pointerIds=" + this.f4828 + ')';
+        return "Node(modifierNode=" + this.f4830 + ", children=" + this.f4846 + ", pointerIds=" + this.f4829 + ')';
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m3025(long j, C0244 c0244) {
-        C0107 c0107 = this.f4828;
-        if (c0107.m338(j) && c0244.m879(this) < 0) {
-            c0107.m348(j);
-            this.f4827.m821(j);
+    public final void m3035(long j, C0244 c0244) {
+        C0107 c0107 = this.f4829;
+        if (c0107.m339(j) && c0244.m880(this) < 0) {
+            c0107.m349(j);
+            this.f4828.m822(j);
         }
-        C1224 c1224 = this.f4845;
-        Object[] objArr = c1224.f3520;
-        int i = c1224.f3519;
+        C1224 c1224 = this.f4846;
+        Object[] objArr = c1224.f3521;
+        int i = c1224.f3520;
         for (int i2 = 0; i2 < i; i2++) {
-            ((C1647) objArr[i2]).m3025(j, c0244);
+            ((C1647) objArr[i2]).m3035(j, c0244);
         }
     }
 
@@ -119,101 +119,101 @@ public final class C1647 extends C1651 {
     /* JADX WARN: Type inference failed for: r7v7, types: [androidx.compose.runtime.collection.飘花落叶言子楪世苏兰哲] */
     /* JADX WARN: Type inference failed for: r7v9 */
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final boolean m3026(C8064 c8064, boolean z) {
+    public final boolean m3036(C8065 c8065, boolean z) {
         C1748 c1748;
-        if (this.f4827.m827() == 0) {
+        if (this.f4828.m828() == 0) {
             return false;
         }
-        ?? M3329 = this.f4829;
-        if (M3329.f6278) {
-            AbstractC1794 abstractC1794 = M3329.f6285;
-            if ((abstractC1794 == null || (c1748 = abstractC1794.f5258) == null) ? false : c1748.m3232()) {
-                C1652 c1652 = this.f4831;
+        ?? M3339 = this.f4830;
+        if (M3339.f6279) {
+            AbstractC1794 abstractC1794 = M3339.f6286;
+            if ((abstractC1794 == null || (c1748 = abstractC1794.f5259) == null) ? false : c1748.m3242()) {
+                C1652 c1652 = this.f4832;
                 c1652.getClass();
-                AbstractC1794 abstractC17942 = this.f4826;
+                AbstractC1794 abstractC17942 = this.f4827;
                 abstractC17942.getClass();
-                long j = abstractC17942.f4997;
-                ?? M33292 = M3329;
+                long j = abstractC17942.f4998;
+                ?? M33392 = M3339;
                 ?? c1224 = 0;
-                while (M33292 != 0) {
-                    if (M33292 instanceof InterfaceC1796) {
-                        ((InterfaceC1796) M33292).mo1281(c1652, PointerEventPass.Initial, j);
-                    } else if ((M33292.f6290 & 16) != 0 && (M33292 instanceof AbstractC1788)) {
-                        AbstractC2128 abstractC2128 = ((AbstractC1788) M33292).f5225;
+                while (M33392 != 0) {
+                    if (M33392 instanceof InterfaceC1796) {
+                        ((InterfaceC1796) M33392).mo1291(c1652, PointerEventPass.Initial, j);
+                    } else if ((M33392.f6291 & 16) != 0 && (M33392 instanceof AbstractC1788)) {
+                        AbstractC2128 abstractC2128 = ((AbstractC1788) M33392).f5226;
                         int i = 0;
-                        M33292 = M33292;
+                        M33392 = M33392;
                         c1224 = c1224;
                         while (abstractC2128 != null) {
-                            if ((abstractC2128.f6290 & 16) != 0) {
+                            if ((abstractC2128.f6291 & 16) != 0) {
                                 i++;
                                 c1224 = c1224;
                                 if (i == 1) {
-                                    M33292 = abstractC2128;
+                                    M33392 = abstractC2128;
                                 } else {
                                     if (c1224 == 0) {
                                         c1224 = new C1224(0, new AbstractC2128[16]);
                                     }
-                                    if (M33292 != 0) {
-                                        c1224.m2037(M33292);
-                                        M33292 = 0;
+                                    if (M33392 != 0) {
+                                        c1224.m2047(M33392);
+                                        M33392 = 0;
                                     }
-                                    c1224.m2037(abstractC2128);
+                                    c1224.m2047(abstractC2128);
                                 }
                             }
-                            abstractC2128 = abstractC2128.f6287;
-                            M33292 = M33292;
+                            abstractC2128 = abstractC2128.f6288;
+                            M33392 = M33392;
                             c1224 = c1224;
                         }
                         if (i == 1) {
                         }
                     }
-                    M33292 = AbstractC1785.m3329(c1224);
+                    M33392 = AbstractC1785.m3339(c1224);
                 }
-                if (M3329.f6278) {
-                    C1224 c12242 = this.f4845;
-                    Object[] objArr = c12242.f3520;
-                    int i2 = c12242.f3519;
+                if (M3339.f6279) {
+                    C1224 c12242 = this.f4846;
+                    Object[] objArr = c12242.f3521;
+                    int i2 = c12242.f3520;
                     for (int i3 = 0; i3 < i2; i3++) {
                         C1647 c1647 = (C1647) objArr[i3];
-                        this.f4826.getClass();
-                        c1647.m3026(c8064, z);
+                        this.f4827.getClass();
+                        c1647.m3036(c8065, z);
                     }
                 }
-                if (M3329.f6278) {
+                if (M3339.f6279) {
                     ?? c12243 = 0;
-                    while (M3329 != 0) {
-                        if (M3329 instanceof InterfaceC1796) {
-                            ((InterfaceC1796) M3329).mo1281(c1652, PointerEventPass.Main, j);
-                        } else if ((M3329.f6290 & 16) != 0 && (M3329 instanceof AbstractC1788)) {
-                            AbstractC2128 abstractC21282 = ((AbstractC1788) M3329).f5225;
+                    while (M3339 != 0) {
+                        if (M3339 instanceof InterfaceC1796) {
+                            ((InterfaceC1796) M3339).mo1291(c1652, PointerEventPass.Main, j);
+                        } else if ((M3339.f6291 & 16) != 0 && (M3339 instanceof AbstractC1788)) {
+                            AbstractC2128 abstractC21282 = ((AbstractC1788) M3339).f5226;
                             int i4 = 0;
-                            M3329 = M3329;
+                            M3339 = M3339;
                             c12243 = c12243;
                             while (abstractC21282 != null) {
-                                if ((abstractC21282.f6290 & 16) != 0) {
+                                if ((abstractC21282.f6291 & 16) != 0) {
                                     i4++;
                                     c12243 = c12243;
                                     if (i4 == 1) {
-                                        M3329 = abstractC21282;
+                                        M3339 = abstractC21282;
                                     } else {
                                         if (c12243 == 0) {
                                             c12243 = new C1224(0, new AbstractC2128[16]);
                                         }
-                                        if (M3329 != 0) {
-                                            c12243.m2037(M3329);
-                                            M3329 = 0;
+                                        if (M3339 != 0) {
+                                            c12243.m2047(M3339);
+                                            M3339 = 0;
                                         }
-                                        c12243.m2037(abstractC21282);
+                                        c12243.m2047(abstractC21282);
                                     }
                                 }
-                                abstractC21282 = abstractC21282.f6287;
-                                M3329 = M3329;
+                                abstractC21282 = abstractC21282.f6288;
+                                M3339 = M3339;
                                 c12243 = c12243;
                             }
                             if (i4 == 1) {
                             }
                         }
-                        M3329 = AbstractC1785.m3329(c12243);
+                        M3339 = AbstractC1785.m3339(c12243);
                     }
                 }
                 return true;
@@ -247,73 +247,73 @@ public final class C1647 extends C1651 {
     /* JADX WARN: Type inference failed for: r8v8 */
     /* JADX WARN: Type inference failed for: r8v9 */
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final boolean m3027(C8064 c8064) {
+    public final boolean m3037(C8065 c8065) {
         C1748 c1748;
-        C0263 c0263 = this.f4827;
+        C0263 c0263 = this.f4828;
         boolean z = false;
         z = false;
         z = false;
-        if (c0263.m827() != 0) {
-            AbstractC2128 abstractC2128 = this.f4829;
-            if (abstractC2128.f6278) {
-                AbstractC1794 abstractC1794 = abstractC2128.f6285;
-                if ((abstractC1794 == null || (c1748 = abstractC1794.f5258) == null) ? false : c1748.m3232()) {
-                    C1652 c1652 = this.f4831;
+        if (c0263.m828() != 0) {
+            AbstractC2128 abstractC2128 = this.f4830;
+            if (abstractC2128.f6279) {
+                AbstractC1794 abstractC1794 = abstractC2128.f6286;
+                if ((abstractC1794 == null || (c1748 = abstractC1794.f5259) == null) ? false : c1748.m3242()) {
+                    C1652 c1652 = this.f4832;
                     c1652.getClass();
-                    AbstractC1794 abstractC17942 = this.f4826;
+                    AbstractC1794 abstractC17942 = this.f4827;
                     abstractC17942.getClass();
-                    long j = abstractC17942.f4997;
-                    ?? M3329 = abstractC2128;
+                    long j = abstractC17942.f4998;
+                    ?? M3339 = abstractC2128;
                     ?? c1224 = 0;
-                    while (M3329 != 0) {
-                        if (M3329 instanceof InterfaceC1796) {
-                            ((InterfaceC1796) M3329).mo1281(c1652, PointerEventPass.Final, j);
-                        } else if ((M3329.f6290 & 16) != 0 && (M3329 instanceof AbstractC1788)) {
-                            AbstractC2128 abstractC21282 = ((AbstractC1788) M3329).f5225;
+                    while (M3339 != 0) {
+                        if (M3339 instanceof InterfaceC1796) {
+                            ((InterfaceC1796) M3339).mo1291(c1652, PointerEventPass.Final, j);
+                        } else if ((M3339.f6291 & 16) != 0 && (M3339 instanceof AbstractC1788)) {
+                            AbstractC2128 abstractC21282 = ((AbstractC1788) M3339).f5226;
                             int i = 0;
-                            M3329 = M3329;
+                            M3339 = M3339;
                             c1224 = c1224;
                             while (abstractC21282 != null) {
-                                if ((abstractC21282.f6290 & 16) != 0) {
+                                if ((abstractC21282.f6291 & 16) != 0) {
                                     i++;
                                     c1224 = c1224;
                                     if (i == 1) {
-                                        M3329 = abstractC21282;
+                                        M3339 = abstractC21282;
                                     } else {
                                         if (c1224 == 0) {
                                             c1224 = new C1224(0, new AbstractC2128[16]);
                                         }
-                                        if (M3329 != 0) {
-                                            c1224.m2037(M3329);
-                                            M3329 = 0;
+                                        if (M3339 != 0) {
+                                            c1224.m2047(M3339);
+                                            M3339 = 0;
                                         }
-                                        c1224.m2037(abstractC21282);
+                                        c1224.m2047(abstractC21282);
                                     }
                                 }
-                                abstractC21282 = abstractC21282.f6287;
-                                M3329 = M3329;
+                                abstractC21282 = abstractC21282.f6288;
+                                M3339 = M3339;
                                 c1224 = c1224;
                             }
                             if (i == 1) {
                             }
                         }
-                        M3329 = AbstractC1785.m3329(c1224);
+                        M3339 = AbstractC1785.m3339(c1224);
                     }
-                    if (abstractC2128.f6278) {
-                        C1224 c12242 = this.f4845;
-                        Object[] objArr = c12242.f3520;
-                        int i2 = c12242.f3519;
+                    if (abstractC2128.f6279) {
+                        C1224 c12242 = this.f4846;
+                        Object[] objArr = c12242.f3521;
+                        int i2 = c12242.f3520;
                         for (int i3 = 0; i3 < i2; i3++) {
-                            ((C1647) objArr[i3]).m3027(c8064);
+                            ((C1647) objArr[i3]).m3037(c8065);
                         }
                     }
                     z = true;
                 }
             }
         }
-        mo3029(c8064);
-        c0263.m826();
-        this.f4826 = null;
+        mo3039(c8065);
+        c0263.m827();
+        this.f4827 = null;
         return z;
     }
 
@@ -342,74 +342,74 @@ public final class C1647 extends C1651 {
     /* JADX WARN: Type inference failed for: r8v8 */
     /* JADX WARN: Type inference failed for: r8v9 */
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m3028() {
-        C1224 c1224 = this.f4845;
-        Object[] objArr = c1224.f3520;
-        int i = c1224.f3519;
+    public final void m3038() {
+        C1224 c1224 = this.f4846;
+        Object[] objArr = c1224.f3521;
+        int i = c1224.f3520;
         for (int i2 = 0; i2 < i; i2++) {
-            ((C1647) objArr[i2]).m3028();
+            ((C1647) objArr[i2]).m3038();
         }
-        ?? M3329 = this.f4829;
+        ?? M3339 = this.f4830;
         ?? c12242 = 0;
-        while (M3329 != 0) {
-            if (M3329 instanceof InterfaceC1796) {
-                ((InterfaceC1796) M3329).mo1214();
-            } else if ((M3329.f6290 & 16) != 0 && (M3329 instanceof AbstractC1788)) {
-                AbstractC2128 abstractC2128 = ((AbstractC1788) M3329).f5225;
+        while (M3339 != 0) {
+            if (M3339 instanceof InterfaceC1796) {
+                ((InterfaceC1796) M3339).mo1224();
+            } else if ((M3339.f6291 & 16) != 0 && (M3339 instanceof AbstractC1788)) {
+                AbstractC2128 abstractC2128 = ((AbstractC1788) M3339).f5226;
                 int i3 = 0;
                 c12242 = c12242;
-                M3329 = M3329;
+                M3339 = M3339;
                 while (abstractC2128 != null) {
-                    if ((abstractC2128.f6290 & 16) != 0) {
+                    if ((abstractC2128.f6291 & 16) != 0) {
                         i3++;
                         c12242 = c12242;
                         if (i3 == 1) {
-                            M3329 = abstractC2128;
+                            M3339 = abstractC2128;
                         } else {
                             if (c12242 == 0) {
                                 c12242 = new C1224(0, new AbstractC2128[16]);
                             }
-                            if (M3329 != 0) {
-                                c12242.m2037(M3329);
-                                M3329 = 0;
+                            if (M3339 != 0) {
+                                c12242.m2047(M3339);
+                                M3339 = 0;
                             }
-                            c12242.m2037(abstractC2128);
+                            c12242.m2047(abstractC2128);
                         }
                     }
-                    abstractC2128 = abstractC2128.f6287;
+                    abstractC2128 = abstractC2128.f6288;
                     c12242 = c12242;
-                    M3329 = M3329;
+                    M3339 = M3339;
                 }
                 if (i3 == 1) {
                 }
             }
-            M3329 = AbstractC1785.m3329(c12242);
+            M3339 = AbstractC1785.m3339(c12242);
         }
     }
 
     @Override // androidx.compose.ui.input.pointer.C1651
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo3029(C8064 c8064) {
-        super.mo3029(c8064);
-        C1652 c1652 = this.f4831;
+    public final void mo3039(C8065 c8065) {
+        super.mo3039(c8065);
+        C1652 c1652 = this.f4832;
         if (c1652 == null) {
             return;
         }
-        this.f4830 = this.f4832;
-        List list = c1652.f4851;
+        this.f4831 = this.f4833;
+        List list = c1652.f4852;
         int size = list.size();
         for (int i = 0; i < size; i++) {
             C1643 c1643 = (C1643) list.get(i);
-            boolean z = c1643.f4805;
-            long j = c1643.f4808;
-            boolean zM13522 = c8064.m13522(j);
-            boolean z2 = this.f4832;
-            if ((!z && !zM13522) || (!z && !z2)) {
-                this.f4828.m348(j);
+            boolean z = c1643.f4806;
+            long j = c1643.f4809;
+            boolean zM13551 = c8065.m13551(j);
+            boolean z2 = this.f4833;
+            if ((!z && !zM13551) || (!z && !z2)) {
+                this.f4829.m349(j);
             }
         }
-        this.f4832 = false;
-        this.f4833 = c1652.f4846 == 5;
+        this.f4833 = false;
+        this.f4834 = c1652.f4847 == 5;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -448,11 +448,11 @@ public final class C1647 extends C1651 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean mo3030(androidx.collection.C0263 r56, androidx.compose.ui.layout.InterfaceC1695 r57, p232.C8064 r58, boolean r59) {
+    public final boolean mo3040(androidx.collection.C0263 r56, androidx.compose.ui.layout.InterfaceC1695 r57, p232.C8065 r58, boolean r59) {
         /*
             Method dump skipped, instruction units count: 754
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.input.pointer.C1647.mo3030(androidx.collection.飘花落叶言子楪兰世哲苏, androidx.compose.ui.layout.飘花落叶言子楪兰苏哲世, 飘花落叶言楪世苏兰哲子.飘花落叶言子楪哲兰世苏, boolean):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.input.pointer.C1647.mo3040(androidx.collection.飘花落叶言子楪兰世哲苏, androidx.compose.ui.layout.飘花落叶言子楪兰苏哲世, 飘花落叶言楪世苏兰哲子.飘花落叶言子楪哲兰世苏, boolean):boolean");
     }
 }

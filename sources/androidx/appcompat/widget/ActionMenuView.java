@@ -15,16 +15,16 @@ import android.widget.LinearLayout;
 import androidx.appcompat.app.C0064;
 import androidx.appcompat.app.C0113;
 import androidx.appcompat.view.menu.ActionMenuItemView;
-import p190.C7799;
-import p190.InterfaceC7787;
+import p190.C7800;
 import p190.InterfaceC7788;
-import p190.InterfaceC7796;
-import p190.InterfaceC7800;
-import p190.MenuC7801;
+import p190.InterfaceC7789;
+import p190.InterfaceC7797;
+import p190.InterfaceC7801;
+import p190.MenuC7802;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, InterfaceC7787 {
+public class ActionMenuView extends AbstractC0166 implements InterfaceC7801, InterfaceC7788 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
     public final int f450;
@@ -36,7 +36,7 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
     public boolean f452;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public InterfaceC7796 f453;
+    public InterfaceC7797 f453;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
     public final int f454;
@@ -60,7 +60,7 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
     public Context f460;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public MenuC7801 f461;
+    public MenuC7802 f461;
 
     public ActionMenuView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
@@ -73,10 +73,10 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static C0199 m481(ViewGroup.LayoutParams layoutParams) {
+    public static C0199 m482(ViewGroup.LayoutParams layoutParams) {
         C0199 c0199;
         if (layoutParams == null) {
-            return m482();
+            return m483();
         }
         if (layoutParams instanceof C0199) {
             C0199 c01992 = (C0199) layoutParams;
@@ -92,7 +92,7 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static C0199 m482() {
+    public static C0199 m483() {
         C0199 c0199 = new C0199(-2, -2);
         c0199.f803 = false;
         ((LinearLayout.LayoutParams) c0199).gravity = 16;
@@ -111,7 +111,7 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
 
     @Override // androidx.appcompat.widget.AbstractC0166, android.view.ViewGroup
     public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateDefaultLayoutParams() {
-        return m482();
+        return m483();
     }
 
     @Override // androidx.appcompat.widget.AbstractC0166, android.view.ViewGroup
@@ -122,19 +122,19 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
     public Menu getMenu() {
         if (this.f461 == null) {
             Context context = getContext();
-            MenuC7801 menuC7801 = new MenuC7801(context);
-            this.f461 = menuC7801;
-            menuC7801.f21264 = new C0113(this, 2);
+            MenuC7802 menuC7802 = new MenuC7802(context);
+            this.f461 = menuC7802;
+            menuC7802.f21261 = new C0113(this, 2);
             C0197 c0197 = new C0197(context);
             this.f457 = c0197;
             c0197.f779 = true;
             c0197.f778 = true;
-            InterfaceC7788 c0202 = this.f456;
+            InterfaceC7789 c0202 = this.f456;
             if (c0202 == null) {
                 c0202 = new C0202();
             }
             c0197.f788 = c0202;
-            this.f461.m13127(c0197, this.f460);
+            this.f461.m13155(c0197, this.f460);
             C0197 c01972 = this.f457;
             c01972.f790 = this;
             this.f461 = c01972.f795;
@@ -168,10 +168,10 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
         super.onConfigurationChanged(configuration);
         C0197 c0197 = this.f457;
         if (c0197 != null) {
-            c0197.mo613();
-            if (this.f457.m701()) {
+            c0197.mo614();
+            if (this.f457.m702()) {
+                this.f457.m704();
                 this.f457.m703();
-                this.f457.m702();
             }
         }
     }
@@ -181,12 +181,12 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
         super.onDetachedFromWindow();
         C0197 c0197 = this.f457;
         if (c0197 != null) {
-            c0197.m703();
+            c0197.m704();
             C0203 c0203 = c0197.f783;
-            if (c0203 == null || !c0203.m13117()) {
+            if (c0203 == null || !c0203.m13145()) {
                 return;
             }
-            c0203.f21198.dismiss();
+            c0203.f21195.dismiss();
         }
     }
 
@@ -212,7 +212,7 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
                 C0199 c0199 = (C0199) childAt.getLayoutParams();
                 if (c0199.f803) {
                     int measuredWidth = childAt.getMeasuredWidth();
-                    if (m486(i9)) {
+                    if (m487(i9)) {
                         measuredWidth += dividerWidth;
                     }
                     int measuredHeight = childAt.getMeasuredHeight();
@@ -229,7 +229,7 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
                     i7 = 1;
                 } else {
                     paddingRight -= (childAt.getMeasuredWidth() + ((LinearLayout.LayoutParams) c0199).leftMargin) + ((LinearLayout.LayoutParams) c0199).rightMargin;
-                    m486(i9);
+                    m487(i9);
                     i8++;
                 }
             }
@@ -287,7 +287,7 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
         ?? r11;
         int i5;
         int i6;
-        MenuC7801 menuC7801;
+        MenuC7802 menuC7802;
         boolean z = this.f452;
         boolean z2 = View.MeasureSpec.getMode(i) == 1073741824;
         this.f452 = z2;
@@ -295,9 +295,9 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
             this.f455 = 0;
         }
         int size = View.MeasureSpec.getSize(i);
-        if (this.f452 && (menuC7801 = this.f461) != null && size != this.f455) {
+        if (this.f452 && (menuC7802 = this.f461) != null && size != this.f455) {
             this.f455 = size;
-            menuC7801.m13136(true);
+            menuC7802.m13164(true);
         }
         int childCount = getChildCount();
         if (!this.f452 || childCount <= 0) {
@@ -563,25 +563,25 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
     @Override // androidx.appcompat.widget.AbstractC0166
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final /* bridge */ /* synthetic */ C0163 generateDefaultLayoutParams() {
-        return m482();
+        return m483();
     }
 
-    @Override // p190.InterfaceC7800
+    @Override // p190.InterfaceC7801
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final boolean mo458(C7799 c7799) {
-        return this.f461.m13134(c7799, null, 0);
+    public final boolean mo459(C7800 c7800) {
+        return this.f461.m13162(c7800, null, 0);
     }
 
-    @Override // p190.InterfaceC7787
+    @Override // p190.InterfaceC7788
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo459(MenuC7801 menuC7801) {
-        this.f461 = menuC7801;
+    public final void mo460(MenuC7802 menuC7802) {
+        this.f461 = menuC7802;
     }
 
     @Override // androidx.appcompat.widget.AbstractC0166
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final /* bridge */ /* synthetic */ C0163 generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return m481(layoutParams);
+        return m482(layoutParams);
     }
 
     @Override // androidx.appcompat.widget.AbstractC0166
@@ -591,21 +591,21 @@ public class ActionMenuView extends AbstractC0166 implements InterfaceC7800, Int
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final boolean m486(int i) {
-        boolean zMo455 = false;
+    public final boolean m487(int i) {
+        boolean zMo456 = false;
         if (i == 0) {
             return false;
         }
         KeyEvent.Callback childAt = getChildAt(i - 1);
         KeyEvent.Callback childAt2 = getChildAt(i);
         if (i < getChildCount() && (childAt instanceof InterfaceC0201)) {
-            zMo455 = ((InterfaceC0201) childAt).mo455();
+            zMo456 = ((InterfaceC0201) childAt).mo456();
         }
-        return (i <= 0 || !(childAt2 instanceof InterfaceC0201)) ? zMo455 : ((InterfaceC0201) childAt2).mo454() | zMo455;
+        return (i <= 0 || !(childAt2 instanceof InterfaceC0201)) ? zMo456 : ((InterfaceC0201) childAt2).mo455() | zMo456;
     }
 
     @Override // androidx.appcompat.widget.AbstractC0166, android.view.ViewGroup
     public final /* bridge */ /* synthetic */ ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return m481(layoutParams);
+        return m482(layoutParams);
     }
 }

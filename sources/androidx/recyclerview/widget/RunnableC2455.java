@@ -1,19 +1,19 @@
 package androidx.recyclerview.widget;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC2455 implements Runnable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ RecyclerView f7304;
+    public final /* synthetic */ RecyclerView f7305;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f7305;
+    public final /* synthetic */ int f7306;
 
     public /* synthetic */ RunnableC2455(RecyclerView recyclerView, int i) {
-        this.f7305 = i;
-        this.f7304 = recyclerView;
+        this.f7306 = i;
+        this.f7305 = recyclerView;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:44:0x0115  */

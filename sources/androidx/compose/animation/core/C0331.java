@@ -4,16 +4,16 @@ import androidx.compose.foundation.layout.C0621;
 import androidx.compose.runtime.AbstractC1347;
 import androidx.compose.runtime.AbstractC1367;
 import androidx.compose.runtime.InterfaceC1395;
-import kotlin.C5175;
-import kotlin.coroutines.InterfaceC4356;
+import androidx.window.area.AbstractC2567;
+import kotlin.C5176;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import kotlin.jvm.internal.AbstractC4394;
-import p000.AbstractC6087;
-import p052.InterfaceC6557;
+import kotlin.jvm.internal.AbstractC4395;
+import p052.InterfaceC6558;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0331 {
 
@@ -55,8 +55,8 @@ public final class C0331 {
         this.f1128 = obj2;
         C0350 c0350 = new C0350(interfaceC0358, obj, null, 60);
         this.f1127 = c0350;
-        this.f1126 = AbstractC1367.m2465(Boolean.FALSE);
-        this.f1125 = AbstractC1367.m2465(obj);
+        this.f1126 = AbstractC1367.m2474(Boolean.FALSE);
+        this.f1125 = AbstractC1367.m2474(obj);
         this.f1124 = new C0304();
         this.f1131 = new C0299(obj2);
         AbstractC0343 abstractC0343 = c0350.f1200;
@@ -70,81 +70,81 @@ public final class C0331 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static Object m1028(C0331 c0331, Object obj, InterfaceC0349 interfaceC0349, Object obj2, C0621 c0621, InterfaceC4356 interfaceC4356, int i) {
+    public static Object m1029(C0331 c0331, Object obj, InterfaceC0349 interfaceC0349, Object obj2, C0621 c0621, InterfaceC4357 interfaceC4357, int i) {
         if ((i & 2) != 0) {
             interfaceC0349 = c0331.f1131;
         }
         InterfaceC0349 interfaceC03492 = interfaceC0349;
         if ((i & 4) != 0) {
-            obj2 = c0331.f1129.mo1060().invoke(c0331.f1127.f1200);
+            obj2 = c0331.f1129.mo1061().invoke(c0331.f1127.f1200);
         }
         if ((i & 8) != 0) {
             c0621 = null;
         }
-        Object objM1032 = c0331.m1032();
+        Object objM1033 = c0331.m1033();
         InterfaceC0358 interfaceC0358 = c0331.f1129;
-        return c0331.m1031(new C0374(interfaceC03492, interfaceC0358, objM1032, obj, (AbstractC0343) interfaceC0358.mo1061().invoke(obj2)), obj2, c0621, interfaceC4356);
+        return c0331.m1032(new C0374(interfaceC03492, interfaceC0358, objM1033, obj, (AbstractC0343) interfaceC0358.mo1062().invoke(obj2)), obj2, c0621, interfaceC4357);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final void m1029(C0331 c0331) {
+    public static final void m1030(C0331 c0331) {
         C0350 c0350 = c0331.f1127;
-        c0350.f1200.mo1037();
+        c0350.f1200.mo1038();
         c0350.f1197 = Long.MIN_VALUE;
         ((AbstractC1347) c0331.f1126).setValue(Boolean.FALSE);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final Object m1030(Object obj, InterfaceC4356 interfaceC4356) {
-        Object objM931 = C0304.m931(this.f1124, new Animatable$snapTo$2(this, obj, null), interfaceC4356);
-        return objM931 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM931 : C5175.f14739;
+    public final Object m1031(Object obj, InterfaceC4357 interfaceC4357) {
+        Object objM932 = C0304.m932(this.f1124, new Animatable$snapTo$2(this, obj, null), interfaceC4357);
+        return objM932 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM932 : C5176.f14739;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Object m1031(InterfaceC0327 interfaceC0327, Object obj, InterfaceC6557 interfaceC6557, InterfaceC4356 interfaceC4356) {
-        return C0304.m931(this.f1124, new Animatable$runAnimation$2(this, obj, interfaceC0327, this.f1127.f1197, interfaceC6557, null), interfaceC4356);
+    public final Object m1032(InterfaceC0327 interfaceC0327, Object obj, InterfaceC6558 interfaceC6558, InterfaceC4357 interfaceC4357) {
+        return C0304.m932(this.f1124, new Animatable$runAnimation$2(this, obj, interfaceC0327, this.f1127.f1197, interfaceC6558, null), interfaceC4357);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Object m1032() {
+    public final Object m1033() {
         return ((AbstractC1347) this.f1127.f1199).getValue();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Object m1033(Object obj) {
-        if (!AbstractC4394.m8917(this.f1134, this.f1130) || !AbstractC4394.m8917(this.f1132, this.f1133)) {
+    public final Object m1034(Object obj) {
+        if (!AbstractC4395.m8907(this.f1134, this.f1130) || !AbstractC4395.m8907(this.f1132, this.f1133)) {
             InterfaceC0358 interfaceC0358 = this.f1129;
-            AbstractC0343 abstractC0343 = (AbstractC0343) interfaceC0358.mo1061().invoke(obj);
-            int iMo1039 = abstractC0343.mo1039();
+            AbstractC0343 abstractC0343 = (AbstractC0343) interfaceC0358.mo1062().invoke(obj);
+            int iMo1040 = abstractC0343.mo1040();
             boolean z = false;
-            for (int i = 0; i < iMo1039; i++) {
-                if (abstractC0343.mo1040(i) < this.f1134.mo1040(i) || abstractC0343.mo1040(i) > this.f1132.mo1040(i)) {
-                    abstractC0343.mo1036(AbstractC6087.m11419(abstractC0343.mo1040(i), this.f1134.mo1040(i), this.f1132.mo1040(i)), i);
+            for (int i = 0; i < iMo1040; i++) {
+                if (abstractC0343.mo1041(i) < this.f1134.mo1041(i) || abstractC0343.mo1041(i) > this.f1132.mo1041(i)) {
+                    abstractC0343.mo1037(AbstractC2567.m5071(abstractC0343.mo1041(i), this.f1134.mo1041(i), this.f1132.mo1041(i)), i);
                     z = true;
                 }
             }
             if (z) {
-                return interfaceC0358.mo1060().invoke(abstractC0343);
+                return interfaceC0358.mo1061().invoke(abstractC0343);
             }
         }
         return obj;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void m1034(Float f, Float f2) {
+    public final void m1035(Float f, Float f2) {
         InterfaceC0358 interfaceC0358 = this.f1129;
-        AbstractC0343 abstractC0343 = (AbstractC0343) interfaceC0358.mo1061().invoke(f);
+        AbstractC0343 abstractC0343 = (AbstractC0343) interfaceC0358.mo1062().invoke(f);
         if (abstractC0343 == null) {
             abstractC0343 = this.f1130;
         }
-        AbstractC0343 abstractC03432 = (AbstractC0343) interfaceC0358.mo1061().invoke(f2);
+        AbstractC0343 abstractC03432 = (AbstractC0343) interfaceC0358.mo1062().invoke(f2);
         if (abstractC03432 == null) {
             abstractC03432 = this.f1133;
         }
-        int iMo1039 = abstractC0343.mo1039();
-        for (int i = 0; i < iMo1039; i++) {
-            if (abstractC0343.mo1040(i) > abstractC03432.mo1040(i)) {
-                AbstractC0300.m927("Lower bound must be no greater than upper bound on *all* dimensions. The provided lower bound: " + abstractC0343 + " is greater than upper bound " + abstractC03432 + " on index " + i);
+        int iMo1040 = abstractC0343.mo1040();
+        for (int i = 0; i < iMo1040; i++) {
+            if (abstractC0343.mo1041(i) > abstractC03432.mo1041(i)) {
+                AbstractC0300.m928("Lower bound must be no greater than upper bound on *all* dimensions. The provided lower bound: " + abstractC0343 + " is greater than upper bound " + abstractC03432 + " on index " + i);
             }
         }
         this.f1134 = abstractC0343;
@@ -152,17 +152,17 @@ public final class C0331 {
         if (((Boolean) ((AbstractC1347) this.f1126).getValue()).booleanValue()) {
             return;
         }
-        Object objM1033 = m1033(m1032());
-        if (AbstractC4394.m8917(objM1033, m1032())) {
+        Object objM1034 = m1034(m1033());
+        if (AbstractC4395.m8907(objM1034, m1033())) {
             return;
         }
-        ((AbstractC1347) this.f1127.f1199).setValue(objM1033);
+        ((AbstractC1347) this.f1127.f1199).setValue(objM1034);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final Object m1035(SuspendLambda suspendLambda) {
-        Object objM931 = C0304.m931(this.f1124, new Animatable$stop$2(this, null), suspendLambda);
-        return objM931 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM931 : C5175.f14739;
+    public final Object m1036(SuspendLambda suspendLambda) {
+        Object objM932 = C0304.m932(this.f1124, new Animatable$stop$2(this, null), suspendLambda);
+        return objM932 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM932 : C5176.f14739;
     }
 
     public /* synthetic */ C0331(Object obj, C0357 c0357, Object obj2, int i) {

@@ -1,14 +1,16 @@
 package kotlin.reflect.jvm.internal.impl.load.kotlin;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+import kotlin.reflect.jvm.internal.impl.resolve.jvm.JvmPrimitiveType;
+
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4641 extends AbstractC4644 {
+public final class C4641 extends AbstractC4645 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final String f13564;
+    public final JvmPrimitiveType f13567;
 
-    public C4641(String str) {
-        this.f13564 = str;
+    public C4641(JvmPrimitiveType jvmPrimitiveType) {
+        this.f13567 = jvmPrimitiveType;
     }
 }

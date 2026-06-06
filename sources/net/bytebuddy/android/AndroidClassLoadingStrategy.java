@@ -11,7 +11,7 @@ import com.android.dx.dex.file.ClassDefItem;
 import dalvik.system.BaseDexClassLoader;
 import dalvik.system.DexClassLoader;
 import dalvik.system.DexFile;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
@@ -35,10 +35,10 @@ import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrategy<ClassLoader> {
     private static final String DEX_CLASS_FILE = "classes.dex";
@@ -63,7 +63,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
 
     public AndroidClassLoadingStrategy(File file, DexProcessor dexProcessor) {
         if (!file.isDirectory()) {
-            C4210.m8614(file, "Not a directory ");
+            C4211.m8604(file, "Not a directory ");
             throw null;
         }
         this.privateDirectory = file;
@@ -109,14 +109,14 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Injecting extends AndroidClassLoadingStrategy {
         private static final Dispatcher DISPATCHER;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Dispatcher {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForAndroidPVm implements Dispatcher {
 
                 @AlwaysNull
@@ -132,7 +132,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                     try {
                         return Class.forName(typeDescription.getName(), false, classLoader);
                     } catch (ClassNotFoundException e) {
-                        C8796.m14449(AbstractC2442.m4566("Could not locate ", typeDescription), e);
+                        C8791.m14473(AbstractC2442.m4572("Could not locate ", typeDescription), e);
                         return null;
                     }
                 }
@@ -141,27 +141,27 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                 @MaybeNull
                 public DexFile loadDex(File file, File file2, @MaybeNull ClassLoader classLoader, RandomString randomString) throws IOException {
                     if (!(classLoader instanceof BaseDexClassLoader)) {
-                        C4210.m8614(classLoader, "On Android P, a class injection can only be applied to BaseDexClassLoader: ");
+                        C4211.m8604(classLoader, "On Android P, a class injection can only be applied to BaseDexClassLoader: ");
                         return null;
                     }
                     try {
                         this.addDexPath.invoke(classLoader, file2.getAbsolutePath(), Boolean.FALSE);
                         return NO_RETURN_VALUE;
                     } catch (IllegalAccessException e) {
-                        C8796.m14449("Cannot access BaseDexClassLoader#addDexPath(String, boolean)", e);
+                        C8791.m14473("Cannot access BaseDexClassLoader#addDexPath(String, boolean)", e);
                         return null;
                     } catch (InvocationTargetException e2) {
                         Throwable targetException = e2.getTargetException();
                         if (targetException instanceof IOException) {
                             throw ((IOException) targetException);
                         }
-                        C8796.m14449("Cannot invoke BaseDexClassLoader#addDexPath(String, boolean)", targetException);
+                        C8791.m14473("Cannot invoke BaseDexClassLoader#addDexPath(String, boolean)", targetException);
                         return null;
                     }
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum ForLegacyVm implements Dispatcher {
                 INSTANCE;
 
@@ -232,7 +232,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
             if (classLoader != null) {
                 return super.load(classLoader, map);
             }
-            C5919.m11249("Cannot inject classes into the bootstrap class loader on Android");
+            C5925.m11310("Cannot inject classes into the bootstrap class loader on Android");
             return null;
         }
 
@@ -241,7 +241,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Wrapping extends AndroidClassLoadingStrategy {
         public Wrapping(File file) {
             this(file, DexProcessor.ForSdkCompiler.makeDefault());
@@ -255,7 +255,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                 try {
                     map.put(typeDescription, Class.forName(typeDescription.getName(), false, dexClassLoader));
                 } catch (ClassNotFoundException e) {
-                    C8796.m14449(AbstractC2442.m4566("Cannot load ", typeDescription), e);
+                    C8791.m14473(AbstractC2442.m4572("Cannot load ", typeDescription), e);
                     return null;
                 }
             }
@@ -267,10 +267,10 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface FileProcessor {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ForReadOnlyClassFile implements FileProcessor {
             private final Set<?> permissions;
             private final Method setPosixFilePermissions;
@@ -287,19 +287,19 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                 try {
                     this.setPosixFilePermissions.invoke(null, this.toPath.invoke(file, null), this.permissions);
                 } catch (IllegalAccessException e) {
-                    C8796.m14449("Cannot access file system permissions", e);
+                    C8791.m14473("Cannot access file system permissions", e);
                 } catch (InvocationTargetException e2) {
                     if (e2.getTargetException() instanceof UnsupportedOperationException) {
                         return;
                     }
-                    C8796.m14449("Cannot invoke file system permissions method", e2.getTargetException());
+                    C8791.m14473("Cannot invoke file system permissions method", e2.getTargetException());
                 }
             }
         }
 
         void accept(File file);
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum Disabled implements FileProcessor {
             INSTANCE;
 
@@ -309,10 +309,10 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface DexProcessor {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Conversion {
             void drainTo(OutputStream outputStream);
 
@@ -321,7 +321,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
 
         Conversion create();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ForSdkCompiler implements DexProcessor {
             private static final String CLASS_FILE_EXTENSION = ".class";
             private static final int DEX_COMPATIBLE_API_VERSION = 13;
@@ -333,7 +333,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
             private final CfOptions dexCompilerOptions;
             private final DexOptions dexFileOptions;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class Conversion implements Conversion {
                 private static final boolean NON_STRICT = false;
                 private final com.android.dx.dex.file.DexFile dexFile;
@@ -390,10 +390,10 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                 return new Conversion(new com.android.dx.dex.file.DexFile(this.dexFileOptions));
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Dispatcher {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForLegacyVm implements Dispatcher {
                     private final Field targetApi;
                     private final Method translate;
@@ -408,7 +408,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                         try {
                             this.targetApi.set(dexOptions, Integer.valueOf(i));
                         } catch (IllegalAccessException e) {
-                            C8796.m14449("Cannot access an Android dex file translation method", e);
+                            C8791.m14473("Cannot access an Android dex file translation method", e);
                         }
                     }
 
@@ -417,16 +417,16 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                         try {
                             return (ClassDefItem) this.translate.invoke(null, directClassFile, bArr, cfOptions, dexOptions, dexFile);
                         } catch (IllegalAccessException e) {
-                            C8796.m14449("Cannot access an Android dex file translation method", e);
+                            C8791.m14473("Cannot access an Android dex file translation method", e);
                             return null;
                         } catch (InvocationTargetException e2) {
-                            C8796.m14449("Cannot invoke Android dex file translation method", e2.getTargetException());
+                            C8791.m14473("Cannot invoke Android dex file translation method", e2.getTargetException());
                             return null;
                         }
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class Unavailable implements Dispatcher {
                     private final String message;
 
@@ -449,7 +449,7 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
 
                 ClassDefItem translate(DirectClassFile directClassFile, byte[] bArr, CfOptions cfOptions, DexOptions dexOptions, com.android.dx.dex.file.DexFile dexFile);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForApi26LevelCompatibleVm implements Dispatcher {
                     private final Constructor<?> dxContext;
                     private final Method translate;
@@ -464,13 +464,13 @@ public abstract class AndroidClassLoadingStrategy implements ClassLoadingStrateg
                         try {
                             return (ClassDefItem) this.translate.invoke(null, this.dxContext.newInstance(null), directClassFile, bArr, cfOptions, dexOptions, dexFile);
                         } catch (IllegalAccessException e) {
-                            C8796.m14449("Cannot access an Android dex file translation method", e);
+                            C8791.m14473("Cannot access an Android dex file translation method", e);
                             return null;
                         } catch (InstantiationException e2) {
-                            C8796.m14449("Cannot instantiate dex context", e2);
+                            C8791.m14473("Cannot instantiate dex context", e2);
                             return null;
                         } catch (InvocationTargetException e3) {
-                            C8796.m14449("Cannot invoke Android dex file translation method", e3.getTargetException());
+                            C8791.m14473("Cannot invoke Android dex file translation method", e3.getTargetException());
                             return null;
                         }
                     }

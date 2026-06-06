@@ -1,13 +1,13 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MapItem extends OffsettedItem {
     private static final int ALIGNMENT = 4;
@@ -21,23 +21,23 @@ public final class MapItem extends OffsettedItem {
     private MapItem(ItemType itemType, Section section, Item item, Item item2, int i) {
         super(4, 12);
         if (itemType == null) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
             throw null;
         }
         if (section == null) {
-            C2632.m5298("section == null");
+            C2633.m5343("section == null");
             throw null;
         }
         if (item == null) {
-            C2632.m5298("firstItem == null");
+            C2633.m5343("firstItem == null");
             throw null;
         }
         if (item2 == null) {
-            C2632.m5298("lastItem == null");
+            C2633.m5343("lastItem == null");
             throw null;
         }
         if (i <= 0) {
-            C5919.m11249("itemCount <= 0");
+            C5925.m11310("itemCount <= 0");
             throw null;
         }
         this.type = itemType;
@@ -49,11 +49,11 @@ public final class MapItem extends OffsettedItem {
 
     public static void addMap(Section[] sectionArr, MixedItemSection mixedItemSection) {
         if (sectionArr == null) {
-            C2632.m5298("sections == null");
+            C2633.m5343("sections == null");
             return;
         }
         if (mixedItemSection.items().size() != 0) {
-            C5919.m11249("mapSection.items().size() != 0");
+            C5925.m11310("mapSection.items().size() != 0");
             return;
         }
         ArrayList arrayList = new ArrayList(50);
@@ -120,7 +120,7 @@ public final class MapItem extends OffsettedItem {
             annotatedOutput.annotate(2, sb.toString());
             annotatedOutput.annotate(2, "  unused: 0");
             annotatedOutput.annotate(4, "  size:   " + Hex.u4(this.itemCount));
-            AbstractC2442.m4552(fileOffset, new StringBuilder("  offset: "), annotatedOutput, 4);
+            AbstractC2442.m4563(fileOffset, new StringBuilder("  offset: "), annotatedOutput, 4);
         }
         annotatedOutput.writeShort(mapValue);
         annotatedOutput.writeShort(0);
@@ -142,7 +142,7 @@ public final class MapItem extends OffsettedItem {
             this.itemCount = 1;
             return;
         }
-        C2632.m5298("section == null");
+        C2633.m5343("section == null");
         throw null;
     }
 }

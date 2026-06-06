@@ -1,62 +1,81 @@
 package kotlin.text;
 
-import java.util.List;
-import java.util.regex.Matcher;
-import kotlin.collections.C4327;
-import p000.AbstractC6087;
-import p048.C6518;
+import bsh.C2633;
+import java.util.Iterator;
+import p054.InterfaceC6567;
 
-/* JADX INFO: renamed from: kotlin.text.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.text.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5147 implements InterfaceC5149 {
+public final class C5147 implements Iterator, InterfaceC6567 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public C4327 f14696;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public int f14691;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C5150 f14697 = new C5150(this, 0);
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public int f14692;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final CharSequence f14698;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public int f14693;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Matcher f14699;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public int f14694;
 
-    public C5147(Matcher matcher, CharSequence charSequence) {
-        this.f14699 = matcher;
-        this.f14698 = charSequence;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final String f14695;
+
+    public C5147(String str) {
+        this.f14695 = str;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C5147 m10175() {
-        Matcher matcher = this.f14699;
-        int iEnd = matcher.end() + (matcher.end() == matcher.start() ? 1 : 0);
-        CharSequence charSequence = this.f14698;
-        if (iEnd > charSequence.length()) {
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        int i;
+        int i2;
+        int i3 = this.f14693;
+        if (i3 != 0) {
+            return i3 == 1;
+        }
+        if (this.f14691 < 0) {
+            this.f14693 = 2;
+            return false;
+        }
+        String str = this.f14695;
+        int length = str.length();
+        int length2 = str.length();
+        for (int i4 = this.f14694; i4 < length2; i4++) {
+            char cCharAt = str.charAt(i4);
+            if (cCharAt == '\n' || cCharAt == '\r') {
+                i = (cCharAt == '\r' && (i2 = i4 + 1) < str.length() && str.charAt(i2) == '\n') ? 2 : 1;
+                length = i4;
+                this.f14693 = 1;
+                this.f14691 = i;
+                this.f14692 = length;
+                return true;
+            }
+        }
+        i = -1;
+        this.f14693 = 1;
+        this.f14691 = i;
+        this.f14692 = length;
+        return true;
+    }
+
+    @Override // java.util.Iterator
+    public final Object next() {
+        if (!hasNext()) {
+            C2633.m5336();
             return null;
         }
-        Matcher matcher2 = matcher.pattern().matcher(charSequence);
-        matcher2.getClass();
-        if (matcher2.find(iEnd)) {
-            return new C5147(matcher2, charSequence);
-        }
-        return null;
+        this.f14693 = 0;
+        int i = this.f14692;
+        int i2 = this.f14694;
+        this.f14694 = this.f14691 + i;
+        return this.f14695.subSequence(i2, i).toString();
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6518 m10176() {
-        Matcher matcher = this.f14699;
-        return AbstractC6087.m11422(matcher.start(), matcher.end());
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List m10177() {
-        if (this.f14696 == null) {
-            this.f14696 = new C4327(this);
-        }
-        C4327 c4327 = this.f14696;
-        c4327.getClass();
-        return c4327;
+    @Override // java.util.Iterator
+    public final void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

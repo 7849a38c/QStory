@@ -2,11 +2,11 @@ package org.apache.commons.lang3.mutable;
 
 import java.io.Serializable;
 import java.util.Objects;
-import p369.InterfaceC8961;
+import p369.InterfaceC8957;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class MutableObject<T> implements InterfaceC8961, Serializable {
+public class MutableObject<T> implements InterfaceC8957, Serializable {
     private static final long serialVersionUID = 86241875189L;
     private T value;
 
@@ -32,7 +32,7 @@ public class MutableObject<T> implements InterfaceC8961, Serializable {
         return getValue();
     }
 
-    @Override // p369.InterfaceC8961
+    @Override // p369.InterfaceC8957
     @Deprecated
     public T getValue() {
         return this.value;

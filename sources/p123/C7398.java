@@ -1,156 +1,104 @@
 package p123;
 
-import java.util.AbstractMap;
-import java.util.Collection;
-import java.util.Map;
-import java.util.Set;
-import p054.InterfaceC6562;
-import p115.C7335;
-import p115.C7336;
+import androidx.collection.C0276;
+import bsh.C2633;
+import com.bumptech.glide.AbstractC3065;
+import kotlin.jvm.internal.AbstractC4388;
+import kotlin.jvm.internal.AbstractC4395;
 
-/* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C7398 extends AbstractMap implements Map, InterfaceC6562 {
+public class C7398 extends AbstractC7400 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public int f20064;
+    public Object f20055;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public Object f20065;
+    public final C7399 f20056;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public int f20066;
+    public boolean f20057;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public C7335 f20067 = new C7335();
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public int f20058;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public C7406 f20068;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public C7400 f20069;
-
-    public C7398(C7400 c7400) {
-        this.f20069 = c7400;
-        this.f20068 = c7400.f20075;
-        this.f20066 = c7400.f20074;
+    public C7398(C7399 c7399, AbstractC7408[] abstractC7408Arr) {
+        super(c7399.f20063, abstractC7408Arr);
+        this.f20056 = c7399;
+        this.f20058 = c7399.f20059;
     }
 
-    @Override // java.util.AbstractMap, java.util.Map
-    public final void clear() {
-        this.f20068 = C7406.f20081;
-        m12542(0);
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public boolean containsKey(Object obj) {
-        return this.f20068.m12549(obj, obj != null ? obj.hashCode() : 0, 0);
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Set entrySet() {
-        return new C7396(0, this);
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public Object get(Object obj) {
-        return this.f20068.m12566(obj, obj != null ? obj.hashCode() : 0, 0);
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Set keySet() {
-        return new C7396(1, this);
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Object put(Object obj, Object obj2) {
-        this.f20065 = null;
-        this.f20068 = this.f20068.m12568(obj != null ? obj.hashCode() : 0, obj, obj2, 0, this);
-        return this.f20065;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final void putAll(Map map) {
-        C7400 c7400Mo2163 = null;
-        C7400 c7400 = map instanceof C7400 ? (C7400) map : null;
-        if (c7400 == null) {
-            C7398 c7398 = map instanceof C7398 ? (C7398) map : null;
-            if (c7398 != null) {
-                c7400Mo2163 = c7398.mo2163();
-            }
-        } else {
-            c7400Mo2163 = c7400;
+    @Override // p123.AbstractC7400, java.util.Iterator
+    public final Object next() {
+        if (this.f20056.f20059 != this.f20058) {
+            C0276.m840();
+            return null;
         }
-        if (c7400Mo2163 == null) {
-            super.putAll(map);
+        if (!this.f20066) {
+            C2633.m5336();
+            return null;
+        }
+        AbstractC7408 abstractC7408 = this.f20067[this.f20065];
+        this.f20055 = abstractC7408.f20083[abstractC7408.f20082];
+        this.f20057 = true;
+        return super.next();
+    }
+
+    @Override // p123.AbstractC7400, java.util.Iterator
+    public final void remove() {
+        if (!this.f20057) {
+            C2633.m5341();
             return;
         }
-        C7336 c7336 = new C7336();
-        c7336.f19554 = 0;
-        int i = this.f20066;
-        C7406 c7406 = this.f20068;
-        C7406 c74062 = c7400Mo2163.f20075;
-        c74062.getClass();
-        this.f20068 = c7406.m12560(c74062, 0, c7336, this);
-        int i2 = (c7400Mo2163.f20074 + i) - c7336.f19554;
-        if (i != i2) {
-            m12542(i2);
+        boolean z = this.f20066;
+        C7399 c7399 = this.f20056;
+        if (!z) {
+            AbstractC4388.m8890(c7399).remove(this.f20055);
+        } else {
+            if (!z) {
+                C2633.m5336();
+                return;
+            }
+            AbstractC7408 abstractC7408 = this.f20067[this.f20065];
+            Object obj = abstractC7408.f20083[abstractC7408.f20082];
+            AbstractC4388.m8890(c7399).remove(this.f20055);
+            m12568(obj != null ? obj.hashCode() : 0, c7399.f20063, obj, 0);
         }
+        this.f20055 = null;
+        this.f20057 = false;
+        this.f20058 = c7399.f20059;
     }
 
-    @Override // java.util.Map
-    public final boolean remove(Object obj, Object obj2) {
-        int i = this.f20066;
-        C7406 c7406M12563 = this.f20068.m12563(obj != null ? obj.hashCode() : 0, obj, obj2, 0, this);
-        if (c7406M12563 == null) {
-            c7406M12563 = C7406.f20081;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final void m12568(int i, C7407 c7407, Object obj, int i2) {
+        int i3 = i2 * 5;
+        AbstractC7408[] abstractC7408Arr = this.f20067;
+        if (i3 <= 30) {
+            int iM6811 = 1 << AbstractC3065.m6811(i, i3);
+            if (c7407.m12592(iM6811)) {
+                abstractC7408Arr[i2].m12597(c7407.f20077, Integer.bitCount(c7407.f20080) * 2, c7407.m12574(iM6811));
+                this.f20065 = i2;
+                return;
+            } else {
+                int iM12580 = c7407.m12580(iM6811);
+                C7407 c7407M12581 = c7407.m12581(iM12580);
+                abstractC7408Arr[i2].m12597(c7407.f20077, Integer.bitCount(c7407.f20080) * 2, iM12580);
+                m12568(i, c7407M12581, obj, i2 + 1);
+                return;
+            }
         }
-        this.f20068 = c7406M12563;
-        return i != this.f20066;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final int size() {
-        return this.f20066;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public final Collection values() {
-        return new C7404(this);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m12542(int i) {
-        this.f20066 = i;
-        this.f20064++;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public /* bridge */ C7400 mo2163() {
-        return mo2163();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public C7400 mo2163() {
-        C7406 c7406 = this.f20068;
-        C7400 c7400 = this.f20069;
-        if (c7406 != c7400.f20075) {
-            this.f20067 = new C7335();
-            c7400 = new C7400(this.f20068, this.f20066);
+        AbstractC7408 abstractC7408 = abstractC7408Arr[i2];
+        Object[] objArr = c7407.f20077;
+        abstractC7408.m12597(objArr, objArr.length, 0);
+        while (true) {
+            AbstractC7408 abstractC74082 = abstractC7408Arr[i2];
+            if (AbstractC4395.m8907(abstractC74082.f20083[abstractC74082.f20082], obj)) {
+                this.f20065 = i2;
+                return;
+            } else {
+                abstractC7408Arr[i2].f20082 += 2;
+            }
         }
-        this.f20069 = c7400;
-        return c7400;
-    }
-
-    @Override // java.util.AbstractMap, java.util.Map
-    public Object remove(Object obj) {
-        this.f20065 = null;
-        C7406 c7406M12559 = this.f20068.m12559(obj != null ? obj.hashCode() : 0, obj, 0, this);
-        if (c7406M12559 == null) {
-            c7406M12559 = C7406.f20081;
-        }
-        this.f20068 = c7406M12559;
-        return this.f20065;
     }
 }

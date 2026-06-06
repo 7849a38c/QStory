@@ -1,18 +1,18 @@
 package androidx.collection;
 
-import kotlin.C5175;
+import kotlin.C5176;
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import kotlin.sequences.AbstractC5124;
-import p052.InterfaceC6553;
-import p063.InterfaceC6861;
+import kotlin.sequences.AbstractC5125;
+import p052.InterfaceC6554;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6861(c = "androidx.collection.MutableEntries$iterator$1$1", f = "ScatterMap.kt", l = {1538}, m = "invokeSuspend")
+@InterfaceC6862(c = "androidx.collection.MutableEntries$iterator$1$1", f = "ScatterMap.kt", l = {1538}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0014\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0010'\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0005\u001a\u00020\u0004\"\u0004\b\u0000\u0010\u0000\"\u0004\b\u0001\u0010\u0001*\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u00030\u0002H\u008a@¢\u0006\u0004\b\u0005\u0010\u0006"}, d2 = {"K", "V", "Lkotlin/sequences/飘花落叶言子楪苏兰世哲;", "", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlin/sequences/飘花落叶言子楪苏兰世哲;)V"}, k = 3, mv = {1, 9, 0})
-final class MutableEntries$iterator$1$1 extends RestrictedSuspendLambda implements InterfaceC6553 {
+final class MutableEntries$iterator$1$1 extends RestrictedSuspendLambda implements InterfaceC6554 {
     int I$0;
     int I$1;
     int I$2;
@@ -26,20 +26,20 @@ final class MutableEntries$iterator$1$1 extends RestrictedSuspendLambda implemen
     final /* synthetic */ AbstractC0249 this$0;
     final /* synthetic */ AbstractC0250 this$1;
 
-    public MutableEntries$iterator$1$1(AbstractC0249 abstractC0249, AbstractC0250 abstractC0250, InterfaceC4356<? super MutableEntries$iterator$1$1> interfaceC4356) {
-        super(2, interfaceC4356);
+    public MutableEntries$iterator$1$1(AbstractC0249 abstractC0249, AbstractC0250 abstractC0250, InterfaceC4357<? super MutableEntries$iterator$1$1> interfaceC4357) {
+        super(2, interfaceC4357);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
-    public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
-        MutableEntries$iterator$1$1 mutableEntries$iterator$1$1 = new MutableEntries$iterator$1$1(null, null, interfaceC4356);
+    public final InterfaceC4357<C5176> create(Object obj, InterfaceC4357<?> interfaceC4357) {
+        MutableEntries$iterator$1$1 mutableEntries$iterator$1$1 = new MutableEntries$iterator$1$1(null, null, interfaceC4357);
         mutableEntries$iterator$1$1.L$0 = obj;
         return mutableEntries$iterator$1$1;
     }
 
-    @Override // p052.InterfaceC6553
-    public final Object invoke(AbstractC5124 abstractC5124, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((MutableEntries$iterator$1$1) create(abstractC5124, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6554
+    public final Object invoke(AbstractC5125 abstractC5125, InterfaceC4357<? super C5176> interfaceC4357) {
+        return ((MutableEntries$iterator$1$1) create(abstractC5125, interfaceC4357)).invokeSuspend(C5176.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:21:0x004e, code lost:
@@ -73,8 +73,8 @@ final class MutableEntries$iterator$1$1 extends RestrictedSuspendLambda implemen
             java.lang.Object r9 = r13.L$1
             if (r9 != 0) goto L5a
             java.lang.Object r13 = r13.L$0
-            kotlin.sequences.飘花落叶言子楪苏兰世哲 r13 = (kotlin.sequences.AbstractC5124) r13
-            kotlin.AbstractC5184.m10206(r14)
+            kotlin.sequences.飘花落叶言子楪苏兰世哲 r13 = (kotlin.sequences.AbstractC5125) r13
+            kotlin.AbstractC5185.m10210(r14)
         L27:
             r13 = 8
             long r4 = r4 >> r13
@@ -110,22 +110,22 @@ final class MutableEntries$iterator$1$1 extends RestrictedSuspendLambda implemen
             r0 = 0
             goto L2b
         L57:
-            kotlin.飘花落叶言子楪兰苏哲世 r13 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r13 = kotlin.C5176.f14739
             return r13
         L5a:
-            com.alibaba.fastjson2.C2941.m6336()
+            com.alibaba.fastjson2.C2942.m6394()
             return r1
         L5e:
-            com.alibaba.fastjson2.C2941.m6336()
+            com.alibaba.fastjson2.C2942.m6394()
             return r1
         L62:
             java.lang.String r13 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r13)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r13)
             return r1
         L68:
-            kotlin.AbstractC5184.m10206(r14)
+            kotlin.AbstractC5185.m10210(r14)
             java.lang.Object r13 = r13.L$0
-            kotlin.sequences.飘花落叶言子楪苏兰世哲 r13 = (kotlin.sequences.AbstractC5124) r13
+            kotlin.sequences.飘花落叶言子楪苏兰世哲 r13 = (kotlin.sequences.AbstractC5125) r13
             throw r1
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.collection.MutableEntries$iterator$1$1.invokeSuspend(java.lang.Object):java.lang.Object");

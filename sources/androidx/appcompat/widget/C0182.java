@@ -12,15 +12,15 @@ import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ListAdapter;
 import android.widget.PopupWindow;
-import com.bumptech.glide.AbstractC3054;
+import io.ktor.client.plugins.AbstractC3933;
 import java.lang.reflect.Method;
-import p188.AbstractC7772;
-import p190.InterfaceC7776;
+import p188.AbstractC7773;
+import p190.InterfaceC7777;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲苏兰楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C0182 implements InterfaceC7776 {
+public class C0182 implements InterfaceC7777 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
     public static final Method f707;
@@ -125,7 +125,7 @@ public class C0182 implements InterfaceC7776 {
         int resourceId;
         this.f734 = context;
         this.f711 = new Handler(context.getMainLooper());
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7772.f21103, i, i2);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7773.f21100, i, i2);
         this.f730 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(0, 0);
         int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(1, 0);
         this.f731 = dimensionPixelOffset;
@@ -134,17 +134,17 @@ public class C0182 implements InterfaceC7776 {
         }
         typedArrayObtainStyledAttributes.recycle();
         C0134 c0134 = new C0134(context, attributeSet, i, i2);
-        TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, AbstractC7772.f21094, i, i2);
+        TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, AbstractC7773.f21091, i, i2);
         if (typedArrayObtainStyledAttributes2.hasValue(2)) {
             c0134.setOverlapAnchor(typedArrayObtainStyledAttributes2.getBoolean(2, false));
         }
-        c0134.setBackgroundDrawable((!typedArrayObtainStyledAttributes2.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes2.getResourceId(0, 0)) == 0) ? typedArrayObtainStyledAttributes2.getDrawable(0) : AbstractC3054.m6607(context, resourceId));
+        c0134.setBackgroundDrawable((!typedArrayObtainStyledAttributes2.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes2.getResourceId(0, 0)) == 0) ? typedArrayObtainStyledAttributes2.getDrawable(0) : AbstractC3933.m8312(context, resourceId));
         typedArrayObtainStyledAttributes2.recycle();
         this.f709 = c0134;
         c0134.setInputMethodMode(1);
     }
 
-    @Override // p190.InterfaceC7776
+    @Override // p190.InterfaceC7777
     public final void dismiss() {
         C0134 c0134 = this.f709;
         c0134.dismiss();
@@ -165,7 +165,7 @@ public class C0182 implements InterfaceC7776 {
         this.f724 = onItemSelectedListener;
     }
 
-    @Override // p190.InterfaceC7776
+    @Override // p190.InterfaceC7777
     public final void show() {
         int i;
         int paddingBottom;
@@ -174,9 +174,9 @@ public class C0182 implements InterfaceC7776 {
         Context context = this.f734;
         C0134 c0134 = this.f709;
         if (c01772 == null) {
-            C0177 c0177Mo624 = mo624(context, !this.f712);
-            this.f733 = c0177Mo624;
-            c0177Mo624.setAdapter(this.f732);
+            C0177 c0177Mo625 = mo625(context, !this.f712);
+            this.f733 = c0177Mo625;
+            c0177Mo625.setAdapter(this.f732);
             this.f733.setOnItemClickListener(this.f725);
             this.f733.setFocusable(true);
             this.f733.setFocusableInTouchMode(true);
@@ -201,14 +201,14 @@ public class C0182 implements InterfaceC7776 {
             rect.setEmpty();
             i = 0;
         }
-        int iM615 = AbstractC0161.m615(c0134, this.f714, this.f731, c0134.getInputMethodMode() == 2);
+        int iM616 = AbstractC0161.m616(c0134, this.f714, this.f731, c0134.getInputMethodMode() == 2);
         int i3 = this.f727;
         if (i3 == -1) {
-            paddingBottom = iM615 + i;
+            paddingBottom = iM616 + i;
         } else {
             int i4 = this.f726;
-            int iM641 = this.f733.m641(i4 != -2 ? i4 != -1 ? View.MeasureSpec.makeMeasureSpec(i4, 1073741824) : View.MeasureSpec.makeMeasureSpec(context.getResources().getDisplayMetrics().widthPixels - (rect.left + rect.right), 1073741824) : View.MeasureSpec.makeMeasureSpec(context.getResources().getDisplayMetrics().widthPixels - (rect.left + rect.right), Integer.MIN_VALUE), iM615);
-            paddingBottom = iM641 + (iM641 > 0 ? this.f733.getPaddingBottom() + this.f733.getPaddingTop() + i : 0);
+            int iM642 = this.f733.m642(i4 != -2 ? i4 != -1 ? View.MeasureSpec.makeMeasureSpec(i4, 1073741824) : View.MeasureSpec.makeMeasureSpec(context.getResources().getDisplayMetrics().widthPixels - (rect.left + rect.right), 1073741824) : View.MeasureSpec.makeMeasureSpec(context.getResources().getDisplayMetrics().widthPixels - (rect.left + rect.right), Integer.MIN_VALUE), iM616);
+            paddingBottom = iM642 + (iM642 > 0 ? this.f733.getPaddingBottom() + this.f733.getPaddingTop() + i : 0);
         }
         boolean z = c0134.getInputMethodMode() == 2;
         c0134.setWindowLayoutType(this.f728);
@@ -270,7 +270,7 @@ public class C0182 implements InterfaceC7776 {
                 }
             }
         } else {
-            AbstractC0162.m616(c0134, true);
+            AbstractC0162.m617(c0134, true);
         }
         c0134.setOutsideTouchable(true);
         c0134.setTouchInterceptor(this.f722);
@@ -287,7 +287,7 @@ public class C0182 implements InterfaceC7776 {
                 }
             }
         } else {
-            AbstractC0162.m617(c0134, this.f713);
+            AbstractC0162.m618(c0134, this.f713);
         }
         c0134.showAsDropDown(this.f714, this.f730, this.f731, this.f717);
         this.f733.setSelection(-1);
@@ -302,33 +302,33 @@ public class C0182 implements InterfaceC7776 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Drawable m642() {
+    public final Drawable m643() {
         return this.f709.getBackground();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m643(int i) {
+    public final void m644(int i) {
         this.f730 = i;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m644() {
+    public final int m645() {
         return this.f730;
     }
 
-    @Override // p190.InterfaceC7776
+    @Override // p190.InterfaceC7777
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean mo645() {
+    public final boolean mo646() {
         return this.f709.isShowing();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-    public C0177 mo624(Context context, boolean z) {
+    public C0177 mo625(Context context, boolean z) {
         return new C0177(context, z);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public void mo513(ListAdapter listAdapter) {
+    public void mo514(ListAdapter listAdapter) {
         C0184 c0184 = this.f715;
         if (c0184 == null) {
             this.f715 = new C0184(this);
@@ -349,7 +349,7 @@ public class C0182 implements InterfaceC7776 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final void m646(int i) {
+    public final void m647(int i) {
         Drawable background = this.f709.getBackground();
         if (background == null) {
             this.f726 = i;
@@ -361,27 +361,27 @@ public class C0182 implements InterfaceC7776 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void m647(int i) {
+    public final void m648(int i) {
         this.f731 = i;
         this.f729 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m648(Drawable drawable) {
+    public final void m649(Drawable drawable) {
         this.f709.setBackgroundDrawable(drawable);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final int m649() {
+    public final int m650() {
         if (this.f729) {
             return this.f731;
         }
         return 0;
     }
 
-    @Override // p190.InterfaceC7776
+    @Override // p190.InterfaceC7777
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final C0177 mo650() {
+    public final C0177 mo651() {
         return this.f733;
     }
 }

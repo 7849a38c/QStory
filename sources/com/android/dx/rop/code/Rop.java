@@ -1,14 +1,14 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.Hex;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Rop {
     public static final int BRANCH_GOTO = 3;
@@ -29,23 +29,23 @@ public final class Rop {
 
     public Rop(int i, Type type, TypeList typeList, TypeList typeList2, int i2, boolean z, String str) {
         if (type == null) {
-            C2632.m5298("result == null");
+            C2633.m5343("result == null");
             throw null;
         }
         if (typeList == null) {
-            C2632.m5298("sources == null");
+            C2633.m5343("sources == null");
             throw null;
         }
         if (typeList2 == null) {
-            C2632.m5298("exceptions == null");
+            C2633.m5343("exceptions == null");
             throw null;
         }
         if (i2 < 1 || i2 > 6) {
-            C5919.m11249(AbstractC6136.m11556(i2, "invalid branchingness: "));
+            C5925.m11310(AbstractC6183.m11588(i2, "invalid branchingness: "));
             throw null;
         }
         if (typeList2.size() != 0 && i2 != 6) {
-            C5919.m11249("exceptions / branchingness mismatch");
+            C5925.m11310("exceptions / branchingness mismatch");
             throw null;
         }
         this.opcode = i;

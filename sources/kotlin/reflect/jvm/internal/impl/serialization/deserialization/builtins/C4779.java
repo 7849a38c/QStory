@@ -1,67 +1,60 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins;
 
-import kotlin.reflect.jvm.internal.impl.name.C4685;
-import kotlin.reflect.jvm.internal.impl.name.C4686;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4724;
-import kotlin.reflect.jvm.internal.impl.protobuf.C4725;
-import kotlin.text.AbstractC5138;
-import net.bytebuddy.pool.TypePool;
-import p074.AbstractC6944;
-import p099.AbstractC7241;
+import androidx.compose.animation.core.C0325;
+import androidx.core.view.C2242;
+import io.ktor.client.plugins.api.C3886;
+import java.io.InputStream;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.Set;
+import kotlin.collections.EmptyList;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4476;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4486;
+import kotlin.reflect.jvm.internal.impl.name.C4687;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4815;
+import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4833;
+import kotlin.reflect.jvm.internal.impl.storage.C4845;
+import kotlin.reflect.jvm.internal.types.AbstractC4922;
+import p049.AbstractC6526;
+import p049.InterfaceC6523;
+import p080.InterfaceC7021;
+import p080.InterfaceC7023;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4779 extends AbstractC7241 {
+public final class C4779 implements InterfaceC6523 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public static final C4779 f13918;
-
-    static {
-        C4725 c4725 = new C4725();
-        AbstractC6944.m12209(c4725);
-        C4724 c4724 = AbstractC6944.f18536;
-        c4724.getClass();
-        C4724 c47242 = AbstractC6944.f18534;
-        c47242.getClass();
-        C4724 c47243 = AbstractC6944.f18535;
-        c47243.getClass();
-        C4724 c47244 = AbstractC6944.f18533;
-        c47244.getClass();
-        C4724 c47245 = AbstractC6944.f18532;
-        c47245.getClass();
-        C4724 c47246 = AbstractC6944.f18531;
-        c47246.getClass();
-        C4724 c47247 = AbstractC6944.f18538;
-        c47247.getClass();
-        C4724 c47248 = AbstractC6944.f18541;
-        c47248.getClass();
-        C4724 c47249 = AbstractC6944.f18537;
-        c47249.getClass();
-        C4724 c472410 = AbstractC6944.f18542;
-        c472410.getClass();
-        C4724 c472411 = AbstractC6944.f18539;
-        c472411.getClass();
-        C4724 c472412 = AbstractC6944.f18540;
-        c472412.getClass();
-        f13918 = new C4779(c4725, c4724, c47242, c47243, c47244, c47245, c47246, c47247, c47248, c47249, c472410, c472411, c472412);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C4777 f13921 = new C4777();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static String m9521(C4686 c4686) {
-        String strM9345;
-        c4686.getClass();
-        StringBuilder sb = new StringBuilder();
-        C4685 c4685 = c4686.f13692;
-        sb.append(AbstractC5138.m10129(c4685.f13689, TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/'));
-        sb.append('/');
-        if (c4685.m9324()) {
-            strM9345 = "default-package";
-        } else {
-            strM9345 = c4685.m9328().m9345();
-            strM9345.getClass();
+    public final C4476 m9510(C4845 c4845, InterfaceC4486 interfaceC4486, Iterable iterable, InterfaceC7021 interfaceC7021, InterfaceC7023 interfaceC7023, boolean z) {
+        interfaceC4486.getClass();
+        iterable.getClass();
+        interfaceC7021.getClass();
+        interfaceC7023.getClass();
+        Set<C4687> set = AbstractC6526.f17847;
+        BuiltInsLoaderImpl$createPackageFragmentProvider$1 builtInsLoaderImpl$createPackageFragmentProvider$1 = new BuiltInsLoaderImpl$createPackageFragmentProvider$1(this.f13921);
+        set.getClass();
+        ArrayList arrayList = new ArrayList();
+        for (C4687 c4687 : set) {
+            C4780.f13922.getClass();
+            InputStream inputStream = (InputStream) builtInsLoaderImpl$createPackageFragmentProvider$1.invoke((Object) C4780.m9511(c4687));
+            C4778 c4778M9891 = inputStream != null ? AbstractC4922.m9891(c4687, c4845, interfaceC4486, inputStream) : null;
+            if (c4778M9891 != null) {
+                arrayList.add(c4778M9891);
+            }
         }
-        sb.append(strM9345.concat(".kotlin_builtins"));
-        return sb.toString();
+        C4476 c4476 = new C4476(arrayList);
+        C0325 c0325 = new C0325(c4845, interfaceC4486);
+        C2242 c2242 = new C2242(c4476, 23);
+        C4780 c4780 = C4780.f13922;
+        C4833 c4833 = new C4833(c4845, interfaceC4486, c2242, new C4815(interfaceC4486, c0325, c4780), c4476, iterable, c0325, interfaceC7023, interfaceC7021, c4780.f19297, null, new C3886(c4845, EmptyList.INSTANCE), 851968);
+        Iterator it = arrayList.iterator();
+        while (it.hasNext()) {
+            ((C4778) it.next()).m9509(c4833);
+        }
+        return c4476;
     }
 }

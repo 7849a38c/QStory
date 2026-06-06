@@ -7,82 +7,82 @@ import java.util.Locale;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 import net.bytebuddy.pool.TypePool;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public enum FieldNamingPolicy implements InterfaceC3245 {
+public enum FieldNamingPolicy implements InterfaceC3246 {
     IDENTITY { // from class: com.google.gson.FieldNamingPolicy.1
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public List alternateNames(Field field) {
             return Collections.EMPTY_LIST;
         }
 
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public String translateName(Field field) {
             return field.getName();
         }
     },
     UPPER_CAMEL_CASE { // from class: com.google.gson.FieldNamingPolicy.2
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public List alternateNames(Field field) {
             return Collections.EMPTY_LIST;
         }
 
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public String translateName(Field field) {
             return FieldNamingPolicy.upperCaseFirstLetter(field.getName());
         }
     },
     UPPER_CAMEL_CASE_WITH_SPACES { // from class: com.google.gson.FieldNamingPolicy.3
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public List alternateNames(Field field) {
             return Collections.EMPTY_LIST;
         }
 
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public String translateName(Field field) {
             return FieldNamingPolicy.upperCaseFirstLetter(FieldNamingPolicy.separateCamelCase(field.getName(), ' '));
         }
     },
     UPPER_CASE_WITH_UNDERSCORES { // from class: com.google.gson.FieldNamingPolicy.4
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public List alternateNames(Field field) {
             return Collections.EMPTY_LIST;
         }
 
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public String translateName(Field field) {
             return FieldNamingPolicy.separateCamelCase(field.getName(), '_').toUpperCase(Locale.ENGLISH);
         }
     },
     LOWER_CASE_WITH_UNDERSCORES { // from class: com.google.gson.FieldNamingPolicy.5
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public List alternateNames(Field field) {
             return Collections.EMPTY_LIST;
         }
 
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public String translateName(Field field) {
             return FieldNamingPolicy.separateCamelCase(field.getName(), '_').toLowerCase(Locale.ENGLISH);
         }
     },
     LOWER_CASE_WITH_DASHES { // from class: com.google.gson.FieldNamingPolicy.6
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public List alternateNames(Field field) {
             return Collections.EMPTY_LIST;
         }
 
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public String translateName(Field field) {
             return FieldNamingPolicy.separateCamelCase(field.getName(), SignatureVisitor.SUPER).toLowerCase(Locale.ENGLISH);
         }
     },
     LOWER_CASE_WITH_DOTS { // from class: com.google.gson.FieldNamingPolicy.7
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public List alternateNames(Field field) {
             return Collections.EMPTY_LIST;
         }
 
-        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3245
+        @Override // com.google.gson.FieldNamingPolicy, com.google.gson.InterfaceC3246
         public String translateName(Field field) {
             return FieldNamingPolicy.separateCamelCase(field.getName(), TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH).toLowerCase(Locale.ENGLISH);
         }
@@ -122,11 +122,11 @@ public enum FieldNamingPolicy implements InterfaceC3245 {
         return str;
     }
 
-    @Override // com.google.gson.InterfaceC3245
+    @Override // com.google.gson.InterfaceC3246
     public List alternateNames(Field field) {
         return Collections.EMPTY_LIST;
     }
 
-    @Override // com.google.gson.InterfaceC3245
+    @Override // com.google.gson.InterfaceC3246
     public abstract /* synthetic */ String translateName(Field field);
 }

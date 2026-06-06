@@ -2,11 +2,11 @@ package androidx.activity;
 
 import android.graphics.Rect;
 import android.view.View;
-import kotlinx.coroutines.channels.AbstractC5210;
-import kotlinx.coroutines.channels.InterfaceC5195;
+import kotlinx.coroutines.channels.AbstractC5211;
+import kotlinx.coroutines.channels.InterfaceC5196;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnAttachStateChangeListenerC0017 implements View.OnAttachStateChangeListener {
 
@@ -20,10 +20,10 @@ public final class ViewOnAttachStateChangeListenerC0017 implements View.OnAttach
     public final /* synthetic */ ViewTreeObserverOnScrollChangedListenerC0015 f41;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC5195 f42;
+    public final /* synthetic */ InterfaceC5196 f42;
 
-    public ViewOnAttachStateChangeListenerC0017(InterfaceC5195 interfaceC5195, View view, ViewTreeObserverOnScrollChangedListenerC0015 viewTreeObserverOnScrollChangedListenerC0015, ViewOnLayoutChangeListenerC0019 viewOnLayoutChangeListenerC0019) {
-        this.f42 = interfaceC5195;
+    public ViewOnAttachStateChangeListenerC0017(InterfaceC5196 interfaceC5196, View view, ViewTreeObserverOnScrollChangedListenerC0015 viewTreeObserverOnScrollChangedListenerC0015, ViewOnLayoutChangeListenerC0019 viewOnLayoutChangeListenerC0019) {
+        this.f42 = interfaceC5196;
         this.f40 = view;
         this.f41 = viewTreeObserverOnScrollChangedListenerC0015;
         this.f39 = viewOnLayoutChangeListenerC0019;
@@ -35,7 +35,7 @@ public final class ViewOnAttachStateChangeListenerC0017 implements View.OnAttach
         Rect rect = new Rect();
         View view2 = this.f40;
         view2.getGlobalVisibleRect(rect);
-        ((AbstractC5210) this.f42).mo8445(rect);
+        ((AbstractC5211) this.f42).mo8436(rect);
         view2.getViewTreeObserver().addOnScrollChangedListener(this.f41);
         view2.addOnLayoutChangeListener(this.f39);
     }

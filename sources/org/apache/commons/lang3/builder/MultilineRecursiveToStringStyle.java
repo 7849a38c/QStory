@@ -1,10 +1,10 @@
 package org.apache.commons.lang3.builder;
 
 import java.util.Arrays;
-import org.apache.commons.lang3.AbstractC5694;
-import org.apache.commons.lang3.AbstractC5700;
+import org.apache.commons.lang3.AbstractC5695;
+import org.apache.commons.lang3.AbstractC5701;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class MultilineRecursiveToStringStyle extends RecursiveToStringStyle {
     private static final int INDENT = 2;
@@ -28,7 +28,7 @@ public class MultilineRecursiveToStringStyle extends RecursiveToStringStyle {
     }
 
     private String spacer(int i) {
-        int i2 = AbstractC5694.f15628;
+        int i2 = AbstractC5695.f15628;
         if (i <= 0) {
             return "";
         }
@@ -39,13 +39,13 @@ public class MultilineRecursiveToStringStyle extends RecursiveToStringStyle {
 
     @Override // org.apache.commons.lang3.builder.RecursiveToStringStyle, org.apache.commons.lang3.builder.ToStringStyle
     public void appendDetail(StringBuffer stringBuffer, String str, Object obj) {
-        if (AbstractC5700.f15638.containsKey(obj.getClass()) || String.class.equals(obj.getClass()) || !accept(obj.getClass())) {
+        if (AbstractC5701.f15638.containsKey(obj.getClass()) || String.class.equals(obj.getClass()) || !accept(obj.getClass())) {
             super.appendDetail(stringBuffer, str, obj);
             return;
         }
         this.spaces += 2;
         resetIndent();
-        stringBuffer.append(new C5636(obj, this).toString());
+        stringBuffer.append(new C5637(obj, this).toString());
         this.spaces -= 2;
         resetIndent();
     }

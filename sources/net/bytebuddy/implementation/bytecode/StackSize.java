@@ -4,13 +4,13 @@ import androidx.profileinstaller.AbstractC2442;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Iterator;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.description.type.TypeDefinition;
 import net.bytebuddy.implementation.bytecode.StackManipulation;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum StackSize {
     ZERO(0),
@@ -20,7 +20,7 @@ public enum StackSize {
     private final int size;
 
     /* JADX INFO: renamed from: net.bytebuddy.implementation.bytecode.StackSize$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$net$bytebuddy$implementation$bytecode$StackSize;
 
@@ -56,7 +56,7 @@ public enum StackSize {
         if (i == 2) {
             return DOUBLE;
         }
-        C5919.m11249(AbstractC6136.m11556(i, "Unexpected stack size value: "));
+        C5925.m11310(AbstractC6183.m11588(i, "Unexpected stack size value: "));
         return null;
     }
 
@@ -72,7 +72,7 @@ public enum StackSize {
                 if (i == 3) {
                     return stackSize;
                 }
-                C5553.m10813();
+                C5554.m10870();
                 return null;
             }
             int i2 = iArr[stackSize.ordinal()];
@@ -80,7 +80,7 @@ public enum StackSize {
                 return stackSize;
             }
             if (i2 != 2 && i2 != 3) {
-                C5553.m10813();
+                C5554.m10870();
                 return null;
             }
         }
@@ -111,10 +111,10 @@ public enum StackSize {
 
     public static int of(Collection<? extends TypeDefinition> collection) {
         Iterator<? extends TypeDefinition> it = collection.iterator();
-        int iM4556 = 0;
+        int iM4566 = 0;
         while (it.hasNext()) {
-            iM4556 = AbstractC2442.m4556(it.next(), iM4556);
+            iM4566 = AbstractC2442.m4566(it.next(), iM4566);
         }
-        return iM4556;
+        return iM4566;
     }
 }

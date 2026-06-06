@@ -12,11 +12,11 @@ import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.io.ObjectStreamClass;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class JavaSerializer extends Serializer {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class ObjectInputStreamWithKryoClassLoader extends ObjectInputStream {
         private final Kryo kryo;
 
@@ -34,10 +34,10 @@ public class JavaSerializer extends Serializer {
                     return super.resolveClass(objectStreamClass);
                 }
             } catch (IOException e) {
-                C3073.m6909("Could not load class: ", objectStreamClass.getName(), e);
+                C3074.m6896("Could not load class: ", objectStreamClass.getName(), e);
                 return null;
             } catch (ClassNotFoundException e2) {
-                C3073.m6909("Class not found: ", objectStreamClass.getName(), e2);
+                C3074.m6896("Class not found: ", objectStreamClass.getName(), e2);
                 return null;
             }
         }

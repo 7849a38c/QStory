@@ -1,32 +1,37 @@
 package kotlin.reflect.jvm.internal.impl.load.kotlin;
 
-import androidx.activity.AbstractC0053;
-import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.AbstractC4430;
-import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.C4789;
-import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.DeserializedContainerAbiStability;
-import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4801;
-import p077.C6969;
+import p052.InterfaceC6554;
 
-/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4634 implements InterfaceC4801 {
+public final class C4634 implements InterfaceC6554 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public static final C4634 f13551 = new C4634(0);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public static final C4634 f13552 = new C4634(1);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C6969 f13550;
+    public final /* synthetic */ int f13553;
 
-    public C4634(C6969 c6969, C4789 c4789, DeserializedContainerAbiStability deserializedContainerAbiStability) {
-        deserializedContainerAbiStability.getClass();
-        this.f13550 = c6969;
+    public /* synthetic */ C4634(int i) {
+        this.f13553 = i;
     }
 
-    public final String toString() {
-        return C4634.class.getSimpleName() + ": " + this.f13550;
-    }
-
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4801
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final String mo9258() {
-        return AbstractC0053.m155(new StringBuilder("Class '"), AbstractC4430.m8987(this.f13550.f18666).m9337().f13692.f13689, '\'');
+    @Override // p052.InterfaceC6554
+    public final Object invoke(Object obj, Object obj2) {
+        C4629 c4629 = (C4629) obj;
+        C4639 c4639 = (C4639) obj2;
+        switch (this.f13553) {
+            case 0:
+                c4629.getClass();
+                c4639.getClass();
+                return c4629.f13541.get(c4639);
+            default:
+                c4629.getClass();
+                c4639.getClass();
+                return c4629.f13542.get(c4639);
+        }
     }
 }

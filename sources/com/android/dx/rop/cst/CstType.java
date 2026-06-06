@@ -1,16 +1,16 @@
 package com.android.dx.rop.cst;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.type.Type;
 import com.google.protobuf.DescriptorProtos$Edition;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 import net.bytebuddy.pool.TypePool;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CstType extends TypedConstant {
     private CstString descriptor;
@@ -43,11 +43,11 @@ public final class CstType extends TypedConstant {
 
     public CstType(Type type) {
         if (type == null) {
-            C2632.m5298("type == null");
+            C2633.m5343("type == null");
             throw null;
         }
         if (type == Type.KNOWN_NULL) {
-            C5919.m11247("KNOWN_NULL is not representable");
+            C5925.m11308("KNOWN_NULL is not representable");
             throw null;
         }
         this.type = type;
@@ -80,7 +80,7 @@ public final class CstType extends TypedConstant {
             case 8:
                 return SHORT;
             default:
-                C4210.m8614(type, "not primitive: ");
+                C4211.m8604(type, "not primitive: ");
                 return null;
         }
     }
@@ -117,7 +117,7 @@ public final class CstType extends TypedConstant {
         if (interns.putIfAbsent(cstType.getClassType(), cstType) == null) {
             return;
         }
-        C7546.m12745(cstType, "Attempted re-init of ");
+        C7547.m12774(cstType, "Attempted re-init of ");
     }
 
     @Override // com.android.dx.rop.cst.Constant

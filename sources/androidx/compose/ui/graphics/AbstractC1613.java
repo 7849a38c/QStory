@@ -3,15 +3,15 @@ package androidx.compose.ui.graphics;
 import android.graphics.Paint;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class AbstractC1613 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f4720;
+    public static final /* synthetic */ int[] f4721;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f4721;
+    public static final /* synthetic */ int[] f4722;
 
     static {
         try {
@@ -31,7 +31,7 @@ public abstract /* synthetic */ class AbstractC1613 {
             iArr[Paint.Cap.SQUARE.ordinal()] = 3;
         } catch (NoSuchFieldError unused4) {
         }
-        f4721 = iArr;
+        f4722 = iArr;
         int[] iArr2 = new int[Paint.Join.values().length];
         try {
             iArr2[Paint.Join.MITER.ordinal()] = 1;
@@ -45,6 +45,6 @@ public abstract /* synthetic */ class AbstractC1613 {
             iArr2[Paint.Join.ROUND.ordinal()] = 3;
         } catch (NoSuchFieldError unused7) {
         }
-        f4720 = iArr2;
+        f4721 = iArr2;
     }
 }

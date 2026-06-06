@@ -2,37 +2,37 @@ package androidx.compose.ui.platform;
 
 import android.os.Trace;
 import android.view.MotionEvent;
-import kotlin.collections.C4350;
-import p052.InterfaceC6542;
-import top.suzhelan.qstory.hook.item.C5919;
+import kotlin.collections.C4351;
+import p052.InterfaceC6543;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class RunnableC1897 implements Runnable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ ViewTreeObserverOnGlobalLayoutListenerC1884 f5562;
+    public final /* synthetic */ ViewTreeObserverOnGlobalLayoutListenerC1884 f5563;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f5563;
+    public final /* synthetic */ int f5564;
 
     public /* synthetic */ RunnableC1897(ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884, int i) {
-        this.f5563 = i;
-        this.f5562 = viewTreeObserverOnGlobalLayoutListenerC1884;
+        this.f5564 = i;
+        this.f5563 = viewTreeObserverOnGlobalLayoutListenerC1884;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        int i = this.f5563;
-        ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884 = this.f5562;
+        int i = this.f5564;
+        ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884 = this.f5563;
         switch (i) {
             case 0:
-                C4350 c4350 = viewTreeObserverOnGlobalLayoutListenerC1884.f5475;
+                C4351 c4351 = viewTreeObserverOnGlobalLayoutListenerC1884.f5476;
                 Trace.beginSection("AndroidOwner:outOfFrameExecutor");
-                while (!c4350.isEmpty()) {
+                while (!c4351.isEmpty()) {
                     try {
-                        ((InterfaceC6542) c4350.removeLast()).invoke();
+                        ((InterfaceC6543) c4351.removeLast()).invoke();
                     } finally {
                         Trace.endSection();
                     }
@@ -40,21 +40,21 @@ public final /* synthetic */ class RunnableC1897 implements Runnable {
                 }
                 return;
             case 1:
-                viewTreeObserverOnGlobalLayoutListenerC1884.f5459 = false;
-                MotionEvent motionEvent = viewTreeObserverOnGlobalLayoutListenerC1884.f5467;
+                viewTreeObserverOnGlobalLayoutListenerC1884.f5460 = false;
+                MotionEvent motionEvent = viewTreeObserverOnGlobalLayoutListenerC1884.f5468;
                 motionEvent.getClass();
                 if (motionEvent.getActionMasked() == 10) {
-                    viewTreeObserverOnGlobalLayoutListenerC1884.m3523(motionEvent);
+                    viewTreeObserverOnGlobalLayoutListenerC1884.m3533(motionEvent);
                     return;
                 } else {
-                    C5919.m11250("The ACTION_HOVER_EXIT event was not cleared.");
+                    C5925.m11311("The ACTION_HOVER_EXIT event was not cleared.");
                     return;
                 }
             case 2:
-                ViewTreeObserverOnGlobalLayoutListenerC1884.m3504(viewTreeObserverOnGlobalLayoutListenerC1884.getRoot());
+                ViewTreeObserverOnGlobalLayoutListenerC1884.m3514(viewTreeObserverOnGlobalLayoutListenerC1884.getRoot());
                 return;
             default:
-                ViewTreeObserverOnGlobalLayoutListenerC1884.m3504(viewTreeObserverOnGlobalLayoutListenerC1884.getRoot());
+                ViewTreeObserverOnGlobalLayoutListenerC1884.m3514(viewTreeObserverOnGlobalLayoutListenerC1884.getRoot());
                 return;
         }
     }

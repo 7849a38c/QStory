@@ -6,16 +6,16 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
-import kotlin.collections.AbstractC4346;
-import kotlin.jvm.internal.AbstractC4381;
-import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6564;
-import p253.AbstractC8189;
+import kotlin.collections.AbstractC4347;
+import kotlin.jvm.internal.AbstractC4382;
+import kotlin.jvm.internal.AbstractC4395;
+import p034.AbstractC6347;
+import p054.InterfaceC6565;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0242 implements List, InterfaceC6564 {
+public final class C0242 implements List, InterfaceC6565 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final Object f894;
@@ -37,24 +37,24 @@ public final class C0242 implements List, InterfaceC6564 {
             case 0:
                 C0244 c0244 = (C0244) obj2;
                 if (i < 0 || i > (i2 = c0244.f1004)) {
-                    c0244.m772(i);
+                    c0244.m773(i);
                     throw null;
                 }
                 int i4 = i2 + 1;
                 Object[] objArr = c0244.f1005;
                 if (objArr.length < i4) {
-                    c0244.m769(i4, objArr);
+                    c0244.m770(i4, objArr);
                 }
                 Object[] objArr2 = c0244.f1005;
                 int i5 = c0244.f1004;
                 if (i != i5) {
-                    AbstractC4346.m8839(i + 1, i, objArr2, i5, objArr2);
+                    AbstractC4347.m8835(i + 1, i, objArr2, i5, objArr2);
                 }
                 objArr2[i] = obj;
                 c0244.f1004++;
                 return;
             default:
-                ((C1224) obj2).m2038(i, obj);
+                ((C1224) obj2).m2048(i, obj);
                 return;
         }
     }
@@ -68,7 +68,7 @@ public final class C0242 implements List, InterfaceC6564 {
                 collection.getClass();
                 C0244 c0244 = (C0244) obj;
                 if (i < 0 || i > c0244.f1004) {
-                    c0244.m772(i);
+                    c0244.m773(i);
                     throw null;
                 }
                 int i3 = 0;
@@ -78,16 +78,16 @@ public final class C0242 implements List, InterfaceC6564 {
                 int size = collection.size() + c0244.f1004;
                 Object[] objArr = c0244.f1005;
                 if (objArr.length < size) {
-                    c0244.m769(size, objArr);
+                    c0244.m770(size, objArr);
                 }
                 Object[] objArr2 = c0244.f1005;
                 if (i != c0244.f1004) {
-                    AbstractC4346.m8839(collection.size() + i, i, objArr2, c0244.f1004, objArr2);
+                    AbstractC4347.m8835(collection.size() + i, i, objArr2, c0244.f1004, objArr2);
                 }
                 for (Object obj2 : collection) {
                     int i4 = i3 + 1;
                     if (i3 < 0) {
-                        AbstractC8189.m13662();
+                        AbstractC6347.m11920();
                         throw null;
                     }
                     objArr2[i3 + i] = obj2;
@@ -96,7 +96,7 @@ public final class C0242 implements List, InterfaceC6564 {
                 c0244.f1004 = collection.size() + c0244.f1004;
                 return true;
             default:
-                return ((C1224) obj).m2034(i, collection);
+                return ((C1224) obj).m2044(i, collection);
         }
     }
 
@@ -106,10 +106,10 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj = this.f894;
         switch (i) {
             case 0:
-                ((C0244) obj).m778();
+                ((C0244) obj).m779();
                 break;
             default:
-                ((C1224) obj).m2042();
+                ((C1224) obj).m2052();
                 break;
         }
     }
@@ -120,9 +120,9 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj2 = this.f894;
         switch (i) {
             case 0:
-                return ((C0244) obj2).m879(obj) >= 0;
+                return ((C0244) obj2).m880(obj) >= 0;
             default:
-                return ((C1224) obj2).m2041(obj);
+                return ((C1224) obj2).m2051(obj);
         }
     }
 
@@ -136,7 +136,7 @@ public final class C0242 implements List, InterfaceC6564 {
                 C0244 c0244 = (C0244) obj;
                 Iterator it = collection.iterator();
                 while (it.hasNext()) {
-                    if (c0244.m879(it.next()) < 0) {
+                    if (c0244.m880(it.next()) < 0) {
                         break;
                     }
                 }
@@ -145,7 +145,7 @@ public final class C0242 implements List, InterfaceC6564 {
                 C1224 c1224 = (C1224) obj;
                 Iterator it2 = collection.iterator();
                 while (it2.hasNext()) {
-                    if (!c1224.m2041(it2.next())) {
+                    if (!c1224.m2051(it2.next())) {
                         break;
                     }
                 }
@@ -160,11 +160,11 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj = this.f894;
         switch (i2) {
             case 0:
-                AbstractC0287.m875(i, this);
-                return ((C0244) obj).m880(i);
+                AbstractC0287.m876(i, this);
+                return ((C0244) obj).m881(i);
             default:
-                AbstractC1223.m2032(i, this);
-                return ((C1224) obj).f3520[i];
+                AbstractC1223.m2042(i, this);
+                return ((C1224) obj).f3521[i];
         }
     }
 
@@ -174,9 +174,9 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj2 = this.f894;
         switch (i) {
             case 0:
-                return ((C0244) obj2).m879(obj);
+                return ((C0244) obj2).m880(obj);
             default:
-                return ((C1224) obj2).m2044(obj);
+                return ((C1224) obj2).m2054(obj);
         }
     }
 
@@ -186,9 +186,9 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj = this.f894;
         switch (i) {
             case 0:
-                return ((C0244) obj).m878();
+                return ((C0244) obj).m879();
             default:
-                return ((C1224) obj).f3519 == 0;
+                return ((C1224) obj).f3520 == 0;
         }
     }
 
@@ -231,9 +231,9 @@ public final class C0242 implements List, InterfaceC6564 {
                 return i;
             default:
                 C1224 c1224 = (C1224) obj2;
-                Object[] objArr2 = c1224.f3520;
-                for (int i4 = c1224.f3519 - 1; i4 >= 0; i4--) {
-                    if (AbstractC4394.m8917(obj, objArr2[i4])) {
+                Object[] objArr2 = c1224.f3521;
+                for (int i4 = c1224.f3520 - 1; i4 >= 0; i4--) {
+                    if (AbstractC4395.m8907(obj, objArr2[i4])) {
                         return i4;
                     }
                 }
@@ -257,11 +257,11 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj = this.f894;
         switch (i2) {
             case 0:
-                AbstractC0287.m875(i, this);
-                return ((C0244) obj).m776(i);
+                AbstractC0287.m876(i, this);
+                return ((C0244) obj).m777(i);
             default:
-                AbstractC1223.m2032(i, this);
-                return ((C1224) obj).m2043(i);
+                AbstractC1223.m2042(i, this);
+                return ((C1224) obj).m2053(i);
         }
     }
 
@@ -276,7 +276,7 @@ public final class C0242 implements List, InterfaceC6564 {
                 int i2 = c0244.f1004;
                 Iterator it = collection.iterator();
                 while (it.hasNext()) {
-                    c0244.m775(it.next());
+                    c0244.m776(it.next());
                 }
                 if (i2 == c0244.f1004) {
                     break;
@@ -285,12 +285,12 @@ public final class C0242 implements List, InterfaceC6564 {
             default:
                 C1224 c1224 = (C1224) obj;
                 if (!collection.isEmpty()) {
-                    int i3 = c1224.f3519;
+                    int i3 = c1224.f3520;
                     Iterator it2 = collection.iterator();
                     while (it2.hasNext()) {
-                        c1224.m2045(it2.next());
+                        c1224.m2055(it2.next());
                     }
-                    if (i3 != c1224.f3519) {
+                    if (i3 != c1224.f3520) {
                     }
                 }
                 break;
@@ -310,7 +310,7 @@ public final class C0242 implements List, InterfaceC6564 {
                 Object[] objArr = c0244.f1005;
                 for (int i3 = i2 - 1; -1 < i3; i3--) {
                     if (!collection.contains(objArr[i3])) {
-                        c0244.m776(i3);
+                        c0244.m777(i3);
                     }
                 }
                 if (i2 != c0244.f1004) {
@@ -318,13 +318,13 @@ public final class C0242 implements List, InterfaceC6564 {
                 break;
             default:
                 C1224 c1224 = (C1224) obj;
-                int i4 = c1224.f3519;
+                int i4 = c1224.f3520;
                 for (int i5 = i4 - 1; -1 < i5; i5--) {
-                    if (!collection.contains(c1224.f3520[i5])) {
-                        c1224.m2043(i5);
+                    if (!collection.contains(c1224.f3521[i5])) {
+                        c1224.m2053(i5);
                     }
                 }
-                if (i4 != c1224.f3519) {
+                if (i4 != c1224.f3520) {
                 }
                 break;
         }
@@ -337,11 +337,11 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj2 = this.f894;
         switch (i2) {
             case 0:
-                AbstractC0287.m875(i, this);
-                return ((C0244) obj2).m771(i, obj);
+                AbstractC0287.m876(i, this);
+                return ((C0244) obj2).m772(i, obj);
             default:
-                AbstractC1223.m2032(i, this);
-                Object[] objArr = ((C1224) obj2).f3520;
+                AbstractC1223.m2042(i, this);
+                Object[] objArr = ((C1224) obj2).f3521;
                 Object obj3 = objArr[i];
                 objArr[i] = obj;
                 return obj3;
@@ -356,7 +356,7 @@ public final class C0242 implements List, InterfaceC6564 {
             case 0:
                 return ((C0244) obj).f1004;
             default:
-                return ((C1224) obj).f3519;
+                return ((C1224) obj).f3520;
         }
     }
 
@@ -364,10 +364,10 @@ public final class C0242 implements List, InterfaceC6564 {
     public final List subList(int i, int i2) {
         switch (this.f895) {
             case 0:
-                AbstractC0287.m874(this, i, i2);
+                AbstractC0287.m875(this, i, i2);
                 return new C0241(this, i, i2, 0);
             default:
-                AbstractC1223.m2031(this, i, i2);
+                AbstractC1223.m2041(this, i, i2);
                 return new C0241(this, i, i2, 1);
         }
     }
@@ -379,14 +379,14 @@ public final class C0242 implements List, InterfaceC6564 {
                 objArr.getClass();
                 break;
         }
-        return AbstractC4381.m8884(this, objArr);
+        return AbstractC4382.m8874(this, objArr);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray() {
         switch (this.f895) {
         }
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     @Override // java.util.List
@@ -405,9 +405,9 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj2 = this.f894;
         switch (i) {
             case 0:
-                return ((C0244) obj2).m775(obj);
+                return ((C0244) obj2).m776(obj);
             default:
-                return ((C1224) obj2).m2045(obj);
+                return ((C1224) obj2).m2055(obj);
         }
     }
 
@@ -417,10 +417,10 @@ public final class C0242 implements List, InterfaceC6564 {
         Object obj2 = this.f894;
         switch (i) {
             case 0:
-                ((C0244) obj2).m774(obj);
+                ((C0244) obj2).m775(obj);
                 break;
             default:
-                ((C1224) obj2).m2037(obj);
+                ((C1224) obj2).m2047(obj);
                 break;
         }
         return true;
@@ -437,12 +437,12 @@ public final class C0242 implements List, InterfaceC6564 {
                 int i2 = c0244.f1004;
                 Iterator it = collection.iterator();
                 while (it.hasNext()) {
-                    c0244.m774(it.next());
+                    c0244.m775(it.next());
                 }
                 return i2 != c0244.f1004;
             default:
                 C1224 c1224 = (C1224) obj;
-                return c1224.m2034(c1224.f3519, collection);
+                return c1224.m2044(c1224.f3520, collection);
         }
     }
 }

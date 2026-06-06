@@ -1,138 +1,104 @@
 package com.google.protobuf;
 
-import com.google.protobuf.DescriptorProtos$FeatureSet;
+import com.google.protobuf.DescriptorProtos$FieldDescriptorProto;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子哲世楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子哲世兰苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public interface InterfaceC3505 extends InterfaceC3626 {
-    @Override // com.google.protobuf.InterfaceC3626
+public interface InterfaceC3505 extends InterfaceC3442 {
     /* synthetic */ List findInitializationErrors();
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3441
+    @Override // com.google.protobuf.InterfaceC3442
     /* synthetic */ Map getAllFields();
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* bridge */ /* synthetic */ default InterfaceC3440 getDefaultInstanceForType() {
-        return super.getDefaultInstanceForType();
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* bridge */ /* synthetic */ default InterfaceC3441 getDefaultInstanceForType() {
+        return getDefaultInstanceForType();
     }
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* synthetic */ InterfaceC3452 getDefaultInstanceForType();
+    @Override // com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* synthetic */ InterfaceC3453 getDefaultInstanceForType();
 
-    DescriptorProtos$FeatureSet.VisibilityFeature.DefaultSymbolVisibility getDefaultSymbolVisibility();
+    String getDefaultValue();
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
-    /* synthetic */ C3662 getDescriptorForType();
+    ByteString getDefaultValueBytes();
 
-    DescriptorProtos$FeatureSet.EnforceNamingStyle getEnforceNamingStyle();
+    @Override // com.google.protobuf.InterfaceC3442, com.google.protobuf.InterfaceC3552
+    /* synthetic */ C3663 getDescriptorForType();
 
-    DescriptorProtos$FeatureSet.EnumType getEnumType();
+    String getExtendee();
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default Object getExtension(AbstractC3578 abstractC3578) {
-        return super.getExtension(abstractC3578);
-    }
+    ByteString getExtendeeBytes();
 
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ Object getExtension(AbstractC3581 abstractC3581);
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ Object getField(C3657 c3657);
 
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ Object getExtension(AbstractC3581 abstractC3581, int i);
-
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default int getExtensionCount(AbstractC3578 abstractC3578) {
-        return super.getExtensionCount(abstractC3578);
-    }
-
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ int getExtensionCount(AbstractC3581 abstractC3581);
-
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3441
-    /* synthetic */ Object getField(C3656 c3656);
-
-    DescriptorProtos$FeatureSet.FieldPresence getFieldPresence();
-
-    @Override // com.google.protobuf.InterfaceC3626
     /* synthetic */ String getInitializationErrorString();
 
-    DescriptorProtos$FeatureSet.JsonFormat getJsonFormat();
+    String getJsonName();
 
-    DescriptorProtos$FeatureSet.MessageEncoding getMessageEncoding();
+    ByteString getJsonNameBytes();
 
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ C3656 getOneofFieldDescriptor(C3593 c3593);
+    DescriptorProtos$FieldDescriptorProto.Label getLabel();
 
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ Object getRepeatedField(C3656 c3656, int i);
+    String getName();
 
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ int getRepeatedFieldCount(C3656 c3656);
+    ByteString getNameBytes();
 
-    DescriptorProtos$FeatureSet.RepeatedFieldEncoding getRepeatedFieldEncoding();
+    int getNumber();
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3441
-    /* synthetic */ C3703 getUnknownFields();
+    /* synthetic */ C3657 getOneofFieldDescriptor(C3594 c3594);
 
-    DescriptorProtos$FeatureSet.Utf8Validation getUtf8Validation();
+    int getOneofIndex();
 
-    boolean hasDefaultSymbolVisibility();
+    DescriptorProtos$FieldOptions getOptions();
 
-    boolean hasEnforceNamingStyle();
+    InterfaceC3515 getOptionsOrBuilder();
 
-    boolean hasEnumType();
+    boolean getProto3Optional();
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default boolean hasExtension(AbstractC3578 abstractC3578) {
-        return super.hasExtension(abstractC3578);
-    }
+    /* synthetic */ Object getRepeatedField(C3657 c3657, int i);
 
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ boolean hasExtension(AbstractC3581 abstractC3581);
+    /* synthetic */ int getRepeatedFieldCount(C3657 c3657);
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3441
-    /* synthetic */ boolean hasField(C3656 c3656);
+    DescriptorProtos$FieldDescriptorProto.Type getType();
 
-    boolean hasFieldPresence();
+    String getTypeName();
 
-    boolean hasJsonFormat();
+    ByteString getTypeNameBytes();
 
-    boolean hasMessageEncoding();
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ C3704 getUnknownFields();
 
-    @Override // com.google.protobuf.InterfaceC3626
-    /* synthetic */ boolean hasOneof(C3593 c3593);
+    boolean hasDefaultValue();
 
-    boolean hasRepeatedFieldEncoding();
+    boolean hasExtendee();
 
-    boolean hasUtf8Validation();
+    @Override // com.google.protobuf.InterfaceC3442
+    /* synthetic */ boolean hasField(C3657 c3657);
 
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3439, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3551
+    boolean hasJsonName();
+
+    boolean hasLabel();
+
+    boolean hasName();
+
+    boolean hasNumber();
+
+    /* synthetic */ boolean hasOneof(C3594 c3594);
+
+    boolean hasOneofIndex();
+
+    boolean hasOptions();
+
+    boolean hasProto3Optional();
+
+    boolean hasType();
+
+    boolean hasTypeName();
+
+    @Override // com.google.protobuf.InterfaceC3440, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3552
     /* synthetic */ boolean isInitialized();
-
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default Object getExtension(AbstractC3578 abstractC3578, int i) {
-        return super.getExtension(abstractC3578, i);
-    }
-
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default int getExtensionCount(C3615 c3615) {
-        return super.getExtensionCount(c3615);
-    }
-
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default boolean hasExtension(C3615 c3615) {
-        return super.hasExtension(c3615);
-    }
-
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default Object getExtension(C3615 c3615) {
-        return super.getExtension(c3615);
-    }
-
-    @Override // com.google.protobuf.InterfaceC3626, com.google.protobuf.InterfaceC3557
-    /* bridge */ /* synthetic */ default Object getExtension(C3615 c3615, int i) {
-        return super.getExtension(c3615, i);
-    }
 }

@@ -1,11 +1,11 @@
 package com.android.dx.dex.file;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.util.AnnotatedOutput;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class OffsettedItem extends Item implements Comparable<OffsettedItem> {
     private Section addedTo;
@@ -16,7 +16,7 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
     public OffsettedItem(int i, int i2) {
         Section.validateAlignment(i);
         if (i2 < -1) {
-            C5919.m11249("writeSize < -1");
+            C5925.m11310("writeSize < -1");
             throw null;
         }
         this.alignment = i;
@@ -59,7 +59,7 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
         if (i >= 0) {
             return this.addedTo.getAbsoluteOffset(i);
         }
-        C2632.m5294("offset not yet known");
+        C2633.m5339("offset not yet known");
         return 0;
     }
 
@@ -72,7 +72,7 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
         if (i >= 0) {
             return i;
         }
-        C2632.m5294("offset not yet known");
+        C2633.m5339("offset not yet known");
         return 0;
     }
 
@@ -82,15 +82,15 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
 
     public final int place(Section section, int i) {
         if (section == null) {
-            C2632.m5298("addedTo == null");
+            C2633.m5343("addedTo == null");
             return 0;
         }
         if (i < 0) {
-            C5919.m11249("offset < 0");
+            C5925.m11310("offset < 0");
             return 0;
         }
         if (this.addedTo != null) {
-            C2632.m5294("already written");
+            C2633.m5339("already written");
             return 0;
         }
         int i2 = this.alignment - 1;
@@ -103,11 +103,11 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
 
     public final void setWriteSize(int i) {
         if (i < 0) {
-            C5919.m11249("writeSize < 0");
+            C5925.m11310("writeSize < 0");
         } else if (this.writeSize < 0) {
             this.writeSize = i;
         } else {
-            C5919.m11247("writeSize already set");
+            C5925.m11308("writeSize already set");
         }
     }
 
@@ -119,7 +119,7 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
         if (i >= 0) {
             return i;
         }
-        C5919.m11247("writeSize is unknown");
+        C5925.m11308("writeSize is unknown");
         return 0;
     }
 

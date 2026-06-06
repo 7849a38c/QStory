@@ -2,7 +2,7 @@ package net.bytebuddy.build;
 
 import androidx.activity.AbstractC0053;
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import java.io.BufferedReader;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
@@ -50,7 +50,7 @@ import java.util.jar.JarEntry;
 import java.util.jar.JarFile;
 import java.util.jar.JarOutputStream;
 import java.util.jar.Manifest;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ByteBuddy;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
@@ -69,36 +69,36 @@ import net.bytebuddy.utility.QueueFactory;
 import net.bytebuddy.utility.StreamDrainer;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6136;
-import p022.C6267;
-import p144.C7546;
-import p330.C8796;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p019.C6263;
+import p144.C7547;
+import p336.C8791;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface WithInitialization extends Plugin {
         Map<TypeDescription, byte[]> initialize(ClassFileLocator classFileLocator);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface WithPreprocessor extends Plugin {
         void onPreprocess(TypeDescription typeDescription, ClassFileLocator classFileLocator);
     }
 
     DynamicType.Builder<?> apply(DynamicType.Builder<?> builder, TypeDescription typeDescription, ClassFileLocator classFileLocator);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Engine {
         public static final String PLUGIN_FILE = "META-INF/net.bytebuddy/build.plugins";
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface PoolStrategy {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Default implements PoolStrategy {
                 FAST(TypePool.Default.ReaderMode.FAST),
                 EXTENDED(TypePool.Default.ReaderMode.EXTENDED);
@@ -115,7 +115,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Eager implements PoolStrategy {
                 FAST(TypePool.Default.ReaderMode.FAST),
                 EXTENDED(TypePool.Default.ReaderMode.EXTENDED);
@@ -135,7 +135,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             TypePool typePool(ClassFileLocator classFileLocator);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class Summary {
             private final Map<TypeDescription, List<Throwable>> failed;
             private final List<TypeDescription> transformed;
@@ -177,10 +177,10 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface TypeStrategy {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Default implements TypeStrategy {
                 REDEFINE { // from class: net.bytebuddy.build.Plugin.Engine.TypeStrategy.Default.1
                     @Override // net.bytebuddy.build.Plugin.Engine.TypeStrategy
@@ -202,7 +202,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForEntryPoint implements TypeStrategy {
                 private final EntryPoint entryPoint;
@@ -269,10 +269,10 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
         Engine withoutErrorHandlers();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Listener extends ErrorHandler {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static abstract class Adapter implements Listener {
                 @Override // net.bytebuddy.build.Plugin.Engine.ErrorHandler
                 public void onError(Plugin plugin, Throwable th) {
@@ -331,7 +331,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum NoOp implements Listener {
                 INSTANCE;
 
@@ -404,7 +404,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
             void onTransformation(TypeDescription typeDescription, Plugin plugin);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForErrorHandler extends Adapter {
                 private final ErrorHandler errorHandler;
@@ -465,7 +465,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class WithErrorsOnly extends Adapter {
                 private final Listener delegate;
@@ -506,7 +506,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class WithTransformationsOnly extends Adapter {
                 private final Listener delegate;
@@ -557,7 +557,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Compound implements Listener {
                 private final List<Listener> listeners;
@@ -701,7 +701,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class StreamWriting extends Adapter {
                 protected static final String PREFIX = "[Byte Buddy]";
@@ -796,10 +796,10 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Target {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Discarding implements Target, Sink {
                 INSTANCE;
 
@@ -825,7 +825,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForJarFile implements Target {
                 private final File file;
@@ -865,7 +865,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
             Sink write(@MaybeNull Manifest manifest);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForFolder implements Target, Sink {
                 private final File folder;
@@ -880,7 +880,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     for (Map.Entry<TypeDescription, byte[]> entry : map.entrySet()) {
                         File file2 = new File(file, entry.getKey().getInternalName() + ClassFileLocator.CLASS_FILE_EXTENSION);
                         if (!file2.getParentFile().isDirectory() && !file2.getParentFile().mkdirs()) {
-                            C6267.m11760(file2.getParent(), "Could not create directory: ");
+                            C6263.m11777(file2.getParent(), "Could not create directory: ");
                             return;
                         }
                         FileOutputStream fileOutputStream = new FileOutputStream(file2);
@@ -915,18 +915,18 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         if (file.isDirectory() || file.mkdirs()) {
                             return;
                         }
-                        C7546.m12745(file, "Cannot create requested directory: ");
+                        C7547.m12774(file, "Cannot create requested directory: ");
                         return;
                     }
                     File file2 = (File) element.resolveAs(File.class);
                     if (!file.getCanonicalPath().startsWith(this.folder.getCanonicalPath() + File.separatorChar)) {
                         StringBuilder sb = new StringBuilder();
                         sb.append(file);
-                        C5553.m10819(sb, " is not a subdirectory of ", this.folder);
+                        C5554.m10876(sb, " is not a subdirectory of ", this.folder);
                         return;
                     }
                     if (!file.getParentFile().isDirectory() && !file.getParentFile().mkdirs()) {
-                        C6267.m11760(file.getParent(), "Could not create directory: ");
+                        C6263.m11777(file.getParent(), "Could not create directory: ");
                         return;
                     }
                     if (file2 != null && !file2.equals(file)) {
@@ -974,7 +974,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                     File file = new File(this.folder, "META-INF/MANIFEST.MF");
                     if (!file.getParentFile().isDirectory() && !file.getParentFile().mkdirs()) {
-                        C6267.m11760(file.getParent(), "Could not create directory: ");
+                        C6263.m11777(file.getParent(), "Could not create directory: ");
                         return null;
                     }
                     FileOutputStream fileOutputStream = new FileOutputStream(file);
@@ -1000,7 +1000,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class InMemory implements Target, Sink {
 
@@ -1133,7 +1133,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Sink extends Closeable {
                 void retain(Source.Element element);
 
@@ -1141,7 +1141,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
                 void store(ClassFileVersion classFileVersion, Map<TypeDescription, byte[]> map);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForJarOutputStream implements Sink {
                     private final JarOutputStream outputStream;
 
@@ -1199,20 +1199,20 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Source {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Compound implements Source {
                 private final Collection<? extends Source> sources;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Origin implements Origin {
                     private final List<Origin> origins;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class CompoundIterator implements Iterator<Element> {
                         private final Queue<? extends Iterable<? extends Element>> backlog;
 
@@ -1351,10 +1351,10 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Element {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForByteArray implements Element {
                     private final byte[] binaryRepresentation;
@@ -1387,7 +1387,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
 
                     public int hashCode() {
-                        return Arrays.hashCode(this.binaryRepresentation) + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
+                        return Arrays.hashCode(this.binaryRepresentation) + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name);
                     }
 
                     @Override // net.bytebuddy.build.Plugin.Engine.Source.Element
@@ -1397,7 +1397,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForFile implements Element {
                     private final File file;
@@ -1443,7 +1443,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForJarEntry implements Element {
                     private final JarEntry entry;
@@ -1497,7 +1497,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 <T> T resolveAs(Class<T> cls);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForJarFile implements Source {
                 private final File file;
@@ -1525,17 +1525,17 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
             Origin read();
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Origin extends Iterable<Element>, Closeable {
 
                 @AlwaysNull
                 public static final Manifest NO_MANIFEST = null;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForJarFile implements Origin {
                     private final JarFile file;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public class JarFileIterator implements Iterator<Element> {
                         private final Enumeration<JarEntry> enumeration;
 
@@ -1590,14 +1590,14 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
                 ClassFileLocator toClassFileLocator(@MaybeNull ClassFileVersion classFileVersion);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Filtering implements Origin {
                     private final Origin delegate;
                     private final boolean manifest;
                     private final ElementMatcher<Element> matcher;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public static class FilteringIterator implements Iterator<Element> {
 
                         @MaybeNull
@@ -1626,7 +1626,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         public Element next() {
                             Element element = this.current;
                             if (element == null) {
-                                C2632.m5291();
+                                C2633.m5336();
                                 return null;
                             }
                             this.current = null;
@@ -1678,7 +1678,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
 
                     public int hashCode() {
-                        return AbstractC2442.m4576(this.matcher, (this.delegate.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.manifest ? 1 : 0);
+                        return AbstractC2442.m4586(this.matcher, (this.delegate.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.manifest ? 1 : 0);
                     }
 
                     @Override // java.lang.Iterable
@@ -1697,14 +1697,14 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Filtering implements Source {
                 private final Source delegate;
                 private final boolean manifest;
                 private final ElementMatcher<Element> matcher;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class MultiReleaseVersionMatcher implements ElementMatcher<Element> {
                     private final ClassFileVersion classFileVersion;
@@ -1743,7 +1743,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public enum NoFolderMatcher implements ElementMatcher<Element> {
                     INSTANCE;
@@ -1780,7 +1780,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
 
                 public int hashCode() {
-                    return AbstractC2442.m4576(this.matcher, (this.delegate.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.manifest ? 1 : 0);
+                    return AbstractC2442.m4586(this.matcher, (this.delegate.hashCode() + (getClass().hashCode() * 31)) * 31, 31) + (this.manifest ? 1 : 0);
                 }
 
                 @Override // net.bytebuddy.build.Plugin.Engine.Source
@@ -1793,7 +1793,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Empty implements Source, Origin {
                 INSTANCE;
 
@@ -1823,12 +1823,12 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForFolder implements Source, Origin {
                 private final File folder;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class FolderIterator implements Iterator<Element> {
                     private final Queue<File> files = QueueFactory.make();
 
@@ -1918,12 +1918,12 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class InMemory implements Source, Origin {
                 private final Map<String, byte[]> storage;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class MapEntryIterator implements Iterator<Element> {
                     private final Iterator<Map.Entry<String, byte[]>> iterator;
 
@@ -2032,15 +2032,15 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface Dispatcher extends Closeable {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Factory {
                 Dispatcher make(Target.Sink sink, List<TypeDescription> list, Map<TypeDescription, List<Throwable>> map, List<String> list2);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForParallelTransformation implements Dispatcher {
                 private int deferred;
                 private final Map<TypeDescription, List<Throwable>> failed;
@@ -2051,7 +2051,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 private final List<TypeDescription> transformed;
                 private final List<String> unresolved;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class EagerWork implements Callable<Materializable> {
                     private final Callable<? extends Callable<? extends Materializable>> work;
@@ -2077,7 +2077,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Factory implements Factory {
                     private final Executor executor;
@@ -2103,12 +2103,12 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithThrowawayExecutorService extends ForParallelTransformation {
                     private final ExecutorService executorService;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Factory implements Factory {
                         private final int threads;
@@ -2212,7 +2212,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         }
                     } catch (InterruptedException e) {
                         Thread.currentThread().interrupt();
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                     } catch (ExecutionException e2) {
                         Throwable cause = e2.getCause();
                         if (cause instanceof IOException) {
@@ -2224,15 +2224,15 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         if (cause instanceof Error) {
                             throw ((Error) cause);
                         }
-                        C2632.m5292(cause);
+                        C2633.m5337(cause);
                     }
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Materializable {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForFailedElement implements Materializable {
                     private final Source.Element element;
                     private final List<Throwable> errored;
@@ -2251,7 +2251,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForRetainedElement implements Materializable {
                     private final Source.Element element;
 
@@ -2265,7 +2265,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForTransformedElement implements Materializable {
 
                     @MaybeNull
@@ -2290,7 +2290,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public static class ForUnresolvedElement implements Materializable {
                     private final Source.Element element;
                     private final String typeName;
@@ -2314,7 +2314,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
             void complete();
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class ForSerialTransformation implements Dispatcher {
                 private final Map<TypeDescription, List<Throwable>> failed;
                 private final List<Callable<? extends Materializable>> preprocessings = new ArrayList();
@@ -2322,7 +2322,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 private final List<TypeDescription> transformed;
                 private final List<String> unresolved;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum Factory implements Factory {
                     INSTANCE;
 
@@ -2355,7 +2355,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         if (e instanceof RuntimeException) {
                             throw ((RuntimeException) e);
                         }
-                        C2632.m5292(e);
+                        C2633.m5337(e);
                     }
                 }
 
@@ -2364,7 +2364,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     for (Callable<? extends Materializable> callable : this.preprocessings) {
                         if (Thread.interrupted()) {
                             Thread.currentThread().interrupt();
-                            C5919.m11250("Interrupted during plugin engine completion");
+                            C5925.m11311("Interrupted during plugin engine completion");
                             return;
                         }
                         try {
@@ -2376,7 +2376,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                             if (e instanceof RuntimeException) {
                                 throw ((RuntimeException) e);
                             }
-                            C2632.m5292(e);
+                            C2633.m5337(e);
                             return;
                         }
                     }
@@ -2388,15 +2388,15 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface ErrorHandler {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Enforcing implements ErrorHandler {
                 ALL_TYPES_RESOLVED { // from class: net.bytebuddy.build.Plugin.Engine.ErrorHandler.Enforcing.1
                     @Override // net.bytebuddy.build.Plugin.Engine.ErrorHandler.Enforcing, net.bytebuddy.build.Plugin.Engine.ErrorHandler
                     public void onUnresolved(String str) {
-                        throw new IllegalStateException(AbstractC0053.m152("Failed to resolve type description for ", str));
+                        throw new IllegalStateException(AbstractC0053.m157("Failed to resolve type description for ", str));
                     }
                 },
                 NO_LIVE_INITIALIZERS { // from class: net.bytebuddy.build.Plugin.Engine.ErrorHandler.Enforcing.2
@@ -2408,7 +2408,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 CLASS_FILES_ONLY { // from class: net.bytebuddy.build.Plugin.Engine.ErrorHandler.Enforcing.3
                     @Override // net.bytebuddy.build.Plugin.Engine.ErrorHandler.Enforcing, net.bytebuddy.build.Plugin.Engine.ErrorHandler
                     public void onResource(String str) {
-                        throw new IllegalStateException(AbstractC0053.m152("Discovered a resource when only class files were allowed: ", str));
+                        throw new IllegalStateException(AbstractC0053.m157("Discovered a resource when only class files were allowed: ", str));
                     }
                 },
                 MANIFEST_REQUIRED { // from class: net.bytebuddy.build.Plugin.Engine.ErrorHandler.Enforcing.4
@@ -2417,7 +2417,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         if (manifest != null) {
                             return;
                         }
-                        C5919.m11250("Required a manifest but no manifest was found");
+                        C5925.m11311("Required a manifest but no manifest was found");
                     }
                 };
 
@@ -2470,7 +2470,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
             void onUnresolved(String str);
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public static class Compound implements ErrorHandler {
                 private final List<ErrorHandler> errorHandlers;
 
@@ -2554,7 +2554,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Failing implements ErrorHandler {
                 FAIL_FAST { // from class: net.bytebuddy.build.Plugin.Engine.ErrorHandler.Failing.1
                     @Override // net.bytebuddy.build.Plugin.Engine.ErrorHandler
@@ -2625,7 +2625,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Default extends AbstractBase {
             private final ByteBuddy byteBuddy;
@@ -2641,7 +2641,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             private final PoolStrategy poolStrategy;
             private final TypeStrategy typeStrategy;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public class Preprocessor implements Callable<Callable<? extends Dispatcher.Materializable>> {
                 private final ClassFileLocator classFileLocator;
 
@@ -2655,7 +2655,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 private final String typeName;
                 private final TypePool typePool;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class Ignored implements Callable<Dispatcher.Materializable> {
                     private final TypeDescription typeDescription;
 
@@ -2676,7 +2676,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class Resolved implements Callable<Dispatcher.Materializable> {
 
                     @MaybeNull
@@ -2742,7 +2742,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public class Unresolved implements Callable<Dispatcher.Materializable> {
                     private Unresolved() {
                     }
@@ -2790,13 +2790,13 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         if (th instanceof Error) {
                             throw ((Error) th);
                         }
-                        C2632.m5292(th);
+                        C2633.m5337(th);
                         return null;
                     }
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class SourceEntryPrependingClassFileLocator implements ClassFileLocator {
                 private final ClassFileLocator delegate;
@@ -2826,7 +2826,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 }
 
                 public int hashCode() {
-                    return this.delegate.hashCode() + ((this.element.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name)) * 31);
+                    return this.delegate.hashCode() + ((this.element.hashCode() + AbstractC6183.m11572(getClass().hashCode() * 31, 31, this.name)) * 31);
                 }
 
                 @Override // net.bytebuddy.dynamic.ClassFileLocator
@@ -2849,7 +2849,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
             public static void main(String... strArr) {
                 if (strArr.length < 2) {
-                    C5919.m11249("Expected arguments: <source> <target> [<plugin>, ...]");
+                    C5925.m11310("Expected arguments: <source> <target> [<plugin>, ...]");
                     return;
                 }
                 ArrayList arrayList = new ArrayList(strArr.length - 2);
@@ -3092,7 +3092,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                                         if (th3 instanceof RuntimeException) {
                                             throw ((RuntimeException) th3);
                                         }
-                                        C2632.m5292(th3);
+                                        C2633.m5337(th3);
                                         return null;
                                     } catch (Throwable th6) {
                                         th = th6;
@@ -3305,7 +3305,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static abstract class AbstractBase implements Engine {
             @Override // net.bytebuddy.build.Plugin.Engine
             public Summary apply(File file, File file2, List<? extends Factory> list) {
@@ -3322,7 +3322,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 if (i >= 1) {
                     return with(new Dispatcher.ForParallelTransformation.WithThrowawayExecutorService.Factory(i));
                 }
-                C5919.m11249(AbstractC6136.m11556(i, "Number of threads must be positive: "));
+                C5925.m11310(AbstractC6183.m11588(i, "Number of threads must be positive: "));
                 return null;
             }
 
@@ -3338,10 +3338,10 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Factory {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Simple implements Factory {
             private final Plugin plugin;
@@ -3369,16 +3369,16 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
         Plugin make();
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class UsingReflection implements Factory {
             private final List<ArgumentResolver> argumentResolvers;
             private final Class<? extends Plugin> type;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface ArgumentResolver {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForIndex implements ArgumentResolver {
                     private static final Map<Class<?>, Class<?>> WRAPPER_TYPES;
@@ -3388,7 +3388,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.REVERSE_NULLABILITY)
                     private final Object value;
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class WithDynamicType implements ArgumentResolver {
                         private final int index;
@@ -3471,12 +3471,12 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                                 Method method = cls.getMethod("valueOf", String.class);
                                 return (Modifier.isStatic(method.getModifiers()) && cls.isAssignableFrom(method.getReturnType())) ? new Resolution.Resolved(method.invoke(null, this.value)) : Resolution.Unresolved.INSTANCE;
                             } catch (IllegalAccessException e) {
-                                C2632.m5292(e);
+                                C2633.m5337(e);
                                 return null;
                             } catch (NoSuchMethodException unused) {
                                 return Resolution.Unresolved.INSTANCE;
                             } catch (InvocationTargetException e2) {
-                                C2632.m5292(e2.getTargetException());
+                                C2633.m5337(e2.getTargetException());
                                 return null;
                             }
                         }
@@ -3563,7 +3563,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForType<T> implements ArgumentResolver {
                     private final Class<? extends T> type;
@@ -3590,7 +3590,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
 
                     public int hashCode() {
-                        return this.value.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.type);
+                        return this.value.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.type);
                     }
 
                     @Override // net.bytebuddy.build.Plugin.Factory.UsingReflection.ArgumentResolver
@@ -3599,7 +3599,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public enum NoOp implements ArgumentResolver {
                     INSTANCE;
 
@@ -3609,10 +3609,10 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 public interface Resolution {
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Resolved implements Resolution {
 
@@ -3681,7 +3681,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                     public enum Unresolved implements Resolution {
                         INSTANCE;
 
@@ -3705,7 +3705,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 Resolution resolve(int i, Class<?> cls);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @Target({ElementType.CONSTRUCTOR})
             @Documented
             @Retention(RetentionPolicy.RUNTIME)
@@ -3732,7 +3732,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
             }
 
             public int hashCode() {
-                return this.argumentResolvers.hashCode() + AbstractC2442.m4559(getClass().hashCode() * 31, 31, this.type);
+                return this.argumentResolvers.hashCode() + AbstractC2442.m4569(getClass().hashCode() * 31, 31, this.type);
             }
 
             @Override // net.bytebuddy.build.Plugin.Factory
@@ -3780,10 +3780,10 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                 return with(Arrays.asList(argumentResolverArr));
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public interface Instantiator {
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Ambiguous implements Instantiator {
                     private final Constructor<?> left;
@@ -3830,7 +3830,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Resolved implements Instantiator {
                     private final List<?> arguments;
@@ -3865,13 +3865,13 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
                         try {
                             return this.constructor.newInstance(this.arguments.toArray(new Object[0]));
                         } catch (IllegalAccessException e) {
-                            C5553.m10828("Failed to access ", this.constructor, e);
+                            C5554.m10885("Failed to access ", this.constructor, e);
                             return null;
                         } catch (InstantiationException e2) {
-                            C5553.m10828("Failed to instantiate plugin via ", this.constructor, e2);
+                            C5554.m10885("Failed to instantiate plugin via ", this.constructor, e2);
                             return null;
                         } catch (InvocationTargetException e3) {
-                            C8796.m14449("Error during construction of" + this.constructor, e3.getTargetException());
+                            C8791.m14473("Error during construction of" + this.constructor, e3.getTargetException());
                             return null;
                         }
                     }
@@ -3900,7 +3900,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
 
                 Instantiator replaceBy(Resolved resolved);
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Unresolved implements Instantiator {
                     private final Class<? extends Plugin> type;
@@ -3934,7 +3934,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class ForElementMatcher implements Plugin {
         private final ElementMatcher<? super TypeDescription> matcher;
@@ -3960,7 +3960,7 @@ public interface Plugin extends ElementMatcher<TypeDescription>, Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class NoOp implements Plugin, Factory {
         @Override // net.bytebuddy.build.Plugin

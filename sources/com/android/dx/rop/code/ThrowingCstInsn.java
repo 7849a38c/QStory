@@ -1,15 +1,15 @@
 package com.android.dx.rop.code;
 
-import bsh.C2632;
-import com.alibaba.fastjson2.C2941;
+import bsh.C2633;
+import com.alibaba.fastjson2.C2942;
 import com.android.dx.rop.code.Insn;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeList;
-import p007.AbstractC6136;
+import p009.AbstractC6183;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ThrowingCstInsn extends CstInsn {
     private final TypeList catches;
@@ -17,13 +17,13 @@ public final class ThrowingCstInsn extends CstInsn {
     public ThrowingCstInsn(Rop rop, SourcePosition sourcePosition, RegisterSpecList registerSpecList, TypeList typeList, Constant constant) {
         super(rop, sourcePosition, null, registerSpecList, constant);
         if (rop.getBranchingness() != 6) {
-            C2941.m6334(rop.getBranchingness(), "opcode with invalid branchingness: ");
+            C2942.m6392(rop.getBranchingness(), "opcode with invalid branchingness: ");
             throw null;
         }
         if (typeList != null) {
             this.catches = typeList;
         } else {
-            C2632.m5298("catches == null");
+            C2633.m5343("catches == null");
             throw null;
         }
     }
@@ -45,9 +45,9 @@ public final class ThrowingCstInsn extends CstInsn {
         if (constant instanceof CstString) {
             human = ((CstString) constant).toQuoted();
         }
-        StringBuilder sbM11553 = AbstractC6136.m11553(human, " ");
-        sbM11553.append(ThrowingInsn.toCatchString(this.catches));
-        return sbM11553.toString();
+        StringBuilder sbM11584 = AbstractC6183.m11584(human, " ");
+        sbM11584.append(ThrowingInsn.toCatchString(this.catches));
+        return sbM11584.toString();
     }
 
     @Override // com.android.dx.rop.code.Insn

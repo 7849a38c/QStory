@@ -1,14 +1,14 @@
 package com.esotericsoftware.kryo.util;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.Random;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public class CuckooObjectMap<K, V> {
@@ -29,7 +29,7 @@ public class CuckooObjectMap<K, V> {
     private int threshold;
     V[] valueTable;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Entry<K, V> {
         public K key;
         public V value;
@@ -39,7 +39,7 @@ public class CuckooObjectMap<K, V> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class MapIterator<K, V> {
         int currentIndex;
         public boolean hasNext;
@@ -70,7 +70,7 @@ public class CuckooObjectMap<K, V> {
         public void remove() {
             int i = this.currentIndex;
             if (i < 0) {
-                C5919.m11250("next must be called before remove.");
+                C5925.m11311("next must be called before remove.");
                 return;
             }
             CuckooObjectMap<K, V> cuckooObjectMap = this.map;
@@ -96,17 +96,17 @@ public class CuckooObjectMap<K, V> {
 
     public CuckooObjectMap(int i, float f) {
         if (i < 0) {
-            C5919.m11249(AbstractC6136.m11556(i, "initialCapacity must be >= 0: "));
+            C5925.m11310(AbstractC6183.m11588(i, "initialCapacity must be >= 0: "));
             throw null;
         }
         if (i > 1073741824) {
-            C5919.m11249(AbstractC6136.m11556(i, "initialCapacity is too large: "));
+            C5925.m11310(AbstractC6183.m11588(i, "initialCapacity is too large: "));
             throw null;
         }
         int iNextPowerOfTwo = nextPowerOfTwo(i);
         this.capacity = iNextPowerOfTwo;
         if (f <= 0.0f) {
-            C3075.m6914("loadFactor must be > 0: ", f);
+            C3076.m6901("loadFactor must be > 0: ", f);
             throw null;
         }
         this.loadFactor = f;
@@ -668,7 +668,7 @@ public class CuckooObjectMap<K, V> {
         if (k != null) {
             return put_internal(k, v);
         }
-        C5919.m11249("key cannot be null.");
+        C5925.m11310("key cannot be null.");
         return null;
     }
 
@@ -755,7 +755,7 @@ public class CuckooObjectMap<K, V> {
 
     public void shrink(int i) {
         if (i < 0) {
-            C5919.m11249(AbstractC6136.m11556(i, "maximumCapacity must be >= 0: "));
+            C5925.m11310(AbstractC6183.m11588(i, "maximumCapacity must be >= 0: "));
             return;
         }
         int i2 = this.size;
@@ -814,7 +814,7 @@ public class CuckooObjectMap<K, V> {
         return new Values<>(this);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Entries<K, V> extends MapIterator<K, V> implements Iterable<Entry<K, V>>, Iterator<Entry<K, V>> {
         Entry<K, V> entry;
 
@@ -831,7 +831,7 @@ public class CuckooObjectMap<K, V> {
         @Override // java.util.Iterator
         public Entry<K, V> next() {
             if (!this.hasNext) {
-                C2632.m5291();
+                C2633.m5336();
                 return null;
             }
             CuckooObjectMap<K, V> cuckooObjectMap = this.map;
@@ -861,7 +861,7 @@ public class CuckooObjectMap<K, V> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Keys<K> extends MapIterator<K, Object> implements Iterable<K>, Iterator<K> {
         public Keys(CuckooObjectMap<K, ?> cuckooObjectMap) {
             super(cuckooObjectMap);
@@ -875,7 +875,7 @@ public class CuckooObjectMap<K, V> {
         @Override // java.util.Iterator
         public K next() {
             if (!this.hasNext) {
-                C2632.m5291();
+                C2633.m5336();
                 return null;
             }
             K[] kArr = this.map.keyTable;
@@ -910,7 +910,7 @@ public class CuckooObjectMap<K, V> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Values<V> extends MapIterator<Object, V> implements Iterable<V>, Iterator<V> {
         public Values(CuckooObjectMap<?, V> cuckooObjectMap) {
             super(cuckooObjectMap);
@@ -924,7 +924,7 @@ public class CuckooObjectMap<K, V> {
         @Override // java.util.Iterator
         public V next() {
             if (!this.hasNext) {
-                C2632.m5291();
+                C2633.m5336();
                 return null;
             }
             V[] vArr = this.map.valueTable;

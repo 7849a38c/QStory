@@ -1,19 +1,19 @@
 package kotlin.jvm.internal;
 
-import kotlin.reflect.InterfaceC5090;
-import kotlin.reflect.InterfaceC5092;
-import kotlin.reflect.jvm.internal.AbstractC5062;
+import kotlin.reflect.InterfaceC5091;
+import kotlin.reflect.InterfaceC5093;
+import kotlin.reflect.jvm.internal.AbstractC5063;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PropertyReference0Impl extends PropertyReference0 {
-    public PropertyReference0Impl(InterfaceC5090 interfaceC5090, String str, String str2) {
-        super(CallableReference.NO_RECEIVER, ((InterfaceC4386) interfaceC5090).mo8889(), str, str2, !(interfaceC5090 instanceof InterfaceC5092) ? 1 : 0);
+    public PropertyReference0Impl(InterfaceC5091 interfaceC5091, String str, String str2) {
+        super(CallableReference.NO_RECEIVER, ((InterfaceC4387) interfaceC5091).mo8879(), str, str2, !(interfaceC5091 instanceof InterfaceC5093) ? 1 : 0);
     }
 
     @Override // kotlin.jvm.internal.PropertyReference0
     public Object get() {
-        return ((AbstractC5062) getGetter()).call(new Object[0]);
+        return ((AbstractC5063) getGetter()).call(new Object[0]);
     }
 
     public PropertyReference0Impl(Class cls, String str, String str2, int i) {

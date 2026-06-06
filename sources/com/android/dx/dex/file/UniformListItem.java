@@ -1,14 +1,14 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.dex.file.OffsettedItem;
 import com.android.dx.util.AnnotatedOutput;
 import java.util.Iterator;
 import java.util.List;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class UniformListItem<T extends OffsettedItem> extends OffsettedItem {
     private static final int HEADER_SIZE = 4;
@@ -18,7 +18,7 @@ public final class UniformListItem<T extends OffsettedItem> extends OffsettedIte
     public UniformListItem(ItemType itemType, List<T> list) {
         super(getAlignment(list), writeSize(list));
         if (itemType == null) {
-            C2632.m5298("itemType == null");
+            C2633.m5343("itemType == null");
             throw null;
         }
         this.items = list;
@@ -29,10 +29,10 @@ public final class UniformListItem<T extends OffsettedItem> extends OffsettedIte
         try {
             return Math.max(4, list.get(0).getAlignment());
         } catch (IndexOutOfBoundsException unused) {
-            C5919.m11249("items.size() == 0");
+            C5925.m11310("items.size() == 0");
             return 0;
         } catch (NullPointerException unused2) {
-            C2632.m5298("items == null");
+            C2633.m5343("items == null");
             return 0;
         }
     }
@@ -76,10 +76,10 @@ public final class UniformListItem<T extends OffsettedItem> extends OffsettedIte
                 z = false;
                 i2 = iWriteSize;
             } else if (iWriteSize != i2) {
-                C5919.m11247("item size mismatch");
+                C5925.m11308("item size mismatch");
                 return;
             } else if (t.getAlignment() != alignment) {
-                C5919.m11247("item alignment mismatch");
+                C5925.m11308("item alignment mismatch");
                 return;
             }
             iHeaderSize = t.place(section, iHeaderSize) + iWriteSize;
@@ -115,7 +115,7 @@ public final class UniformListItem<T extends OffsettedItem> extends OffsettedIte
         int size = this.items.size();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(0, offsetString() + " " + typeName());
-            AbstractC2442.m4552(size, new StringBuilder("  size: "), annotatedOutput, 4);
+            AbstractC2442.m4563(size, new StringBuilder("  size: "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(size);
         Iterator<T> it = this.items.iterator();

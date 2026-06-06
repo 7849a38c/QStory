@@ -16,48 +16,48 @@ import androidx.lifecycle.InterfaceC2421;
 import androidx.lifecycle.InterfaceC2427;
 import androidx.lifecycle.Lifecycle$Event;
 import java.util.LinkedHashMap;
-import p116.C7341;
-import p130.C7501;
-import p142.C7537;
+import p116.C7342;
+import p130.C7502;
 import p142.C7538;
-import p142.InterfaceC7536;
-import p160.AbstractC7635;
-import p160.C7634;
+import p142.C7539;
+import p142.InterfaceC7537;
+import p160.AbstractC7636;
+import p160.C7635;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2355 implements InterfaceC2405, InterfaceC7536, InterfaceC2421 {
+public final class C2355 implements InterfaceC2405, InterfaceC7537, InterfaceC2421 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public InterfaceC2427 f6963;
+    public InterfaceC2427 f6964;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C2423 f6965;
+    public final C2423 f6966;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final RunnableC1107 f6966;
+    public final RunnableC1107 f6967;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final AbstractComponentCallbacksC2338 f6967;
+    public final AbstractComponentCallbacksC2338 f6968;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public C2386 f6962 = null;
+    public C2386 f6963 = null;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public C7537 f6964 = null;
+    public C7538 f6965 = null;
 
     public C2355(AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338, C2423 c2423, RunnableC1107 runnableC1107) {
-        this.f6967 = abstractComponentCallbacksC2338;
-        this.f6965 = c2423;
-        this.f6966 = runnableC1107;
+        this.f6968 = abstractComponentCallbacksC2338;
+        this.f6966 = c2423;
+        this.f6967 = runnableC1107;
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
-    public final AbstractC7635 getDefaultViewModelCreationExtras() {
+    public final AbstractC7636 getDefaultViewModelCreationExtras() {
         Application application;
-        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f6967;
-        Context applicationContext = abstractComponentCallbacksC2338.m4425().getApplicationContext();
+        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f6968;
+        Context applicationContext = abstractComponentCallbacksC2338.m4435().getApplicationContext();
         while (true) {
             if (!(applicationContext instanceof ContextWrapper)) {
                 application = null;
@@ -69,31 +69,31 @@ public final class C2355 implements InterfaceC2405, InterfaceC7536, InterfaceC24
             }
             applicationContext = ((ContextWrapper) applicationContext).getBaseContext();
         }
-        C7634 c7634 = new C7634(0);
-        LinkedHashMap linkedHashMap = c7634.f20729;
+        C7635 c7635 = new C7635(0);
+        LinkedHashMap linkedHashMap = c7635.f20724;
         if (application != null) {
-            linkedHashMap.put(C2424.f7067, application);
+            linkedHashMap.put(C2424.f7068, application);
         }
-        linkedHashMap.put(AbstractC2435.f7099, abstractComponentCallbacksC2338);
-        linkedHashMap.put(AbstractC2435.f7098, this);
-        Bundle bundle = abstractComponentCallbacksC2338.f6904;
+        linkedHashMap.put(AbstractC2435.f7100, abstractComponentCallbacksC2338);
+        linkedHashMap.put(AbstractC2435.f7099, this);
+        Bundle bundle = abstractComponentCallbacksC2338.f6905;
         if (bundle != null) {
-            linkedHashMap.put(AbstractC2435.f7097, bundle);
+            linkedHashMap.put(AbstractC2435.f7098, bundle);
         }
-        return c7634;
+        return c7635;
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
     public final InterfaceC2427 getDefaultViewModelProviderFactory() {
         Application application;
-        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f6967;
+        AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f6968;
         InterfaceC2427 defaultViewModelProviderFactory = abstractComponentCallbacksC2338.getDefaultViewModelProviderFactory();
-        if (!defaultViewModelProviderFactory.equals(abstractComponentCallbacksC2338.f6912)) {
-            this.f6963 = defaultViewModelProviderFactory;
+        if (!defaultViewModelProviderFactory.equals(abstractComponentCallbacksC2338.f6913)) {
+            this.f6964 = defaultViewModelProviderFactory;
             return defaultViewModelProviderFactory;
         }
-        if (this.f6963 == null) {
-            Context applicationContext = abstractComponentCallbacksC2338.m4425().getApplicationContext();
+        if (this.f6964 == null) {
+            Context applicationContext = abstractComponentCallbacksC2338.m4435().getApplicationContext();
             while (true) {
                 if (!(applicationContext instanceof ContextWrapper)) {
                     application = null;
@@ -105,42 +105,42 @@ public final class C2355 implements InterfaceC2405, InterfaceC7536, InterfaceC24
                 }
                 applicationContext = ((ContextWrapper) applicationContext).getBaseContext();
             }
-            this.f6963 = new C2428(application, abstractComponentCallbacksC2338, abstractComponentCallbacksC2338.f6904);
+            this.f6964 = new C2428(application, abstractComponentCallbacksC2338, abstractComponentCallbacksC2338.f6905);
         }
-        return this.f6963;
+        return this.f6964;
     }
 
     @Override // androidx.lifecycle.InterfaceC2388
     public final AbstractC2402 getLifecycle() {
-        m4466();
-        return this.f6962;
+        m4476();
+        return this.f6963;
     }
 
-    @Override // p142.InterfaceC7536
-    public final C7538 getSavedStateRegistry() {
-        m4466();
-        return this.f6964.f20423;
+    @Override // p142.InterfaceC7537
+    public final C7539 getSavedStateRegistry() {
+        m4476();
+        return this.f6965.f20418;
     }
 
     @Override // androidx.lifecycle.InterfaceC2421
     public final C2423 getViewModelStore() {
-        m4466();
-        return this.f6965;
+        m4476();
+        return this.f6966;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m4466() {
-        if (this.f6962 == null) {
-            this.f6962 = new C2386(this, true);
-            C7537 c7537 = new C7537(new C7501(this, new C7341(this, 4)));
-            this.f6964 = c7537;
-            c7537.m12730();
-            this.f6966.run();
+    public final void m4476() {
+        if (this.f6963 == null) {
+            this.f6963 = new C2386(this, true);
+            C7538 c7538 = new C7538(new C7502(this, new C7342(this, 4)));
+            this.f6965 = c7538;
+            c7538.m12759();
+            this.f6967.run();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m4467(Lifecycle$Event lifecycle$Event) {
-        this.f6962.m4489(lifecycle$Event);
+    public final void m4477(Lifecycle$Event lifecycle$Event) {
+        this.f6963.m4499(lifecycle$Event);
     }
 }

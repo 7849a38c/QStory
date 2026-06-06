@@ -8,10 +8,10 @@ import android.graphics.drawable.Drawable;
 import android.text.InputFilter;
 import android.util.AttributeSet;
 import android.widget.ToggleButton;
-import p053.AbstractC6560;
+import p253.AbstractC8190;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子苏哲兰世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0223 extends ToggleButton {
 
@@ -26,14 +26,14 @@ public final class C0223 extends ToggleButton {
 
     public C0223(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.buttonStyleToggle);
-        AbstractC0152.m606(getContext(), this);
+        AbstractC0152.m607(getContext(), this);
         C0191 c0191 = new C0191(this);
         this.f835 = c0191;
-        c0191.m665(attributeSet, R.attr.buttonStyleToggle);
+        c0191.m666(attributeSet, R.attr.buttonStyleToggle);
         C0212 c0212 = new C0212(this);
         this.f833 = c0212;
-        c0212.m706(attributeSet, R.attr.buttonStyleToggle);
-        getEmojiTextViewHelper().m534(attributeSet, R.attr.buttonStyleToggle);
+        c0212.m707(attributeSet, R.attr.buttonStyleToggle);
+        getEmojiTextViewHelper().m535(attributeSet, R.attr.buttonStyleToggle);
     }
 
     private C0127 getEmojiTextViewHelper() {
@@ -48,23 +48,15 @@ public final class C0223 extends ToggleButton {
         super.drawableStateChanged();
         C0191 c0191 = this.f835;
         if (c0191 != null) {
-            c0191.m677();
+            c0191.m678();
         }
         C0212 c0212 = this.f833;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
     public ColorStateList getSupportBackgroundTintList() {
-        C0191 c0191 = this.f835;
-        if (c0191 != null) {
-            return c0191.m680();
-        }
-        return null;
-    }
-
-    public PorterDuff.Mode getSupportBackgroundTintMode() {
         C0191 c0191 = this.f835;
         if (c0191 != null) {
             return c0191.m681();
@@ -72,18 +64,26 @@ public final class C0223 extends ToggleButton {
         return null;
     }
 
+    public PorterDuff.Mode getSupportBackgroundTintMode() {
+        C0191 c0191 = this.f835;
+        if (c0191 != null) {
+            return c0191.m682();
+        }
+        return null;
+    }
+
     public ColorStateList getSupportCompoundDrawablesTintList() {
-        return this.f833.m708();
+        return this.f833.m709();
     }
 
     public PorterDuff.Mode getSupportCompoundDrawablesTintMode() {
-        return this.f833.m707();
+        return this.f833.m708();
     }
 
     @Override // android.widget.TextView
     public void setAllCaps(boolean z) {
         super.setAllCaps(z);
-        getEmojiTextViewHelper().m533(z);
+        getEmojiTextViewHelper().m534(z);
     }
 
     @Override // android.widget.ToggleButton, android.view.View
@@ -91,7 +91,7 @@ public final class C0223 extends ToggleButton {
         super.setBackgroundDrawable(drawable);
         C0191 c0191 = this.f835;
         if (c0191 != null) {
-            c0191.m663();
+            c0191.m664();
         }
     }
 
@@ -100,7 +100,7 @@ public final class C0223 extends ToggleButton {
         super.setBackgroundResource(i);
         C0191 c0191 = this.f835;
         if (c0191 != null) {
-            c0191.m662(i);
+            c0191.m663(i);
         }
     }
 
@@ -109,7 +109,7 @@ public final class C0223 extends ToggleButton {
         super.setCompoundDrawables(drawable, drawable2, drawable3, drawable4);
         C0212 c0212 = this.f833;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
@@ -118,42 +118,42 @@ public final class C0223 extends ToggleButton {
         super.setCompoundDrawablesRelative(drawable, drawable2, drawable3, drawable4);
         C0212 c0212 = this.f833;
         if (c0212 != null) {
-            c0212.m709();
+            c0212.m710();
         }
     }
 
     public void setEmojiCompatEnabled(boolean z) {
-        getEmojiTextViewHelper().m532(z);
+        getEmojiTextViewHelper().m533(z);
     }
 
     @Override // android.widget.TextView
     public void setFilters(InputFilter[] inputFilterArr) {
-        super.setFilters(((AbstractC6560) getEmojiTextViewHelper().f561.f16007).mo12045(inputFilterArr));
+        super.setFilters(((AbstractC8190) getEmojiTextViewHelper().f561.f16014).mo12989(inputFilterArr));
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
         C0191 c0191 = this.f835;
         if (c0191 != null) {
-            c0191.m657(colorStateList);
+            c0191.m658(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
         C0191 c0191 = this.f835;
         if (c0191 != null) {
-            c0191.m660(mode);
+            c0191.m661(mode);
         }
     }
 
     public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
         C0212 c0212 = this.f833;
-        c0212.m711(colorStateList);
-        c0212.m709();
+        c0212.m712(colorStateList);
+        c0212.m710();
     }
 
     public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
         C0212 c0212 = this.f833;
-        c0212.m713(mode);
-        c0212.m709();
+        c0212.m714(mode);
+        c0212.m710();
     }
 }

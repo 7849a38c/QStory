@@ -1,25 +1,50 @@
 package retrofit2;
 
-import androidx.appcompat.app.C0108;
-import java.util.ArrayList;
-import p015.C6218;
+import java.io.IOException;
+import p004.C6099;
+import p004.InterfaceC6110;
+import p007.AbstractC6128;
+import p007.C6144;
 
-/* JADX INFO: renamed from: retrofit2.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5770 extends AbstractC5784 {
+public final class C5770 extends AbstractC6128 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C5770 f15842 = new C5770();
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public IOException f15839;
 
-    @Override // retrofit2.AbstractC5784
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo11094(C5758 c5758, Object obj) {
-        C6218 c6218 = (C6218) obj;
-        if (c6218 != null) {
-            C0108 c0108 = c5758.f15784;
-            c0108.getClass();
-            ((ArrayList) c0108.f318).add(c6218);
-        }
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final C6099 f15840;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final AbstractC6128 f15841;
+
+    public C5770(AbstractC6128 abstractC6128) {
+        this.f15841 = abstractC6128;
+        this.f15840 = new C6099(new C5786(this, abstractC6128.mo11167()));
+    }
+
+    @Override // p007.AbstractC6128, java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        this.f15841.close();
+    }
+
+    @Override // p007.AbstractC6128
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final C6144 mo11165() {
+        return this.f15841.mo11165();
+    }
+
+    @Override // p007.AbstractC6128
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final long mo11166() {
+        return this.f15841.mo11166();
+    }
+
+    @Override // p007.AbstractC6128
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final InterfaceC6110 mo11167() {
+        return this.f15840;
     }
 }

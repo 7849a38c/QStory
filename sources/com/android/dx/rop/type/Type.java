@@ -1,16 +1,16 @@
 package com.android.dx.rop.type;
 
 import androidx.activity.AbstractC0053;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.util.Hex;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.pool.TypePool;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Type implements TypeBearer, Comparable<Type> {
     public static final Type ANNOTATION;
@@ -127,15 +127,15 @@ public final class Type implements TypeBearer, Comparable<Type> {
 
     private Type(String str, int i, int i2) {
         if (str == null) {
-            C2632.m5298("descriptor == null");
+            C2633.m5343("descriptor == null");
             throw null;
         }
         if (i < 0 || i >= 11) {
-            C5919.m11249("bad basicType");
+            C5925.m11310("bad basicType");
             throw null;
         }
         if (i2 < -1) {
-            C5919.m11249("newAt < -1");
+            C5925.m11310("newAt < -1");
             throw null;
         }
         this.descriptor = str;
@@ -208,32 +208,32 @@ public final class Type implements TypeBearer, Comparable<Type> {
                         if (cCharAt2 != '(' && cCharAt2 != ')' && cCharAt2 != '.') {
                             if (cCharAt2 == '/') {
                                 if (i2 == 1 || i2 == i || str.charAt(i2 - 1) == '/') {
-                                    C5919.m11249("bad descriptor: ".concat(str));
+                                    C5925.m11310("bad descriptor: ".concat(str));
                                     return null;
                                 }
                             } else if (cCharAt2 == ';' || cCharAt2 == '[') {
                             }
                         }
-                        C5919.m11249("bad descriptor: ".concat(str));
+                        C5925.m11310("bad descriptor: ".concat(str));
                         return null;
                     }
                     return putIntern(new Type(str, 9));
                 }
             }
-            C5919.m11249("bad descriptor: ".concat(str));
+            C5925.m11310("bad descriptor: ".concat(str));
             return null;
         } catch (IndexOutOfBoundsException unused) {
-            C5919.m11249("descriptor is empty");
+            C5925.m11310("descriptor is empty");
             return null;
         } catch (NullPointerException unused2) {
-            C2632.m5298("descriptor == null");
+            C2633.m5343("descriptor == null");
             return null;
         }
     }
 
     public static Type internClassName(String str) {
         if (str == null) {
-            C2632.m5298("name == null");
+            C2633.m5343("name == null");
             return null;
         }
         if (str.startsWith("[")) {
@@ -246,7 +246,7 @@ public final class Type implements TypeBearer, Comparable<Type> {
         try {
             return str.equals("V") ? VOID : intern(str);
         } catch (NullPointerException unused) {
-            C2632.m5298("descriptor == null");
+            C2633.m5343("descriptor == null");
             return null;
         }
     }
@@ -258,15 +258,15 @@ public final class Type implements TypeBearer, Comparable<Type> {
 
     public Type asUninitialized(int i) {
         if (i < 0) {
-            C5919.m11249("newAt < 0");
+            C5925.m11310("newAt < 0");
             return null;
         }
         if (!isReference()) {
-            C7546.m12735(this.descriptor, "not a reference type: ");
+            C7547.m12764(this.descriptor, "not a reference type: ");
             return null;
         }
         if (isUninitialized()) {
-            C7546.m12735(this.descriptor, "already uninitialized: ");
+            C7547.m12764(this.descriptor, "already uninitialized: ");
             return null;
         }
         Type type = new Type("N" + Hex.u2(i) + this.descriptor, 9, i);
@@ -320,7 +320,7 @@ public final class Type implements TypeBearer, Comparable<Type> {
             boolean zIsReference = isReference();
             String str = this.descriptor;
             if (!zIsReference) {
-                C5919.m11249(AbstractC0053.m152("not an object type: ", str));
+                C5925.m11310(AbstractC0053.m157("not an object type: ", str));
                 return null;
             }
             char cCharAt = str.charAt(0);
@@ -328,7 +328,7 @@ public final class Type implements TypeBearer, Comparable<Type> {
             if (cCharAt == '[') {
                 this.className = str2;
             } else {
-                this.className = AbstractC0053.m160(1, 1, str2);
+                this.className = AbstractC0053.m161(1, 1, str2);
             }
         }
         return this.className;
@@ -339,7 +339,7 @@ public final class Type implements TypeBearer, Comparable<Type> {
             char cCharAt = this.descriptor.charAt(0);
             String str = this.descriptor;
             if (cCharAt != '[') {
-                C5919.m11249(AbstractC0053.m152("not an array type: ", str));
+                C5925.m11310(AbstractC0053.m157("not an array type: ", str));
                 return null;
             }
             this.componentType = intern(str.substring(1));
@@ -362,7 +362,7 @@ public final class Type implements TypeBearer, Comparable<Type> {
         if (type != null) {
             return type;
         }
-        C7546.m12735(this.descriptor, "initialized type: ");
+        C7547.m12764(this.descriptor, "initialized type: ");
         return null;
     }
 

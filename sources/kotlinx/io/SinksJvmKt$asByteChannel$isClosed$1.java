@@ -4,17 +4,17 @@ import androidx.activity.AbstractC0053;
 import kotlin.Metadata;
 import kotlin.jvm.internal.MutablePropertyReference0Impl;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final /* synthetic */ class SinksJvmKt$asByteChannel$isClosed$1 extends MutablePropertyReference0Impl {
     public SinksJvmKt$asByteChannel$isClosed$1(Object obj) {
-        super(obj, AbstractC5472.class, "closed", "getClosed()Z", 0);
+        super(obj, AbstractC5473.class, "closed", "getClosed()Z", 0);
     }
 
     @Override // kotlin.jvm.internal.MutablePropertyReference0Impl, kotlin.jvm.internal.MutablePropertyReference0
     public Object get() {
-        throw AbstractC0053.m158(this.receiver);
+        throw AbstractC0053.m159(this.receiver);
     }
 
     @Override // kotlin.jvm.internal.MutablePropertyReference0Impl, kotlin.jvm.internal.MutablePropertyReference0

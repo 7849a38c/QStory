@@ -10,7 +10,7 @@ import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 import java.util.Collection;
 import java.util.Collections;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.ByteBuddy;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.build.HashCodeAndEqualsPlugin;
@@ -46,9 +46,9 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
@@ -60,7 +60,7 @@ public @interface Morph {
 
     boolean serializableProxy() default false;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<Morph> {
         private static final MethodDescription.InDefinedShape DEFAULT_METHOD;
@@ -68,10 +68,10 @@ public @interface Morph {
         private static final MethodDescription.InDefinedShape SERIALIZABLE_PROXY;
         private final MethodDescription forwardingMethod;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public interface DefaultMethodLocator {
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Explicit implements DefaultMethodLocator {
                 private final TypeDescription typeDescription;
@@ -96,12 +96,12 @@ public @interface Morph {
                     if (this.typeDescription.isInterface()) {
                         return target.invokeDefault(methodDescription.asSignatureToken(), this.typeDescription).withCheckedCompatibilityTo(methodDescription.asTypeToken());
                     }
-                    C5553.m10822(methodDescription, " method carries default method call parameter on non-interface type");
+                    C5554.m10879(methodDescription, " method carries default method call parameter on non-interface type");
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum Implicit implements DefaultMethodLocator {
                 INSTANCE;
 
@@ -131,31 +131,31 @@ public @interface Morph {
 
         private static MethodDescription onlyMethod(TypeDescription typeDescription) {
             if (!typeDescription.isInterface()) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not an interface"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " is not an interface"));
                 return null;
             }
             if (!typeDescription.getInterfaces().isEmpty()) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " must not extend other interfaces"));
                 return null;
             }
             if (!typeDescription.isPublic()) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " is mot public"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " is mot public"));
                 return null;
             }
             MethodList methodListFilter = typeDescription.getDeclaredMethods().filter(ElementMatchers.isAbstract());
             if (methodListFilter.size() != 1) {
-                C5919.m11249(AbstractC2442.m4554(typeDescription, " must declare exactly one abstract method"));
+                C5925.m11310(AbstractC2442.m4565(typeDescription, " must declare exactly one abstract method"));
                 return null;
             }
             MethodDescription methodDescription = (MethodDescription) methodListFilter.getOnly();
             if (!methodDescription.getReturnType().asErasure().represents(Object.class)) {
-                C0276.m837(methodDescription, " does not return an Object-type");
+                C0276.m838(methodDescription, " does not return an Object-type");
                 return null;
             }
             if (methodDescription.getParameters().size() == 1 && ((ParameterDescription) methodDescription.getParameters().get(0)).getType().asErasure().represents(Object[].class)) {
                 return methodDescription;
             }
-            C0276.m837(methodDescription, " does not take a single argument of type Object[]");
+            C0276.m838(methodDescription, " does not take a single argument of type Object[]");
             return null;
         }
 
@@ -165,7 +165,7 @@ public @interface Morph {
             if (!parameterDescription.getType().asErasure().equals(this.forwardingMethod.getDeclaringType())) {
                 StringBuilder sb = new StringBuilder("Illegal use of @Morph for ");
                 sb.append(parameterDescription);
-                C5553.m10824(sb, " which was installed for ", this.forwardingMethod.getDeclaringType());
+                C5554.m10881(sb, " which was installed for ", this.forwardingMethod.getDeclaringType());
                 return null;
             }
             TypeDescription typeDescription = (TypeDescription) loadable.getValue(DEFAULT_TARGET).resolve(TypeDescription.class);
@@ -199,7 +199,7 @@ public @interface Morph {
             return install(TypeDescription.ForLoadedType.of(cls));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class RedirectionProxy extends StackManipulation.AbstractBase implements AuxiliaryType {
             protected static final String FIELD_NAME = "target";
@@ -209,12 +209,12 @@ public @interface Morph {
             private final boolean serializableProxy;
             private final Implementation.SpecialMethodInvocation specialMethodInvocation;
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class InstanceFieldConstructor implements Implementation {
                 private final TypeDescription instrumentedType;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Appender implements ByteCodeAppender {
                     private final FieldDescription fieldDescription;
@@ -300,7 +300,7 @@ public @interface Morph {
             }
 
             public int hashCode() {
-                return AbstractC2442.m4579(this.assigner, (this.specialMethodInvocation.hashCode() + AbstractC2442.m4574(this.instrumentedType, AbstractC2442.m4574(this.morphingType, getClass().hashCode() * 31, 31), 31)) * 31, 31) + (this.serializableProxy ? 1 : 0);
+                return AbstractC2442.m4589(this.assigner, (this.specialMethodInvocation.hashCode() + AbstractC2442.m4584(this.instrumentedType, AbstractC2442.m4584(this.morphingType, getClass().hashCode() * 31, 31), 31)) * 31, 31) + (this.serializableProxy ? 1 : 0);
             }
 
             @Override // net.bytebuddy.implementation.auxiliary.AuxiliaryType
@@ -308,13 +308,13 @@ public @interface Morph {
                 return new ByteBuddy(classFileVersion).with(TypeValidation.DISABLED).subclass(this.morphingType, ConstructorStrategy.Default.NO_CONSTRUCTORS).name(str).modifiers(AuxiliaryType.DEFAULT_TYPE_MODIFIER).implement(this.serializableProxy ? new Class[]{Serializable.class} : new Class[0]).defineConstructor(new ModifierContributor.ForMethod[0]).withParameters((Collection<? extends TypeDefinition>) (this.specialMethodInvocation.getMethodDescription().isStatic() ? Collections.EMPTY_LIST : Collections.singletonList(this.instrumentedType))).intercept(this.specialMethodInvocation.getMethodDescription().isStatic() ? StaticFieldConstructor.INSTANCE : new InstanceFieldConstructor(this.instrumentedType)).method(ElementMatchers.isAbstract().and(ElementMatchers.isDeclaredBy(this.morphingType))).intercept(new MethodCall(methodAccessorFactory.registerAccessorFor(this.specialMethodInvocation, MethodAccessorFactory.AccessType.DEFAULT), this.assigner)).make();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class MethodCall implements Implementation {
                 private final MethodDescription accessorMethod;
                 private final Assigner assigner;
 
-                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+                /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class Appender implements ByteCodeAppender {
                     private final TypeDescription typeDescription;
@@ -379,7 +379,7 @@ public @interface Morph {
                     }
 
                     public int hashCode() {
-                        return MethodCall.this.hashCode() + AbstractC2442.m4574(this.typeDescription, getClass().hashCode() * 31, 31);
+                        return MethodCall.this.hashCode() + AbstractC2442.m4584(this.typeDescription, getClass().hashCode() * 31, 31);
                     }
                 }
 
@@ -405,7 +405,7 @@ public @interface Morph {
                 }
 
                 public int hashCode() {
-                    return this.assigner.hashCode() + AbstractC2442.m4557(this.accessorMethod, getClass().hashCode() * 31, 31);
+                    return this.assigner.hashCode() + AbstractC2442.m4567(this.accessorMethod, getClass().hashCode() * 31, 31);
                 }
 
                 @Override // net.bytebuddy.dynamic.scaffold.InstrumentedType.Prepareable
@@ -414,7 +414,7 @@ public @interface Morph {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             public enum StaticFieldConstructor implements Implementation {
                 INSTANCE;
 

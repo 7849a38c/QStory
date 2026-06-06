@@ -1,57 +1,44 @@
 package p234;
 
-import android.content.Context;
 import android.graphics.Bitmap;
-import com.bumptech.glide.ComponentCallbacks2C3057;
-import com.bumptech.glide.load.engine.InterfaceC2988;
-import com.bumptech.glide.load.resource.bitmap.C3025;
-import java.security.MessageDigest;
-import p222.AbstractC7988;
-import p286.InterfaceC8398;
+import android.graphics.drawable.Drawable;
+import android.os.Handler;
+import p225.AbstractC8002;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世苏哲兰子.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪世苏哲兰子.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8079 implements InterfaceC8398 {
+public final class C8079 extends AbstractC8002 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC8398 f22274;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final int f22268;
 
-    public C8079(InterfaceC8398 interfaceC8398) {
-        AbstractC7988.m13441(interfaceC8398, "Argument must not be null");
-        this.f22274 = interfaceC8398;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final Handler f22269;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final long f22270;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public Bitmap f22271;
+
+    public C8079(Handler handler, int i, long j) {
+        this.f22269 = handler;
+        this.f22268 = i;
+        this.f22270 = j;
     }
 
-    @Override // p286.InterfaceC8392
-    public final boolean equals(Object obj) {
-        if (obj instanceof C8079) {
-            return this.f22274.equals(((C8079) obj).f22274);
-        }
-        return false;
+    @Override // p225.InterfaceC7999
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final void mo6773(Object obj) {
+        this.f22271 = (Bitmap) obj;
+        Handler handler = this.f22269;
+        handler.sendMessageAtTime(handler.obtainMessage(1, this), this.f22270);
     }
 
-    @Override // p286.InterfaceC8392
-    public final int hashCode() {
-        return this.f22274.hashCode();
-    }
-
-    @Override // p286.InterfaceC8398
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC2988 mo6475(Context context, InterfaceC2988 interfaceC2988, int i, int i2) {
-        C8081 c8081 = (C8081) interfaceC2988.get();
-        C3025 c3025 = new C3025(((C8083) c8081.f22286.f20287).f22307, ComponentCallbacks2C3057.m6722(context).f9765);
-        InterfaceC8398 interfaceC8398 = this.f22274;
-        InterfaceC2988 interfaceC2988Mo6475 = interfaceC8398.mo6475(context, c3025, i, i2);
-        if (c3025 != interfaceC2988Mo6475) {
-            c3025.recycle();
-        }
-        ((C8083) c8081.f22286.f20287).m13534(interfaceC8398, (Bitmap) interfaceC2988Mo6475.get());
-        return interfaceC2988;
-    }
-
-    @Override // p286.InterfaceC8392
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo6410(MessageDigest messageDigest) {
-        this.f22274.mo6410(messageDigest);
+    @Override // p225.InterfaceC7999
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final void mo6780(Drawable drawable) {
+        this.f22271 = null;
     }
 }

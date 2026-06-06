@@ -6,7 +6,7 @@ import java.lang.reflect.WildcardType;
 import java.util.Objects;
 import net.bytebuddy.description.type.TypeDescription;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class GsonTypes$WildcardTypeImpl implements WildcardType, Serializable {
     private static final long serialVersionUID = 0;
@@ -14,30 +14,30 @@ final class GsonTypes$WildcardTypeImpl implements WildcardType, Serializable {
     private final Type upperBound;
 
     public GsonTypes$WildcardTypeImpl(Type[] typeArr, Type[] typeArr2) {
-        AbstractC3220.m7325(typeArr2.length <= 1);
-        AbstractC3220.m7325(typeArr.length == 1);
+        AbstractC3221.m7312(typeArr2.length <= 1);
+        AbstractC3221.m7312(typeArr.length == 1);
         if (typeArr2.length != 1) {
             Objects.requireNonNull(typeArr[0]);
-            AbstractC3220.m7324(typeArr[0]);
+            AbstractC3221.m7311(typeArr[0]);
             this.lowerBound = null;
-            this.upperBound = AbstractC3220.m7326(typeArr[0]);
+            this.upperBound = AbstractC3221.m7313(typeArr[0]);
             return;
         }
         Objects.requireNonNull(typeArr2[0]);
-        AbstractC3220.m7324(typeArr2[0]);
-        AbstractC3220.m7325(typeArr[0] == Object.class);
-        this.lowerBound = AbstractC3220.m7326(typeArr2[0]);
+        AbstractC3221.m7311(typeArr2[0]);
+        AbstractC3221.m7312(typeArr[0] == Object.class);
+        this.lowerBound = AbstractC3221.m7313(typeArr2[0]);
         this.upperBound = Object.class;
     }
 
     public boolean equals(Object obj) {
-        return (obj instanceof WildcardType) && AbstractC3220.m7322(this, (WildcardType) obj);
+        return (obj instanceof WildcardType) && AbstractC3221.m7309(this, (WildcardType) obj);
     }
 
     @Override // java.lang.reflect.WildcardType
     public Type[] getLowerBounds() {
         Type type = this.lowerBound;
-        return type != null ? new Type[]{type} : AbstractC3220.f10866;
+        return type != null ? new Type[]{type} : AbstractC3221.f10871;
     }
 
     @Override // java.lang.reflect.WildcardType
@@ -52,11 +52,11 @@ final class GsonTypes$WildcardTypeImpl implements WildcardType, Serializable {
 
     public String toString() {
         if (this.lowerBound != null) {
-            return "? super " + AbstractC3220.m7329(this.lowerBound);
+            return "? super " + AbstractC3221.m7316(this.lowerBound);
         }
         if (this.upperBound == Object.class) {
             return TypeDescription.Generic.OfWildcardType.SYMBOL;
         }
-        return "? extends " + AbstractC3220.m7329(this.upperBound);
+        return "? extends " + AbstractC3221.m7316(this.upperBound);
     }
 }

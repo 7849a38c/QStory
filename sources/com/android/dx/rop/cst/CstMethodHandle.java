@@ -1,11 +1,11 @@
 package com.android.dx.rop.cst;
 
 import com.android.dx.rop.type.Type;
-import p007.AbstractC6136;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CstMethodHandle extends TypedConstant {
     public static final int METHOD_HANDLE_TYPE_INSTANCE_GET = 3;
@@ -50,16 +50,16 @@ public final class CstMethodHandle extends TypedConstant {
     public static CstMethodHandle make(int i, Constant constant) {
         if (isAccessor(i)) {
             if (!(constant instanceof CstFieldRef)) {
-                C7546.m12735(constant.getClass(), "ref has wrong type: ");
+                C7547.m12764(constant.getClass(), "ref has wrong type: ");
                 return null;
             }
         } else {
             if (!isInvocation(i)) {
-                C5919.m11249(AbstractC6136.m11556(i, "type is out of range: "));
+                C5925.m11310(AbstractC6183.m11588(i, "type is out of range: "));
                 return null;
             }
             if (!(constant instanceof CstBaseMethodRef)) {
-                C7546.m12735(constant.getClass(), "ref has wrong type: ");
+                C7547.m12764(constant.getClass(), "ref has wrong type: ");
                 return null;
             }
         }

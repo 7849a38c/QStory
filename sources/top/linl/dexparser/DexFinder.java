@@ -18,21 +18,21 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 import java.util.zip.ZipInputStream;
-import lin.xposed.hook.javaplugin.controller.C5531;
+import lin.xposed.hook.javaplugin.controller.C5532;
 import net.bytebuddy.description.method.MethodDescription;
-import p382.RunnableC8997;
+import p383.RunnableC9003;
 import top.linl.dexparser.bean.ids.DexMethodId;
 import top.linl.dexparser.bean.ids.DexTypeId;
 import top.linl.dexparser.util.DexTypeUtils;
 import top.linl.dexparser.util.FileUtils;
-import top.suzhelan.qstory.hook.item.RunnableC5949;
+import top.suzhelan.qstory.hook.item.RunnableC5939;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DexFinder {
     private Builder builder;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface OnProgress {
         void init(int i);
 
@@ -52,7 +52,7 @@ public class DexFinder {
         ExecutorService executorServiceNewFixedThreadPool = Executors.newFixedThreadPool(Builder.mThreadSize);
         Iterator<DexParser> it = getDexParsersList().iterator();
         while (it.hasNext()) {
-            executorServiceNewFixedThreadPool.execute(new RunnableC5949(this, arrayList, it.next(), str, 4));
+            executorServiceNewFixedThreadPool.execute(new RunnableC5939(this, arrayList, it.next(), str, 4));
         }
         executorServiceNewFixedThreadPool.shutdown();
         executorServiceNewFixedThreadPool.awaitTermination(15L, TimeUnit.SECONDS);
@@ -152,7 +152,7 @@ public class DexFinder {
         File[] cacheList = this.builder.getCacheList();
         ExecutorService executorServiceNewFixedThreadPool = Executors.newFixedThreadPool(Builder.mThreadSize);
         for (File file : cacheList) {
-            executorServiceNewFixedThreadPool.execute(new RunnableC8997(this, file, arrayList, str, 0));
+            executorServiceNewFixedThreadPool.execute(new RunnableC9003(this, file, arrayList, str, 0));
         }
         executorServiceNewFixedThreadPool.shutdown();
         executorServiceNewFixedThreadPool.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
@@ -172,7 +172,7 @@ public class DexFinder {
         File[] cacheList = this.builder.getCacheList();
         ExecutorService executorServiceNewFixedThreadPool = Executors.newFixedThreadPool(3);
         for (File file : cacheList) {
-            executorServiceNewFixedThreadPool.execute(new RunnableC8997(this, file, arrayList, str, 1));
+            executorServiceNewFixedThreadPool.execute(new RunnableC9003(this, file, arrayList, str, 1));
         }
         executorServiceNewFixedThreadPool.shutdown();
         executorServiceNewFixedThreadPool.awaitTermination(Long.MAX_VALUE, TimeUnit.NANOSECONDS);
@@ -190,7 +190,7 @@ public class DexFinder {
     public void init() {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Builder {
         private static final ArrayList<DexParser> dexParsersList = new ArrayList<>();
         public static int mThreadSize = 3;
@@ -229,7 +229,7 @@ public class DexFinder {
 
         /* JADX INFO: Access modifiers changed from: private */
         public File[] getCacheList() {
-            return new File(this.cachePath).listFiles(new C5531(1));
+            return new File(this.cachePath).listFiles(new C5532(1));
         }
 
         private void initializeDexParserList() throws InterruptedException, IOException {

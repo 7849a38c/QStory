@@ -3,11 +3,11 @@ package net.bytebuddy.jar.asm;
 import androidx.activity.AbstractC0053;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
-import lin.xposed.hook.javaplugin.C5553;
+import lin.xposed.hook.javaplugin.C5554;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class Type {
     public static final int ARRAY = 9;
@@ -75,7 +75,7 @@ public final class Type {
             c = 'F';
         } else {
             if (cls != Long.TYPE) {
-                C5553.m10813();
+                C5554.m10870();
                 return;
             }
             c = 'J';
@@ -225,7 +225,7 @@ public final class Type {
         if (cls == Long.TYPE) {
             return LONG_TYPE;
         }
-        C5553.m10813();
+        C5554.m10870();
         return null;
     }
 
@@ -266,17 +266,17 @@ public final class Type {
             case 'D':
                 return DOUBLE_TYPE;
             default:
-                C5919.m11249(stringConcat$0(str));
+                C5925.m11310(stringConcat$0(str));
                 return null;
         }
     }
 
     private static /* synthetic */ String stringConcat$0(String str) {
-        return AbstractC0053.m152("Invalid descriptor: ", str);
+        return AbstractC0053.m157("Invalid descriptor: ", str);
     }
 
     private static /* synthetic */ String stringConcat$1(String str) {
-        return AbstractC0053.m156("L", str, ";");
+        return AbstractC0053.m158("L", str, ";");
     }
 
     public boolean equals(Object obj) {
@@ -342,7 +342,7 @@ public final class Type {
                 return this.valueBuffer.substring(this.valueBegin, this.valueEnd).replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH);
             case 11:
             default:
-                C5553.m10813();
+                C5554.m10870();
                 return null;
         }
     }
@@ -373,7 +373,7 @@ public final class Type {
             switch (this.sort) {
                 case 0:
                 case 11:
-                    C5553.m10825();
+                    C5554.m10882();
                     return 0;
                 case 1:
                 case 3:
@@ -395,7 +395,7 @@ public final class Type {
                 case 12:
                     return i + 4;
                 default:
-                    C5553.m10813();
+                    C5554.m10870();
                     return 0;
             }
         }
@@ -404,7 +404,7 @@ public final class Type {
                 if (i == 172) {
                     return 177;
                 }
-                C5553.m10825();
+                C5554.m10882();
                 return 0;
             case 1:
             case 2:
@@ -424,13 +424,13 @@ public final class Type {
                 if (i == 21 || i == 54 || i == 172) {
                     return i + 4;
                 }
-                C5553.m10825();
+                C5554.m10882();
                 return 0;
             case 11:
-                C5553.m10825();
+                C5554.m10882();
                 return 0;
             default:
-                C5553.m10813();
+                C5554.m10870();
                 return 0;
         }
     }
@@ -454,7 +454,7 @@ public final class Type {
                 return 2;
             case 11:
             default:
-                C5553.m10813();
+                C5554.m10870();
                 return 0;
         }
     }

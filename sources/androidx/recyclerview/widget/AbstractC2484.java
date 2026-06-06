@@ -3,18 +3,18 @@ package androidx.recyclerview.widget;
 import android.util.Log;
 import android.view.View;
 import androidx.core.view.AbstractC2270;
-import com.google.protobuf.C3682;
+import com.google.protobuf.C3683;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.WeakHashMap;
-import lin.xposed.hook.javaplugin.C5553;
-import p007.AbstractC6136;
-import top.suzhelan.qstory.hook.item.C5919;
+import lin.xposed.hook.javaplugin.C5554;
+import p009.AbstractC6183;
+import top.suzhelan.qstory.hook.item.C5925;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子哲楪苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2484 {
     static final int FLAG_ADAPTER_FULLUPDATE = 1024;
@@ -56,7 +56,7 @@ public abstract class AbstractC2484 {
         if (view != null) {
             this.itemView = view;
         } else {
-            C5919.m11249("itemView may not be null");
+            C5925.m11310("itemView may not be null");
             throw null;
         }
     }
@@ -106,7 +106,7 @@ public abstract class AbstractC2484 {
             return false;
         }
         View view = this.itemView;
-        WeakHashMap weakHashMap = AbstractC2270.f6593;
+        WeakHashMap weakHashMap = AbstractC2270.f6594;
         return view.hasTransientState();
     }
 
@@ -121,7 +121,7 @@ public abstract class AbstractC2484 {
         if (recyclerView == null) {
             return -1;
         }
-        return recyclerView.m4696(this);
+        return recyclerView.m4706(this);
     }
 
     @Deprecated
@@ -136,11 +136,11 @@ public abstract class AbstractC2484 {
     public final int getBindingAdapterPosition() {
         RecyclerView recyclerView;
         AbstractC2450 adapter;
-        int iM4696;
-        if (this.mBindingAdapter == null || (recyclerView = this.mOwnerRecyclerView) == null || (adapter = recyclerView.getAdapter()) == null || (iM4696 = this.mOwnerRecyclerView.m4696(this)) == -1) {
+        int iM4706;
+        if (this.mBindingAdapter == null || (recyclerView = this.mOwnerRecyclerView) == null || (adapter = recyclerView.getAdapter()) == null || (iM4706 = this.mOwnerRecyclerView.m4706(this)) == -1) {
             return -1;
         }
-        return adapter.mo4785(this.mBindingAdapter, this, iM4696);
+        return adapter.mo4795(this.mBindingAdapter, this, iM4706);
     }
 
     public final long getItemId() {
@@ -199,7 +199,7 @@ public abstract class AbstractC2484 {
             return false;
         }
         View view = this.itemView;
-        WeakHashMap weakHashMap = AbstractC2270.f6593;
+        WeakHashMap weakHashMap = AbstractC2270.f6594;
         return !view.hasTransientState();
     }
 
@@ -235,7 +235,7 @@ public abstract class AbstractC2484 {
         }
         this.mPosition += i;
         if (this.itemView.getLayoutParams() != null) {
-            ((C2518) this.itemView.getLayoutParams()).f7577 = true;
+            ((C2518) this.itemView.getLayoutParams()).f7578 = true;
         }
     }
 
@@ -246,19 +246,19 @@ public abstract class AbstractC2484 {
         } else {
             this.mWasImportantForAccessibilityBeforeHidden = this.itemView.getImportantForAccessibility();
         }
-        if (!recyclerView.m4695()) {
+        if (!recyclerView.m4705()) {
             this.itemView.setImportantForAccessibility(4);
         } else {
             this.mPendingAccessibilityState = 4;
-            recyclerView.f7221.add(this);
+            recyclerView.f7222.add(this);
         }
     }
 
     public void onLeftHiddenState(RecyclerView recyclerView) {
         int i = this.mWasImportantForAccessibilityBeforeHidden;
-        if (recyclerView.m4695()) {
+        if (recyclerView.m4705()) {
             this.mPendingAccessibilityState = i;
-            recyclerView.f7221.add(this);
+            recyclerView.f7222.add(this);
         } else {
             this.itemView.setImportantForAccessibility(i);
         }
@@ -266,8 +266,8 @@ public abstract class AbstractC2484 {
     }
 
     public void resetInternal() {
-        if (RecyclerView.f7175 && isTmpDetached()) {
-            C5553.m10826(this, "Attempting to reset temp-detached ViewHolder: ", ". ViewHolders should be fully detached before resetting.");
+        if (RecyclerView.f7176 && isTmpDetached()) {
+            C5554.m10883(this, "Attempting to reset temp-detached ViewHolder: ", ". ViewHolders should be fully detached before resetting.");
             return;
         }
         this.mFlags = 0;
@@ -281,7 +281,7 @@ public abstract class AbstractC2484 {
         clearPayload();
         this.mWasImportantForAccessibilityBeforeHidden = 0;
         this.mPendingAccessibilityState = -1;
-        RecyclerView.m4685(this);
+        RecyclerView.m4695(this);
     }
 
     public void saveOldPosition() {
@@ -300,8 +300,8 @@ public abstract class AbstractC2484 {
         this.mIsRecyclableCount = i2;
         if (i2 < 0) {
             this.mIsRecyclableCount = 0;
-            if (RecyclerView.f7175) {
-                C3682.m7938(this, "isRecyclable decremented below 0: unmatched pair of setIsRecyable() calls for ");
+            if (RecyclerView.f7176) {
+                C3683.m7925(this, "isRecyclable decremented below 0: unmatched pair of setIsRecyable() calls for ");
                 return;
             } else {
                 Log.e("View", "isRecyclable decremented below 0: unmatched pair of setIsRecyable() calls for " + this);
@@ -311,7 +311,7 @@ public abstract class AbstractC2484 {
         } else if (z && i2 == 0) {
             this.mFlags &= -17;
         }
-        if (RecyclerView.f7176) {
+        if (RecyclerView.f7177) {
             Log.d("RecyclerView", "setIsRecyclable val:" + z + ":" + this);
         }
     }
@@ -334,17 +334,17 @@ public abstract class AbstractC2484 {
     }
 
     public String toString() {
-        StringBuilder sbM11553 = AbstractC6136.m11553(getClass().isAnonymousClass() ? "ViewHolder" : getClass().getSimpleName(), "{");
-        sbM11553.append(Integer.toHexString(hashCode()));
-        sbM11553.append(" position=");
-        sbM11553.append(this.mPosition);
-        sbM11553.append(" id=");
-        sbM11553.append(this.mItemId);
-        sbM11553.append(", oldPos=");
-        sbM11553.append(this.mOldPosition);
-        sbM11553.append(", pLpos:");
-        sbM11553.append(this.mPreLayoutPosition);
-        StringBuilder sb = new StringBuilder(sbM11553.toString());
+        StringBuilder sbM11584 = AbstractC6183.m11584(getClass().isAnonymousClass() ? "ViewHolder" : getClass().getSimpleName(), "{");
+        sbM11584.append(Integer.toHexString(hashCode()));
+        sbM11584.append(" position=");
+        sbM11584.append(this.mPosition);
+        sbM11584.append(" id=");
+        sbM11584.append(this.mItemId);
+        sbM11584.append(", oldPos=");
+        sbM11584.append(this.mOldPosition);
+        sbM11584.append(", pLpos:");
+        sbM11584.append(this.mPreLayoutPosition);
+        StringBuilder sb = new StringBuilder(sbM11584.toString());
         if (isScrap()) {
             sb.append(" scrap ");
             sb.append(this.mInChangeScrap ? "[changeScrap]" : "[attachedScrap]");
@@ -381,7 +381,7 @@ public abstract class AbstractC2484 {
     }
 
     public void unScrap() {
-        this.mScrapContainer.m5026(this);
+        this.mScrapContainer.m5036(this);
     }
 
     public boolean wasReturnedFromScrap() {

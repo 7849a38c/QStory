@@ -1,123 +1,91 @@
 package bsh;
 
-import java.lang.reflect.Constructor;
-import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
-import java.lang.reflect.Modifier;
-import java.util.Arrays;
-import p251.AbstractC8174;
+import java.lang.reflect.Type;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: renamed from: bsh.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: bsh.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2658 extends AbstractC2650 {
+public final class C2658 extends AbstractC2651 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final Object f7953;
+    public final NameSpace f7950;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final boolean f7954;
+    public final Class[] f7951;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final String f7955;
+    public final Modifiers[] f7952;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final Class f7956;
+    public final String[] f7953;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final Method[] f7957;
+    public final InterfaceC2619 f7954;
 
-    public C2658(InterfaceC2618 interfaceC2618, Object obj, String str) {
-        super(interfaceC2618);
-        this.f7953 = obj;
-        this.f7955 = str;
-        boolean z = obj instanceof C2645;
-        this.f7954 = z;
-        Class<?> cls = z ? ((C2645) obj).f7917 : obj.getClass();
-        this.f7956 = cls;
-        this.f7957 = cls.isInterface() ? (Method[]) AbstractC8174.m13606(cls.getMethods(), Object.class.getMethods()) : cls.getMethods();
+    public C2658(InterfaceC2619 interfaceC2619, NameSpace nameSpace, Modifiers[] modifiersArr, Class[] clsArr, String[] strArr, InterfaceC2619 interfaceC26192) {
+        super(interfaceC2619);
+        this.f7950 = nameSpace != null ? nameSpace.toLambdaNameSpace() : null;
+        this.f7952 = modifiersArr;
+        this.f7951 = clsArr;
+        this.f7953 = strArr;
+        this.f7954 = interfaceC26192;
+        if (modifiersArr.length == clsArr.length && clsArr.length == strArr.length) {
+            return;
+        }
+        C5925.m11310("The length of 'paramsModifiers', 'paramsTypes' and 'paramsNames' can't be different!");
+        throw null;
     }
 
-    @Override // bsh.AbstractC2650
+    @Override // bsh.AbstractC2651
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final boolean mo5310(Method method, int i) {
-        boolean z = this.f7954;
-        String str = this.f7955;
-        Class cls = this.f7956;
-        if (!z) {
-            Method[] methods = cls.getMethods();
-            for (Method method2 : methods) {
-                if (str.equals(method2.getName())) {
-                    Object[] objArr = AbstractC2666.f8000;
-                    if (!Modifier.isStatic(method2.getModifiers()) && AbstractC2661.m5337(method2.getParameterTypes(), method.getGenericParameterTypes(), i) && AbstractC2661.m5349(method2.getReturnType(), method.getGenericReturnType(), i)) {
-                        return true;
-                    }
-                }
-            }
-        } else if (str.equals("new")) {
-            for (Constructor<?> constructor : cls.getConstructors()) {
-                if (AbstractC2661.m5337(constructor.getParameterTypes(), method.getGenericParameterTypes(), i) && AbstractC2661.m5349(cls, method.getGenericReturnType(), i)) {
-                    return true;
-                }
-            }
-        } else {
-            for (Method method3 : this.f7957) {
-                if (str.equals(method3.getName())) {
-                    Object[] objArr2 = AbstractC2666.f8000;
-                    if (Modifier.isStatic(method3.getModifiers())) {
-                        if (AbstractC2661.m5337(method3.getParameterTypes(), method.getGenericParameterTypes(), i) && AbstractC2661.m5349(method3.getReturnType(), method.getGenericReturnType(), i)) {
-                            return true;
-                        }
-                    } else if (AbstractC2661.m5337((Class[]) AbstractC8174.m13606(new Class[]{cls}, method3.getParameterTypes()), method.getGenericParameterTypes(), i) && AbstractC2661.m5349(method3.getReturnType(), method.getGenericReturnType(), i)) {
-                        return true;
-                    }
-                }
-            }
+    public final boolean mo5355(Method method, int i) {
+        Type[] genericParameterTypes = method.getGenericParameterTypes();
+        Class[] clsArr = this.f7951;
+        if (clsArr.length != genericParameterTypes.length) {
+            return false;
         }
-        return false;
+        return AbstractC2662.m5382(clsArr, genericParameterTypes, i);
     }
 
-    @Override // bsh.AbstractC2650
+    @Override // bsh.AbstractC2651
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo5311(Object[] objArr) throws TargetError, UtilEvalError {
-        InterfaceC2618 interfaceC2618 = this.f7934;
-        String str = this.f7955;
-        try {
-            NameSpace nameSpace = new NameSpace("MethodReferenceLambda");
-            CallStack callStack = new CallStack(nameSpace);
-            Interpreter interpreter = new Interpreter(nameSpace);
-            if (!this.f7954) {
-                return AbstractC2666.m5402(this.f7953, this.f7955, objArr, interpreter, callStack, interfaceC2618);
-            }
-            boolean zEquals = str.equals("new");
-            Class cls = this.f7956;
-            if (zEquals) {
-                return AbstractC2666.m5397(cls, null, objArr);
-            }
-            if (objArr.length != 0 && cls.isInstance(objArr[0])) {
-                Class[] clsArrM5351 = AbstractC2661.m5351(objArr);
-                Class[] clsArr = (Class[]) Arrays.copyOfRange(clsArrM5351, 1, clsArrM5351.length);
-                for (Method method : this.f7957) {
-                    if (str.equals(method.getName())) {
-                        try {
-                            Object[] objArr2 = AbstractC2666.f8000;
-                            if (Modifier.isStatic(method.getModifiers())) {
-                                if (AbstractC2661.m5337(clsArrM5351, method.getGenericParameterTypes(), 1)) {
-                                    return method.invoke(null, objArr);
-                                }
-                            } else if (AbstractC2661.m5337(clsArr, method.getGenericParameterTypes(), 1)) {
-                                return method.invoke(objArr[0], Arrays.copyOfRange(objArr, 1, objArr.length));
-                            }
-                        } catch (IllegalAccessException unused) {
-                            continue;
-                        }
-                    }
-                }
-                throw new UtilEvalError("Can't invoke lambda made from method reference!");
-            }
-            return AbstractC2666.m5388(nameSpace.getClassManager(), cls, str, objArr, interfaceC2618);
-        } catch (InvocationTargetException e) {
-            throw new TargetError(e.getTargetException(), interfaceC2618, null);
+    public final Object mo5356(Object[] objArr) throws UtilEvalError {
+        int length = objArr.length;
+        Class<?>[] clsArr = this.f7951;
+        if (length != clsArr.length) {
+            throw new UtilEvalError("Wrong number of arguments!");
         }
+        NameSpace nameSpace = new NameSpace(this.f7950, "LambdaExpression");
+        int i = 0;
+        while (true) {
+            String[] strArr = this.f7953;
+            if (i >= strArr.length) {
+                break;
+            }
+            Class<?> cls = clsArr[i];
+            if (cls != null) {
+                nameSpace.setTypedVariable(strArr[i], cls, objArr[i], this.f7952[i]);
+            } else {
+                nameSpace.setVariable(strArr[i], objArr[i], false);
+            }
+            i++;
+        }
+        CallStack callStack = new CallStack(nameSpace);
+        Interpreter interpreter = new Interpreter(nameSpace);
+        InterfaceC2619 interfaceC2619 = this.f7954;
+        if (!(interfaceC2619 instanceof BSHBlock)) {
+            return interfaceC2619.eval(callStack, interpreter);
+        }
+        Object objEval = interfaceC2619.eval(callStack, interpreter);
+        if (!(objEval instanceof C2668)) {
+            return null;
+        }
+        C2668 c2668 = (C2668) objEval;
+        if (c2668.f8006 == 47) {
+            return c2668.f8005;
+        }
+        return null;
     }
 }

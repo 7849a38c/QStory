@@ -3,15 +3,15 @@ package androidx.compose.ui.focus;
 import androidx.compose.ui.unit.LayoutDirection;
 
 /* JADX INFO: renamed from: androidx.compose.ui.focus.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class AbstractC1461 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f4158;
+    public static final /* synthetic */ int[] f4159;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f4159;
+    public static final /* synthetic */ int[] f4160;
 
     static {
         int[] iArr = new int[LayoutDirection.values().length];
@@ -23,7 +23,7 @@ public abstract /* synthetic */ class AbstractC1461 {
             iArr[LayoutDirection.Rtl.ordinal()] = 2;
         } catch (NoSuchFieldError unused2) {
         }
-        f4159 = iArr;
+        f4160 = iArr;
         int[] iArr2 = new int[FocusStateImpl.values().length];
         try {
             iArr2[FocusStateImpl.Active.ordinal()] = 1;
@@ -41,6 +41,6 @@ public abstract /* synthetic */ class AbstractC1461 {
             iArr2[FocusStateImpl.Inactive.ordinal()] = 4;
         } catch (NoSuchFieldError unused6) {
         }
-        f4158 = iArr2;
+        f4159 = iArr2;
     }
 }

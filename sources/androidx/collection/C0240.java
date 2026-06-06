@@ -2,12 +2,12 @@ package androidx.collection;
 
 import java.util.Collection;
 import java.util.Iterator;
-import p054.InterfaceC6561;
+import p054.InterfaceC6562;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
+public final class C0240 extends AbstractC0289 implements InterfaceC6562 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C0243 f889;
@@ -21,7 +21,7 @@ public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean add(Object obj) {
-        return this.f889.m765(obj);
+        return this.f889.m766(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -31,17 +31,17 @@ public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
         c0243.getClass();
         int i = c0243.f1014;
         for (Object obj : collection) {
-            int iM763 = c0243.m763(obj);
-            c0243.f1012[iM763] = obj;
+            int iM764 = c0243.m764(obj);
+            c0243.f1012[iM764] = obj;
             long[] jArr = c0243.f1011;
             int i2 = c0243.f1010;
-            jArr[iM763] = (((long) i2) & 2147483647L) | 4611686016279904256L;
+            jArr[iM764] = (((long) i2) & 2147483647L) | 4611686016279904256L;
             if (i2 != Integer.MAX_VALUE) {
-                jArr[i2] = ((((long) iM763) & 2147483647L) << 31) | (jArr[i2] & (-4611686016279904257L));
+                jArr[i2] = ((((long) iM764) & 2147483647L) << 31) | (jArr[i2] & (-4611686016279904257L));
             }
-            c0243.f1010 = iM763;
+            c0243.f1010 = iM764;
             if (c0243.f1009 == Integer.MAX_VALUE) {
-                c0243.f1009 = iM763;
+                c0243.f1009 = iM764;
             }
         }
         return i != c0243.f1014;
@@ -49,7 +49,7 @@ public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
 
     @Override // java.util.Set, java.util.Collection
     public final void clear() {
-        this.f889.m764();
+        this.f889.m765();
     }
 
     @Override // java.util.Set, java.util.Collection, java.lang.Iterable
@@ -59,7 +59,7 @@ public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean remove(Object obj) {
-        return this.f889.m767(obj);
+        return this.f889.m768(obj);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:17:0x0084, code lost:
@@ -147,7 +147,7 @@ public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
             r18 = r4
             java.lang.Object[] r4 = r1.f1012
             r4 = r4[r15]
-            boolean r4 = kotlin.jvm.internal.AbstractC4394.m8917(r4, r3)
+            boolean r4 = kotlin.jvm.internal.AbstractC4395.m8907(r4, r3)
             if (r4 == 0) goto L7c
             goto L90
         L7c:
@@ -168,7 +168,7 @@ public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
             r15 = -1
         L90:
             if (r15 < 0) goto L14
-            r1.m766(r15)
+            r1.m767(r15)
             goto L14
         L97:
             int r5 = r5 + 8
@@ -190,6 +190,6 @@ public final class C0240 extends AbstractC0289 implements InterfaceC6561 {
     @Override // java.util.Set, java.util.Collection
     public final boolean retainAll(Collection collection) {
         collection.getClass();
-        return this.f889.m768(collection);
+        return this.f889.m769(collection);
     }
 }

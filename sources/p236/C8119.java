@@ -1,49 +1,56 @@
 package p236;
 
-import androidx.activity.AbstractC0053;
-import java.util.Locale;
-import kotlin.text.AbstractC5138;
+import io.ktor.util.AbstractC4217;
+import java.util.List;
+import java.util.Set;
+import kotlin.collections.EmptySet;
+import p052.InterfaceC6554;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C8119 {
+public final class C8119 implements InterfaceC8112 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f22418;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C8119 f22415 = new C8119();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f22419;
-
-    public C8119(String str, String str2) {
-        str.getClass();
-        str2.getClass();
-        this.f22419 = str;
-        this.f22418 = str2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof C8119)) {
-            return false;
-        }
-        C8119 c8119 = (C8119) obj;
-        return AbstractC5138.m10130(c8119.f22419, this.f22419) && AbstractC5138.m10130(c8119.f22418, this.f22418);
-    }
-
-    public final int hashCode() {
-        Locale locale = Locale.ROOT;
-        String lowerCase = this.f22419.toLowerCase(locale);
-        lowerCase.getClass();
-        int iHashCode = lowerCase.hashCode();
-        String lowerCase2 = this.f22418.toLowerCase(locale);
-        lowerCase2.getClass();
-        return lowerCase2.hashCode() + (iHashCode * 31) + iHashCode;
+    @Override // io.ktor.util.InterfaceC4214
+    public final Set names() {
+        return EmptySet.INSTANCE;
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("HeaderValueParam(name=");
-        sb.append(this.f22419);
-        sb.append(", value=");
-        return AbstractC0053.m146(sb, this.f22418, ", escapeValue=false)");
+        return "Headers " + EmptySet.INSTANCE;
+    }
+
+    @Override // io.ktor.util.InterfaceC4214
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final boolean mo8352() {
+        return true;
+    }
+
+    @Override // io.ktor.util.InterfaceC4214
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final Set mo8353() {
+        return EmptySet.INSTANCE;
+    }
+
+    @Override // io.ktor.util.InterfaceC4214
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final List mo8354(String str) {
+        str.getClass();
+        return null;
+    }
+
+    @Override // io.ktor.util.InterfaceC4214
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final void mo8355(InterfaceC6554 interfaceC6554) {
+        AbstractC4217.m8634(this, interfaceC6554);
+    }
+
+    @Override // io.ktor.util.InterfaceC4214
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public final String mo8356(String str) {
+        return null;
     }
 }

@@ -2,10 +2,10 @@ package androidx.appcompat.widget;
 
 import android.view.View;
 import android.view.ViewConfiguration;
-import p190.InterfaceC7776;
+import p190.InterfaceC7777;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲世楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractViewOnTouchListenerC0164 implements View.OnTouchListener, View.OnAttachStateChangeListener {
 
@@ -74,23 +74,23 @@ public abstract class AbstractViewOnTouchListenerC0164 implements View.OnTouchLi
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public boolean mo618() {
-        InterfaceC7776 interfaceC7776Mo526 = mo526();
-        if (interfaceC7776Mo526 == null || !interfaceC7776Mo526.mo645()) {
+    public boolean mo619() {
+        InterfaceC7777 interfaceC7777Mo527 = mo527();
+        if (interfaceC7777Mo527 == null || !interfaceC7777Mo527.mo646()) {
             return true;
         }
-        interfaceC7776Mo526.dismiss();
+        interfaceC7777Mo527.dismiss();
         return true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public abstract boolean mo525();
+    public abstract boolean mo526();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public abstract InterfaceC7776 mo526();
+    public abstract InterfaceC7777 mo527();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m619() {
+    public final void m620() {
         RunnableC0176 runnableC0176 = this.f652;
         View view = this.f649;
         if (runnableC0176 != null) {

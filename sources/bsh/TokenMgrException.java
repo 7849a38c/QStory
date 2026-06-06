@@ -2,7 +2,7 @@ package bsh;
 
 import androidx.activity.AbstractC0053;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class TokenMgrException extends RuntimeException {
     public static final int INVALID_LEXICAL_STATE = 2;
@@ -19,17 +19,17 @@ public class TokenMgrException extends RuntimeException {
     public static String LexicalErr(boolean z, int i, int i2, int i3, String str, int i4) {
         String str2;
         char c = (char) i4;
-        StringBuilder sbM151 = AbstractC0053.m151(i2, i3, "Lexical error at line ", ", column ", ".  Encountered: ");
+        StringBuilder sbM149 = AbstractC0053.m149(i2, i3, "Lexical error at line ", ", column ", ".  Encountered: ");
         if (z) {
             str2 = "<EOF> ";
         } else {
             str2 = "\"" + addEscapes(String.valueOf(c)) + "\" (" + i4 + "), ";
         }
-        sbM151.append(str2);
-        sbM151.append("after : \"");
-        sbM151.append(addEscapes(str));
-        sbM151.append("\"");
-        return sbM151.toString();
+        sbM149.append(str2);
+        sbM149.append("after : \"");
+        sbM149.append(addEscapes(str));
+        sbM149.append("\"");
+        return sbM149.toString();
     }
 
     public static final String addEscapes(String str) {

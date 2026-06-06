@@ -2,7 +2,7 @@ package com.android.dx.command.dexer;
 
 import androidx.activity.AbstractC0053;
 import androidx.collection.C0276;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dex.DexException;
 import com.android.dx.cf.code.SimException;
 import com.android.dx.cf.direct.ClassPathOpener;
@@ -65,9 +65,9 @@ import java.util.jar.Manifest;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.pool.TypePool;
 import org.slf4j.Marker;
-import p292.C8566;
+import p292.C8558;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Main {
     static final /* synthetic */ boolean $assertionsDisabled = false;
@@ -99,7 +99,7 @@ public class Main {
     private List<byte[]> dexOutputArrays = new ArrayList();
     private OutputStreamWriter humanOutWriter = null;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class BestEffortMainDexListFilter implements ClassPathOpener.FileNameFilter {
         Map<String, List<String>> map = new HashMap();
 
@@ -142,7 +142,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class ClassDefItemConsumer implements Callable<Boolean> {
         Future<ClassDefItem> futureClazz;
         int maxFieldIdsInClass;
@@ -196,7 +196,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class ClassParserTask implements Callable<DirectClassFile> {
         byte[] bytes;
         String name;
@@ -213,7 +213,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class ClassTranslatorTask implements Callable<ClassDefItem> {
         byte[] bytes;
         DirectClassFile classFile;
@@ -232,7 +232,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class DexWriter implements Callable<byte[]> {
         private final DexFile dexFile;
 
@@ -246,7 +246,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class FileBytesConsumer implements ClassPathOpener.Consumer {
         private FileBytesConsumer() {
         }
@@ -294,7 +294,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class MainDexListFilter implements ClassPathOpener.FileNameFilter {
         private MainDexListFilter() {
         }
@@ -308,7 +308,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class NotFilter implements ClassPathOpener.FileNameFilter {
         private final ClassPathOpener.FileNameFilter filter;
 
@@ -322,7 +322,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class RemoveModuleInfoFilter implements ClassPathOpener.FileNameFilter {
         protected final ClassPathOpener.FileNameFilter delegate;
 
@@ -336,7 +336,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class StopProcessing extends RuntimeException {
         private StopProcessing() {
         }
@@ -478,7 +478,7 @@ public class Main {
             return;
         }
         if (zEndsWith) {
-            strSubstring = AbstractC0053.m160(1, 0, strSubstring);
+            strSubstring = AbstractC0053.m161(1, 0, strSubstring);
         }
         ArrayList<EncodedMethod> methods = classOrNull.getMethods();
         TreeMap treeMap = new TreeMap();
@@ -571,34 +571,34 @@ public class Main {
     }
 
     private byte[] mergeIncremental(byte[] bArr, File file) throws IOException {
-        C8566 c8566 = bArr != null ? new C8566(bArr) : null;
-        C8566 c85662 = file.exists() ? new C8566(file) : null;
-        if (c8566 == null && c85662 == null) {
+        C8558 c8558 = bArr != null ? new C8558(bArr) : null;
+        C8558 c85582 = file.exists() ? new C8558(file) : null;
+        if (c8558 == null && c85582 == null) {
             return null;
         }
-        if (c8566 == null) {
-            c8566 = c85662;
-        } else if (c85662 != null) {
-            c8566 = new DexMerger(new C8566[]{c8566, c85662}, CollisionPolicy.KEEP_FIRST, this.context).merge();
+        if (c8558 == null) {
+            c8558 = c85582;
+        } else if (c85582 != null) {
+            c8558 = new DexMerger(new C8558[]{c8558, c85582}, CollisionPolicy.KEEP_FIRST, this.context).merge();
         }
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        c8566.m14117(byteArrayOutputStream);
+        c8558.m14136(byteArrayOutputStream);
         return byteArrayOutputStream.toByteArray();
     }
 
     private byte[] mergeLibraryDexBuffers(byte[] bArr) {
         ArrayList arrayList = new ArrayList();
         if (bArr != null) {
-            arrayList.add(new C8566(bArr));
+            arrayList.add(new C8558(bArr));
         }
         Iterator<byte[]> it = this.libraryDexBuffers.iterator();
         while (it.hasNext()) {
-            arrayList.add(new C8566(it.next()));
+            arrayList.add(new C8558(it.next()));
         }
         if (arrayList.isEmpty()) {
             return null;
         }
-        ByteBuffer byteBufferDuplicate = new DexMerger((C8566[]) arrayList.toArray(new C8566[arrayList.size()]), CollisionPolicy.FAIL, this.context).merge().f23899.duplicate();
+        ByteBuffer byteBufferDuplicate = new DexMerger((C8558[]) arrayList.toArray(new C8558[arrayList.size()]), CollisionPolicy.FAIL, this.context).merge().f23890.duplicate();
         byte[] bArr2 = new byte[byteBufferDuplicate.capacity()];
         byteBufferDuplicate.get(bArr2);
         return bArr2;
@@ -715,13 +715,13 @@ public class Main {
         } catch (InterruptedException e2) {
             this.classTranslatorPool.shutdownNow();
             this.classDefItemConsumer.shutdownNow();
-            C0276.m847("Translation has been interrupted", e2);
+            C0276.m848("Translation has been interrupted", e2);
             return false;
         } catch (Exception e3) {
             this.classTranslatorPool.shutdownNow();
             this.classDefItemConsumer.shutdownNow();
             e3.printStackTrace(this.context.out);
-            C0276.m847("Unexpected exception in translator thread.", e3);
+            C0276.m848("Unexpected exception in translator thread.", e3);
             return false;
         }
     }
@@ -736,7 +736,7 @@ public class Main {
         } catch (ParseException e) {
             throw e;
         } catch (Exception e2) {
-            C0276.m847("Exception parsing classes", e2);
+            C0276.m848("Exception parsing classes", e2);
             return false;
         }
     }
@@ -934,11 +934,11 @@ public class Main {
             return 0;
         } catch (InterruptedException unused) {
             this.dexOutPool.shutdownNow();
-            C2632.m5294("A dex writer thread has been interrupted.");
+            C2633.m5339("A dex writer thread has been interrupted.");
             return 0;
         } catch (Exception unused2) {
             this.dexOutPool.shutdownNow();
-            C2632.m5294("Unexpected exception in dex writer thread");
+            C2633.m5339("Unexpected exception in dex writer thread");
             return 0;
         }
     }
@@ -1030,7 +1030,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class Arguments {
         private static final String INCREMENTAL_OPTION = "--incremental";
         private static final String INPUT_LIST_OPTION = "--input-list";
@@ -1074,7 +1074,7 @@ public class Main {
         public boolean verboseDump;
         public boolean warnings;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public static class ArgumentsParser {
             private final String[] arguments;
             private String current;
@@ -1394,7 +1394,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public class DirectClassFileConsumer implements Callable<Boolean> {
         byte[] bytes;
         Future<DirectClassFile> dcff;

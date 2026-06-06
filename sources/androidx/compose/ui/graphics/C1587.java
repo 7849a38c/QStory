@@ -1,20 +1,20 @@
 package androidx.compose.ui.graphics;
 
 import java.util.Arrays;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.text.AbstractC5144;
-import p112.C7329;
+import kotlin.jvm.internal.AbstractC4395;
+import kotlin.text.AbstractC5145;
+import p112.C7330;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1587 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float[] f4673;
+    public final float[] f4674;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final void m2892(float[] fArr, float f, float f2) {
+    public static final void m2902(float[] fArr, float f, float f2) {
         if (fArr.length < 16) {
             return;
         }
@@ -29,7 +29,7 @@ public final class C1587 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final void m2893(float[] fArr, float[] fArr2) {
+    public static final void m2903(float[] fArr, float[] fArr2) {
         if (fArr.length >= 16 && fArr2.length >= 16) {
             float f = fArr[0];
             float f2 = fArr2[0];
@@ -120,7 +120,7 @@ public final class C1587 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final void m2894(float[] fArr) {
+    public static final void m2904(float[] fArr) {
         if (fArr.length < 16) {
             return;
         }
@@ -143,7 +143,7 @@ public final class C1587 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final void m2895(float[] fArr, C7329 c7329) {
+    public static final void m2905(float[] fArr, C7330 c7330) {
         if (fArr.length < 16) {
             return;
         }
@@ -156,10 +156,10 @@ public final class C1587 {
         float f7 = fArr[12];
         float f8 = fArr[13];
         float f9 = fArr[15];
-        float f10 = c7329.f19550;
-        float f11 = c7329.f19549;
-        float f12 = c7329.f19548;
-        float f13 = c7329.f19547;
+        float f10 = c7330.f19545;
+        float f11 = c7330.f19544;
+        float f12 = c7330.f19543;
+        float f13 = c7330.f19542;
         float f14 = f3 * f10;
         float f15 = f6 * f11;
         float f16 = 1.0f / ((f14 + f15) + f9);
@@ -194,14 +194,14 @@ public final class C1587 {
         float f36 = (Float.floatToRawIntBits(f35) & Integer.MAX_VALUE) < 2139095040 ? f35 : 0.0f;
         float f37 = (f31 + f25 + f7) * f36;
         float f38 = (f33 + f27 + f8) * f36;
-        c7329.f19550 = Math.min(f19, Math.min(f26, Math.min(f32, f37)));
-        c7329.f19549 = Math.min(f22, Math.min(f28, Math.min(f34, f38)));
-        c7329.f19548 = Math.max(f19, Math.max(f26, Math.max(f32, f37)));
-        c7329.f19547 = Math.max(f22, Math.max(f28, Math.max(f34, f38)));
+        c7330.f19545 = Math.min(f19, Math.min(f26, Math.min(f32, f37)));
+        c7330.f19544 = Math.min(f22, Math.min(f28, Math.min(f34, f38)));
+        c7330.f19543 = Math.max(f19, Math.max(f26, Math.max(f32, f37)));
+        c7330.f19542 = Math.max(f22, Math.max(f28, Math.max(f34, f38)));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final long m2896(long j, float[] fArr) {
+    public static final long m2906(long j, float[] fArr) {
         if (fArr.length < 16) {
             return j;
         }
@@ -225,24 +225,24 @@ public final class C1587 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static float[] m2897() {
+    public static float[] m2907() {
         return new float[]{1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f};
     }
 
     public final boolean equals(Object obj) {
         if (obj instanceof C1587) {
-            return AbstractC4394.m8917(this.f4673, ((C1587) obj).f4673);
+            return AbstractC4395.m8907(this.f4674, ((C1587) obj).f4674);
         }
         return false;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(this.f4673);
+        return Arrays.hashCode(this.f4674);
     }
 
     public final String toString() {
         StringBuilder sb = new StringBuilder("\n            |");
-        float[] fArr = this.f4673;
+        float[] fArr = this.f4674;
         sb.append(fArr[0]);
         sb.append(' ');
         sb.append(fArr[1]);
@@ -275,6 +275,6 @@ public final class C1587 {
         sb.append(' ');
         sb.append(fArr[15]);
         sb.append("|\n        ");
-        return AbstractC5144.m10174(sb.toString());
+        return AbstractC5145.m10178(sb.toString());
     }
 }

@@ -1,24 +1,24 @@
 package androidx.compose.ui.scrollcapture;
 
-import p052.InterfaceC6553;
+import p052.InterfaceC6554;
 
 /* JADX INFO: renamed from: androidx.compose.ui.scrollcapture.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1929 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public float f5678;
+    public float f5679;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC6553 f5679;
+    public final InterfaceC6554 f5680;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f5680;
+    public final int f5681;
 
-    public C1929(int i, InterfaceC6553 interfaceC6553) {
-        this.f5680 = i;
-        this.f5679 = interfaceC6553;
+    public C1929(int i, InterfaceC6554 interfaceC6554) {
+        this.f5681 = i;
+        this.f5680 = interfaceC6554;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -27,7 +27,7 @@ public final class C1929 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object m3627(float r5, kotlin.coroutines.jvm.internal.ContinuationImpl r6) {
+    public final java.lang.Object m3637(float r5, kotlin.coroutines.jvm.internal.ContinuationImpl r6) {
         /*
             r4 = this;
             boolean r0 = r6 instanceof androidx.compose.ui.scrollcapture.RelativeScroller$scrollBy$1
@@ -51,31 +51,31 @@ public final class C1929 {
             r3 = 1
             if (r2 == 0) goto L2e
             if (r2 != r3) goto L27
-            kotlin.AbstractC5184.m10206(r6)
+            kotlin.AbstractC5185.m10210(r6)
             goto L41
         L27:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r4)
             r4 = 0
             return r4
         L2e:
-            kotlin.AbstractC5184.m10206(r6)
+            kotlin.AbstractC5185.m10210(r6)
             java.lang.Float r6 = new java.lang.Float
             r6.<init>(r5)
             r0.label = r3
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r5 = r4.f5679
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r5 = r4.f5680
             java.lang.Object r6 = r5.invoke(r6, r0)
             if (r6 != r1) goto L41
             return r1
         L41:
             java.lang.Number r6 = (java.lang.Number) r6
             float r5 = r6.floatValue()
-            float r6 = r4.f5678
+            float r6 = r4.f5679
             float r6 = r6 + r5
-            r4.f5678 = r6
-            kotlin.飘花落叶言子楪兰苏哲世 r4 = kotlin.C5175.f14739
+            r4.f5679 = r6
+            kotlin.飘花落叶言子楪兰苏哲世 r4 = kotlin.C5176.f14739
             return r4
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.scrollcapture.C1929.m3627(float, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.scrollcapture.C1929.m3637(float, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
     }
 }

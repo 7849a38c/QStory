@@ -1,26 +1,22 @@
 package p162;
 
-import androidx.appcompat.app.AppCompatActivity;
-import java.util.ArrayList;
-import java.util.Iterator;
+import android.app.NotificationManager;
+import android.content.Context;
+import java.util.HashSet;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲楪世苏兰.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言子哲楪世苏兰.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7657 implements Iterable {
+public final class C7657 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AppCompatActivity f20792;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final NotificationManager f20786;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final ArrayList f20793 = new ArrayList();
-
-    public C7657(AppCompatActivity appCompatActivity) {
-        this.f20792 = appCompatActivity;
+    static {
+        new HashSet();
     }
 
-    @Override // java.lang.Iterable
-    public final Iterator iterator() {
-        return this.f20793.iterator();
+    public C7657(Context context) {
+        this.f20786 = (NotificationManager) context.getSystemService("notification");
     }
 }

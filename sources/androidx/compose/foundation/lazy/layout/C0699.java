@@ -8,16 +8,16 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
 import java.util.function.UnaryOperator;
-import kotlin.jvm.internal.AbstractC4381;
-import p054.InterfaceC6566;
+import kotlin.jvm.internal.AbstractC4382;
+import p054.InterfaceC6567;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0699 implements List, InterfaceC6566 {
+public final class C0699 implements List, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final SnapshotStateList f1964 = new SnapshotStateList();
+    public final SnapshotStateList f1965 = new SnapshotStateList();
 
     @Override // java.util.List
     public final /* bridge */ /* synthetic */ void add(int i, Object obj) {
@@ -47,17 +47,17 @@ public final class C0699 implements List, InterfaceC6566 {
         if (!(obj instanceof C0701)) {
             return false;
         }
-        return this.f1964.contains((C0701) obj);
+        return this.f1965.contains((C0701) obj);
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean containsAll(Collection collection) {
-        return this.f1964.containsAll(collection);
+        return this.f1965.containsAll(collection);
     }
 
     @Override // java.util.List
     public final Object get(int i) {
-        return (C0701) this.f1964.get(i);
+        return (C0701) this.f1965.get(i);
     }
 
     @Override // java.util.List
@@ -65,17 +65,17 @@ public final class C0699 implements List, InterfaceC6566 {
         if (!(obj instanceof C0701)) {
             return -1;
         }
-        return this.f1964.indexOf((C0701) obj);
+        return this.f1965.indexOf((C0701) obj);
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean isEmpty() {
-        return this.f1964.isEmpty();
+        return this.f1965.isEmpty();
     }
 
     @Override // java.util.List, java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        return this.f1964.listIterator();
+        return this.f1965.listIterator();
     }
 
     @Override // java.util.List
@@ -83,12 +83,12 @@ public final class C0699 implements List, InterfaceC6566 {
         if (!(obj instanceof C0701)) {
             return -1;
         }
-        return this.f1964.lastIndexOf((C0701) obj);
+        return this.f1965.lastIndexOf((C0701) obj);
     }
 
     @Override // java.util.List
     public final ListIterator listIterator(int i) {
-        SnapshotStateList snapshotStateList = this.f1964;
+        SnapshotStateList snapshotStateList = this.f1965;
         snapshotStateList.getClass();
         return new C1276(snapshotStateList, i);
     }
@@ -128,7 +128,7 @@ public final class C0699 implements List, InterfaceC6566 {
 
     @Override // java.util.List, java.util.Collection
     public final int size() {
-        return this.f1964.size();
+        return this.f1965.size();
     }
 
     @Override // java.util.List
@@ -138,17 +138,17 @@ public final class C0699 implements List, InterfaceC6566 {
 
     @Override // java.util.List
     public final List subList(int i, int i2) {
-        return this.f1964.subList(i, i2);
+        return this.f1965.subList(i, i2);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray() {
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        return AbstractC4381.m8884(this, objArr);
+        return AbstractC4382.m8874(this, objArr);
     }
 
     @Override // java.util.List, java.util.Collection
@@ -168,6 +168,6 @@ public final class C0699 implements List, InterfaceC6566 {
 
     @Override // java.util.List
     public final ListIterator listIterator() {
-        return this.f1964.listIterator();
+        return this.f1965.listIterator();
     }
 }

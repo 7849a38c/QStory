@@ -1,124 +1,100 @@
 package p067;
 
-import com.esotericsoftware.kryo.util.DefaultClassResolver;
+import androidx.activity.AbstractC0053;
+import io.ktor.client.plugins.AbstractC3933;
+import java.util.LinkedHashMap;
+import java.util.List;
+import kotlin.collections.AbstractC4344;
+import net.bytebuddy.asm.Advice;
+import net.bytebuddy.implementation.auxiliary.TypeProxy;
+import net.bytebuddy.pool.TypePool;
+import p009.AbstractC6183;
+import p034.AbstractC6347;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪兰子苏哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: 飘花落叶言世楪兰子苏哲.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC6889 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final LinkedHashMap f18340;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final String f18341 = AbstractC4344.m8810(AbstractC6347.m11931('k', 'o', Character.valueOf(Advice.OffsetMapping.ForOrigin.Renderer.ForTypeName.SYMBOL), 'l', 'i', 'n'), "", null, null, null, 62);
+
     static {
-        String property;
-        try {
-            property = System.getProperty("kotlin.jvm.serialization.use8to7");
-        } catch (SecurityException unused) {
-            property = null;
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        List listM11931 = AbstractC6347.m11931("Boolean", "Z", "Char", "C", "Byte", "B", "Short", "S", "Int", "I", "Float", "F", "Long", "J", "Double", "D");
+        int iM8307 = AbstractC3933.m8307(0, listM11931.size() - 1, 2);
+        if (iM8307 >= 0) {
+            int i = 0;
+            while (true) {
+                StringBuilder sb = new StringBuilder();
+                String str = f18341;
+                sb.append(str);
+                sb.append('/');
+                sb.append((String) listM11931.get(i));
+                int i2 = i + 1;
+                linkedHashMap.put(sb.toString(), listM11931.get(i2));
+                StringBuilder sb2 = new StringBuilder();
+                sb2.append(str);
+                sb2.append('/');
+                linkedHashMap.put(AbstractC0053.m151(sb2, (String) listM11931.get(i), "Array"), "[" + ((String) listM11931.get(i2)));
+                if (i == iM8307) {
+                    break;
+                } else {
+                    i += 2;
+                }
+            }
         }
-        "true".equals(property);
+        linkedHashMap.put(f18341 + "/Unit", "V");
+        m12162(linkedHashMap, "Any", TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_INTERNAL_NAME);
+        m12162(linkedHashMap, "Nothing", "java/lang/Void");
+        m12162(linkedHashMap, "Annotation", "java/lang/annotation/Annotation");
+        for (String str2 : AbstractC6347.m11931("String", "CharSequence", "Throwable", "Cloneable", "Number", "Comparable", "Enum")) {
+            m12162(linkedHashMap, str2, "java/lang/" + str2);
+        }
+        for (String str3 : AbstractC6347.m11931("Iterator", "Collection", "List", "Set", "Map", "ListIterator")) {
+            m12162(linkedHashMap, AbstractC0053.m157("collections/", str3), "java/util/" + str3);
+            m12162(linkedHashMap, "collections/Mutable" + str3, "java/util/" + str3);
+        }
+        m12162(linkedHashMap, "collections/Iterable", "java/lang/Iterable");
+        m12162(linkedHashMap, "collections/MutableIterable", "java/lang/Iterable");
+        m12162(linkedHashMap, "collections/Map.Entry", "java/util/Map$Entry");
+        m12162(linkedHashMap, "collections/MutableMap.MutableEntry", "java/util/Map$Entry");
+        for (int i3 = 0; i3 < 23; i3++) {
+            String strM11588 = AbstractC6183.m11588(i3, "Function");
+            StringBuilder sb3 = new StringBuilder();
+            String str4 = f18341;
+            sb3.append(str4);
+            sb3.append("/jvm/functions/Function");
+            sb3.append(i3);
+            m12162(linkedHashMap, strM11588, sb3.toString());
+            m12162(linkedHashMap, "reflect/KFunction" + i3, str4 + "/reflect/KFunction");
+        }
+        for (String str5 : AbstractC6347.m11931("Char", "Byte", "Short", "Int", "Float", "Long", "Double", "String", "Enum")) {
+            m12162(linkedHashMap, AbstractC0053.m136(str5, ".Companion"), f18341 + "/jvm/internal/" + str5 + "CompanionObject");
+        }
+        f18340 = linkedHashMap;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final String m12161(String str) {
+        str.getClass();
+        String str2 = (String) f18340.get(str);
+        if (str2 != null) {
+            return str2;
+        }
+        StringBuilder sb = new StringBuilder("L");
+        String strReplace = str.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '$');
+        strReplace.getClass();
+        sb.append(strReplace);
+        sb.append(TypePool.Default.LazyTypeDescription.GenericTypeToken.INDEXED_TYPE_DELIMITER);
+        return sb.toString();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static byte[] m12135(String[] strArr) {
-        if (strArr == null) {
-            Object[] objArr = new Object[3];
-            objArr[0] = "data";
-            objArr[1] = "kotlin/reflect/jvm/internal/impl/metadata/jvm/deserialization/BitEncoding";
-            switch (7) {
-                case 1:
-                case 3:
-                case 6:
-                case 8:
-                case 10:
-                case 12:
-                case 14:
-                    break;
-                case 2:
-                    objArr[2] = "encode8to7";
-                    break;
-                case 4:
-                    objArr[2] = "addModuloByte";
-                    break;
-                case 5:
-                    objArr[2] = "splitBytesToStringArray";
-                    break;
-                case 7:
-                    objArr[2] = "decodeBytes";
-                    break;
-                case 9:
-                    objArr[2] = "dropMarker";
-                    break;
-                case 11:
-                    objArr[2] = "combineStringArrayIntoBytes";
-                    break;
-                case 13:
-                    objArr[2] = "decode7to8";
-                    break;
-                default:
-                    objArr[2] = "encodeBytes";
-                    break;
-            }
-            throw new IllegalArgumentException(String.format("Argument for @NotNull parameter '%s' of %s.%s must not be null", objArr));
-        }
-        if (strArr.length > 0 && !strArr[0].isEmpty()) {
-            char cCharAt = strArr[0].charAt(0);
-            if (cCharAt == 0) {
-                String[] strArr2 = (String[]) strArr.clone();
-                strArr2[0] = strArr2[0].substring(1);
-                int length = 0;
-                for (String str : strArr2) {
-                    length += str.length();
-                }
-                byte[] bArr = new byte[length];
-                int i = 0;
-                for (String str2 : strArr2) {
-                    int length2 = str2.length();
-                    int i2 = 0;
-                    while (i2 < length2) {
-                        bArr[i] = (byte) str2.charAt(i2);
-                        i2++;
-                        i++;
-                    }
-                }
-                return bArr;
-            }
-            if (cCharAt == 65535) {
-                strArr = (String[]) strArr.clone();
-                strArr[0] = strArr[0].substring(1);
-            }
-        }
-        int length3 = 0;
-        for (String str3 : strArr) {
-            length3 += str3.length();
-        }
-        byte[] bArr2 = new byte[length3];
-        int i3 = 0;
-        for (String str4 : strArr) {
-            int length4 = str4.length();
-            int i4 = 0;
-            while (i4 < length4) {
-                bArr2[i3] = (byte) str4.charAt(i4);
-                i4++;
-                i3++;
-            }
-        }
-        for (int i5 = 0; i5 < length3; i5++) {
-            bArr2[i5] = (byte) ((bArr2[i5] + 127) & 127);
-        }
-        int i6 = (length3 * 7) / 8;
-        byte[] bArr3 = new byte[i6];
-        int i7 = 0;
-        int i8 = 0;
-        for (int i9 = 0; i9 < i6; i9++) {
-            int i10 = i7 + 1;
-            int i11 = i8 + 1;
-            bArr3[i9] = (byte) (((bArr2[i7] & DefaultClassResolver.NAME) >>> i8) + ((bArr2[i10] & ((1 << i11) - 1)) << (7 - i8)));
-            if (i8 == 6) {
-                i7 += 2;
-                i8 = 0;
-            } else {
-                i7 = i10;
-                i8 = i11;
-            }
-        }
-        return bArr3;
+    public static final void m12162(LinkedHashMap linkedHashMap, String str, String str2) {
+        linkedHashMap.put(f18341 + '/' + str, "L" + str2 + TypePool.Default.LazyTypeDescription.GenericTypeToken.INDEXED_TYPE_DELIMITER);
     }
 }

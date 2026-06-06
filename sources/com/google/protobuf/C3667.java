@@ -1,25 +1,26 @@
 package com.google.protobuf;
 
-import com.google.protobuf.DescriptorProtos$UninterpretedOption;
-import java.io.IOException;
+import java.util.function.ToIntFunction;
 
-/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪子苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪子哲苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3667 extends AbstractC3527 {
-    @Override // com.google.protobuf.InterfaceC3374
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo7358(AbstractC3473 abstractC3473, C3696 c3696) throws InvalidProtocolBufferException {
-        DescriptorProtos$UninterpretedOption.NamePart.C3293 c3293NewBuilder = DescriptorProtos$UninterpretedOption.NamePart.newBuilder();
-        try {
-            c3293NewBuilder.mergeFrom(abstractC3473, c3696);
-            return c3293NewBuilder.buildPartial();
-        } catch (InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(c3293NewBuilder.buildPartial());
-        } catch (UninitializedMessageException e2) {
-            throw e2.asInvalidProtocolBufferException().setUnfinishedMessage(c3293NewBuilder.buildPartial());
-        } catch (IOException e3) {
-            throw new InvalidProtocolBufferException(e3).setUnfinishedMessage(c3293NewBuilder.buildPartial());
+public final /* synthetic */ class C3667 implements ToIntFunction {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f11402;
+
+    public /* synthetic */ C3667(int i) {
+        this.f11402 = i;
+    }
+
+    @Override // java.util.function.ToIntFunction
+    public final int applyAsInt(Object obj) {
+        switch (this.f11402) {
+            case 0:
+                return ((C3664) obj).f11386.getNumber();
+            default:
+                return ((C3657) obj).f11355.getNumber();
         }
     }
 }

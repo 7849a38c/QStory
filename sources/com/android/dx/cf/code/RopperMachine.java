@@ -1,6 +1,6 @@
 package com.android.dx.cf.code;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.cf.iface.Method;
 import com.android.dx.cf.iface.MethodList;
 import com.android.dx.rop.code.AccessFlags;
@@ -21,7 +21,7 @@ import com.android.dx.rop.type.TypeList;
 import java.util.ArrayList;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class RopperMachine extends ValueAwareMachine {
     private static final CstType ARRAY_REFLECT_TYPE;
@@ -52,15 +52,15 @@ final class RopperMachine extends ValueAwareMachine {
     public RopperMachine(Ropper ropper, ConcreteMethod concreteMethod, TranslationAdvice translationAdvice, MethodList methodList) {
         super(concreteMethod.getEffectiveDescriptor());
         if (methodList == null) {
-            C2632.m5298("methods == null");
+            C2633.m5343("methods == null");
             throw null;
         }
         if (ropper == null) {
-            C2632.m5298("ropper == null");
+            C2633.m5343("ropper == null");
             throw null;
         }
         if (translationAdvice == null) {
-            C2632.m5298("advice == null");
+            C2633.m5343("advice == null");
             throw null;
         }
         this.ropper = ropper;
@@ -98,7 +98,7 @@ final class RopperMachine extends ValueAwareMachine {
             }
             if (i == 79) {
                 if (iArgCount != 3) {
-                    C2632.m5294("shouldn't happen");
+                    C2633.m5339("shouldn't happen");
                     return null;
                 }
                 RegisterSpec registerSpec = registerSpecList2.get(0);
@@ -108,7 +108,7 @@ final class RopperMachine extends ValueAwareMachine {
                 registerSpecList2.set(2, registerSpec2);
             } else if (i == 181) {
                 if (iArgCount != 2) {
-                    C2632.m5294("shouldn't happen");
+                    C2633.m5339("shouldn't happen");
                     return null;
                 }
                 RegisterSpec registerSpec3 = registerSpecList2.get(0);
@@ -280,7 +280,7 @@ final class RopperMachine extends ValueAwareMachine {
                             case 195:
                                 return 37;
                             default:
-                                C2632.m5294("shouldn't happen");
+                                C2633.m5339("shouldn't happen");
                                 return 0;
                         }
                 }
@@ -293,11 +293,11 @@ final class RopperMachine extends ValueAwareMachine {
 
     private void updateReturnOp(Rop rop, SourcePosition sourcePosition) {
         if (rop == null) {
-            C2632.m5298("op == null");
+            C2633.m5343("op == null");
             return;
         }
         if (sourcePosition == null) {
-            C2632.m5298("pos == null");
+            C2633.m5343("pos == null");
             return;
         }
         Rop rop2 = this.returnOp;

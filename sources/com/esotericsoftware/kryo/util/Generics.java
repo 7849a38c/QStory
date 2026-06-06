@@ -9,11 +9,11 @@ import java.lang.reflect.Type;
 import java.lang.reflect.TypeVariable;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface Generics {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class GenericType {
         GenericType[] arguments;
         Type type;
@@ -125,7 +125,7 @@ public interface Generics {
 
     Class resolveTypeVariable(TypeVariable typeVariable);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class GenericsHierarchy {
         static final GenericsHierarchy EMPTY = new GenericsHierarchy(0, 0, new int[0], new TypeVariable[0]);
         final int[] counts;
@@ -171,30 +171,30 @@ public interface Generics {
         }
 
         public String toString() {
-            StringBuilder sbM149 = AbstractC0053.m149("[");
+            StringBuilder sbM140 = AbstractC0053.m140("[");
             int[] iArr = this.counts;
             TypeVariable[] typeVariableArr = this.parameters;
             int i = 0;
             for (int i2 : iArr) {
                 int i3 = i2 + i;
                 while (i < i3) {
-                    if (sbM149.length() > 1) {
-                        sbM149.append(", ");
+                    if (sbM140.length() > 1) {
+                        sbM140.append(", ");
                     }
                     GenericDeclaration genericDeclaration = typeVariableArr[i].getGenericDeclaration();
                     if (genericDeclaration instanceof Class) {
-                        sbM149.append(((Class) genericDeclaration).getSimpleName());
+                        sbM140.append(((Class) genericDeclaration).getSimpleName());
                     } else {
-                        sbM149.append(genericDeclaration);
+                        sbM140.append(genericDeclaration);
                     }
-                    sbM149.append('<');
-                    sbM149.append(typeVariableArr[i].getName());
-                    sbM149.append('>');
+                    sbM140.append('<');
+                    sbM140.append(typeVariableArr[i].getName());
+                    sbM140.append('>');
                     i++;
                 }
             }
-            sbM149.append("]");
-            return sbM149.toString();
+            sbM140.append("]");
+            return sbM140.toString();
         }
 
         public GenericsHierarchy(int i, int i2, int[] iArr, TypeVariable[] typeVariableArr) {

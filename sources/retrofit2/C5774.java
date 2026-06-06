@@ -1,55 +1,85 @@
 package retrofit2;
 
-import androidx.compose.ui.graphics.vector.C1562;
-import com.bumptech.glide.AbstractC3065;
+import androidx.activity.AbstractC0053;
+import com.bumptech.glide.AbstractC3057;
+import java.io.IOException;
 import java.lang.reflect.Method;
-import p015.C6224;
+import java.util.Map;
+import p007.AbstractC6133;
+import p007.C6151;
 
-/* JADX INFO: renamed from: retrofit2.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5774 extends AbstractC5784 {
+public final class C5774 extends AbstractC5785 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int f15854;
+    public final int f15849;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Method f15855;
+    public final Method f15850;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ int f15856;
+    public final /* synthetic */ int f15851 = 1;
 
-    public /* synthetic */ C5774(Method method, int i, int i2) {
-        this.f15856 = i2;
-        this.f15855 = method;
-        this.f15854 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final Object f15852;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final InterfaceC5789 f15853;
+
+    public C5774(Method method, int i, InterfaceC5789 interfaceC5789, String str) {
+        this.f15850 = method;
+        this.f15849 = i;
+        this.f15853 = interfaceC5789;
+        this.f15852 = str;
     }
 
-    @Override // retrofit2.AbstractC5784
+    @Override // retrofit2.AbstractC5785
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo11094(C5758 c5758, Object obj) {
-        int i = this.f15856;
-        int i2 = this.f15854;
-        Method method = this.f15855;
+    public final void mo11151(C5759 c5759, Object obj) {
+        int i = this.f15851;
+        InterfaceC5789 interfaceC5789 = this.f15853;
+        Object obj2 = this.f15852;
+        Method method = this.f15850;
+        int i2 = this.f15849;
         switch (i) {
             case 0:
-                C6224 c6224 = (C6224) obj;
-                if (c6224 == null) {
-                    throw AbstractC5784.m11124(method, i2, "Headers parameter must not be null.", new Object[0]);
-                }
-                C1562 c1562 = c5758.f15775;
-                c1562.getClass();
-                int size = c6224.size();
-                for (int i3 = 0; i3 < size; i3++) {
-                    AbstractC3065.m6839(c1562, c6224.m11679(i3), c6224.m11681(i3));
-                }
-                return;
-            default:
                 if (obj == null) {
-                    throw AbstractC5784.m11124(method, i2, "@Url parameter is null.", new Object[0]);
+                    return;
                 }
-                c5758.f15778 = obj.toString();
+                try {
+                    c5759.m11145((C6151) obj2, (AbstractC6133) interfaceC5789.mo4159(obj));
+                    return;
+                } catch (IOException e) {
+                    throw AbstractC5785.m11181(method, i2, "Unable to convert " + obj + " to RequestBody", e);
+                }
+            default:
+                Map map = (Map) obj;
+                if (map == null) {
+                    throw AbstractC5785.m11181(method, i2, "Part map was null.", new Object[0]);
+                }
+                for (Map.Entry entry : map.entrySet()) {
+                    String str = (String) entry.getKey();
+                    if (str == null) {
+                        throw AbstractC5785.m11181(method, i2, "Part map contained null key.", new Object[0]);
+                    }
+                    Object value = entry.getValue();
+                    if (value == null) {
+                        throw AbstractC5785.m11181(method, i2, AbstractC0053.m158("Part map contained null value for key '", str, "'."), new Object[0]);
+                    }
+                    String[] strArr = {"Content-Disposition", AbstractC0053.m158("form-data; name=\"", str, "\""), "Content-Transfer-Encoding", (String) obj2};
+                    C6151 c6151 = C6151.f16892;
+                    c5759.m11145(AbstractC3057.m6745(strArr), (AbstractC6133) interfaceC5789.mo4159(value));
+                }
                 return;
         }
+    }
+
+    public C5774(Method method, int i, C6151 c6151, InterfaceC5789 interfaceC5789) {
+        this.f15850 = method;
+        this.f15849 = i;
+        this.f15852 = c6151;
+        this.f15853 = interfaceC5789;
     }
 }

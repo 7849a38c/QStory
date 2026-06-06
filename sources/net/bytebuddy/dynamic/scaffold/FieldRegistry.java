@@ -15,14 +15,14 @@ import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.LatentMatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface FieldRegistry {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Compiled extends TypeWriter.FieldPool {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements Compiled {
             INSTANCE;
 
@@ -37,12 +37,12 @@ public interface FieldRegistry {
 
     FieldRegistry prepend(LatentMatcher<? super FieldDescription> latentMatcher, FieldAttributeAppender.Factory factory, @MaybeNull Object obj, Transformer<FieldDescription> transformer);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Default implements FieldRegistry {
         private final List<Entry> entries;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Entry implements LatentMatcher<FieldDescription> {
 
@@ -186,7 +186,7 @@ public interface FieldRegistry {
             return new Default(arrayList);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compiled implements Compiled {
             private final List<Entry> entries;
@@ -209,7 +209,7 @@ public interface FieldRegistry {
             }
 
             public int hashCode() {
-                return this.entries.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                return this.entries.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.FieldPool
@@ -222,7 +222,7 @@ public interface FieldRegistry {
                 return new TypeWriter.FieldPool.Record.ForImplicitField(fieldDescription);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Entry implements ElementMatcher<FieldDescription> {
 
@@ -305,7 +305,7 @@ public interface FieldRegistry {
                 }
 
                 public int hashCode() {
-                    int iHashCode = (this.fieldAttributeAppender.hashCode() + AbstractC2442.m4576(this.matcher, getClass().hashCode() * 31, 31)) * 31;
+                    int iHashCode = (this.fieldAttributeAppender.hashCode() + AbstractC2442.m4586(this.matcher, getClass().hashCode() * 31, 31)) * 31;
                     Object obj = this.defaultValue;
                     if (obj != null) {
                         iHashCode += obj.hashCode();

@@ -1,94 +1,50 @@
 package top.suzhelan.plugin.sdk.online.presenter;
 
-import android.os.Handler;
-import android.os.Looper;
-import android.util.Log;
-import com.kongzue.dialogx.interfaces.RunnableC3741;
-import kotlin.coroutines.AbstractC4358;
-import kotlin.coroutines.InterfaceC4359;
-import kotlinx.coroutines.C5432;
-import kotlinx.coroutines.InterfaceC5403;
-import top.suzhelan.qstory.hook.item.C5951;
-import top.suzhelan.sticker.sdk.presenter.C5979;
+import androidx.compose.foundation.C1060;
+import androidx.compose.runtime.internal.C1251;
+import kotlinx.coroutines.AbstractC5395;
+import kotlinx.coroutines.AbstractC5399;
+import kotlinx.coroutines.C5417;
+import kotlinx.coroutines.internal.C5351;
+import p052.InterfaceC6558;
+import p095.C7207;
+import p095.ExecutorC7208;
+import p385.C9072;
 
-/* JADX INFO: renamed from: top.suzhelan.plugin.sdk.online.presenter.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: top.suzhelan.plugin.sdk.online.presenter.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5807 extends AbstractC4358 implements InterfaceC5403 {
+public final class C5807 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ Object f15928;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public C9072 f15924;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f15929 = 2;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C5351 f15925;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5807(C5806 c5806) {
-        super(C5432.f15082);
-        this.f15928 = c5806;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public boolean f15926;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C1251 f15927;
+
+    public C5807(C1251 c1251) {
+        this.f15927 = c1251;
+        C5808 c5808 = new C5808(this);
+        C7207 c7207 = AbstractC5395.f15030;
+        this.f15925 = AbstractC5399.m10489(ExecutorC7208.f19225.plus(c5808));
     }
 
-    @Override // kotlinx.coroutines.InterfaceC5403
-    public final void handleException(InterfaceC4359 interfaceC4359, Throwable th) {
-        int i = this.f15929;
-        Object obj = this.f15928;
-        switch (i) {
-            case 0:
-                C5806 c5806 = (C5806) obj;
-                if (!c5806.f15926) {
-                    new Handler(Looper.getMainLooper()).post(new RunnableC3741(5, c5806, th, false));
-                    Log.e("CommentPresenter", "exceptionHandler", th);
-                }
-                break;
-            case 1:
-                C5805 c5805 = (C5805) obj;
-                if (!c5805.f15922) {
-                    new Handler(Looper.getMainLooper()).post(new RunnableC3741(6, c5805, th, false));
-                    Log.e("MessagePresenter", "Error in MessagePresenter", th);
-                }
-                break;
-            case 2:
-                C5804 c5804 = (C5804) obj;
-                if (!c5804.f15919) {
-                    new Handler(Looper.getMainLooper()).post(new RunnableC3741(7, c5804, th, false));
-                    Log.e("PluginPresenter", "exceptionHandler", th);
-                    break;
-                }
-                break;
-            case 3:
-                ((C5951) obj).getExceptionCollectionToolInstance().m11804(th);
-                break;
-            default:
-                C5979 c5979 = (C5979) obj;
-                if (!c5979.f16295) {
-                    new Handler(Looper.getMainLooper()).post(new RunnableC3741(8, c5979, th, false));
-                    Log.e("StickerPresenter", "exceptionHandler", th);
-                }
-                break;
-        }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final C5417 m11222(String str, InterfaceC6558 interfaceC6558) {
+        str.getClass();
+        return AbstractC5399.m10477(this.f15925, null, null, new CommentPresenter$getComments$2(str, this, interfaceC6558, null), 3);
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5807(C5805 c5805) {
-        super(C5432.f15082);
-        this.f15928 = c5805;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5807(C5804 c5804) {
-        super(C5432.f15082);
-        this.f15928 = c5804;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5807(C5979 c5979) {
-        super(C5432.f15082);
-        this.f15928 = c5979;
-    }
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5807(C5951 c5951) {
-        super(C5432.f15082);
-        this.f15928 = c5951;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void m11223(String str, String str2, C1060 c1060) {
+        str.getClass();
+        str2.getClass();
+        AbstractC5399.m10477(this.f15925, null, null, new CommentPresenter$addComment$1(this, str2, str, c1060, null), 3);
     }
 }

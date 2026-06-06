@@ -28,7 +28,7 @@ import java.util.concurrent.locks.ReadWriteLock;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SkiaPooledImageRegionDecoder implements ImageRegionDecoder {
     private static final String ASSET_PREFIX = "file:///android_asset/";
@@ -45,7 +45,7 @@ public class SkiaPooledImageRegionDecoder implements ImageRegionDecoder {
     private final AtomicBoolean lazyInited;
     private Uri uri;
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class DecoderPool {
         private final Semaphore available;
         private final Map<BitmapRegionDecoder, Boolean> decoders;
@@ -307,10 +307,10 @@ public class SkiaPooledImageRegionDecoder implements ImageRegionDecoder {
             debug("No additional encoders allowed, memory is low");
             return false;
         }
-        StringBuilder sbM148 = AbstractC0053.m148(i, "Additional decoder allowed, current count is ", ", estimated native memory ");
-        sbM148.append(j2 / 1048576);
-        sbM148.append("Mb");
-        debug(sbM148.toString());
+        StringBuilder sbM150 = AbstractC0053.m150(i, "Additional decoder allowed, current count is ", ", estimated native memory ");
+        sbM150.append(j2 / 1048576);
+        sbM150.append("Mb");
+        debug(sbM150.toString());
         return true;
     }
 

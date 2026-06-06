@@ -1,76 +1,42 @@
 package retrofit2;
 
 import java.lang.reflect.Type;
-import java.lang.reflect.WildcardType;
-import net.bytebuddy.description.type.TypeDescription;
-import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: retrofit2.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5800 implements WildcardType {
+public final class C5800 implements InterfaceC5796 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final Type f15898;
+    public final Type f15896;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final Type f15899;
+    public final /* synthetic */ int f15897;
 
-    public C5800(Type[] typeArr, Type[] typeArr2) {
-        if (typeArr2.length > 1) {
-            C5919.m11245();
-            throw null;
-        }
-        if (typeArr.length != 1) {
-            C5919.m11245();
-            throw null;
-        }
-        if (typeArr2.length != 1) {
-            typeArr[0].getClass();
-            AbstractC5784.m11120(typeArr[0]);
-            this.f15898 = null;
-            this.f15899 = typeArr[0];
-            return;
-        }
-        typeArr2[0].getClass();
-        AbstractC5784.m11120(typeArr2[0]);
-        if (typeArr[0] != Object.class) {
-            C5919.m11245();
-            throw null;
-        }
-        this.f15898 = typeArr2[0];
-        this.f15899 = Object.class;
+    public /* synthetic */ C5800(int i, Type type) {
+        this.f15897 = i;
+        this.f15896 = type;
     }
 
-    public final boolean equals(Object obj) {
-        return (obj instanceof WildcardType) && AbstractC5784.m11119(this, (WildcardType) obj);
+    @Override // retrofit2.InterfaceC5796
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏 */
+    public final Type mo9745() {
+        int i = this.f15897;
+        return this.f15896;
     }
 
-    @Override // java.lang.reflect.WildcardType
-    public final Type[] getLowerBounds() {
-        Type type = this.f15898;
-        return type != null ? new Type[]{type} : AbstractC5784.f15880;
-    }
-
-    @Override // java.lang.reflect.WildcardType
-    public final Type[] getUpperBounds() {
-        return new Type[]{this.f15899};
-    }
-
-    public final int hashCode() {
-        Type type = this.f15898;
-        return (this.f15899.hashCode() + 31) ^ (type != null ? type.hashCode() + 31 : 1);
-    }
-
-    public final String toString() {
-        Type type = this.f15898;
-        if (type != null) {
-            return "? super " + AbstractC5784.m11123(type);
+    @Override // retrofit2.InterfaceC5796
+    /* JADX INFO: renamed from: 飘花落叶言子哲楪兰世苏 */
+    public final Object mo9754(C5768 c5768) {
+        switch (this.f15897) {
+            case 0:
+                C5797 c5797 = new C5797(c5768);
+                c5768.mo11163(new C5799(c5797, 0));
+                return c5797;
+            default:
+                C5797 c57972 = new C5797(c5768);
+                c5768.mo11163(new C5799(c57972, 1));
+                return c57972;
         }
-        Type type2 = this.f15899;
-        if (type2 == Object.class) {
-            return TypeDescription.Generic.OfWildcardType.SYMBOL;
-        }
-        return "? extends " + AbstractC5784.m11123(type2);
     }
 }

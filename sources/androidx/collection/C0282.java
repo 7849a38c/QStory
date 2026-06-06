@@ -2,12 +2,12 @@ package androidx.collection;
 
 import android.content.res.ColorStateList;
 import java.util.Arrays;
-import kotlin.collections.AbstractC4346;
+import kotlin.collections.AbstractC4347;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p187.AbstractC7771;
+import p187.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0282 implements Cloneable {
 
@@ -54,9 +54,9 @@ public final class C0282 implements Cloneable {
             }
             sb.append(this.f992[i3]);
             sb.append(SignatureVisitor.INSTANCEOF);
-            Object objM856 = m856(i3);
-            if (objM856 != this) {
-                sb.append(objM856);
+            Object objM857 = m857(i3);
+            if (objM857 != this) {
+                sb.append(objM857);
             } else {
                 sb.append("(this Map)");
             }
@@ -66,7 +66,7 @@ public final class C0282 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final Object m856(int i) {
+    public final Object m857(int i) {
         Object[] objArr = this.f990;
         if (i < objArr.length) {
             return objArr[i];
@@ -75,13 +75,13 @@ public final class C0282 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m857(int i, Object obj) {
-        int iM13096 = AbstractC7771.m13096(this.f992, this.f991, i);
-        if (iM13096 >= 0) {
-            this.f990[iM13096] = obj;
+    public final void m858(int i, Object obj) {
+        int iM13124 = AbstractC7772.m13124(this.f992, this.f991, i);
+        if (iM13124 >= 0) {
+            this.f990[iM13124] = obj;
             return;
         }
-        int i2 = ~iM13096;
+        int i2 = ~iM13124;
         int i3 = this.f991;
         if (i2 < i3) {
             Object[] objArr = this.f990;
@@ -113,9 +113,9 @@ public final class C0282 implements Cloneable {
         if (i8 - i2 != 0) {
             int[] iArr = this.f992;
             int i9 = i2 + 1;
-            AbstractC4346.m8842(i9, i2, i8, iArr, iArr);
+            AbstractC4347.m8836(i9, i2, i8, iArr, iArr);
             Object[] objArr2 = this.f990;
-            AbstractC4346.m8839(i9, i2, objArr2, this.f991, objArr2);
+            AbstractC4347.m8835(i9, i2, objArr2, this.f991, objArr2);
         }
         this.f992[i2] = i;
         this.f990[i2] = obj;
@@ -123,10 +123,10 @@ public final class C0282 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Object m858(int i) {
+    public final Object m859(int i) {
         Object obj;
-        int iM13096 = AbstractC7771.m13096(this.f992, this.f991, i);
-        if (iM13096 < 0 || (obj = this.f990[iM13096]) == AbstractC0267.f960) {
+        int iM13124 = AbstractC7772.m13124(this.f992, this.f991, i);
+        if (iM13124 < 0 || (obj = this.f990[iM13124]) == AbstractC0267.f960) {
             return null;
         }
         return obj;
@@ -143,10 +143,10 @@ public final class C0282 implements Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m860(int i, ColorStateList colorStateList) {
+    public final void m861(int i, ColorStateList colorStateList) {
         int i2 = this.f991;
         if (i2 != 0 && i <= this.f992[i2 - 1]) {
-            m857(i, colorStateList);
+            m858(i, colorStateList);
             return;
         }
         if (i2 >= this.f992.length) {

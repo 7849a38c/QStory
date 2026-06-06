@@ -1,7 +1,7 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.dex.code.DalvCode;
 import com.android.dx.rop.code.AccessFlags;
 import com.android.dx.rop.cst.Constant;
@@ -10,11 +10,11 @@ import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
-import com.bumptech.glide.AbstractC3065;
+import com.bumptech.glide.AbstractC3055;
 import java.io.PrintWriter;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class EncodedMethod extends EncodedMember implements Comparable<EncodedMethod> {
     private final CodeItem code;
@@ -23,7 +23,7 @@ public final class EncodedMethod extends EncodedMember implements Comparable<Enc
     public EncodedMethod(CstMethodRef cstMethodRef, int i, DalvCode dalvCode, TypeList typeList) {
         super(i);
         if (cstMethodRef == null) {
-            C2632.m5298("method == null");
+            C2633.m5343("method == null");
             throw null;
         }
         this.method = cstMethodRef;
@@ -67,14 +67,14 @@ public final class EncodedMethod extends EncodedMember implements Comparable<Enc
         int accessFlags = getAccessFlags();
         int absoluteOffsetOr0 = OffsettedItem.getAbsoluteOffsetOr0(this.code);
         if ((absoluteOffsetOr0 != 0) != ((accessFlags & 1280) == 0)) {
-            C5919.m11247("code vs. access_flags mismatch");
+            C5925.m11308("code vs. access_flags mismatch");
             return 0;
         }
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(0, String.format("  [%x] %s", Integer.valueOf(i2), this.method.toHuman()));
-            annotatedOutput.annotate(AbstractC3065.m6847(i3), "    method_idx:   " + Hex.u4(iIndexOf));
-            annotatedOutput.annotate(AbstractC3065.m6847(accessFlags), "    access_flags: " + AccessFlags.methodString(accessFlags));
-            AbstractC2442.m4552(absoluteOffsetOr0, new StringBuilder("    code_off:     "), annotatedOutput, AbstractC3065.m6847(absoluteOffsetOr0));
+            annotatedOutput.annotate(AbstractC3055.m6637(i3), "    method_idx:   " + Hex.u4(iIndexOf));
+            annotatedOutput.annotate(AbstractC3055.m6637(accessFlags), "    access_flags: " + AccessFlags.methodString(accessFlags));
+            AbstractC2442.m4563(absoluteOffsetOr0, new StringBuilder("    code_off:     "), annotatedOutput, AbstractC3055.m6637(absoluteOffsetOr0));
         }
         annotatedOutput.writeUleb128(i3);
         annotatedOutput.writeUleb128(accessFlags);

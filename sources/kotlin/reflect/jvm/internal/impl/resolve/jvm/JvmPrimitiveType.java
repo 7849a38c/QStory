@@ -7,11 +7,11 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 import kotlin.reflect.jvm.internal.impl.builtins.PrimitiveType;
-import kotlin.reflect.jvm.internal.impl.name.C4686;
+import kotlin.reflect.jvm.internal.impl.name.C4687;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum JvmPrimitiveType {
     BOOLEAN(PrimitiveType.BOOLEAN, "boolean", "Z", "java.lang.Boolean"),
@@ -26,7 +26,7 @@ public enum JvmPrimitiveType {
     private final String desc;
     private final String name;
     private final PrimitiveType primitiveType;
-    private final C4686 wrapperFqName;
+    private final C4687 wrapperFqName;
     private static final Map<String, JvmPrimitiveType> TYPE_BY_NAME = new HashMap();
     private static final Map<PrimitiveType, JvmPrimitiveType> TYPE_BY_PRIMITIVE_TYPE = new EnumMap(PrimitiveType.class);
     private static final Map<String, JvmPrimitiveType> TYPE_BY_DESC = new HashMap();
@@ -51,7 +51,7 @@ public enum JvmPrimitiveType {
             TYPE_BY_NAME.put(jvmPrimitiveType.getJavaKeywordName(), jvmPrimitiveType);
             TYPE_BY_PRIMITIVE_TYPE.put(jvmPrimitiveType.getPrimitiveType(), jvmPrimitiveType);
             TYPE_BY_DESC.put(jvmPrimitiveType.getDesc(), jvmPrimitiveType);
-            String strReplace = jvmPrimitiveType.wrapperFqName.f13692.f13689.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/');
+            String strReplace = jvmPrimitiveType.wrapperFqName.f13696.f13693.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/');
             WRAPPER_CLASS_INTERNAL_NAMES.add(strReplace);
             OWNER_TO_BOXING_METHOD_DESCRIPTOR.put(strReplace, "(" + jvmPrimitiveType.desc + ")L" + strReplace + ";");
         }
@@ -73,7 +73,7 @@ public enum JvmPrimitiveType {
         this.primitiveType = primitiveType;
         this.name = str;
         this.desc = str2;
-        this.wrapperFqName = new C4686(str3);
+        this.wrapperFqName = new C4687(str3);
     }
 
     public static JvmPrimitiveType get(String str) {
@@ -84,7 +84,7 @@ public enum JvmPrimitiveType {
         if (jvmPrimitiveType != null) {
             return jvmPrimitiveType;
         }
-        C5919.m11243(AbstractC0053.m152("Non-primitive type name passed: ", str));
+        C5925.m11304(AbstractC0053.m157("Non-primitive type name passed: ", str));
         return null;
     }
 
@@ -112,12 +112,12 @@ public enum JvmPrimitiveType {
         return primitiveType;
     }
 
-    public C4686 getWrapperFqName() {
-        C4686 c4686 = this.wrapperFqName;
-        if (c4686 == null) {
+    public C4687 getWrapperFqName() {
+        C4687 c4687 = this.wrapperFqName;
+        if (c4687 == null) {
             $$$reportNull$$$0(15);
         }
-        return c4686;
+        return c4687;
     }
 
     public static JvmPrimitiveType get(PrimitiveType primitiveType) {

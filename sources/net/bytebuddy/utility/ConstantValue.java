@@ -11,13 +11,13 @@ import net.bytebuddy.implementation.bytecode.constant.IntegerConstant;
 import net.bytebuddy.implementation.bytecode.member.FieldAccess;
 import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ConstantValue {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Simple implements ConstantValue {
         private final StackManipulation stackManipulation;
@@ -33,7 +33,7 @@ public interface ConstantValue {
             if (constantValueWrapOrNull != null) {
                 return constantValueWrapOrNull;
             }
-            C5919.m11249(AbstractC0053.m153(obj, "Not a constant value: "));
+            C5925.m11310(AbstractC0053.m153(obj, "Not a constant value: "));
             return null;
         }
 
@@ -90,7 +90,7 @@ public interface ConstantValue {
         }
 
         public int hashCode() {
-            return this.typeDescription.hashCode() + AbstractC2442.m4578(this.stackManipulation, getClass().hashCode() * 31, 31);
+            return this.typeDescription.hashCode() + AbstractC2442.m4588(this.stackManipulation, getClass().hashCode() * 31, 31);
         }
 
         @Override // net.bytebuddy.utility.ConstantValue

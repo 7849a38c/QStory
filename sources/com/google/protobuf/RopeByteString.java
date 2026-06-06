@@ -1,6 +1,6 @@
 package com.google.protobuf;
 
-import bsh.C2632;
+import bsh.C2633;
 import com.google.protobuf.ByteString;
 import java.io.InputStream;
 import java.io.InvalidObjectException;
@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class RopeByteString extends ByteString {
     static final int[] minLengthByDepth = {1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368, 75025, 121393, 196418, 317811, 514229, 832040, 1346269, 2178309, 3524578, 5702887, 9227465, 14930352, 24157817, 39088169, 63245986, 102334155, 165580141, 267914296, 433494437, 701408733, 1134903170, 1836311903, Integer.MAX_VALUE};
@@ -49,7 +49,7 @@ final class RopeByteString extends ByteString {
                 return true;
             }
             if (leafByteString2 == null) {
-                C2632.m5291();
+                C2633.m5336();
                 return false;
             }
             while (true) {
@@ -98,10 +98,10 @@ final class RopeByteString extends ByteString {
         if (size >= minLength(Math.max(byteString.getTreeDepth(), byteString2.getTreeDepth()) + 1)) {
             return new RopeByteString(byteString, byteString2);
         }
-        C3426 c3426 = new C3426(2);
-        c3426.m7571(byteString);
-        c3426.m7571(byteString2);
-        ArrayDeque arrayDeque = (ArrayDeque) c3426.f11084;
+        C3427 c3427 = new C3427(2);
+        c3427.m7558(byteString);
+        c3427.m7558(byteString2);
+        ArrayDeque arrayDeque = (ArrayDeque) c3427.f11089;
         ByteString ropeByteString2 = (ByteString) arrayDeque.pop();
         while (!arrayDeque.isEmpty()) {
             ropeByteString2 = new RopeByteString((ByteString) arrayDeque.pop(), ropeByteString2, null);
@@ -157,7 +157,7 @@ final class RopeByteString extends ByteString {
             }
             ByteString.LeafByteString leafByteString2 = null;
             if (leafByteString == null) {
-                C2632.m5291();
+                C2633.m5336();
                 return null;
             }
             while (true) {
@@ -212,18 +212,18 @@ final class RopeByteString extends ByteString {
 
     @Override // com.google.protobuf.ByteString
     public boolean equalsInternal(ByteString byteString) {
-        C3343 c3343 = new C3343(this);
-        ByteString.LeafByteString leafByteStringM7403 = c3343.m7403();
-        C3343 c33432 = new C3343(byteString);
-        ByteString.LeafByteString leafByteStringM74032 = c33432.m7403();
+        C3344 c3344 = new C3344(this);
+        ByteString.LeafByteString leafByteStringM7390 = c3344.m7390();
+        C3344 c33442 = new C3344(byteString);
+        ByteString.LeafByteString leafByteStringM73902 = c33442.m7390();
         int i = 0;
         int i2 = 0;
         int i3 = 0;
         while (true) {
-            int size = leafByteStringM7403.size() - i;
-            int size2 = leafByteStringM74032.size() - i2;
+            int size = leafByteStringM7390.size() - i;
+            int size2 = leafByteStringM73902.size() - i2;
             int iMin = Math.min(size, size2);
-            if (!(i == 0 ? leafByteStringM7403.equalsRange(leafByteStringM74032, i2, iMin) : leafByteStringM74032.equalsRange(leafByteStringM7403, i, iMin))) {
+            if (!(i == 0 ? leafByteStringM7390.equalsRange(leafByteStringM73902, i2, iMin) : leafByteStringM73902.equalsRange(leafByteStringM7390, i, iMin))) {
                 return false;
             }
             i3 += iMin;
@@ -232,18 +232,18 @@ final class RopeByteString extends ByteString {
                 if (i3 == i4) {
                     return true;
                 }
-                C2632.m5296();
+                C2633.m5341();
                 return false;
             }
             if (iMin == size) {
                 i = 0;
-                leafByteStringM7403 = c3343.m7403();
+                leafByteStringM7390 = c3344.m7390();
             } else {
                 i += iMin;
-                leafByteStringM7403 = leafByteStringM7403;
+                leafByteStringM7390 = leafByteStringM7390;
             }
             if (iMin == size2) {
-                leafByteStringM74032 = c33432.m7403();
+                leafByteStringM73902 = c33442.m7390();
                 i2 = 0;
             } else {
                 i2 += iMin;
@@ -273,37 +273,37 @@ final class RopeByteString extends ByteString {
             return true;
         }
         byte[] byteArray = toByteArray();
-        return AbstractC3723.f11538.mo7545(0, byteArray, byteArray.length);
+        return AbstractC3724.f11543.mo7532(0, byteArray, byteArray.length);
     }
 
     @Override // com.google.protobuf.ByteString, java.lang.Iterable
     /* JADX INFO: renamed from: iterator */
     public Iterator<Byte> iterator2() {
-        return new C3363(this);
+        return new C3364(this);
     }
 
     @Override // com.google.protobuf.ByteString
-    public AbstractC3473 newCodedInput() {
+    public AbstractC3474 newCodedInput() {
         List<ByteBuffer> listAsReadOnlyByteBufferList = asReadOnlyByteBufferList();
-        CodedInputStream$VarintExperiment codedInputStream$VarintExperiment = AbstractC3473.f11147;
-        C3400 c3400 = new C3400();
-        c3400.f11050 = listAsReadOnlyByteBufferList.iterator();
-        c3400.f11049 = 0;
+        CodedInputStream$VarintExperiment codedInputStream$VarintExperiment = AbstractC3474.f11152;
+        C3401 c3401 = new C3401();
+        c3401.f11055 = listAsReadOnlyByteBufferList.iterator();
+        c3401.f11054 = 0;
         for (ByteBuffer byteBuffer : listAsReadOnlyByteBufferList) {
-            c3400.f11049++;
+            c3401.f11054++;
         }
-        c3400.f11043 = -1;
-        if (!c3400.m7513()) {
-            c3400.f11048 = AbstractC3401.f11051;
-            c3400.f11042 = 0;
-            c3400.f11045 = 0L;
+        c3401.f11048 = -1;
+        if (!c3401.m7500()) {
+            c3401.f11053 = AbstractC3402.f11056;
+            c3401.f11047 = 0;
+            c3401.f11050 = 0L;
         }
-        return AbstractC3473.m7708(c3400);
+        return AbstractC3474.m7695(c3401);
     }
 
     @Override // com.google.protobuf.ByteString
     public InputStream newInput() {
-        return new C3342(this);
+        return new C3343(this);
     }
 
     @Override // com.google.protobuf.ByteString
@@ -371,18 +371,18 @@ final class RopeByteString extends ByteString {
     }
 
     @Override // com.google.protobuf.ByteString
-    public void writeToReverse(AbstractC3538 abstractC3538) {
-        this.right.writeToReverse(abstractC3538);
-        this.left.writeToReverse(abstractC3538);
+    public void writeToReverse(AbstractC3539 abstractC3539) {
+        this.right.writeToReverse(abstractC3539);
+        this.left.writeToReverse(abstractC3539);
     }
 
     @Override // com.google.protobuf.ByteString
-    public void writeTo(AbstractC3538 abstractC3538) {
-        this.left.writeTo(abstractC3538);
-        this.right.writeTo(abstractC3538);
+    public void writeTo(AbstractC3539 abstractC3539) {
+        this.left.writeTo(abstractC3539);
+        this.right.writeTo(abstractC3539);
     }
 
-    public /* synthetic */ RopeByteString(ByteString byteString, ByteString byteString2, C3363 c3363) {
+    public /* synthetic */ RopeByteString(ByteString byteString, ByteString byteString2, C3364 c3364) {
         this(byteString, byteString2);
     }
 }

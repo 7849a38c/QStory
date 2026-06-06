@@ -2,20 +2,20 @@ package com.materialkolor.dynamiccolor;
 
 import kotlin.Metadata;
 import kotlin.jvm.internal.FunctionReferenceImpl;
-import p052.InterfaceC6557;
-import p265.C8259;
+import p052.InterfaceC6558;
+import p265.C8260;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 3, 0}, xi = 48)
-final /* synthetic */ class ColorSpec2021$primary$3 extends FunctionReferenceImpl implements InterfaceC6557 {
+final /* synthetic */ class ColorSpec2021$primary$3 extends FunctionReferenceImpl implements InterfaceC6558 {
     public ColorSpec2021$primary$3(Object obj) {
-        super(1, obj, C3816.class, "highestSurface", "highestSurface(Lcom/materialkolor/scheme/DynamicScheme;)Lcom/materialkolor/dynamiccolor/DynamicColor;", 0);
+        super(1, obj, C3817.class, "highestSurface", "highestSurface(Lcom/materialkolor/scheme/DynamicScheme;)Lcom/materialkolor/dynamiccolor/DynamicColor;", 0);
     }
 
-    @Override // p052.InterfaceC6557
-    public final C3805 invoke(C8259 c8259) {
-        c8259.getClass();
-        return ((C3816) this.receiver).m8187(c8259);
+    @Override // p052.InterfaceC6558
+    public final C3806 invoke(C8260 c8260) {
+        c8260.getClass();
+        return ((C3817) this.receiver).m8174(c8260);
     }
 }

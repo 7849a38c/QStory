@@ -1,87 +1,123 @@
 package com.alibaba.fastjson2.reader;
 
-import com.alibaba.fastjson2.AbstractC2898;
-import com.alibaba.fastjson2.AbstractC2932;
-import com.alibaba.fastjson2.PropertyNamingStrategy;
+import androidx.activity.AbstractC0053;
+import androidx.collection.C0276;
+import androidx.profileinstaller.AbstractC2442;
+import com.alibaba.fastjson2.AbstractC2899;
+import com.alibaba.fastjson2.AbstractC2933;
+import com.alibaba.fastjson2.schema.JSONSchema;
+import java.lang.reflect.Field;
 import java.lang.reflect.Type;
 import java.util.Collection;
+import java.util.Collections;
 import java.util.Map;
 import java.util.function.BiConsumer;
 
-/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class C2684 extends C2690 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public final Type f8153;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public final BiConsumer f8154;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public final PropertyNamingStrategy f8155;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public final String f8156;
-
-    /* JADX WARN: Removed duplicated region for block: B:7:0x0017  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public C2684(java.lang.String r1, java.lang.reflect.Type r2, java.lang.Class r3, int r4, long r5, java.lang.String r7, java.util.Locale r8, java.lang.Object r9, com.alibaba.fastjson2.schema.JSONSchema r10, java.lang.reflect.Field r11, java.lang.String r12, java.util.function.BiConsumer r13) {
-        /*
-            r0 = this;
-            r0.<init>(r1, r2, r3, r4, r5, r7, r8, r9, r10, r11)
-            java.lang.Class r1 = com.alibaba.fastjson2.util.AbstractC2866.f9049
-            boolean r1 = r2 instanceof java.lang.reflect.ParameterizedType
-            if (r1 == 0) goto L17
-            java.lang.reflect.ParameterizedType r2 = (java.lang.reflect.ParameterizedType) r2
-            java.lang.reflect.Type[] r1 = r2.getActualTypeArguments()
-            int r2 = r1.length
-            r3 = 2
-            if (r2 != r3) goto L17
-            r2 = 1
-            r1 = r1[r2]
-            goto L19
-        L17:
-            java.lang.Class<java.lang.Object> r1 = java.lang.Object.class
-        L19:
-            r0.f8153 = r1
-            r0.f8156 = r12
-            com.alibaba.fastjson2.PropertyNamingStrategy r1 = com.alibaba.fastjson2.PropertyNamingStrategy.of(r7)
-            r0.f8155 = r1
-            r0.f8154 = r13
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.reader.C2684.<init>(java.lang.String, java.lang.reflect.Type, java.lang.Class, int, long, java.lang.String, java.util.Locale, java.lang.Object, com.alibaba.fastjson2.schema.JSONSchema, java.lang.reflect.Field, java.lang.String, java.util.function.BiConsumer):void");
+public final class C2684 extends C2685 {
+    public C2684(String str, Type type, Class cls, int i, long j, String str2, JSONSchema jSONSchema, Field field, String str3, BiConsumer biConsumer) {
+        super(str, type, cls, i, j, str2, null, null, jSONSchema, field, str3, biConsumer);
     }
 
-    @Override // com.alibaba.fastjson2.reader.AbstractC2761
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final void mo5483(Object obj, String str, Object obj2) {
+        try {
+            ((Map) this.f8424.get(obj)).put(str, obj2);
+        } catch (Exception unused) {
+            C0276.m850(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"));
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2685, com.alibaba.fastjson2.reader.AbstractC2762
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public void mo5437(long j, Object obj, Object obj2) {
-        if (this.f8156 == null || !(obj2 instanceof Collection)) {
-            super.mo5437(j, obj, obj2);
+    public final void mo5482(long j, Object obj, Object obj2) {
+        if (this.f8158 == null || !(obj2 instanceof Collection)) {
+            super.mo5482(j, obj, obj2);
             return;
         }
-        Map map = (Map) mo5451(AbstractC2932.m6331()).mo5454(j);
-        C2691.m5448(map, (Collection) obj2, this.f8156, this.f8155, AbstractC2932.m6328(this.f8153, j | this.f8420), this.f8154);
-        mo5426(obj, map);
+        try {
+            Map map = (Map) this.f8424.get(obj);
+            C2692.m5493(map, (Collection) obj2, this.f8158, this.f8157, AbstractC2933.m6386(this.f8155, j | this.f8422), this.f8156);
+        } catch (Exception unused) {
+            C0276.m850(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"));
+        }
     }
 
-    @Override // com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.AbstractC2761
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public void mo5427(AbstractC2898 abstractC2898, Object obj) {
-        if (this.f8156 == null || !abstractC2898.mo6123()) {
-            super.mo5427(abstractC2898, obj);
+    @Override // com.alibaba.fastjson2.reader.C2691, com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final void mo5471(Object obj, Object obj2) {
+        if (obj2 == null) {
             return;
         }
-        InterfaceC2787 interfaceC2787Mo5450 = mo5450(abstractC2898);
-        long j = this.f8420;
-        Map map = (Map) interfaceC2787Mo5450.mo5454(j);
-        Type type = this.f8153;
-        C2691.m5448(map, abstractC2898.mo6076(type), this.f8156, this.f8155, AbstractC2932.m6328(type, j), this.f8154);
-        mo5426(obj, map);
+        try {
+            Map map = (Map) this.f8424.get(obj);
+            if (map == Collections.EMPTY_MAP || map == null || "java.util.Collections$UnmodifiableMap".equals(map.getClass().getName())) {
+                return;
+            }
+            map.putAll((Map) obj2);
+        } catch (Exception e) {
+            C0276.m843(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"), e);
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final void mo5484(AbstractC2899 abstractC2899, Object obj) {
+        InterfaceC2788 interfaceC2788;
+        InterfaceC2788 interfaceC2788M6102;
+        try {
+            Map map = (Map) this.f8424.get(obj);
+            String strMo6104 = abstractC2899.mo6104();
+            if (this.f8416 == null) {
+                InterfaceC2788 interfaceC2788Mo5495 = mo5495(abstractC2899);
+                if (interfaceC2788Mo5495 instanceof C2714) {
+                    interfaceC2788M6102 = C2704.f8213;
+                    this.f8416 = interfaceC2788M6102;
+                } else if (interfaceC2788Mo5495 instanceof C2715) {
+                    interfaceC2788M6102 = abstractC2899.m6102(((C2715) interfaceC2788Mo5495).f8269);
+                    this.f8416 = interfaceC2788M6102;
+                } else {
+                    interfaceC2788 = C2704.f8208;
+                }
+                map.put(strMo6104, interfaceC2788M6102.mo5463(abstractC2899, null, strMo6104, 0L));
+            }
+            interfaceC2788 = this.f8416;
+            interfaceC2788M6102 = interfaceC2788;
+            map.put(strMo6104, interfaceC2788M6102.mo5463(abstractC2899, null, strMo6104, 0L));
+        } catch (Exception e) {
+            C0276.m843(AbstractC2442.m4577(new StringBuilder("set "), this.f8428, " error", abstractC2899), e);
+        }
+    }
+
+    @Override // com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final boolean mo5485() {
+        return true;
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2685, com.alibaba.fastjson2.reader.C2692, com.alibaba.fastjson2.reader.AbstractC2762
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
+    public final void mo5472(AbstractC2899 abstractC2899, Object obj) {
+        if (this.f8158 != null && abstractC2899.mo6169()) {
+            try {
+                Map map = (Map) this.f8424.get(obj);
+                Type type = this.f8155;
+                C2692.m5493(map, abstractC2899.mo6122(type), this.f8158, this.f8157, AbstractC2933.m6386(type, this.f8422), this.f8156);
+                return;
+            } catch (Exception unused) {
+                C0276.m850(AbstractC0053.m151(new StringBuilder("set "), this.f8428, " error"));
+                return;
+            }
+        }
+        if (this.f8164 == null) {
+            this.f8164 = abstractC2899.f9201.m6411(this.f8423);
+        }
+        boolean z = abstractC2899.f9199;
+        InterfaceC2788 interfaceC2788 = this.f8164;
+        Type type2 = this.f8423;
+        mo5471(obj, z ? interfaceC2788.mo5467(abstractC2899, type2, this.f8428, this.f8422) : interfaceC2788.mo5463(abstractC2899, type2, this.f8428, this.f8422));
     }
 }

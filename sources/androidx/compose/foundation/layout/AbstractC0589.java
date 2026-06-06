@@ -1,12 +1,12 @@
 package androidx.compose.foundation.layout;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class AbstractC0589 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f1650;
+    public static final /* synthetic */ int[] f1651;
 
     static {
         int[] iArr = new int[FlowLayoutOverflow$OverflowType.values().length];
@@ -26,6 +26,6 @@ public abstract /* synthetic */ class AbstractC0589 {
             iArr[FlowLayoutOverflow$OverflowType.ExpandOrCollapseIndicator.ordinal()] = 4;
         } catch (NoSuchFieldError unused4) {
         }
-        f1650 = iArr;
+        f1651 = iArr;
     }
 }

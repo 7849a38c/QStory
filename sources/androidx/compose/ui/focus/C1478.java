@@ -10,45 +10,45 @@ import androidx.compose.ui.node.AbstractC1788;
 import androidx.compose.ui.node.C1748;
 import androidx.compose.ui.node.C1811;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import io.ktor.util.C4210;
-import kotlin.jvm.internal.AbstractC4394;
+import io.ktor.util.C4211;
+import kotlin.jvm.internal.AbstractC4395;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6557;
-import p210.AbstractC7935;
+import p052.InterfaceC6558;
+import p210.AbstractC7936;
 
 /* JADX INFO: renamed from: androidx.compose.ui.focus.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1478 implements InterfaceC1483 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C0253 f4186;
+    public C0253 f4187;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C1480 f4188;
+    public final C1480 f4189;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ViewTreeObserverOnGlobalLayoutListenerC1884 f4190;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final ViewTreeObserverOnGlobalLayoutListenerC1884 f4191;
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final ViewTreeObserverOnGlobalLayoutListenerC1884 f4192;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public C1452 f4192;
+    public C1452 f4193;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C1452 f4189 = new C1452(2, null, 14);
+    public final C1452 f4190 = new C1452(2, null, 14);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C1474 f4187 = new C1474(this);
+    public final C1474 f4188 = new C1474(this);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final C0244 f4193 = new C0244(1);
+    public final C0244 f4194 = new C0244(1);
 
     public C1478(ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884, ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC18842) {
-        this.f4191 = viewTreeObserverOnGlobalLayoutListenerC1884;
-        this.f4190 = viewTreeObserverOnGlobalLayoutListenerC18842;
-        this.f4188 = new C1480(this, viewTreeObserverOnGlobalLayoutListenerC18842);
+        this.f4192 = viewTreeObserverOnGlobalLayoutListenerC1884;
+        this.f4191 = viewTreeObserverOnGlobalLayoutListenerC18842;
+        this.f4189 = new C1480(this, viewTreeObserverOnGlobalLayoutListenerC18842);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -105,17 +105,17 @@ public final class C1478 implements InterfaceC1483 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m2629(android.view.KeyEvent r13, p052.InterfaceC6542 r14) {
+    public final boolean m2639(android.view.KeyEvent r13, p052.InterfaceC6543 r14) {
         /*
             Method dump skipped, instruction units count: 743
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.focus.C1478.m2629(android.view.KeyEvent, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.focus.C1478.m2639(android.view.KeyEvent, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰):boolean");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m2630() {
-        ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884 = this.f4191;
+    public final void m2640() {
+        ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884 = this.f4192;
         if (viewTreeObserverOnGlobalLayoutListenerC1884.isFocused() || viewTreeObserverOnGlobalLayoutListenerC1884.hasFocus()) {
             viewTreeObserverOnGlobalLayoutListenerC1884.clearFocus();
         } else if (viewTreeObserverOnGlobalLayoutListenerC1884.hasFocus()) {
@@ -128,80 +128,80 @@ public final class C1478 implements InterfaceC1483 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final boolean m2631(int i, boolean z, boolean z2) {
+    public final boolean m2641(int i, boolean z, boolean z2) {
         boolean z3 = true;
         if (z) {
-            m2632(z);
+            m2642(z);
         } else {
-            int i2 = AbstractC1475.f4173[AbstractC1459.m2603(this.f4189, i).ordinal()];
+            int i2 = AbstractC1475.f4174[AbstractC1459.m2613(this.f4190, i).ordinal()];
             if (i2 == 1 || i2 == 2 || i2 == 3) {
                 z3 = false;
             } else {
                 if (i2 != 4) {
-                    C4210.m8621();
+                    C4211.m8611();
                     return false;
                 }
-                m2632(z);
+                m2642(z);
             }
         }
         if (z3 && z2) {
-            m2630();
+            m2640();
         }
         return z3;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean m2632(boolean z) {
+    public final boolean m2642(boolean z) {
         C1811 c1811;
-        if (m2633() != null) {
-            C1452 c1452M2633 = m2633();
-            m2635(null);
-            if (c1452M2633 != null) {
-                c1452M2633.m2591(FocusStateImpl.Active, FocusStateImpl.Inactive);
-                if (!c1452M2633.f6291.f6278) {
-                    AbstractC7935.m13395("visitAncestors called on an unattached node");
+        if (m2643() != null) {
+            C1452 c1452M2643 = m2643();
+            m2645(null);
+            if (c1452M2643 != null) {
+                c1452M2643.m2601(FocusStateImpl.Active, FocusStateImpl.Inactive);
+                if (!c1452M2643.f6292.f6279) {
+                    AbstractC7936.m13423("visitAncestors called on an unattached node");
                 }
-                AbstractC2128 abstractC2128 = c1452M2633.f6291.f6283;
-                C1748 c1748M3336 = AbstractC1785.m3336(c1452M2633);
-                while (c1748M3336 != null) {
-                    if ((c1748M3336.f5093.f5282.f6284 & 1024) != 0) {
+                AbstractC2128 abstractC2128 = c1452M2643.f6292.f6284;
+                C1748 c1748M3346 = AbstractC1785.m3346(c1452M2643);
+                while (c1748M3346 != null) {
+                    if ((c1748M3346.f5094.f5283.f6285 & 1024) != 0) {
                         while (abstractC2128 != null) {
-                            if ((abstractC2128.f6290 & 1024) != 0) {
-                                AbstractC2128 abstractC2128M3329 = abstractC2128;
+                            if ((abstractC2128.f6291 & 1024) != 0) {
+                                AbstractC2128 abstractC2128M3339 = abstractC2128;
                                 C1224 c1224 = null;
-                                while (abstractC2128M3329 != null) {
-                                    if (abstractC2128M3329 instanceof C1452) {
-                                        ((C1452) abstractC2128M3329).m2591(FocusStateImpl.ActiveParent, FocusStateImpl.Inactive);
-                                    } else if ((abstractC2128M3329.f6290 & 1024) != 0 && (abstractC2128M3329 instanceof AbstractC1788)) {
+                                while (abstractC2128M3339 != null) {
+                                    if (abstractC2128M3339 instanceof C1452) {
+                                        ((C1452) abstractC2128M3339).m2601(FocusStateImpl.ActiveParent, FocusStateImpl.Inactive);
+                                    } else if ((abstractC2128M3339.f6291 & 1024) != 0 && (abstractC2128M3339 instanceof AbstractC1788)) {
                                         int i = 0;
-                                        for (AbstractC2128 abstractC21282 = ((AbstractC1788) abstractC2128M3329).f5225; abstractC21282 != null; abstractC21282 = abstractC21282.f6287) {
-                                            if ((abstractC21282.f6290 & 1024) != 0) {
+                                        for (AbstractC2128 abstractC21282 = ((AbstractC1788) abstractC2128M3339).f5226; abstractC21282 != null; abstractC21282 = abstractC21282.f6288) {
+                                            if ((abstractC21282.f6291 & 1024) != 0) {
                                                 i++;
                                                 if (i == 1) {
-                                                    abstractC2128M3329 = abstractC21282;
+                                                    abstractC2128M3339 = abstractC21282;
                                                 } else {
                                                     if (c1224 == null) {
                                                         c1224 = new C1224(0, new AbstractC2128[16]);
                                                     }
-                                                    if (abstractC2128M3329 != null) {
-                                                        c1224.m2037(abstractC2128M3329);
-                                                        abstractC2128M3329 = null;
+                                                    if (abstractC2128M3339 != null) {
+                                                        c1224.m2047(abstractC2128M3339);
+                                                        abstractC2128M3339 = null;
                                                     }
-                                                    c1224.m2037(abstractC21282);
+                                                    c1224.m2047(abstractC21282);
                                                 }
                                             }
                                         }
                                         if (i == 1) {
                                         }
                                     }
-                                    abstractC2128M3329 = AbstractC1785.m3329(c1224);
+                                    abstractC2128M3339 = AbstractC1785.m3339(c1224);
                                 }
                             }
-                            abstractC2128 = abstractC2128.f6283;
+                            abstractC2128 = abstractC2128.f6284;
                         }
                     }
-                    c1748M3336 = c1748M3336.m3246();
-                    abstractC2128 = (c1748M3336 == null || (c1811 = c1748M3336.f5093) == null) ? null : c1811.f5283;
+                    c1748M3346 = c1748M3346.m3256();
+                    abstractC2128 = (c1748M3346 == null || (c1811 = c1748M3346.f5094) == null) ? null : c1811.f5284;
                 }
             }
         }
@@ -209,9 +209,9 @@ public final class C1478 implements InterfaceC1483 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final C1452 m2633() {
-        C1452 c1452 = this.f4192;
-        if (c1452 == null || !c1452.f6278) {
+    public final C1452 m2643() {
+        C1452 c1452 = this.f4193;
+        if (c1452 == null || !c1452.f6279) {
             return null;
         }
         return c1452;
@@ -226,23 +226,23 @@ public final class C1478 implements InterfaceC1483 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Boolean m2634(int r20, p112.C7327 r21, final p052.InterfaceC6557 r22) {
+    public final java.lang.Boolean m2644(int r20, p112.C7328 r21, final p052.InterfaceC6558 r22) {
         /*
             Method dump skipped, instruction units count: 746
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.focus.C1478.m2634(int, 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世):java.lang.Boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.focus.C1478.m2644(int, 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世):java.lang.Boolean");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final void m2635(C1452 c1452) {
-        C1452 c14522 = this.f4192;
-        this.f4192 = c1452;
-        C0244 c0244 = this.f4193;
+    public final void m2645(C1452 c1452) {
+        C1452 c14522 = this.f4193;
+        this.f4193 = c1452;
+        C0244 c0244 = this.f4194;
         Object[] objArr = c0244.f1005;
         int i = c0244.f1004;
         for (int i2 = 0; i2 < i; i2++) {
-            ((InterfaceC1484) objArr[i2]).mo2532(c14522, c1452);
+            ((InterfaceC1484) objArr[i2]).mo2542(c14522, c1452);
         }
     }
 
@@ -256,7 +256,7 @@ public final class C1478 implements InterfaceC1483 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:17:0x00a5, code lost:
     
-        r0 = r4.m809(r3);
+        r0 = r4.m810(r3);
      */
     /* JADX WARN: Code restructure failed: missing block: B:18:0x00ab, code lost:
     
@@ -308,7 +308,7 @@ public final class C1478 implements InterfaceC1483 {
         r15 = r5;
         r16 = r6;
         r40 = 128;
-        r5 = kotlin.collections.AbstractC4346.m8847(r0);
+        r5 = kotlin.collections.AbstractC4347.m8827(r0);
         r6 = r5 - 1;
         r13 = 72057594037927935L;
         r0[r6] = (r0[r6] & 72057594037927935L) | (-72057594037927936L);
@@ -344,7 +344,7 @@ public final class C1478 implements InterfaceC1483 {
         r16 = r16 ^ (r16 << 16);
         r17 = r13;
         r13 = r16 >>> 7;
-        r14 = r4.m809(r13);
+        r14 = r4.m810(r13);
         r13 = r13 & r5;
         r29 = r15;
      */
@@ -405,17 +405,17 @@ public final class C1478 implements InterfaceC1483 {
     /* JADX WARN: Code restructure failed: missing block: B:46:0x01ee, code lost:
     
         r37 = r7;
-        r4.f919 = androidx.collection.AbstractC0290.m885(r4.f921) - r4.f920;
+        r4.f919 = androidx.collection.AbstractC0290.m886(r4.f921) - r4.f920;
      */
     /* JADX WARN: Code restructure failed: missing block: B:47:0x01fd, code lost:
     
         r37 = true;
         r40 = 128;
-        r0 = androidx.collection.AbstractC0290.m884(r4.f921);
+        r0 = androidx.collection.AbstractC0290.m885(r4.f921);
         r5 = r4.f923;
         r6 = r4.f922;
         r7 = r4.f921;
-        r4.m808(r0);
+        r4.m809(r0);
         r0 = r4.f923;
         r8 = r4.f922;
         r9 = r4.f921;
@@ -435,7 +435,7 @@ public final class C1478 implements InterfaceC1483 {
         r15 = java.lang.Long.hashCode(r13) * r28;
         r15 = r15 ^ (r15 << 16);
         r16 = r0;
-        r0 = r4.m809(r15 >>> 7);
+        r0 = r4.m810(r15 >>> 7);
         r17 = r5;
         r18 = r6;
         r5 = r15 & 127;
@@ -461,7 +461,7 @@ public final class C1478 implements InterfaceC1483 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:54:0x0276, code lost:
     
-        r0 = r4.m809(r3);
+        r0 = r4.m810(r3);
      */
     /* JADX WARN: Code restructure failed: missing block: B:55:0x027a, code lost:
     
@@ -506,53 +506,53 @@ public final class C1478 implements InterfaceC1483 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m2636(android.view.KeyEvent r41) {
+    public final boolean m2646(android.view.KeyEvent r41) {
         /*
             Method dump skipped, instruction units count: 895
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.focus.C1478.m2636(android.view.KeyEvent):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.focus.C1478.m2646(android.view.KeyEvent):boolean");
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Type inference failed for: r3v0, types: [T, java.lang.Boolean] */
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final boolean m2637(final int i, boolean z) {
-        C1452 c1452M2633 = m2633();
-        ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884 = this.f4191;
-        if (c1452M2633 == null || !c1452M2633.f4146 || !viewTreeObserverOnGlobalLayoutListenerC1884.m3530(i)) {
+    public final boolean m2647(final int i, boolean z) {
+        C1452 c1452M2643 = m2643();
+        ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884 = this.f4192;
+        if (c1452M2643 == null || !c1452M2643.f4147 || !viewTreeObserverOnGlobalLayoutListenerC1884.m3540(i)) {
             final Ref$ObjectRef ref$ObjectRef = new Ref$ObjectRef();
             ref$ObjectRef.element = Boolean.FALSE;
-            C1452 c1452M26332 = m2633();
-            Boolean boolM2634 = m2634(i, viewTreeObserverOnGlobalLayoutListenerC1884.getEmbeddedViewFocusRect(), new InterfaceC6557() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$moveFocus$focusSearchSuccess$1
+            C1452 c1452M26432 = m2643();
+            Boolean boolM2644 = m2644(i, viewTreeObserverOnGlobalLayoutListenerC1884.getEmbeddedViewFocusRect(), new InterfaceC6558() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$moveFocus$focusSearchSuccess$1
                 /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                 {
                     super(1);
                 }
 
                 /* JADX WARN: Type inference failed for: r3v2, types: [T, java.lang.Boolean] */
-                @Override // p052.InterfaceC6557
+                @Override // p052.InterfaceC6558
                 public final Boolean invoke(C1452 c1452) {
-                    ref$ObjectRef.element = Boolean.valueOf(c1452.m2586(i));
+                    ref$ObjectRef.element = Boolean.valueOf(c1452.m2596(i));
                     return ref$ObjectRef.element;
                 }
             });
-            if (!AbstractC4394.m8917(boolM2634, Boolean.TRUE) || c1452M26332 == m2633()) {
-                if (boolM2634 != null && ref$ObjectRef.element != 0) {
-                    if (!boolM2634.booleanValue() || !((Boolean) ref$ObjectRef.element).booleanValue()) {
-                        if ((i == 1 || i == 2) && z && m2631(i, false, false)) {
-                            Boolean boolM26342 = m2634(i, null, new InterfaceC6557() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$takeFocus$1
+            if (!AbstractC4395.m8907(boolM2644, Boolean.TRUE) || c1452M26432 == m2643()) {
+                if (boolM2644 != null && ref$ObjectRef.element != 0) {
+                    if (!boolM2644.booleanValue() || !((Boolean) ref$ObjectRef.element).booleanValue()) {
+                        if ((i == 1 || i == 2) && z && m2641(i, false, false)) {
+                            Boolean boolM26442 = m2644(i, null, new InterfaceC6558() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$takeFocus$1
                                 /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                                 {
                                     super(1);
                                 }
 
-                                @Override // p052.InterfaceC6557
+                                @Override // p052.InterfaceC6558
                                 public final Boolean invoke(C1452 c1452) {
-                                    return Boolean.valueOf(c1452.m2586(i));
+                                    return Boolean.valueOf(c1452.m2596(i));
                                 }
                             });
-                            if (boolM26342 != null ? boolM26342.booleanValue() : false) {
+                            if (boolM26442 != null ? boolM26442.booleanValue() : false) {
                             }
                         }
                     }
@@ -564,24 +564,24 @@ public final class C1478 implements InterfaceC1483 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final boolean m2638(final int i) {
-        if (!m2631(i, false, false)) {
+    public final boolean m2648(final int i) {
+        if (!m2641(i, false, false)) {
             return false;
         }
-        Boolean boolM2634 = m2634(i, null, new InterfaceC6557() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$resetFocus$successfulReset$1
+        Boolean boolM2644 = m2644(i, null, new InterfaceC6558() { // from class: androidx.compose.ui.focus.FocusOwnerImpl$resetFocus$successfulReset$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6557
+            @Override // p052.InterfaceC6558
             public final Boolean invoke(C1452 c1452) {
-                return Boolean.valueOf(c1452.m2586(i));
+                return Boolean.valueOf(c1452.m2596(i));
             }
         });
-        boolean zBooleanValue = boolM2634 != null ? boolM2634.booleanValue() : false;
+        boolean zBooleanValue = boolM2644 != null ? boolM2644.booleanValue() : false;
         if (!zBooleanValue) {
-            m2630();
+            m2640();
         }
         return zBooleanValue;
     }

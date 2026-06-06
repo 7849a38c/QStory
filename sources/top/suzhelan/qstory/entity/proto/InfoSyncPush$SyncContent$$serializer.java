@@ -1,41 +1,40 @@
 package top.suzhelan.qstory.entity.proto;
 
-import com.bumptech.glide.AbstractC3056;
 import java.util.List;
-import kotlin.InterfaceC5168;
-import kotlin.InterfaceC5183;
+import kotlin.InterfaceC5169;
+import kotlin.InterfaceC5184;
 import kotlin.Metadata;
 import net.bytebuddy.description.method.MethodDescription;
-import p007.AbstractC6136;
-import p087.AbstractC7136;
-import p087.AbstractC7143;
-import p087.C7128;
-import p087.InterfaceC7078;
-import p089.InterfaceC7183;
-import p090.InterfaceC7185;
+import p087.AbstractC7137;
+import p087.AbstractC7144;
+import p087.C7129;
+import p087.InterfaceC7079;
+import p089.InterfaceC7184;
 import p090.InterfaceC7186;
 import p090.InterfaceC7187;
 import p090.InterfaceC7188;
-import p091.InterfaceC7190;
-import p144.C7546;
+import p090.InterfaceC7189;
+import p091.InterfaceC7191;
+import p144.C7547;
+import p287.AbstractC8405;
 import top.suzhelan.qstory.entity.proto.InfoSyncPush;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000:\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0011\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\bÇ\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u001d\u0010\t\u001a\u00020\b2\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u0002¢\u0006\u0004\b\t\u0010\nJ\u0015\u0010\r\u001a\u00020\u00022\u0006\u0010\f\u001a\u00020\u000b¢\u0006\u0004\b\r\u0010\u000eJ\u0017\u0010\u0011\u001a\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00100\u000f¢\u0006\u0004\b\u0011\u0010\u0012R\u0017\u0010\u0014\u001a\u00020\u00138\u0006¢\u0006\f\n\u0004\b\u0014\u0010\u0015\u001a\u0004\b\u0016\u0010\u0017¨\u0006\u0018"}, d2 = {"top/suzhelan/qstory/entity/proto/InfoSyncPush.SyncContent.$serializer", "L飘花落叶言世苏兰哲子楪/飘花落叶言子世楪哲兰苏;", "Ltop/suzhelan/qstory/entity/proto/InfoSyncPush$SyncContent;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "L飘花落叶言世苏兰楪哲子/飘花落叶言子楪世哲兰苏;", "encoder", "value", "Lkotlin/飘花落叶言子楪兰苏哲世;", "serialize", "(L飘花落叶言世苏兰楪哲子/飘花落叶言子楪世哲兰苏;Ltop/suzhelan/qstory/entity/proto/InfoSyncPush$SyncContent;)V", "L飘花落叶言世苏兰楪哲子/飘花落叶言子楪世哲苏兰;", "decoder", "deserialize", "(L飘花落叶言世苏兰楪哲子/飘花落叶言子楪世哲苏兰;)Ltop/suzhelan/qstory/entity/proto/InfoSyncPush$SyncContent;", "", "L飘花落叶言世苏兰子楪哲/飘花落叶言子楪世苏哲兰;", "childSerializers", "()[L飘花落叶言世苏兰子楪哲/飘花落叶言子楪世苏哲兰;", "L飘花落叶言世苏兰楪子哲/飘花落叶言子楪世兰苏哲;", "descriptor", "L飘花落叶言世苏兰楪子哲/飘花落叶言子楪世兰苏哲;", "getDescriptor", "()L飘花落叶言世苏兰楪子哲/飘花落叶言子楪世兰苏哲;", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-@InterfaceC5168
-public final /* synthetic */ class InfoSyncPush$SyncContent$$serializer implements InterfaceC7078 {
+@InterfaceC5169
+public final /* synthetic */ class InfoSyncPush$SyncContent$$serializer implements InterfaceC7079 {
     public static final int $stable;
     public static final InfoSyncPush$SyncContent$$serializer INSTANCE;
-    private static final InterfaceC7190 descriptor;
+    private static final InterfaceC7191 descriptor;
 
     static {
         InfoSyncPush$SyncContent$$serializer infoSyncPush$SyncContent$$serializer = new InfoSyncPush$SyncContent$$serializer();
         INSTANCE = infoSyncPush$SyncContent$$serializer;
-        C7128 c7128 = new C7128(AbstractC3056.m6668(-3937705521197614503L), infoSyncPush$SyncContent$$serializer, 1);
-        c7128.m12382(AbstractC3056.m6668(-3937702149648287143L), true);
-        c7128.m12381(new MsgPush$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0(3));
-        descriptor = c7128;
+        C7129 c7129 = new C7129(AbstractC8405.m13972(1510), infoSyncPush$SyncContent$$serializer, 1);
+        c7129.m12409(AbstractC8405.m13972(1369), true);
+        c7129.m12408(new MsgPush$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0(3));
+        descriptor = c7129;
         $stable = 8;
     }
 
@@ -43,56 +42,58 @@ public final /* synthetic */ class InfoSyncPush$SyncContent$$serializer implemen
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // p087.InterfaceC7078
-    public final InterfaceC7183[] childSerializers() {
-        return new InterfaceC7183[]{InfoSyncPush.SyncContent.$childSerializers[0].getValue()};
+    @Override // p087.InterfaceC7079
+    public final InterfaceC7184[] childSerializers() {
+        return new InterfaceC7184[]{InfoSyncPush.SyncContent.$childSerializers[0].getValue()};
     }
 
-    @Override // p089.InterfaceC7183
-    public final InfoSyncPush.SyncContent deserialize(InterfaceC7186 decoder) {
-        AbstractC3056.m6668(-3937685991981319591L);
+    @Override // p089.InterfaceC7184
+    public final InfoSyncPush.SyncContent deserialize(InterfaceC7187 decoder) {
+        AbstractC8405.m13973("喵喵喵呜喵呜呜呜~喵喵喵呜喵喵喵喵~喵喵喵呜呜喵喵呜~喵喵喵喵喵呜呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜喵喵呜~喵喵喵呜喵喵呜呜");
         decoder.getClass();
-        InterfaceC7190 interfaceC7190 = descriptor;
-        InterfaceC7188 interfaceC7188Mo6876 = decoder.mo6876(interfaceC7190);
-        InterfaceC5183[] interfaceC5183Arr = InfoSyncPush.SyncContent.$childSerializers;
-        interfaceC7188Mo6876.getClass();
+        InterfaceC7191 interfaceC7191 = descriptor;
+        InterfaceC7189 interfaceC7189Mo10676 = decoder.mo10676(interfaceC7191);
+        InterfaceC5184[] interfaceC5184Arr = InfoSyncPush.SyncContent.$childSerializers;
+        interfaceC7189Mo10676.getClass();
         boolean z = true;
         int i = 0;
         List list = null;
         while (z) {
-            int iMo10672 = interfaceC7188Mo6876.mo10672(interfaceC7190);
-            if (iMo10672 == -1) {
+            int iMo10718 = interfaceC7189Mo10676.mo10718(interfaceC7191);
+            if (iMo10718 == -1) {
                 z = false;
             } else {
-                if (iMo10672 != 0) {
-                    C7546.m12738(iMo10672);
+                if (iMo10718 != 0) {
+                    C7547.m12767(iMo10718);
                     return null;
                 }
-                list = (List) interfaceC7188Mo6876.mo6874(interfaceC7190, 0, (InterfaceC7183) interfaceC5183Arr[0].getValue(), list);
+                list = (List) interfaceC7189Mo10676.mo10674(interfaceC7191, 0, (InterfaceC7184) interfaceC5184Arr[0].getValue(), list);
                 i = 1;
             }
         }
-        interfaceC7188Mo6876.mo6877(interfaceC7190);
-        return new InfoSyncPush.SyncContent(i, list, (AbstractC7136) null);
+        interfaceC7189Mo10676.mo10678(interfaceC7191);
+        return new InfoSyncPush.SyncContent(i, list, (AbstractC7137) null);
     }
 
-    @Override // p089.InterfaceC7183
-    public final InterfaceC7190 getDescriptor() {
+    @Override // p089.InterfaceC7184
+    public final InterfaceC7191 getDescriptor() {
         return descriptor;
     }
 
-    @Override // p089.InterfaceC7183
-    public final void serialize(InterfaceC7185 encoder, InfoSyncPush.SyncContent value) {
-        AbstractC6136.m11535(-3937686069290730919L, encoder, -3937685966211515815L);
+    @Override // p089.InterfaceC7184
+    public final void serialize(InterfaceC7186 encoder, InfoSyncPush.SyncContent value) {
+        AbstractC8405.m13973("喵喵喵呜喵呜呜喵~喵喵喵呜呜喵呜呜~喵喵喵呜呜喵喵呜~喵喵喵喵喵呜呜呜~喵喵喵喵喵喵喵呜~喵喵喵喵呜喵喵呜~喵喵喵呜喵喵呜呜");
+        encoder.getClass();
+        AbstractC8405.m13973("喵喵喵喵喵呜喵呜~喵喵喵呜喵呜喵喵~喵喵喵呜喵呜呜喵~喵喵喵呜呜呜喵呜~喵喵喵喵喵喵喵喵");
         value.getClass();
-        InterfaceC7190 interfaceC7190 = descriptor;
-        InterfaceC7187 interfaceC7187Mo6800 = encoder.mo6800(interfaceC7190);
-        InfoSyncPush.SyncContent.write$Self$app_publishRelease(value, interfaceC7187Mo6800, interfaceC7190);
-        interfaceC7187Mo6800.mo6801(interfaceC7190);
+        InterfaceC7191 interfaceC7191 = descriptor;
+        InterfaceC7188 interfaceC7188Mo10710 = encoder.mo10710(interfaceC7191);
+        InfoSyncPush.SyncContent.write$Self$app_publishRelease(value, interfaceC7188Mo10710, interfaceC7191);
+        interfaceC7188Mo10710.mo10711(interfaceC7191);
     }
 
-    @Override // p087.InterfaceC7078
-    public /* bridge */ InterfaceC7183[] typeParametersSerializers() {
-        return AbstractC7143.f19108;
+    @Override // p087.InterfaceC7079
+    public /* bridge */ InterfaceC7184[] typeParametersSerializers() {
+        return AbstractC7144.f19103;
     }
 }

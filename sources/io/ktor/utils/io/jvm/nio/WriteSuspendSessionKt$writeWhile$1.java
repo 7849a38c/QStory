@@ -1,13 +1,13 @@
 package io.ktor.utils.io.jvm.nio;
 
 import kotlin.Metadata;
-import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.InterfaceC4357;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6861;
+import p063.InterfaceC6862;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6861(c = "io.ktor.utils.io.jvm.nio.WriteSuspendSessionKt", f = "WriteSuspendSession.kt", l = {59}, m = "writeWhile")
+@InterfaceC6862(c = "io.ktor.utils.io.jvm.nio.WriteSuspendSessionKt", f = "WriteSuspendSession.kt", l = {59}, m = "writeWhile")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 176)
 final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
     Object L$0;
@@ -16,8 +16,8 @@ final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
     int label;
     /* synthetic */ Object result;
 
-    public WriteSuspendSessionKt$writeWhile$1(InterfaceC4356<? super WriteSuspendSessionKt$writeWhile$1> interfaceC4356) {
-        super(interfaceC4356);
+    public WriteSuspendSessionKt$writeWhile$1(InterfaceC4357<? super WriteSuspendSessionKt$writeWhile$1> interfaceC4357) {
+        super(interfaceC4357);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:12:0x0038  */
@@ -45,19 +45,19 @@ final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
             java.lang.Object r0 = r10.L$2
             kotlin.jvm.internal.Ref$BooleanRef r0 = (kotlin.jvm.internal.Ref$BooleanRef) r0
             java.lang.Object r4 = r10.L$1
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6557) r4
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6558) r4
             java.lang.Object r5 = r10.L$0
-            io.ktor.utils.io.飘花落叶言子楪哲苏世兰 r5 = (io.ktor.utils.io.InterfaceC4246) r5
-            kotlin.AbstractC5184.m10206(r11)
+            io.ktor.utils.io.飘花落叶言子楪哲苏世兰 r5 = (io.ktor.utils.io.InterfaceC4247) r5
+            kotlin.AbstractC5185.m10210(r11)
         L21:
             r11 = r5
             goto L34
         L23:
             java.lang.String r10 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5919.m11250(r10)
+            top.suzhelan.qstory.hook.item.C5925.m11311(r10)
             return r2
         L29:
-            kotlin.AbstractC5184.m10206(r11)
+            kotlin.AbstractC5185.m10210(r11)
             kotlin.jvm.internal.Ref$BooleanRef r11 = new kotlin.jvm.internal.Ref$BooleanRef
             r11.<init>()
             r0 = r11
@@ -67,10 +67,10 @@ final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
             boolean r5 = r0.element
             if (r5 != 0) goto Lb1
             r5 = r11
-            io.ktor.utils.io.飘花落叶言子楪苏世兰哲 r5 = (io.ktor.utils.io.C4248) r5
-            kotlinx.io.飘花落叶言子楪世苏哲兰 r11 = r5.m8712()
+            io.ktor.utils.io.飘花落叶言子楪苏世兰哲 r5 = (io.ktor.utils.io.C4249) r5
+            kotlinx.io.飘花落叶言子楪世苏哲兰 r11 = r5.m8702()
             r11.getClass()
-            kotlinx.io.飘花落叶言子楪苏世兰哲 r6 = r11.m10608(r3)
+            kotlinx.io.飘花落叶言子楪苏世兰哲 r6 = r11.m10612(r3)
             byte[] r7 = r6.f15150
             int r8 = r6.f15148
             int r9 = r7.length
@@ -95,7 +95,7 @@ final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
             goto L92
         L73:
             if (r7 < 0) goto La1
-            int r8 = r6.m10634()
+            int r8 = r6.m10638()
             if (r7 > r8) goto La1
             if (r7 == 0) goto L89
             int r8 = r6.f15148
@@ -107,26 +107,26 @@ final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
             r11.f15142 = r8
             goto L92
         L89:
-            boolean r6 = kotlinx.io.AbstractC5477.m10624(r6)
+            boolean r6 = kotlinx.io.AbstractC5478.m10628(r6)
             if (r6 == 0) goto L92
-            r11.m10605()
+            r11.m10609()
         L92:
             r10.L$0 = r5
             r10.L$1 = r4
             r10.L$2 = r0
             r10.label = r3
-            java.lang.Object r11 = r5.m8710(r10)
+            java.lang.Object r11 = r5.m8700(r10)
             if (r11 != r1) goto L21
             return r1
         La1:
             java.lang.String r10 = "Invalid number of bytes written: "
             java.lang.String r11 = ". Should be in 0.."
-            java.lang.StringBuilder r10 = androidx.activity.AbstractC0053.m148(r7, r10, r11)
-            int r11 = r6.m10634()
-            io.ktor.util.C4210.m8618(r10, r11)
+            java.lang.StringBuilder r10 = androidx.activity.AbstractC0053.m150(r7, r10, r11)
+            int r11 = r6.m10638()
+            io.ktor.util.C4211.m8608(r10, r11)
             return r2
         Lb1:
-            kotlin.飘花落叶言子楪兰苏哲世 r10 = kotlin.C5175.f14739
+            kotlin.飘花落叶言子楪兰苏哲世 r10 = kotlin.C5176.f14739
             return r10
         */
         throw new UnsupportedOperationException("Method not decompiled: io.ktor.utils.io.jvm.nio.WriteSuspendSessionKt$writeWhile$1.invokeSuspend(java.lang.Object):java.lang.Object");

@@ -1,13 +1,13 @@
 package top.linl.dexparser.util;
 
-import bsh.C2632;
+import bsh.C2633;
 import java.lang.reflect.Array;
 import java.util.HashMap;
 import java.util.Map;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DexTypeUtils {
     private static final Map<String, Class<?>> CLASS_CACHE = new HashMap();
@@ -63,7 +63,7 @@ public class DexTypeUtils {
             CLASS_CACHE.put(str, clsLoadClass);
             return clsLoadClass;
         } catch (ClassNotFoundException e) {
-            C5919.m11252(e);
+            C5925.m11313(e);
             return null;
         }
     }
@@ -95,7 +95,7 @@ public class DexTypeUtils {
             case 'D':
                 return Double.TYPE;
             default:
-                C2632.m5294("Not an underlying type");
+                C2633.m5339("Not an underlying type");
                 return null;
         }
     }

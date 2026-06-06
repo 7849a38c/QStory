@@ -8,28 +8,28 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
 import java.util.function.UnaryOperator;
-import kotlin.jvm.internal.AbstractC4381;
-import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6566;
+import kotlin.jvm.internal.AbstractC4382;
+import kotlin.jvm.internal.AbstractC4395;
+import p054.InterfaceC6567;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1779 implements List, InterfaceC6566 {
+public final class C1779 implements List, InterfaceC6567 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final int f5215;
+    public final int f5216;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ C1780 f5216;
+    public final /* synthetic */ C1780 f5217;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final int f5217;
+    public final int f5218;
 
     public C1779(C1780 c1780, int i, int i2) {
-        this.f5216 = c1780;
-        this.f5217 = i;
-        this.f5215 = i2;
+        this.f5217 = c1780;
+        this.f5218 = i;
+        this.f5216 = i2;
     }
 
     @Override // java.util.List
@@ -73,9 +73,9 @@ public final class C1779 implements List, InterfaceC6566 {
 
     @Override // java.util.List
     public final Object get(int i) {
-        Object objM880 = this.f5216.f5220.m880(i + this.f5217);
-        objM880.getClass();
-        return (AbstractC2128) objM880;
+        Object objM881 = this.f5217.f5221.m881(i + this.f5218);
+        objM881.getClass();
+        return (AbstractC2128) objM881;
     }
 
     @Override // java.util.List
@@ -84,13 +84,13 @@ public final class C1779 implements List, InterfaceC6566 {
             return -1;
         }
         AbstractC2128 abstractC2128 = (AbstractC2128) obj;
-        int i = this.f5217;
-        int i2 = this.f5215;
+        int i = this.f5218;
+        int i2 = this.f5216;
         if (i > i2) {
             return -1;
         }
         int i3 = i;
-        while (!AbstractC4394.m8917(this.f5216.f5220.m880(i3), abstractC2128)) {
+        while (!AbstractC4395.m8907(this.f5217.f5221.m881(i3), abstractC2128)) {
             if (i3 == i2) {
                 return -1;
             }
@@ -106,8 +106,8 @@ public final class C1779 implements List, InterfaceC6566 {
 
     @Override // java.util.List, java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        int i = this.f5217;
-        return new C1276(this.f5216, i, i, this.f5215);
+        int i = this.f5218;
+        return new C1276(this.f5217, i, i, this.f5216);
     }
 
     @Override // java.util.List
@@ -116,12 +116,12 @@ public final class C1779 implements List, InterfaceC6566 {
             return -1;
         }
         AbstractC2128 abstractC2128 = (AbstractC2128) obj;
-        int i = this.f5215;
-        int i2 = this.f5217;
+        int i = this.f5216;
+        int i2 = this.f5218;
         if (i2 > i) {
             return -1;
         }
-        while (!AbstractC4394.m8917(this.f5216.f5220.m880(i), abstractC2128)) {
+        while (!AbstractC4395.m8907(this.f5217.f5221.m881(i), abstractC2128)) {
             if (i == i2) {
                 return -1;
             }
@@ -132,9 +132,9 @@ public final class C1779 implements List, InterfaceC6566 {
 
     @Override // java.util.List
     public final ListIterator listIterator(int i) {
-        int i2 = this.f5217;
-        int i3 = this.f5215;
-        return new C1276(this.f5216, i + i2, i2, i3);
+        int i2 = this.f5218;
+        int i3 = this.f5216;
+        return new C1276(this.f5217, i + i2, i2, i3);
     }
 
     @Override // java.util.List
@@ -172,7 +172,7 @@ public final class C1779 implements List, InterfaceC6566 {
 
     @Override // java.util.List, java.util.Collection
     public final int size() {
-        return this.f5215 - this.f5217;
+        return this.f5216 - this.f5218;
     }
 
     @Override // java.util.List
@@ -182,18 +182,18 @@ public final class C1779 implements List, InterfaceC6566 {
 
     @Override // java.util.List
     public final List subList(int i, int i2) {
-        int i3 = this.f5217;
-        return new C1779(this.f5216, i + i3, i3 + i2);
+        int i3 = this.f5218;
+        return new C1779(this.f5217, i + i3, i3 + i2);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray() {
-        return AbstractC4381.m8885(this);
+        return AbstractC4382.m8875(this);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        return AbstractC4381.m8884(this, objArr);
+        return AbstractC4382.m8874(this, objArr);
     }
 
     @Override // java.util.List, java.util.Collection
@@ -213,7 +213,7 @@ public final class C1779 implements List, InterfaceC6566 {
 
     @Override // java.util.List
     public final ListIterator listIterator() {
-        int i = this.f5217;
-        return new C1276(this.f5216, i, i, this.f5215);
+        int i = this.f5218;
+        return new C1276(this.f5217, i, i, this.f5216);
     }
 }

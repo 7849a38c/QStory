@@ -1,16 +1,16 @@
 package com.android.dx.dex.file;
 
 import androidx.profileinstaller.AbstractC2442;
-import bsh.C2632;
+import bsh.C2633;
 import com.android.dx.rop.cst.Constant;
 import com.android.dx.rop.cst.CstBaseMethodRef;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
 import java.util.Collection;
 import java.util.TreeMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MethodIdsSection extends MemberIdsSection {
     private final TreeMap<CstBaseMethodRef, MethodIdItem> methodIds;
@@ -23,7 +23,7 @@ public final class MethodIdsSection extends MemberIdsSection {
     @Override // com.android.dx.dex.file.UniformItemSection
     public IndexedItem get(Constant constant) {
         if (constant == null) {
-            C2632.m5298("cst == null");
+            C2633.m5343("cst == null");
             return null;
         }
         throwIfNotPrepared();
@@ -31,13 +31,13 @@ public final class MethodIdsSection extends MemberIdsSection {
         if (methodIdItem != null) {
             return methodIdItem;
         }
-        C5919.m11249("not found");
+        C5925.m11310("not found");
         return null;
     }
 
     public int indexOf(CstBaseMethodRef cstBaseMethodRef) {
         if (cstBaseMethodRef == null) {
-            C2632.m5298("ref == null");
+            C2633.m5343("ref == null");
             return 0;
         }
         throwIfNotPrepared();
@@ -45,7 +45,7 @@ public final class MethodIdsSection extends MemberIdsSection {
         if (methodIdItem != null) {
             return methodIdItem.getIndex();
         }
-        C5919.m11249("not found");
+        C5925.m11310("not found");
         return 0;
     }
 
@@ -74,7 +74,7 @@ public final class MethodIdsSection extends MemberIdsSection {
         int fileOffset = size == 0 ? 0 : getFileOffset();
         if (annotatedOutput.annotates()) {
             annotatedOutput.annotate(4, "method_ids_size: " + Hex.u4(size));
-            AbstractC2442.m4552(fileOffset, new StringBuilder("method_ids_off:  "), annotatedOutput, 4);
+            AbstractC2442.m4563(fileOffset, new StringBuilder("method_ids_off:  "), annotatedOutput, 4);
         }
         annotatedOutput.writeInt(size);
         annotatedOutput.writeInt(fileOffset);

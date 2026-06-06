@@ -32,175 +32,175 @@ import androidx.core.view.C2264;
 import androidx.core.view.InterfaceC2206;
 import com.android.dx.io.Opcodes;
 import java.util.WeakHashMap;
-import p175.AbstractC7738;
+import p034.AbstractC6347;
 import top.linl.dexparser.bean.DexMap;
-import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-    public final C2264 f6634;
+    public final C2264 f6635;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public final C2250 f6635;
+    public final C2250 f6636;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public float f6636;
+    public float f6637;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-    public int f6637;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
     public int f6638;
 
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+    public int f6639;
+
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public final C0966 f6639;
+    public final C0966 f6640;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public SavedState f6640;
+    public SavedState f6641;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public boolean f6641;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
     public boolean f6642;
 
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public boolean f6643;
+
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public VelocityTracker f6643;
+    public VelocityTracker f6644;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public boolean f6644;
+    public boolean f6645;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public View f6645;
+    public View f6646;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public boolean f6646;
+    public boolean f6647;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public final int[] f6647;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
     public final int[] f6648;
 
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
+    public final int[] f6649;
+
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public int f6649;
+    public int f6650;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public final int f6650;
-
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
     public final int f6651;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
     public final int f6652;
 
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public final int f6653;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final EdgeEffect f6653;
+    public final EdgeEffect f6654;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final OverScroller f6654;
+    public final OverScroller f6655;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public int f6655;
+    public int f6656;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public boolean f6656;
+    public boolean f6657;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final EdgeEffect f6657;
+    public final EdgeEffect f6658;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public C2211 f6658;
+    public C2211 f6659;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public long f6659;
+    public long f6660;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final Rect f6660;
+    public final Rect f6661;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final float f6661;
+    public final float f6662;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public static final float f6631 = (float) (Math.log(0.78d) / Math.log(0.9d));
+    public static final float f6632 = (float) (Math.log(0.78d) / Math.log(0.9d));
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public static final C2292 f6633 = new C2292(0);
+    public static final C2292 f6634 = new C2292(0);
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-    public static final int[] f6632 = {R.attr.fillViewport};
+    public static final int[] f6633 = {R.attr.fillViewport};
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C2297();
 
         /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-        public int f6662;
+        public int f6663;
 
         public final String toString() {
             StringBuilder sb = new StringBuilder("HorizontalScrollView.SavedState{");
             sb.append(Integer.toHexString(System.identityHashCode(this)));
             sb.append(" scrollPosition=");
-            return AbstractC0053.m147(sb, "}", this.f6662);
+            return AbstractC0053.m147(sb, "}", this.f6663);
         }
 
         @Override // android.view.View.BaseSavedState, android.view.AbsSavedState, android.os.Parcelable
         public final void writeToParcel(Parcel parcel, int i) {
             super.writeToParcel(parcel, i);
-            parcel.writeInt(this.f6662);
+            parcel.writeInt(this.f6663);
         }
     }
 
     public NestedScrollView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.nestedScrollViewStyle);
-        this.f6660 = new Rect();
-        this.f6656 = true;
-        this.f6646 = false;
-        this.f6645 = null;
-        this.f6644 = false;
-        this.f6641 = true;
-        this.f6649 = -1;
+        this.f6661 = new Rect();
+        this.f6657 = true;
+        this.f6647 = false;
+        this.f6646 = null;
+        this.f6645 = false;
+        this.f6642 = true;
+        this.f6650 = -1;
+        this.f6649 = new int[2];
         this.f6648 = new int[2];
-        this.f6647 = new int[2];
-        this.f6634 = new C2264(getContext(), new C2242(this, 3));
+        this.f6635 = new C2264(getContext(), new C2242(this, 3));
         int i = Build.VERSION.SDK_INT;
-        this.f6653 = i >= 31 ? AbstractC2294.m4303(context, attributeSet) : new EdgeEffect(context);
-        this.f6657 = i >= 31 ? AbstractC2294.m4303(context, attributeSet) : new EdgeEffect(context);
-        this.f6661 = context.getResources().getDisplayMetrics().density * 160.0f * 386.0878f * 0.84f;
-        this.f6654 = new OverScroller(getContext());
+        this.f6654 = i >= 31 ? AbstractC2294.m4313(context, attributeSet) : new EdgeEffect(context);
+        this.f6658 = i >= 31 ? AbstractC2294.m4313(context, attributeSet) : new EdgeEffect(context);
+        this.f6662 = context.getResources().getDisplayMetrics().density * 160.0f * 386.0878f * 0.84f;
+        this.f6655 = new OverScroller(getContext());
         setFocusable(true);
         setDescendantFocusability(262144);
         setWillNotDraw(false);
         ViewConfiguration viewConfiguration = ViewConfiguration.get(getContext());
-        this.f6652 = viewConfiguration.getScaledTouchSlop();
-        this.f6651 = viewConfiguration.getScaledMinimumFlingVelocity();
-        this.f6650 = viewConfiguration.getScaledMaximumFlingVelocity();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f6632, com.davemorrissey.labs.subscaleview.R.attr.nestedScrollViewStyle, 0);
+        this.f6653 = viewConfiguration.getScaledTouchSlop();
+        this.f6652 = viewConfiguration.getScaledMinimumFlingVelocity();
+        this.f6651 = viewConfiguration.getScaledMaximumFlingVelocity();
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f6633, com.davemorrissey.labs.subscaleview.R.attr.nestedScrollViewStyle, 0);
         setFillViewport(typedArrayObtainStyledAttributes.getBoolean(0, false));
         typedArrayObtainStyledAttributes.recycle();
-        this.f6639 = new C0966();
-        this.f6635 = new C2250(this);
+        this.f6640 = new C0966();
+        this.f6636 = new C2250(this);
         setNestedScrollingEnabled(true);
-        AbstractC2270.m4234(this, f6633);
+        AbstractC2270.m4244(this, f6634);
     }
 
     private C2211 getScrollFeedbackProvider() {
-        if (this.f6658 == null) {
-            this.f6658 = new C2211(this);
+        if (this.f6659 == null) {
+            this.f6659 = new C2211(this);
         }
-        return this.f6658;
+        return this.f6659;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static boolean m4277(View view, NestedScrollView nestedScrollView) {
+    public static boolean m4287(View view, NestedScrollView nestedScrollView) {
         if (view == nestedScrollView) {
             return true;
         }
         Object parent = view.getParent();
-        return (parent instanceof ViewGroup) && m4277((View) parent, nestedScrollView);
+        return (parent instanceof ViewGroup) && m4287((View) parent, nestedScrollView);
     }
 
     @Override // android.view.ViewGroup
@@ -208,7 +208,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view);
         } else {
-            C5919.m11250("ScrollView can host only one direct child");
+            C5925.m11311("ScrollView can host only one direct child");
         }
     }
 
@@ -271,27 +271,27 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
 
     @Override // android.view.ViewGroup, android.view.View
     public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        return super.dispatchKeyEvent(keyEvent) || m4292(keyEvent);
+        return super.dispatchKeyEvent(keyEvent) || m4302(keyEvent);
     }
 
     @Override // android.view.View
     public final boolean dispatchNestedFling(float f, float f2, boolean z) {
-        return this.f6635.m4197(f, f2, z);
+        return this.f6636.m4207(f, f2, z);
     }
 
     @Override // android.view.View
     public final boolean dispatchNestedPreFling(float f, float f2) {
-        return this.f6635.m4196(f, f2);
+        return this.f6636.m4206(f, f2);
     }
 
     @Override // android.view.View
     public final boolean dispatchNestedPreScroll(int i, int i2, int[] iArr, int[] iArr2) {
-        return this.f6635.m4195(i, i2, 0, iArr, iArr2);
+        return this.f6636.m4205(i, i2, 0, iArr, iArr2);
     }
 
     @Override // android.view.View
     public final boolean dispatchNestedScroll(int i, int i2, int i3, int i4, int[] iArr) {
-        return this.f6635.m4194(i, i2, i3, i4, iArr, 0, null);
+        return this.f6636.m4204(i, i2, i3, i4, iArr, 0, null);
     }
 
     @Override // android.view.View
@@ -299,7 +299,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         int paddingLeft;
         super.draw(canvas);
         int scrollY = getScrollY();
-        EdgeEffect edgeEffect = this.f6653;
+        EdgeEffect edgeEffect = this.f6654;
         int paddingLeft2 = 0;
         if (!edgeEffect.isFinished()) {
             int iSave = canvas.save();
@@ -321,7 +321,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             }
             canvas.restoreToCount(iSave);
         }
-        EdgeEffect edgeEffect2 = this.f6657;
+        EdgeEffect edgeEffect2 = this.f6658;
         if (edgeEffect2.isFinished()) {
             return;
         }
@@ -367,8 +367,8 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
 
     @Override // android.view.ViewGroup
     public int getNestedScrollAxes() {
-        C0966 c0966 = this.f6639;
-        return c0966.f2754 | c0966.f2755;
+        C0966 c0966 = this.f6640;
+        return c0966.f2755 | c0966.f2756;
     }
 
     public int getScrollRange() {
@@ -394,26 +394,26 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     }
 
     public float getVerticalScrollFactorCompat() {
-        if (this.f6636 == 0.0f) {
+        if (this.f6637 == 0.0f) {
             TypedValue typedValue = new TypedValue();
             Context context = getContext();
             if (!context.getTheme().resolveAttribute(R.attr.listPreferredItemHeight, typedValue, true)) {
-                C5919.m11250("Expected theme to define listPreferredItemHeight.");
+                C5925.m11311("Expected theme to define listPreferredItemHeight.");
                 return 0.0f;
             }
-            this.f6636 = typedValue.getDimension(context.getResources().getDisplayMetrics());
+            this.f6637 = typedValue.getDimension(context.getResources().getDisplayMetrics());
         }
-        return this.f6636;
+        return this.f6637;
     }
 
     @Override // android.view.View
     public final boolean hasNestedScrollingParent() {
-        return this.f6635.m4192(0);
+        return this.f6636.m4202(0);
     }
 
     @Override // android.view.View
     public final boolean isNestedScrollingEnabled() {
-        return this.f6635.f6553;
+        return this.f6636.f6554;
     }
 
     @Override // android.view.ViewGroup
@@ -431,7 +431,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        this.f6646 = false;
+        this.f6647 = false;
     }
 
     @Override // android.view.View
@@ -439,12 +439,12 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         int i;
         int width;
         float axisValue;
-        if (motionEvent.getAction() == 8 && !this.f6644) {
-            if (AbstractC2267.m4222(motionEvent, 2)) {
+        if (motionEvent.getAction() == 8 && !this.f6645) {
+            if (AbstractC2267.m4232(motionEvent, 2)) {
                 axisValue = motionEvent.getAxisValue(9);
                 i = 9;
                 width = (int) motionEvent.getX();
-            } else if (AbstractC2267.m4222(motionEvent, 4194304)) {
+            } else if (AbstractC2267.m4232(motionEvent, 4194304)) {
                 float axisValue2 = motionEvent.getAxisValue(26);
                 width = getWidth() / 2;
                 i = 26;
@@ -455,11 +455,11 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
                 axisValue = 0.0f;
             }
             if (axisValue != 0.0f) {
-                m4281(-((int) (getVerticalScrollFactorCompat() * axisValue)), i, motionEvent, width, 1, AbstractC2267.m4222(motionEvent, DexMap.TYPE_STRING_DATA_ITEM));
+                m4291(-((int) (getVerticalScrollFactorCompat() * axisValue)), i, motionEvent, width, 1, AbstractC2267.m4232(motionEvent, DexMap.TYPE_STRING_DATA_ITEM));
                 if (i == 0) {
                     return true;
                 }
-                this.f6634.m4214(motionEvent, i);
+                this.f6635.m4224(motionEvent, i);
                 return true;
             }
         }
@@ -486,23 +486,23 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         int measuredHeight;
         super.onLayout(z, i, i2, i3, i4);
         int i5 = 0;
-        this.f6656 = false;
-        View view = this.f6645;
-        if (view != null && m4277(view, this)) {
-            View view2 = this.f6645;
-            Rect rect = this.f6660;
+        this.f6657 = false;
+        View view = this.f6646;
+        if (view != null && m4287(view, this)) {
+            View view2 = this.f6646;
+            Rect rect = this.f6661;
             view2.getDrawingRect(rect);
             offsetDescendantRectToMyCoords(view2, rect);
-            int iM4278 = m4278(rect);
-            if (iM4278 != 0) {
-                scrollBy(0, iM4278);
+            int iM4288 = m4288(rect);
+            if (iM4288 != 0) {
+                scrollBy(0, iM4288);
             }
         }
-        this.f6645 = null;
-        if (!this.f6646) {
-            if (this.f6640 != null) {
-                scrollTo(getScrollX(), this.f6640.f6662);
-                this.f6640 = null;
+        this.f6646 = null;
+        if (!this.f6647) {
+            if (this.f6641 != null) {
+                scrollTo(getScrollX(), this.f6641.f6663);
+                this.f6641 = null;
             }
             if (getChildCount() > 0) {
                 View childAt = getChildAt(0);
@@ -521,13 +521,13 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             }
         }
         scrollTo(getScrollX(), getScrollY());
-        this.f6646 = true;
+        this.f6647 = true;
     }
 
     @Override // android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
         super.onMeasure(i, i2);
-        if (this.f6642 && View.MeasureSpec.getMode(i2) != 0 && getChildCount() > 0) {
+        if (this.f6643 && View.MeasureSpec.getMode(i2) != 0 && getChildCount() > 0) {
             View childAt = getChildAt(0);
             FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) childAt.getLayoutParams();
             int measuredHeight = childAt.getMeasuredHeight();
@@ -544,28 +544,28 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             return false;
         }
         dispatchNestedFling(0.0f, f2, true);
-        m4293((int) f2);
+        m4303((int) f2);
         return true;
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedPreFling(View view, float f, float f2) {
-        return this.f6635.m4196(f, f2);
+        return this.f6636.m4206(f, f2);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void onNestedPreScroll(View view, int i, int i2, int[] iArr) {
-        this.f6635.m4195(i, i2, 0, iArr, null);
+        this.f6636.m4205(i, i2, 0, iArr, null);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void onNestedScroll(View view, int i, int i2, int i3, int i4) {
-        m4285(null, i4, 0);
+        m4295(null, i4, 0);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void onNestedScrollAccepted(View view, View view2, int i) {
-        mo470(view, view2, i, 0);
+        mo471(view, view2, i, 0);
     }
 
     @Override // android.view.View
@@ -581,7 +581,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             i = 33;
         }
         View viewFindNextFocus = rect == null ? FocusFinder.getInstance().findNextFocus(this, null, i) : FocusFinder.getInstance().findNextFocusFromRect(this, rect, i);
-        if (viewFindNextFocus != null && m4286(viewFindNextFocus, 0, getHeight())) {
+        if (viewFindNextFocus != null && m4296(viewFindNextFocus, 0, getHeight())) {
             return viewFindNextFocus.requestFocus(i, rect);
         }
         return false;
@@ -595,14 +595,14 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         }
         SavedState savedState = (SavedState) parcelable;
         super.onRestoreInstanceState(savedState.getSuperState());
-        this.f6640 = savedState;
+        this.f6641 = savedState;
         requestLayout();
     }
 
     @Override // android.view.View
     public final Parcelable onSaveInstanceState() {
         SavedState savedState = new SavedState(super.onSaveInstanceState());
-        savedState.f6662 = getScrollY();
+        savedState.f6663 = getScrollY();
         return savedState;
     }
 
@@ -615,30 +615,30 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     public final void onSizeChanged(int i, int i2, int i3, int i4) {
         super.onSizeChanged(i, i2, i3, i4);
         View viewFindFocus = findFocus();
-        if (viewFindFocus == null || this == viewFindFocus || !m4286(viewFindFocus, 0, i4)) {
+        if (viewFindFocus == null || this == viewFindFocus || !m4296(viewFindFocus, 0, i4)) {
             return;
         }
-        Rect rect = this.f6660;
+        Rect rect = this.f6661;
         viewFindFocus.getDrawingRect(rect);
         offsetDescendantRectToMyCoords(viewFindFocus, rect);
-        int iM4278 = m4278(rect);
-        if (iM4278 != 0) {
-            if (this.f6641) {
-                m4283(0, iM4278, false);
+        int iM4288 = m4288(rect);
+        if (iM4288 != 0) {
+            if (this.f6642) {
+                m4293(0, iM4288, false);
             } else {
-                scrollBy(0, iM4278);
+                scrollBy(0, iM4288);
             }
         }
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onStartNestedScroll(View view, View view2, int i) {
-        return mo471(view, view2, i, 0);
+        return mo472(view, view2, i, 0);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void onStopNestedScroll(View view) {
-        mo476(view, 0);
+        mo477(view, 0);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:49:0x0120  */
@@ -659,15 +659,15 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void requestChildFocus(View view, View view2) {
-        if (this.f6656) {
-            this.f6645 = view2;
+        if (this.f6657) {
+            this.f6646 = view2;
         } else {
-            Rect rect = this.f6660;
+            Rect rect = this.f6661;
             view2.getDrawingRect(rect);
             offsetDescendantRectToMyCoords(view2, rect);
-            int iM4278 = m4278(rect);
-            if (iM4278 != 0) {
-                scrollBy(0, iM4278);
+            int iM4288 = m4288(rect);
+            if (iM4288 != 0) {
+                scrollBy(0, iM4288);
             }
         }
         super.requestChildFocus(view, view2);
@@ -676,14 +676,14 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean requestChildRectangleOnScreen(View view, Rect rect, boolean z) {
         rect.offset(view.getLeft() - view.getScrollX(), view.getTop() - view.getScrollY());
-        int iM4278 = m4278(rect);
-        boolean z2 = iM4278 != 0;
+        int iM4288 = m4288(rect);
+        boolean z2 = iM4288 != 0;
         if (z2) {
             if (z) {
-                scrollBy(0, iM4278);
+                scrollBy(0, iM4288);
                 return z2;
             }
-            m4283(0, iM4278, false);
+            m4293(0, iM4288, false);
         }
         return z2;
     }
@@ -691,16 +691,16 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void requestDisallowInterceptTouchEvent(boolean z) {
         VelocityTracker velocityTracker;
-        if (z && (velocityTracker = this.f6643) != null) {
+        if (z && (velocityTracker = this.f6644) != null) {
             velocityTracker.recycle();
-            this.f6643 = null;
+            this.f6644 = null;
         }
         super.requestDisallowInterceptTouchEvent(z);
     }
 
     @Override // android.view.View, android.view.ViewParent
     public final void requestLayout() {
-        this.f6656 = true;
+        this.f6657 = true;
         super.requestLayout();
     }
 
@@ -731,25 +731,25 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     }
 
     public void setFillViewport(boolean z) {
-        if (z != this.f6642) {
-            this.f6642 = z;
+        if (z != this.f6643) {
+            this.f6643 = z;
             requestLayout();
         }
     }
 
     @Override // android.view.View
     public void setNestedScrollingEnabled(boolean z) {
-        C2250 c2250 = this.f6635;
-        if (c2250.f6553) {
-            ViewGroup viewGroup = c2250.f6554;
-            WeakHashMap weakHashMap = AbstractC2270.f6593;
+        C2250 c2250 = this.f6636;
+        if (c2250.f6554) {
+            ViewGroup viewGroup = c2250.f6555;
+            WeakHashMap weakHashMap = AbstractC2270.f6594;
             viewGroup.stopNestedScroll();
         }
-        c2250.f6553 = z;
+        c2250.f6554 = z;
     }
 
     public void setSmoothScrollingEnabled(boolean z) {
-        this.f6641 = z;
+        this.f6642 = z;
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup
@@ -759,46 +759,46 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
 
     @Override // android.view.View
     public final boolean startNestedScroll(int i) {
-        return this.f6635.m4199(i, 0);
+        return this.f6636.m4209(i, 0);
     }
 
     @Override // android.view.View
     public final void stopNestedScroll() {
-        m4282(0);
+        m4292(0);
     }
 
     @Override // androidx.core.view.InterfaceC2251
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final void mo470(View view, View view2, int i, int i2) {
-        C0966 c0966 = this.f6639;
+    public final void mo471(View view, View view2, int i, int i2) {
+        C0966 c0966 = this.f6640;
         if (i2 == 1) {
-            c0966.f2754 = i;
-        } else {
             c0966.f2755 = i;
+        } else {
+            c0966.f2756 = i;
         }
-        this.f6635.m4199(2, i2);
+        this.f6636.m4209(2, i2);
     }
 
     @Override // androidx.core.view.InterfaceC2251
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final boolean mo471(View view, View view2, int i, int i2) {
+    public final boolean mo472(View view, View view2, int i, int i2) {
         return (i & 2) != 0;
     }
 
     @Override // androidx.core.view.InterfaceC2251
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo472(View view, int i, int i2, int i3, int i4, int i5) {
-        m4285(null, i4, i5);
+    public final void mo473(View view, int i, int i2, int i3, int i4, int i5) {
+        m4295(null, i4, i5);
     }
 
     @Override // androidx.core.view.InterfaceC2206
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo473(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
-        m4285(iArr, i4, i5);
+    public final void mo474(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
+        m4295(iArr, i4, i5);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m4278(Rect rect) {
+    public final int m4288(Rect rect) {
         if (getChildCount() == 0) {
             return 0;
         }
@@ -823,7 +823,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean m4279(int i) {
+    public final boolean m4289(int i) {
         View viewFindFocus = findFocus();
         if (viewFindFocus == this) {
             viewFindFocus = null;
@@ -831,7 +831,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         View view = viewFindFocus;
         View viewFindNextFocus = FocusFinder.getInstance().findNextFocus(this, view, i);
         int maxScrollAmount = getMaxScrollAmount();
-        if (viewFindNextFocus == null || !m4286(viewFindNextFocus, maxScrollAmount, getHeight())) {
+        if (viewFindNextFocus == null || !m4296(viewFindNextFocus, maxScrollAmount, getHeight())) {
             if (i == 33 && getScrollY() < maxScrollAmount) {
                 maxScrollAmount = getScrollY();
             } else if (i == 130 && getChildCount() > 0) {
@@ -844,15 +844,15 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             if (i != 130) {
                 maxScrollAmount = -maxScrollAmount;
             }
-            m4281(maxScrollAmount, -1, null, 0, 1, true);
+            m4291(maxScrollAmount, -1, null, 0, 1, true);
         } else {
-            Rect rect = this.f6660;
+            Rect rect = this.f6661;
             viewFindNextFocus.getDrawingRect(rect);
             offsetDescendantRectToMyCoords(viewFindNextFocus, rect);
-            m4281(m4278(rect), -1, null, 0, 1, true);
+            m4291(m4288(rect), -1, null, 0, 1, true);
             viewFindNextFocus.requestFocus(i);
         }
-        if (view != null && view.isFocused() && !m4286(view, 0, getHeight())) {
+        if (view != null && view.isFocused() && !m4296(view, 0, getHeight())) {
             int descendantFocusability = getDescendantFocusability();
             setDescendantFocusability(131072);
             requestFocus();
@@ -862,16 +862,16 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final boolean m4280(EdgeEffect edgeEffect, int i) {
+    public final boolean m4290(EdgeEffect edgeEffect, int i) {
         if (i > 0) {
             return true;
         }
-        float fM13046 = AbstractC7738.m13046(edgeEffect) * getHeight();
+        float fM11898 = AbstractC6347.m11898(edgeEffect) * getHeight();
         float fAbs = Math.abs(-i) * 0.35f;
-        float f = this.f6661 * 0.015f;
+        float f = this.f6662 * 0.015f;
         double dLog = Math.log(fAbs / f);
-        double d = f6631;
-        return ((float) (Math.exp((d / (d - 1.0d)) * dLog) * ((double) f))) < fM13046;
+        double d = f6632;
+        return ((float) (Math.exp((d / (d - 1.0d)) * dLog) * ((double) f))) < fM11898;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:52:0x0118  */
@@ -881,92 +881,92 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final int m4281(int r21, int r22, android.view.MotionEvent r23, int r24, int r25, boolean r26) {
+    public final int m4291(int r21, int r22, android.view.MotionEvent r23, int r24, int r25, boolean r26) {
         /*
             Method dump skipped, instruction units count: 307
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.NestedScrollView.m4281(int, int, android.view.MotionEvent, int, int, boolean):int");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.NestedScrollView.m4291(int, int, android.view.MotionEvent, int, int, boolean):int");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final void m4282(int i) {
-        this.f6635.m4198(i);
+    public final void m4292(int i) {
+        this.f6636.m4208(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final void m4283(int i, int i2, boolean z) {
+    public final void m4293(int i, int i2, boolean z) {
         if (getChildCount() == 0) {
             return;
         }
-        if (AnimationUtils.currentAnimationTimeMillis() - this.f6659 > 250) {
+        if (AnimationUtils.currentAnimationTimeMillis() - this.f6660 > 250) {
             View childAt = getChildAt(0);
             FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) childAt.getLayoutParams();
             int height = childAt.getHeight() + layoutParams.topMargin + layoutParams.bottomMargin;
             int height2 = (getHeight() - getPaddingTop()) - getPaddingBottom();
             int scrollY = getScrollY();
             int iMax = Math.max(0, Math.min(i2 + scrollY, Math.max(0, height - height2))) - scrollY;
-            this.f6654.startScroll(getScrollX(), scrollY, 0, iMax, Opcodes.INVOKE_POLYMORPHIC);
+            this.f6655.startScroll(getScrollX(), scrollY, 0, iMax, Opcodes.INVOKE_POLYMORPHIC);
             if (z) {
-                this.f6635.m4199(2, 1);
+                this.f6636.m4209(2, 1);
             } else {
-                m4282(1);
+                m4292(1);
             }
-            this.f6637 = getScrollY();
+            this.f6638 = getScrollY();
             postInvalidateOnAnimation();
         } else {
-            OverScroller overScroller = this.f6654;
+            OverScroller overScroller = this.f6655;
             if (!overScroller.isFinished()) {
                 overScroller.abortAnimation();
-                m4282(1);
+                m4292(1);
             }
             scrollBy(i, i2);
         }
-        this.f6659 = AnimationUtils.currentAnimationTimeMillis();
+        this.f6660 = AnimationUtils.currentAnimationTimeMillis();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final boolean m4284(MotionEvent motionEvent) {
+    public final boolean m4294(MotionEvent motionEvent) {
         boolean z;
-        EdgeEffect edgeEffect = this.f6653;
-        if (AbstractC7738.m13046(edgeEffect) != 0.0f) {
-            AbstractC7738.m13036(edgeEffect, 0.0f, motionEvent.getX() / getWidth());
+        EdgeEffect edgeEffect = this.f6654;
+        if (AbstractC6347.m11898(edgeEffect) != 0.0f) {
+            AbstractC6347.m11927(edgeEffect, 0.0f, motionEvent.getX() / getWidth());
             z = true;
         } else {
             z = false;
         }
-        EdgeEffect edgeEffect2 = this.f6657;
-        if (AbstractC7738.m13046(edgeEffect2) == 0.0f) {
+        EdgeEffect edgeEffect2 = this.f6658;
+        if (AbstractC6347.m11898(edgeEffect2) == 0.0f) {
             return z;
         }
-        AbstractC7738.m13036(edgeEffect2, 0.0f, 1.0f - (motionEvent.getX() / getWidth()));
+        AbstractC6347.m11927(edgeEffect2, 0.0f, 1.0f - (motionEvent.getX() / getWidth()));
         return true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final void m4285(int[] iArr, int i, int i2) {
+    public final void m4295(int[] iArr, int i, int i2) {
         int scrollY = getScrollY();
         scrollBy(0, i);
         int scrollY2 = getScrollY() - scrollY;
         if (iArr != null) {
             iArr[1] = iArr[1] + scrollY2;
         }
-        this.f6635.m4194(0, scrollY2, 0, i - scrollY2, null, i2, iArr);
+        this.f6636.m4204(0, scrollY2, 0, i - scrollY2, null, i2, iArr);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final boolean m4286(View view, int i, int i2) {
-        Rect rect = this.f6660;
+    public final boolean m4296(View view, int i, int i2) {
+        Rect rect = this.f6661;
         view.getDrawingRect(rect);
         offsetDescendantRectToMyCoords(view, rect);
         return rect.bottom + i >= getScrollY() && rect.top - i <= getScrollY() + i2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final void m4287(int i) {
+    public final void m4297(int i) {
         boolean z = i == 130;
         int height = getHeight();
-        Rect rect = this.f6660;
+        Rect rect = this.f6661;
         if (z) {
             rect.top = getScrollY() + height;
             int childCount = getChildCount();
@@ -987,7 +987,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         int i2 = rect.top;
         int i3 = height + i2;
         rect.bottom = i3;
-        m4288(i, i2, i3);
+        m4298(i, i2, i3);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:32:0x0068  */
@@ -996,7 +996,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m4288(int r19, int r20, int r21) {
+    public final boolean m4298(int r19, int r20, int r21) {
         /*
             r18 = this;
             r0 = r19
@@ -1094,7 +1094,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             r13 = 0
             r14 = 1
             r15 = 1
-            r9.m4281(r10, r11, r12, r13, r14, r15)
+            r9.m4291(r10, r11, r12, r13, r14, r15)
             r16 = 1
         L8a:
             android.view.View r1 = r18.findFocus()
@@ -1103,17 +1103,17 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         L93:
             return r16
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.NestedScrollView.m4288(int, int, int):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.NestedScrollView.m4298(int, int, int):boolean");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final void m4289(MotionEvent motionEvent) {
+    public final void m4299(MotionEvent motionEvent) {
         int actionIndex = motionEvent.getActionIndex();
-        if (motionEvent.getPointerId(actionIndex) == this.f6649) {
+        if (motionEvent.getPointerId(actionIndex) == this.f6650) {
             int i = actionIndex == 0 ? 1 : 0;
-            this.f6655 = (int) motionEvent.getY(i);
-            this.f6649 = motionEvent.getPointerId(i);
-            VelocityTracker velocityTracker = this.f6643;
+            this.f6656 = (int) motionEvent.getY(i);
+            this.f6650 = motionEvent.getPointerId(i);
+            VelocityTracker velocityTracker = this.f6644;
             if (velocityTracker != null) {
                 velocityTracker.clear();
             }
@@ -1121,7 +1121,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final boolean m4290(int i, int i2, int i3, int i4) {
+    public final boolean m4300(int i, int i2, int i3, int i4) {
         int i5;
         boolean z;
         int i6;
@@ -1145,8 +1145,8 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             if (i7 >= 0) {
                 i6 = i7;
                 z2 = false;
-                if (z2 && !this.f6635.m4192(1)) {
-                    this.f6654.springBack(i5, i6, 0, 0, 0, getScrollRange());
+                if (z2 && !this.f6636.m4202(1)) {
+                    this.f6655.springBack(i5, i6, 0, 0, 0, getScrollRange());
                 }
                 super.scrollTo(i5, i6);
                 return !z || z2;
@@ -1155,7 +1155,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         }
         z2 = true;
         if (z2) {
-            this.f6654.springBack(i5, i6, 0, 0, 0, getScrollRange());
+            this.f6655.springBack(i5, i6, 0, 0, 0, getScrollRange());
         }
         super.scrollTo(i5, i6);
         if (z) {
@@ -1164,28 +1164,28 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
 
     @Override // androidx.core.view.InterfaceC2251
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final void mo475(View view, int i, int i2, int[] iArr, int i3) {
-        this.f6635.m4195(i, i2, i3, iArr, null);
+    public final void mo476(View view, int i, int i2, int[] iArr, int i3) {
+        this.f6636.m4205(i, i2, i3, iArr, null);
     }
 
     @Override // androidx.core.view.InterfaceC2251
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final void mo476(View view, int i) {
-        C0966 c0966 = this.f6639;
+    public final void mo477(View view, int i) {
+        C0966 c0966 = this.f6640;
         if (i == 1) {
-            c0966.f2754 = 0;
-        } else {
             c0966.f2755 = 0;
+        } else {
+            c0966.f2756 = 0;
         }
-        m4282(i);
+        m4292(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final boolean m4291(int i) {
+    public final boolean m4301(int i) {
         int childCount;
         boolean z = i == 130;
         int height = getHeight();
-        Rect rect = this.f6660;
+        Rect rect = this.f6661;
         rect.top = 0;
         rect.bottom = height;
         if (z && (childCount = getChildCount()) > 0) {
@@ -1194,7 +1194,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             rect.bottom = paddingBottom;
             rect.top = paddingBottom - height;
         }
-        return m4288(i, rect.top, rect.bottom);
+        return m4298(i, rect.top, rect.bottom);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:48:0x0098  */
@@ -1203,10 +1203,10 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m4292(android.view.KeyEvent r6) {
+    public final boolean m4302(android.view.KeyEvent r6) {
         /*
             r5 = this;
-            android.graphics.Rect r0 = r5.f6660
+            android.graphics.Rect r0 = r5.f6661
             r0.setEmpty()
             int r0 = r5.getChildCount()
             r1 = 130(0x82, float:1.82E-43)
@@ -1246,39 +1246,39 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             if (r0 == r6) goto L5b
             goto Lc0
         L5b:
-            r5.m4287(r1)
+            r5.m4297(r1)
             return r2
         L5f:
-            r5.m4287(r4)
+            r5.m4297(r4)
             return r2
         L63:
-            boolean r5 = r5.m4291(r1)
+            boolean r5 = r5.m4301(r1)
             return r5
         L68:
-            boolean r5 = r5.m4291(r4)
+            boolean r5 = r5.m4301(r4)
             return r5
         L6d:
             boolean r6 = r6.isShiftPressed()
             if (r6 == 0) goto L74
             r1 = r4
         L74:
-            r5.m4287(r1)
+            r5.m4297(r1)
             return r2
         L78:
             boolean r6 = r6.isAltPressed()
             if (r6 == 0) goto L83
-            boolean r5 = r5.m4291(r1)
+            boolean r5 = r5.m4301(r1)
             return r5
         L83:
-            boolean r5 = r5.m4279(r1)
+            boolean r5 = r5.m4289(r1)
             return r5
         L88:
             boolean r6 = r6.isAltPressed()
             if (r6 == 0) goto L93
-            boolean r5 = r5.m4291(r4)
+            boolean r5 = r5.m4301(r4)
             return r5
         L93:
-            boolean r5 = r5.m4279(r4)
+            boolean r5 = r5.m4289(r4)
             return r5
         L98:
             boolean r0 = r5.isFocused()
@@ -1301,18 +1301,18 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         Lc0:
             return r2
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.NestedScrollView.m4292(android.view.KeyEvent):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.core.widget.NestedScrollView.m4302(android.view.KeyEvent):boolean");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final void m4293(int i) {
+    public final void m4303(int i) {
         if (getChildCount() > 0) {
-            this.f6654.fling(getScrollX(), getScrollY(), 0, i, 0, 0, Integer.MIN_VALUE, Integer.MAX_VALUE, 0, 0);
-            this.f6635.m4199(2, 1);
-            this.f6637 = getScrollY();
+            this.f6655.fling(getScrollX(), getScrollY(), 0, i, 0, 0, Integer.MIN_VALUE, Integer.MAX_VALUE, 0, 0);
+            this.f6636.m4209(2, 1);
+            this.f6638 = getScrollY();
             postInvalidateOnAnimation();
             if (Build.VERSION.SDK_INT >= 35) {
-                AbstractC2291.m4295(this, Math.abs(this.f6654.getCurrVelocity()));
+                AbstractC2291.m4305(this, Math.abs(this.f6655.getCurrVelocity()));
             }
         }
     }
@@ -1322,7 +1322,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view, i);
         } else {
-            C5919.m11250("ScrollView can host only one direct child");
+            C5925.m11311("ScrollView can host only one direct child");
         }
     }
 
@@ -1331,7 +1331,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view, layoutParams);
         } else {
-            C5919.m11250("ScrollView can host only one direct child");
+            C5925.m11311("ScrollView can host only one direct child");
         }
     }
 
@@ -1340,7 +1340,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view, i, layoutParams);
         } else {
-            C5919.m11250("ScrollView can host only one direct child");
+            C5925.m11311("ScrollView can host only one direct child");
         }
     }
 

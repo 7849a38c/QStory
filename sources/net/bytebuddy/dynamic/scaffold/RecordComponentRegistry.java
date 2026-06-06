@@ -15,14 +15,14 @@ import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.LatentMatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface RecordComponentRegistry {
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     public interface Compiled extends TypeWriter.RecordComponentPool {
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         public enum NoOp implements Compiled {
             INSTANCE;
 
@@ -37,12 +37,12 @@ public interface RecordComponentRegistry {
 
     RecordComponentRegistry prepend(LatentMatcher<? super RecordComponentDescription> latentMatcher, RecordComponentAttributeAppender.Factory factory, Transformer<RecordComponentDescription> transformer);
 
-    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Default implements RecordComponentRegistry {
         private final List<Entry> entries;
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Entry implements LatentMatcher<RecordComponentDescription> {
             private final LatentMatcher<? super RecordComponentDescription> matcher;
@@ -122,7 +122,7 @@ public interface RecordComponentRegistry {
             return new Default(arrayList);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+        /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compiled implements Compiled {
             private final List<Entry> entries;
@@ -145,7 +145,7 @@ public interface RecordComponentRegistry {
             }
 
             public int hashCode() {
-                return this.entries.hashCode() + AbstractC2442.m4574(this.instrumentedType, getClass().hashCode() * 31, 31);
+                return this.entries.hashCode() + AbstractC2442.m4584(this.instrumentedType, getClass().hashCode() * 31, 31);
             }
 
             @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.RecordComponentPool
@@ -158,7 +158,7 @@ public interface RecordComponentRegistry {
                 return new TypeWriter.RecordComponentPool.Record.ForImplicitRecordComponent(recordComponentDescription);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+            /* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Entry implements ElementMatcher<RecordComponentDescription> {
                 private final ElementMatcher<? super RecordComponentDescription> matcher;
@@ -187,7 +187,7 @@ public interface RecordComponentRegistry {
                 }
 
                 public int hashCode() {
-                    return this.transformer.hashCode() + ((this.recordComponentAttributeAppender.hashCode() + AbstractC2442.m4576(this.matcher, getClass().hashCode() * 31, 31)) * 31);
+                    return this.transformer.hashCode() + ((this.recordComponentAttributeAppender.hashCode() + AbstractC2442.m4586(this.matcher, getClass().hashCode() * 31, 31)) * 31);
                 }
 
                 @Override // net.bytebuddy.matcher.ElementMatcher

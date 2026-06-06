@@ -1,14 +1,14 @@
 package com.esotericsoftware.kryo.util;
 
 import androidx.activity.AbstractC0053;
-import io.ktor.util.C4210;
+import io.ktor.util.C4211;
 import java.util.Arrays;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6136;
-import p144.C7546;
-import top.suzhelan.qstory.hook.item.C5919;
+import p009.AbstractC6183;
+import p144.C7547;
+import top.suzhelan.qstory.hook.item.C5925;
 
-/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: compiled from: r8-map-id-447c03deab370cabd87f71de7ff996ccc1a6dc9764ce389c731d875d052048e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class IntArray {
     public int[] items;
@@ -71,7 +71,7 @@ public class IntArray {
 
     public int[] ensureCapacity(int i) {
         if (i < 0) {
-            C5919.m11249(AbstractC6136.m11556(i, "additionalCapacity must be >= 0: "));
+            C5925.m11310(AbstractC6183.m11588(i, "additionalCapacity must be >= 0: "));
             return null;
         }
         int i2 = this.size + i;
@@ -107,7 +107,7 @@ public class IntArray {
         if (this.size != 0) {
             return this.items[0];
         }
-        C5919.m11250("Array is empty.");
+        C5925.m11311("Array is empty.");
         return 0;
     }
 
@@ -115,7 +115,7 @@ public class IntArray {
         if (i < this.size) {
             return this.items[i];
         }
-        C4210.m8624(AbstractC0053.m148(i, "index can't be >= size: ", " >= "), this.size);
+        C4211.m8614(AbstractC0053.m150(i, "index can't be >= size: ", " >= "), this.size);
         return 0;
     }
 
@@ -134,7 +134,7 @@ public class IntArray {
 
     public void incr(int i, int i2) {
         if (i >= this.size) {
-            C4210.m8624(AbstractC0053.m148(i, "index can't be >= size: ", " >= "), this.size);
+            C4211.m8614(AbstractC0053.m150(i, "index can't be >= size: ", " >= "), this.size);
         } else {
             int[] iArr = this.items;
             iArr[i] = iArr[i] + i2;
@@ -155,7 +155,7 @@ public class IntArray {
     public void insert(int i, int i2) {
         int i3 = this.size;
         if (i > i3) {
-            C4210.m8624(AbstractC0053.m148(i, "index can't be > size: ", " > "), this.size);
+            C4211.m8614(AbstractC0053.m150(i, "index can't be > size: ", " > "), this.size);
             return;
         }
         int[] iArrResize = this.items;
@@ -185,7 +185,7 @@ public class IntArray {
 
     public void mul(int i, int i2) {
         if (i >= this.size) {
-            C4210.m8624(AbstractC0053.m148(i, "index can't be >= size: ", " >= "), this.size);
+            C4211.m8614(AbstractC0053.m150(i, "index can't be >= size: ", " >= "), this.size);
         } else {
             int[] iArr = this.items;
             iArr[i] = iArr[i] * i2;
@@ -229,7 +229,7 @@ public class IntArray {
     public int removeIndex(int i) {
         int i2 = this.size;
         if (i >= i2) {
-            C4210.m8624(AbstractC0053.m148(i, "index can't be >= size: ", " >= "), this.size);
+            C4211.m8614(AbstractC0053.m150(i, "index can't be >= size: ", " >= "), this.size);
             return 0;
         }
         int[] iArr = this.items;
@@ -247,11 +247,11 @@ public class IntArray {
     public void removeRange(int i, int i2) {
         int i3 = this.size;
         if (i2 >= i3) {
-            C4210.m8624(AbstractC0053.m148(i2, "end can't be >= size: ", " >= "), this.size);
+            C4211.m8614(AbstractC0053.m150(i2, "end can't be >= size: ", " >= "), this.size);
             return;
         }
         if (i > i2) {
-            C7546.m12743(AbstractC6136.m11559(i, i2, "start can't be > end: ", " > "));
+            C7547.m12772(AbstractC6183.m11591(i, i2, "start can't be > end: ", " > "));
             return;
         }
         int i4 = (i2 - i) + 1;
@@ -304,13 +304,13 @@ public class IntArray {
         if (i < this.size) {
             this.items[i] = i2;
         } else {
-            C4210.m8624(AbstractC0053.m148(i, "index can't be >= size: ", " >= "), this.size);
+            C4211.m8614(AbstractC0053.m150(i, "index can't be >= size: ", " >= "), this.size);
         }
     }
 
     public int[] setSize(int i) {
         if (i < 0) {
-            C5919.m11249(AbstractC6136.m11556(i, "newSize must be >= 0: "));
+            C5925.m11310(AbstractC6183.m11588(i, "newSize must be >= 0: "));
             return null;
         }
         if (i > this.items.length) {
@@ -336,11 +336,11 @@ public class IntArray {
     public void swap(int i, int i2) {
         int i3 = this.size;
         if (i >= i3) {
-            C4210.m8624(AbstractC0053.m148(i, "first can't be >= size: ", " >= "), this.size);
+            C4211.m8614(AbstractC0053.m150(i, "first can't be >= size: ", " >= "), this.size);
             return;
         }
         if (i2 >= i3) {
-            C4210.m8624(AbstractC0053.m148(i2, "second can't be >= size: ", " >= "), this.size);
+            C4211.m8614(AbstractC0053.m150(i2, "second can't be >= size: ", " >= "), this.size);
             return;
         }
         int[] iArr = this.items;
@@ -405,7 +405,7 @@ public class IntArray {
         if (i + i2 <= intArray.size) {
             addAll(intArray.items, i, i2);
         } else {
-            C7546.m12747(AbstractC0053.m151(i, i2, "offset + length must be <= size: ", " + ", " <= "), intArray.size);
+            C7547.m12776(AbstractC0053.m149(i, i2, "offset + length must be <= size: ", " + ", " <= "), intArray.size);
         }
     }
 
